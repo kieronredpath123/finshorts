@@ -3,6 +3,8 @@ import asyncio
 import os
 import re
 import subprocess
+import time
+from pathlib import Path
 
 import edge_tts
 
@@ -53,17 +55,51 @@ def restore_punctuation(words, text):
     return words
 
 
-def synthesize(text, voice, rate, mp3_path):
-    if os.environ.get("FINSHORTS_FAKE_TTS"):
-        return _fake(text, mp3_path)
-    for attempt in range(3):
+def _try(text, voice, rate, mp3_path, attempts):
+    for attempt in range(attempts):
         try:
             words = asyncio.run(_speak(text, voice, rate, mp3_path))
             if words:
-                return restore_punctuation(words, text)
+                return words
         except Exception as e:
             print(f"  ! tts attempt {attempt + 1}: {e}")
-    raise RuntimeError("edge-tts failed three times")
+        time.sleep(min(5 * (attempt + 1), 20))
+    return None
+
+
+def _chunked(text, voice, rate, mp3_path):
+    """Fallback: synthesize a few sentences at a time and stitch, shifting word timings."""
+    sents = re.split(r"(?<=[.!?])\s+", text.strip())
+    groups = [" ".join(sents[i:i + 3]) for i in range(0, len(sents), 3)]
+    parts, words, offset = [], [], 0.0
+    tmpdir = Path(mp3_path).parent
+    for i, g in enumerate(groups):
+        part = tmpdir / f"{Path(mp3_path).stem}_part{i}.mp3"
+        w = _try(g, voice, rate, part, 5)
+        if not w:
+            raise RuntimeError(f"edge-tts failed on chunk {i + 1}/{len(groups)}")
+        for x in w:
+            words.append({"w": x["w"], "s": x["s"] + offset, "e": x["e"] + offset})
+        offset += duration(part) + 0.05
+        parts.append(part)
+    lst = tmpdir / f"{Path(mp3_path).stem}_parts.txt"
+    lst.write_text("".join(f"file '{p.resolve()}'\n" for p in parts))
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst),
+                    "-c:a", "libmp3lame", "-q:a", "2", str(mp3_path)], check=True)
+    for p in parts:
+        p.unlink(missing_ok=True)
+    lst.unlink(missing_ok=True)
+    return words
+
+
+def synthesize(text, voice, rate, mp3_path):
+    if os.environ.get("FINSHORTS_FAKE_TTS"):
+        return _fake(text, mp3_path)
+    words = _try(text, voice, rate, mp3_path, 4)
+    if not words:
+        print("  ! whole-script TTS kept failing, falling back to sentence chunks")
+        words = _chunked(text, voice, rate, mp3_path)
+    return restore_punctuation(words, text)
 
 
 def duration(path):
