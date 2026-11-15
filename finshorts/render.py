@@ -235,7 +235,7 @@ def render(script_path, channel_name):
     print(f"[{vid}] tts…")
     rate = ch.get("rate", "+0%")
     words = tts.synthesize(sc["script"], ch["voice"], rate, work)
-    dur = tts.duration(work) + 0.4
+    dur = min(tts.duration(work) + 0.4, words[-1]["e"] + 0.25) if words else tts.duration(work) + 0.4
     if dur < MIN_DUR:
         # slow the voice just enough to clear 60s (TikTok Creator Rewards minimum), at most to -12%
         cur = int(rate.rstrip("%"))
