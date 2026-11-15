@@ -18,7 +18,7 @@ SAFE_W = 920            # caption max width (TikTok's right rail eats ~140px)
 CAP_Y = 1130            # caption centre line
 CAP_SIZE = 92
 SEG_MIN, SEG_MAX = 1.8, 3.4   # seconds per background image, cut on phrase boundaries
-XFADE = 0.45                  # eased crossfade, centred on the word where the cut lands
+XFADE = 0.0                   # hard cut on the word (Kieron prefers a static switch, no fade/sway)
 MIN_DUR = 61.0         # TikTok Creator Rewards needs videos over 60s
 
 
@@ -158,9 +158,9 @@ def prep_bg(img):
 def kb_frame(img, p, mode, punch=0.0):
     """Ken Burns crop. p in [0,1]; punch adds a quick zoom-in settle right after a cut."""
     tw, th = img.size
-    z = 1.0 + 0.16 * (p if mode % 2 == 0 else 1 - p) + 0.07 * punch
+    z = 1.0 + 0.06 * (p if mode % 2 == 0 else 1 - p) + 0.07 * punch
     cw, ch = int(tw / z), int(th / z)
-    pan = (p - 0.5) * (tw - cw) * (0.6 if mode % 3 else -0.6)
+    pan = 0.0  # no sideways drift
     cx = (tw - cw) / 2 + pan
     cy = (th - ch) / 2
     box = (int(max(0, min(cx, tw - cw))), int(cy), int(max(0, min(cx, tw - cw))) + cw, int(cy) + ch)
@@ -345,9 +345,9 @@ def render(script_path, channel_name):
         # the segment that owns this moment once a crossfade is half way through
         seg = max(0, bisect.bisect_right(starts, t + XFADE / 2) - 1)
         since = t - starts[seg]
-        punch = (1 - min(1, max(0, since) / 0.5)) ** 2 if seg > 0 else 0.0
+        punch = 0.0
         frame = kb_frame(bgs[seg], seg_progress(starts, seg, t, dur), seg, punch)
-        if seg > 0 and t < starts[seg] + XFADE / 2:  # eased crossfade centred on the cut word
+        if XFADE > 0 and seg > 0 and t < starts[seg] + XFADE / 2:  # eased crossfade centred on the cut word
             a = (t - (starts[seg] - XFADE / 2)) / XFADE
             a = a * a * (3 - 2 * a)
             prev = kb_frame(bgs[seg - 1], seg_progress(starts, seg - 1, t, dur), seg - 1)
