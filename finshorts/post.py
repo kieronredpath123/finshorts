@@ -91,14 +91,19 @@ def post(vid, channel_name, visibility=None, platforms=None):
         ("selfDeclaredMadeForKids", "false"),
         ("categoryId", "25"),                               # News & Politics
         ("disable_duet", "false"), ("disable_stitch", "false"), ("disable_comment", "false"),
+        ("cover_timestamp", "1000"),                       # TikTok cover = title card + hook frame
         ("async_upload", "true"),
         ("external_id", f"{channel_name}:{vid}"),
     ]
     data += [("platform[]", p) for p in platforms]
     data += [("tags[]", t) for t in meta.get("hashtags", [])]
+    cover = OUT / f"{vid}_cover.jpg"
     with open(mp4, "rb") as f:
+        files = {"video": (mp4.name, f, "video/mp4")}
+        if cover.exists() and "youtube" in platforms:
+            files["thumbnail"] = (cover.name, open(cover, "rb"), "image/jpeg")
         r = requests.post(f"{API}/upload", headers={**_headers(), "Idempotency-Key": f"{channel_name}-{vid}-{visibility}"},
-                          data=data, files={"video": (mp4.name, f, "video/mp4")}, timeout=600)
+                          data=data, files=files, timeout=600)
     body = r.json() if r.headers.get("content-type", "").startswith("application/json") else {"text": r.text}
     if r.status_code == 429:
         sd = state_dir(channel_name)

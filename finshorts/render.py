@@ -229,6 +229,10 @@ def render(script_path, channel_name):
                 break
         else:
             print(f"  ! callout trigger '{co['at']}' not found in narration")
+    # the opening frame doubles as the thumbnail: show the hook callout from frame one
+    if callouts and callouts[0][0] < 3.0:
+        s0, e0, l0 = callouts[0]
+        callouts[0] = (0.0, max(e0, 3.4), l0)
 
     out_mp4 = OUT / f"{vid}.mp4"
     cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
@@ -264,13 +268,13 @@ def render(script_path, channel_name):
         d.text((60, 40), f"via {sc.get('source', '')}".upper(), font=src, fill=(255, 255, 255, 200))
 
         if t < 3.4:
-            pop = min(1, t / 0.18)
+            pop = 1.0
             lay = title if pop >= 1 else title.resize((max(1, int(title.width * (0.85 + 0.15 * pop))),
                                                        max(1, int(title.height * (0.85 + 0.15 * pop)))))
             frame.alpha_composite(lay, ((W - lay.width) // 2, 230 - (lay.height - title.height) // 2))
         for s, e, lay in callouts:
             if s <= t < e:
-                q = min(1, (t - s) / 0.15)
+                q = 1.0 if s == 0 else min(1, (t - s) / 0.15)
                 sc_ = 0.7 + 0.3 * (1 - (1 - q) ** 3)
                 l2 = lay if q >= 1 else lay.resize((max(1, int(lay.width * sc_)), max(1, int(lay.height * sc_))))
                 y0 = 600 if t >= 3.4 else 230 + title.height + 36
@@ -298,6 +302,9 @@ def render(script_path, channel_name):
     if proc.wait() != 0:
         raise RuntimeError("ffmpeg failed")
     work.unlink(missing_ok=True)
+    # cover / thumbnail = the frame at 1s (title card + hook number), used for TikTok cover and YouTube thumbnail
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "1.0", "-i", str(out_mp4), "-frames:v", "1", "-q:v", "2",
+                    str(OUT / f"{vid}_cover.jpg")], check=False)
     # small contact sheet committed to the repo so runs can be eyeballed without downloading the MP4
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(out_mp4), "-vf",
                     f"fps={8 / dur:.4f},scale=200:-1,tile=8x1", "-frames:v", "1", "-q:v", "4",
