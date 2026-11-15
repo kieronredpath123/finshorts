@@ -25,14 +25,14 @@ jobs:
       POST_VISIBILITY: ${{ inputs.visibility || vars.POST_VISIBILITY || 'private' }}
       POSTING_ENABLED: ${{ vars.POSTING_ENABLED || 'true' }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with: { python-version: "3.12", cache: pip }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install -r requirements.txt
       - name: Render and post
         run: python run.py produce --channel all
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         if: always()
         with:
           name: videos-${{ github.run_id }}
@@ -44,7 +44,7 @@ jobs:
         run: |
           git config user.name "finshorts-bot"
           git config user.email "finshorts-bot@users.noreply.github.com"
-          git add state out/*.json
+          git add state out
           git diff --cached --quiet && exit 0
           git commit -m "produce: rendered/posted $(ls out/*.json | wc -l) total"
           for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
