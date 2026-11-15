@@ -5,14 +5,18 @@ Talks to the viewer like a clever friend who happens to read the FT every mornin
 
 ## Structure (185–210 words, must run past 61 seconds)
 The renderer refuses to post anything under 61s (it slows the voice slightly first), so never go under 185 words.
-1. **Hook (≤8 words).** A number or a consequence, not the headline. "Four point two trillion dollars. Gone."
+1. **Hook (≤8 words, first 2 seconds).** The single most surprising number or claim in the story, not the headline.
+   "Four point two trillion dollars. Gone." Then, within 5 seconds, an **open loop**: tease something you only
+   pay off at the very end ("and the people paying for it aren't who you'd think").
 2. **The fact, straight in.** No "The FT reports" / "According to…" in the narration: the source is already on
    screen ("VIA FT") and in the description. Just say what happened. Keep reported claims hedged where needed
    ("reportedly", "is said to", "alleged") so nothing is stated as more certain than the source said.
 3. **The mechanism.** Why it happened, in plain English, one idea.
 4. **Why it matters to you.** Pension, mortgage, rent, savings, job, prices.
-5. **The open question.** What to watch next.
-6. **CTA, verbatim:** "Follow for the next headline, explained in sixty seconds."
+5. **Pay off the open loop**, then the open question: what to watch next.
+6. **Sign-off, verbatim (channel catchphrase):** "Follow for tomorrow's market story in sixty seconds."
+   Write the sentence before it so the video **loops**: it should flow naturally back into the hook when the
+   video restarts (e.g. end on "...and that's why it matters." so the first line feels like an answer).
 
 ## Keep them watching (without bending facts)
 - Open loop in the first 5 seconds: tease the payoff ("and the people paying for it aren't who you'd think").
@@ -27,6 +31,14 @@ The renderer refuses to post anything under 61s (it slows the voice slightly fir
 - No financial advice, no "buy/sell", no price targets.
 - Scandals and allegations: "alleged", "reported", stick to what the outlet says.
 - Short sentences. One story per video. No article text pasted, no outlet branding in visuals.
+
+## Series (followers come back for formats)
+Set `"series"` to one of these when it genuinely fits, else omit it. It's shown as a badge on screen:
+- `"Number of the day"` — the story is built around one striking figure.
+- `"Explain it like I'm broke"` — a complex mechanism (bonds, rates, tariffs) explained simply.
+- `"Your wallet"` — direct hit to bills, rent, mortgages, prices, wages.
+- `"Big money moves"` — deals, IPOs, takeovers, billionaires.
+- `"Market shock"` — sudden crashes, spikes, record moves.
 
 ## JSON fields
 Required: `id, source, headline, url, title_card, script, callouts, visuals, yt_title, caption, description, hashtags`.

@@ -245,6 +245,9 @@ def render(script_path, channel_name):
         print(f"  audio {dur:.1f}s is under {MIN_DUR}s, re-voicing at rate {rate}")
         words = tts.synthesize(sc["script"], ch["voice"], rate, work)
         dur = tts.duration(work) + 0.4
+    # cut right after the last word so the loop back to the hook is tight
+    if words:
+        dur = min(dur, words[-1]["e"] + 0.25)
     if dur < MIN_DUR:
         raise RuntimeError(f"video would be {dur:.1f}s, under the {MIN_DUR}s minimum; script too short")
 
@@ -288,6 +291,15 @@ def render(script_path, channel_name):
     vig = vignette()
     title = title_layer(sc.get("title_card") or sc["headline"])
     src = font("SemiBold", 34)
+    badge = None
+    if sc.get("series"):
+        bf = font("Black", 34)
+        txt = sc["series"].upper()
+        bw = text_w(txt, bf) + 44
+        badge = Image.new("RGBA", (bw, 62), (0, 0, 0, 0))
+        bd = ImageDraw.Draw(badge)
+        bd.rounded_rectangle([0, 0, bw - 1, 61], 14, fill=accent + (255,))
+        bd.text((22 - bf.getbbox(txt)[0], 31), txt, font=bf, fill=(10, 10, 10), anchor="lm")
     chunks = chunk_words(words)
     timeline = []  # (start, end, chunk_idx)
     for ci, c in enumerate(chunks):
@@ -345,6 +357,8 @@ def render(script_path, channel_name):
         d = ImageDraw.Draw(frame)
         d.rectangle([0, 0, int(W * t / dur), 12], fill=accent + (255,))  # progress bar
         d.text((60, 40), f"via {sc.get('source', '')}".upper(), font=src, fill=(255, 255, 255, 200))
+        if badge is not None:
+            frame.alpha_composite(badge, (W - badge.width - 50, 30))
 
         if t < 3.4:
             pop = 1.0
