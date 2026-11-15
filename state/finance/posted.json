@@ -1,1 +1,63 @@
-{}
+{
+  "cafdcfb9c10c": {
+    "at": "2026-11-15T19:13:05+00:00",
+    "visibility": "private",
+    "platforms": [
+      "youtube"
+    ],
+    "request_id": "19ad242e26b34267b1e079dff90c4f0a",
+    "status": {
+      "status": "completed",
+      "completed": 1,
+      "total": 1,
+      "results": [
+        {
+          "user_email": "owner@example.invalid",
+          "profile_username": "default",
+          "platform": "youtube",
+          "media_type": "video",
+          "upload_timestamp": {
+            "$date": "2026-11-15T19:13:00.249Z"
+          },
+          "success": true,
+          "platform_post_id": "8bhbgdjnBTM",
+          "post_url": "Post uploaded as Private. No public URL available.",
+          "error_message": null,
+          "error_signature": null,
+          "error_code": null,
+          "failure_stage": null,
+          "media_size_bytes": 8550269,
+          "post_title": "Heating your home just got 59% more expensive #Shorts",
+          "post_caption": "Heating oil is up 59% on last winter. Here's why it hits more than just your boiler. #energy #inflation #heating #oil #finance #news #money #investing\n\nSource: CNBC — Heating oil prices are up 59% from last winter. The spike is 'crushing folks,' Maine nonprofit says\nNarration is AI-generated; commentary only, not financial advice.",
+          "is_async": true,
+          "dashboard": false,
+          "source": "api",
+          "client": "python_generic",
+          "client_version": null,
+          "video_was_transcoded": false,
+          "changes": [],
+          "prevalidation_metadata": {
+            "width": 1080,
+            "height": 1920,
+            "fps": 30.0,
+            "duration": 62.934,
+            "container": "mov,mp4,m4a,3gp,3g2,mj2",
+            "video_codec": "h264",
+            "audio_codec": "aac"
+          },
+          "target_linkedin_page_id": null,
+          "request_id": "19ad242e26b34267b1e079dff90c4f0a",
+          "external_id": "finance:cafdcfb9c10c",
+          "request_id_logs": "19ad242e26b34267b1e079dff90c4f0a",
+          "job_id": "f51da75dceb840119da72b5407cd5573",
+          "request_total_platforms": 1
+        }
+      ],
+      "external_id": "finance:cafdcfb9c10c",
+      "last_update": {
+        "$date": "2026-11-15T19:13:00.249Z"
+      },
+      "request_id": "19ad242e26b34267b1e079dff90c4f0a"
+    }
+  }
+}
