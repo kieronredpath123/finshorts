@@ -1,5 +1,6 @@
 """Background images for each video.
 
+US government photos (public domain, via Commons) for officials and agencies.
 Sources, in order: Pexels (PEXELS_API_KEY), Pixabay (PIXABAY_API_KEY) — both free, no attribution
 required — then Openverse restricted to CC0 / public-domain images, then generated chart frames
 so a render never fails for lack of pictures.
@@ -90,11 +91,24 @@ def _pixabay(query, n):
 OK_LICENSES = ("public domain", "pd", "cc0", "cc by", "cc-by", "cc by-sa", "cc-by-sa")
 
 
-def _wikimedia(query, n):
+def _usgov(query, n):
+    """US government photos (White House, Fed, Treasury, Congress...): public domain, mirrored on Commons."""
+    out = []
+    for tpl in ("PD-USGov", "PD-USGov-POTUS", "PD-USGov-Federal Reserve", "PD-USGov-Congress"):
+        try:
+            out += [(u, None) for u, _ in _wikimedia(query, n, extra=f'hastemplate:"{tpl}"')]
+        except Exception as e:
+            print(f"  ! usgov {tpl}: {e}")
+        if len(out) >= n:
+            break
+    return list(dict.fromkeys(out))
+
+
+def _wikimedia(query, n, extra=""):
     """Named people, companies, buildings: Wikimedia Commons, free licences only. Returns (url, credit)."""
     r = _get("https://commons.wikimedia.org/w/api.php", params={
         "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
-        "gsrsearch": f"filetype:bitmap {query}", "gsrlimit": max(n * 4, 12),
+        "gsrsearch": f"filetype:bitmap {extra} {query}".replace("  ", " "), "gsrlimit": max(n * 4, 12),
         "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": 1400})
     pages = sorted(r.json().get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
     out = []
@@ -161,7 +175,14 @@ def fetch_images(visuals, count, seen=None):
     for v in vis:
         q, typ = v["q"], v["type"]
         cands = []  # (url, credit)
-        sources = [_wikimedia, _pixabay, _pexels] if typ in ("person", "entity", "place") else [_pexels, _pixabay, _wikimedia]
+        if typ == "gov":
+            sources = [_usgov, _wikimedia, _pixabay]
+        elif typ == "person":
+            sources = [_usgov, _wikimedia, _pixabay]   # public-domain official photos first, then other free ones
+        elif typ in ("entity", "place"):
+            sources = [_wikimedia, _pixabay, _pexels]
+        else:
+            sources = [_pexels, _pixabay, _wikimedia]
         for src in sources:
             try:
                 res = src(q, want)

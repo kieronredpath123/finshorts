@@ -29,6 +29,10 @@ Required: `id, source, headline, url, title_card, script, callouts, visuals, yt_
   Each item is `{"q": "<search>", "type": "person" | "entity" | "place" | "thing"}`:
   - `person` — a named public figure in the story: `{"q": "Donald Trump official portrait", "type": "person"}`.
     Searched on Wikimedia Commons (free licences only, credited automatically). Use full names + "official portrait".
+  - `gov` — US government subjects, which have public-domain official photos: the White House, the Federal Reserve
+    (`{"q": "Federal Reserve Eccles Building", "type": "gov"}`), the Treasury, the Capitol, Jerome Powell, the
+    President at an event (`{"q": "Trump signing executive order", "type": "gov"}`). Use for tariffs, Fed rates,
+    budgets, sanctions and anything the White House or Congress is driving.
   - `entity` — a company/brand/building in the story: `{"q": "Bank of England building", "type": "entity"}`,
     `{"q": "Nvidia headquarters", "type": "entity"}`.
   - `place` — a city or country landmark tied to the story: `{"q": "Wall Street sign New York", "type": "place"}`.

@@ -26,7 +26,7 @@ The cloud session's network can't reach RSS, TTS or image hosts, which is why re
 3. Write `scripts/finance/<id>.json` exactly per `SCRIPT_GUIDE.md` (id = candidate id; copy source, headline, url).
    Count words: 185–210. Include `yt_title`, `caption`, `description` and `hashtags` per the guide's
    "Upload metadata" section: they must read like the channel owner wrote them, never like AI.
-   `visuals` must be typed objects (person/entity/place/thing) specific to this story: named people and
+   `visuals` must be typed objects (person/gov/entity/place/thing) specific to this story: named people and
    companies first (e.g. Donald Trump, Nvidia HQ), then concrete objects matching the narration.
 4. Validate: `python -c "import json;d=json.load(open('scripts/finance/<id>.json'));print(len(d['script'].split()))"`.
 5. Commit "script: <title_card>" and push to `main`. The push starts the `produce` workflow. Done.
