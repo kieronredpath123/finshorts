@@ -98,7 +98,15 @@ def _wikimedia(query, n):
         "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": 1400})
     pages = sorted(r.json().get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
     out = []
+    qw = _words(query) - {"official", "portrait", "headquarters", "building", "logo", "app"}
+    need = min(2, len(qw))
     for p in pages:
+        title = p.get("title", "").lower()
+        tw = _words(title)
+        if any(b in title for b in ("map", "flag", "locator", "diagram", "chart", "coat of arms", "svg")):
+            continue
+        if sum(1 for q in qw if any(q[:5] == t[:5] for t in tw)) < need:
+            continue  # Commons search is fuzzy; the file name itself must name the subject
         ii = (p.get("imageinfo") or [{}])[0]
         meta = ii.get("extmetadata", {})
         lic = re.sub(r"<[^>]+>", "", meta.get("LicenseShortName", {}).get("value", "")).strip()

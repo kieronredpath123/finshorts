@@ -335,7 +335,7 @@ def render(script_path, channel_name):
         "url": sc.get("url"), "title_card": sc.get("title_card"), "duration": round(dur, 1),
         "caption": sc.get("caption", ""), "hashtags": tags,
         "caption_full": (sc.get("caption", "") + " " + " ".join("#" + h for h in tags)).strip(),
-        "youtube_title": title[:90] + ("" if "#shorts" in title.lower() else " #Shorts"),
+        "youtube_title": re.sub(r"\s*#\w+", "", title).strip()[:100],   # no hashtags in titles; #shorts goes in the description
         "description": sc.get("description") or sc.get("caption", ""),
         "credits": credits,
     }
