@@ -13,6 +13,10 @@ from .config import OUT, channel, read_json, state_dir, write_json
 API = "https://api.upload-post.com/api"
 
 
+class LimitReached(RuntimeError):
+    pass
+
+
 def _headers():
     key = os.environ.get("UPLOAD_POST_API_KEY")
     if not key:
@@ -51,6 +55,13 @@ def post(vid, channel_name, visibility=None, platforms=None):
         r = requests.post(f"{API}/upload", headers={**_headers(), "Idempotency-Key": f"{channel_name}-{vid}-{visibility}"},
                           data=data, files={"video": (mp4.name, f, "video/mp4")}, timeout=600)
     body = r.json() if r.headers.get("content-type", "").startswith("application/json") else {"text": r.text}
+    if r.status_code == 429:
+        sd = state_dir(channel_name)
+        posted = read_json(sd / "posted.json", {})
+        posted[vid] = {"at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "status": "monthly_limit",
+                       "detail": str(body)[:300]}
+        write_json(sd / "posted.json", posted)
+        raise LimitReached(f"Upload-Post monthly limit reached: {body}")
     if r.status_code >= 400:
         raise RuntimeError(f"Upload-Post {r.status_code}: {body}")
     req = body.get("request_id")
@@ -58,8 +69,11 @@ def post(vid, channel_name, visibility=None, platforms=None):
     status = wait(req) if req else body
     sd = state_dir(channel_name)
     posted = read_json(sd / "posted.json", {})
+    results = [{k: r.get(k) for k in ("platform", "success", "platform_post_id", "post_url", "error_message")}
+               for r in (status or {}).get("results", [])]
     posted[vid] = {"at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "visibility": visibility,
-                   "platforms": platforms, "request_id": req, "status": status}
+                   "platforms": platforms, "request_id": req, "status": (status or {}).get("status"),
+                   "results": results}
     write_json(sd / "posted.json", posted)
     return status
 

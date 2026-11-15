@@ -52,7 +52,7 @@ def main():
                 post(vid, ch, a.visibility)
         elif a.cmd == "produce":
             from finshorts.render import render
-            from finshorts.post import post
+            from finshorts.post import LimitReached, post
             failed = False
             for p in pending(ch):
                 try:
@@ -64,6 +64,10 @@ def main():
                 for vid in unposted(ch):
                     try:
                         post(vid, ch, a.visibility)
+                    except LimitReached as e:
+                        print(f"!! {e} (video kept as artifact; upgrade the plan to resume)")
+                        failed = True
+                        break
                     except Exception as e:
                         print(f"!! post {vid}: {e}")
                         (OUT / f"{vid}.json").unlink(missing_ok=True)  # MP4 isn't kept, so re-render next run

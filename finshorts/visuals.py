@@ -72,7 +72,9 @@ def fetch_images(queries, count, seen=None):
         urls = []
         for src in (_pexels, _openverse):
             try:
-                urls = [u for u in src(q, per_query) if u not in seen]
+                allu = src(q, per_query)
+                fresh = [u for u in allu if u not in seen]
+                urls = fresh if len(fresh) >= per_query else fresh + [u for u in allu if u in seen]
             except Exception as e:
                 print(f"  ! {src.__name__} '{q}': {e}")
                 urls = []
