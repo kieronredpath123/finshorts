@@ -1,0 +1,77 @@
+#!/usr/bin/env python3
+"""FinShorts CLI.
+
+  python run.py ingest  [--channel finance]
+  python run.py pending [--channel finance]          # scripts not yet rendered
+  python run.py render  [--channel finance] [scripts/finance/<id>.json ...]
+  python run.py post    [--channel finance] [--visibility private|public] <id> [...]
+  python run.py produce [--channel finance]          # render + post everything pending (used by CI)
+"""
+import argparse
+import os
+import sys
+from pathlib import Path
+
+from finshorts.config import OUT, ROOT, channels, load_env, read_json, scripts_dir, state_dir
+
+
+def pending(ch):
+    return [p for p in sorted(scripts_dir(ch).glob("*.json")) if not (OUT / f"{p.stem}.json").exists()]
+
+
+def unposted(ch):
+    posted = read_json(state_dir(ch) / "posted.json", {})
+    return [p.stem for p in sorted(OUT.glob("*.json"))
+            if read_json(p, {}).get("channel") == ch and (OUT / f"{p.stem}.mp4").exists() and p.stem not in posted]
+
+
+def main():
+    load_env()
+    ap = argparse.ArgumentParser()
+    ap.add_argument("cmd", choices=["ingest", "pending", "render", "post", "produce"])
+    ap.add_argument("args", nargs="*")
+    ap.add_argument("--channel", default="finance")
+    ap.add_argument("--visibility", default=None)
+    a = ap.parse_args()
+    chans = list(channels()) if a.channel == "all" else [a.channel]
+
+    for ch in chans:
+        if a.cmd == "ingest":
+            from finshorts.ingest import ingest
+            ingest(ch)
+        elif a.cmd == "pending":
+            for p in pending(ch):
+                print(p.relative_to(ROOT))
+        elif a.cmd == "render":
+            from finshorts.render import render
+            for p in ([Path(x) for x in a.args] or pending(ch)):
+                render(p, ch)
+        elif a.cmd == "post":
+            from finshorts.post import post
+            for vid in a.args:
+                post(vid, ch, a.visibility)
+        elif a.cmd == "produce":
+            from finshorts.render import render
+            from finshorts.post import post
+            failed = False
+            for p in pending(ch):
+                try:
+                    render(p, ch)
+                except Exception as e:
+                    print(f"!! render {p.name}: {e}")
+                    failed = True
+            if os.environ.get("UPLOAD_POST_API_KEY") and os.environ.get("POSTING_ENABLED", "true") == "true":
+                for vid in unposted(ch):
+                    try:
+                        post(vid, ch, a.visibility)
+                    except Exception as e:
+                        print(f"!! post {vid}: {e}")
+                        failed = True
+            else:
+                print("Posting skipped (no UPLOAD_POST_API_KEY or POSTING_ENABLED=false)")
+            if failed:
+                sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()
