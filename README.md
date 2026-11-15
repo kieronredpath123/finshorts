@@ -24,3 +24,8 @@ python run.py post    --channel finance --visibility private <id>
 python run.py produce --channel all        # what CI runs
 ```
 Offline renderer test: `FINSHORTS_FAKE_TTS=1 python run.py render scripts/finance/<id>.json`.
+
+## Per-platform schedule
+`channels.json → platform_schedule` controls which platforms get each slot (London peak hours in `slots`).
+TikTok is off until the Upload-Post plan is upgraded: then set `"enabled": true` and `"start_date": "YYYY-MM-DD"`.
+For the first 14 days it posts only at 07:00, 12:00 and 20:00, then every slot. YouTube posts every slot.

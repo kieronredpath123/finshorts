@@ -3,7 +3,8 @@
     "name": "FinShorts",
     "upload_post_user": "default",
     "platforms": [
-      "youtube"
+      "youtube",
+      "tiktok"
     ],
     "voice": "en-US-AndrewNeural",
     "rate": "+4%",
@@ -106,6 +107,36 @@
       "money",
       "investing",
       "economy"
-    ]
+    ],
+    "slots": [
+      7,
+      12,
+      15,
+      18,
+      20,
+      22
+    ],
+    "platform_schedule": {
+      "youtube": {
+        "enabled": true,
+        "slots": "all"
+      },
+      "tiktok": {
+        "enabled": false,
+        "start_date": null,
+        "ramp": [
+          {
+            "days": 14,
+            "slots": [
+              7,
+              12,
+              20
+            ]
+          }
+        ],
+        "then": "all",
+        "_note": "Set enabled=true and start_date=YYYY-MM-DD when the Upload-Post plan is upgraded. First 14 days post only at 07/12/20, then every slot. Check views/video before the ramp ends; extend the ramp days if they're dropping."
+      }
+    }
   }
 }

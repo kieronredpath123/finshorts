@@ -4,7 +4,8 @@ Env: UPLOAD_POST_API_KEY (required), POST_VISIBILITY = private | public (default
 """
 import os
 import time
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
+from zoneinfo import ZoneInfo
 
 import requests
 
@@ -24,10 +25,53 @@ def _headers():
     return {"Authorization": f"Apikey {key}"}
 
 
+def current_slot(ch, now=None):
+    """The peak-hour slot (London time) this run is aimed at: the next slot within 90 minutes."""
+    now = now or datetime.now(ZoneInfo("Europe/London"))
+    mins = now.hour * 60 + now.minute
+    for h in ch.get("slots", []):
+        if -30 <= h * 60 - mins <= 90:
+            return h
+    return None
+
+
+def platforms_for(ch, now=None):
+    """Apply per-platform schedules (enabled flag, date-based ramp of allowed slots)."""
+    sched = ch.get("platform_schedule")
+    if not sched:
+        return ch["platforms"]
+    now = now or datetime.now(ZoneInfo("Europe/London"))
+    slot = current_slot(ch, now)
+    out = []
+    for p in ch["platforms"]:
+        cfg = sched.get(p, {"enabled": True, "slots": "all"})
+        if not cfg.get("enabled", True):
+            continue
+        allowed = cfg.get("slots", "all")
+        if cfg.get("start_date"):
+            age = (now.date() - date.fromisoformat(cfg["start_date"])).days
+            if age < 0:
+                continue
+            allowed = cfg.get("then", "all")
+            acc = 0
+            for step in cfg.get("ramp", []):
+                acc += step["days"]
+                if age < acc:
+                    allowed = step["slots"]
+                    break
+        if allowed == "all" or slot is None or slot in allowed:
+            out.append(p)
+    print(f"  slot={slot} platforms={out}")
+    return out
+
+
 def post(vid, channel_name, visibility=None, platforms=None):
     ch = channel(channel_name)
     visibility = visibility or os.environ.get("POST_VISIBILITY", "public")
-    platforms = platforms or ch["platforms"]
+    platforms = platforms or platforms_for(ch)
+    if not platforms:
+        print(f"[{vid}] no platform scheduled for this slot")
+        return None
     meta = read_json(OUT / f"{vid}.json", None)
     mp4 = OUT / f"{vid}.mp4"
     if not meta or not mp4.exists():
