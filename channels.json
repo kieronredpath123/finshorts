@@ -2,22 +2,110 @@
   "finance": {
     "name": "FinShorts",
     "upload_post_user": "finshorts",
-    "platforms": ["youtube", "tiktok"],
+    "platforms": [
+      "youtube"
+    ],
     "voice": "en-US-AndrewNeural",
-    "rate": "+8%",
+    "rate": "+4%",
     "accent": "#FFC400",
     "feeds": {
-      "FT": ["https://www.ft.com/rss/home", "https://www.ft.com/markets?format=rss", "https://www.ft.com/companies?format=rss"],
-      "The Economist": ["https://www.economist.com/finance-and-economics/rss.xml", "https://www.economist.com/business/rss.xml"],
-      "BBC": ["https://feeds.bbci.co.uk/news/business/rss.xml"],
-      "CNBC": ["https://www.cnbc.com/id/100003114/device/rss/rss.html"]
+      "FT": [
+        "https://www.ft.com/rss/home",
+        "https://www.ft.com/markets?format=rss",
+        "https://www.ft.com/companies?format=rss"
+      ],
+      "The Economist": [
+        "https://www.economist.com/finance-and-economics/rss.xml",
+        "https://www.economist.com/business/rss.xml"
+      ],
+      "BBC": [
+        "https://feeds.bbci.co.uk/news/business/rss.xml"
+      ],
+      "CNBC": [
+        "https://www.cnbc.com/id/100003114/device/rss/rss.html"
+      ]
     },
     "keywords": {
-      "3": ["billion", "trillion", "bank of england", "fed ", "federal reserve", "interest rate", "inflation", "mortgage", "house price", "pension", "recession", "crash", "plunge", "soar", "record", "bubble"],
-      "2": ["nvidia", "apple", "tesla", "amazon", "microsoft", "google", "openai", "ai ", "bitcoin", "oil", "gold", "tax", "budget", "jobs", "layoffs", "salary", "rent", "debt", "bond", "tariff", "stock", "shares", "ipo", "profit", "loss"],
-      "1": ["china", "uk ", "us ", "europe", "market", "investor", "ceo", "deal", "merger", "growth", "warning"]
+      "3": [
+        "billion",
+        "trillion",
+        "bank of england",
+        "fed ",
+        "federal reserve",
+        "interest rate",
+        "inflation",
+        "mortgage",
+        "house price",
+        "pension",
+        "recession",
+        "crash",
+        "plunge",
+        "soar",
+        "record",
+        "bubble"
+      ],
+      "2": [
+        "nvidia",
+        "apple",
+        "tesla",
+        "amazon",
+        "microsoft",
+        "google",
+        "openai",
+        "ai ",
+        "bitcoin",
+        "oil",
+        "gold",
+        "tax",
+        "budget",
+        "jobs",
+        "layoffs",
+        "salary",
+        "rent",
+        "debt",
+        "bond",
+        "tariff",
+        "stock",
+        "shares",
+        "ipo",
+        "profit",
+        "loss"
+      ],
+      "1": [
+        "china",
+        "uk ",
+        "us ",
+        "europe",
+        "market",
+        "investor",
+        "ceo",
+        "deal",
+        "merger",
+        "growth",
+        "warning"
+      ]
     },
-    "avoid": ["obituary", "dies", "died", "letter:", "podcast", "quiz", "crossword", "the big read", "opinion", "lex ", "weekend", "how to spend it", "review"],
-    "hashtags_base": ["finance", "news", "money", "investing", "economy"]
+    "avoid": [
+      "obituary",
+      "dies",
+      "died",
+      "letter:",
+      "podcast",
+      "quiz",
+      "crossword",
+      "the big read",
+      "opinion",
+      "lex ",
+      "weekend",
+      "how to spend it",
+      "review"
+    ],
+    "hashtags_base": [
+      "finance",
+      "news",
+      "money",
+      "investing",
+      "economy"
+    ]
   }
 }

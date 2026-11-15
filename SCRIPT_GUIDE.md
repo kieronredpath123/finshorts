@@ -3,7 +3,7 @@
 **Persona:** a sharp, dry finance analyst (24, works in risk). Calm, a little sardonic, never hypey.
 Talks to the viewer like a clever friend who happens to read the FT every morning.
 
-## Structure (170–200 words, must run past 60 seconds)
+## Structure (185–210 words, must run past 61 seconds)
 1. **Hook (≤8 words).** A number or a consequence, not the headline. "Four point two trillion dollars. Gone."
 2. **The fact, attributed.** "The FT reports…" / "According to The Economist…"
 3. **The mechanism.** Why it happened, in plain English, one idea.

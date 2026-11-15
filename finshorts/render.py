@@ -298,6 +298,10 @@ def render(script_path, channel_name):
     if proc.wait() != 0:
         raise RuntimeError("ffmpeg failed")
     work.unlink(missing_ok=True)
+    # small contact sheet committed to the repo so runs can be eyeballed without downloading the MP4
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(out_mp4), "-vf",
+                    f"fps={8 / dur:.4f},scale=200:-1,tile=8x1", "-frames:v", "1", "-q:v", "4",
+                    str(OUT / f"{vid}_preview.jpg")], check=False)
 
     tags = list(dict.fromkeys(sc.get("hashtags", []) + ch.get("hashtags_base", [])))[:8]
     meta = {

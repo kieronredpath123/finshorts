@@ -44,7 +44,7 @@ jobs:
         run: |
           git config user.name "finshorts-bot"
           git config user.email "finshorts-bot@users.noreply.github.com"
-          git add state out
+          git add -A state out
           git diff --cached --quiet && exit 0
           git commit -m "produce: rendered/posted $(ls out/*.json | wc -l) total"
           for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done

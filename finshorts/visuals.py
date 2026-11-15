@@ -9,6 +9,7 @@ import io
 import math
 import os
 import random
+import time
 
 import numpy as np
 import requests
@@ -20,9 +21,14 @@ UA = {"User-Agent": "FinShorts/1.0 (personal video tool)"}
 
 
 def _get(url, **kw):
-    r = requests.get(url, timeout=25, headers={**UA, **kw.pop("headers", {})}, **kw)
-    r.raise_for_status()
-    return r
+    headers = {**UA, **kw.pop("headers", {})}
+    for attempt in range(4):
+        r = requests.get(url, timeout=25, headers=headers, **kw)
+        if r.status_code == 429 and attempt < 3:
+            time.sleep(4 * (attempt + 1))
+            continue
+        r.raise_for_status()
+        return r
 
 
 def _pexels(query, n):
@@ -36,7 +42,8 @@ def _pexels(query, n):
 
 def _openverse(query, n):
     r = _get("https://api.openverse.org/v1/images/",
-             params={"q": query, "license": "cc0,pdm", "page_size": max(n * 3, 10), "mature": "false"})
+             params={"q": query, "license": "cc0,pdm", "page_size": max(n * 4, 12), "mature": "false",
+                     "excluded_source": "wikimedia,flickr", "aspect_ratio": "tall,square"})
     out = []
     for res in r.json().get("results", []):
         if (res.get("height") or 0) >= 900 or (res.get("width") or 0) >= 1200:
@@ -74,7 +81,7 @@ def fetch_images(queries, count, seen=None):
         pools.append(urls)
     images, used = [], []
     # round-robin across queries so the sequence follows the script's order
-    for i in range(per_query + 3):
+    for i in range(per_query * 3 + 3):
         for urls in pools:
             if len(images) >= count:
                 break
@@ -84,6 +91,7 @@ def fetch_images(queries, count, seen=None):
                     used.append(urls[i])
                 except Exception as e:
                     print(f"  ! download: {e}")
+                time.sleep(0.3)
     return images, used
 
 
