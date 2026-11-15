@@ -18,6 +18,7 @@ CAP_Y = 1130            # caption centre line
 CAP_SIZE = 92
 SEG = 2.8               # seconds per background image
 XFADE = 0.25
+MIN_DUR = 61.0         # TikTok Creator Rewards needs videos over 60s
 
 
 def hex2rgb(h):
@@ -186,10 +187,20 @@ def render(script_path, channel_name):
     OUT.mkdir(parents=True, exist_ok=True)
     work = OUT / f"{vid}.mp3"
     print(f"[{vid}] tts…")
-    words = tts.synthesize(sc["script"], ch["voice"], ch.get("rate", "+0%"), work)
+    rate = ch.get("rate", "+0%")
+    words = tts.synthesize(sc["script"], ch["voice"], rate, work)
     dur = tts.duration(work) + 0.4
-    if dur < 61:
-        print(f"  ! WARNING: audio is {dur:.1f}s — TikTok Creator Rewards needs 60s+. Lengthen the script.")
+    if dur < MIN_DUR:
+        # slow the voice just enough to clear 60s (TikTok Creator Rewards minimum), at most to -12%
+        cur = int(rate.rstrip("%"))
+        need = (1 + cur / 100) * dur / (MIN_DUR + 0.8) - 1
+        new = max(-12, min(cur - 1, int(need * 100) - 1))
+        rate = f"{new:+d}%"
+        print(f"  audio {dur:.1f}s is under {MIN_DUR}s, re-voicing at rate {rate}")
+        words = tts.synthesize(sc["script"], ch["voice"], rate, work)
+        dur = tts.duration(work) + 0.4
+    if dur < MIN_DUR:
+        raise RuntimeError(f"video would be {dur:.1f}s, under the {MIN_DUR}s minimum; script too short")
 
     # backgrounds
     nseg = math.ceil(dur / SEG)
