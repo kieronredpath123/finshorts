@@ -1,25 +1,5 @@
 [
   {
-    "id": "cafdcfb9c10c",
-    "source": "CNBC",
-    "headline": "Heating oil prices are up 59% from last winter. The spike is 'crushing folks,' Maine nonprofit says",
-    "summary": "With household budgets already squeezed by persistent inflation, some residents are seeking emergency help with heating oil bills before winter begins.",
-    "url": "https://www.cnbc.com/2026/11/14/heating-oil-price-spike-household-budgets.html",
-    "published": "2026-11-14T14:30+00:00",
-    "score": 11,
-    "first_seen": "2026-11-15T18:56+00:00"
-  },
-  {
-    "id": "0aec8419ba1e",
-    "source": "FT",
-    "headline": "Trump Media group stares down $1bn debt crunch as bitcoin bet fades",
-    "summary": "Plunge in shares and cryptocurrency prices could force Truth Social owner to sell assets or take on costly new debt",
-    "url": "https://www.ft.com/content/ada459c4-5f43-4a4a-bc6c-90de8897a4f0?syn-25a6b1a6=1",
-    "published": "2026-11-14T13:00+00:00",
-    "score": 11,
-    "first_seen": "2026-11-15T18:56+00:00"
-  },
-  {
     "id": "921b12fcef3f",
     "source": "CNBC",
     "headline": "3 big things we're watching in the stock market in the week ahead",
@@ -35,27 +15,7 @@
     "headline": "Suspected China spy linked to Nvidia's ex-boss left in 2025, Megaspeed says",
     "summary": "The Nvidia scandal has raised questions over whether advanced AI chips ended up in China, despite US restrictions.",
     "url": "https://www.bbc.co.uk/news/articles/cmdx1vpprk9vo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-15T14:56+00:00",
-    "score": 8,
-    "first_seen": "2026-11-15T18:56+00:00"
-  },
-  {
-    "id": "4743c687542d",
-    "source": "FT",
-    "headline": "Data centre construction stocks lose $4.2tn as boom in AI trade unravels",
-    "summary": "Shares in AI ‘picks and shovels’ companies hit hard by tech sell-off",
-    "url": "https://www.ft.com/content/d5adde7e-68cc-455b-ba78-b39cc3676b7a?syn-25a6b1a6=1",
-    "published": "2026-11-15T05:00+00:00",
-    "score": 8,
-    "first_seen": "2026-11-15T18:56+00:00"
-  },
-  {
-    "id": "9a2034b63080",
-    "source": "CNBC",
-    "headline": "Nvidia board urged to consider 'potential return of Jensen Huang' by two major investors",
-    "summary": "Two Nvidia investors with about $2.13 billion of stock disclosed as of June 30 are calling for a deliberate leadership search after Huang’s resignation.",
-    "url": "https://www.cnbc.com/2026/11/14/nvidia-investors-jensen-huang-return-board-letter.html",
-    "published": "2026-11-14T17:46+00:00",
+    "published": "2026-11-15T22:24+00:00",
     "score": 8,
     "first_seen": "2026-11-15T18:56+00:00"
   },
@@ -78,6 +38,16 @@
     "published": "2026-11-14T14:02+00:00",
     "score": 7,
     "first_seen": "2026-11-15T18:56+00:00"
+  },
+  {
+    "id": "ec26110215b8",
+    "source": "The Economist",
+    "headline": "Anthropic’s giant IPO puts the heat on OpenAI",
+    "summary": "Coding agents are big business. But what comes next?",
+    "url": "https://www.economist.com/business/2026/11/15/anthropics-giant-ipo-puts-the-heat-on-openai",
+    "published": "2026-11-15T19:49+00:00",
+    "score": 6,
+    "first_seen": "2026-11-15T23:58+00:00"
   },
   {
     "id": "9d49be1cb8e6",
@@ -128,6 +98,16 @@
     "published": "2026-11-15T13:06+00:00",
     "score": 5,
     "first_seen": "2026-11-15T18:56+00:00"
+  },
+  {
+    "id": "fb6772df5582",
+    "source": "BBC",
+    "headline": "Cut national insurance for under-25s to create jobs, Milburn report to say",
+    "summary": "The report being launched this week will suggest gradually reducing employment costs over five years.",
+    "url": "https://www.bbc.co.uk/news/articles/c6p9dzmj514ko?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-15T22:30+00:00",
+    "score": 4,
+    "first_seen": "2026-11-15T23:58+00:00"
   },
   {
     "id": "818dc1b648e3",
@@ -210,14 +190,24 @@
     "first_seen": "2026-11-15T18:56+00:00"
   },
   {
-    "id": "d29d43d990e2",
-    "source": "CNBC",
-    "headline": "Microsoft apologizes for massive outage that took down Outlook and other 365 services",
-    "summary": "A Microsoft outage on Thursday and Friday affected users of services like Outlook, Teams and 365.",
-    "url": "https://www.cnbc.com/2026/11/12/microsoft-outage-outlook-aws-google.html",
-    "published": "2026-11-14T08:11+00:00",
-    "score": 4,
-    "first_seen": "2026-11-15T18:56+00:00"
+    "id": "63fa8c96447a",
+    "source": "FT",
+    "headline": "Johnson & Johnson looking to buy eye disease biotech for up to $3.4bn",
+    "summary": "Drugmaker’s potential acquisition of Ollin Biosciences is latest in glut of deals in biotechnology sector",
+    "url": "https://www.ft.com/content/450100ba-074c-46a6-b962-89dbef146135?syn-25a6b1a6=1",
+    "published": "2026-11-15T23:54+00:00",
+    "score": 3,
+    "first_seen": "2026-11-15T23:58+00:00"
+  },
+  {
+    "id": "fb466a35c2a7",
+    "source": "FT",
+    "headline": "Jensen Huang discusses comeback as Nvidia CEO with allies",
+    "summary": "Tech supporters lobby chipmaker’s board to reinstate former CEO after he resigned following affair with alleged Chinese spy",
+    "url": "https://www.ft.com/content/45383d86-33c4-4d99-86e5-5e058d3567c1?syn-25a6b1a6=1",
+    "published": "2026-11-15T19:03+00:00",
+    "score": 3,
+    "first_seen": "2026-11-15T23:58+00:00"
   },
   {
     "id": "ec61419a4d79",
@@ -280,20 +270,30 @@
     "first_seen": "2026-11-15T18:56+00:00"
   },
   {
-    "id": "b777df82a2fc",
-    "source": "CNBC",
-    "headline": "Analysis: Companies love a ‘rockstar’ CEO. Until they depend on one",
-    "summary": "Jensen Huang’s exit tests Nvidia’s succession planning and governance, and offers lessons for companies that elevate their CEOs to rockstar status.",
-    "url": "https://www.cnbc.com/2026/11/14/nvidia-jensen-huang-ceo-succession-risk.html",
-    "published": "2026-11-14T07:08+00:00",
-    "score": 3,
-    "first_seen": "2026-11-15T18:56+00:00"
+    "id": "7953ff575be7",
+    "source": "BBC",
+    "headline": "UK will have 'voice' but no vote on EU food rules in Brexit reset",
+    "summary": "EU minister Hamish Falconer insists Britain would have some influence on policy as part of a new deal.",
+    "url": "https://www.bbc.co.uk/news/articles/c6wy4l8nl42wo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-15T22:00+00:00",
+    "score": 2,
+    "first_seen": "2026-11-15T23:58+00:00"
+  },
+  {
+    "id": "d1fcf057c5b9",
+    "source": "FT",
+    "headline": "Viktor Orbán’s party reels from $20mn hidden cash discovery",
+    "summary": "Hungarian police said money was recovered in forests, barns and warehouses as part of investigation into former prime minister’s ally",
+    "url": "https://www.ft.com/content/f05cfe6d-758e-4b14-b150-acc9f3fc9321?syn-25a6b1a6=1",
+    "published": "2026-11-15T18:44+00:00",
+    "score": 2,
+    "first_seen": "2026-11-15T23:58+00:00"
   },
   {
     "id": "a2a04669f231",
     "source": "FT",
     "headline": "FDA rejects cancer drug invented in China in blow to Beijing’s biotech sector",
-    "summary": "Summit’s Ivonescimab was seen as a test case for whether the country’s medicine could pass scrutiny in the US",
+    "summary": "Summit’s ivonescimab was seen as a test case for whether the country’s medicine could pass scrutiny in the US",
     "url": "https://www.ft.com/content/390948a3-429c-410a-b5fe-54cc5a380b99?syn-25a6b1a6=1",
     "published": "2026-11-15T17:07+00:00",
     "score": 2,
@@ -340,13 +340,13 @@
     "first_seen": "2026-11-15T18:56+00:00"
   },
   {
-    "id": "e3071c611981",
+    "id": "85d2672a7d7d",
     "source": "FT",
-    "headline": "Nvidia exposed to possible lawsuits after Jensen Huang’s downfall",
-    "summary": "Chip group lacks full insurance coverage for damages stemming from the conduct of executives",
-    "url": "https://www.ft.com/content/4aba8386-35cc-463b-a79c-a0c85c362c89?syn-25a6b1a6=1",
-    "published": "2026-11-14T11:00+00:00",
-    "score": 2,
+    "headline": "EU banking watchdog veers away from single deposit insurance scheme",
+    "summary": "Chair of European Banking Authority working on alternative ways to free up more cross-border lending",
+    "url": "https://www.ft.com/content/016ce22d-1e09-4f1d-a7e6-9acf183e757f?syn-25a6b1a6=1",
+    "published": "2026-11-15T22:07+00:00",
+    "score": 1,
     "first_seen": "2026-11-15T18:56+00:00"
   },
   {
@@ -386,16 +386,6 @@
     "summary": "The newly emboldened party shifts gears after its sweeping midterm election victory",
     "url": "https://www.ft.com/content/82e2d624-65aa-4a8c-86ec-f99c0ce785ac?syn-25a6b1a6=1",
     "published": "2026-11-15T11:00+00:00",
-    "score": 1,
-    "first_seen": "2026-11-15T18:56+00:00"
-  },
-  {
-    "id": "85d2672a7d7d",
-    "source": "FT",
-    "headline": "EU banking watchdog veers away from single deposit insurance scheme",
-    "summary": "Chair of European Banking Authority working on alternative ways to free up more cross-border lending",
-    "url": "https://www.ft.com/content/016ce22d-1e09-4f1d-a7e6-9acf183e757f?syn-25a6b1a6=1",
-    "published": "2026-11-15T05:00+00:00",
     "score": 1,
     "first_seen": "2026-11-15T18:56+00:00"
   },
@@ -450,22 +440,12 @@
     "first_seen": "2026-11-15T18:56+00:00"
   },
   {
-    "id": "143177acc0fd",
-    "source": "FT",
-    "headline": "Chart of the Week: The great market rotation",
-    "summary": "Defensive sectors are the new winners",
-    "url": "https://www.ft.com/content/936376d1-4a69-4a3c-8975-3c55e9cb9d42?syn-25a6b1a6=1",
-    "published": "2026-11-14T10:30+00:00",
-    "score": 1,
-    "first_seen": "2026-11-15T18:56+00:00"
-  },
-  {
     "id": "389a713d68b8",
     "source": "CNBC",
     "headline": "'We slept here': Flight delays linger but schedule is back on track for Monday",
     "summary": "Flight disruptions lingered two days after the Federal Aviation Administration grounded departures nationwide for more than four hours.",
     "url": "https://www.cnbc.com/2026/11/15/flight-delays-ground-faa-stop.html",
-    "published": "2026-11-15T18:22+00:00",
+    "published": "2026-11-15T22:33+00:00",
     "score": 0,
     "first_seen": "2026-11-15T18:56+00:00"
   },
@@ -560,56 +540,6 @@
     "first_seen": "2026-11-15T18:56+00:00"
   },
   {
-    "id": "eefb5eb3f90e",
-    "source": "FT",
-    "headline": "Makers of obesity drugs hit back at claims of negative side effects",
-    "summary": "Novo and Eli Lilly respond to concerns that their blockbuster GLP-1 medicines can lead to problems including poor nutrition",
-    "url": "https://www.ft.com/content/acca0ba8-913d-4a8a-8d3b-a5521ed1cfc2?syn-25a6b1a6=1",
-    "published": "2026-11-14T11:00+00:00",
-    "score": 0,
-    "first_seen": "2026-11-15T18:56+00:00"
-  },
-  {
-    "id": "ef86edcc991d",
-    "source": "FT",
-    "headline": "Germany suffers setback in joining fighter jet project",
-    "summary": "Rome rejects push to explore inviting Berlin to enter UK-Japan-Italy next-generation aircraft programme as equal partner",
-    "url": "https://www.ft.com/content/3ba2bcd1-b80c-48a2-91c7-35f25366f8aa?syn-25a6b1a6=1",
-    "published": "2026-11-14T10:52+00:00",
-    "score": 0,
-    "first_seen": "2026-11-15T18:56+00:00"
-  },
-  {
-    "id": "7fc09f81a94f",
-    "source": "BBC",
-    "headline": "Football kit giveaway aims to boost participation",
-    "summary": "Millie Bright helps hand out free kit to young girls to help them keep playing in spite of costs.",
-    "url": "https://www.bbc.co.uk/news/articles/ck20v651473qo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-14T08:13+00:00",
-    "score": 0,
-    "first_seen": "2026-11-15T18:56+00:00"
-  },
-  {
-    "id": "f10ca4813d40",
-    "source": "BBC",
-    "headline": "The rise of 'housefishing' by estate agents",
-    "summary": "The rise of 'housefishing' by estate agents.",
-    "url": "https://www.bbc.co.uk/news/videos/cmx295lz17wzo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-14T07:45+00:00",
-    "score": 0,
-    "first_seen": "2026-11-15T18:56+00:00"
-  },
-  {
-    "id": "6fcccadeafe1",
-    "source": "BBC",
-    "headline": "What do Christmas market traders say about rising prices?",
-    "summary": "From £8 bratwursts to £11 Yorkshire pudding wraps, why is the cost of the markets rising year on year?",
-    "url": "https://www.bbc.co.uk/news/articles/c95y152k8erpo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-14T07:11+00:00",
-    "score": 0,
-    "first_seen": "2026-11-15T18:56+00:00"
-  },
-  {
     "id": "b3730a3128e5",
     "source": "CNBC",
     "headline": "Could Budapest be the next digital nomad hotspot?",
@@ -636,16 +566,6 @@
     "summary": "Couples today are vulnerable to \"coexistence without contact,\" says psychologist Mark Travers. Here are the symptoms — and what you can do to counteract them.",
     "url": "https://www.cnbc.com/make-it/2026/11/15/couples-coexisting-without-connecting.html",
     "published": "2026-11-15T13:48+00:00",
-    "score": -8,
-    "first_seen": "2026-11-15T18:56+00:00"
-  },
-  {
-    "id": "30dc1b74f7de",
-    "source": "The Economist",
-    "headline": "The Bottom Line newsletter: Nvidia will never be the same",
-    "summary": "Shailesh Chitnis, our chip-industry expert, reflects on the fall of Jensen Huang",
-    "url": "https://www.economist.com/business/2026/11/14/the-bottom-line-newsletter-nvidia-will-never-be-the-same",
-    "published": "2026-11-14T11:55+00:00",
     "score": -8,
     "first_seen": "2026-11-15T18:56+00:00"
   }
