@@ -60,6 +60,8 @@ Required: `id, source, headline, url, title_card, script, callouts, visuals, yt_
   - `place` — a city or country landmark tied to the story: `{"q": "Wall Street sign New York", "type": "place"}`.
   - `thing` — concrete objects for the concepts: "bitcoin coin", "stock market chart red", "heating oil tank",
     "dollar bills stack", "house keys sold sign". Two or three words, the object itself, no adjectives like "worried".
+  Named people/companies only come from Wikimedia; if nothing relevant is found the renderer uses generic finance
+  images (trading screens, charts, cash), so never pad with loosely related lifestyle searches.
   Start with the story's main entity/person, then follow the narration. No generic lifestyle shots
   (smiling people, couples, families, maps, vintage photos) — they get filtered out anyway.
 

@@ -34,13 +34,18 @@ def _words(q):
     return {w for w in re.findall(r"[a-z0-9]+", q.lower()) if w not in STOP and len(w) > 2}
 
 
+GENERIC_Q = {"official", "portrait", "logo", "sign", "headquarters", "keynote", "building", "office", "app",
+             "speech", "press", "conference", "event", "photo", "group", "company", "inc", "corp"}
+
+
 def _relevant(query, tags):
-    """A stock hit must share at least one meaningful word (or its stem) with the query."""
-    qw = _words(query)
+    """A stock hit must match the query's meaningful words: all of them for 1-2 word queries, 2+ otherwise."""
+    qw = _words(query) - GENERIC_Q
     tw = _words(" ".join(tags))
     if not qw:
-        return True
-    return any(q[:5] == t[:5] for q in qw for t in tw)
+        return False
+    hits = sum(1 for q in qw if any(q[:5] == t[:5] for t in tw))
+    return hits >= min(2, len(qw))
 
 
 UA = {"User-Agent": "FinShortsBot/1.0 (personal news-video tool; https://github.com/kieronredpath123/finshorts)"}
@@ -162,6 +167,31 @@ def _norm_visual(v):
     return {"q": v.get("q") or v.get("query", ""), "type": v.get("type", "thing"), "at": v.get("at")}
 
 
+GENERIC_FINANCE = ["stock market trading screen", "stock exchange trading floor", "stock chart monitor",
+                   "dollar bills money", "coins money stack", "financial district skyscrapers",
+                   "pound sterling notes", "calculator finance documents"]
+
+
+def _generic_pool(n, seen):
+    imgs = []
+    qs = GENERIC_FINANCE[:]
+    random.shuffle(qs)
+    for q in qs:
+        if len(imgs) >= n:
+            break
+        try:
+            urls = [u for u in _pixabay(q, 2) if u not in seen][:2] or _pixabay(q, 2)[:1]
+        except Exception as e:
+            print(f"  ! generic '{q}': {e}")
+            continue
+        for u in urls:
+            try:
+                imgs.append(_download(u))
+            except Exception:
+                pass
+    return imgs
+
+
 def fetch_groups(visuals, count, seen=None):
     """Return (groups, visuals, used_urls, credits): a list of images per visual, in script order.
     A visual with no usable match borrows its nearest neighbour's pictures rather than unrelated ones."""
@@ -175,11 +205,14 @@ def fetch_groups(visuals, count, seen=None):
     for v in vis:
         q, typ = v["q"], v["type"]
         cands = []  # (url, credit)
+        # stock libraries don't have real people or brands, so named subjects only come from Commons
         if typ == "gov":
-            sources = [_usgov, _wikimedia, _pixabay]
+            sources = [_usgov, _wikimedia]
         elif typ == "person":
-            sources = [_usgov, _wikimedia, _pixabay]   # public-domain official photos first, then other free ones
-        elif typ in ("entity", "place"):
+            sources = [_usgov, _wikimedia]
+        elif typ == "entity":
+            sources = [_wikimedia]
+        elif typ == "place":
             sources = [_wikimedia, _pixabay, _pexels]
         else:
             sources = [_pexels, _pixabay, _wikimedia]
@@ -206,16 +239,13 @@ def fetch_groups(visuals, count, seen=None):
             time.sleep(0.5)
         print(f"  visual '{q}' ({typ}): {len(imgs)} image(s)")
         groups.append(imgs)
-    # borrow from the nearest non-empty neighbour if a visual found nothing
-    for i, g in enumerate(groups):
-        if not g:
-            for d in range(1, len(groups)):
-                for j in (i - d, i + d):
-                    if 0 <= j < len(groups) and groups[j]:
-                        groups[i] = groups[j]
-                        break
-                if groups[i]:
-                    break
+    # anything with no story-specific match gets generic finance footage instead of a loose match
+    missing = [i for i, g in enumerate(groups) if not g]
+    if missing:
+        pool = _generic_pool(len(missing) * 2, seen)
+        for k, i in enumerate(missing):
+            groups[i] = pool[2 * k % len(pool): 2 * k % len(pool) + 2] if pool else []
+            print(f"  visual '{vis[i]['q']}': no relevant match, using generic finance images")
     return groups, vis, used, list(dict.fromkeys(credits))
 
 
