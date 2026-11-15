@@ -17,6 +17,11 @@ from PIL import Image, ImageDraw, ImageFilter
 
 from .config import CACHE, H, W
 
+# stock sites rank glamour/model shots highly; they look off-topic and spammy behind finance news
+BLOCK_TAGS = {"woman", "women", "girl", "model", "fashion", "beauty", "sexy", "lingerie", "bikini", "portrait",
+              "pose", "posing", "makeup", "glamour", "young woman", "pretty", "attractive", "dress", "lady",
+              "hot", "female", "smile", "smiling"}
+
 UA = {"User-Agent": "FinShorts/1.0 (personal video tool)"}
 
 
@@ -46,12 +51,13 @@ def _pixabay(query, n):
         return []
     r = _get("https://pixabay.com/api/", params={"key": key, "q": query[:100], "image_type": "photo",
                                                  "orientation": "vertical", "safesearch": "true",
-                                                 "per_page": max(n * 2, 6), "order": "popular"})
+                                                 "per_page": max(n * 4, 12)})
     hits = r.json().get("hits", [])
     if len(hits) < n:  # fall back to any orientation; cover-crop handles it
         r = _get("https://pixabay.com/api/", params={"key": key, "q": query[:100], "image_type": "photo",
-                                                     "safesearch": "true", "per_page": max(n * 2, 6)})
+                                                     "safesearch": "true", "per_page": max(n * 4, 12)})
         hits += [h for h in r.json().get("hits", []) if h not in hits]
+    hits = [h for h in hits if not (set(t.strip() for t in h.get("tags", "").lower().split(",")) & BLOCK_TAGS)]
     return [h.get("largeImageURL") or h["webformatURL"] for h in hits]
 
 

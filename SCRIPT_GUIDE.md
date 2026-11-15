@@ -27,6 +27,7 @@ Required: `id, source, headline, url, title_card, script, callouts, visuals, yt_
   `big` ≤10 chars (e.g. "-$4.2tn", "4.75%"), `small` ≤24 chars.
 - `visuals` 6–10 **concrete, photographable** stock-photo searches in the order the script covers them
   ("bank of england building", "trader looking at screens", "house for sale sign", "shipping containers port").
+  Prefer objects, places, screens, money, buildings and hands over people's faces.
   Avoid abstract words ("uncertainty") and named people/logos (stock sites won't have them and it's an IP risk).
 ## Upload metadata (must read like a person wrote it)
 - `yt_title` ≤60 chars. Specific and punchy: name the thing and the number or consequence.
