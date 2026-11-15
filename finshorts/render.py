@@ -303,13 +303,17 @@ def render(script_path, channel_name):
                     f"fps={8 / dur:.4f},scale=200:-1,tile=8x1", "-frames:v", "1", "-q:v", "4",
                     str(OUT / f"{vid}_preview.jpg")], check=False)
 
-    tags = list(dict.fromkeys(sc.get("hashtags", []) + ch.get("hashtags_base", [])))[:8]
+    story = [h.lstrip("#").lower().replace(" ", "") for h in sc.get("hashtags", [])]
+    base = ch.get("hashtags_base", [])
+    tags = list(dict.fromkeys(story[:5] + base))[:8]
+    title = (sc.get("yt_title") or sc.get("title_card") or sc["headline"]).strip()
     meta = {
         "id": vid, "channel": channel_name, "source": sc.get("source"), "headline": sc["headline"],
         "url": sc.get("url"), "title_card": sc.get("title_card"), "duration": round(dur, 1),
         "caption": sc.get("caption", ""), "hashtags": tags,
         "caption_full": (sc.get("caption", "") + " " + " ".join("#" + h for h in tags)).strip(),
-        "youtube_title": ((sc.get("title_card") or sc["headline"])[:90] + " #Shorts"),
+        "youtube_title": title[:90] + ("" if "#shorts" in title.lower() else " #Shorts"),
+        "description": sc.get("description") or sc.get("caption", ""),
     }
     write_json(OUT / f"{vid}.json", meta)
     used = read_json(sd / "used.json", [])

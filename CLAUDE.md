@@ -24,7 +24,8 @@ The cloud session's network can't reach RSS, TTS or image hosts, which is why re
    If candidates.json is older than ~6h or empty, trigger ingest (`gh workflow run ingest` if available)
    or pick from what is there; never invent a story.
 3. Write `scripts/finance/<id>.json` exactly per `SCRIPT_GUIDE.md` (id = candidate id; copy source, headline, url).
-   Count words: 185–210.
+   Count words: 185–210. Include `yt_title`, `caption`, `description` and `hashtags` per the guide's
+   "Upload metadata" section: they must read like the channel owner wrote them, never like AI.
 4. Validate: `python -c "import json;d=json.load(open('scripts/finance/<id>.json'));print(len(d['script'].split()))"`.
 5. Commit "script: <title_card>" and push to `main`. The push starts the `produce` workflow. Done.
 

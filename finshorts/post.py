@@ -81,8 +81,9 @@ def post(vid, channel_name, visibility=None, platforms=None):
         ("user", ch["upload_post_user"]),
         ("title", meta["caption_full"][:2000]),            # TikTok caption + fallback title
         ("youtube_title", meta["youtube_title"][:100]),
-        ("youtube_description", f"{meta['caption_full']}\n\nSource: {meta.get('source')} — {meta.get('headline')}\n"
-                                "Narration is AI-generated; commentary only, not financial advice."),
+        ("youtube_description", f"{meta.get('description') or meta['caption']}\n\n"
+                                f"Story via {meta.get('source')}. Not financial advice.\n\n"
+                                + " ".join("#" + h for h in meta.get("hashtags", []))),
         ("privacyStatus", "public" if public else "private"),
         ("privacy_level", "PUBLIC_TO_EVERYONE" if public else "SELF_ONLY"),
         ("is_aigc", "true"),
