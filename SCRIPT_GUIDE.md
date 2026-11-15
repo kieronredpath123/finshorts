@@ -25,10 +25,18 @@ Required: `id, source, headline, url, title_card, script, callouts, visuals, yt_
 - `title_card` ≤70 chars, punchier than the headline, shown for the first 3 seconds.
 - `callouts` 2–4 items: `at` = a word that is actually spoken (first occurrence after the previous callout),
   `big` ≤10 chars (e.g. "-$4.2tn", "4.75%"), `small` ≤24 chars.
-- `visuals` 6–10 **concrete, photographable** stock-photo searches in the order the script covers them
-  ("bank of england building", "trader looking at screens", "house for sale sign", "shipping containers port").
-  Prefer objects, places, screens, money, buildings and hands over people's faces.
-  Avoid abstract words ("uncertainty") and named people/logos (stock sites won't have them and it's an IP risk).
+- `visuals` 6–10 items **in the order the script mentions them**. Every picture must be obviously about this story.
+  Each item is `{"q": "<search>", "type": "person" | "entity" | "place" | "thing"}`:
+  - `person` — a named public figure in the story: `{"q": "Donald Trump official portrait", "type": "person"}`.
+    Searched on Wikimedia Commons (free licences only, credited automatically). Use full names + "official portrait".
+  - `entity` — a company/brand/building in the story: `{"q": "Bank of England building", "type": "entity"}`,
+    `{"q": "Nvidia headquarters", "type": "entity"}`.
+  - `place` — a city or country landmark tied to the story: `{"q": "Wall Street sign New York", "type": "place"}`.
+  - `thing` — concrete objects for the concepts: "bitcoin coin", "stock market chart red", "heating oil tank",
+    "dollar bills stack", "house keys sold sign". Two or three words, the object itself, no adjectives like "worried".
+  Start with the story's main entity/person, then follow the narration. No generic lifestyle shots
+  (smiling people, couples, families, maps, vintage photos) — they get filtered out anyway.
+
 ## Upload metadata (must read like a person wrote it)
 - `yt_title` ≤60 chars. Specific and punchy: name the thing and the number or consequence.
   Good: "Heating oil is up 59% and it's hitting everyone". "Trump Media's $1bn debt problem, explained".

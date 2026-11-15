@@ -82,7 +82,9 @@ def post(vid, channel_name, visibility=None, platforms=None):
         ("title", meta["caption_full"][:2000]),            # TikTok caption + fallback title
         ("youtube_title", meta["youtube_title"][:100]),
         ("youtube_description", f"{meta.get('description') or meta['caption']}\n\n"
-                                f"Story via {meta.get('source')}. Not financial advice.\n\n"
+                                f"Story via {meta.get('source')}. Not financial advice.\n"
+                                + (("Photos: " + "; ".join(meta["credits"]) + ", via Wikimedia Commons.\n") if meta.get("credits") else "")
+                                + "\n"
                                 + " ".join("#" + h for h in meta.get("hashtags", []))),
         ("privacyStatus", "public" if public else "private"),
         ("privacy_level", "PUBLIC_TO_EVERYONE" if public else "SELF_ONLY"),
@@ -102,7 +104,7 @@ def post(vid, channel_name, visibility=None, platforms=None):
         files = {"video": (mp4.name, f, "video/mp4")}
         if cover.exists() and "youtube" in platforms:
             files["thumbnail"] = (cover.name, open(cover, "rb"), "image/jpeg")
-        r = requests.post(f"{API}/upload", headers={**_headers(), "Idempotency-Key": f"{channel_name}-{vid}-{visibility}"},
+        r = requests.post(f"{API}/upload", headers={**_headers(), "Idempotency-Key": f"{channel_name}-{vid}-{visibility}-{int(mp4.stat().st_mtime)}"},
                           data=data, files=files, timeout=600)
     body = r.json() if r.headers.get("content-type", "").startswith("application/json") else {"text": r.text}
     if r.status_code == 429:

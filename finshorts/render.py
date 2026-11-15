@@ -208,10 +208,15 @@ def render(script_path, channel_name):
     sd = state_dir(channel_name)
     seen = read_json(sd / "images_used.json", [])
     print(f"[{vid}] fetching {nseg} images for {len(queries)} queries…")
-    imgs, used_urls = visuals.fetch_images(queries, nseg, seen)
+    imgs, used_urls, credits = visuals.fetch_images(queries, nseg, seen)
     if len(imgs) < nseg:
         print(f"  got {len(imgs)} images, padding with generated charts")
-    bgs = [prep_bg(i) for i in imgs]
+    cache = {}
+    bgs = []
+    for im in imgs:
+        if id(im) not in cache:
+            cache[id(im)] = prep_bg(im)
+        bgs.append(cache[id(im)])
     k = 0
     while len(bgs) < nseg:
         bgs.append(prep_bg(visuals.chart_frame(f"{vid}{k}", accent)) if len(bgs) < 3 or not imgs
@@ -332,6 +337,7 @@ def render(script_path, channel_name):
         "caption_full": (sc.get("caption", "") + " " + " ".join("#" + h for h in tags)).strip(),
         "youtube_title": title[:90] + ("" if "#shorts" in title.lower() else " #Shorts"),
         "description": sc.get("description") or sc.get("caption", ""),
+        "credits": credits,
     }
     write_json(OUT / f"{vid}.json", meta)
     used = read_json(sd / "used.json", [])
