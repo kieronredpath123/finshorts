@@ -32,14 +32,6 @@ The renderer refuses to post anything under 61s (it slows the voice slightly fir
 - Scandals and allegations: "alleged", "reported", stick to what the outlet says.
 - Short sentences. One story per video. No article text pasted, no outlet branding in visuals.
 
-## Series (followers come back for formats)
-Set `"series"` to one of these when it genuinely fits, else omit it. It's shown as a badge on screen:
-- `"Number of the day"` — the story is built around one striking figure.
-- `"Explain it like I'm broke"` — a complex mechanism (bonds, rates, tariffs) explained simply.
-- `"Your wallet"` — direct hit to bills, rent, mortgages, prices, wages.
-- `"Big money moves"` — deals, IPOs, takeovers, billionaires.
-- `"Market shock"` — sudden crashes, spikes, record moves.
-
 ## JSON fields
 Required: `id, source, headline, url, title_card, script, callouts, visuals, yt_title, caption, description, hashtags`.
 - `title_card` ≤70 chars, punchier than the headline, shown for the first 3 seconds.

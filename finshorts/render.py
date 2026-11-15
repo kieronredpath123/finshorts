@@ -292,7 +292,7 @@ def render(script_path, channel_name):
     title = title_layer(sc.get("title_card") or sc["headline"])
     src = font("SemiBold", 34)
     badge = None
-    if sc.get("series"):
+    if False and sc.get("series"):  # series badge removed at Kieron's request
         bf = font("Black", 34)
         txt = sc["series"].upper()
         bw = text_w(txt, bf) + 44
