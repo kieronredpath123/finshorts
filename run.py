@@ -66,6 +66,7 @@ def main():
                         post(vid, ch, a.visibility)
                     except Exception as e:
                         print(f"!! post {vid}: {e}")
+                        (OUT / f"{vid}.json").unlink(missing_ok=True)  # MP4 isn't kept, so re-render next run
                         failed = True
             else:
                 print("Posting skipped (no UPLOAD_POST_API_KEY or POSTING_ENABLED=false)")
