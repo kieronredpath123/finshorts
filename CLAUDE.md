@@ -5,11 +5,12 @@ Automated finance-news shorts for TikTok and YouTube Shorts.
 ## How the automation fits together
 1. **GitHub Actions `ingest`** (every 2h) pulls RSS feeds from `channels.json` and commits
    `state/<channel>/candidates.json` (ranked, deduped against `state/<channel>/used.json`).
-2. **A scheduled Claude session** (6×/day) picks one candidate and writes `scripts/<channel>/<id>.json`
+2. **A scheduled Claude session** (6×/day at 06:42, 11:42, 14:42, 17:42, 19:42, 21:42 London, so videos go out
+   just before the 07:00, 12:00, 15:00, 18:00, 20:00 and 22:00 viewing peaks) picks one candidate and writes `scripts/<channel>/<id>.json`
    following `SCRIPT_GUIDE.md`, then commits and pushes to `main`. This is the only step that needs an LLM.
 3. **GitHub Actions `produce`** fires on that push: edge-tts narration with word timings, background
    images (Pexels if `PEXELS_API_KEY`, else CC0 via Openverse, else generated charts), ffmpeg render,
-   then posts through Upload-Post (`UPLOAD_POST_API_KEY`), visibility from repo variable `POST_VISIBILITY`.
+   then posts through Upload-Post (`UPLOAD_POST_API_KEY`), visibility from repo variable `POST_VISIBILITY` (default public).
    MP4s are kept as workflow artifacts for 30 days; `out/<id>.json` and `state/` are committed back.
 
 The cloud session's network can't reach RSS, TTS or image hosts, which is why rendering lives in Actions.

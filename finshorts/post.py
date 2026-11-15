@@ -26,7 +26,7 @@ def _headers():
 
 def post(vid, channel_name, visibility=None, platforms=None):
     ch = channel(channel_name)
-    visibility = visibility or os.environ.get("POST_VISIBILITY", "private")
+    visibility = visibility or os.environ.get("POST_VISIBILITY", "public")
     platforms = platforms or ch["platforms"]
     meta = read_json(OUT / f"{vid}.json", None)
     mp4 = OUT / f"{vid}.mp4"
