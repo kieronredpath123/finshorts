@@ -1,7 +1,7 @@
 """Background images for each video.
 
-Sources, in order: Pexels (free API key in PEXELS_API_KEY, no attribution required),
-then Openverse restricted to CC0 / public-domain images, then generated chart frames
+Sources, in order: Pexels (PEXELS_API_KEY), Pixabay (PIXABAY_API_KEY) — both free, no attribution
+required — then Openverse restricted to CC0 / public-domain images, then generated chart frames
 so a render never fails for lack of pictures.
 """
 import hashlib
@@ -40,6 +40,21 @@ def _pexels(query, n):
     return [p["src"].get("large2x") or p["src"]["original"] for p in r.json().get("photos", [])]
 
 
+def _pixabay(query, n):
+    key = os.environ.get("PIXABAY_API_KEY")
+    if not key:
+        return []
+    r = _get("https://pixabay.com/api/", params={"key": key, "q": query[:100], "image_type": "photo",
+                                                 "orientation": "vertical", "safesearch": "true",
+                                                 "per_page": max(n * 2, 6), "order": "popular"})
+    hits = r.json().get("hits", [])
+    if len(hits) < n:  # fall back to any orientation; cover-crop handles it
+        r = _get("https://pixabay.com/api/", params={"key": key, "q": query[:100], "image_type": "photo",
+                                                     "safesearch": "true", "per_page": max(n * 2, 6)})
+        hits += [h for h in r.json().get("hits", []) if h not in hits]
+    return [h.get("largeImageURL") or h["webformatURL"] for h in hits]
+
+
 def _openverse(query, n):
     r = _get("https://api.openverse.org/v1/images/",
              params={"q": query, "license": "cc0,pdm", "page_size": max(n * 4, 12), "mature": "false",
@@ -70,7 +85,7 @@ def fetch_images(queries, count, seen=None):
     pools = []
     for q in queries:
         urls = []
-        for src in (_pexels, _openverse):
+        for src in (_pexels, _pixabay, _openverse):
             try:
                 allu = src(q, per_query)
                 fresh = [u for u in allu if u not in seen]

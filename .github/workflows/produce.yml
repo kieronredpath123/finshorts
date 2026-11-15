@@ -22,6 +22,7 @@ jobs:
     env:
       UPLOAD_POST_API_KEY: ${{ secrets.UPLOAD_POST_API_KEY }}
       PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
       POST_VISIBILITY: ${{ inputs.visibility || vars.POST_VISIBILITY || 'public' }}
       POSTING_ENABLED: ${{ vars.POSTING_ENABLED || 'true' }}
     steps:

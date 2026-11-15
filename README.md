@@ -6,7 +6,7 @@ See `CLAUDE.md` for how the pieces fit, `SCRIPT_GUIDE.md` for the persona.
 ## One-time setup
 1. **Secrets** (Settings → Secrets and variables → Actions → Secrets):
    - `UPLOAD_POST_API_KEY` — from upload-post.com (connect TikTok + YouTube to a profile first).
-   - `PEXELS_API_KEY` — optional but recommended, free at pexels.com/api; much better background photos.
+   - `PIXABAY_API_KEY` (pixabay.com/api/docs) or `PEXELS_API_KEY` — free; much better background photos.
 2. **Variables** (same page → Variables):
    - `POST_VISIBILITY` = `private` while testing, `public` when live.
    - `POSTING_ENABLED` = `false` to render without posting.
