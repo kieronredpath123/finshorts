@@ -1,5 +1,6 @@
 """Render a script JSON into a 1080x1920 MP4: rotating Ken Burns backgrounds,
 word-by-word captions that are measured to fit the screen, title card, callouts."""
+import bisect
 import json
 import math
 import re
@@ -16,8 +17,8 @@ from .config import FONTS, FPS, H, OUT, W, channel, read_json, state_dir, write_
 SAFE_W = 920            # caption max width (TikTok's right rail eats ~140px)
 CAP_Y = 1130            # caption centre line
 CAP_SIZE = 92
-SEG = 2.8               # seconds per background image
-XFADE = 0.25
+SEG_MIN, SEG_MAX = 1.8, 3.4   # seconds per background image, cut on phrase boundaries
+XFADE = 0.45                  # eased crossfade, centred on the word where the cut lands
 MIN_DUR = 61.0         # TikTok Creator Rewards needs videos over 60s
 
 
@@ -154,10 +155,10 @@ def prep_bg(img):
     return ImageEnhance.Contrast(img).enhance(1.08)
 
 
-def kb_frame(img, p, mode):
-    """Ken Burns crop. p in [0,1]."""
+def kb_frame(img, p, mode, punch=0.0):
+    """Ken Burns crop. p in [0,1]; punch adds a quick zoom-in settle right after a cut."""
     tw, th = img.size
-    z = 1.0 + 0.16 * (p if mode % 2 == 0 else 1 - p)
+    z = 1.0 + 0.16 * (p if mode % 2 == 0 else 1 - p) + 0.07 * punch
     cw, ch = int(tw / z), int(th / z)
     pan = (p - 0.5) * (tw - cw) * (0.6 if mode % 3 else -0.6)
     cx = (tw - cw) / 2 + pan
@@ -175,6 +176,51 @@ def vignette():
     rgba = np.zeros((H, W, 4), np.uint8)
     rgba[..., 3] = a.astype(np.uint8)
     return Image.fromarray(rgba, "RGBA")
+
+
+# ---------- timing ----------
+
+def plan_segments(words, dur):
+    """Background cut times: the start of a word that follows punctuation (a natural pause),
+    kept between SEG_MIN and SEG_MAX apart; long stretches are split on the nearest word start."""
+    pauses = [words[i]["s"] for i in range(1, len(words)) if re.search(r"[.!?;:,]$", words[i - 1]["w"])]
+    word_starts = [w["s"] for w in words]
+    cuts = [0.0]
+    for t in pauses + [dur]:
+        while t - cuts[-1] > SEG_MAX:
+            gap = t - cuts[-1]
+            target = cuts[-1] + gap / math.ceil(gap / SEG_MAX)
+            opts = [s for s in word_starts if cuts[-1] + SEG_MIN <= s <= t - SEG_MIN * 0.6]
+            cuts.append(min(opts, key=lambda s: abs(s - target)) if opts else target)
+        if t < dur and t - cuts[-1] >= SEG_MIN:
+            cuts.append(t)
+    if len(cuts) > 1 and dur - cuts[-1] < 1.6:
+        cuts.pop()
+    return cuts
+
+
+def seg_progress(starts, i, t, dur):
+    end = starts[i + 1] if i + 1 < len(starts) else dur
+    return (t - starts[i]) / max(end - starts[i], 0.5)
+
+
+def visual_anchors(vis, words, dur):
+    """When each visual should first appear: at its 'at' word if given, else spread evenly in order."""
+    anchors, wi = [], 0
+    for i, v in enumerate(vis):
+        t = None
+        target = norm((v.get("at") or "").split()[0]) if v.get("at") else ""
+        if target:
+            for j in range(wi, len(words)):
+                if norm(words[j]["w"]).startswith(target):
+                    t, wi = words[j]["s"], j + 1
+                    break
+        if t is None:
+            t = i * dur / max(len(vis), 1)
+            t = max(t, anchors[-1] + 0.01) if anchors else 0.0
+        anchors.append(t)
+    anchors[0] = 0.0
+    return anchors
 
 
 # ---------- main ----------
@@ -202,27 +248,41 @@ def render(script_path, channel_name):
     if dur < MIN_DUR:
         raise RuntimeError(f"video would be {dur:.1f}s, under the {MIN_DUR}s minimum; script too short")
 
-    # backgrounds
-    nseg = math.ceil(dur / SEG)
+    # backgrounds: cut on phrase boundaries in the narration; each visual appears when it is mentioned
+    starts = plan_segments(words, dur)
+    nseg = len(starts)
     queries = sc.get("visuals") or [sc["headline"]]
     sd = state_dir(channel_name)
     seen = read_json(sd / "images_used.json", [])
-    print(f"[{vid}] fetching {nseg} images for {len(queries)} queries…")
-    imgs, used_urls, credits = visuals.fetch_images(queries, nseg, seen)
-    if len(imgs) < nseg:
-        print(f"  got {len(imgs)} images, padding with generated charts")
-    cache = {}
-    bgs = []
-    for im in imgs:
-        if id(im) not in cache:
-            cache[id(im)] = prep_bg(im)
-        bgs.append(cache[id(im)])
-    k = 0
-    while len(bgs) < nseg:
-        bgs.append(prep_bg(visuals.chart_frame(f"{vid}{k}", accent)) if len(bgs) < 3 or not imgs
-                   else bgs[k % len(imgs)])
-        k += 1
+    print(f"[{vid}] {nseg} cuts timed to the narration; fetching images for {len(queries)} visuals…")
+    groups, vis, used_urls, credits = visuals.fetch_groups(queries, nseg, seen)
     write_json(sd / "images_used.json", (seen + used_urls)[-3000:])
+    prepped = {}
+
+    def prep(im):
+        if id(im) not in prepped:
+            prepped[id(im)] = prep_bg(im)
+        return prepped[id(im)]
+
+    if not any(groups):
+        print("  no images found, using generated chart backgrounds")
+        charts = [prep_bg(visuals.chart_frame(f"{vid}{k}", accent)) for k in range(3)]
+        bgs = [charts[k % 3] for k in range(nseg)]
+    else:
+        anchors = visual_anchors(vis, words, dur)
+        bgs, rot, last = [], {}, None
+        for st in starts:
+            vi = max([i for i, a in enumerate(anchors) if a <= st + 0.35] or [0])
+            g = groups[vi]
+            k = rot.get(vi, 0)
+            im = g[k % len(g)]
+            if im is last and len(g) > 1:
+                k += 1
+                im = g[k % len(g)]
+            rot[vi] = k + 1
+            last = im
+            bgs.append(prep(im))
+        print("  cuts at: " + ", ".join(f"{x:.1f}" for x in starts))
 
     # layers
     vig = vignette()
@@ -270,13 +330,16 @@ def render(script_path, channel_name):
     ti = 0
     for fi in range(nframes):
         t = fi / FPS
-        seg = min(int(t // SEG), nseg - 1)
-        p = (t - seg * SEG) / SEG
-        frame = kb_frame(bgs[seg], p, seg)
-        tin = t - seg * SEG
-        if seg > 0 and tin < XFADE:  # crossfade from previous image
-            prev = kb_frame(bgs[seg - 1], 1 + tin / SEG, seg - 1)
-            frame = Image.blend(prev, frame, tin / XFADE)
+        # the segment that owns this moment once a crossfade is half way through
+        seg = max(0, bisect.bisect_right(starts, t + XFADE / 2) - 1)
+        since = t - starts[seg]
+        punch = (1 - min(1, max(0, since) / 0.5)) ** 2 if seg > 0 else 0.0
+        frame = kb_frame(bgs[seg], seg_progress(starts, seg, t, dur), seg, punch)
+        if seg > 0 and t < starts[seg] + XFADE / 2:  # eased crossfade centred on the cut word
+            a = (t - (starts[seg] - XFADE / 2)) / XFADE
+            a = a * a * (3 - 2 * a)
+            prev = kb_frame(bgs[seg - 1], seg_progress(starts, seg - 1, t, dur), seg - 1)
+            frame = Image.blend(prev, frame, a)
         frame = frame.convert("RGBA")
         frame.alpha_composite(vig)
         d = ImageDraw.Draw(frame)

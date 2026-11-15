@@ -6,11 +6,19 @@ Talks to the viewer like a clever friend who happens to read the FT every mornin
 ## Structure (185–210 words, must run past 61 seconds)
 The renderer refuses to post anything under 61s (it slows the voice slightly first), so never go under 185 words.
 1. **Hook (≤8 words).** A number or a consequence, not the headline. "Four point two trillion dollars. Gone."
-2. **The fact, attributed.** "The FT reports…" / "According to The Economist…"
+2. **The fact, straight in.** No "The FT reports" / "According to…" in the narration: the source is already on
+   screen ("VIA FT") and in the description. Just say what happened. Keep reported claims hedged where needed
+   ("reportedly", "is said to", "alleged") so nothing is stated as more certain than the source said.
 3. **The mechanism.** Why it happened, in plain English, one idea.
 4. **Why it matters to you.** Pension, mortgage, rent, savings, job, prices.
 5. **The open question.** What to watch next.
 6. **CTA, verbatim:** "Follow for the next headline, explained in sixty seconds."
+
+## Keep them watching (without bending facts)
+- Open loop in the first 5 seconds: tease the payoff ("and the people paying for it aren't who you'd think").
+- A pattern break every ~10 seconds: a one-line sentence, a rhetorical question, a sharp contrast ("Up for them. Down for you.").
+- Talk to one viewer: "you", "your rent", "your pension".
+- Never exaggerate a number or invent stakes to sound dramatic. Punchy wording, accurate content.
 
 ## Hard rules
 - Facts only from the headline and feed summary in `candidates.json`. Never invent figures, quotes or causes.
@@ -26,7 +34,9 @@ Required: `id, source, headline, url, title_card, script, callouts, visuals, yt_
 - `callouts` 2–4 items: `at` = a word that is actually spoken (first occurrence after the previous callout),
   `big` ≤10 chars (e.g. "-$4.2tn", "4.75%"), `small` ≤24 chars.
 - `visuals` 6–10 items **in the order the script mentions them**. Every picture must be obviously about this story.
-  Each item is `{"q": "<search>", "type": "person" | "entity" | "place" | "thing"}`:
+  Each item is `{"q": "<search>", "type": "person" | "gov" | "entity" | "place" | "thing", "at": "<spoken word>"}`.
+  `at` is the word in the narration where this picture should appear (first occurrence after the previous visual's
+  word), so the image changes exactly when the subject is mentioned. Use 8–10 visuals so cuts land every 2–3 seconds.
   - `person` — a named public figure in the story: `{"q": "Donald Trump official portrait", "type": "person"}`.
     Searched on Wikimedia Commons (free licences only, credited automatically). Use full names + "official portrait".
   - `gov` — US government subjects, which have public-domain official photos: the White House, the Federal Reserve

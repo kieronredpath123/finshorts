@@ -158,17 +158,17 @@ def _download(url):
 
 def _norm_visual(v):
     if isinstance(v, str):
-        return {"q": v, "type": "thing"}
-    return {"q": v.get("q") or v.get("query", ""), "type": v.get("type", "thing")}
+        return {"q": v, "type": "thing", "at": None}
+    return {"q": v.get("q") or v.get("query", ""), "type": v.get("type", "thing"), "at": v.get("at")}
 
 
-def fetch_images(visuals, count, seen=None):
-    """Return (images, used_urls, credits). Images follow the script order: each visual gets an equal share of
-    the timeline, and a visual with few matches repeats its own pictures rather than borrowing unrelated ones."""
+def fetch_groups(visuals, count, seen=None):
+    """Return (groups, visuals, used_urls, credits): a list of images per visual, in script order.
+    A visual with no usable match borrows its nearest neighbour's pictures rather than unrelated ones."""
     seen = set(seen or [])
     vis = [_norm_visual(v) for v in visuals if v]
     if not vis:
-        return [], [], []
+        return [], [], [], []
     share = max(1, math.ceil(count / len(vis)))
     want = min(share, 3)  # at most 3 distinct pictures per visual
     groups, used, credits = [], [], []
@@ -216,12 +216,7 @@ def fetch_images(visuals, count, seen=None):
                         break
                 if groups[i]:
                     break
-    images = []
-    for g in groups:
-        for k in range(share):
-            if g:
-                images.append(g[k % len(g)])
-    return images[:count], used, list(dict.fromkeys(credits))
+    return groups, vis, used, list(dict.fromkeys(credits))
 
 
 def chart_frame(seed, accent):

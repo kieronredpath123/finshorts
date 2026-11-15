@@ -28,7 +28,7 @@ def _fake(text, mp3_path):
     words, t = [], 0.3
     for tok in toks:
         d = 0.18 + 0.045 * len(tok)
-        words.append({"w": tok.strip(".,!?;:\"'"), "s": t, "e": t + d})
+        words.append({"w": tok.strip("\"'"), "s": t, "e": t + d})
         t += d + (0.35 if tok[-1] in ".!?" else 0.06)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono",
                     "-t", f"{t + 0.5:.2f}", "-q:a", "9", str(mp3_path)], check=True)
