@@ -1,0 +1,32 @@
+{
+  "id": "e043f4cff3c9",
+  "source": "The Guardian",
+  "headline": "Italy fines Meta $887m for accessing Android users’ photos and videos",
+  "url": "https://www.theguardian.com/technology/2026/nov/15/italy-fines-meta-887m-for-accessing-android-users-photos-and-videos",
+  "title_card": "Italy just billed Meta $887m over your photos",
+  "hook_type": "you",
+  "script": "Your camera roll just cost Meta eight hundred and eighty seven million dollars. And the fine isn't even the scary part. Italy's data protection agency has fined Facebook's parent company eight hundred and five million euros. The regulator says that through the Facebook app on Android phones, Meta accessed users' photos, videos and the data attached to them, without their specific consent. It's among the largest fines an Italian authority has ever handed a tech giant. Meta says it plans to appeal. So why does this matter? Meta makes its money from data. Every photo can tell an ad system where you were, who you were with, and what you might buy next. Fewer permissions means less data. Less data means weaker ads. Here's my take. For a company this size, the fine itself is a speeding ticket. Honestly? The precedent is the real cost. If one regulator can put a price on your photos, others can copy the maths. Why should you care? Your phone holds your whole life, and your data is the product being sold. What happens next? Watch the appeal. If Italy wins, more European fines could follow. That's the scary part. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {"at": "Android", "big": "Android", "small": "via the Facebook app"},
+    {"at": "largest", "big": "Top fine", "small": "among Italy's largest"},
+    {"at": "appeal", "big": "Appeal", "small": "Meta plans to fight it"}
+  ],
+  "data": [
+    {"at": "euros", "kind": "big", "title": "Italy's fine on Meta", "items": [{"label": "€805m, about", "display": "$887m"}]}
+  ],
+  "visuals": [
+    {"q": "Meta Platforms headquarters Menlo Park", "type": "entity", "at": "Meta"},
+    {"q": "Rome Italy skyline", "type": "place", "at": "agency"},
+    {"q": "euro banknotes", "type": "thing", "at": "euros"},
+    {"q": "Android smartphone", "type": "thing", "at": "Android"},
+    {"q": "smartphone photo gallery", "type": "thing", "at": "photos"},
+    {"q": "Mark Zuckerberg official portrait", "type": "person", "at": "appeal"},
+    {"q": "digital advertising billboard", "type": "thing", "at": "ads"},
+    {"q": "speeding ticket", "type": "thing", "at": "ticket"},
+    {"q": "European Commission Berlaymont building", "type": "entity", "at": "European"}
+  ],
+  "yt_title": "Italy just fined Meta $887m over your photos",
+  "caption": "Italy fined Meta $887m for reaching into Android users' photos. The fine's small. The precedent isn't.",
+  "description": "Italy's privacy watchdog has fined Meta €805m (about $887m) for accessing Android users' photos and videos without proper consent. Meta says it'll appeal.\nFor Meta that's pocket change, but if other regulators copy it, it gets expensive fast. Would you trust Facebook with your camera roll?",
+  "hashtags": ["meta", "facebook", "dataprivacy", "italy", "android"]
+}
