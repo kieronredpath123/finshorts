@@ -449,9 +449,8 @@ def render(script_path, channel_name):
         else:
             print(f"  ! callout trigger '{co['at']}' not found in narration")
     # the opening frame doubles as the thumbnail: show the hook callout from frame one
-    if callouts and callouts[0][0] < 3.0:
-        s0, e0, l0 = callouts[0]
-        callouts[0] = (0.0, max(e0, 3.4), l0)
+    # opening frame = thumbnail: keep it to the striking photo + the question title, no callout on top of it
+    callouts = [c for c in callouts if c[0] >= 3.4]
 
     cards, wi = [], 0
     for card in sc.get("data", [])[:3]:
@@ -560,7 +559,7 @@ def render(script_path, channel_name):
 
     story = [h.lstrip("#").lower().replace(" ", "") for h in sc.get("hashtags", [])]
     base = ch.get("hashtags_base", [])
-    tags = list(dict.fromkeys(story[:5] + base))[:8]
+    tags = list(dict.fromkeys(story[:8] + base))[:12]   # YouTube ignores all tags past 15
     title = (sc.get("yt_title") or sc.get("title_card") or sc["headline"]).strip()
     meta = {
         "id": vid, "channel": channel_name, "source": sc.get("source"), "headline": sc["headline"],

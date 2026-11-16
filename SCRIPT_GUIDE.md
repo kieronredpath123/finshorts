@@ -35,6 +35,13 @@ YouTube and TikTok demonetise "reused/unoriginal" content. Every script must add
 - **What happens next:** the one thing to watch, and what it would mean either way.
 At most ~30% of the script may restate the news; the rest is explanation, consequence and the take.
 
+## Striking first frame (Kieron's rule; the Elon Musk TikTok with Musk's face up front got 650 views)
+The first frame is also the thumbnail and TikTok cover, so it must stop the scroll: a recognisable, attention-grabbing
+photo. Usually the famous person's face; otherwise the most iconic image in the story (the company HQ or logo
+building, the leader, the oil tanker, the trading floor), never a generic stock image. Pick visuals[0] for that,
+using a name Wikimedia will definitely have ("Elon Musk", "Jensen Huang", "Apple Park"). Nothing is drawn over
+the photo for the first 3 seconds except the title-card question.
+
 ## Face-first opening (TEST from 2026-11-16, judge after 3-4 TikToks)
 TikTok data: a bare-number opener ("One hundred and sixty five thousand people...") lost 52% of viewers by second 2
 (average watch 5.7s of 66s). So every video now opens like this, whatever the hook type:
@@ -112,5 +119,7 @@ Optional but expected in most videos: `data`. Visual style (colours, caption loo
   "buckle up", "navigate", "landscape", "in today's world", em dashes, and lists. No hashtags (added automatically).
   Example: "Heating oil's up 59% on last year and some families in Maine are already asking for help.\n
   Energy costs don't stay in the boiler, they end up in your shopping. Would you cut back or ride it out?"
-- `hashtags` 3–5 **story-specific** tags, lowercase, no #, no spaces (e.g. "heatingoil", "inflation", "trumpmedia",
-  "bitcoin"). Broad tags (#finance #news #shorts #money #investing) are appended automatically, max 8 total.
+- `hashtags` 6–8 tags, lowercase, no #, no spaces: the people and companies by name ("elonmusk", "nvidia"), the topic
+  ("ai", "chips", "inflation"), and 1–2 popular reach tags that fit ("tech", "business", "stocks", "worldnews",
+  "breakingnews"). Broad tags (#finance #news #shorts #money #stockmarket) are appended automatically, max 12 total.
+  They go in the YouTube description and the TikTok caption, never in the YouTube title.
