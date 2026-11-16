@@ -98,10 +98,11 @@ def collect(ch_name):
     for vid, info in posted.items():
         if info.get("visibility") != "public" or not info.get("request_id"):
             continue
-        ok = [r for r in info.get("results", []) if r.get("success")]
-        if not ok:
-            continue
+        # scheduled posts (most of them, because of the ±25 min jitter) stay "queued" in posted.json,
+        # so look every public post up by request_id; the response says where it actually went live
         posted_at = datetime.fromisoformat(info["at"])
+        if (now - posted_at).total_seconds() < 900:
+            continue
         age = (now - posted_at).days
         rec = store.setdefault(vid, {"posted_at": info["at"], "platforms": {}})
         last = rec.get("fetched_at")
@@ -116,8 +117,15 @@ def collect(ch_name):
             errors.append(f"{vid}: {e}")
             print(f"!! {vid}: {e}")
             continue
+        up = (body.get("post") or {}).get("upload_timestamp")
+        try:
+            if up:
+                t = datetime.fromisoformat(str(up).replace("Z", "+00:00"))
+                rec["posted_at"] = (t if t.tzinfo else t.replace(tzinfo=timezone.utc)).isoformat(timespec="seconds")
+        except ValueError:
+            pass
         for p, pm in (body.get("platforms") or {}).items():
-            if not isinstance(pm, dict):
+            if not isinstance(pm, dict) or not (pm.get("success") or pm.get("post_metrics") or pm.get("platform_post_id")):
                 continue
             metrics = pm.get("post_metrics") or {}
             prec = rec["platforms"].setdefault(p, {"history": {}})
