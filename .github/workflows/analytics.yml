@@ -5,8 +5,14 @@ on:
     - cron: "40 4 * * *"    # 04:40 UTC, before the first script run of the day
     - cron: "40 16 * * *"   # 16:40 UTC, fresh numbers for the evening picks
   workflow_dispatch:
+    inputs:
+      send_email:
+        description: "Also send the weekly monetisation email now (normally Sundays only)"
+        type: boolean
+        default: false
 permissions:
   contents: write
+  issues: write
 concurrency:
   group: repo-writes
   cancel-in-progress: false
@@ -32,3 +38,19 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "analytics: refresh stats [skip ci]"
           for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
+      - name: Sunday monetisation email
+        # GitHub emails the repo owner about new issues that @mention them, so no mail account or password is needed.
+        if: always() && (inputs.send_email || (github.event.schedule == '40 16 * * *' && github.event_name == 'schedule'))
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+          FORCE: ${{ inputs.send_email }}
+        run: |
+          [ "$FORCE" = "true" ] || [ "$(date -u +%u)" = "7" ] || exit 0
+          f=reports/finance/weekly_email.md
+          [ -f "$f" ] || exit 0
+          subject=$(head -1 "$f" | sed 's/^Subject: //')
+          { tail -n +3 "$f"; echo; echo "Full report: https://github.com/${GITHUB_REPOSITORY}/blob/main/reports/finance/latest.md"; echo; echo "@${OWNER}"; } > body.md
+          for n in $(gh issue list --label weekly-progress --state open --json number -q '.[].number'); do gh issue close "$n"; done
+          gh label create weekly-progress --color FFC400 --force >/dev/null
+          gh issue create --title "$subject" --body-file body.md --label weekly-progress
