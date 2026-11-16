@@ -18,6 +18,14 @@ on:
         description: "Comma list of platforms for the repost, e.g. tiktok"
         required: false
         default: ""
+      slot:
+        description: "Peak hour to aim the post at (e.g. 15); posts at a random time within 25 min of it"
+        required: false
+        default: ""
+      cancel_job:
+        description: "Upload-Post job_id(s) of scheduled posts to cancel first"
+        required: false
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -35,6 +43,8 @@ jobs:
       POSTING_ENABLED: ${{ vars.POSTING_ENABLED || 'true' }}
       REPOST_ID: ${{ inputs.repost }}
       REPOST_PLATFORMS: ${{ inputs.platforms }}
+      FORCE_SLOT: ${{ inputs.slot }}
+      CANCEL_JOB: ${{ inputs.cancel_job }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6

@@ -28,6 +28,8 @@ def _headers():
 
 def current_slot(ch, now=None):
     """The peak-hour slot (London time) this run is aimed at: the next slot within 90 minutes."""
+    if os.environ.get("FORCE_SLOT"):
+        return int(os.environ["FORCE_SLOT"])
     now = now or datetime.now(ZoneInfo("Europe/London"))
     mins = now.hour * 60 + now.minute
     slots = ch.get("slots", [])
@@ -142,6 +144,14 @@ def post(vid, channel_name, visibility=None, platforms=None):
                    "results": results}
     write_json(sd / "posted.json", posted)
     return status
+
+
+def cancel(job_id):
+    """Cancel a scheduled (not yet published) Upload-Post job."""
+    r = requests.delete(f"{API}/uploadposts/schedule/{job_id}", headers=_headers(), timeout=30)
+    print(f"  cancel {job_id}: HTTP {r.status_code} {r.text[:300]}")
+    if r.status_code >= 400:
+        raise RuntimeError(f"cancel failed for {job_id}")
 
 
 def wait(request_id, timeout=900):
