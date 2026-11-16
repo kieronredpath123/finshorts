@@ -5,8 +5,8 @@ Automated finance-news shorts for TikTok and YouTube Shorts.
 ## How the automation fits together
 1. **GitHub Actions `ingest`** (every 2h) pulls RSS feeds from `channels.json` and commits
    `state/<channel>/candidates.json` (ranked, deduped against `state/<channel>/used.json`).
-2. **A scheduled Claude session** (6×/day at 06:42, 11:42, 14:42, 17:42, 19:42, 21:42 London, so videos go out
-   just before the 07:00, 12:00, 15:00, 18:00, 20:00 and 22:00 viewing peaks) picks one candidate and writes `scripts/<channel>/<id>.json`
+2. **A scheduled Claude session** (6×/day at 06:17, 11:17, 14:17, 17:17, 19:17, 21:17 London; each video is then published at a random
+   time within ±25 min of the 07:00, 12:00, 15:00, 18:00, 20:00 and 22:00 viewing peaks) picks one candidate and writes `scripts/<channel>/<id>.json`
    following `SCRIPT_GUIDE.md`, then commits and pushes to `main`. This is the only step that needs an LLM.
 3. **GitHub Actions `produce`** fires on that push: edge-tts narration with word timings, background
    images (Pexels if `PEXELS_API_KEY`, Pixabay if `PIXABAY_API_KEY`, else CC0 via Openverse, else generated charts), ffmpeg render,

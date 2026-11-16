@@ -1,0 +1,101 @@
+{
+  "id": "c6390a45896e",
+  "source": "FT",
+  "headline": "Biggest IPOs this year lose investors money as AI frenzy fades",
+  "url": "https://www.ft.com/content/7974acec-e378-4298-a1a7-2b16b00d8b32?syn-25a6b1a6=1",
+  "title_card": "2026's biggest IPOs are down over 20%",
+  "hook_type": "question",
+  "script": "What if the hottest new stocks of the year were the worst place to put your money? And the reason why might surprise you. The ten biggest stock market debuts of twenty twenty six have fallen more than twenty percent on average. That comes after four straight years where new listings mostly made people money. So what changed? The AI frenzy is fading. When excitement is high, companies rush to list, because buyers will pay almost anything for a growth story. Bankers price the shares for the hype, not for the profits. Then the mood cools, and those prices have nowhere to go but down. Here's my take. This isn't a sign that AI is dead. It's a sign the easy money is. Investors are starting to ask what a company actually earns, not what it might become. Why should you care? If you bought into a buzzy listing on day one, you were the exit for early backers. And if your pension tracks the market, these names are in there too. What happens next? Watch how the next big debut is priced. If it lists cheaper, buyers have learned. If it doesn't, the cycle repeats. That's the surprise. The hype is the risk. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {
+      "at": "ten",
+      "big": "Top 10",
+      "small": "biggest IPOs of 2026"
+    },
+    {
+      "at": "four",
+      "big": "4 years",
+      "small": "of IPO gains before this"
+    },
+    {
+      "at": "pension",
+      "big": "Your pension",
+      "small": "may hold these names"
+    }
+  ],
+  "data": [
+    {
+      "at": "fallen",
+      "kind": "compare",
+      "title": "Average move, 10 biggest 2026 IPOs",
+      "items": [
+        {
+          "label": "Listing price",
+          "value": 100,
+          "display": "100"
+        },
+        {
+          "label": "Now (average)",
+          "value": 79,
+          "display": "-20%+"
+        }
+      ]
+    }
+  ],
+  "visuals": [
+    {
+      "q": "stock exchange trading floor",
+      "type": "place",
+      "at": "hottest"
+    },
+    {
+      "q": "stock market chart red",
+      "type": "thing",
+      "at": "ten"
+    },
+    {
+      "q": "New York Stock Exchange",
+      "type": "entity",
+      "at": "debuts"
+    },
+    {
+      "q": "artificial intelligence chip",
+      "type": "thing",
+      "at": "frenzy"
+    },
+    {
+      "q": "bank office skyscraper",
+      "type": "place",
+      "at": "Bankers"
+    },
+    {
+      "q": "stock chart falling",
+      "type": "thing",
+      "at": "cools"
+    },
+    {
+      "q": "financial newspaper stocks",
+      "type": "thing",
+      "at": "earns"
+    },
+    {
+      "q": "retirement savings coins",
+      "type": "thing",
+      "at": "pension"
+    },
+    {
+      "q": "dollar bills money",
+      "type": "thing",
+      "at": "cycle"
+    }
+  ],
+  "yt_title": "Why 2026's biggest IPOs lost people money",
+  "caption": "The 10 biggest IPOs of 2026 are down 20%+ on average. The hype was the risk.",
+  "description": "The ten biggest stock market debuts this year are down more than 20% on average, after four good years for new listings.\nMy view: AI isn't over, the easy money is. Would you buy a hyped IPO on day one?",
+  "hashtags": [
+    "ipo",
+    "stocks",
+    "ai",
+    "stockmarket"
+  ]
+}

@@ -4,7 +4,8 @@ Env: UPLOAD_POST_API_KEY (required), POST_VISIBILITY = private | public (default
 """
 import os
 import time
-from datetime import date, datetime, timezone
+import random
+from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 import requests
@@ -97,6 +98,15 @@ def post(vid, channel_name, visibility=None, platforms=None):
         ("async_upload", "true"),
         ("external_id", f"{channel_name}:{vid}"),
     ]
+    # irregular timing: aim each post at a random moment within ±25 min of its peak slot, like a person posting
+    slot = current_slot(ch)
+    if slot is not None and os.environ.get("POST_JITTER", "true") == "true":
+        london = ZoneInfo("Europe/London")
+        now = datetime.now(london)
+        target = now.replace(hour=slot, minute=0, second=0, microsecond=0) + timedelta(minutes=random.randint(-25, 25))
+        if target > now + timedelta(minutes=3):
+            data.append(("scheduled_date", target.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")))
+            print(f"[{vid}] scheduled for {target:%H:%M} London")
     data += [("platform[]", p) for p in platforms]
     data += [("tags[]", t) for t in meta.get("hashtags", [])]
     cover = OUT / f"{vid}_cover.jpg"
@@ -117,8 +127,9 @@ def post(vid, channel_name, visibility=None, platforms=None):
     if r.status_code >= 400:
         raise RuntimeError(f"Upload-Post {r.status_code}: {body}")
     req = body.get("request_id")
-    print(f"[{vid}] submitted to {platforms} ({visibility}) request_id={req}")
-    status = wait(req) if req else body
+    job = body.get("job_id")
+    print(f"[{vid}] submitted to {platforms} ({visibility}) request_id={req} job_id={job}")
+    status = wait(req) if req else ({"status": "scheduled", "job_id": job} if job else body)
     sd = state_dir(channel_name)
     posted = read_json(sd / "posted.json", {})
     results = [{k: r.get(k) for k in ("platform", "success", "platform_post_id", "post_url", "error_message")}

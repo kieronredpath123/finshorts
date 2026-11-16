@@ -122,8 +122,8 @@
         "slots": "all"
       },
       "tiktok": {
-        "enabled": false,
-        "start_date": null,
+        "enabled": true,
+        "start_date": "2026-11-16",
         "ramp": [
           {
             "days": 14,

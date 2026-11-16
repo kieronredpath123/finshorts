@@ -10,6 +10,14 @@ on:
         description: "private or public (overrides the POST_VISIBILITY variable)"
         required: false
         default: ""
+      repost:
+        description: "Script id to re-render and post again (optional)"
+        required: false
+        default: ""
+      platforms:
+        description: "Comma list of platforms for the repost, e.g. tiktok"
+        required: false
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -25,6 +33,8 @@ jobs:
       PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
       POST_VISIBILITY: ${{ inputs.visibility || vars.POST_VISIBILITY || 'public' }}
       POSTING_ENABLED: ${{ vars.POSTING_ENABLED || 'true' }}
+      REPOST_ID: ${{ inputs.repost }}
+      REPOST_PLATFORMS: ${{ inputs.platforms }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6

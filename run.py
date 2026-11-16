@@ -50,6 +50,16 @@ def main():
             from finshorts.post import post
             for vid in a.args:
                 post(vid, ch, a.visibility)
+        elif a.cmd == "produce" and os.environ.get("REPOST_ID"):
+            # re-render an existing script and post it to specific platforms (e.g. TikTok-only catch-up)
+            from finshorts.render import render
+            from finshorts.post import post
+            vid = os.environ["REPOST_ID"]
+            plats = [p.strip() for p in os.environ.get("REPOST_PLATFORMS", "").split(",") if p.strip()] or None
+            render(scripts_dir(ch) / f"{vid}.json", ch)
+            res = post(vid, ch, a.visibility, plats)
+            if not res or res.get("status") not in ("completed", "scheduled"):
+                sys.exit(1)
         elif a.cmd == "produce":
             from finshorts.render import render
             from finshorts.post import LimitReached, post
