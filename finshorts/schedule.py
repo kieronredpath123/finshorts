@@ -1,0 +1,93 @@
+"""Which slot a run is aimed at, which platforms get it, and which format (standard / experiment) it should be.
+
+Stdlib only, so the scheduled Claude session can run `python run.py plan` without installing anything.
+"""
+from datetime import date, datetime
+from zoneinfo import ZoneInfo
+
+import os
+
+from .config import channel, read_json, scripts_dir, state_dir
+
+LONDON = ZoneInfo("Europe/London")
+
+
+def current_slot(ch, now=None):
+    """The peak-hour slot (London time) this run is aimed at: the next slot within 90 minutes."""
+    if os.environ.get("FORCE_SLOT"):
+        return int(os.environ["FORCE_SLOT"])
+    now = now or datetime.now(LONDON)
+    mins = now.hour * 60 + now.minute
+    slots = ch.get("slots", [])
+    # prefer the next upcoming slot (17:17 run -> 18:00, not the 17:00 that just passed)
+    ahead = [h for h in slots if 0 <= h * 60 - mins <= 90]
+    if ahead:
+        return min(ahead)
+    behind = [h for h in slots if -30 <= h * 60 - mins < 0]
+    return max(behind) if behind else None
+
+
+def platforms_for(ch, now=None, quiet=False):
+    """Apply per-platform schedules (enabled flag, date-based ramp of allowed slots)."""
+    sched = ch.get("platform_schedule")
+    if not sched:
+        return ch["platforms"]
+    now = now or datetime.now(LONDON)
+    slot = current_slot(ch, now)
+    out = []
+    for p in ch["platforms"]:
+        cfg = sched.get(p, {"enabled": True, "slots": "all"})
+        if not cfg.get("enabled", True):
+            continue
+        allowed = cfg.get("slots", "all")
+        if cfg.get("start_date"):
+            age = (now.date() - date.fromisoformat(cfg["start_date"])).days
+            if age < 0:
+                continue
+            allowed = cfg.get("then", "all")
+            acc = 0
+            for step in cfg.get("ramp", []):
+                acc += step["days"]
+                if age < acc:
+                    allowed = step["slots"]
+                    break
+        if allowed == "all" or slot is None or slot in allowed:
+            out.append(p)
+    if not quiet:
+        print(f"  slot={slot} platforms={out}")
+    return out
+
+
+def format_for(channel_name, now=None):
+    """'asmr' (or another experiment name) when this run is one of state/<ch>/experiments.json's planned slots,
+    else 'standard'. A planned slot that was missed is made up at the next run, until the experiment's count is hit."""
+    now = now or datetime.now(LONDON)
+    ch = channel(channel_name)
+    slot = current_slot(ch, now)
+    exps = read_json(state_dir(channel_name) / "experiments.json", {})
+    made = {}
+    for p in scripts_dir(channel_name).glob("*.json"):
+        f = read_json(p, {}).get("format")
+        if f:
+            made[f] = made.get(f, 0) + 1
+    for name, e in exps.items():
+        if name.startswith("_") or not e.get("active", True):
+            continue
+        count = e.get("count", len(e.get("slots", [])))
+        done = made.get(name, 0)
+        if done >= count:
+            continue
+        planned = [(date.fromisoformat(s["date"]), s["slot"]) for s in e.get("slots", [])]
+        if (now.date(), slot) in planned:
+            return name
+        due = sum(1 for d, h in planned if (d, h) < (now.date(), slot or 0))
+        if done < due:  # catch up a missed slot
+            return name
+    return "standard"
+
+
+def plan(channel_name, now=None):
+    ch = channel(channel_name)
+    now = now or datetime.now(LONDON)
+    return {"slot": current_slot(ch, now), "platforms": platforms_for(ch, now, quiet=True),
+            "format": format_for(channel_name, now)}

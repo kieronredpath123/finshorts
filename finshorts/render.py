@@ -3,6 +3,7 @@ word-by-word captions that are measured to fit the screen, title card, callouts.
 import bisect
 import json
 import math
+import os
 import re
 import subprocess
 from functools import lru_cache
@@ -32,11 +33,42 @@ STYLES = [
 ]
 ST = dict(STYLES[0])
 
+# ASMR experiment (Kieron, 2026-11-16): same stories and rules, but a soft close-mic voice with a breath between
+# sentences, a quiet rain-like bed, slow dissolves between longer-held pictures and soft lowercase captions.
+ASMR_STYLE = {"name": "asmr", "accent": "#F3D9B1", "cap_y": 1270, "case": "lower", "hl": "color", "title": "panel",
+              "grade": "warm", "weight": "SemiBold", "cap_size": 74, "grow": 1.0, "stroke": 3, "bar": 4,
+              "brightness": 0.55, "seg": (3.2, 5.4), "xfade": 0.7}
+ASMR_VOICE = {"voice": "en-US-AvaNeural", "rate": "-6%", "pitch": "+0Hz", "volume": "-4%", "gap": 0.6}  # soft female voice (Kieron)
 
-def pick_style(channel_name, vid):
+
+def asmr_taps(words, dur, path, every=7.0):
+    """Soft mic taps (two light knocks) in some sentence pauses, at most one pair every ~`every` seconds."""
+    sr = 24000
+    track = np.zeros(int((dur + 1) * sr), np.float32)
+    t = np.arange(int(0.09 * sr)) / sr
+    rng = np.random.default_rng(len(words))
+    noise = np.convolve(rng.standard_normal(t.size), np.ones(6) / 6, "same")  # dull the click
+    tap = (0.55 * np.sin(2 * np.pi * 150 * t) + 0.45 * noise) * np.exp(-t / 0.014)
+    tap /= np.abs(tap).max()
+    last = 2.5  # leave the hook alone
+    for i in range(len(words) - 1):
+        gap_s, gap_e = words[i]["e"], words[i + 1]["s"]
+        if re.search(r"[.!?]$", words[i]["w"]) and gap_e - gap_s >= 0.45 and gap_s - last >= every:
+            at = gap_s + 0.12
+            for k, amp in ((0, 1.0), (0.19, 0.75)):
+                a = int((at + k) * sr)
+                if a + tap.size < track.size:
+                    track[a:a + tap.size] += amp * tap
+            last = gap_s
+    pcm = (np.clip(track, -1, 1) * 32767).astype(np.int16)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ac", "1", "-ar", str(sr), "-i", "-", str(path)],
+                   input=pcm.tobytes(), check=True)
+
+
+def pick_style(channel_name, vid, fmt="standard"):
     """Rotate through STYLES by how many videos the channel has made, so consecutive videos always differ."""
     n = len(read_json(state_dir(channel_name) / "used.json", []))
-    st = dict(STYLES[n % len(STYLES)])
+    st = dict(ASMR_STYLE if fmt == "asmr" else STYLES[n % len(STYLES)])
     st["accent_rgb"] = hex2rgb(st["accent"])
     return st
 
@@ -146,14 +178,17 @@ def chunk_words(words):
 
 def caption_layer(ws, active, accent):
     raw = [re.sub(r"[.,;:!?\"]+$", "", w["w"]) for w in ws]
-    texts = [t.upper() for t in raw] if ST.get("case") == "upper" else [t[:1].upper() + t[1:] for t in raw]
+    case = ST.get("case")
+    texts = ([t.upper() for t in raw] if case == "upper" else [t.lower() for t in raw] if case == "lower"
+             else [t[:1].upper() + t[1:] for t in raw])
     weight, hl = ST.get("weight", "Black"), ST.get("hl", "color")
-    grow = 1.12 if hl == "color" else 1.0
-    size = CAP_SIZE
+    grow = ST.get("grow", 1.12 if hl == "color" else 1.0)
+    sw = ST.get("stroke", 5)
+    size = ST.get("cap_size", CAP_SIZE)
     while True:
         fn, fa = font(weight, size), font(weight, int(size * grow))
         space = text_w(" ", fn) or 22
-        widths = [text_w(t, fa if i == active else fn, 5) for i, t in enumerate(texts)]
+        widths = [text_w(t, fa if i == active else fn, sw) for i, t in enumerate(texts)]
         total = sum(widths) + space * (len(texts) - 1)
         if total <= SAFE_W - 30 or size < 48:
             break
@@ -165,7 +200,7 @@ def caption_layer(ws, active, accent):
     base = hgt * 0.68
     for i, t in enumerate(texts):
         f = fa if i == active else fn
-        l, tp, r, bt = f.getbbox(t, stroke_width=5, anchor="ls")
+        l, tp, r, bt = f.getbbox(t, stroke_width=sw, anchor="ls")
         fill = (255, 255, 255)
         if i == active and hl == "color":
             fill = accent
@@ -174,8 +209,9 @@ def caption_layer(ws, active, accent):
             fill = (12, 12, 12)
         elif i == active and hl == "underline":
             d.rectangle([x, base + 14, x + (r - l), base + 26], fill=accent + (255,))
-        stroke = 0 if (i == active and hl == "box") else 5
-        d.text((x - l, base), t, font=f, fill=fill, anchor="ls", stroke_width=stroke, stroke_fill=(0, 0, 0))
+        stroke = 0 if (i == active and hl == "box") else sw
+        d.text((x - l, base), t, font=f, fill=fill, anchor="ls", stroke_width=stroke,
+               stroke_fill=(0, 0, 0) if sw >= 5 else (20, 16, 12))
         x += widths[i] + space
     return im
 
@@ -235,7 +271,7 @@ def prep_bg(img):
     img = img.resize((math.ceil(img.width * s), math.ceil(img.height * s)), Image.LANCZOS)
     l, t = (img.width - tw) // 2, (img.height - th) // 2
     img = img.crop((l, t, l + tw, t + th))
-    img = ImageEnhance.Brightness(img).enhance(0.62)
+    img = ImageEnhance.Brightness(img).enhance(ST.get("brightness", 0.62))
     img = ImageEnhance.Contrast(img).enhance(1.08)
     g = ST.get("grade", "none")
     if g == "mono":
@@ -271,19 +307,19 @@ def vignette():
 
 # ---------- timing ----------
 
-def plan_segments(words, dur):
+def plan_segments(words, dur, seg_min=SEG_MIN, seg_max=SEG_MAX):
     """Background cut times: the start of a word that follows punctuation (a natural pause),
-    kept between SEG_MIN and SEG_MAX apart; long stretches are split on the nearest word start."""
+    kept between seg_min and seg_max apart; long stretches are split on the nearest word start."""
     pauses = [words[i]["s"] for i in range(1, len(words)) if re.search(r"[.!?;:,]$", words[i - 1]["w"])]
     word_starts = [w["s"] for w in words]
     cuts = [0.0]
     for t in pauses + [dur]:
-        while t - cuts[-1] > SEG_MAX:
+        while t - cuts[-1] > seg_max:
             gap = t - cuts[-1]
-            target = cuts[-1] + gap / math.ceil(gap / SEG_MAX)
-            opts = [s for s in word_starts if cuts[-1] + SEG_MIN <= s <= t - SEG_MIN * 0.6]
+            target = cuts[-1] + gap / math.ceil(gap / seg_max)
+            opts = [s for s in word_starts if cuts[-1] + seg_min <= s <= t - seg_min * 0.6]
             cuts.append(min(opts, key=lambda s: abs(s - target)) if opts else target)
-        if t < dur and t - cuts[-1] >= SEG_MIN:
+        if t < dur and t - cuts[-1] >= seg_min:
             cuts.append(t)
     if len(cuts) > 1 and dur - cuts[-1] < 1.6:
         cuts.pop()
@@ -321,14 +357,19 @@ def render(script_path, channel_name):
     sc = json.loads(Path(script_path).read_text())
     vid = sc["id"]
     global ST
-    ST = pick_style(channel_name, vid)
+    fmt = sc.get("format") or "standard"
+    asmr = fmt == "asmr"
+    ST = pick_style(channel_name, vid, fmt)
     accent = ST["accent_rgb"]
-    print(f"[{vid}] style: {ST['name']}")
+    print(f"[{vid}] format: {fmt}, style: {ST['name']}")
     OUT.mkdir(parents=True, exist_ok=True)
     work = OUT / f"{vid}.mp3"
     print(f"[{vid}] tts…")
-    rate = ch.get("rate", "+0%")
-    words = tts.synthesize(sc["script"], ch["voice"], rate, work)
+    av = {**ASMR_VOICE, **ch.get("asmr_voice", {})} if asmr else {}
+    rate = av.get("rate") or ch.get("rate", "+0%")
+    tkw = {"pitch": av["pitch"], "volume": av["volume"], "gap": av["gap"]} if asmr else {}
+    voice = av.get("voice") or ch["voice"]
+    words = tts.synthesize(sc["script"], voice, rate, work, **tkw)
     dur = min(tts.duration(work) + 0.4, words[-1]["e"] + 0.25) if words else tts.duration(work) + 0.4
     if dur < MIN_DUR:
         # slow the voice just enough to clear 60s (TikTok Creator Rewards minimum), at most to -12%
@@ -337,16 +378,20 @@ def render(script_path, channel_name):
         new = max(-12, min(cur - 1, int(need * 100) - 1))
         rate = f"{new:+d}%"
         print(f"  audio {dur:.1f}s is under {MIN_DUR}s, re-voicing at rate {rate}")
-        words = tts.synthesize(sc["script"], ch["voice"], rate, work)
+        words = tts.synthesize(sc["script"], voice, rate, work, **tkw)
         dur = tts.duration(work) + 0.4
     # cut right after the last word so the loop back to the hook is tight
     if words:
         dur = min(dur, words[-1]["e"] + 0.25)
     if dur < MIN_DUR:
         raise RuntimeError(f"video would be {dur:.1f}s, under the {MIN_DUR}s minimum; script too short")
+    if asmr and not os.environ.get("FINSHORTS_FAKE_TTS"):
+        tts.soften(work)
 
     # backgrounds: cut on phrase boundaries in the narration; each visual appears when it is mentioned
-    starts = plan_segments(words, dur)
+    seg_min, seg_max = ST.get("seg", (SEG_MIN, SEG_MAX))
+    xfade = ST.get("xfade", XFADE)
+    starts = plan_segments(words, dur, seg_min, seg_max)
     nseg = len(starts)
     queries = sc.get("visuals") or [sc["headline"]]
     # hook test (Kieron, 2026-11-16): a famous face must be on screen from frame one
@@ -372,7 +417,17 @@ def render(script_path, channel_name):
         bgs = [prep_bg(visuals.chart_frame(f"{vid}{k}", accent)) for k in range(nseg)]
     else:
         anchors = visual_anchors(vis, words, dur)
-        key = lambda im: im.info.get("src") or id(im)
+        hashes = {}
+
+        def key(im):
+            # same picture can come back under different URLs (sizes/mirrors), so compare what it looks like
+            if id(im) not in hashes:
+                g = np.asarray(im.convert("L").resize((12, 12), Image.BILINEAR), np.float32)
+                bits = (g > g.mean()).flatten()
+                hashes[id(im)] = next((h for h in hashes.values()
+                                       if isinstance(h, np.ndarray) and (h != bits).sum() <= 10), bits)
+            h = hashes[id(im)]
+            return h.tobytes()
 
         def uniq(imgs):
             out, ks = [], set()
@@ -467,7 +522,19 @@ def render(script_path, channel_name):
     cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
            "-r", str(FPS), "-i", "-", "-i", str(work)]
     music = sorted((Path(__file__).resolve().parent.parent / "assets" / "music").glob("*.mp3"))
-    if music:
+    if asmr:
+        # quiet rain/room-tone bed: brown noise, low-passed so it sits under the voice like distant rain
+        # plus soft mic taps in some of the sentence pauses
+        taps = OUT / f"{vid}_taps.wav"
+        asmr_taps(words, dur, taps)
+        cmd += ["-f", "lavfi", "-i", f"anoisesrc=d={dur + 1:.2f}:c=brown:r=24000:a=0.5", "-i", str(taps),
+                "-filter_complex",
+                "[2:a]highpass=f=45,lowpass=f=650,volume=0.16,afade=t=in:d=1.5,"
+                f"afade=t=out:st={max(dur - 1.2, 0):.2f}:d=1.2[b];"
+                "[3:a]lowpass=f=2500,volume=0.35[t];"
+                "[1:a]aresample=24000[v];[v][b][t]amix=inputs=3:duration=first:normalize=0,alimiter=limit=0.9[a]",
+                "-map", "0:v", "-map", "[a]"]
+    elif music:
         m = music[hash(vid) % len(music)]
         cmd += ["-stream_loop", "-1", "-i", str(m), "-filter_complex",
                 "[2:a]volume=0.08[m];[1:a][m]amix=inputs=2:duration=first:dropout_transition=0[a]",
@@ -484,19 +551,19 @@ def render(script_path, channel_name):
     for fi in range(nframes):
         t = fi / FPS
         # the segment that owns this moment once a crossfade is half way through
-        seg = max(0, bisect.bisect_right(starts, t + XFADE / 2) - 1)
+        seg = max(0, bisect.bisect_right(starts, t + xfade / 2) - 1)
         since = t - starts[seg]
         punch = 0.0
         frame = kb_frame(bgs[seg], seg_progress(starts, seg, t, dur), seg, punch)
-        if XFADE > 0 and seg > 0 and t < starts[seg] + XFADE / 2:  # eased crossfade centred on the cut word
-            a = (t - (starts[seg] - XFADE / 2)) / XFADE
+        if xfade > 0 and seg > 0 and t < starts[seg] + xfade / 2:  # eased crossfade centred on the cut word
+            a = (t - (starts[seg] - xfade / 2)) / xfade
             a = a * a * (3 - 2 * a)
             prev = kb_frame(bgs[seg - 1], seg_progress(starts, seg - 1, t, dur), seg - 1)
             frame = Image.blend(prev, frame, a)
         frame = frame.convert("RGBA")
         frame.alpha_composite(vig)
         d = ImageDraw.Draw(frame)
-        d.rectangle([0, 0, int(W * t / dur), 12], fill=accent + (255,))  # progress bar
+        d.rectangle([0, 0, int(W * t / dur), ST.get("bar", 12)], fill=accent + (255,))  # progress bar
         d.text((60, 40), f"via {sc.get('source', '')}".upper(), font=src, fill=(255, 255, 255, 200))
         if badge is not None:
             frame.alpha_composite(badge, (W - badge.width - 50, 30))
@@ -549,6 +616,7 @@ def render(script_path, channel_name):
     if proc.wait() != 0:
         raise RuntimeError("ffmpeg failed")
     work.unlink(missing_ok=True)
+    (OUT / f"{vid}_taps.wav").unlink(missing_ok=True)
     # cover / thumbnail = the frame at 1s (title card + hook number), used for TikTok cover and YouTube thumbnail
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "1.0", "-i", str(out_mp4), "-frames:v", "1", "-q:v", "2",
                     str(OUT / f"{vid}_cover.jpg")], check=False)
@@ -569,7 +637,7 @@ def render(script_path, channel_name):
         "youtube_title": re.sub(r"\s*#\w+", "", title).strip()[:100],   # no hashtags in titles; #shorts goes in the description
         "description": sc.get("description") or sc.get("caption", ""),
         "credits": credits,
-        "hook_type": sc.get("hook_type"), "style": ST.get("name"),
+        "hook_type": sc.get("hook_type"), "style": ST.get("name"), "format": fmt,
     }
     write_json(OUT / f"{vid}.json", meta)
     used = read_json(sd / "used.json", [])

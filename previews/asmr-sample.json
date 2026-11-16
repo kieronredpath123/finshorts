@@ -1,0 +1,92 @@
+{
+ "id": "asmr-preview-3effc3d40526",
+ "format": "asmr",
+ "source": "CNBC",
+ "headline": "Anthropic’s IPO lands as the embattled AI trade looks for a much-needed bright spot",
+ "url": "https://www.cnbc.com/2026/11/15/anthropic-ipo-is-make-or-break-for-the-technology-industry.html",
+ "title_card": "Why does Anthropic's IPO matter for every AI stock?",
+ "hook_type": "consequence",
+ "script": "Dario Amodei is about to find out what Wall Street really thinks of A I. His company, Anthropic, is going public. And the timing matters. The A I trade has had a rough patch. Big tech is heavily invested in Anthropic. So this listing isn't just one company's moment. It's a mood check. For the whole sector. Here's how it works. When a hot company lists, the first trades tell you how hungry investors really are. A strong debut can lift every A I stock with it. A weak one does the opposite. Quietly. Then all at once. My take? The industry needs this more than Anthropic does. That's usually when expectations get ahead of reality. Why should you care? If you hold a US index fund, you already own a lot of the companies betting on A I. So watch the first week of trading. Not the headlines. The price. That's where the real answer is. Follow for tomorrow's market story in sixty seconds.",
+ "callouts": [
+  {
+   "at": "mood",
+   "big": "Mood check",
+   "small": "for the whole AI sector"
+  },
+  {
+   "at": "price",
+   "big": "The price",
+   "small": "not the headlines"
+  }
+ ],
+ "data": [
+  {
+   "at": "debut",
+   "kind": "compare",
+   "title": "What a debut can do",
+   "items": [
+    {
+     "label": "Strong debut",
+     "value": 100,
+     "display": "Lifts AI"
+    },
+    {
+     "label": "Weak debut",
+     "value": 40,
+     "display": "Drags AI"
+    }
+   ]
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Dario Amodei",
+   "type": "person",
+   "at": "Dario"
+  },
+  {
+   "q": "Wall Street sign New York",
+   "type": "place",
+   "at": "Wall"
+  },
+  {
+   "q": "Anthropic logo",
+   "type": "entity",
+   "at": "Anthropic,"
+  },
+  {
+   "q": "stock market chart red",
+   "type": "thing",
+   "at": "rough"
+  },
+  {
+   "q": "New York Stock Exchange",
+   "type": "place",
+   "at": "listing"
+  },
+  {
+   "q": "stock market trading screen",
+   "type": "thing",
+   "at": "trades"
+  },
+  {
+   "q": "data center server racks",
+   "type": "thing",
+   "at": "industry"
+  },
+  {
+   "q": "dollar bills stack",
+   "type": "thing",
+   "at": "index"
+  }
+ ],
+ "yt_title": "Anthropic's IPO is a test for every AI stock",
+ "caption": "Forget the hype. The first week of trading is the real verdict on AI.",
+ "description": "Anthropic is going public right as the AI trade needs some good news.\nIf it pops, AI stocks probably follow. If it flops, that's a warning. Which way do you think it goes?",
+ "hashtags": [
+  "anthropic",
+  "ipo",
+  "aistocks",
+  "asmr"
+ ]
+}

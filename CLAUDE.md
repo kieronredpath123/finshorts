@@ -27,6 +27,9 @@ The cloud session's network can't reach RSS, TTS or image hosts, which is why re
    Also skip any id already in `scripts/finance/`. Read `state/finance/strategy.md` (if present): its
    "Lean into" / "Avoid" notes come from real performance data and should steer which story you pick and
    which hook type you use, but never override the hard rules below or the hook rotation.
+   Run `python run.py plan`: it prints this run's slot, platforms and `format`. If it says `format=asmr`,
+   write this video in the ASMR format (SCRIPT_GUIDE.md "ASMR format": 140–165 words, `"format": "asmr"`,
+   and the story must be core finance: markets, companies, rates, prices, money).
 2. Pick the best unused candidate (high score, catchy story with a clear market angle (finance, tech CEOs, big companies, AI, world events that move markets), varied topic and source
    versus the last few files in `scripts/finance/`). Avoid opinion pieces, obituaries, politics or world news with no market link,
    or anything you can't explain from the headline + summary alone.
@@ -40,7 +43,8 @@ The cloud session's network can't reach RSS, TTS or image hosts, which is why re
    Each visual has an `at` word (spoken in the script) so the picture appears exactly when it's mentioned.
    Every script needs an original take (opinion + why it matters + what's next), a `hook_type` different from the
    last two scripts, a face-first opening (famous name in the first words, that person as visuals[0], title_card = the payoff question; no bare-number openers), and usually 1–2 `data` cards built only from figures in the headline/summary.
-4. Validate: `python -c "import json;d=json.load(open('scripts/finance/<id>.json'));print(len(d['script'].split()))"`.
+4. Validate: `python -c "import json;d=json.load(open('scripts/finance/<id>.json'));print(len(d['script'].split()))"`
+   (185–210 words, or 140–165 for `format: asmr`).
 5. Commit "script: <title_card>" and push to `main`. The push starts the `produce` workflow. Done.
 
 ## Weekly review procedure (Mondays)
@@ -55,6 +59,11 @@ The cloud session's network can't reach RSS, TTS or image hosts, which is why re
 3. Rewrite `state/finance/strategy.md` (keep it under 40 lines): "Lean into", "Avoid", "Experiments this week",
    each line backed by a number from the report. Only steer within SCRIPT_GUIDE.md's rules.
 4. Commit "review: week of <date>" and push to `main`. Don't touch code, workflows or secrets.
+
+## Previews (render without posting)
+Run the `produce` workflow by hand with `preview` = a script path (e.g. `previews/asmr-sample.json`). It renders that
+script and commits the MP4 and contact sheet to the `previews` branch, without posting or touching `state/`.
+Keep preview scripts in `previews/`, never in `scripts/`, so they can't be posted.
 
 ## Local use
 `pip install -r requirements.txt` (needs ffmpeg on PATH), then `python run.py ingest`, write a script,

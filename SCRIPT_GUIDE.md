@@ -123,3 +123,25 @@ Optional but expected in most videos: `data`. Visual style (colours, caption loo
   ("ai", "chips", "inflation"), and 1–2 popular reach tags that fit ("tech", "business", "stocks", "worldnews",
   "breakingnews"). Broad tags (#finance #news #shorts #money #stockmarket) are appended automatically, max 12 total.
   They go in the YouTube description and the TikTok caption, never in the YouTube title.
+
+## ASMR format (experiment, 10 videos from 17 Nov 2026)
+`python run.py plan` prints `format=asmr` when this run is one of the planned ASMR slots (see
+`state/finance/experiments.json`). Then add `"format": "asmr"` to the script and write it this way. Everything above
+still applies (story choice, facts only, face-first opening, `title_card` = payoff question, hook rotation, original
+take, data cards, sign-off, upload metadata). Only the delivery changes. The renderer does the rest: a soft female
+close-mic voice (Ava) with a breath between sentences, a quiet rain-like bed, soft mic taps in some pauses,
+slow dissolves and soft lowercase captions. Write it so it sounds natural in a woman's voice (no "as a guy..." asides).
+- **Finance stories only (Kieron, 2026-11-16).** Pick a story that is about money first: markets and share prices,
+  company results, deals and IPOs, rates, inflation, prices, jobs, debt, crypto, a CEO's decision moving a company.
+  No art, culture, sport or world stories even if they have a money angle. If no strong finance candidate is
+  available, write a standard video instead and let the next slot pick up the ASMR one.
+- **140–165 words** (not 185–210). The voice is slower and pauses after every sentence, so this still runs ~65–75s.
+- **Calm, close, unhurried.** Like telling one friend something interesting late at night. Short sentences, one idea
+  each, because every full stop becomes a pause. No exclamation marks, no shouty words ("SHOCKING", "insane").
+- **Hook still lands in the first sentence**: famous name first, then the stakes, said quietly
+  ("Sam Altman has a quiet problem. And it's called Anthropic.").
+- **Pattern breaks come from pauses, not volume**: a two or three word sentence on its own ("In New York. Next week.").
+- **Soft, concrete words** where they fit naturally (quiet, slowly, settle, hold), but no ASMR clichés: never
+  "tingles", "relax", "close your eyes", "let me whisper", sleep talk, or mouth sounds. It's still a market story.
+- **6–8 visuals** (pictures are held ~3–5s each, so fewer are needed); 1–2 callouts and 1 data card is plenty.
+- Add `asmr` as one of the `hashtags`. Don't put "ASMR" in `yt_title` (we're testing the delivery, not the title).

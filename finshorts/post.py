@@ -5,12 +5,13 @@ Env: UPLOAD_POST_API_KEY (required), POST_VISIBILITY = private | public (default
 import os
 import time
 import random
-from datetime import date, datetime, timedelta, timezone
+from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 import requests
 
 from .config import OUT, channel, read_json, state_dir, write_json
+from .schedule import current_slot, platforms_for  # noqa: F401 (re-exported)
 
 API = "https://api.upload-post.com/api"
 
@@ -24,51 +25,6 @@ def _headers():
     if not key:
         raise RuntimeError("UPLOAD_POST_API_KEY is not set")
     return {"Authorization": f"Apikey {key}"}
-
-
-def current_slot(ch, now=None):
-    """The peak-hour slot (London time) this run is aimed at: the next slot within 90 minutes."""
-    if os.environ.get("FORCE_SLOT"):
-        return int(os.environ["FORCE_SLOT"])
-    now = now or datetime.now(ZoneInfo("Europe/London"))
-    mins = now.hour * 60 + now.minute
-    slots = ch.get("slots", [])
-    # prefer the next upcoming slot (17:17 run -> 18:00, not the 17:00 that just passed)
-    ahead = [h for h in slots if 0 <= h * 60 - mins <= 90]
-    if ahead:
-        return min(ahead)
-    behind = [h for h in slots if -30 <= h * 60 - mins < 0]
-    return max(behind) if behind else None
-
-
-def platforms_for(ch, now=None):
-    """Apply per-platform schedules (enabled flag, date-based ramp of allowed slots)."""
-    sched = ch.get("platform_schedule")
-    if not sched:
-        return ch["platforms"]
-    now = now or datetime.now(ZoneInfo("Europe/London"))
-    slot = current_slot(ch, now)
-    out = []
-    for p in ch["platforms"]:
-        cfg = sched.get(p, {"enabled": True, "slots": "all"})
-        if not cfg.get("enabled", True):
-            continue
-        allowed = cfg.get("slots", "all")
-        if cfg.get("start_date"):
-            age = (now.date() - date.fromisoformat(cfg["start_date"])).days
-            if age < 0:
-                continue
-            allowed = cfg.get("then", "all")
-            acc = 0
-            for step in cfg.get("ramp", []):
-                acc += step["days"]
-                if age < acc:
-                    allowed = step["slots"]
-                    break
-        if allowed == "all" or slot is None or slot in allowed:
-            out.append(p)
-    print(f"  slot={slot} platforms={out}")
-    return out
 
 
 def post(vid, channel_name, visibility=None, platforms=None):

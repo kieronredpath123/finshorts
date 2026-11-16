@@ -270,10 +270,15 @@ def report(ch_name):
             if not m:
                 continue
             score = _views_at_48h(prec, posted_at)
+            fy = next((x.get("percentage") for x in m.get("impression_sources") or []
+                       if x.get("impression_source") == "For You"), None)
+            ret = {str(x.get("second")): _num(x.get("percentage")) for x in m.get("retention") or []
+                   if isinstance(x, dict)}
             rows_by_p.setdefault(p, []).append({
                 "id": vid, "title": meta.get("youtube_title") or sc.get("title_card") or sc.get("headline", vid),
                 "headline": sc.get("headline", ""), "source": sc.get("source") or meta.get("source"),
                 "hook_type": sc.get("hook_type") or meta.get("hook_type"), "style": meta.get("style"),
+                "format": sc.get("format") or meta.get("format") or "standard",
                 "has_data": bool(sc.get("data")), "topics": _topics(sc.get("headline", ""), ch),
                 "slot": _slot(posted_at, ch), "age_h": age_h,
                 "views": _num(m.get("views")), "likes": _num(m.get("likes")),
@@ -283,6 +288,7 @@ def report(ch_name):
                 "full_rate": _num(m.get("full_video_watched_rate")),
                 "avg_pct": _num(m.get("average_view_percentage")),
                 "duration": meta.get("duration"), "url": prec.get("url"),
+                "for_you": _num(fy), "kept_2s": ret.get("2"), "posted_at": posted_at,
                 "score": score or 0,
             })
 
@@ -329,7 +335,7 @@ def report(ch_name):
             avg = sum(r["score"] for r in mature) / len(mature)
             pi["avg_views_48h"] = avg
             L += [f"### What's working on {NAMES.get(p, p)} (views ~48h after posting; {len(mature)} videos, avg {_fmt(avg)})", ""]
-            for key, label in (("hook_type", "Hook type"), ("source", "Source"), ("topics", "Topic keywords"),
+            for key, label in (("format", "Format"), ("hook_type", "Hook type"), ("source", "Source"), ("topics", "Topic keywords"),
                                ("style", "Visual style"), ("slot", "Posting hour (UK)")):
                 g = [t for t in _group(mature, key) if t[2] >= 1]
                 pi[key] = [{"value": k, "avg_views": round(a), "n": n} for k, a, n in g]
@@ -341,6 +347,10 @@ def report(ch_name):
             L += ["", "Small samples (n<3) are noise; trust a pattern only once it repeats.", ""]
         else:
             L += [f"_Need at least 3 videos older than a day on {p} before comparing what works._", ""]
+        exp = experiment_lines(ch_name, p, rows)
+        if exp:
+            L += exp["lines"]
+            pi["experiments"] = exp["data"]
         insights["platforms"][p] = pi
 
     rdir = ROOT / "reports" / ch_name
@@ -350,6 +360,65 @@ def report(ch_name):
     write_json(ad / "insights.json", insights)
     print(text)
     return text
+
+
+# ---------------------------------------------------------------- format experiments (state/<ch>/experiments.json)
+
+def _median(xs):
+    xs = sorted(x for x in xs if x is not None)
+    if not xs:
+        return None
+    k = len(xs) // 2
+    return xs[k] if len(xs) % 2 else (xs[k - 1] + xs[k]) / 2
+
+
+def experiment_lines(ch_name, p, rows):
+    """Compare each experiment format against standard videos posted over the same days on this platform."""
+    exps = read_json(state_dir(ch_name) / "experiments.json", {})
+    out, data = [], {}
+    for name, e in exps.items():
+        if name.startswith("_"):
+            continue
+        test = [r for r in rows if r["format"] == name]
+        if not test:
+            continue
+        first = min(r["posted_at"] for r in test) - timedelta(days=1)
+        last = max(r["posted_at"] for r in test) + timedelta(days=1)
+        ctrl = [r for r in rows if r["format"] == "standard" and first <= r["posted_at"] <= last]
+
+        def summ(rs):
+            settled = [r for r in rs if r["age_h"] >= 24]
+            watch = [r["avg_watch"] / r["duration"] for r in rs if r["avg_watch"] and r["duration"]]
+            views = sum(r["views"] or 0 for r in rs)
+            fol = sum(r["new_followers"] or 0 for r in rs)
+            return {"n": len(rs), "settled": len(settled),
+                    "median_views_48h": _median([r["score"] for r in settled]),
+                    "avg_watch_pct": sum(watch) / len(watch) if watch else None,
+                    "median_avg_watch_s": _median([r["avg_watch"] for r in rs]),
+                    "kept_2s": _median([r["kept_2s"] for r in rs]),
+                    "for_you": _median([r["for_you"] for r in rs]),
+                    "followers_per_1k": fol / views * 1000 if views and any(r["new_followers"] is not None for r in rs) else None}
+
+        a, b = summ(test), summ(ctrl)
+        data[name] = {name: a, "standard": b}
+        pct = lambda x: "n/a" if x is None else f"{x:.0%}"
+        num = lambda x: "n/a" if x is None else _fmt(x)
+        sec = lambda x: "n/a" if x is None else f"{x:.0f}s"
+        f1k = lambda x: "n/a" if x is None else f"{x:.1f}"
+        out += [f"### {name.upper()} experiment on {NAMES.get(p, p)} ({a['n']} posted so far) "
+                "vs standard videos from the same days", "",
+                f"| | {name.upper()} | Standard |", "|---|---|---|",
+                f"| Videos (older than a day) | {a['n']} ({a['settled']}) | {b['n']} ({b['settled']}) |",
+                f"| Median views ~48h | {num(a['median_views_48h'])} | {num(b['median_views_48h'])} |",
+                f"| Average watch (% of video) | {pct(a['avg_watch_pct'])} | {pct(b['avg_watch_pct'])} |",
+                f"| Median average watch | {sec(a['median_avg_watch_s'])} | {sec(b['median_avg_watch_s'])} |"]
+        if p == "tiktok":
+            out += [f"| Still watching at 2s (median) | {pct(a['kept_2s'])} | {pct(b['kept_2s'])} |",
+                    f"| Views from For You (median) | {pct(a['for_you'])} | {pct(b['for_you'])} |"]
+        out += [f"| New followers per 1k views | {f1k(a['followers_per_1k'])} | {f1k(b['followers_per_1k'])} |", ""]
+        if min(a["settled"], b["settled"]) < 3:
+            out += ["_Too early to call: needs at least 3 settled videos on each side._", ""]
+    return {"lines": out, "data": data} if out else None
 
 
 # ---------------------------------------------------------------- weekly progress score + email

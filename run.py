@@ -8,6 +8,7 @@
   python run.py produce [--channel finance]          # render + post everything pending (used by CI)
   python run.py analytics [--channel finance]        # pull channel + per-video stats, write reports/<ch>/latest.md
   python run.py report  [--channel finance]          # rebuild the report from stored stats (no API calls)
+  python run.py plan    [--channel finance]          # this run's slot, platforms and format (standard / asmr)
 """
 import argparse
 import os
@@ -30,7 +31,7 @@ def unposted(ch):
 def main():
     load_env()
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["ingest", "pending", "render", "post", "produce", "analytics", "report"])
+    ap.add_argument("cmd", choices=["ingest", "pending", "render", "post", "produce", "analytics", "report", "plan"])
     ap.add_argument("args", nargs="*")
     ap.add_argument("--channel", default="finance")
     ap.add_argument("--visibility", default=None)
@@ -41,6 +42,10 @@ def main():
         if a.cmd == "ingest":
             from finshorts.ingest import ingest
             ingest(ch)
+        elif a.cmd == "plan":
+            from finshorts.schedule import plan
+            pl = plan(ch)
+            print(f"slot={pl['slot']} platforms={','.join(pl['platforms']) or 'none'} format={pl['format']}")
         elif a.cmd == "pending":
             for p in pending(ch):
                 print(p.relative_to(ROOT))

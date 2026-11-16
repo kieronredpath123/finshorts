@@ -9,8 +9,8 @@ from pathlib import Path
 import edge_tts
 
 
-async def _speak(text, voice, rate, mp3_path):
-    comm = edge_tts.Communicate(text, voice, rate=rate, boundary="WordBoundary")
+async def _speak(text, voice, rate, mp3_path, pitch="+0Hz", volume="+0%"):
+    comm = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, volume=volume, boundary="WordBoundary")
     words = []
     with open(mp3_path, "wb") as f:
         async for chunk in comm.stream():
@@ -22,14 +22,14 @@ async def _speak(text, voice, rate, mp3_path):
     return words
 
 
-def _fake(text, mp3_path):
+def _fake(text, mp3_path, gap=0.0):
     """Offline stand-in for testing the renderer: silent audio, ~2.8 words/sec."""
     toks = re.findall(r"\S+", text)
     words, t = [], 0.3
     for tok in toks:
         d = 0.18 + 0.045 * len(tok)
         words.append({"w": tok.strip("\"'"), "s": t, "e": t + d})
-        t += d + (0.35 if tok[-1] in ".!?" else 0.06)
+        t += d + (0.35 + gap if tok[-1] in ".!?" else 0.06)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono",
                     "-t", f"{t + 0.5:.2f}", "-q:a", "9", str(mp3_path)], check=True)
     return words
@@ -55,10 +55,10 @@ def restore_punctuation(words, text):
     return words
 
 
-def _try(text, voice, rate, mp3_path, attempts):
+def _try(text, voice, rate, mp3_path, attempts, **kw):
     for attempt in range(attempts):
         try:
-            words = asyncio.run(_speak(text, voice, rate, mp3_path))
+            words = asyncio.run(_speak(text, voice, rate, mp3_path, **kw))
             if words:
                 return words
         except Exception as e:
@@ -67,39 +67,92 @@ def _try(text, voice, rate, mp3_path, attempts):
     return None
 
 
-def _chunked(text, voice, rate, mp3_path):
-    """Fallback: synthesize a few sentences at a time and stitch, shifting word timings."""
+def _chunked(text, voice, rate, mp3_path, per=3, gap=0.05, **kw):
+    """Synthesize a few sentences at a time and stitch, shifting word timings. Used as the fallback when
+    whole-script TTS fails, and by the ASMR format (one sentence per chunk with a breath of silence between)."""
     sents = re.split(r"(?<=[.!?])\s+", text.strip())
-    groups = [" ".join(sents[i:i + 3]) for i in range(0, len(sents), 3)]
+    groups = [" ".join(sents[i:i + per]) for i in range(0, len(sents), per)]
     parts, words, offset = [], [], 0.0
     tmpdir = Path(mp3_path).parent
     for i, g in enumerate(groups):
         part = tmpdir / f"{Path(mp3_path).stem}_part{i}.mp3"
-        w = _try(g, voice, rate, part, 5)
+        w = _try(g, voice, rate, part, 5, **kw)
         if not w:
             raise RuntimeError(f"edge-tts failed on chunk {i + 1}/{len(groups)}")
         for x in w:
             words.append({"w": x["w"], "s": x["s"] + offset, "e": x["e"] + offset})
-        offset += duration(part) + 0.05
+        offset += duration(part) + gap
         parts.append(part)
+    silence = None
+    if gap > 0.1:
+        silence = tmpdir / f"{Path(mp3_path).stem}_gap.mp3"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono",
+                        "-t", f"{gap - 0.05:.2f}", "-c:a", "libmp3lame", "-q:a", "2", str(silence)], check=True)
     lst = tmpdir / f"{Path(mp3_path).stem}_parts.txt"
-    lst.write_text("".join(f"file '{p.resolve()}'\n" for p in parts))
+    seq = []
+    for i, p in enumerate(parts):
+        seq.append(p)
+        if silence and i < len(parts) - 1:
+            seq.append(silence)
+    lst.write_text("".join(f"file '{p.resolve()}'\n" for p in seq))
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst),
                     "-c:a", "libmp3lame", "-q:a", "2", str(mp3_path)], check=True)
-    for p in parts:
+    for p in parts + ([silence] if silence else []):
         p.unlink(missing_ok=True)
     lst.unlink(missing_ok=True)
     return words
 
 
-def synthesize(text, voice, rate, mp3_path):
+def soften(mp3_path):
+    """ASMR treatment: close-mic warmth, tamed sibilance and highs, gentle compression so quiet words still carry."""
+    tmp = Path(mp3_path).with_name(Path(mp3_path).stem + "_soft.mp3")
+    af = ("highpass=f=60,equalizer=f=180:t=q:w=1.0:g=3,equalizer=f=3200:t=q:w=1.2:g=-2,"
+          "deesser=i=0.6,highshelf=f=7500:g=-5,"
+          "acompressor=threshold=-24dB:ratio=3:attack=15:release=250:makeup=4,alimiter=limit=0.89")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(mp3_path), "-af", af, "-c:a", "libmp3lame", "-q:a", "2",
+                    str(tmp)], check=True)
+    tmp.replace(mp3_path)
+
+
+def synthesize(text, voice, rate, mp3_path, pitch="+0Hz", volume="+0%", gap=0.0):
+    """gap > 0: add that many seconds of silence after every sentence (ASMR pacing)."""
     if os.environ.get("FINSHORTS_FAKE_TTS"):
-        return _fake(text, mp3_path)
-    words = _try(text, voice, rate, mp3_path, 4)
+        return _fake(text, mp3_path, gap)
+    words = _try(text, voice, rate, mp3_path, 4, pitch=pitch, volume=volume)
     if not words:
         print("  ! whole-script TTS kept failing, falling back to sentence chunks")
-        words = _chunked(text, voice, rate, mp3_path)
-    return restore_punctuation(words, text)
+        words = _chunked(text, voice, rate, mp3_path, pitch=pitch, volume=volume)
+    words = restore_punctuation(words, text)
+    if gap > 0:
+        words = add_pauses(words, mp3_path, gap)
+    return words
+
+
+def add_pauses(words, mp3_path, gap):
+    """Insert `gap` seconds of silence at every sentence end (ASMR pacing), from one TTS take so there are
+    no extra TTS calls to fail, and shift the word timings to match."""
+    import numpy as np
+    sr = 24000
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(mp3_path), "-f", "s16le", "-ac", "1", "-ar", str(sr), "-"],
+                         capture_output=True, check=True).stdout
+    pcm = np.frombuffer(raw, np.int16)
+    cuts = []
+    for i in range(len(words) - 1):
+        if re.search(r"[.!?]$", words[i]["w"]):
+            cuts.append((i, (words[i]["e"] + words[i + 1]["s"]) / 2))
+    pieces, prev, shift, out = [], 0, 0.0, []
+    sil = np.zeros(int(gap * sr), np.int16)
+    ci = 0
+    for i, w in enumerate(words):
+        out.append({**w, "s": w["s"] + shift, "e": w["e"] + shift})
+        if ci < len(cuts) and cuts[ci][0] == i:
+            at = int(cuts[ci][1] * sr)
+            pieces += [pcm[prev:at], sil]
+            prev, shift, ci = at, shift + gap, ci + 1
+    pieces.append(pcm[prev:])
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ac", "1", "-ar", str(sr), "-i", "-",
+                    "-c:a", "libmp3lame", "-q:a", "2", str(mp3_path)], input=np.concatenate(pieces).tobytes(), check=True)
+    return out
 
 
 def duration(path):

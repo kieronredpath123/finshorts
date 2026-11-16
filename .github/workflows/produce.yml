@@ -26,6 +26,10 @@ on:
         description: "Upload-Post job_id(s) of scheduled posts to cancel first"
         required: false
         default: ""
+      preview:
+        description: "Render this script path only (e.g. previews/asmr-sample.json) and commit the MP4 to the previews branch. Nothing is posted."
+        required: false
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -45,6 +49,7 @@ jobs:
       REPOST_PLATFORMS: ${{ inputs.platforms }}
       FORCE_SLOT: ${{ inputs.slot }}
       CANCEL_JOB: ${{ inputs.cancel_job }}
+      PREVIEW: ${{ inputs.preview }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -52,7 +57,21 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install -r requirements.txt
       - name: Render and post
+        if: env.PREVIEW == ''
         run: python run.py produce --channel all
+      - name: Render preview (nothing is posted)
+        if: env.PREVIEW != ''
+        run: |
+          case "$PREVIEW" in previews/*.json) ;; *) echo "preview must be previews/<name>.json"; exit 1;; esac
+          python run.py render "$PREVIEW"
+          id=$(python -c "import json,os;print(json.load(open(os.environ['PREVIEW']))['id'])")
+          git config user.name "finshorts-bot"
+          git config user.email "finshorts-bot@users.noreply.github.com"
+          git worktree add --detach /tmp/pv
+          cd /tmp/pv
+          if git fetch -q origin previews; then git checkout -q -B previews FETCH_HEAD; else git checkout -q --orphan previews && git rm -rfq .; fi
+          cp "$GITHUB_WORKSPACE/out/$id.mp4" "$GITHUB_WORKSPACE/out/${id}_preview.jpg" "$GITHUB_WORKSPACE/out/${id}_cover.jpg" .
+          git add -A && git commit -qm "preview: $id" && git push -q origin previews
       - uses: actions/upload-artifact@v5
         if: always()
         with:
@@ -61,7 +80,7 @@ jobs:
           if-no-files-found: ignore
           retention-days: 30
       - name: Commit state
-        if: always()
+        if: always() && env.PREVIEW == ''
         run: |
           git config user.name "finshorts-bot"
           git config user.email "finshorts-bot@users.noreply.github.com"
