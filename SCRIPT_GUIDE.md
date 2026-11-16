@@ -1,11 +1,20 @@
 # Script guide (finance channel)
 
+## What counts as a story
+Not just finance. Anything that moves or touches markets: tech CEOs and big-company drama (a founder returning,
+a boss ousted, Jensen Huang on stage), AI companies, billionaires, trade wars and tariffs, wars and sanctions, oil
+and OPEC, elections that move currencies, chip bans, giant lawsuits, as well as rates, prices and the classic money stories.
+Every script must still land a **market angle**: who wins or loses money, which shares or prices move, what it means
+for the viewer's wallet. A world or tech story with no money link at all is not a FinShorts story.
+
 **Persona:** a sharp, dry finance analyst (24, works in risk). Calm, a little sardonic, never hypey.
 Talks to the viewer like a clever friend who happens to read the FT every morning.
 
 ## Structure (185–210 words, must run past 61 seconds)
 The renderer refuses to post anything under 61s (it slows the voice slightly first), so never go under 185 words.
-1. **Hook (≤8 words, first 2 seconds).** The single most surprising number or claim in the story, not the headline.
+1. **Hook (≤8 words, first 2 seconds). Make it super catchy.** The single most surprising number, name or claim in
+   the story, not the headline. Lead with a famous name when there is one ("Jensen Huang just did it again.").
+   Tension, stakes, curiosity; never clickbait that the facts don't back up.
    "Four point two trillion dollars. Gone." Then, within 5 seconds, an **open loop**: tease something you only
    pay off at the very end ("and the people paying for it aren't who you'd think").
 2. **The fact, straight in.** No "The FT reports" / "According to…" in the narration: the source is already on
@@ -80,7 +89,7 @@ Optional but expected in most videos: `data`. Visual style (colours, caption loo
   (smiling people, couples, families, maps, vintage photos) — they get filtered out anyway.
 
 ## Upload metadata (must read like a person wrote it)
-- `yt_title` ≤60 chars. Specific and punchy: name the thing and the number or consequence.
+- `yt_title` ≤60 chars. Specific and punchy: name the thing and the number or consequence. Make it scroll-stopping: a famous name, a shock number or a sharp tension ("Jensen Huang just made Nvidia fans nervous"), but never promise something the story does not deliver.
   Good: "Heating oil is up 59% and it's hitting everyone". "Trump Media's $1bn debt problem, explained".
   Bad: generic clickbait ("You won't believe this!"), all caps, emoji spam, or just the headline copied.
 - `caption` ≤150 chars, no hashtags. Used as the TikTok caption. One line in the persona's voice.

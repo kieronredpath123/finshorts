@@ -20,10 +20,24 @@
         "https://www.economist.com/business/rss.xml"
       ],
       "BBC": [
-        "https://feeds.bbci.co.uk/news/business/rss.xml"
+        "https://feeds.bbci.co.uk/news/business/rss.xml",
+        "https://feeds.bbci.co.uk/news/technology/rss.xml",
+        "https://feeds.bbci.co.uk/news/world/rss.xml"
       ],
       "CNBC": [
-        "https://www.cnbc.com/id/100003114/device/rss/rss.html"
+        "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+        "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+        "https://www.cnbc.com/id/100727362/device/rss/rss.html"
+      ],
+      "The Guardian": [
+        "https://www.theguardian.com/business/rss",
+        "https://www.theguardian.com/technology/rss"
+      ],
+      "TechCrunch": [
+        "https://techcrunch.com/feed/"
+      ],
+      "The Verge": [
+        "https://www.theverge.com/rss/index.xml"
       ]
     },
     "keywords": {
@@ -43,7 +57,28 @@
         "plunge",
         "soar",
         "record",
-        "bubble"
+        "bubble",
+        "musk",
+        "huang",
+        "jensen",
+        "zuckerberg",
+        "altman",
+        "bezos",
+        "buffett",
+        "elon",
+        "ousted",
+        "fired",
+        "returns",
+        "comeback",
+        "billionaire",
+        "richest",
+        "war",
+        "sanctions",
+        "ban",
+        "banned",
+        "collapse",
+        "meltdown",
+        "bankrupt"
       ],
       "2": [
         "nvidia",
@@ -70,7 +105,45 @@
         "shares",
         "ipo",
         "profit",
-        "loss"
+        "loss",
+        "meta",
+        "samsung",
+        "tsmc",
+        "netflix",
+        "spacex",
+        "anthropic",
+        "deepmind",
+        "chips",
+        "chip",
+        "semiconductor",
+        "trade war",
+        "strike",
+        "shutdown",
+        "hack",
+        "lawsuit",
+        "sued",
+        "antitrust",
+        "scandal",
+        "resigns",
+        "steps down",
+        "acquire",
+        "takeover",
+        "cut",
+        "surge",
+        "tumble",
+        "shock",
+        "biggest",
+        "worst",
+        "first time",
+        "trump",
+        "xi ",
+        "putin",
+        "opec",
+        "saudi",
+        "ukraine",
+        "iran",
+        "taiwan",
+        "election"
       ],
       "1": [
         "china",
@@ -80,10 +153,17 @@
         "market",
         "investor",
         "ceo",
-        "deal",
         "merger",
         "growth",
-        "warning"
+        "warning",
+        "cook",
+        "nadella",
+        "pichai",
+        "robot",
+        "launch",
+        "deal",
+        "job",
+        "price"
       ]
     },
     "avoid": [
@@ -99,14 +179,28 @@
       "lex ",
       "weekend",
       "how to spend it",
-      "review"
+      "review",
+      "football",
+      "cricket",
+      "rugby",
+      "tennis",
+      "celebrity",
+      "royal",
+      "murder",
+      "killed",
+      "weather",
+      "recipe",
+      "horoscope",
+      "deals of the week",
+      "gift guide",
+      "how to watch"
     ],
     "hashtags_base": [
       "finance",
       "news",
       "shorts",
       "money",
-      "investing"
+      "stockmarket"
     ],
     "slots": [
       7,
@@ -137,6 +231,43 @@
         "then": "all",
         "_note": "Set enabled=true and start_date=YYYY-MM-DD when the Upload-Post plan is upgraded. First 14 days post only at 07/12/20, then every slot. Check views/video before the ramp ends; extend the ramp days if they're dropping."
       }
-    }
+    },
+    "market_terms": [
+      "market",
+      "stock",
+      "shares",
+      "investor",
+      "billion",
+      "million",
+      "trillion",
+      "price",
+      "prices",
+      "profit",
+      "revenue",
+      "sales",
+      "valuation",
+      "worth",
+      "economy",
+      "economic",
+      "trade",
+      "tariff",
+      "oil",
+      "gas",
+      "bank",
+      "rate",
+      "inflation",
+      "jobs",
+      "layoffs",
+      "company",
+      "firm",
+      "deal",
+      "ipo",
+      "crypto",
+      "bitcoin",
+      "$",
+      "£",
+      "€",
+      "%"
+    ]
   }
 }

@@ -26,8 +26,8 @@ The cloud session's network can't reach RSS, TTS or image hosts, which is why re
    Also skip any id already in `scripts/finance/`. Read `state/finance/strategy.md` (if present): its
    "Lean into" / "Avoid" notes come from real performance data and should steer which story you pick and
    which hook type you use, but never override the hard rules below or the hook rotation.
-2. Pick the best unused candidate (high score, money-in-your-pocket angle, varied topic and source
-   versus the last few files in `scripts/finance/`). Avoid opinion pieces, obituaries, pure politics,
+2. Pick the best unused candidate (high score, catchy story with a clear market angle (finance, tech CEOs, big companies, AI, world events that move markets), varied topic and source
+   versus the last few files in `scripts/finance/`). Avoid opinion pieces, obituaries, politics or world news with no market link,
    or anything you can't explain from the headline + summary alone.
    If candidates.json is older than ~6h or empty, trigger ingest (`gh workflow run ingest` if available)
    or pick from what is there; never invent a story.

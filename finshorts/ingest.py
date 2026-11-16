@@ -35,6 +35,13 @@ def score(ch, title, summary):
         s += 2  # numbers in the headline make good hooks
     if "?" in title:
         s -= 1
+    # every story needs a market angle: world/tech items with no money link sink
+    terms = ch.get("market_terms")
+    if terms and not any(t in text for t in terms):
+        s -= 5
+    # catchy: a named person or a dramatic verb in the headline itself
+    if re.search(r"\b(ousted|fired|returns|comeback|bans?|sues|collapse|plunge|soar|surge|tumble|record|biggest|worst|richest)\b", title.lower()):
+        s += 2
     if any(a in text for a in ch["avoid"]):
         s -= 10
     return s
