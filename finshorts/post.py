@@ -134,7 +134,9 @@ def post(vid, channel_name, visibility=None, platforms=None):
     req = body.get("request_id")
     job = body.get("job_id")
     print(f"[{vid}] submitted to {platforms} ({visibility}) request_id={req} job_id={job}")
-    status = wait(req) if req else ({"status": "scheduled", "job_id": job} if job else body)
+    scheduled = any(k == "scheduled_date" for k, _ in data)
+    status = ({"status": "scheduled", "job_id": job, "request_id": req} if scheduled
+              else wait(req) if req else ({"status": "scheduled", "job_id": job} if job else body))
     sd = state_dir(channel_name)
     posted = read_json(sd / "posted.json", {})
     results = [{k: r.get(k) for k in ("platform", "success", "platform_post_id", "post_url", "error_message")}
