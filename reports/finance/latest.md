@@ -1,12 +1,12 @@
 # FinShorts analytics
 
-_Updated 2026-11-16 10:07 UTC. Figures come from Upload-Post; very new videos often show few or no numbers yet._
+_Updated 2026-11-16 11:41 UTC. Figures come from Upload-Post; very new videos often show few or no numbers yet._
 
 ## Monetisation progress
 
 **YouTube Partner Program (Shorts route)** 
 - Subscribers: 4 / 1,000 `░░░░░░░░░░░░░░░░░░░░` 0.4%
-- Views, last 90 days: 294 / 10.00M `░░░░░░░░░░░░░░░░░░░░` 0.00%  (sum of our videos' views; channel totals lag a few days)
+- Views, last 90 days: 304 / 10.00M `░░░░░░░░░░░░░░░░░░░░` 0.00%  (sum of our videos' views; channel totals lag a few days)
 
 **TikTok Creator Rewards** 
 - Followers: 3 / 10.0k `░░░░░░░░░░░░░░░░░░░░` 0.0%
@@ -16,7 +16,7 @@ _Updated 2026-11-16 10:07 UTC. Figures come from Upload-Post; very new videos of
 
 | Video | Age | Views | Likes | Avg watch | New followers |
 |---|---|---|---|---|---|
-| [Why 2026's biggest IPOs lost people money](https://www.tiktok.com/@finshorts60/video/7708699291518258465) | 0.0d | 2 | 1 | 27s (42%) | 0 |
+| [Why 2026's biggest IPOs lost people money](https://www.tiktok.com/@finshorts60/video/7708699291518258465) | 0.1d | 2 | 1 | 28s (43%) | 0 |
 
 _Need at least 3 videos older than a day on tiktok before comparing what works._
 
@@ -24,10 +24,10 @@ _Need at least 3 videos older than a day on tiktok before comparing what works._
 
 | Video | Age | Views | Likes | Avg watch | New followers |
 |---|---|---|---|---|---|
-| [Nvidia investors with $2bn want Jensen Huang back](https://www.youtube.com/watch?v=t8Wmvet75jU) | 0.5d | 200 | 2 | n/a | n/a |
-| [Trump Media's $1bn debt problem, explained](https://www.youtube.com/watch?v=kdMEPwXigos) | 0.6d | 80 | 3 | n/a | n/a |
-| [New World shares crash 47% after an 80% off share sale](https://www.youtube.com/watch?v=XqizNVFmGYw) | 0.1d | 12 | 3 | n/a | n/a |
-| [Why 2026's biggest IPOs lost people money](https://www.youtube.com/watch?v=QBx2LBtcopM) | 0.0d | 2 | 1 | n/a | n/a |
+| [Nvidia investors with $2bn want Jensen Huang back](https://www.youtube.com/watch?v=t8Wmvet75jU) | 0.6d | 200 | 2 | n/a | n/a |
+| [Trump Media's $1bn debt problem, explained](https://www.youtube.com/watch?v=kdMEPwXigos) | 0.6d | 81 | 3 | n/a | n/a |
+| [New World shares crash 47% after an 80% off share sale](https://www.youtube.com/watch?v=XqizNVFmGYw) | 0.2d | 16 | 3 | n/a | n/a |
+| [Why 2026's biggest IPOs lost people money](https://www.youtube.com/watch?v=QBx2LBtcopM) | 0.1d | 7 | 1 | n/a | n/a |
 
 _Need at least 3 videos older than a day on youtube before comparing what works._
 
