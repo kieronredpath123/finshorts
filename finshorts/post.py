@@ -30,10 +30,13 @@ def current_slot(ch, now=None):
     """The peak-hour slot (London time) this run is aimed at: the next slot within 90 minutes."""
     now = now or datetime.now(ZoneInfo("Europe/London"))
     mins = now.hour * 60 + now.minute
-    for h in ch.get("slots", []):
-        if -30 <= h * 60 - mins <= 90:
-            return h
-    return None
+    slots = ch.get("slots", [])
+    # prefer the next upcoming slot (17:17 run -> 18:00, not the 17:00 that just passed)
+    ahead = [h for h in slots if 0 <= h * 60 - mins <= 90]
+    if ahead:
+        return min(ahead)
+    behind = [h for h in slots if -30 <= h * 60 - mins < 0]
+    return max(behind) if behind else None
 
 
 def platforms_for(ch, now=None):

@@ -206,34 +206,64 @@
       7,
       12,
       15,
+      17,
       18,
       20,
-      22
+      22,
+      23
     ],
     "platform_schedule": {
       "youtube": {
         "enabled": true,
-        "slots": "all"
+        "slots": [
+          7,
+          12,
+          15,
+          18,
+          20,
+          22
+        ]
       },
       "tiktok": {
         "enabled": true,
         "start_date": "2026-11-16",
         "ramp": [
           {
-            "days": 14,
+            "days": 1,
             "slots": [
               7,
               12,
               20
+            ]
+          },
+          {
+            "days": 13,
+            "slots": [
+              12,
+              17,
+              23
+            ]
+          },
+          {
+            "days": 14,
+            "slots": [
+              7,
+              12,
+              17,
+              20,
+              23
             ]
           }
         ],
         "then": [
           7,
           12,
-          20
+          15,
+          17,
+          20,
+          23
         ],
-        "_note": "TikTok stays at 3/day (07, 12, 20) until Kieron asks to change it (his call, 2026-11-16). To go to all six, set then to \"all\"."
+        "_note": "Kieron's plan (2026-11-16): 16 Nov 07/12/20; 17-29 Nov 3/day on US-aligned times (12, 17, 23 UK = 7am, noon, 6pm ET); 30 Nov-13 Dec 5/day; from 14 Dec 6/day. 17 and 23 are TikTok-only slots with their own videos."
       }
     },
     "market_terms": [
