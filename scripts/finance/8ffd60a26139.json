@@ -1,0 +1,106 @@
+{
+  "id": "8ffd60a26139",
+  "source": "CNBC",
+  "headline": "Prediction market odds for Tesla-SpaceX merger by April 2027 top 60%",
+  "url": "https://www.cnbc.com/2026/11/16/prediction-market-odds-for-tesla-spacex-merger-by-april-2027-top-60percent.html",
+  "title_card": "Will Elon Musk really merge Tesla and SpaceX?",
+  "hook_type": "name_number",
+  "script": "Elon Musk's merger odds just more than doubled. Bettors now think Tesla and SpaceX could become one company. And the people with the most riding on it aren't the gamblers. On prediction markets, the odds of a Tesla SpaceX merger by April twenty twenty seven have jumped to sixty two percent. Last Thursday they were twenty seven. A massive swing, driven by growing speculation that Musk's two companies will integrate. Why would anyone bet on that? Because one man runs both. Rockets, satellites, cars, robots. Fold them together and you get one giant Musk company instead of two. Here's my take. A prediction market is not a board vote. It's people with money guessing. Sixty two percent still means nearly four in ten think it won't happen by then. So why should you care? Tesla is a huge stock market name, held by plenty of index funds and pensions. A merger would change what those shareholders actually own. So who has the most riding on it? Not the bettors. Ordinary Tesla shareholders, quite possibly including your pension. Watch for anything official from either board. Until then, it's a bet, not a deal. And that's why the odds matter. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {
+      "at": "April",
+      "big": "Apr 2027",
+      "small": "merger deadline bet"
+    },
+    {
+      "at": "four",
+      "big": "38%",
+      "small": "still betting no"
+    },
+    {
+      "at": "board",
+      "big": "NOT A DEAL",
+      "small": "just speculation so far"
+    }
+  ],
+  "data": [
+    {
+      "at": "jumped",
+      "kind": "compare",
+      "title": "Odds of a Tesla-SpaceX merger",
+      "items": [
+        {
+          "label": "Last Thursday",
+          "value": 27,
+          "display": "27%"
+        },
+        {
+          "label": "Now",
+          "value": 62,
+          "display": "62%"
+        }
+      ]
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Elon Musk official portrait",
+      "type": "person",
+      "at": "Elon"
+    },
+    {
+      "q": "Tesla headquarters",
+      "type": "entity",
+      "at": "Tesla"
+    },
+    {
+      "q": "SpaceX headquarters Hawthorne",
+      "type": "entity",
+      "at": "SpaceX"
+    },
+    {
+      "q": "betting odds screen",
+      "type": "thing",
+      "at": "prediction"
+    },
+    {
+      "q": "Falcon 9 rocket launch",
+      "type": "thing",
+      "at": "Rockets"
+    },
+    {
+      "q": "Starlink satellite",
+      "type": "thing",
+      "at": "satellites"
+    },
+    {
+      "q": "Tesla Model Y car",
+      "type": "thing",
+      "at": "cars"
+    },
+    {
+      "q": "Tesla Optimus robot",
+      "type": "thing",
+      "at": "robots"
+    },
+    {
+      "q": "stock market trading screen",
+      "type": "thing",
+      "at": "stock"
+    },
+    {
+      "q": "pension savings jar",
+      "type": "thing",
+      "at": "pension"
+    }
+  ],
+  "yt_title": "Elon Musk's Tesla-SpaceX merger odds just hit 62%",
+  "caption": "Bettors went from 27% to 62% on a Tesla SpaceX merger in a few days. Still a bet, not a deal.",
+  "description": "Prediction market odds of Tesla and SpaceX merging by April 2027 jumped from 27% to 62% since Thursday.\nIf it happens, Tesla shareholders end up owning something very different. Would you want rockets in your pension?",
+  "hashtags": [
+    "elonmusk",
+    "tesla",
+    "spacex",
+    "predictionmarkets"
+  ]
+}
