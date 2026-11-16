@@ -303,6 +303,7 @@ def report(ch_name):
             L.append(f"- Pace: {'; '.join(pace)}")
         L.append("")
 
+    progress_email(ch_name, mon)
     insights = {"updated": now.isoformat(timespec="seconds"), "monetisation": mon, "platforms": {}}
     for p, rows in sorted(rows_by_p.items()):
         mature = [r for r in rows if r["age_h"] >= 24]
@@ -340,3 +341,62 @@ def report(ch_name):
     write_json(ad / "insights.json", insights)
     print(text)
     return text
+
+
+# ---------------------------------------------------------------- weekly progress score + email
+
+def _pcts(m):
+    fp = min(1.0, (m["followers"] or 0) / m["followers_goal"])
+    vp = min(1.0, (m["views"] or 0) / m["views_goal"])
+    return {"followers_pct": round(fp * 100, 4), "views_pct": round(vp * 100, 4),
+            "overall_pct": round((fp + vp) / 2 * 100, 4),
+            "followers": m["followers"], "views": m["views"]}
+
+
+def _pct(x):
+    if x == 0:
+        return "0%"
+    if x < 0.01:
+        return "<0.01%"
+    return f"{x:.1f}%" if x >= 1 else f"{x:.2f}%"
+
+
+def _delta(now, before):
+    d = now - before
+    return ("up " if d > 0 else "down " if d < 0 else "no change") + (_pct(abs(d)) if d else "")
+
+
+def progress_email(ch_name, mon):
+    """Monetisation score (average of the two requirements, each capped at 100%) logged daily, plus the
+    Sunday email text comparing with a week earlier: reports/<ch>/weekly_email.md."""
+    ch = channel(ch_name)
+    ad = _adir(ch_name)
+    prog = read_json(ad / "progress.json", {})
+    today = date.today()
+    prog[today.isoformat()] = {p: _pcts(m) for p, m in mon.items()}
+    write_json(ad / "progress.json", prog)
+    # last week's figure: the newest entry at least 6 days old
+    old = [d for d in prog if (today - date.fromisoformat(d)).days >= 6]
+    prev = prog[max(old)] if old else None
+    lines = [f"Subject: {ch['name']} monetisation: week to {today:%d %b}", ""]
+    for p, m in mon.items():
+        cur = prog[today.isoformat()][p]
+        name = NAMES.get(p, p)
+        line = f"{name}: {_pct(cur['overall_pct'])} of the way to monetised"
+        if prev and p in prev:
+            line += f" (last week {_pct(prev[p]['overall_pct'])}, {_delta(cur['overall_pct'], prev[p]['overall_pct'])})"
+        else:
+            line += " (first week, no comparison yet)"
+        lines.append(line)
+        f_prev = f", was {_fmt(prev[p]['followers'])}" if prev and p in prev else ""
+        v_prev = f", was {_fmt(prev[p]['views'])}" if prev and p in prev else ""
+        lines.append(f"  {m['followers_word'].capitalize()}: {_fmt(m['followers'])} of {_fmt(m['followers_goal'])}"
+                     f" ({_pct(cur['followers_pct'])}{f_prev})")
+        lines.append(f"  Views, last {m['window_days']} days: {_fmt(m['views'])} of {_fmt(m['views_goal'])}"
+                     f" ({_pct(cur['views_pct'])}{v_prev})")
+        lines.append("")
+    lines.append("The % is the average of the two requirements (followers and views), each capped at 100%. "
+                 "You're monetised when both hit 100%.")
+    rdir = ROOT / "reports" / ch_name
+    rdir.mkdir(parents=True, exist_ok=True)
+    (rdir / "weekly_email.md").write_text("\n".join(lines) + "\n")

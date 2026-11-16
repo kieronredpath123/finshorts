@@ -1,6 +1,6 @@
 # FinShorts analytics
 
-_Updated 2026-11-16 09:59 UTC. Figures come from Upload-Post; very new videos often show few or no numbers yet._
+_Updated 2026-11-16 10:05 UTC. Figures come from Upload-Post; very new videos often show few or no numbers yet._
 
 ## Monetisation progress
 
