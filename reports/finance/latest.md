@@ -1,6 +1,6 @@
 # FinShorts analytics
 
-_Updated 2026-11-16 11:48 UTC. Figures come from Upload-Post; very new videos often show few or no numbers yet._
+_Updated 2026-11-16 12:21 UTC. Figures come from Upload-Post; very new videos often show few or no numbers yet._
 
 ## Monetisation progress
 
@@ -10,7 +10,7 @@ _Updated 2026-11-16 11:48 UTC. Figures come from Upload-Post; very new videos of
 
 **YouTube Partner Program (Shorts route)** 
 - Subscribers: 4 / 1,000 `░░░░░░░░░░░░░░░░░░░░` 0.4%
-- Views, last 90 days: 304 / 10.00M `░░░░░░░░░░░░░░░░░░░░` 0.00%  (sum of our videos' views; channel totals lag a few days)
+- Views, last 90 days: 307 / 10.00M `░░░░░░░░░░░░░░░░░░░░` 0.00%  (sum of our videos' views; channel totals lag a few days)
 
 **TikTok Creator Rewards** 
 - Followers: 3 / 10.0k `░░░░░░░░░░░░░░░░░░░░` 0.0%
@@ -28,10 +28,11 @@ _Need at least 3 videos older than a day on tiktok before comparing what works._
 
 | Video | Age | Views | Likes | Avg watch | New followers |
 |---|---|---|---|---|---|
-| [Nvidia investors with $2bn want Jensen Huang back](https://www.youtube.com/watch?v=t8Wmvet75jU) | 0.6d | 200 | 2 | n/a | n/a |
+| [Nvidia investors with $2bn want Jensen Huang back](https://www.youtube.com/watch?v=t8Wmvet75jU) | 0.6d | 203 | 2 | n/a | n/a |
 | [Trump Media's $1bn debt problem, explained](https://www.youtube.com/watch?v=kdMEPwXigos) | 0.7d | 81 | 3 | n/a | n/a |
 | [New World shares crash 47% after an 80% off share sale](https://www.youtube.com/watch?v=XqizNVFmGYw) | 0.2d | 16 | 3 | n/a | n/a |
 | [Why 2026's biggest IPOs lost people money](https://www.youtube.com/watch?v=QBx2LBtcopM) | 0.1d | 7 | 1 | n/a | n/a |
+| [Italy just fined Meta $887m over your photos](https://www.youtube.com/watch?v=MnxZtLExRK0) | 0.0d | 0 | 0 | n/a | n/a |
 
 _Need at least 3 videos older than a day on youtube before comparing what works._
 
