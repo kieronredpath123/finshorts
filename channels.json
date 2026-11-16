@@ -228,8 +228,12 @@
             ]
           }
         ],
-        "then": "all",
-        "_note": "Set enabled=true and start_date=YYYY-MM-DD when the Upload-Post plan is upgraded. First 14 days post only at 07/12/20, then every slot. Check views/video before the ramp ends; extend the ramp days if they're dropping."
+        "then": [
+          7,
+          12,
+          20
+        ],
+        "_note": "TikTok stays at 3/day (07, 12, 20) until Kieron asks to change it (his call, 2026-11-16). To go to all six, set then to \"all\"."
       }
     },
     "market_terms": [
