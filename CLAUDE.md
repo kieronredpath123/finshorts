@@ -39,7 +39,7 @@ The cloud session's network can't reach RSS, TTS or image hosts, which is why re
    companies first (e.g. Donald Trump, Nvidia HQ), then concrete objects matching the narration.
    Each visual has an `at` word (spoken in the script) so the picture appears exactly when it's mentioned.
    Every script needs an original take (opinion + why it matters + what's next), a `hook_type` different from the
-   last two scripts, and usually 1–2 `data` cards built only from figures in the headline/summary.
+   last two scripts, a face-first opening (famous name in the first words, that person as visuals[0], title_card = the payoff question; no bare-number openers), and usually 1–2 `data` cards built only from figures in the headline/summary.
 4. Validate: `python -c "import json;d=json.load(open('scripts/finance/<id>.json'));print(len(d['script'].split()))"`.
 5. Commit "script: <title_card>" and push to `main`. The push starts the `produce` workflow. Done.
 

@@ -35,10 +35,23 @@ YouTube and TikTok demonetise "reused/unoriginal" content. Every script must add
 - **What happens next:** the one thing to watch, and what it would mean either way.
 At most ~30% of the script may restate the news; the rest is explanation, consequence and the take.
 
+## Face-first opening (TEST from 2026-11-16, judge after 3-4 TikToks)
+TikTok data: a bare-number opener ("One hundred and sixty five thousand people...") lost 52% of viewers by second 2
+(average watch 5.7s of 66s). So every video now opens like this, whatever the hook type:
+- **First words = a famous name** doing something, e.g. "Elon Musk wants this man back." / "Jensen Huang just lost
+  his job." If the story has no famous person, lead with the best-known name in it (the company boss, the
+  country's leader, the company itself: "Meta just got fined...").
+- **visuals[0] = that person's photo** (`type: person`, or `entity` if it's a company), with `at` = the name in the
+  first sentence. It is on screen from frame one (the renderer moves the first person visual to the front if needed).
+- **`title_card` = the payoff question**, shown on screen from the first frame: "Why does Musk want Huang back?"
+  The narration answers it at the end.
+- **Never open on a bare number or statistic.** Numbers go in sentence two or a data card.
+
 ## Hook types (rotate — never use the same type as the previous script in scripts/finance/)
-Set `"hook_type"` to one of: `number` ("Fifty nine percent."), `question` ("Why would anyone sell at 80% off?"),
-`contrarian` ("Everyone's panicking about the wrong thing."), `you` ("Your heating bill just picked a fight."),
-`consequence` ("Someone's about to sell a lot of bitcoin."). Check the last two scripts' `hook_type` and pick a different one.
+Set `"hook_type"` to one of these, every one led by a name/face (see above): `name_number` ("Jensen Huang just
+lost Nvidia fifty billion dollars."), `question` ("Why does Elon Musk want this man back?"), `contrarian`
+("Everyone thinks Mark Zuckerberg got off lightly. He didn't."), `you` ("Tim Cook just made your next iPhone dearer."),
+`consequence` ("Elon Musk is about to sell a lot of Tesla."). Check the last two scripts' `hook_type` and pick a different one.
 
 ## Data cards (most videos should have 1–2)
 `"data"` is a list of on-screen charts built ONLY from figures in the headline/summary — never invented, never estimated:
@@ -65,7 +78,7 @@ If the story has no usable numbers, omit `data`. A card hides callouts while it'
 ## JSON fields
 Required: `id, source, headline, url, title_card, hook_type, script, callouts, visuals, yt_title, caption, description, hashtags`.
 Optional but expected in most videos: `data`. Visual style (colours, caption look, layout) rotates automatically.
-- `title_card` ≤70 chars, punchier than the headline, shown for the first 3 seconds.
+- `title_card` ≤70 chars: the payoff question the video answers, naming the person, shown from the first frame for 3 seconds.
 - `callouts` 2–4 items: `at` = a word that is actually spoken (first occurrence after the previous callout),
   `big` ≤10 chars (e.g. "-$4.2tn", "4.75%"), `small` ≤24 chars.
 - `visuals` 6–10 items **in the order the script mentions them**. Every picture must be obviously about this story.

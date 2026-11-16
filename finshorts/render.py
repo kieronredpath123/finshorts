@@ -349,6 +349,12 @@ def render(script_path, channel_name):
     starts = plan_segments(words, dur)
     nseg = len(starts)
     queries = sc.get("visuals") or [sc["headline"]]
+    # hook test (Kieron, 2026-11-16): a famous face must be on screen from frame one
+    if queries and isinstance(queries[0], dict) and queries[0].get("type") not in ("person", "gov"):
+        face = next((i for i, v in enumerate(queries) if isinstance(v, dict) and v.get("type") == "person"), None)
+        if face is not None:
+            queries = [dict(queries[face], at="")] + queries[:face] + queries[face + 1:]
+            print(f"  moved face visual '{queries[0].get('q')}' to frame one")
     sd = state_dir(channel_name)
     seen = read_json(sd / "images_used.json", [])
     print(f"[{vid}] {nseg} cuts timed to the narration; fetching images for {len(queries)} visuals…")
