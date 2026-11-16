@@ -1,0 +1,33 @@
+# FinShorts analytics
+
+_Updated 2026-11-16 09:59 UTC. Figures come from Upload-Post; very new videos often show few or no numbers yet._
+
+## Monetisation progress
+
+**YouTube Partner Program (Shorts route)** 
+- Subscribers: 4 / 1,000 `░░░░░░░░░░░░░░░░░░░░` 0.4%
+- Views, last 90 days: 0 / 10.00M `░░░░░░░░░░░░░░░░░░░░` 0.00%  (channel daily views (30 of 90 days recorded))
+
+**TikTok Creator Rewards** 
+- Followers: 3 / 10.0k `░░░░░░░░░░░░░░░░░░░░` 0.0%
+- Views, last 30 days: 0 / 100.0k `░░░░░░░░░░░░░░░░░░░░` 0.00%  (channel daily views (30 of 30 days recorded))
+
+## TikTok: videos
+
+| Video | Age | Views | Likes | Avg watch | New followers |
+|---|---|---|---|---|---|
+| [Why 2026's biggest IPOs lost people money](https://www.tiktok.com/@finshorts60/video/7708699291518258465) | 0.0d | 2 | 1 | 34s (52%) | 0 |
+
+_Need at least 3 videos older than a day on tiktok before comparing what works._
+
+## YouTube: videos
+
+| Video | Age | Views | Likes | Avg watch | New followers |
+|---|---|---|---|---|---|
+| [Nvidia investors with $2bn want Jensen Huang back](https://www.youtube.com/watch?v=t8Wmvet75jU) | 0.5d | 200 | 2 | n/a | n/a |
+| [Trump Media's $1bn debt problem, explained](https://www.youtube.com/watch?v=kdMEPwXigos) | 0.6d | 80 | 3 | n/a | n/a |
+| [New World shares crash 47% after an 80% off share sale](https://www.youtube.com/watch?v=XqizNVFmGYw) | 0.1d | 12 | 3 | n/a | n/a |
+| [Why 2026's biggest IPOs lost people money](https://www.youtube.com/watch?v=QBx2LBtcopM) | 0.0d | 2 | 1 | n/a | n/a |
+
+_Need at least 3 videos older than a day on youtube before comparing what works._
+
