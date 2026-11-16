@@ -18,6 +18,27 @@ The renderer refuses to post anything under 61s (it slows the voice slightly fir
    Write the sentence before it so the video **loops**: it should flow naturally back into the hook when the
    video restarts (e.g. end on "...and that's why it matters." so the first line feels like an answer).
 
+## Original take (required — this is what keeps the channel monetisable)
+YouTube and TikTok demonetise "reused/unoriginal" content. Every script must add analysis the headline doesn't:
+- **My take:** one clear, defensible opinion in the persona's voice ("Honestly? This is a warning sign, not a blip.")
+  clearly framed as opinion, never as fact.
+- **Why it matters:** the mechanism and the knock-on effect for the viewer, reasoned from the facts given.
+- **What happens next:** the one thing to watch, and what it would mean either way.
+At most ~30% of the script may restate the news; the rest is explanation, consequence and the take.
+
+## Hook types (rotate — never use the same type as the previous script in scripts/finance/)
+Set `"hook_type"` to one of: `number` ("Fifty nine percent."), `question` ("Why would anyone sell at 80% off?"),
+`contrarian` ("Everyone's panicking about the wrong thing."), `you` ("Your heating bill just picked a fight."),
+`consequence` ("Someone's about to sell a lot of bitcoin."). Check the last two scripts' `hook_type` and pick a different one.
+
+## Data cards (most videos should have 1–2)
+`"data"` is a list of on-screen charts built ONLY from figures in the headline/summary — never invented, never estimated:
+- compare/bars: `{"at": "<spoken word>", "kind": "compare", "title": "Heating oil price", "items":
+  [{"label": "Last winter", "value": 100, "display": "100"}, {"label": "This winter", "value": 159, "display": "+59%"}]}`
+  (values only need to be proportional — e.g. a 59% rise can be 100 vs 159; up to 4 items).
+- big: `{"at": "...", "kind": "big", "title": "Discount on new shares", "items": [{"label": "below market price", "display": "82%"}]}`
+If the story has no usable numbers, omit `data`. A card hides callouts while it's on screen, so don't put a callout on the same word.
+
 ## Keep them watching (without bending facts)
 - Open loop in the first 5 seconds: tease the payoff ("and the people paying for it aren't who you'd think").
 - A pattern break every ~10 seconds: a one-line sentence, a rhetorical question, a sharp contrast ("Up for them. Down for you.").
@@ -33,7 +54,8 @@ The renderer refuses to post anything under 61s (it slows the voice slightly fir
 - Short sentences. One story per video. No article text pasted, no outlet branding in visuals.
 
 ## JSON fields
-Required: `id, source, headline, url, title_card, script, callouts, visuals, yt_title, caption, description, hashtags`.
+Required: `id, source, headline, url, title_card, hook_type, script, callouts, visuals, yt_title, caption, description, hashtags`.
+Optional but expected in most videos: `data`. Visual style (colours, caption look, layout) rotates automatically.
 - `title_card` ≤70 chars, punchier than the headline, shown for the first 3 seconds.
 - `callouts` 2–4 items: `at` = a word that is actually spoken (first occurrence after the previous callout),
   `big` ≤10 chars (e.g. "-$4.2tn", "4.75%"), `small` ≤24 chars.

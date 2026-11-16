@@ -22,6 +22,25 @@ XFADE = 0.0                   # hard cut on the word (Kieron prefers a static sw
 MIN_DUR = 61.0         # TikTok Creator Rewards needs videos over 60s
 
 
+# Visual styles rotate video to video so the channel never looks like one template.
+STYLES = [
+    {"name": "gold",  "accent": "#FFC400", "cap_y": 1130, "case": "upper", "hl": "color",     "title": "panel", "grade": "none", "weight": "Black"},
+    {"name": "mint",  "accent": "#2EE59D", "cap_y": 1340, "case": "upper", "hl": "box",       "title": "bar",   "grade": "cool", "weight": "Black"},
+    {"name": "coral", "accent": "#FF5A5F", "cap_y": 980,  "case": "upper", "hl": "underline", "title": "light", "grade": "warm", "weight": "Black"},
+    {"name": "ice",   "accent": "#4FC3F7", "cap_y": 1180, "case": "title", "hl": "color",     "title": "bar",   "grade": "mono", "weight": "ExtraBold"},
+    {"name": "lilac", "accent": "#B388FF", "cap_y": 1260, "case": "upper", "hl": "box",       "title": "panel", "grade": "none", "weight": "ExtraBold"},
+]
+ST = dict(STYLES[0])
+
+
+def pick_style(channel_name, vid):
+    """Rotate through STYLES by how many videos the channel has made, so consecutive videos always differ."""
+    n = len(read_json(state_dir(channel_name) / "used.json", []))
+    st = dict(STYLES[n % len(STYLES)])
+    st["accent_rgb"] = hex2rgb(st["accent"])
+    return st
+
+
 def hex2rgb(h):
     h = h.lstrip("#")
     return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
@@ -80,7 +99,15 @@ def panel(lines_spec, pad=34, radius=28, alpha=150):
 
 def title_layer(text):
     lines, f, _ = wrap(text.upper(), "Black", 70, SAFE_W - 80)
-    return panel([(ln, f, (255, 255, 255)) for ln in lines])
+    mode = ST.get("title", "panel")
+    if mode == "panel":
+        return panel([(ln, f, (255, 255, 255)) for ln in lines])
+    im = panel([(ln, f, (12, 12, 12)) for ln in lines], alpha=0)
+    bg = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    fill = ST["accent_rgb"] + (255,) if mode == "bar" else (250, 250, 250, 240)
+    ImageDraw.Draw(bg).rounded_rectangle([0, 0, im.width - 1, im.height - 1], 10 if mode == "bar" else 28, fill=fill)
+    bg.alpha_composite(im)
+    return bg
 
 
 def callout_layer(big, small, accent):
@@ -118,27 +145,84 @@ def chunk_words(words):
 
 
 def caption_layer(ws, active, accent):
-    texts = [re.sub(r"[.,;:!?\"]+$", "", w["w"]).upper() for w in ws]
+    raw = [re.sub(r"[.,;:!?\"]+$", "", w["w"]) for w in ws]
+    texts = [t.upper() for t in raw] if ST.get("case") == "upper" else [t[:1].upper() + t[1:] for t in raw]
+    weight, hl = ST.get("weight", "Black"), ST.get("hl", "color")
+    grow = 1.12 if hl == "color" else 1.0
     size = CAP_SIZE
     while True:
-        fn, fa = font("Black", size), font("Black", int(size * 1.12))
+        fn, fa = font(weight, size), font(weight, int(size * grow))
         space = text_w(" ", fn) or 22
         widths = [text_w(t, fa if i == active else fn, 5) for i, t in enumerate(texts)]
         total = sum(widths) + space * (len(texts) - 1)
-        if total <= SAFE_W or size < 48:
+        if total <= SAFE_W - 30 or size < 48:
             break
         size -= 4
-    hgt = int(size * 1.6)
+    hgt = int(size * 1.8)
     im = Image.new("RGBA", (W, hgt), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     x = (W - total) / 2
-    base = hgt * 0.72
+    base = hgt * 0.68
     for i, t in enumerate(texts):
         f = fa if i == active else fn
-        fill = accent if i == active else (255, 255, 255)
-        d.text((x - f.getbbox(t, stroke_width=5)[0], base), t, font=f, fill=fill, anchor="ls",
-               stroke_width=5, stroke_fill=(0, 0, 0))
+        l, tp, r, bt = f.getbbox(t, stroke_width=5, anchor="ls")
+        fill = (255, 255, 255)
+        if i == active and hl == "color":
+            fill = accent
+        elif i == active and hl == "box":
+            d.rounded_rectangle([x - 12, base + tp - 10, x + (r - l) + 12, base + bt + 8], 14, fill=accent + (255,))
+            fill = (12, 12, 12)
+        elif i == active and hl == "underline":
+            d.rectangle([x, base + 14, x + (r - l), base + 26], fill=accent + (255,))
+        stroke = 0 if (i == active and hl == "box") else 5
+        d.text((x - l, base), t, font=f, fill=fill, anchor="ls", stroke_width=stroke, stroke_fill=(0, 0, 0))
         x += widths[i] + space
+    return im
+
+
+# ---------- data cards (charts drawn from the story's own figures) ----------
+
+def data_card(card, accent, prog):
+    """card: {"kind": "bars"|"compare"|"big", "title", "items": [{"label","value","display"}]}. prog 0..1 animates bars."""
+    pad, w = 46, SAFE_W
+    title = (card.get("title") or "").upper()
+    ft, fl, fv = font("SemiBold", 44), font("SemiBold", 44), font("Black", 74)
+    items = card.get("items", [])[:4]
+    kind = card.get("kind", "bars")
+    if kind == "big" or len(items) == 1:
+        it = items[0] if items else {"display": "", "label": ""}
+        lb, fb, _ = wrap(str(it.get("display", "")), "Black", 210, w - pad * 2, 80)
+        ls, fs, _ = wrap(str(it.get("label", "")).upper(), "SemiBold", 44, w - pad * 2, 28)
+        spec = ([(title, ft, (200, 200, 210))] if title else []) + [(ln, fb, accent) for ln in lb] + \
+               [(ln, fs, (240, 240, 240)) for ln in ls]
+        im = panel(spec, pad=pad, alpha=215)
+        if prog < 1:
+            k = 0.85 + 0.15 * (1 - (1 - prog) ** 3)
+            im = im.resize((max(1, int(im.width * k)), max(1, int(im.height * k))))
+        return im
+    row_h = 170
+    h = pad * 2 + (70 if title else 0) + row_h * len(items)
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0, 0, w - 1, h - 1], 28, fill=(6, 8, 16, 215))
+    y = pad
+    if title:
+        d.text((pad, y), title, font=ft, fill=(200, 200, 210))
+        y += 70
+    vals = [abs(float(it.get("value") or 0)) for it in items]
+    vmax = max(vals) or 1
+    e = 1 - (1 - prog) ** 3
+    for i, it in enumerate(items):
+        d.text((pad, y), str(it.get("label", ""))[:28], font=fl, fill=(240, 240, 240))
+        disp = str(it.get("display", ""))
+        d.text((w - pad - text_w(disp, fv), y - 12), disp, font=fv, fill=accent)
+        bw = int((w - pad * 2) * (vals[i] / vmax) * e)
+        top = y + 72
+        d.rounded_rectangle([pad, top, pad + (w - pad * 2), top + 48], 12, fill=(40, 42, 54, 255))
+        if bw > 4:
+            col = accent + (255,) if vals[i] == vmax or i == len(items) - 1 else (150, 150, 165, 255)
+            d.rounded_rectangle([pad, top, pad + bw, top + 48], 12, fill=col)
+        y += row_h
     return im
 
 
@@ -152,7 +236,14 @@ def prep_bg(img):
     l, t = (img.width - tw) // 2, (img.height - th) // 2
     img = img.crop((l, t, l + tw, t + th))
     img = ImageEnhance.Brightness(img).enhance(0.62)
-    return ImageEnhance.Contrast(img).enhance(1.08)
+    img = ImageEnhance.Contrast(img).enhance(1.08)
+    g = ST.get("grade", "none")
+    if g == "mono":
+        img = ImageEnhance.Color(img).enhance(0.25)
+    elif g in ("cool", "warm"):
+        tint = Image.new("RGB", img.size, (20, 60, 110) if g == "cool" else (120, 60, 20))
+        img = Image.blend(img, tint, 0.14)
+    return img
 
 
 def kb_frame(img, p, mode, punch=0.0):
@@ -227,9 +318,12 @@ def visual_anchors(vis, words, dur):
 
 def render(script_path, channel_name):
     ch = channel(channel_name)
-    accent = hex2rgb(ch.get("accent", "#FFC400"))
     sc = json.loads(Path(script_path).read_text())
     vid = sc["id"]
+    global ST
+    ST = pick_style(channel_name, vid)
+    accent = ST["accent_rgb"]
+    print(f"[{vid}] style: {ST['name']}")
     OUT.mkdir(parents=True, exist_ok=True)
     work = OUT / f"{vid}.mp3"
     print(f"[{vid}] tts…")
@@ -353,6 +447,17 @@ def render(script_path, channel_name):
         s0, e0, l0 = callouts[0]
         callouts[0] = (0.0, max(e0, 3.4), l0)
 
+    cards, wi = [], 0
+    for card in sc.get("data", [])[:3]:
+        target = norm((card.get("at") or "").split()[0]) if card.get("at") else ""
+        for j in range(wi, len(words)):
+            if target and norm(words[j]["w"]).startswith(target):
+                cards.append((words[j]["s"], words[j]["s"] + 3.6, card, {}))
+                wi = j + 1
+                break
+        else:
+            print(f"  ! data card trigger '{card.get('at')}' not found in narration")
+
     out_mp4 = OUT / f"{vid}.mp4"
     cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
            "-r", str(FPS), "-i", "-", "-i", str(work)]
@@ -391,17 +496,30 @@ def render(script_path, channel_name):
         if badge is not None:
             frame.alpha_composite(badge, (W - badge.width - 50, 30))
 
-        if t < 3.4:
+        card_on = None
+        for cs, ce, card, cache_ in cards:
+            if cs <= t < ce:
+                card_on = (cs, card, cache_)
+                break
+        if card_on:
+            cs, card, cache_ = card_on
+            step = min(10, int((t - cs) / 0.06))
+            if step not in cache_:
+                cache_[step] = data_card(card, accent, step / 10)
+            lay = cache_[step]
+            top = max(170, min(300, ST.get("cap_y", CAP_Y) - 130 - lay.height))
+            frame.alpha_composite(lay, ((W - lay.width) // 2, top))
+        if t < 3.4 and not card_on:
             pop = 1.0
             lay = title if pop >= 1 else title.resize((max(1, int(title.width * (0.85 + 0.15 * pop))),
                                                        max(1, int(title.height * (0.85 + 0.15 * pop)))))
             frame.alpha_composite(lay, ((W - lay.width) // 2, 230 - (lay.height - title.height) // 2))
-        for s, e, lay in callouts:
+        for s, e, lay in ([] if card_on else callouts):
             if s <= t < e:
                 q = 1.0 if s == 0 else min(1, (t - s) / 0.15)
                 sc_ = 0.7 + 0.3 * (1 - (1 - q) ** 3)
                 l2 = lay if q >= 1 else lay.resize((max(1, int(lay.width * sc_)), max(1, int(lay.height * sc_))))
-                y0 = 600 if t >= 3.4 else 230 + title.height + 36
+                y0 = min(600, ST.get("cap_y", CAP_Y) - 110 - lay.height) if t >= 3.4 else 230 + title.height + 36
                 frame.alpha_composite(l2, ((W - l2.width) // 2, y0 + (lay.height - l2.height) // 2))
                 break
 
@@ -419,7 +537,7 @@ def render(script_path, channel_name):
                 cap_cache.clear() if len(cap_cache) > 8 else None
                 cap_cache[key] = caption_layer(c, active, accent)
             lay = cap_cache[key]
-            frame.alpha_composite(lay, (0, CAP_Y - lay.height // 2))
+            frame.alpha_composite(lay, (0, ST.get("cap_y", CAP_Y) - lay.height // 2))
 
         proc.stdin.write(frame.convert("RGB").tobytes())
     proc.stdin.close()
