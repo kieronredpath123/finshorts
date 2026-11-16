@@ -1,0 +1,35 @@
+{
+  "id": "af833fbb8243",
+  "source": "CNBC",
+  "headline": "‘Standing on one leg’: IMF chief warns about global economy as AI circular financing hits $1 trillion",
+  "url": "https://www.cnbc.com/2026/11/16/imf-georgieva-warning-ai-circular-financing.html",
+  "title_card": "Why is the IMF chief worried about AI money?",
+  "hook_type": "contrarian",
+  "script": "Kristalina Georgieva says the A I boom isn't what you think. And the weak spot isn't the tech. The head of the I M F has warned the global economy is standing on one leg. Her worry? Circular financing between A I companies has grown to just over one trillion dollars. And two thirds of that is debt. All while investor enthusiasm is cooling. So what is circular financing? Picture this. One company invests in another. That company spends the money buying from the first one. Both report growth. But the same dollars are just going round in a loop. Here's my take. Everyone assumes A I runs on giant cash piles. More and more, it's paid for with borrowed money. Shares can just fall in value. Debt has to be paid back, whether the A I revenue shows up or not. Why should you care? If your pension tracks the big US indexes, A I is a huge slice of it. And if the loop stalls, the lenders feel it too. What to watch next? Whether investors keep cooling. If they do, that debt gets harder to refinance. So no, the weak spot was never the tech. It's the debt. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {"at": "leg", "big": "One leg", "small": "IMF on the world economy"},
+    {"at": "cooling", "big": "Cooling", "small": "investor enthusiasm"},
+    {"at": "loop", "big": "Loop", "small": "same dollars, twice"},
+    {"at": "borrowed", "big": "Borrowed", "small": "not cash piles"}
+  ],
+  "data": [
+    {"at": "trillion", "kind": "big", "title": "AI circular financing", "items": [{"label": "between AI companies", "display": "$1tn+"}]},
+    {"at": "debt", "kind": "compare", "title": "How that $1tn is funded", "items": [{"label": "Debt", "value": 67, "display": "Two-thirds"}, {"label": "Everything else", "value": 33, "display": "One-third"}]}
+  ],
+  "visuals": [
+    {"q": "Kristalina Georgieva official portrait", "type": "person", "at": "Georgieva"},
+    {"q": "International Monetary Fund headquarters Washington", "type": "entity", "at": "head"},
+    {"q": "data center server racks", "type": "thing", "at": "companies"},
+    {"q": "dollar bills stack", "type": "thing", "at": "dollars"},
+    {"q": "stock market chart red", "type": "thing", "at": "enthusiasm"},
+    {"q": "computer chip circuit board", "type": "thing", "at": "buying"},
+    {"q": "loan contract signing", "type": "thing", "at": "borrowed"},
+    {"q": "stock market trading screen", "type": "thing", "at": "pension"},
+    {"q": "Wall Street sign New York", "type": "place", "at": "indexes"},
+    {"q": "bank building columns", "type": "thing", "at": "lenders"}
+  ],
+  "yt_title": "The IMF says AI's $1 trillion money loop is mostly debt",
+  "caption": "The IMF boss reckons the global economy is standing on one leg. The AI money loop is a big reason why.",
+  "description": "Kristalina Georgieva at the IMF says circular financing between AI companies is now just over $1 trillion, and about two-thirds of it is borrowed.\nShares can drop and recover. Debt has to be paid back either way. Is the AI boom built on cash or on credit?",
+  "hashtags": ["imf", "aibubble", "georgieva", "debt", "ai"]
+}
