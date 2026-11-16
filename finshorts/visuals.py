@@ -158,7 +158,9 @@ def _download(url):
         if min(img.size) < 600:
             raise ValueError("too small")
         img.save(p, quality=92)
-    return Image.open(p).convert("RGB")
+    im = Image.open(p).convert("RGB")
+    im.info["src"] = url  # used to guarantee no picture appears twice in one video
+    return im
 
 
 def _norm_visual(v):
@@ -200,7 +202,7 @@ def fetch_groups(visuals, count, seen=None):
     if not vis:
         return [], [], [], []
     share = max(1, math.ceil(count / len(vis)))
-    want = min(share, 3)  # at most 3 distinct pictures per visual
+    want = min(share + 1, 4)  # extra candidates so every cut can get a different picture
     groups, used, credits = [], [], []
     for v in vis:
         q, typ = v["q"], v["type"]

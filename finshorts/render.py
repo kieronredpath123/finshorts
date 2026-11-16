@@ -269,22 +269,53 @@ def render(script_path, channel_name):
 
     if not any(groups):
         print("  no images found, using generated chart backgrounds")
-        charts = [prep_bg(visuals.chart_frame(f"{vid}{k}", accent)) for k in range(3)]
-        bgs = [charts[k % 3] for k in range(nseg)]
+        bgs = [prep_bg(visuals.chart_frame(f"{vid}{k}", accent)) for k in range(nseg)]
     else:
         anchors = visual_anchors(vis, words, dur)
-        bgs, rot, last = [], {}, None
+        key = lambda im: im.info.get("src") or id(im)
+
+        def uniq(imgs):
+            out, ks = [], set()
+            for im in imgs:
+                if key(im) not in ks:
+                    ks.add(key(im))
+                    out.append(im)
+            return out
+
+        groups = [uniq(g) for g in groups]
+        total = len({key(im) for g in groups for im in g})
+        spare = []
+        if total < nseg:  # top up with generic finance pictures rather than repeating any
+            have = {key(im) for g in groups for im in g}
+            spare = [im for im in uniq(visuals._generic_pool(nseg - total + 2, seen)) if key(im) not in have]
+            print(f"  {total} unique story images for {nseg} cuts, +{len(spare)} generic")
+        avail = total + len(spare)
+        if avail < nseg:  # fewer pictures than cuts: spread the cuts out evenly so each picture is held longer
+            idx = sorted({round(i * (nseg - 1) / max(avail - 1, 1)) for i in range(avail)})
+            starts = [starts[i] for i in idx]
+            print(f"  only {avail} unique pictures: reduced to {len(starts)} cuts")
+        used_keys, keep_starts, bgs = set(), [], []
         for st in starts:
             vi = max([i for i, a in enumerate(anchors) if a <= st + 0.35] or [0])
-            g = groups[vi]
-            k = rot.get(vi, 0)
-            im = g[k % len(g)]
-            if im is last and len(g) > 1:
-                k += 1
-                im = g[k % len(g)]
-            rot[vi] = k + 1
-            last = im
-            bgs.append(prep(im))
+            # this visual first, then the nearest visuals, then generic spares
+            order = [vi] + [j for d in range(1, len(groups)) for j in (vi + d, vi - d) if 0 <= j < len(groups)]
+            pick = None
+            for j in order:
+                pick = next((im for im in groups[j] if key(im) not in used_keys), None)
+                if pick is not None:
+                    break
+            if pick is None:
+                pick = next((im for im in spare if key(im) not in used_keys), None)
+            if pick is None:
+                continue  # no fresh picture left: hold the previous one longer instead of repeating
+            used_keys.add(key(pick))
+            keep_starts.append(st)
+            bgs.append(prep(pick))
+        if not keep_starts or keep_starts[0] != 0.0:
+            keep_starts = [0.0] + keep_starts[1:] if keep_starts else [0.0]
+        starts = keep_starts
+        nseg = len(starts)
+        assert len(bgs) == nseg and len({id(b) for b in bgs}) == nseg, "duplicate background image in video"
         print("  cuts at: " + ", ".join(f"{x:.1f}" for x in starts))
 
     # layers
