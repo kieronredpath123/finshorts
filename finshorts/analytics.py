@@ -290,6 +290,7 @@ def report(ch_name):
     L = [f"# {ch['name']} analytics", "", f"_Updated {now:%Y-%m-%d %H:%M} UTC. "
          "Figures come from Upload-Post; very new videos often show few or no numbers yet._", "",
          "## Monetisation progress", ""]
+    L += target_lines(ch_name, mon, md=True)
     for p, m in mon.items():
         fw = m["followers_word"]
         L.append(f"**{m['label']}** {'— threshold met' if m['met'] else ''}")
@@ -403,8 +404,64 @@ def progress_email(ch_name, mon):
         lines.append(f"  Views, last {m['window_days']} days: {_fmt(m['views'])} of {_fmt(m['views_goal'])}"
                      f" ({_pct(cur['views_pct'])}{v_prev})")
         lines.append("")
+    lines += target_lines(ch_name, mon, md=False)
     lines.append("The % is the average of the two requirements (followers and views), each capped at 100%. "
                  "You're monetised when both hit 100%.")
     rdir = ROOT / "reports" / ch_name
     rdir.mkdir(parents=True, exist_ok=True)
     (rdir / "weekly_email.md").write_text("\n".join(lines) + "\n")
+
+
+# ---------------------------------------------------------------- short-term targets (channels.json "targets")
+
+def target_lines(ch_name, mon, md=True):
+    ch = channel(ch_name)
+    posts = read_json(_adir(ch_name) / "posts.json", {})
+    out = []
+    today = date.today()
+    now = datetime.now(timezone.utc)
+    for p, t in (ch.get("targets") or {}).items():
+        name = NAMES.get(p, p)
+        start, by = date.fromisoformat(t["start"]), date.fromisoformat(t["by"])
+        vids = []
+        for r in posts.values():
+            pr = r.get("platforms", {}).get(p)
+            if not pr or not pr.get("metrics"):
+                continue
+            pa = datetime.fromisoformat(r["posted_at"])
+            if pa.date() < start:
+                continue
+            m = pr["metrics"]
+            fy = next((s.get("percentage") for s in m.get("impression_sources") or []
+                       if s.get("impression_source") == "For You"), None)
+            vids.append({"views": _num(m.get("views")) or 0, "fy": _num(fy), "age_d": (now - pa).total_seconds() / 86400})
+        total = sum(v["views"] for v in vids)
+        followers = (mon.get(p) or {}).get("followers")
+        days_left = (by - today).days
+        tiers = t["views"]
+        hit = [k for k, v in sorted(tiers.items(), key=lambda kv: kv[1]) if total >= v]
+        head = f"{name} goal for {by:%d %b} ({max(days_left, 0)} days left)"
+        out.append(f"**{head}**" if md else head)
+        tier_txt = ", ".join(f"{k} {_fmt(v)}" for k, v in sorted(tiers.items(), key=lambda kv: kv[1]))
+        status = f"best tier reached: {hit[-1]}" if hit else "no tier reached yet"
+        b = "- " if md else "  "
+        out.append(f"{b}Views since {start:%d %b}: {_fmt(total)} across {len(vids)} videos ({tier_txt}; {status})")
+        if t.get("followers"):
+            out.append(f"{b}Followers: {_fmt(followers)} of {_fmt(t['followers'])}")
+        elapsed = max(1, (today - start).days)
+        if total and days_left > 0 and elapsed >= 3:
+            proj = total / elapsed * (by - start).days
+            out.append(f"{b}On current pace: about {_fmt(proj)} views by {by:%d %b}")
+        a = t.get("alarm")
+        if a and today >= date.fromisoformat(a["after"]):
+            settled = [v for v in vids if v["age_d"] >= 2]
+            if settled:
+                med = sorted(v["views"] for v in settled)[len(settled) // 2]
+                fys = [v["fy"] for v in settled if v["fy"] is not None]
+                no_fy = bool(fys) and max(fys) == 0
+                if med < a["min_views"] and (no_fy or not fys):
+                    warn = (f"WARNING: typical {name} video is still on {_fmt(med)} views"
+                            f"{' with 0% from For You' if no_fy else ''} after 10 days. Time to change the hooks and format.")
+                    out.append(f"{b}**{warn}**" if md else f"  {warn}")
+        out.append("")
+    return out

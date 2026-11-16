@@ -49,6 +49,8 @@ The cloud session's network can't reach RSS, TTS or image hosts, which is why re
 2. Write `reports/finance/weekly/<YYYY-MM-DD>.md` in plain English for the channel owner (non-technical):
    monetisation progress and pace on both platforms (with week-on-week change), best and worst videos and
    the likely reason (hook, topic, retention, title), and at most 3 concrete changes to try this week.
+   Lead with progress against the short-term goals in `channels.json → targets` (shown in latest.md); if latest.md
+   shows a WARNING line, put it first and make the 3 changes about hooks/format.
    Be blunt and honest. Don't call a pattern from fewer than 3 videos; say "too early" when it is.
 3. Rewrite `state/finance/strategy.md` (keep it under 40 lines): "Lean into", "Avoid", "Experiments this week",
    each line backed by a number from the report. Only steer within SCRIPT_GUIDE.md's rules.

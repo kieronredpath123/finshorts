@@ -1,8 +1,12 @@
 # FinShorts analytics
 
-_Updated 2026-11-16 11:41 UTC. Figures come from Upload-Post; very new videos often show few or no numbers yet._
+_Updated 2026-11-16 11:48 UTC. Figures come from Upload-Post; very new videos often show few or no numbers yet._
 
 ## Monetisation progress
+
+**TikTok goal for 30 Nov (14 days left)**
+- Views since 16 Nov: 2 across 1 videos (realistic 10.0k, good 25.0k, stretch 100.0k; no tier reached yet)
+- Followers: 3 of 200
 
 **YouTube Partner Program (Shorts route)** 
 - Subscribers: 4 / 1,000 `░░░░░░░░░░░░░░░░░░░░` 0.4%
@@ -25,7 +29,7 @@ _Need at least 3 videos older than a day on tiktok before comparing what works._
 | Video | Age | Views | Likes | Avg watch | New followers |
 |---|---|---|---|---|---|
 | [Nvidia investors with $2bn want Jensen Huang back](https://www.youtube.com/watch?v=t8Wmvet75jU) | 0.6d | 200 | 2 | n/a | n/a |
-| [Trump Media's $1bn debt problem, explained](https://www.youtube.com/watch?v=kdMEPwXigos) | 0.6d | 81 | 3 | n/a | n/a |
+| [Trump Media's $1bn debt problem, explained](https://www.youtube.com/watch?v=kdMEPwXigos) | 0.7d | 81 | 3 | n/a | n/a |
 | [New World shares crash 47% after an 80% off share sale](https://www.youtube.com/watch?v=XqizNVFmGYw) | 0.2d | 16 | 3 | n/a | n/a |
 | [Why 2026's biggest IPOs lost people money](https://www.youtube.com/watch?v=QBx2LBtcopM) | 0.1d | 7 | 1 | n/a | n/a |
 

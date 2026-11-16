@@ -302,6 +302,23 @@
       "£",
       "€",
       "%"
-    ]
+    ],
+    "targets": {
+      "tiktok": {
+        "start": "2026-11-16",
+        "by": "2026-11-30",
+        "followers": 200,
+        "views": {
+          "realistic": 10000,
+          "good": 25000,
+          "stretch": 100000
+        },
+        "alarm": {
+          "after": "2026-11-26",
+          "min_views": 50
+        },
+        "_note": "Kieron's first TikTok goals (2026-11-16). Views = total TikTok video views since start."
+      }
+    }
   }
 }

@@ -8,4 +8,8 @@ TikTok: 0.02% of the way to monetised (first week, no comparison yet)
   Followers: 3 of 10.0k (0.03%)
   Views, last 30 days: 2 of 100.0k (<0.01%)
 
+TikTok goal for 30 Nov (14 days left)
+  Views since 16 Nov: 2 across 1 videos (realistic 10.0k, good 25.0k, stretch 100.0k; no tier reached yet)
+  Followers: 3 of 200
+
 The % is the average of the two requirements (followers and views), each capped at 100%. You're monetised when both hit 100%.
