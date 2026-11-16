@@ -205,14 +205,16 @@ def monetisation(ch_name):
         start = today - timedelta(days=g["window"])
         window = {d: v for d, v in series.items() if date.fromisoformat(d) > start}
         covered = len(window)
-        views = sum(window.values()) if window else None
-        source = f"channel daily views ({covered} of {g['window']} days recorded)"
-        if views is None:   # fall back to summing this window's videos
-            vs = [_num((r["platforms"].get(p) or {}).get("metrics", {}).get("views")) for r in posts.values()
-                  if datetime.fromisoformat(r["posted_at"]).date() > start]
-            vs = [v for v in vs if v is not None]
-            views = sum(vs) if vs else None
-            source = "sum of our videos' views"
+        chan_views = sum(window.values()) if window else None
+        # channel-level daily views lag 2-3 days (YouTube especially), so also sum this window's videos
+        vs = [_num(((r["platforms"].get(p) or {}).get("metrics") or {}).get("views")) for r in posts.values()
+              if datetime.fromisoformat(r["posted_at"]).date() > start]
+        vs = [v for v in vs if v is not None]
+        vid_views = sum(vs) if vs else None
+        if chan_views is not None and chan_views >= (vid_views or 0):
+            views, source = chan_views, f"channel daily views ({covered} of {g['window']} days recorded)"
+        else:
+            views, source = vid_views, "sum of our videos' views; channel totals lag a few days"
         # pace: average of the last 7 recorded days
         last7 = sorted(series.items())[-7:]
         per_day = sum(v for _, v in last7) / len(last7) if last7 else None

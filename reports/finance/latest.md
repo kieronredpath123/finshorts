@@ -6,11 +6,11 @@ _Updated 2026-11-16 09:59 UTC. Figures come from Upload-Post; very new videos of
 
 **YouTube Partner Program (Shorts route)** 
 - Subscribers: 4 / 1,000 `░░░░░░░░░░░░░░░░░░░░` 0.4%
-- Views, last 90 days: 0 / 10.00M `░░░░░░░░░░░░░░░░░░░░` 0.00%  (channel daily views (30 of 90 days recorded))
+- Views, last 90 days: 294 / 10.00M `░░░░░░░░░░░░░░░░░░░░` 0.00%  (sum of our videos' views; channel totals lag a few days)
 
 **TikTok Creator Rewards** 
 - Followers: 3 / 10.0k `░░░░░░░░░░░░░░░░░░░░` 0.0%
-- Views, last 30 days: 0 / 100.0k `░░░░░░░░░░░░░░░░░░░░` 0.00%  (channel daily views (30 of 30 days recorded))
+- Views, last 30 days: 2 / 100.0k `░░░░░░░░░░░░░░░░░░░░` 0.00%  (sum of our videos' views; channel totals lag a few days)
 
 ## TikTok: videos
 
