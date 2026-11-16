@@ -65,6 +65,7 @@ def main():
                 cancel(j.strip())
             os.environ["_CANCELLED"] = "1"
             if os.environ.get("REPOST_ID"):
+                sys.stdout.flush()
                 os.execv(sys.executable, [sys.executable] + sys.argv)
         elif a.cmd == "produce" and os.environ.get("REPOST_ID"):
             # re-render an existing script and post it to specific platforms (e.g. TikTok-only catch-up)
