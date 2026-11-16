@@ -1,0 +1,340 @@
+"""Channel analytics via Upload-Post (same API key as posting; no YouTube/TikTok sign-in needed).
+
+  collect(ch)  pulls account stats (followers, daily views) and per-video stats for everything in posted.json
+  report(ch)   writes reports/<ch>/latest.md (monetisation progress + what's working) and
+               state/<ch>/analytics/insights.json (what the script writer uses to steer picks)
+
+Stored under state/<ch>/analytics/:
+  account.json  daily snapshots of followers/views per platform + a merged daily-views series that keeps
+                growing past the API's 30-day window (needed for YouTube's 90-day Shorts views count)
+  posts.json    per video, per platform: latest metrics + a small daily history of the headline numbers
+"""
+import time
+from datetime import date, datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
+
+import requests
+
+from .config import ROOT, channel, read_json, scripts_dir, state_dir, write_json
+from .post import API, _headers
+
+# Monetisation thresholds (checked 2026-11). TikTok Creator Rewards; YouTube Partner Program via Shorts.
+GOALS = {
+    "tiktok": {"followers": 10_000, "views": 100_000, "window": 30,
+               "label": "TikTok Creator Rewards", "followers_word": "followers"},
+    "youtube": {"followers": 1_000, "views": 10_000_000, "window": 90,
+                "label": "YouTube Partner Program (Shorts route)", "followers_word": "subscribers"},
+}
+HISTORY_KEYS = ("views", "likes", "comments", "shares", "favorites", "new_followers",
+                "average_time_watched", "full_video_watched_rate", "average_view_duration_seconds",
+                "average_view_percentage", "watch_time_minutes")
+NAMES = {"youtube": "YouTube", "tiktok": "TikTok"}
+PACE = 3.2            # seconds between live per-post calls (API allows 100 per 5 minutes)
+FRESH_DAYS = 45       # posts younger than this refresh every run; older ones weekly
+
+
+def _adir(ch):
+    d = state_dir(ch) / "analytics"
+    d.mkdir(parents=True, exist_ok=True)
+    return d
+
+
+def _get(path, params=None):
+    r = requests.get(f"{API}{path}", headers=_headers(), params=params or {}, timeout=60)
+    try:
+        body = r.json()
+    except ValueError:
+        body = {"text": r.text[:300]}
+    if r.status_code >= 400:
+        raise RuntimeError(f"{path} -> {r.status_code}: {str(body)[:300]}")
+    return body
+
+
+def _num(v):
+    try:
+        return float(v)
+    except (TypeError, ValueError):
+        return None
+
+
+# ---------------------------------------------------------------- collect
+
+def collect(ch_name):
+    ch = channel(ch_name)
+    user = ch["upload_post_user"]
+    today = date.today().isoformat()
+    ad = _adir(ch_name)
+    errors = []
+
+    # account level
+    acct = read_json(ad / "account.json", {"snapshots": {}, "daily_views": {}})
+    try:
+        body = _get(f"/analytics/{user}", {"platforms": ",".join(ch["platforms"])})
+        snap = {}
+        for p in ch["platforms"]:
+            m = body.get(p) if isinstance(body.get(p), dict) else None
+            if not m:
+                continue
+            snap[p] = {k: m.get(k) for k in ("followers", "views", "impressions", "reach", "likes", "comments",
+                                             "shares", "profileViews", "watch_time_minutes",
+                                             "average_view_duration_seconds") if m.get(k) is not None}
+            series = acct["daily_views"].setdefault(p, {})
+            for pt in m.get("reach_timeseries") or []:
+                if pt.get("date") and _num(pt.get("value")) is not None:
+                    series[pt["date"]] = _num(pt["value"])     # newer reads overwrite (late-arriving counts)
+        acct["snapshots"][today] = snap
+        acct["fetched_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        write_json(ad / "account.json", acct)
+        print(f"account: {snap}")
+    except Exception as e:
+        errors.append(f"account: {e}")
+        print(f"!! account analytics: {e}")
+
+    # per video
+    posted = read_json(state_dir(ch_name) / "posted.json", {})
+    store = read_json(ad / "posts.json", {})
+    now = datetime.now(timezone.utc)
+    calls = 0
+    for vid, info in posted.items():
+        if info.get("visibility") != "public" or not info.get("request_id"):
+            continue
+        ok = [r for r in info.get("results", []) if r.get("success")]
+        if not ok:
+            continue
+        posted_at = datetime.fromisoformat(info["at"])
+        age = (now - posted_at).days
+        rec = store.setdefault(vid, {"posted_at": info["at"], "platforms": {}})
+        last = rec.get("fetched_at")
+        if age > FRESH_DAYS and last and (now - datetime.fromisoformat(last)).days < 7:
+            continue
+        if calls:
+            time.sleep(PACE)
+        calls += 1
+        try:
+            body = _get(f"/uploadposts/post-analytics/{info['request_id']}")
+        except Exception as e:
+            errors.append(f"{vid}: {e}")
+            print(f"!! {vid}: {e}")
+            continue
+        for p, pm in (body.get("platforms") or {}).items():
+            if not isinstance(pm, dict):
+                continue
+            metrics = pm.get("post_metrics") or {}
+            prec = rec["platforms"].setdefault(p, {"history": {}})
+            prec["post_id"] = pm.get("platform_post_id") or prec.get("post_id")
+            prec["url"] = pm.get("post_url") or prec.get("url")
+            if pm.get("post_metrics_error"):
+                prec["error"] = str(pm["post_metrics_error"])[:200]
+            if metrics:
+                prec["metrics"] = metrics
+                prec.pop("error", None)
+                prec["history"][today] = {k: metrics[k] for k in HISTORY_KEYS if k in metrics}
+        rec["fetched_at"] = now.isoformat(timespec="seconds")
+    write_json(ad / "posts.json", store)
+    print(f"posts: refreshed {calls}, {len(errors)} errors")
+    return errors
+
+
+# ---------------------------------------------------------------- report
+
+def _views_at_48h(prec, posted_at):
+    """Views around 2 days after posting, so young and old videos compare fairly."""
+    hist = prec.get("history") or {}
+    target = (posted_at + timedelta(days=2)).date()
+    best = None
+    for d, h in hist.items():
+        v = _num(h.get("views"))
+        if v is None:
+            continue
+        gap = abs((date.fromisoformat(d) - target).days)
+        if best is None or gap < best[0]:
+            best = (gap, v)
+    if best is None:
+        return _num((prec.get("metrics") or {}).get("views"))
+    return best[1]
+
+
+def _topics(headline, ch):
+    h = f" {headline.lower()} "
+    out = []
+    for kws in ch.get("keywords", {}).values():
+        out += [k.strip() for k in kws if k in h]
+    return out[:4]
+
+
+def _slot(posted_at, ch):
+    """The UK peak slot a post was aimed at (posts are submitted up to ~90 min before and land within ±25 min)."""
+    t = posted_at.astimezone(ZoneInfo("Europe/London"))
+    mins = t.hour * 60 + t.minute
+    slots = ch.get("slots") or [t.hour]
+    return f"{min(slots, key=lambda h: abs(h * 60 - mins - 30)):02d}:00"
+
+
+def _fmt(n):
+    if n is None:
+        return "n/a"
+    n = float(n)
+    if n >= 1_000_000:
+        return f"{n/1_000_000:.2f}M"
+    if n >= 10_000:
+        return f"{n/1000:.1f}k"
+    return f"{n:,.0f}"
+
+
+def _bar(frac, width=20):
+    frac = max(0.0, min(1.0, frac or 0))
+    k = round(frac * width)
+    return "█" * k + "░" * (width - k)
+
+
+def monetisation(ch_name):
+    ch = channel(ch_name)
+    ad = _adir(ch_name)
+    acct = read_json(ad / "account.json", {"snapshots": {}, "daily_views": {}})
+    posts = read_json(ad / "posts.json", {})
+    snaps = acct.get("snapshots", {})
+    latest_day = max(snaps) if snaps else None
+    today = date.today()
+    out = {}
+    for p in ch["platforms"]:
+        g = GOALS.get(p)
+        if not g:
+            continue
+        followers = _num(((snaps.get(latest_day) or {}).get(p) or {}).get("followers")) if latest_day else None
+        series = acct.get("daily_views", {}).get(p, {})
+        start = today - timedelta(days=g["window"])
+        window = {d: v for d, v in series.items() if date.fromisoformat(d) > start}
+        covered = len(window)
+        views = sum(window.values()) if window else None
+        source = f"channel daily views ({covered} of {g['window']} days recorded)"
+        if views is None:   # fall back to summing this window's videos
+            vs = [_num((r["platforms"].get(p) or {}).get("metrics", {}).get("views")) for r in posts.values()
+                  if datetime.fromisoformat(r["posted_at"]).date() > start]
+            vs = [v for v in vs if v is not None]
+            views = sum(vs) if vs else None
+            source = "sum of our videos' views"
+        # pace: average of the last 7 recorded days
+        last7 = sorted(series.items())[-7:]
+        per_day = sum(v for _, v in last7) / len(last7) if last7 else None
+        f_hist = sorted((d, _num((s.get(p) or {}).get("followers"))) for d, s in snaps.items())
+        f_hist = [(d, v) for d, v in f_hist if v is not None]
+        f_rate = None
+        if len(f_hist) >= 2:
+            (d0, v0), (d1, v1) = f_hist[max(0, len(f_hist) - 8)], f_hist[-1]
+            days = (date.fromisoformat(d1) - date.fromisoformat(d0)).days or 1
+            f_rate = (v1 - v0) / days
+        out[p] = {
+            "label": g["label"], "followers": followers, "followers_goal": g["followers"],
+            "followers_word": g["followers_word"], "views": views, "views_goal": g["views"],
+            "window_days": g["window"], "views_source": source, "views_per_day_7d": per_day,
+            "followers_per_day_7d": f_rate,
+            "met": bool(followers and views and followers >= g["followers"] and views >= g["views"]),
+        }
+    return out
+
+
+def _group(rows, key):
+    agg = {}
+    for r in rows:
+        vals = r[key] if isinstance(r[key], list) else [r[key]]
+        for v in vals:
+            if v:
+                agg.setdefault(v, []).append(r["score"])
+    return sorted(((k, sum(v) / len(v), len(v)) for k, v in agg.items()), key=lambda t: -t[1])
+
+
+def report(ch_name):
+    ch = channel(ch_name)
+    ad = _adir(ch_name)
+    posts = read_json(ad / "posts.json", {})
+    now = datetime.now(timezone.utc)
+    sdir = scripts_dir(ch_name)
+    rows_by_p = {}
+    for vid, rec in posts.items():
+        sc = read_json(sdir / f"{vid}.json", {})
+        meta = read_json(ROOT / "out" / f"{vid}.json", {})
+        posted_at = datetime.fromisoformat(rec["posted_at"])
+        age_h = (now - posted_at).total_seconds() / 3600
+        for p, prec in rec.get("platforms", {}).items():
+            m = prec.get("metrics") or {}
+            if not m:
+                continue
+            score = _views_at_48h(prec, posted_at)
+            rows_by_p.setdefault(p, []).append({
+                "id": vid, "title": meta.get("youtube_title") or sc.get("title_card") or sc.get("headline", vid),
+                "headline": sc.get("headline", ""), "source": sc.get("source") or meta.get("source"),
+                "hook_type": sc.get("hook_type") or meta.get("hook_type"), "style": meta.get("style"),
+                "has_data": bool(sc.get("data")), "topics": _topics(sc.get("headline", ""), ch),
+                "slot": _slot(posted_at, ch), "age_h": age_h,
+                "views": _num(m.get("views")), "likes": _num(m.get("likes")),
+                "comments": _num(m.get("comments")), "shares": _num(m.get("shares")),
+                "new_followers": _num(m.get("new_followers")),
+                "avg_watch": _num(m.get("average_time_watched") or m.get("average_view_duration_seconds")),
+                "full_rate": _num(m.get("full_video_watched_rate")),
+                "avg_pct": _num(m.get("average_view_percentage")),
+                "duration": meta.get("duration"), "url": prec.get("url"),
+                "score": score or 0,
+            })
+
+    mon = monetisation(ch_name)
+    L = [f"# {ch['name']} analytics", "", f"_Updated {now:%Y-%m-%d %H:%M} UTC. "
+         "Figures come from Upload-Post; very new videos often show few or no numbers yet._", "",
+         "## Monetisation progress", ""]
+    for p, m in mon.items():
+        fw = m["followers_word"]
+        L.append(f"**{m['label']}** {'— threshold met' if m['met'] else ''}")
+        ff = (m["followers"] or 0) / m["followers_goal"]
+        vf = (m["views"] or 0) / m["views_goal"]
+        L.append(f"- {fw.capitalize()}: {_fmt(m['followers'])} / {_fmt(m['followers_goal'])} `{_bar(ff)}` {ff:.1%}")
+        L.append(f"- Views, last {m['window_days']} days: {_fmt(m['views'])} / {_fmt(m['views_goal'])} "
+                 f"`{_bar(vf)}` {vf:.2%}  ({m['views_source']})")
+        pace = []
+        if m["views_per_day_7d"]:
+            need = m["views_goal"] / m["window_days"]
+            pace.append(f"running at {_fmt(m['views_per_day_7d'])} views/day, needs ~{_fmt(need)}/day sustained")
+        if m["followers_per_day_7d"] is not None:
+            left = m["followers_goal"] - (m["followers"] or 0)
+            r = m["followers_per_day_7d"]
+            eta = f", ~{left / r:.0f} days to go at this rate" if r > 0 and left > 0 else ""
+            pace.append(f"{r:+.1f} {fw}/day{eta}")
+        if pace:
+            L.append(f"- Pace: {'; '.join(pace)}")
+        L.append("")
+
+    insights = {"updated": now.isoformat(timespec="seconds"), "monetisation": mon, "platforms": {}}
+    for p, rows in sorted(rows_by_p.items()):
+        mature = [r for r in rows if r["age_h"] >= 24]
+        L += [f"## {NAMES.get(p, p)}: videos", "",
+              "| Video | Age | Views | Likes | Avg watch | New followers |", "|---|---|---|---|---|---|"]
+        for r in sorted(rows, key=lambda r: -(r["views"] or 0)):
+            aw = f"{r['avg_watch']:.0f}s" + (f" ({r['avg_watch']/r['duration']:.0%})" if r["avg_watch"] and r["duration"] else "") \
+                if r["avg_watch"] else "n/a"
+            title = r["title"].replace("|", "/")
+            L.append(f"| [{title}]({r['url']}) | {r['age_h']/24:.1f}d | {_fmt(r['views'])} | {_fmt(r['likes'])} | {aw} | {_fmt(r['new_followers'])} |")
+        L.append("")
+        pi = {"videos": len(rows), "mature_videos": len(mature)}
+        if len(mature) >= 3:
+            avg = sum(r["score"] for r in mature) / len(mature)
+            pi["avg_views_48h"] = avg
+            L += [f"### What's working on {NAMES.get(p, p)} (views ~48h after posting; {len(mature)} videos, avg {_fmt(avg)})", ""]
+            for key, label in (("hook_type", "Hook type"), ("source", "Source"), ("topics", "Topic keywords"),
+                               ("style", "Visual style"), ("slot", "Posting hour (UK)")):
+                g = [t for t in _group(mature, key) if t[2] >= 1]
+                pi[key] = [{"value": k, "avg_views": round(a), "n": n} for k, a, n in g]
+                if g:
+                    L.append(f"- **{label}:** " + ", ".join(f"{k} {_fmt(a)} (n={n})" for k, a, n in g[:6]))
+            top = sorted(mature, key=lambda r: -r["score"])
+            pi["top"] = [{"id": r["id"], "headline": r["headline"], "views_48h": r["score"]} for r in top[:5]]
+            pi["bottom"] = [{"id": r["id"], "headline": r["headline"], "views_48h": r["score"]} for r in top[-3:]]
+            L += ["", "Small samples (n<3) are noise; trust a pattern only once it repeats.", ""]
+        else:
+            L += [f"_Need at least 3 videos older than a day on {p} before comparing what works._", ""]
+        insights["platforms"][p] = pi
+
+    rdir = ROOT / "reports" / ch_name
+    rdir.mkdir(parents=True, exist_ok=True)
+    text = "\n".join(L) + "\n"
+    (rdir / "latest.md").write_text(text)
+    write_json(ad / "insights.json", insights)
+    print(text)
+    return text

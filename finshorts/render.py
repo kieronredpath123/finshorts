@@ -564,6 +564,7 @@ def render(script_path, channel_name):
         "youtube_title": re.sub(r"\s*#\w+", "", title).strip()[:100],   # no hashtags in titles; #shorts goes in the description
         "description": sc.get("description") or sc.get("caption", ""),
         "credits": credits,
+        "hook_type": sc.get("hook_type"), "style": ST.get("name"),
     }
     write_json(OUT / f"{vid}.json", meta)
     used = read_json(sd / "used.json", [])

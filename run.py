@@ -6,6 +6,8 @@
   python run.py render  [--channel finance] [scripts/finance/<id>.json ...]
   python run.py post    [--channel finance] [--visibility private|public] <id> [...]
   python run.py produce [--channel finance]          # render + post everything pending (used by CI)
+  python run.py analytics [--channel finance]        # pull channel + per-video stats, write reports/<ch>/latest.md
+  python run.py report  [--channel finance]          # rebuild the report from stored stats (no API calls)
 """
 import argparse
 import os
@@ -28,7 +30,7 @@ def unposted(ch):
 def main():
     load_env()
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["ingest", "pending", "render", "post", "produce"])
+    ap.add_argument("cmd", choices=["ingest", "pending", "render", "post", "produce", "analytics", "report"])
     ap.add_argument("args", nargs="*")
     ap.add_argument("--channel", default="finance")
     ap.add_argument("--visibility", default=None)
@@ -50,6 +52,13 @@ def main():
             from finshorts.post import post
             for vid in a.args:
                 post(vid, ch, a.visibility)
+        elif a.cmd in ("analytics", "report"):
+            from finshorts import analytics
+            errs = analytics.collect(ch) if a.cmd == "analytics" else []
+            analytics.report(ch)
+            if errs:
+                print(f"!! {len(errs)} analytics errors, e.g. {errs[:3]}")
+                sys.exit(1)
         elif a.cmd == "produce" and os.environ.get("REPOST_ID"):
             # re-render an existing script and post it to specific platforms (e.g. TikTok-only catch-up)
             from finshorts.render import render

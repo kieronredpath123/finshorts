@@ -12,12 +12,20 @@ Automated finance-news shorts for TikTok and YouTube Shorts.
    images (Pexels if `PEXELS_API_KEY`, Pixabay if `PIXABAY_API_KEY`, else CC0 via Openverse, else generated charts), ffmpeg render,
    then posts through Upload-Post (`UPLOAD_POST_API_KEY`), visibility from repo variable `POST_VISIBILITY` (default public).
    MP4s are kept as workflow artifacts for 30 days; `out/<id>.json` and `state/` are committed back.
+4. **GitHub Actions `analytics`** (04:40 and 16:40 UTC) pulls follower counts, daily views and per-video stats
+   (views, likes, watch time, retention, new followers) from Upload-Post's analytics API with the same
+   `UPLOAD_POST_API_KEY`, stores them in `state/<channel>/analytics/`, and rewrites `reports/<channel>/latest.md`
+   (monetisation progress + what's working) and `state/<channel>/analytics/insights.json`.
+5. **A weekly Claude session** (Mondays) reads the report, writes `reports/<channel>/weekly/<date>.md`
+   and updates `state/<channel>/strategy.md`, the steering notes the scheduled run follows.
 
 The cloud session's network can't reach RSS, TTS or image hosts, which is why rendering lives in Actions.
 
 ## Scheduled run procedure (one video)
 1. `git pull` on main. Read `state/finance/candidates.json` and `state/finance/used.json`.
-   Also skip any id already in `scripts/finance/`.
+   Also skip any id already in `scripts/finance/`. Read `state/finance/strategy.md` (if present): its
+   "Lean into" / "Avoid" notes come from real performance data and should steer which story you pick and
+   which hook type you use, but never override the hard rules below or the hook rotation.
 2. Pick the best unused candidate (high score, money-in-your-pocket angle, varied topic and source
    versus the last few files in `scripts/finance/`). Avoid opinion pieces, obituaries, pure politics,
    or anything you can't explain from the headline + summary alone.
@@ -33,6 +41,17 @@ The cloud session's network can't reach RSS, TTS or image hosts, which is why re
    last two scripts, and usually 1–2 `data` cards built only from figures in the headline/summary.
 4. Validate: `python -c "import json;d=json.load(open('scripts/finance/<id>.json'));print(len(d['script'].split()))"`.
 5. Commit "script: <title_card>" and push to `main`. The push starts the `produce` workflow. Done.
+
+## Weekly review procedure (Mondays)
+1. `git pull` on main. Read `reports/finance/latest.md`, `state/finance/analytics/insights.json`,
+   the previous file in `reports/finance/weekly/`, and the last 7 days of `scripts/finance/`.
+2. Write `reports/finance/weekly/<YYYY-MM-DD>.md` in plain English for the channel owner (non-technical):
+   monetisation progress and pace on both platforms (with week-on-week change), best and worst videos and
+   the likely reason (hook, topic, retention, title), and at most 3 concrete changes to try this week.
+   Be blunt and honest. Don't call a pattern from fewer than 3 videos; say "too early" when it is.
+3. Rewrite `state/finance/strategy.md` (keep it under 40 lines): "Lean into", "Avoid", "Experiments this week",
+   each line backed by a number from the report. Only steer within SCRIPT_GUIDE.md's rules.
+4. Commit "review: week of <date>" and push to `main`. Don't touch code, workflows or secrets.
 
 ## Local use
 `pip install -r requirements.txt` (needs ffmpeg on PATH), then `python run.py ingest`, write a script,
