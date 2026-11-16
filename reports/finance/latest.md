@@ -1,6 +1,6 @@
 # FinShorts analytics
 
-_Updated 2026-11-16 10:05 UTC. Figures come from Upload-Post; very new videos often show few or no numbers yet._
+_Updated 2026-11-16 10:07 UTC. Figures come from Upload-Post; very new videos often show few or no numbers yet._
 
 ## Monetisation progress
 
@@ -16,7 +16,7 @@ _Updated 2026-11-16 10:05 UTC. Figures come from Upload-Post; very new videos of
 
 | Video | Age | Views | Likes | Avg watch | New followers |
 |---|---|---|---|---|---|
-| [Why 2026's biggest IPOs lost people money](https://www.tiktok.com/@finshorts60/video/7708699291518258465) | 0.0d | 2 | 1 | 34s (52%) | 0 |
+| [Why 2026's biggest IPOs lost people money](https://www.tiktok.com/@finshorts60/video/7708699291518258465) | 0.0d | 2 | 1 | 27s (42%) | 0 |
 
 _Need at least 3 videos older than a day on tiktok before comparing what works._
 
