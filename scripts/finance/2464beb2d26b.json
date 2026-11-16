@@ -1,0 +1,36 @@
+{
+  "id": "2464beb2d26b",
+  "source": "CNBC",
+  "headline": "Warren Buffett donates $5.5 billion, says kindness 'compounds' in Thanksgiving letter",
+  "url": "https://www.cnbc.com/2026/11/16/warren-buffett-donates-5point5-billion-thanksgiving.html",
+  "title_card": "Why is Warren Buffett giving his Berkshire fortune away?",
+  "hook_type": "consequence",
+  "script": "Warren Buffett just gave away another fortune. And the reason he gave is the most Buffett thing ever. Stick around, because it says a lot about your own money. Buffett has donated five and a half billion dollars. In his Thanksgiving letter he says kindness compounds. Here's the kicker. After all that giving, the chairman emeritus of Berkshire still holds more than one hundred eighty two thousand Class A shares. Roughly one hundred sixty two billion dollars. So the gift is tiny next to the pile. Why does this matter beyond the headlines? Because his fortune is mostly Berkshire stock. Each donation likely moves a slice of the most famous holding in investing into new hands, slowly and on purpose. No panic selling. No drama. My take? This is a man planning his exit in public, one calm cheque at a time. And it is the opposite of how most people treat money. Compounding is the whole lesson. Small amounts, left alone for decades, turn into silly numbers. He's saying the same rule works for kindness. So watch what Berkshire looks like as more of his stake leaves his hands. That is the real story. Kindness compounds, just like money. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {"at": "five", "big": "$5.5bn", "small": "donated by Buffett"},
+    {"at": "thousand", "big": "182,140", "small": "Class A shares still held"},
+    {"at": "Compounding", "big": "KINDNESS", "small": "compounds, says Buffett"}
+  ],
+  "data": [
+    {"at": "pile", "kind": "compare", "title": "Buffett's giving vs what's left", "items": [
+      {"label": "Donated", "value": 5.5, "display": "$5.5bn"},
+      {"label": "Still owns", "value": 162, "display": "~$162bn"}
+    ]}
+  ],
+  "visuals": [
+    {"q": "Warren Buffett official portrait", "type": "person", "at": "Warren"},
+    {"q": "Warren Buffett Berkshire shareholders meeting", "type": "person", "at": "donated"},
+    {"q": "Thanksgiving letter handwritten", "type": "thing", "at": "Thanksgiving"},
+    {"q": "Berkshire Hathaway headquarters Omaha", "type": "entity", "at": "Berkshire"},
+    {"q": "stock certificate", "type": "thing", "at": "Class"},
+    {"q": "dollar bills stack", "type": "thing", "at": "billion"},
+    {"q": "Omaha Nebraska skyline", "type": "place", "at": "fortune"},
+    {"q": "New York Stock Exchange trading floor", "type": "place", "at": "selling"},
+    {"q": "charity donation cheque", "type": "thing", "at": "cheque"},
+    {"q": "coins growing stacks", "type": "thing", "at": "decades"}
+  ],
+  "yt_title": "Warren Buffett gave away $5.5bn and kept $162bn",
+  "caption": "Five and a half billion out the door and he's still sitting on about one sixty two billion. Classic Buffett.",
+  "description": "Buffett's handed over another $5.5bn and says kindness compounds, same as money.\nHe still owns roughly $162bn of Berkshire though. Smart way to plan an exit or just generosity?",
+  "hashtags": ["warrenbuffett", "berkshirehathaway", "compounding", "philanthropy"]
+}
