@@ -98,27 +98,19 @@
     ]
   },
   "e043f4cff3c9": {
-    "at": "2026-11-16T11:40:39+00:00",
+    "at": "2026-11-16T12:00:26+00:00",
     "visibility": "public",
     "platforms": [
-      "youtube",
-      "tiktok"
+      "youtube"
     ],
-    "request_id": "d1f5bf20deb84b8a91e3401439f031d9",
-    "status": "queued",
+    "request_id": "7309d50c15f745a0889043b308c41dd5",
+    "status": "completed",
     "results": [
       {
         "platform": "youtube",
-        "success": false,
-        "platform_post_id": null,
-        "post_url": null,
-        "error_message": null
-      },
-      {
-        "platform": "tiktok",
-        "success": false,
-        "platform_post_id": null,
-        "post_url": null,
+        "success": true,
+        "platform_post_id": "MnxZtLExRK0",
+        "post_url": "https://www.youtube.com/watch?v=MnxZtLExRK0",
         "error_message": null
       }
     ]
