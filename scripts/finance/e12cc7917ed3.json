@@ -1,0 +1,38 @@
+{
+ "id": "e12cc7917ed3",
+ "source": "CNBC",
+ "headline": "Deutsche Bank shares sink as whistleblowers reveal Epstein payments, Trump tax leak, Russia bets",
+ "url": "https://www.cnbc.com/2026/11/17/deutsche-bank-leak-epstein-trump.html",
+ "title_card": "What's the worst part of Deutsche Bank's leak?",
+ "hook_type": "name_number",
+ "script": "Deutsche Bank just had fifteen million files leaked. And the worst part isn't the Epstein link. Whistleblowers have released a huge cache from inside the bank. Fifteen million files. They reportedly detail alleged control failures. Payments linked to Jeffrey Epstein. A blunder involving Donald Trump's taxes. And bets tied to Russia. The shares sank on the news. Here's how I read it. Banks don't really sell products. They sell trust. Their whole job is knowing who the client is and where the money goes. That job has a name. Compliance. If even part of this leak holds up, compliance failed more than once. My take? This is a governance story, not a gossip story. Headlines fade. Regulators don't. So why should you care? Big banks hold pensions, mortgages and company accounts. When one faces probes, it usually spends more on lawyers and lends more carefully. That cost hits shareholders first. Sometimes customers too. So what's the worst part? Not Epstein. Not Trump. It took whistleblowers, not the bank's own checks, to drag this out. Watch the regulators next. Formal probes would mean this drags on for years. And that's what should worry shareholders most. Follow for tomorrow's market story in sixty seconds.",
+ "callouts": [
+  {"at": "alleged", "big": "ALLEGED", "small": "control failures"},
+  {"at": "Russia", "big": "RUSSIA", "small": "bets also in the leak"},
+  {"at": "Compliance", "big": "COMPLIANCE", "small": "the bank's real product"}
+ ],
+ "data": [
+  {"at": "cache", "kind": "big", "title": "Files in the leak", "items": [{"label": "leaked by whistleblowers", "display": "15,000,000"}]}
+ ],
+ "punch": [
+  {"at": "trust", "text": "TRUST."},
+  {"at": "gossip", "text": "NOT GOSSIP"},
+  {"at": "years", "text": "YEARS."}
+ ],
+ "visuals": [
+  {"q": "Deutsche Bank twin towers Frankfurt", "type": "entity", "at": "Deutsche"},
+  {"q": "leaked documents files", "type": "thing", "at": "Whistleblowers"},
+  {"q": "Jeffrey Epstein", "type": "person", "at": "Epstein"},
+  {"q": "Donald Trump official portrait", "type": "gov", "at": "Trump's"},
+  {"q": "Moscow Kremlin", "type": "place", "at": "Russia"},
+  {"q": "stock market chart red", "type": "thing", "at": "sank"},
+  {"q": "bank vault door", "type": "thing", "at": "trust"},
+  {"q": "Frankfurt financial district skyline", "type": "place", "at": "governance"},
+  {"q": "house keys mortgage", "type": "thing", "at": "mortgages"},
+  {"q": "gavel courtroom", "type": "thing", "at": "regulators"}
+ ],
+ "yt_title": "Deutsche Bank's 15 million file leak is a big problem",
+ "caption": "Epstein, Trump's taxes, Russia bets. All in one leak. The scary bit for Deutsche Bank is who found it.",
+ "description": "Whistleblowers just leaked 15 million files from Deutsche Bank and the shares sank.\nThe juicy names grab the headlines but the real issue is who was supposed to catch this. Fine and forget, or years of probes?",
+ "hashtags": ["deutschebank", "banking", "epstein", "trump", "whistleblower", "stocks", "business"]
+}
