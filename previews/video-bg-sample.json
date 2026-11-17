@@ -1,0 +1,106 @@
+{
+  "id": "video-bg-sample",
+  "source": "The Guardian",
+  "headline": "Elon Musk joins 165,000 others calling for Nvidia to bring back Jensen Huang in open letter",
+  "url": "https://www.theguardian.com/technology/2026/nov/16/elon-musk-tech-execs-open-letter-jensen-huang-return-nvidia-ceo",
+  "title_card": "Elon Musk wants Jensen Huang back at Nvidia",
+  "hook_type": "number",
+  "script": "One hundred and sixty five thousand people want the same man back. Elon Musk is one of them. And the reason isn't loyalty. Musk and a host of other tech bosses have backed an open letter calling for Jensen Huang to be reinstated at Nvidia. Huang was pushed out as chief executive after an affair with a woman reported to be a suspected Chinese spy. Now reports say he's already plotting a comeback. Meanwhile, the US Treasury secretary is calling for a dramatic shake-up. So why would rival bosses go to bat for someone else's CEO? Because a huge chunk of the A I boom runs on Nvidia's chips. A wobbly Nvidia means a wobbly supply line for everyone building on it. Here's my take. This letter isn't really about forgiveness. It's about money. When one founder is the brand, the board doesn't fully run the company. The founder does. Why should you care? If you own a global index fund, you almost certainly own Nvidia. What happens next? Watch the board. Bring him back, and it's a bet on one man. Keep him out, and Washington gets its shake-up. Either way, the reason was never loyalty. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {
+      "at": "letter",
+      "big": "Open letter",
+      "small": "Musk and other tech bosses"
+    },
+    {
+      "at": "comeback",
+      "big": "Comeback?",
+      "small": "Huang reportedly plotting a return"
+    },
+    {
+      "at": "Treasury",
+      "big": "Shake-up",
+      "small": "US Treasury wants change"
+    },
+    {
+      "at": "board",
+      "big": "Board's call",
+      "small": "back or out"
+    }
+  ],
+  "data": [
+    {
+      "at": "people",
+      "kind": "big",
+      "title": "Open letter for Jensen Huang",
+      "items": [
+        {
+          "label": "people backing his return",
+          "display": "165,000"
+        }
+      ]
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Elon Musk",
+      "type": "person",
+      "at": "Musk"
+    },
+    {
+      "q": "Jensen Huang",
+      "type": "person",
+      "at": "Huang"
+    },
+    {
+      "q": "Nvidia headquarters Santa Clara",
+      "type": "entity",
+      "at": "Nvidia"
+    },
+    {
+      "q": "signing a letter pen paper",
+      "type": "thing",
+      "at": "letter"
+    },
+    {
+      "q": "United States Treasury building",
+      "type": "gov",
+      "at": "Treasury"
+    },
+    {
+      "q": "computer chip circuit board",
+      "type": "thing",
+      "at": "chips"
+    },
+    {
+      "q": "data center server racks",
+      "type": "thing",
+      "at": "building"
+    },
+    {
+      "q": "boardroom meeting table",
+      "type": "thing",
+      "at": "board"
+    },
+    {
+      "q": "stock market trading screen",
+      "type": "thing",
+      "at": "index"
+    },
+    {
+      "q": "Washington DC Capitol",
+      "type": "place",
+      "at": "Washington"
+    }
+  ],
+  "yt_title": "Elon Musk wants Jensen Huang back at Nvidia",
+  "caption": "Musk and 165,000 others want Jensen Huang back running Nvidia. It's not loyalty, it's money.",
+  "description": "Elon Musk and a bunch of other tech bosses have backed an open letter, signed by 165,000 people, asking Nvidia to reinstate Jensen Huang. He was pushed out after an affair with a reported suspected Chinese spy, and reportedly wants back in.\nMy view: when the founder is the brand, the board doesn't really run the company. Should Nvidia take him back?",
+  "hashtags": [
+    "nvidia",
+    "jensenhuang",
+    "elonmusk",
+    "ai",
+    "tech"
+  ]
+}

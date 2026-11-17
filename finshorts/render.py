@@ -282,6 +282,46 @@ def prep_bg(img):
     return img
 
 
+def grade(img):
+    img = ImageEnhance.Brightness(img).enhance(ST.get("brightness", 0.62))
+    img = ImageEnhance.Contrast(img).enhance(1.08)
+    g = ST.get("grade", "none")
+    if g == "mono":
+        img = ImageEnhance.Color(img).enhance(0.25)
+    elif g in ("cool", "warm"):
+        tint = Image.new("RGB", img.size, (20, 60, 110) if g == "cool" else (120, 60, 20))
+        img = Image.blend(img, tint, 0.14)
+    return img
+
+
+class VideoBg:
+    """Streams a stock clip as full-frame, graded background frames (looped if shorter than its segment)."""
+
+    def __init__(self, path):
+        self.size = W * H * 3
+        self.p = subprocess.Popen(
+            ["ffmpeg", "-v", "error", "-stream_loop", "-1", "-i", path, "-an", "-vf",
+             f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}",
+             "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+        self.dead = False
+
+    def next(self):
+        if self.dead:
+            return None
+        buf = self.p.stdout.read(self.size)
+        if len(buf) < self.size:
+            self.dead = True
+            return None
+        return grade(Image.frombuffer("RGB", (W, H), buf, "raw", "RGB", 0, 1))
+
+    def close(self):
+        try:
+            self.p.kill()
+            self.p.wait(timeout=5)
+        except Exception:
+            pass
+
+
 def kb_frame(img, p, mode, punch=0.0, zoom=0.06):
     """Ken Burns crop. p in [0,1]; punch adds a quick zoom-in settle right after a cut."""
     tw, th = img.size
@@ -428,7 +468,10 @@ def render(script_path, channel_name):
 
     def prep(im):
         if id(im) not in prepped:
-            prepped[id(im)] = prep_bg(im)
+            out = prep_bg(im)
+            if im.info.get("video"):
+                out.info["video"] = im.info["video"]
+            prepped[id(im)] = out
         return prepped[id(im)]
 
     if not any(groups):
@@ -566,6 +609,7 @@ def render(script_path, channel_name):
 
     nframes = int(dur * FPS)
     print(f"[{vid}] rendering {nframes} frames ({dur:.1f}s)…")
+    players = {}  # seg -> VideoBg for segments whose background is a stock clip
     ti = 0
     for fi in range(nframes):
         t = fi / FPS
@@ -573,8 +617,16 @@ def render(script_path, channel_name):
         seg = max(0, bisect.bisect_right(starts, t + xfade / 2) - 1)
         since = t - starts[seg]
         punch = 0.0
-        frame = kb_frame(bgs[seg], seg_progress(starts, seg, t, dur), 0 if starts[seg] < 5.0 else seg, punch,
-                         0.10 if starts[seg] < 5.0 else 0.06)
+        frame = None
+        if bgs[seg].info.get("video"):
+            if seg not in players:
+                for k in [k for k in players if k != seg]:
+                    players.pop(k).close()
+                players[seg] = VideoBg(bgs[seg].info["video"])
+            frame = players[seg].next()
+        if frame is None:
+            frame = kb_frame(bgs[seg], seg_progress(starts, seg, t, dur), 0 if starts[seg] < 5.0 else seg, punch,
+                             0.10 if starts[seg] < 5.0 else 0.06)
         if xfade > 0 and seg > 0 and t < starts[seg] + xfade / 2:  # eased crossfade centred on the cut word
             a = (t - (starts[seg] - xfade / 2)) / xfade
             a = a * a * (3 - 2 * a)

@@ -11,6 +11,7 @@ import math
 import os
 import random
 import re
+import subprocess
 import time
 
 import numpy as np
@@ -54,7 +55,7 @@ UA = {"User-Agent": "FinShortsBot/1.0 (personal news-video tool; https://github.
 def _get(url, **kw):
     headers = {**UA, **kw.pop("headers", {})}
     for attempt in range(4):
-        r = requests.get(url, timeout=25, headers=headers, **kw)
+        r = requests.get(url, timeout=kw.pop("timeout", 25), headers=headers, **kw)
         if r.status_code == 429 and attempt < 3:
             time.sleep(4 * (attempt + 1))
             continue
@@ -91,6 +92,26 @@ def _pixabay(query, n):
             continue
         out.append(h.get("largeImageURL") or h["webformatURL"])
     return out
+
+
+def _pixabay_video(query, n):
+    """Free Pixabay stock video (same key as photos). Returns 'video:<url>' entries; relevance + blocklist as photos."""
+    key = os.environ.get("PIXABAY_API_KEY")
+    if not key or os.environ.get("VIDEO_BG", "true") != "true":
+        return []
+    r = _get("https://pixabay.com/api/videos/", params={"key": key, "q": query[:100], "safesearch": "true",
+                                                        "per_page": max(n * 4, 12)})
+    out = []
+    for h in r.json().get("hits", []):
+        tags = [t.strip() for t in h.get("tags", "").lower().split(",")]
+        words = set(tags) | {w for t in tags for w in t.split()}
+        if words & BLOCK_TAGS or not _relevant(query, tags) or h.get("duration", 0) < 3:
+            continue
+        v = h.get("videos", {})
+        pick = next((v[k] for k in ("medium", "small", "large") if v.get(k, {}).get("url")), None)
+        if pick and min(pick.get("width", 0), pick.get("height", 0)) >= 540:
+            out.append("video:" + pick["url"])
+    return out[:n]
 
 
 OK_LICENSES = ("public domain", "pd", "cc0", "cc by", "cc-by", "cc by-sa", "cc-by-sa")
@@ -149,7 +170,24 @@ def _openverse(query, n):
     return out
 
 
+def _download_video(url):
+    """Save the clip and return its first frame as a PIL image tagged with the clip path (so the renderer plays it)."""
+    CACHE.mkdir(parents=True, exist_ok=True)
+    h = hashlib.sha1(url.encode()).hexdigest()[:16]
+    mp4, jpg = CACHE / f"vid_{h}.mp4", CACHE / f"vid_{h}.jpg"
+    if not mp4.exists():
+        mp4.write_bytes(_get(url, timeout=60).content)
+    if not jpg.exists():
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "0.5", "-i", str(mp4), "-frames:v", "1", str(jpg)], check=True)
+    im = Image.open(jpg).convert("RGB")
+    im.info["src"] = "video:" + url
+    im.info["video"] = str(mp4)
+    return im
+
+
 def _download(url):
+    if url.startswith("video:"):
+        return _download_video(url[6:])
     CACHE.mkdir(parents=True, exist_ok=True)
     p = CACHE / ("img_" + hashlib.sha1(url.encode()).hexdigest()[:16] + ".jpg")
     if not p.exists():
@@ -218,6 +256,12 @@ def fetch_groups(visuals, count, seen=None):
             sources = [_wikimedia, _pixabay, _pexels]
         else:
             sources = [_pexels, _pixabay, _wikimedia]
+        clip = []
+        if typ in ("thing", "place"):  # moving background: one stock clip per object/scene, photos for the rest
+            try:
+                clip = [(u, None) for u in _pixabay_video(q, 1) if u not in seen][:1]
+            except Exception as e:
+                print(f"  ! pixabay video '{q}': {e}")
         for src in sources:
             try:
                 res = src(q, want)
@@ -229,6 +273,7 @@ def fetch_groups(visuals, count, seen=None):
             cands = (fresh + [x for x in res if x[0] in seen])[:want]
             if cands:
                 break
+        cands = (clip + cands)[:want]
         imgs = []
         for url, credit in cands:
             try:
@@ -239,7 +284,8 @@ def fetch_groups(visuals, count, seen=None):
             except Exception as e:
                 print(f"  ! download: {e}")
             time.sleep(0.5)
-        print(f"  visual '{q}' ({typ}): {len(imgs)} image(s)")
+        nv = sum(1 for im in imgs if im.info.get("video"))
+        print(f"  visual '{q}' ({typ}): {len(imgs)} image(s)" + (f", {nv} video" if nv else ""))
         groups.append(imgs)
     # anything with no story-specific match gets generic finance footage instead of a loose match
     missing = [i for i, g in enumerate(groups) if not g]
