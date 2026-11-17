@@ -2,14 +2,14 @@ Subject: FinShorts monetisation: week to 17 Nov
 
 YouTube: 0.20% of the way to monetised (first week, no comparison yet)
   Subscribers: 4 of 1,000 (0.40%)
-  Views, last 90 days: 336 of 10.00M (<0.01%)
+  Views, last 90 days: 354 of 10.00M (<0.01%)
 
-TikTok: 0.41% of the way to monetised (first week, no comparison yet)
-  Followers: 3 of 10.0k (0.03%)
-  Views, last 30 days: 781 of 100.0k (0.78%)
+TikTok: 0.52% of the way to monetised (first week, no comparison yet)
+  Followers: 4 of 10.0k (0.04%)
+  Views, last 30 days: 1,007 of 100.0k (1.0%)
 
 TikTok goal for 30 Nov (13 days left)
-  Views since 16 Nov: 781 across 3 videos (realistic 10.0k, good 25.0k, stretch 100.0k; no tier reached yet)
-  Followers: 3 of 200
+  Views since 16 Nov: 1,007 across 3 videos (realistic 10.0k, good 25.0k, stretch 100.0k; no tier reached yet)
+  Followers: 4 of 200
 
 The % is the average of the two requirements (followers and views), each capped at 100%. You're monetised when both hit 100%.

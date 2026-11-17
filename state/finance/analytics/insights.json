@@ -1,41 +1,192 @@
 {
-  "updated": "2026-11-17T00:28:55+00:00",
+  "updated": "2026-11-17T10:13:02+00:00",
   "monetisation": {
     "youtube": {
       "label": "YouTube Partner Program (Shorts route)",
       "followers": 4.0,
       "followers_goal": 1000,
       "followers_word": "subscribers",
-      "views": 336.0,
+      "views": 354.0,
       "views_goal": 10000000,
       "window_days": 90,
-      "views_source": "channel daily views (31 of 90 days recorded)",
-      "views_per_day_7d": 48.0,
+      "views_source": "sum of our videos' views; channel totals lag a few days",
+      "views_per_day_7d": 0.0,
       "followers_per_day_7d": 0.0,
       "met": false
     },
     "tiktok": {
       "label": "TikTok Creator Rewards",
-      "followers": 3.0,
+      "followers": 4.0,
       "followers_goal": 10000,
       "followers_word": "followers",
-      "views": 781.0,
+      "views": 1007.0,
       "views_goal": 100000,
       "window_days": 30,
       "views_source": "sum of our videos' views; channel totals lag a few days",
       "views_per_day_7d": 0.0,
-      "followers_per_day_7d": 0.0,
+      "followers_per_day_7d": 1.0,
       "met": false
     }
   },
   "platforms": {
     "tiktok": {
       "videos": 3,
-      "mature_videos": 0
+      "mature_videos": 1
     },
     "youtube": {
-      "videos": 8,
-      "mature_videos": 2
+      "videos": 9,
+      "mature_videos": 4,
+      "avg_views_48h": 82.25,
+      "format": [
+        {
+          "value": "standard",
+          "avg_views": 82,
+          "n": 4
+        }
+      ],
+      "hook_type": [
+        {
+          "value": "question",
+          "avg_views": 11,
+          "n": 1
+        }
+      ],
+      "source": [
+        {
+          "value": "CNBC",
+          "avg_views": 207,
+          "n": 1
+        },
+        {
+          "value": "FT",
+          "avg_views": 41,
+          "n": 3
+        }
+      ],
+      "topics": [
+        {
+          "value": "huang",
+          "avg_views": 207,
+          "n": 1
+        },
+        {
+          "value": "jensen",
+          "avg_views": 207,
+          "n": 1
+        },
+        {
+          "value": "nvidia",
+          "avg_views": 207,
+          "n": 1
+        },
+        {
+          "value": "investor",
+          "avg_views": 109,
+          "n": 2
+        },
+        {
+          "value": "bitcoin",
+          "avg_views": 89,
+          "n": 1
+        },
+        {
+          "value": "debt",
+          "avg_views": 89,
+          "n": 1
+        },
+        {
+          "value": "trump",
+          "avg_views": 89,
+          "n": 1
+        },
+        {
+          "value": "shares",
+          "avg_views": 22,
+          "n": 1
+        },
+        {
+          "value": "tumble",
+          "avg_views": 22,
+          "n": 1
+        },
+        {
+          "value": "ai",
+          "avg_views": 11,
+          "n": 1
+        },
+        {
+          "value": "ipo",
+          "avg_views": 11,
+          "n": 1
+        },
+        {
+          "value": "biggest",
+          "avg_views": 11,
+          "n": 1
+        }
+      ],
+      "style": [],
+      "slot": [
+        {
+          "value": "22:00",
+          "avg_views": 207,
+          "n": 1
+        },
+        {
+          "value": "20:00",
+          "avg_views": 89,
+          "n": 1
+        },
+        {
+          "value": "07:00",
+          "avg_views": 22,
+          "n": 1
+        },
+        {
+          "value": "12:00",
+          "avg_views": 11,
+          "n": 1
+        }
+      ],
+      "top": [
+        {
+          "id": "9a2034b63080",
+          "headline": "Nvidia board urged to consider 'potential return of Jensen Huang' by two major investors",
+          "views_48h": 207.0
+        },
+        {
+          "id": "0aec8419ba1e",
+          "headline": "Trump Media group stares down $1bn debt crunch as bitcoin bet fades",
+          "views_48h": 89.0
+        },
+        {
+          "id": "3334d301abf8",
+          "headline": "Hong Kong developer New World’s shares tumble 47% on $3.2bn rights issue plan",
+          "views_48h": 22.0
+        },
+        {
+          "id": "c6390a45896e",
+          "headline": "Biggest IPOs this year lose investors money as AI frenzy fades",
+          "views_48h": 11.0
+        }
+      ],
+      "bottom": [
+        {
+          "id": "0aec8419ba1e",
+          "headline": "Trump Media group stares down $1bn debt crunch as bitcoin bet fades",
+          "views_48h": 89.0
+        },
+        {
+          "id": "3334d301abf8",
+          "headline": "Hong Kong developer New World’s shares tumble 47% on $3.2bn rights issue plan",
+          "views_48h": 22.0
+        },
+        {
+          "id": "c6390a45896e",
+          "headline": "Biggest IPOs this year lose investors money as AI frenzy fades",
+          "views_48h": 11.0
+        }
+      ]
     }
   }
 }
