@@ -675,7 +675,7 @@ def render(script_path, channel_name):
             k = 1.35 - 0.35 * (1 - (1 - q) ** 3)
             l2 = lay if k <= 1.0 else lay.resize((int(lay.width * k), int(lay.height * k)))
             frame.alpha_composite(dim)
-            frame.alpha_composite(l2, ((W - l2.width) // 2, (H - l2.height) // 2 - 120))
+            frame.alpha_composite(l2, ((W - l2.width) // 2, max(260, ST.get("cap_y", CAP_Y) - 170 - l2.height)))
         card_on = None
         for cs, ce, card, cache_ in ([] if punch_on else cards):
             if cs <= t < ce:
