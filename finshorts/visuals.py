@@ -142,8 +142,13 @@ def _wikimedia(query, n, extra=""):
     out = []
     qw = _words(query) - {"official", "portrait", "headquarters", "building", "logo", "app"}
     need = min(2, len(qw))
+    # a person's name must appear as a whole phrase ("christian sewing"), not two loose words (a sewing shop)
+    is_name = 2 <= len(query.split()) <= 3 and all(w[:1].isupper() for w in query.split()) and not (qw & GENERIC_Q)
+    phrase = re.compile(r"\b" + r"[\s_\-]+".join(map(re.escape, query.lower().split())) + r"\b")
     for p in pages:
         title = p.get("title", "").lower()
+        if is_name and not phrase.search(title):
+            continue
         tw = _words(title)
         if any(b in title for b in ("map", "flag", "locator", "diagram", "chart", "coat of arms", "svg", "wall",
                                     "brick", "ruin", "arch")):
