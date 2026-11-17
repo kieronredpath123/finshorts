@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-17T10:13:02+00:00",
+  "updated": "2026-11-17T13:47:29+00:00",
   "monetisation": {
     "youtube": {
       "label": "YouTube Partner Program (Shorts route)",
       "followers": 4.0,
       "followers_goal": 1000,
       "followers_word": "subscribers",
-      "views": 354.0,
+      "views": 365.0,
       "views_goal": 10000000,
       "window_days": 90,
       "views_source": "sum of our videos' views; channel totals lag a few days",
@@ -19,7 +19,7 @@
       "followers": 4.0,
       "followers_goal": 10000,
       "followers_word": "followers",
-      "views": 1007.0,
+      "views": 1123.0,
       "views_goal": 100000,
       "window_days": 30,
       "views_source": "sum of our videos' views; channel totals lag a few days",
@@ -30,24 +30,53 @@
   },
   "platforms": {
     "tiktok": {
-      "videos": 3,
-      "mature_videos": 1
+      "videos": 4,
+      "mature_videos": 2,
+      "experiments": {
+        "asmr": {
+          "asmr": {
+            "n": 1,
+            "settled": 0,
+            "median_views_48h": null,
+            "avg_watch_pct": 0.06418300653594772,
+            "median_avg_watch_s": 4.91,
+            "kept_2s": 0.56,
+            "for_you": 0.819,
+            "followers_per_1k": 0.0
+          },
+          "standard": {
+            "n": 2,
+            "settled": 1,
+            "median_views_48h": 689.0,
+            "avg_watch_pct": 0.15342262101119392,
+            "median_avg_watch_s": 10.39,
+            "kept_2s": 0.48,
+            "for_you": 0.9395,
+            "followers_per_1k": 1.968503937007874
+          }
+        }
+      }
     },
     "youtube": {
-      "videos": 9,
-      "mature_videos": 4,
-      "avg_views_48h": 82.25,
+      "videos": 10,
+      "mature_videos": 5,
+      "avg_views_48h": 66.4,
       "format": [
         {
           "value": "standard",
-          "avg_views": 82,
-          "n": 4
+          "avg_views": 66,
+          "n": 5
         }
       ],
       "hook_type": [
         {
           "value": "question",
           "avg_views": 11,
+          "n": 1
+        },
+        {
+          "value": "you",
+          "avg_views": 3,
           "n": 1
         }
       ],
@@ -61,6 +90,11 @@
           "value": "FT",
           "avg_views": 41,
           "n": 3
+        },
+        {
+          "value": "The Guardian",
+          "avg_views": 3,
+          "n": 1
         }
       ],
       "topics": [
@@ -123,9 +157,20 @@
           "value": "biggest",
           "avg_views": 11,
           "n": 1
+        },
+        {
+          "value": "meta",
+          "avg_views": 3,
+          "n": 1
         }
       ],
-      "style": [],
+      "style": [
+        {
+          "value": "coral",
+          "avg_views": 3,
+          "n": 1
+        }
+      ],
       "slot": [
         {
           "value": "22:00",
@@ -144,8 +189,8 @@
         },
         {
           "value": "12:00",
-          "avg_views": 11,
-          "n": 1
+          "avg_views": 7,
+          "n": 2
         }
       ],
       "top": [
@@ -168,14 +213,14 @@
           "id": "c6390a45896e",
           "headline": "Biggest IPOs this year lose investors money as AI frenzy fades",
           "views_48h": 11.0
+        },
+        {
+          "id": "e043f4cff3c9",
+          "headline": "Italy fines Meta $887m for accessing Android users’ photos and videos",
+          "views_48h": 3.0
         }
       ],
       "bottom": [
-        {
-          "id": "0aec8419ba1e",
-          "headline": "Trump Media group stares down $1bn debt crunch as bitcoin bet fades",
-          "views_48h": 89.0
-        },
         {
           "id": "3334d301abf8",
           "headline": "Hong Kong developer New World’s shares tumble 47% on $3.2bn rights issue plan",
@@ -185,8 +230,37 @@
           "id": "c6390a45896e",
           "headline": "Biggest IPOs this year lose investors money as AI frenzy fades",
           "views_48h": 11.0
+        },
+        {
+          "id": "e043f4cff3c9",
+          "headline": "Italy fines Meta $887m for accessing Android users’ photos and videos",
+          "views_48h": 3.0
         }
-      ]
+      ],
+      "experiments": {
+        "asmr": {
+          "asmr": {
+            "n": 1,
+            "settled": 0,
+            "median_views_48h": null,
+            "avg_watch_pct": null,
+            "median_avg_watch_s": 0.0,
+            "kept_2s": null,
+            "for_you": null,
+            "followers_per_1k": null
+          },
+          "standard": {
+            "n": 5,
+            "settled": 1,
+            "median_views_48h": 3.0,
+            "avg_watch_pct": null,
+            "median_avg_watch_s": 0.0,
+            "kept_2s": null,
+            "for_you": null,
+            "followers_per_1k": null
+          }
+        }
+      }
     }
   }
 }
