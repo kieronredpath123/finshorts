@@ -1,16 +1,16 @@
 {
-  "updated": "2026-11-17T13:47:29+00:00",
+  "updated": "2026-11-17T16:58:52+00:00",
   "monetisation": {
     "youtube": {
       "label": "YouTube Partner Program (Shorts route)",
       "followers": 4.0,
       "followers_goal": 1000,
       "followers_word": "subscribers",
-      "views": 365.0,
+      "views": 376.0,
       "views_goal": 10000000,
       "window_days": 90,
-      "views_source": "sum of our videos' views; channel totals lag a few days",
-      "views_per_day_7d": 0.0,
+      "views_source": "channel daily views (31 of 90 days recorded)",
+      "views_per_day_7d": 53.714285714285715,
       "followers_per_day_7d": 0.0,
       "met": false
     },
@@ -19,18 +19,18 @@
       "followers": 4.0,
       "followers_goal": 10000,
       "followers_word": "followers",
-      "views": 1123.0,
+      "views": 1251.0,
       "views_goal": 100000,
       "window_days": 30,
       "views_source": "sum of our videos' views; channel totals lag a few days",
-      "views_per_day_7d": 0.0,
+      "views_per_day_7d": 113.85714285714286,
       "followers_per_day_7d": 1.0,
       "met": false
     }
   },
   "platforms": {
     "tiktok": {
-      "videos": 4,
+      "videos": 5,
       "mature_videos": 2,
       "experiments": {
         "asmr": {
@@ -38,27 +38,27 @@
             "n": 1,
             "settled": 0,
             "median_views_48h": null,
-            "avg_watch_pct": 0.06418300653594772,
-            "median_avg_watch_s": 4.91,
-            "kept_2s": 0.56,
-            "for_you": 0.819,
+            "avg_watch_pct": 0.06745098039215687,
+            "median_avg_watch_s": 5.16,
+            "kept_2s": 0.53,
+            "for_you": 0.917,
             "followers_per_1k": 0.0
           },
           "standard": {
-            "n": 2,
+            "n": 3,
             "settled": 1,
-            "median_views_48h": 689.0,
-            "avg_watch_pct": 0.15342262101119392,
-            "median_avg_watch_s": 10.39,
+            "median_views_48h": 690.0,
+            "avg_watch_pct": 0.15153174550812604,
+            "median_avg_watch_s": 10.26,
             "kept_2s": 0.48,
-            "for_you": 0.9395,
-            "followers_per_1k": 1.968503937007874
+            "for_you": 0.962,
+            "followers_per_1k": 1.9550342130987293
           }
         }
       }
     },
     "youtube": {
-      "videos": 10,
+      "videos": 11,
       "mature_videos": 5,
       "avg_views_48h": 66.4,
       "format": [
@@ -250,7 +250,7 @@
             "followers_per_1k": null
           },
           "standard": {
-            "n": 5,
+            "n": 6,
             "settled": 1,
             "median_views_48h": 3.0,
             "avg_watch_pct": null,
