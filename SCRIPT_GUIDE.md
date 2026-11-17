@@ -72,7 +72,15 @@ lost Nvidia fifty billion dollars."), `question` ("Why does Elon Musk want this 
 ("Everyone thinks Mark Zuckerberg got off lightly. He didn't."), `you` ("Tim Cook just made your next iPhone dearer."),
 `consequence` ("Elon Musk is about to sell a lot of Tesla."). Check the last two scripts' `hook_type` and pick a different one.
 
-## Data cards (most videos should have 1–2)
+## Punch words (every video: 2–3)
+`"punch"`: huge full-screen words slammed onto the screen for under a second on a key beat, a pattern break for
+short attention spans. `[{"at": "<spoken word>", "text": "FIRED."}, {"at": "money", "text": "IT'S THE MONEY"}]`.
+1–3 words each, the dramatic beat of that sentence (a verdict, a twist, a number word). Never in the first 3.4s
+(the opening is the photo + question) and never on the same word as a data card or callout.
+
+## Data cards (most videos should have 2–3)
+Big-number cards count up to the figure on screen and turn red for falls / green for rises, so prefer `big`
+for single figures (e.g. "-2.2%", "$887m", "165,000").
 `"data"` is a list of on-screen charts built ONLY from figures in the headline/summary — never invented, never estimated:
 - compare/bars: `{"at": "<spoken word>", "kind": "compare", "title": "Heating oil price", "items":
   [{"label": "Last winter", "value": 100, "display": "100"}, {"label": "This winter", "value": 159, "display": "+59%"}]}`
@@ -96,7 +104,7 @@ If the story has no usable numbers, omit `data`. A card hides callouts while it'
 
 ## JSON fields
 Required: `id, source, headline, url, title_card, hook_type, script, callouts, visuals, yt_title, caption, description, hashtags`.
-Optional but expected in most videos: `data`. Visual style (colours, caption look, layout) rotates automatically.
+Optional but expected in most videos: `data`, `punch`. Visual style (colours, caption look, layout) rotates automatically.
 - `title_card` ≤70 chars: the payoff question the video answers, naming the person, shown from the first frame for 3 seconds.
 - `callouts` 2–4 items: `at` = a word that is actually spoken (first occurrence after the previous callout),
   `big` ≤10 chars (e.g. "-$4.2tn", "4.75%"), `small` ≤24 chars.

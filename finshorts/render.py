@@ -227,9 +227,23 @@ def data_card(card, accent, prog):
     kind = card.get("kind", "bars")
     if kind == "big" or len(items) == 1:
         it = items[0] if items else {"display": "", "label": ""}
-        lb, fb, _ = wrap(str(it.get("display", "")), "Black", 210, w - pad * 2, 80)
+        disp = str(it.get("display", ""))
+        col = accent
+        if re.match(r"^\s*[-−]", disp) or re.search(r"\b(down|fall|fell|drop|loss|lost|cut)\b", str(it.get("label", "")).lower()):
+            col = (255, 82, 82)
+        elif re.match(r"^\s*\+", disp) or re.search(r"\b(up|rise|rose|gain|jump|surge)\b", str(it.get("label", "")).lower()):
+            col = (60, 220, 120)
+        lb_full, fb, _ = wrap(disp, "Black", 210, w - pad * 2, 80)
+        m = re.match(r"^(\D*?)(\d[\d,]*\.?\d*)(.*)$", disp)
+        if m and prog < 1:  # count up to the real figure, same size so the panel doesn't jump
+            pre, num, suf = m.groups()
+            dec = len(num.split(".")[1]) if "." in num else 0
+            val = float(num.replace(",", "")) * (1 - (1 - prog) ** 3)
+            txt = f"{val:,.{dec}f}" if "," in num else f"{val:.{dec}f}"
+            disp = pre + txt + suf
+        lb = [disp] if len(lb_full) == 1 else lb_full
         ls, fs, _ = wrap(str(it.get("label", "")).upper(), "SemiBold", 44, w - pad * 2, 28)
-        spec = ([(title, ft, (200, 200, 210))] if title else []) + [(ln, fb, accent) for ln in lb] + \
+        spec = ([(title, ft, (200, 200, 210))] if title else []) + [(ln, fb, col) for ln in lb] + \
                [(ln, fs, (240, 240, 240)) for ln in ls]
         im = panel(spec, pad=pad, alpha=215)
         if prog < 1:
@@ -580,6 +594,20 @@ def render(script_path, channel_name):
         else:
             print(f"  ! data card trigger '{card.get('at')}' not found in narration")
 
+    # kinetic punch words: a huge full-screen word slammed in for ~0.9s on a key beat (pattern break)
+    punches, wi = [], 0
+    for pu in sc.get("punch", [])[:3]:
+        target = norm((pu.get("at") or "").split()[0]) if pu.get("at") else ""
+        for j in range(wi, len(words)):
+            if target and norm(words[j]["w"]).startswith(target) and words[j]["s"] >= 3.4:
+                lines, f, _ = wrap(str(pu.get("text", "")).upper(), "Black", 230, SAFE_W - 40, 110)
+                punches.append((words[j]["s"], words[j]["s"] + 0.9, panel([(ln, f, accent) for ln in lines], alpha=0)))
+                wi = j + 1
+                break
+        else:
+            print(f"  ! punch trigger '{pu.get('at')}' not found in narration")
+    dim = Image.new("RGBA", (W, H), (0, 0, 0, 150))
+
     out_mp4 = OUT / f"{vid}.mp4"
     cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
            "-r", str(FPS), "-i", "-", "-i", str(work)]
@@ -640,8 +668,16 @@ def render(script_path, channel_name):
         if badge is not None:
             frame.alpha_composite(badge, (W - badge.width - 50, 30))
 
+        punch_on = next(((ps, lay) for ps, pe, lay in punches if ps <= t < pe), None)
+        if punch_on:
+            ps, lay = punch_on
+            q = min(1.0, (t - ps) / 0.12)
+            k = 1.35 - 0.35 * (1 - (1 - q) ** 3)
+            l2 = lay if k <= 1.0 else lay.resize((int(lay.width * k), int(lay.height * k)))
+            frame.alpha_composite(dim)
+            frame.alpha_composite(l2, ((W - l2.width) // 2, (H - l2.height) // 2 - 120))
         card_on = None
-        for cs, ce, card, cache_ in cards:
+        for cs, ce, card, cache_ in ([] if punch_on else cards):
             if cs <= t < ce:
                 card_on = (cs, card, cache_)
                 break
