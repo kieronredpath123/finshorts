@@ -1,0 +1,19 @@
+name: tiktok-check
+# Prints what TikTok's public oEmbed shows for a post (caption, cover image) so a session can verify live edits.
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "TikTok video URL"
+        required: true
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: oEmbed
+        env:
+          URL: ${{ inputs.url }}
+        run: |
+          curl -sS -A "Mozilla/5.0" "https://www.tiktok.com/oembed?url=$URL" | python3 -c "import json,sys; d=json.load(sys.stdin); print('TITLE:', d.get('title')); print('THUMB:', d.get('thumbnail_url'))"
