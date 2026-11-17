@@ -1,0 +1,134 @@
+{
+  "id": "db-sample",
+  "source": "FT",
+  "headline": "Leak of 15mn Deutsche Bank files exposes systemic failures",
+  "url": "https://www.ft.com/content/df518845-ed97-4a38-8a38-7fa9d4d24003?syn-25a6b1a6=1",
+  "title_card": "Who should worry most about the Deutsche Bank leak?",
+  "hook_type": "contrarian",
+  "script": "Christian Sewing just became the face of a fifteen million file leak. And it's not the files that should scare him. Deutsche Bank shares sank today. Whistleblowers have leaked fifteen million internal documents. Emails, internal probes, and more. They reportedly expose systemic failures inside the bank. Some files reportedly point to payments linked to Jeffrey Epstein. Others, to a blunder over Donald Trump's taxes. And bets tied to Russia. Now the spotlight swings to the man at the top. The leak reportedly throws new light on Sewing's own career and leadership. Here's my take. Investors forgive bad quarters. They don't forgive surprises. Markets can price bad news. They can't price not knowing. A bank's real product is trust, and this leak is a stress test of it. Why should you care? Banks like this hold pensions, savings and company accounts. When trust cracks, a bank usually pays more to borrow and lends more carefully. That reaches your wallet eventually. What happens next? Watch the board, and watch the regulators. If formal probes open, the pressure moves from the bank to the boss. That's the part that should scare him. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {
+      "at": "systemic",
+      "big": "Systemic",
+      "small": "failures, the leak alleges"
+    },
+    {
+      "at": "Russia",
+      "big": "Russia",
+      "small": "bets also in the files"
+    },
+    {
+      "at": "leadership",
+      "big": "The CEO",
+      "small": "his record under the spotlight"
+    }
+  ],
+  "data": [
+    {
+      "at": "sank",
+      "kind": "stock",
+      "title": "Deutsche Bank shares",
+      "items": [
+        {
+          "value": -5,
+          "display": "SINKING"
+        }
+      ]
+    },
+    {
+      "at": "documents",
+      "kind": "big",
+      "title": "Files leaked",
+      "items": [
+        {
+          "label": "internal documents",
+          "display": "15,000,000"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "surprises",
+      "text": "NO SURPRISES"
+    },
+    {
+      "at": "trust",
+      "text": "TRUST."
+    },
+    {
+      "at": "boss",
+      "text": "THE BOSS"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Christian Sewing",
+      "type": "person",
+      "at": "Christian"
+    },
+    {
+      "q": "Deutsche Bank",
+      "type": "entity",
+      "at": "Deutsche"
+    },
+    {
+      "q": "leaked documents files",
+      "type": "thing",
+      "at": "Whistleblowers"
+    },
+    {
+      "q": "Jeffrey Epstein",
+      "type": "person",
+      "at": "Epstein"
+    },
+    {
+      "q": "Donald Trump official portrait",
+      "type": "gov",
+      "at": "Trump's"
+    },
+    {
+      "q": "Moscow Kremlin",
+      "type": "place",
+      "at": "Russia"
+    },
+    {
+      "q": "Deutsche Bank towers Frankfurt",
+      "type": "entity",
+      "at": "spotlight"
+    },
+    {
+      "q": "bank vault door",
+      "type": "thing",
+      "at": "trust"
+    },
+    {
+      "q": "piggy bank savings",
+      "type": "thing",
+      "at": "pensions"
+    },
+    {
+      "q": "boardroom meeting table",
+      "type": "thing",
+      "at": "board"
+    },
+    {
+      "q": "gavel courtroom",
+      "type": "thing",
+      "at": "regulators"
+    }
+  ],
+  "yt_title": "The Deutsche Bank leak just got personal for the CEO",
+  "caption": "15 million leaked files and Deutsche Bank shares sinking. The files are bad. The spotlight on the boss is worse.",
+  "description": "Whistleblowers leaked 15 million Deutsche Bank files, reportedly exposing systemic failures, and the shares sank.\nInvestors forgive bad quarters, not surprises. Is this the moment the pressure lands on the CEO?",
+  "hashtags": [
+    "deutschebank",
+    "christiansewing",
+    "banking",
+    "whistleblower",
+    "epstein",
+    "stocks",
+    "business",
+    "worldnews"
+  ]
+}
