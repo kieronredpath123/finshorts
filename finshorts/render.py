@@ -784,7 +784,7 @@ def render(script_path, channel_name):
         cov.alpha_composite(vig)
         lines, f, _ = wrap((sc.get("title_card") or sc["headline"]).upper(), "Black", 104, SAFE_W - 40, 64)
         big = panel([(ln, f, (255, 255, 255)) for ln in lines], pad=40, alpha=200)
-        cov.alpha_composite(big, ((W - big.width) // 2, 200))
+        cov.alpha_composite(big, ((W - big.width) // 2, H - big.height - 380))  # lower third: keep the face clear
         cov.convert("RGB").save(OUT / f"{vid}_cover.jpg", quality=92)
     except Exception as e:
         print(f"  ! custom cover failed ({e}); using the 1s frame")
