@@ -152,7 +152,9 @@ Optional but expected in most videos: `data`, `punch`. Visual style (colours, ca
 - `hashtags` 6–8 tags, lowercase, no #, no spaces: the people and companies by name ("elonmusk", "nvidia"), the topic
   ("ai", "chips", "inflation"), and 1–2 popular reach tags that fit ("tech", "business", "stocks", "worldnews",
   "breakingnews"). Broad tags (#finance #news #shorts #money #stockmarket) are appended automatically, max 12 total.
-  They go in the YouTube description and the TikTok caption, never in the YouTube title.
+  They go in the YouTube description (up to 12) and the TikTok caption, never in the YouTube title.
+  **TikTok gets exactly 5**: your first 4 tags + #finance, so put the 4 most specific, searchable tags first
+  (the person, the company, the topic).
 
 ## ASMR format (experiment, 10 videos from 17 Nov 2026)
 `python run.py plan` prints `format=asmr` when this run is one of the planned ASMR slots (see

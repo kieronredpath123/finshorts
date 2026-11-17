@@ -777,9 +777,19 @@ def render(script_path, channel_name):
         raise RuntimeError("ffmpeg failed")
     work.unlink(missing_ok=True)
     (OUT / f"{vid}_taps.wav").unlink(missing_ok=True)
-    # cover / thumbnail = the frame at 1s (title card + hook number), used for TikTok cover and YouTube thumbnail
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "1.0", "-i", str(out_mp4), "-frames:v", "1", "-q:v", "2",
-                    str(OUT / f"{vid}_cover.jpg")], check=False)
+    # cover / thumbnail: the striking opening photo (face/logo) with the question big, no captions over it.
+    # YouTube gets this as a custom thumbnail; TikTok's cover is the frame at 1s, which shows the same photo + question.
+    try:
+        cov = kb_frame(bgs[0], 0.3, 0).convert("RGBA")
+        cov.alpha_composite(vig)
+        lines, f, _ = wrap((sc.get("title_card") or sc["headline"]).upper(), "Black", 104, SAFE_W - 40, 64)
+        big = panel([(ln, f, (255, 255, 255)) for ln in lines], pad=40, alpha=200)
+        cov.alpha_composite(big, ((W - big.width) // 2, 200))
+        cov.convert("RGB").save(OUT / f"{vid}_cover.jpg", quality=92)
+    except Exception as e:
+        print(f"  ! custom cover failed ({e}); using the 1s frame")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "1.0", "-i", str(out_mp4), "-frames:v", "1", "-q:v", "2",
+                        str(OUT / f"{vid}_cover.jpg")], check=False)
     # small contact sheet committed to the repo so runs can be eyeballed without downloading the MP4
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(out_mp4), "-vf",
                     f"fps={8 / dur:.4f},scale=200:-1,tile=8x1", "-frames:v", "1", "-q:v", "4",
@@ -793,7 +803,9 @@ def render(script_path, channel_name):
         "id": vid, "channel": channel_name, "source": sc.get("source"), "headline": sc["headline"],
         "url": sc.get("url"), "title_card": sc.get("title_card"), "duration": round(dur, 1),
         "caption": sc.get("caption", ""), "hashtags": tags,
-        "caption_full": (sc.get("caption", "") + " " + " ".join("#" + h for h in tags)).strip(),
+        # TikTok: exactly 5 hashtags (Kieron 2026-11-17): the 4 most specific story tags + the niche tag
+        "caption_full": (sc.get("caption", "") + " " + " ".join(
+            "#" + h for h in list(dict.fromkeys(story[:4] + ["finance"] + story[4:]))[:5])).strip(),
         "youtube_title": re.sub(r"\s*#\w+", "", title).strip()[:100],   # no hashtags in titles; #shorts goes in the description
         "description": sc.get("description") or sc.get("caption", ""),
         "credits": credits,
