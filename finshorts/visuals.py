@@ -145,7 +145,8 @@ def _wikimedia(query, n, extra=""):
     for p in pages:
         title = p.get("title", "").lower()
         tw = _words(title)
-        if any(b in title for b in ("map", "flag", "locator", "diagram", "chart", "coat of arms", "svg")):
+        if any(b in title for b in ("map", "flag", "locator", "diagram", "chart", "coat of arms", "svg", "wall",
+                                    "brick", "ruin", "arch")):
             continue
         if sum(1 for q in qw if any(q[:5] == t[:5] for t in tw)) < need:
             continue  # Commons search is fuzzy; the file name itself must name the subject
@@ -157,8 +158,11 @@ def _wikimedia(query, n, extra=""):
         if meta.get("Restrictions", {}).get("value"):
             continue
         artist = re.sub(r"<[^>]+>", "", meta.get("Artist", {}).get("value", "")).strip()[:60]
-        out.append((ii.get("thumburl") or ii["url"], f"{artist or 'Wikimedia Commons'} ({lic})"))
-    return out
+        out.append((ii.get("thumburl") or ii["url"], f"{artist or 'Wikimedia Commons'} ({lic})",
+                    ii.get("height", 0) >= ii.get("width", 1)))
+    # portrait-shaped files first: for people that's usually the face, not a wide event shot
+    out.sort(key=lambda x: not x[2])
+    return [(u, c) for u, c, _ in out]
 
 
 def _logo(query, n):
@@ -179,6 +183,12 @@ def _logo(query, n):
             continue
         if not all(any(q[:5] == t[:5] for t in _words(title)) for q in qw):
             continue
+        extra = {t for t in _words(re.sub(r"\.(svg|png|jpg)$", "", title.replace("file:", "")))
+                 if not any(t[:5] == q[:5] for q in qw)} - {"logo", "svg", "png", "wordmark", "symbol", "icon",
+                                                             "new", "current", "without", "with", "text", "black",
+                                                             "white", "blue", "red", "horizontal", "vertical"}
+        if any(not t.isdigit() for t in extra):
+            continue  # e.g. "Deutsche Bank Park logo" is a stadium, not the bank
         ii = (p.get("imageinfo") or [{}])[0]
         lic = re.sub(r"<[^>]+>", "", ii.get("extmetadata", {}).get("LicenseShortName", {}).get("value", "")).strip()
         if not (lic.lower().startswith(OK_LICENSES) or "public domain" in lic.lower() or "textlogo" in lic.lower()):
