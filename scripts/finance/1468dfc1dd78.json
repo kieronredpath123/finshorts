@@ -1,0 +1,99 @@
+{
+  "id": "1468dfc1dd78",
+  "source": "CNBC",
+  "headline": "Altimeter's Brad Gerstner aims to invest $5 billion in Anthropic IPO",
+  "url": "https://www.cnbc.com/2026/11/16/altimeters-brad-gerstner-investing-5-billion-in-anthropic-ipo.html",
+  "title_card": "Why is Brad Gerstner betting this big on Anthropic?",
+  "hook_type": "question",
+  "script": "Why is Brad Gerstner about to bet five billion dollars on one company? The answer is really about your money. Gerstner runs the investment firm Altimeter. He says he's looking to put five billion dollars into Anthropic's IPO. That's five times as much as he's ever put into a single stock market debut. For a fund manager, that's not a toe in the water. That's a cannonball. Why go that big? Because the biggest AI companies have mostly stayed private. If you wanted a piece of them, you had to be a giant fund. An IPO is the moment that changes. My take? This is a loud signal, but it is not a guarantee. A huge cheque from one famous investor can help a listing start strong. It can't make the business worth whatever price it lists at. So why should you care? If Anthropic lists, its shares could eventually end up in the funds many pensions hold. That's the real payoff. Not Gerstner's money. Yours, eventually. Watch the IPO price and how the shares trade in week one. Strong, and the AI trade has a new star. Weak, and big bets look brave. That's why one cheque matters. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {
+      "at": "IPO",
+      "big": "$5bn",
+      "small": "Gerstner's Anthropic bet"
+    },
+    {
+      "at": "guarantee",
+      "big": "NO PROMISE",
+      "small": "signal, not a guarantee"
+    },
+    {
+      "at": "pensions",
+      "big": "YOUR FUND",
+      "small": "where it could end up"
+    }
+  ],
+  "data": [
+    {
+      "at": "times",
+      "kind": "compare",
+      "title": "Gerstner's IPO bets",
+      "items": [
+        {
+          "label": "His biggest before",
+          "value": 100,
+          "display": "1x"
+        },
+        {
+          "label": "Anthropic",
+          "value": 500,
+          "display": "5x"
+        }
+      ]
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Brad Gerstner",
+      "type": "person",
+      "at": "Brad"
+    },
+    {
+      "q": "Altimeter Capital",
+      "type": "entity",
+      "at": "Altimeter"
+    },
+    {
+      "q": "Anthropic logo",
+      "type": "entity",
+      "at": "Anthropic's"
+    },
+    {
+      "q": "New York Stock Exchange facade",
+      "type": "place",
+      "at": "debut"
+    },
+    {
+      "q": "AI data center servers",
+      "type": "thing",
+      "at": "AI"
+    },
+    {
+      "q": "bank cheque signing",
+      "type": "thing",
+      "at": "cheque"
+    },
+    {
+      "q": "pension savings jar",
+      "type": "thing",
+      "at": "pensions"
+    },
+    {
+      "q": "stock market trading screen",
+      "type": "thing",
+      "at": "shares"
+    }
+  ],
+  "yt_title": "Brad Gerstner wants $5bn of the Anthropic IPO",
+  "caption": "Five times his biggest ever IPO bet, all on Anthropic. Loud signal, but a big cheque doesn't make the price right.",
+  "description": "Brad Gerstner says Altimeter wants to put $5bn into Anthropic's IPO, five times more than he's ever put into one.\nIf it lists, it could end up in your pension one day. Would you trust one famous investor's conviction?",
+  "hashtags": [
+    "bradgerstner",
+    "anthropic",
+    "ipo",
+    "ai",
+    "altimeter",
+    "stocks",
+    "tech"
+  ]
+}
