@@ -1,0 +1,39 @@
+{
+  "id": "f5b40b49f970",
+  "source": "CNBC",
+  "headline": "Trump’s accounts traded up to $97.5 million in Nvidia as Huang gained White House access",
+  "url": "https://www.cnbc.com/2026/11/16/trump-nvidia-stock-trades-jensen-huang.html",
+  "title_card": "Why did Trump's accounts sell Nvidia that week?",
+  "hook_type": "question",
+  "script": "Donald Trump's accounts sold Nvidia. Why that week? And the answer depends on one awkward date. Trump's accounts reportedly traded up to ninety seven point five million dollars in Nvidia stock. That happened while Jensen Huang was gaining access to the White House. Then comes the detail that raised eyebrows. The accounts sold up to one million dollars of Nvidia shares. That was five days after Trump was reportedly briefed on Huang's relationship with a suspected Chinese spy. Five days. To be clear, nothing reported proves anyone traded on a tip. The figures are ranges, not exact amounts. So why do markets care? Nvidia is one of the heaviest weights in almost every index fund. If investors start believing politics moves the stock, they want a bigger discount to hold it. That discount is called a risk premium. And it quietly lands in your pension. My take? A president's portfolio should be the most boring thing in Washington. Even the appearance of an edge chips away at trust in the whole market. What happens next? Watch for any official review of these trades. A probe would hang over Nvidia just as it tries to calm investors. And that's why the timing matters. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {"at": "briefed", "big": "BRIEFED", "small": "on Huang's spy link"},
+    {"at": "ranges,", "big": "UP TO", "small": "ranges, not exact sums"},
+    {"at": "premium.", "big": "RISK", "small": "the political premium"}
+  ],
+  "data": [
+    {"at": "traded", "kind": "big", "title": "Nvidia stock traded by Trump's accounts", "items": [{"label": "up to", "display": "$97.5m"}]},
+    {"at": "sold", "kind": "big", "title": "Nvidia shares sold", "items": [{"label": "up to, 5 days after the briefing", "display": "$1m"}]}
+  ],
+  "punch": [
+    {"at": "eyebrows.", "text": "AWKWARD."},
+    {"at": "boring", "text": "BORING. PLEASE."},
+    {"at": "probe", "text": "PROBE?"}
+  ],
+  "visuals": [
+    {"q": "Donald Trump official portrait", "type": "person", "at": "Donald"},
+    {"q": "Nvidia", "type": "entity", "at": "Nvidia"},
+    {"q": "Jensen Huang", "type": "person", "at": "Jensen"},
+    {"q": "White House north facade", "type": "gov", "at": "White"},
+    {"q": "dollar bills stack", "type": "thing", "at": "million"},
+    {"q": "calendar date circled", "type": "thing", "at": "days."},
+    {"q": "stock market screen", "type": "thing", "at": "index"},
+    {"q": "retirement savings jar", "type": "thing", "at": "pension."},
+    {"q": "United States Capitol", "type": "gov", "at": "Washington."},
+    {"q": "Nvidia headquarters Santa Clara", "type": "entity", "at": "calm"}
+  ],
+  "yt_title": "Trump's accounts sold Nvidia five days after a spy briefing",
+  "caption": "Up to $1m of Nvidia sold five days after a briefing on Huang and a suspected spy. Coincidence or not, the timing is a problem.",
+  "description": "Trump's accounts reportedly traded up to $97.5m in Nvidia while Jensen Huang was getting White House access, including a sale five days after a spy briefing.\nNothing proves a tip, but timing like this makes investors nervous about the whole stock. Should presidents be allowed to hold shares at all?",
+  "hashtags": ["donaldtrump", "nvidia", "jensenhuang", "stocks", "whitehouse", "ai", "business"]
+}
