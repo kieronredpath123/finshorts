@@ -42,6 +42,18 @@ building, the leader, the oil tanker, the trading floor), never a generic stock 
 using a name Wikimedia will definitely have ("Elon Musk", "Jensen Huang", "Apple Park"). Nothing is drawn over
 the photo for the first 3 seconds except the title-card question.
 
+## The first 3 seconds (retention fix, 2026-11-17: TikTok viewers were leaving by second 2, avg watch 8-13s)
+- **Sentence 1 (≤8 words, under 2s):** the name plus the shocking action. "Elon Musk wants this man back."
+- **Sentence 2 (done by second 4): the curiosity gap.** A specific unanswered question or tease that only the
+  ending pays off: "And his reason has nothing to do with loyalty." Never vague ("you won't believe what happened").
+- No warm-up of any kind: never start with "So", "Today", "Let's talk about", "In this video", "Here's the thing",
+  "Okay", "Breaking". The first word is the name.
+- Tight all the way through: max 14 words a sentence, a new beat every ~5 seconds, and cut any sentence that
+  doesn't add a fact, a reason, a consequence or the take. Word count still 185–210 (the video must pass 61s),
+  so spend the words on substance, not padding.
+- The renderer handles the rest: the voice starts on frame one, the question title is on screen from frame one,
+  and the opening 5 seconds cut roughly every 1.2s with a slightly stronger push-in.
+
 ## Face-first opening (TEST from 2026-11-16, judge after 3-4 TikToks)
 TikTok data: a bare-number opener ("One hundred and sixty five thousand people...") lost 52% of viewers by second 2
 (average watch 5.7s of 66s). So every video now opens like this, whatever the hook type:

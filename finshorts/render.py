@@ -282,10 +282,10 @@ def prep_bg(img):
     return img
 
 
-def kb_frame(img, p, mode, punch=0.0):
+def kb_frame(img, p, mode, punch=0.0, zoom=0.06):
     """Ken Burns crop. p in [0,1]; punch adds a quick zoom-in settle right after a cut."""
     tw, th = img.size
-    z = 1.0 + 0.06 * (p if mode % 2 == 0 else 1 - p) + 0.07 * punch
+    z = 1.0 + zoom * (p if mode % 2 == 0 else 1 - p) + 0.07 * punch
     cw, ch = int(tw / z), int(th / z)
     pan = 0.0  # no sideways drift
     cx = (tw - cw) / 2 + pan
@@ -323,7 +323,14 @@ def plan_segments(words, dur, seg_min=SEG_MIN, seg_max=SEG_MAX):
             cuts.append(t)
     if len(cuts) > 1 and dur - cuts[-1] < 1.6:
         cuts.pop()
-    return cuts
+    # retention: quicker cuts in the opening (after the hook image has held ~1.5s), roughly every 1.2s to 5s
+    head = [c for c in cuts if c < 5.0]
+    extra = [s for s in word_starts if 1.4 <= s < 5.0]
+    for s in extra:
+        near = min(abs(s - c) for c in head)
+        if near >= 1.1:
+            head.append(s)
+    return sorted(set(head + [c for c in cuts if c >= 5.0]))
 
 
 def seg_progress(starts, i, t, dur):
@@ -380,6 +387,18 @@ def render(script_path, channel_name):
         print(f"  audio {dur:.1f}s is under {MIN_DUR}s, re-voicing at rate {rate}")
         words = tts.synthesize(sc["script"], voice, rate, work, **tkw)
         dur = tts.duration(work) + 0.4
+    # retention: the voice starts on frame one, no lead-in silence
+    if words and not asmr and words[0]["s"] > 0.05 and not os.environ.get("FINSHORTS_FAKE_TTS"):
+        lead = round(words[0]["s"] - 0.02, 3)
+        tmp = work.with_name(work.stem + "_trim.mp3")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{lead}", "-i", str(work), "-c:a", "libmp3lame",
+                        "-q:a", "2", str(tmp)], check=True)
+        tmp.replace(work)
+        for w in words:
+            w["s"] = max(0.0, w["s"] - lead)
+            w["e"] = max(0.0, w["e"] - lead)
+        dur -= lead
+        print(f"  trimmed {lead:.2f}s of silence before the first word")
     # cut right after the last word so the loop back to the hook is tight
     if words:
         dur = min(dur, words[-1]["e"] + 0.25)
@@ -554,7 +573,8 @@ def render(script_path, channel_name):
         seg = max(0, bisect.bisect_right(starts, t + xfade / 2) - 1)
         since = t - starts[seg]
         punch = 0.0
-        frame = kb_frame(bgs[seg], seg_progress(starts, seg, t, dur), seg, punch)
+        frame = kb_frame(bgs[seg], seg_progress(starts, seg, t, dur), 0 if starts[seg] < 5.0 else seg, punch,
+                         0.10 if starts[seg] < 5.0 else 0.06)
         if xfade > 0 and seg > 0 and t < starts[seg] + xfade / 2:  # eased crossfade centred on the cut word
             a = (t - (starts[seg] - xfade / 2)) / xfade
             a = a * a * (3 - 2 * a)
