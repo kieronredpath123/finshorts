@@ -300,7 +300,7 @@ class VideoBg:
     def __init__(self, path):
         self.size = W * H * 3
         self.p = subprocess.Popen(
-            ["ffmpeg", "-v", "error", "-stream_loop", "-1", "-i", path, "-an", "-vf",
+            ["ffmpeg", "-v", "quiet", "-stream_loop", "-1", "-i", path, "-an", "-vf",
              f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}",
              "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
         self.dead = False
