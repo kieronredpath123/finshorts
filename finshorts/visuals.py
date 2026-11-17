@@ -26,7 +26,9 @@ BLOCK_TAGS = {"woman", "women", "girl", "girls", "model", "fashion", "beauty", "
               "lady", "hot", "female", "smile", "smiling", "couple", "kiss", "kissing", "love", "romance",
               "romantic", "wedding", "elderly", "old people", "senior", "seniors", "grandparents", "baby",
               "child", "children", "kids", "nude", "naked", "body", "breast", "erotic", "swimsuit", "beach",
-              "underwear", "legs", "lips", "hug", "valentine", "heart", "map", "vintage", "retro"}
+              "underwear", "legs", "lips", "hug", "valentine", "heart", "map", "vintage", "retro",
+              "brick", "bricks", "brickwork", "wall", "walls", "texture", "textured", "pattern", "backdrop",
+              "background", "abstract", "grunge", "concrete", "plaster", "stone wall"}
 STOP = {"a", "an", "the", "of", "on", "in", "and", "with", "for", "to", "at", "by", "close", "up", "closeup",
         "photo", "picture", "image", "screen", "looking", "view", "shot"}
 
@@ -159,6 +161,60 @@ def _wikimedia(query, n, extra=""):
     return out
 
 
+def _logo(query, n):
+    """Company logo from Wikimedia Commons (PNG render of the SVG), shown editorially on a clean card.
+    Logos are trademarked, so the 'Restrictions' field is expected here; licence must still be free/PD."""
+    name = re.sub(r"\b(headquarters|hq|logo|building|tower|towers|offices?|campus|official|store)\b", "",
+                  query, flags=re.I).strip()
+    r = _get("https://commons.wikimedia.org/w/api.php", params={
+        "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
+        "gsrsearch": f"intitle:logo {name}", "gsrlimit": 15,
+        "prop": "imageinfo", "iiprop": "url|size|extmetadata|mime", "iiurlwidth": 1000})
+    pages = sorted(r.json().get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+    qw = _words(name)
+    out = []
+    for p in pages:
+        title = p.get("title", "").lower()
+        if "logo" not in title or any(b in title for b in ("old", "former", "historic", "18", "19", "map", "flag")):
+            continue
+        if not all(any(q[:5] == t[:5] for t in _words(title)) for q in qw):
+            continue
+        ii = (p.get("imageinfo") or [{}])[0]
+        lic = re.sub(r"<[^>]+>", "", ii.get("extmetadata", {}).get("LicenseShortName", {}).get("value", "")).strip()
+        if not (lic.lower().startswith(OK_LICENSES) or "public domain" in lic.lower() or "textlogo" in lic.lower()):
+            continue
+        out.append("logo:" + (ii.get("thumburl") or ii["url"]))
+        if len(out) >= n:
+            break
+    return out
+
+
+def _download_logo(url, accent=(255, 196, 0)):
+    """Logo centred on a white card over a dark gradient: never cropped or stretched."""
+    CACHE.mkdir(parents=True, exist_ok=True)
+    p = CACHE / ("logo_" + hashlib.sha1(url.encode()).hexdigest()[:16] + ".png")
+    if not p.exists():
+        p.write_bytes(_get(url).content)
+    lg = Image.open(p).convert("RGBA")
+    bbox = lg.getbbox()
+    if bbox:
+        lg = lg.crop(bbox)
+    cw, chh = int(W * 1.18), int(H * 1.18)
+    y = np.linspace(0, 1, chh)[:, None, None]
+    base = (np.array([12, 16, 34]) * (1 - y) + np.array([2, 3, 8]) * y).astype(np.uint8)
+    canvas = Image.fromarray(np.repeat(base, cw, axis=1), "RGB")
+    card_w, card_h = int(cw * 0.66), int(cw * 0.42)
+    card = Image.new("RGBA", (card_w, card_h), (0, 0, 0, 0))
+    ImageDraw.Draw(card).rounded_rectangle([0, 0, card_w - 1, card_h - 1], 48, fill=(255, 255, 255, 255))
+    s = min((card_w - 120) / lg.width, (card_h - 120) / lg.height)
+    lg = lg.resize((max(1, int(lg.width * s)), max(1, int(lg.height * s))), Image.LANCZOS)
+    card.alpha_composite(lg, ((card_w - lg.width) // 2, (card_h - lg.height) // 2))
+    canvas.paste(card, ((cw - card_w) // 2, int(chh * 0.36) - card_h // 2), card)
+    canvas.info["src"] = "logo:" + url
+    canvas.info["logo"] = True
+    return canvas
+
+
 def _openverse(query, n):
     r = _get("https://api.openverse.org/v1/images/",
              params={"q": query, "license": "cc0,pdm", "page_size": max(n * 4, 12), "mature": "false",
@@ -186,6 +242,8 @@ def _download_video(url):
 
 
 def _download(url):
+    if url.startswith("logo:"):
+        return _download_logo(url[5:])
     if url.startswith("video:"):
         return _download_video(url[6:])
     CACHE.mkdir(parents=True, exist_ok=True)
@@ -257,6 +315,13 @@ def fetch_groups(visuals, count, seen=None):
         else:
             sources = [_pexels, _pixabay, _wikimedia]
         clip = []
+        if typ in ("entity", "logo"):  # name a company -> show its logo first, then photos
+            try:
+                clip = [(u, None) for u in _logo(q, 1)]
+            except Exception as e:
+                print(f"  ! logo '{q}': {e}")
+            if typ == "logo":
+                sources = []
         if typ in ("thing", "place"):  # moving background: one stock clip per object/scene, photos for the rest
             try:
                 clip = [(u, None) for u in _pixabay_video(q, 1) if u not in seen][:1]
@@ -284,7 +349,9 @@ def fetch_groups(visuals, count, seen=None):
             except Exception as e:
                 print(f"  ! download: {e}")
             time.sleep(0.5)
-        nv = sum(1 for im in imgs if im.info.get("video"))
+        if typ == "logo" and not cands:
+            cands = clip
+        nv = sum(1 for im in imgs if im.info.get("video") or im.info.get("logo"))
         print(f"  visual '{q}' ({typ}): {len(imgs)} image(s)" + (f", {nv} video" if nv else ""))
         groups.append(imgs)
     # anything with no story-specific match gets generic finance footage instead of a loose match

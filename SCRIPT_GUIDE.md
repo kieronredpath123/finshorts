@@ -78,6 +78,16 @@ short attention spans. `[{"at": "<spoken word>", "text": "FIRED."}, {"at": "mone
 1–3 words each, the dramatic beat of that sentence (a verdict, a twist, a number word). Never in the first 3.4s
 (the opening is the photo + question) and never on the same word as a data card or callout.
 
+## Logos and share-price charts
+- Any `entity` visual (a company) automatically shows the company's logo on a clean card first, then photos, so
+  name companies as `entity` with a plain query ("Deutsche Bank", "Nvidia"). Use `"type": "logo"` for logo only.
+- **Whenever the script says a share price fell or rose, add a `stock` card on that word:**
+  `{"at": "sank", "kind": "stock", "title": "Deutsche Bank shares", "items": [{"value": -5, "display": "-5%"}]}`.
+  It draws an animated price line that ends on the move (red down, green up). Use the real % from the
+  headline/summary in `display`; if the story gives no figure, put a word instead ("SINKING", "SOARING") and use
+  value ±5 just for the shape. Never invent a number.
+- No stock-photo "chart" visuals for price moves; the `stock` card replaces them.
+
 ## Data cards (most videos should have 2–3)
 Big-number cards count up to the figure on screen and turn red for falls / green for rises, so prefer `big`
 for single figures (e.g. "-2.2%", "$887m", "165,000").

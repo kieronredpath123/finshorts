@@ -218,6 +218,55 @@ def caption_layer(ws, active, accent):
 
 # ---------- data cards (charts drawn from the story's own figures) ----------
 
+def stock_card(card, prog):
+    """Animated share-price line that draws itself and ends at the story's real move (e.g. -6%)."""
+    it = (card.get("items") or [{}])[0]
+    chg = float(it.get("value") or 0)
+    disp = str(it.get("display") or f"{chg:+.1f}%")
+    down = chg < 0
+    col = (255, 72, 72) if down else (50, 215, 110)
+    w, h, pad = SAFE_W, 760, 46
+    rnd = __import__("random").Random(card.get("title", "") + disp)
+    n = 60
+    pts, v = [], 0.0
+    for i in range(n):  # wobbly start, then the move happens in the last third
+        drift = (chg / 100) * (0 if i < n * 0.6 else 1 / (n * 0.4))
+        v += drift + rnd.uniform(-0.004, 0.004)
+        pts.append(v)
+    err = chg / 100 - pts[-1]
+    pts = [pv + err * i / (n - 1) for i, pv in enumerate(pts)]  # land exactly on the real move, smoothly
+    lo, hi = min(pts + [0]), max(pts + [0])
+    span = (hi - lo) or 0.01
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0, 0, w - 1, h - 1], 28, fill=(6, 8, 16, 225))
+    ft, fb = font("SemiBold", 46), font("Black", 150)
+    d.text((pad, pad), (card.get("title") or "").upper(), font=ft, fill=(210, 210, 220))
+    e = 1 - (1 - prog) ** 2
+    shown = disp
+    m = re.match(r"^([^\d]*?)(\d[\d,]*\.?\d*)(.*)$", disp)
+    if m and prog < 1:
+        pre, num, suf = m.groups()
+        dec = len(num.split(".")[1]) if "." in num else 0
+        shown = pre + f"{float(num.replace(',', '')) * e:.{dec}f}" + suf
+    d.text((pad, pad + 60), shown, font=fb, fill=col)
+    gx0, gx1, gy0, gy1 = pad, w - pad - 40, 330, h - pad - 70
+    for k in range(4):
+        yy = gy0 + (gy1 - gy0) * k / 3
+        d.line([(gx0, yy), (gx1, yy)], fill=(40, 44, 58), width=2)
+    upto = max(2, int(n * e))
+    xy = [(gx0 + (gx1 - gx0) * i / (n - 1), gy1 - (gy1 - gy0) * (pts[i] - lo) / span) for i in range(upto)]
+    d.line(xy, fill=col, width=10, joint="curve")
+    x, y = xy[-1]
+    d.ellipse([x - 16, y - 16, x + 16, y + 16], fill=col)
+    if prog >= 1:  # arrow at the end of the move
+        a = 34
+        tri = [(x - a, y + 10), (x + a, y + 10), (x, y + 10 + a * 1.4)] if down else \
+              [(x - a, y - 10), (x + a, y - 10), (x, y - 10 - a * 1.4)]
+        d.polygon(tri, fill=col)
+    return im
+
+
 def data_card(card, accent, prog):
     """card: {"kind": "bars"|"compare"|"big", "title", "items": [{"label","value","display"}]}. prog 0..1 animates bars."""
     pad, w = 46, SAFE_W
@@ -225,6 +274,8 @@ def data_card(card, accent, prog):
     ft, fl, fv = font("SemiBold", 44), font("SemiBold", 44), font("Black", 74)
     items = card.get("items", [])[:4]
     kind = card.get("kind", "bars")
+    if kind == "stock":
+        return stock_card(card, prog)
     if kind == "big" or len(items) == 1:
         it = items[0] if items else {"display": "", "label": ""}
         disp = str(it.get("display", ""))
@@ -482,7 +533,7 @@ def render(script_path, channel_name):
 
     def prep(im):
         if id(im) not in prepped:
-            out = prep_bg(im)
+            out = im.copy() if im.info.get("logo") else prep_bg(im)  # logos: no crop, no darkening
             if im.info.get("video"):
                 out.info["video"] = im.info["video"]
             prepped[id(im)] = out
@@ -588,7 +639,7 @@ def render(script_path, channel_name):
         target = norm((card.get("at") or "").split()[0]) if card.get("at") else ""
         for j in range(wi, len(words)):
             if target and norm(words[j]["w"]).startswith(target):
-                cards.append((words[j]["s"], words[j]["s"] + 3.6, card, {}))
+                cards.append((words[j]["s"], words[j]["s"] + (4.2 if card.get("kind") == "stock" else 3.6), card, {}))
                 wi = j + 1
                 break
         else:
@@ -683,9 +734,10 @@ def render(script_path, channel_name):
                 break
         if card_on:
             cs, card, cache_ = card_on
-            step = min(10, int((t - cs) / 0.06))
+            nst = 25 if card.get("kind") == "stock" else 10
+            step = min(nst, int((t - cs) / 0.06))
             if step not in cache_:
-                cache_[step] = data_card(card, accent, step / 10)
+                cache_[step] = data_card(card, accent, step / nst)
             lay = cache_[step]
             top = max(170, min(300, ST.get("cap_y", CAP_Y) - 130 - lay.height))
             frame.alpha_composite(lay, ((W - lay.width) // 2, top))
