@@ -1,0 +1,116 @@
+{
+  "id": "daa9959cb12c",
+  "source": "The Guardian",
+  "headline": "Nvidia doubles revenue in first earnings since Jensen Huang’s resignation",
+  "url": "https://www.theguardian.com/technology/2026/nov/17/nvidia-third-quarter-revenue-jensen-huang",
+  "format": "asmr",
+  "title_card": "Does Nvidia still need Jensen Huang?",
+  "hook_type": "contrarian",
+  "script": "Jensen Huang is gone. Nvidia's sales doubled anyway. And that might be the worst news for him. Nvidia just reported its quarterly numbers. Revenue came in at one hundred and fifteen point eight four billion dollars. Double the same quarter last year. It beat expectations. This was the first report since Huang was ousted. Over allegations involving a suspected Chinese spy. Everyone assumed the founder was the engine. My take? The engine is demand, not one man. Why should you care? Because Nvidia is the world's most valuable chip company. If you have a pension or an index fund, you probably own a little of it. Strong numbers steady the whole AI trade. For now. But here's the quiet part. If Nvidia does this well without him, the case for bringing him back gets weaker. So watch the board. And watch the next quarter. And that's why the numbers matter more than the man. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {
+      "at": "beat",
+      "big": "BEAT",
+      "small": "Wall Street expectations"
+    },
+    {
+      "at": "ousted",
+      "big": "OUSTED",
+      "small": "days before results"
+    }
+  ],
+  "data": [
+    {
+      "at": "Revenue",
+      "kind": "big",
+      "title": "Nvidia quarterly revenue",
+      "items": [
+        {
+          "label": "third quarter",
+          "display": "$115.84bn"
+        }
+      ]
+    },
+    {
+      "at": "Double",
+      "kind": "compare",
+      "title": "Nvidia revenue vs a year ago",
+      "items": [
+        {
+          "label": "Last year",
+          "value": 100,
+          "display": "1x"
+        },
+        {
+          "label": "This year",
+          "value": 200,
+          "display": "+100%"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "demand",
+      "text": "DEMAND."
+    },
+    {
+      "at": "quiet",
+      "text": "THE QUIET PART"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Jensen Huang",
+      "type": "person",
+      "at": "Jensen"
+    },
+    {
+      "q": "Nvidia headquarters",
+      "type": "entity",
+      "at": "Nvidia's"
+    },
+    {
+      "q": "Nvidia GPU chip",
+      "type": "thing",
+      "at": "numbers"
+    },
+    {
+      "q": "stock market screen",
+      "type": "thing",
+      "at": "expectations"
+    },
+    {
+      "q": "computer chip circuit board",
+      "type": "thing",
+      "at": "engine"
+    },
+    {
+      "q": "data center servers",
+      "type": "thing",
+      "at": "chip"
+    },
+    {
+      "q": "New York Stock Exchange trading floor",
+      "type": "place",
+      "at": "trade"
+    },
+    {
+      "q": "boardroom table",
+      "type": "thing",
+      "at": "board"
+    }
+  ],
+  "yt_title": "Nvidia doubled its sales without Jensen Huang",
+  "caption": "Nvidia just doubled revenue days after ousting Jensen Huang. Great for the stock, awkward for his comeback.",
+  "description": "Nvidia's first results since Huang left: $115.84bn in revenue, double last year, and a beat on expectations.\nThe better they do without him, the harder it is to argue he should come back. Does the board still need him?",
+  "hashtags": [
+    "nvidia",
+    "jensenhuang",
+    "earnings",
+    "ai",
+    "chips",
+    "stocks",
+    "asmr"
+  ]
+}
