@@ -1,0 +1,39 @@
+{
+  "id": "347b6a04b156",
+  "source": "CNBC",
+  "headline": "Demis Hassabis’ AI company raises $5 billion, months after he left as Google DeepMind CEO",
+  "url": "https://www.cnbc.com/2026/11/17/isomorphic-labs-series-c-ai-drug-discovery-.html",
+  "title_card": "What is Demis Hassabis really chasing with $5bn?",
+  "hook_type": "question",
+  "script": "What is Demis Hassabis really chasing now? Not chatbots. And not even the money. Months after leaving the top job at Google DeepMind, his AI company just raised five billion dollars. It's called Isomorphic Labs. It was spun out of DeepMind in twenty twenty one. The plan? Use AI to design new medicines, then take them into clinical trials. Here's why that matters. Making a drug is mostly expensive guessing. Scientists test thousands of molecules, and nearly all of them fail. Every failure burns money and years. If AI guesses better, that waste shrinks. And you pay for those failures. They're baked into the price of every pill you buy. Cheaper discovery could, in theory, mean cheaper medicine. It also shows where big money thinks AI goes next. Not chat. Chemistry. My take? This is the most sensible AI bet I've seen all month. Chatbots fight over ad money. A working drug can earn for decades. But nothing counts until a trial says so. So watch the first clinical results. Good data, and AI drug discovery is real. Bad data, and five billion was a pricey guess. Because what he's really chasing is time. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {"at": "Isomorphic", "big": "Isomorphic", "small": "spun out of DeepMind"},
+    {"at": "trials", "big": "TRIALS", "small": "next: clinical trials"},
+    {"at": "decades", "big": "DECADES", "small": "what a working drug earns"}
+  ],
+  "data": [
+    {"at": "billion", "kind": "big", "title": "Isomorphic Labs raise", "items": [{"label": "Series C funding", "display": "$5bn"}]},
+    {"at": "twenty", "kind": "big", "title": "Spun out of Google DeepMind", "items": [{"label": "year founded as spin-out", "display": "2021"}]}
+  ],
+  "punch": [
+    {"at": "guessing", "text": "GUESSING."},
+    {"at": "Chemistry", "text": "CHEMISTRY."},
+    {"at": "time", "text": "TIME."}
+  ],
+  "visuals": [
+    {"q": "Demis Hassabis", "type": "person", "at": "Demis"},
+    {"q": "Google DeepMind", "type": "entity", "at": "Google"},
+    {"q": "dollar bills stack", "type": "thing", "at": "dollars"},
+    {"q": "Isomorphic Labs", "type": "entity", "at": "Isomorphic"},
+    {"q": "laboratory pipette", "type": "thing", "at": "medicines"},
+    {"q": "test tubes rack", "type": "thing", "at": "molecules"},
+    {"q": "pills blister pack", "type": "thing", "at": "pill"},
+    {"q": "molecule model", "type": "thing", "at": "Chemistry"},
+    {"q": "smartphone chatbot app", "type": "thing", "at": "Chatbots"},
+    {"q": "hourglass", "type": "thing", "at": "time"}
+  ],
+  "yt_title": "Demis Hassabis just raised $5bn to make drugs with AI",
+  "caption": "Demis Hassabis left the top job at DeepMind and just raised $5bn. Not for chatbots. For medicine.",
+  "description": "Isomorphic Labs, the DeepMind spin-out, just raised $5bn to design drugs with AI and push them into clinical trials.\nHonestly this feels like a smarter AI bet than another chatbot, but only the trial results will tell. Would you back it?",
+  "hashtags": ["demishassabis", "isomorphiclabs", "deepmind", "ai", "biotech", "google", "tech", "business"]
+}
