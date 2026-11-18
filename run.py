@@ -46,6 +46,8 @@ def main():
             from finshorts.schedule import plan
             pl = plan(ch)
             print(f"slot={pl['slot']} platforms={','.join(pl['platforms']) or 'none'} format={pl['format']}")
+            if pl["filled_by"]:
+                print(f"filled_by={pl['filled_by']}: this slot already has a video today. Stop: don't write or push a script.")
         elif a.cmd == "pending":
             for p in pending(ch):
                 print(p.relative_to(ROOT))

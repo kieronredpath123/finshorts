@@ -27,7 +27,8 @@ The cloud session's network can't reach RSS, TTS or image hosts, which is why re
    Also skip any id already in `scripts/finance/`. Read `state/finance/strategy.md` (if present): its
    "Lean into" / "Avoid" notes come from real performance data and should steer which story you pick and
    which hook type you use, but never override the hard rules below or the hook rotation.
-   Run `python run.py plan`: it prints this run's slot, platforms and `format`. If it says `format=asmr`,
+   Run `python run.py plan`: it prints this run's slot, platforms and `format`. If it prints a `filled_by=` line,
+   this slot already has a video (e.g. one Kieron asked for by hand): stop without writing or pushing anything. If it says `format=asmr`,
    write this video in the ASMR format (SCRIPT_GUIDE.md "ASMR format": 140–165 words, `"format": "asmr"`,
    and the story must be core finance: markets, companies, rates, prices, money).
 2. Pick the best unused candidate (high score, catchy story with a clear market angle (finance, tech CEOs, big companies, AI, world events that move markets), varied topic and source
