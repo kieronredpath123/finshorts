@@ -1,16 +1,16 @@
 {
-  "updated": "2026-11-17T23:39:35+00:00",
+  "updated": "2026-11-18T11:51:30+00:00",
   "monetisation": {
     "youtube": {
       "label": "YouTube Partner Program (Shorts route)",
       "followers": 4.0,
       "followers_goal": 1000,
       "followers_word": "subscribers",
-      "views": 401.0,
+      "views": 431.0,
       "views_goal": 10000000,
       "window_days": 90,
-      "views_source": "channel daily views (31 of 90 days recorded)",
-      "views_per_day_7d": 57.285714285714285,
+      "views_source": "sum of our videos' views; channel totals lag a few days",
+      "views_per_day_7d": 42.57142857142857,
       "followers_per_day_7d": 0.0,
       "met": false
     },
@@ -19,139 +19,154 @@
       "followers": 4.0,
       "followers_goal": 10000,
       "followers_word": "followers",
-      "views": 1513.0,
+      "views": 1928.0,
       "views_goal": 100000,
       "window_days": 30,
       "views_source": "sum of our videos' views; channel totals lag a few days",
       "views_per_day_7d": 113.85714285714286,
-      "followers_per_day_7d": 1.0,
+      "followers_per_day_7d": 0.5,
       "met": false
     }
   },
   "platforms": {
     "tiktok": {
-      "videos": 7,
-      "mature_videos": 3,
-      "avg_views_48h": 343.3333333333333,
+      "videos": 8,
+      "mature_videos": 4,
+      "avg_views_48h": 348.0,
       "format": [
         {
+          "value": "asmr",
+          "avg_views": 356,
+          "n": 1
+        },
+        {
           "value": "standard",
-          "avg_views": 343,
+          "avg_views": 345,
           "n": 3
         }
       ],
       "hook_type": [
         {
           "value": "number",
-          "avg_views": 692,
+          "avg_views": 694,
+          "n": 1
+        },
+        {
+          "value": "you",
+          "avg_views": 356,
           "n": 1
         },
         {
           "value": "consequence",
-          "avg_views": 334,
+          "avg_views": 337,
           "n": 1
         },
         {
           "value": "question",
-          "avg_views": 4,
+          "avg_views": 5,
           "n": 1
         }
       ],
       "source": [
         {
           "value": "The Guardian",
-          "avg_views": 692,
+          "avg_views": 694,
           "n": 1
         },
         {
           "value": "CNBC",
-          "avg_views": 334,
+          "avg_views": 337,
           "n": 1
         },
         {
           "value": "FT",
-          "avg_views": 4,
-          "n": 1
+          "avg_views": 180,
+          "n": 2
         }
       ],
       "topics": [
         {
           "value": "musk",
-          "avg_views": 692,
+          "avg_views": 694,
           "n": 1
         },
         {
           "value": "huang",
-          "avg_views": 692,
+          "avg_views": 694,
           "n": 1
         },
         {
           "value": "jensen",
-          "avg_views": 692,
+          "avg_views": 694,
           "n": 1
         },
         {
           "value": "elon",
-          "avg_views": 692,
+          "avg_views": 694,
           "n": 1
         },
         {
           "value": "billion",
-          "avg_views": 334,
+          "avg_views": 337,
           "n": 1
         },
         {
           "value": "buffett",
-          "avg_views": 334,
+          "avg_views": 337,
           "n": 1
         },
         {
           "value": "war",
-          "avg_views": 334,
+          "avg_views": 337,
           "n": 1
         },
         {
           "value": "ai",
-          "avg_views": 4,
-          "n": 1
+          "avg_views": 180,
+          "n": 2
         },
         {
           "value": "ipo",
-          "avg_views": 4,
+          "avg_views": 5,
           "n": 1
         },
         {
           "value": "biggest",
-          "avg_views": 4,
+          "avg_views": 5,
           "n": 1
         },
         {
           "value": "investor",
-          "avg_views": 4,
+          "avg_views": 5,
           "n": 1
         }
       ],
       "style": [
         {
           "value": "coral",
-          "avg_views": 692,
+          "avg_views": 694,
+          "n": 1
+        },
+        {
+          "value": "asmr",
+          "avg_views": 356,
           "n": 1
         },
         {
           "value": "lilac",
-          "avg_views": 334,
+          "avg_views": 337,
           "n": 1
         }
       ],
       "slot": [
         {
           "value": "12:00",
-          "avg_views": 348,
-          "n": 2
+          "avg_views": 352,
+          "n": 3
         },
         {
           "value": "20:00",
-          "avg_views": 334,
+          "avg_views": 337,
           "n": 1
         }
       ],
@@ -159,82 +174,97 @@
         {
           "id": "97a84867dfb0",
           "headline": "Elon Musk joins 165,000 others calling for Nvidia to bring back Jensen Huang in open letter",
-          "views_48h": 692.0
+          "views_48h": 694.0
+        },
+        {
+          "id": "6a7f2271c1fb",
+          "headline": "Nasdaq 100 sinks 2.7% in gloomy start to pivotal week for AI trade",
+          "views_48h": 356.0
         },
         {
           "id": "2464beb2d26b",
           "headline": "Warren Buffett donates $5.5 billion, says kindness 'compounds' in Thanksgiving letter",
-          "views_48h": 334.0
+          "views_48h": 337.0
         },
         {
           "id": "c6390a45896e",
           "headline": "Biggest IPOs this year lose investors money as AI frenzy fades",
-          "views_48h": 4.0
+          "views_48h": 5.0
         }
       ],
       "bottom": [
         {
-          "id": "97a84867dfb0",
-          "headline": "Elon Musk joins 165,000 others calling for Nvidia to bring back Jensen Huang in open letter",
-          "views_48h": 692.0
+          "id": "6a7f2271c1fb",
+          "headline": "Nasdaq 100 sinks 2.7% in gloomy start to pivotal week for AI trade",
+          "views_48h": 356.0
         },
         {
           "id": "2464beb2d26b",
           "headline": "Warren Buffett donates $5.5 billion, says kindness 'compounds' in Thanksgiving letter",
-          "views_48h": 334.0
+          "views_48h": 337.0
         },
         {
           "id": "c6390a45896e",
           "headline": "Biggest IPOs this year lose investors money as AI frenzy fades",
-          "views_48h": 4.0
+          "views_48h": 5.0
         }
       ],
       "experiments": {
         "asmr": {
           "asmr": {
             "n": 2,
-            "settled": 0,
-            "median_views_48h": null,
-            "avg_watch_pct": 0.06838582410511701,
-            "median_avg_watch_s": 5.255,
-            "kept_2s": 0.635,
-            "for_you": 0.4595,
+            "settled": 1,
+            "median_views_48h": 356.0,
+            "avg_watch_pct": 0.06172728504182329,
+            "median_avg_watch_s": 4.74,
+            "kept_2s": 0.6000000000000001,
+            "for_you": 0.6695,
             "followers_per_1k": 0.0
           },
           "standard": {
-            "n": 4,
+            "n": 5,
             "settled": 2,
-            "median_views_48h": 513.0,
-            "avg_watch_pct": 0.18844279406606979,
-            "median_avg_watch_s": 11.535,
-            "kept_2s": 0.555,
-            "for_you": 0.7355,
-            "followers_per_1k": 1.7006802721088434
+            "median_views_48h": 515.5,
+            "avg_watch_pct": 0.17103901347159137,
+            "median_avg_watch_s": 11.43,
+            "kept_2s": 0.5700000000000001,
+            "for_you": 0.889,
+            "followers_per_1k": 1.314924391847469
           }
         }
       }
     },
     "youtube": {
-      "videos": 13,
-      "mature_videos": 8,
-      "avg_views_48h": 44.0,
+      "videos": 15,
+      "mature_videos": 10,
+      "avg_views_48h": 38.5,
       "format": [
         {
           "value": "standard",
-          "avg_views": 44,
-          "n": 8
+          "avg_views": 41,
+          "n": 9
+        },
+        {
+          "value": "asmr",
+          "avg_views": 13,
+          "n": 1
         }
       ],
       "hook_type": [
         {
           "value": "question",
+          "avg_views": 13,
+          "n": 2
+        },
+        {
+          "value": "contrarian",
           "avg_views": 11,
           "n": 1
         },
         {
-          "value": "contrarian",
+          "value": "you",
           "avg_views": 8,
-          "n": 1
+          "n": 2
         },
         {
           "value": "consequence",
@@ -245,23 +275,18 @@
           "value": "name_number",
           "avg_views": 4,
           "n": 1
-        },
-        {
-          "value": "you",
-          "avg_views": 3,
-          "n": 1
         }
       ],
       "source": [
         {
           "value": "CNBC",
-          "avg_views": 56,
-          "n": 4
+          "avg_views": 49,
+          "n": 5
         },
         {
           "value": "FT",
-          "avg_views": 41,
-          "n": 3
+          "avg_views": 35,
+          "n": 4
         },
         {
           "value": "The Guardian",
@@ -307,18 +332,28 @@
         },
         {
           "value": "shares",
-          "avg_views": 22,
+          "avg_views": 24,
           "n": 1
         },
         {
           "value": "tumble",
-          "avg_views": 22,
+          "avg_views": 24,
+          "n": 1
+        },
+        {
+          "value": "anthropic",
+          "avg_views": 15,
           "n": 1
         },
         {
           "value": "ipo",
-          "avg_views": 11,
-          "n": 1
+          "avg_views": 13,
+          "n": 2
+        },
+        {
+          "value": "ai",
+          "avg_views": 12,
+          "n": 3
         },
         {
           "value": "biggest",
@@ -326,24 +361,19 @@
           "n": 1
         },
         {
-          "value": "ai",
+          "value": "trillion",
+          "avg_views": 11,
+          "n": 1
+        },
+        {
+          "value": "billion",
           "avg_views": 10,
           "n": 2
         },
         {
-          "value": "trillion",
-          "avg_views": 8,
-          "n": 1
-        },
-        {
           "value": "war",
-          "avg_views": 7,
+          "avg_views": 8,
           "n": 2
-        },
-        {
-          "value": "billion",
-          "avg_views": 6,
-          "n": 1
         },
         {
           "value": "buffett",
@@ -378,8 +408,18 @@
       ],
       "style": [
         {
+          "value": "mint",
+          "avg_views": 15,
+          "n": 1
+        },
+        {
+          "value": "asmr",
+          "avg_views": 13,
+          "n": 1
+        },
+        {
           "value": "ice",
-          "avg_views": 8,
+          "avg_views": 11,
           "n": 1
         },
         {
@@ -411,18 +451,18 @@
         },
         {
           "value": "07:00",
-          "avg_views": 22,
-          "n": 1
+          "avg_views": 20,
+          "n": 2
         },
         {
           "value": "18:00",
-          "avg_views": 8,
+          "avg_views": 11,
           "n": 1
         },
         {
           "value": "12:00",
-          "avg_views": 7,
-          "n": 2
+          "avg_views": 9,
+          "n": 3
         }
       ],
       "top": [
@@ -439,17 +479,17 @@
         {
           "id": "3334d301abf8",
           "headline": "Hong Kong developer New World’s shares tumble 47% on $3.2bn rights issue plan",
-          "views_48h": 22.0
+          "views_48h": 24.0
         },
         {
-          "id": "c6390a45896e",
-          "headline": "Biggest IPOs this year lose investors money as AI frenzy fades",
-          "views_48h": 11.0
+          "id": "1468dfc1dd78",
+          "headline": "Altimeter's Brad Gerstner aims to invest $5 billion in Anthropic IPO",
+          "views_48h": 15.0
         },
         {
-          "id": "af833fbb8243",
-          "headline": "‘Standing on one leg’: IMF chief warns about global economy as AI circular financing hits $1 trillion",
-          "views_48h": 8.0
+          "id": "6a7f2271c1fb",
+          "headline": "Nasdaq 100 sinks 2.7% in gloomy start to pivotal week for AI trade",
+          "views_48h": 13.0
         }
       ],
       "bottom": [
@@ -472,9 +512,9 @@
       "experiments": {
         "asmr": {
           "asmr": {
-            "n": 2,
-            "settled": 0,
-            "median_views_48h": null,
+            "n": 3,
+            "settled": 1,
+            "median_views_48h": 13.0,
             "avg_watch_pct": null,
             "median_avg_watch_s": 0.0,
             "kept_2s": null,
@@ -482,9 +522,9 @@
             "followers_per_1k": null
           },
           "standard": {
-            "n": 7,
-            "settled": 4,
-            "median_views_48h": 5.0,
+            "n": 8,
+            "settled": 5,
+            "median_views_48h": 6.0,
             "avg_watch_pct": null,
             "median_avg_watch_s": 0.0,
             "kept_2s": null,
