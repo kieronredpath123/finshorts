@@ -1,0 +1,117 @@
+{
+ "id": "6908e71926e8",
+ "source": "TechCrunch",
+ "headline": "Amazon and Google will together own nearly 30% of Anthropic after its IPO",
+ "url": "https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/",
+ "format": "asmr",
+ "title_card": "Why is Amazon the quiet winner of Anthropic's IPO?",
+ "hook_type": "contrarian",
+ "script": "Amazon is quietly winning the Anthropic IPO. And Google is right behind it. Everyone is watching the new buyers. Watch the old owners. After the listing, Amazon will own just under fifteen percent. With the option to go much higher. Google holds nearly fourteen. Together, close to thirty percent. Both giants rent out cloud computing. AI companies need a lot of it. My guess? Some of that money comes back. As cloud spending. It's a clever loop. But also a concentration risk. New shareholders get two giants sitting beside them. Why should you care? If you own a US index fund, you likely hold Amazon and Google already. So you may own a slice of Anthropic. Without buying a share. Watch one thing next. Whether Amazon uses that option. If it does, Anthropic looks less like a rival. More like a division. So the quiet winner isn't the new investor. It's the old landlord. Follow for tomorrow's market story in sixty seconds.",
+ "callouts": [
+  {
+   "at": "option",
+   "big": "OPTION",
+   "small": "to go much higher"
+  },
+  {
+   "at": "concentration",
+   "big": "RISK",
+   "small": "two giants, one company"
+  }
+ ],
+ "data": [
+  {
+   "at": "fifteen",
+   "kind": "compare",
+   "title": "Anthropic stake after IPO",
+   "items": [
+    {
+     "label": "Amazon",
+     "value": 15,
+     "display": "<15%"
+    },
+    {
+     "label": "Google",
+     "value": 14,
+     "display": "~14%"
+    }
+   ]
+  },
+  {
+   "at": "thirty",
+   "kind": "big",
+   "title": "Amazon + Google combined",
+   "items": [
+    {
+     "label": "of Anthropic",
+     "display": "~30%"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "loop",
+   "text": "A LOOP."
+  },
+  {
+   "at": "landlord",
+   "text": "THE LANDLORD"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Amazon",
+   "type": "entity",
+   "at": "Amazon"
+  },
+  {
+   "q": "Anthropic",
+   "type": "entity",
+   "at": "Anthropic"
+  },
+  {
+   "q": "Google",
+   "type": "entity",
+   "at": "Google"
+  },
+  {
+   "q": "New York Stock Exchange",
+   "type": "place",
+   "at": "buyers"
+  },
+  {
+   "q": "Amazon Web Services",
+   "type": "entity",
+   "at": "cloud"
+  },
+  {
+   "q": "data center server racks",
+   "type": "thing",
+   "at": "spending"
+  },
+  {
+   "q": "Googleplex Mountain View",
+   "type": "place",
+   "at": "fund,"
+  },
+  {
+   "q": "Amazon Spheres Seattle",
+   "type": "place",
+   "at": "division."
+  }
+ ],
+ "yt_title": "Amazon and Google will own nearly 30% of Anthropic",
+ "caption": "Everyone's watching who buys Anthropic shares. The more interesting part is who already owns them.",
+ "description": "After the IPO Amazon owns just under 15% of Anthropic and Google nearly 14%, and Amazon can go higher.\nFeels less like a rival and more like a cloud customer they part own. Would you still buy in?",
+ "hashtags": [
+  "anthropic",
+  "amazon",
+  "google",
+  "ipo",
+  "ai",
+  "asmr",
+  "stocks",
+  "tech"
+ ]
+}
