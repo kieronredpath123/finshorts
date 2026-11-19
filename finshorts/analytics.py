@@ -175,7 +175,8 @@ def _slot(posted_at, ch):
     t = posted_at.astimezone(ZoneInfo("Europe/London"))
     mins = t.hour * 60 + t.minute
     slots = ch.get("slots") or [t.hour]
-    return f"{min(slots, key=lambda h: abs(h * 60 - mins - 30)):02d}:00"
+    h = min(slots, key=lambda h: abs(h * 60 - mins - 30))
+    return f"{int(h):02d}:{round(h % 1 * 60):02d}"
 
 
 def _fmt(n):

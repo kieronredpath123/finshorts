@@ -5,14 +5,17 @@ Automated finance-news shorts for TikTok and YouTube Shorts.
 ## How the automation fits together
 1. **GitHub Actions `ingest`** (every 2h) pulls RSS feeds from `channels.json` and commits
    `state/<channel>/candidates.json` (ranked, deduped against `state/<channel>/used.json`).
-2. **A scheduled Claude session** (8×/day at :17 past 06, 11, 14, 16, 17, 19, 21, 22 London; each video is then published at a random
-   time within ±25 min of the next slot in `channels.json`: YouTube gets 07, 12, 15, 18, 20, 22; TikTok follows its own
+2. **A scheduled Claude session** (9×/day at :17 past 06, 07, 11, 14, 16, 17, 19, 21, 22 London; each video is then published at a random
+   time within ±25 min of the next slot in `channels.json`: YouTube gets 08:30, 12, 15, 18, 20, 22 (08:30, not 07, so all six land inside one YouTube upload day, which resets at 08:00 UK); TikTok follows its own
    date ramp in `platform_schedule` (US-aligned 12/17/23 first, growing to 6 a day), so 17 and 23 are TikTok-only videos) picks one candidate and writes `scripts/<channel>/<id>.json`
    following `SCRIPT_GUIDE.md`, then commits and pushes to `main`. This is the only step that needs an LLM.
 3. **GitHub Actions `produce`** fires on that push: edge-tts narration with word timings, background
    images (Pexels if `PEXELS_API_KEY`, Pixabay if `PIXABAY_API_KEY`, else CC0 via Openverse, else generated charts), ffmpeg render,
    then posts through Upload-Post (`UPLOAD_POST_API_KEY`), visibility from repo variable `POST_VISIBILITY` (default public).
    MP4s are kept as workflow artifacts for 30 days; `out/<id>.json` and `state/` are committed back.
+   **GitHub Actions `recheck`** (hourly at :50) asks Upload-Post what actually happened to each recent post
+   (a scheduled post can still be refused at publish time) and re-posts transient failures; YouTube
+   "rate limit" refusals wait until its daily reset at midnight Pacific (08:00 UK).
 4. **GitHub Actions `analytics`** (04:40 and 16:40 UTC) pulls follower counts, daily views and per-video stats
    (views, likes, watch time, retention, new followers) from Upload-Post's analytics API with the same
    `UPLOAD_POST_API_KEY`, stores them in `state/<channel>/analytics/`, and rewrites `reports/<channel>/latest.md`
@@ -27,7 +30,7 @@ The cloud session's network can't reach RSS, TTS or image hosts, which is why re
    Also skip any id already in `scripts/finance/`. Read `state/finance/strategy.md` (if present): its
    "Lean into" / "Avoid" notes come from real performance data and should steer which story you pick and
    which hook type you use, but never override the hard rules below or the hook rotation.
-   Run `python run.py plan`: it prints this run's slot, platforms and `format`. If it prints a `filled_by=` line,
+   Run `python run.py plan`: it prints this run's slot, platforms and `format`. If it says no platform posts in this slot, or prints a `filled_by=` line,
    this slot already has a video (e.g. one Kieron asked for by hand): stop without writing or pushing anything. If it says `format=asmr`,
    write this video in the ASMR format (SCRIPT_GUIDE.md "ASMR format": 140–165 words, `"format": "asmr"`,
    and the story must be core finance: markets, companies, rates, prices, money).

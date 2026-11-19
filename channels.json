@@ -204,6 +204,7 @@
     ],
     "slots": [
       7,
+      8.5,
       12,
       15,
       17,
@@ -216,13 +217,14 @@
       "youtube": {
         "enabled": true,
         "slots": [
-          7,
+          8.5,
           12,
           15,
           18,
           20,
           22
-        ]
+        ],
+        "_note": "Kieron 2026-11-19: morning video moved from 07:00 to 08:30 so all 6 uploads fall inside one YouTube upload day (it resets at midnight Pacific = 08:00 UK). 8.5 = 08:30."
       },
       "tiktok": {
         "enabled": true,
