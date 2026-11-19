@@ -625,7 +625,6 @@ def render(script_path, channel_name):
     # layers
     vig = vignette()
     title = title_layer(sc.get("title_card") or sc["headline"])
-    src = font("SemiBold", 34)
     badge = None
     if False and sc.get("series"):  # series badge removed at Kieron's request
         bf = font("Black", 34)
@@ -737,7 +736,6 @@ def render(script_path, channel_name):
         frame.alpha_composite(vig)
         d = ImageDraw.Draw(frame)
         d.rectangle([0, 0, int(W * t / dur), ST.get("bar", 12)], fill=accent + (255,))  # progress bar
-        d.text((60, 40), f"via {sc.get('source', '')}".upper(), font=src, fill=(255, 255, 255, 200))
         if badge is not None:
             frame.alpha_composite(badge, (W - badge.width - 50, 30))
 

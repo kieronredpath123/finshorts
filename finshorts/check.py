@@ -27,8 +27,6 @@ RETIRED = ["my take", "here's why that matters", "here's where you come in", "he
 OPINION = re.compile(r"\b(i think|i reckon|i'd|i would|i'm|i don't|i doubt|i suspect|i'll bet|i bet|my read|"
                      r"my guess|my bet|my view|honestly|if you ask me|personally|in my view|opinion|"
                      r"my money's on|call me|i'm calling)\b", re.I)
-NOT_ADVICE = re.compile(r"not (financial|investment) advice|not advice|isn't advice|not a tip|"
-                        r"not telling you to buy|nfa\b", re.I)
 
 
 def _words(text):
@@ -101,9 +99,6 @@ def check(path, ch="finance"):
     for p in RETIRED:
         if p in low:
             errors.append(f"retired stock phrase \"{p}\": say it a fresh way")
-    desc = sc.get("description", "")
-    if not NOT_ADVICE.search(desc):
-        errors.append("description needs a short not-advice note in your own words (e.g. \"My opinion, not financial advice.\")")
     if not sc.get("data"):
         warns.append("no data cards: most videos should show at least one number from the story")
 

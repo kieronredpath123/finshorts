@@ -17,8 +17,8 @@ The renderer refuses to post anything under 61s (it slows the voice slightly fir
    Tension, stakes, curiosity; never clickbait that the facts don't back up.
    "Four point two trillion dollars. Gone." Then, within 5 seconds, an **open loop**: tease something you only
    pay off at the very end ("and the people paying for it aren't who you'd think").
-2. **The fact, straight in.** No "The FT reports" / "According to…" in the narration: the source is already on
-   screen ("VIA FT") and in the description. Just say what happened. Keep reported claims hedged where needed
+2. **The fact, straight in.** No "The FT reports" / "According to…" in the narration: the source is credited
+   in the YouTube description automatically (nothing on screen, Kieron's call 19 Nov). Just say what happened. Keep reported claims hedged where needed
    ("reportedly", "is said to", "alleged") so nothing is stated as more certain than the source said.
 3. **The mechanism.** Why it happened, in plain English, one idea.
 4. **The analysis** (see "Analysis" below): the money-for-you line, context, the take, shaped by this video's
@@ -178,11 +178,9 @@ Optional but expected in most videos: `data`, `punch`. Visual style (colours, ca
   Vary the phrasing every time. A line of context, then the "so what" or a question for the comments.
   Banned AI tells: "In this video", "dive into", "delve", "let's explore", "unpack", "game-changer",
   "buckle up", "navigate", "landscape", "in today's world", em dashes, and lists. No hashtags (added automatically).
-  End with a short not-advice note in your own words, varied each time ("My opinion, not financial advice.",
-  "Just my read, not advice."). `python run.py check` looks for it.
   Example: "Heating oil's up 59% on last year and some families in Maine are already asking for help.\n
-  Energy costs don't stay in the boiler, they end up in your shopping. Would you cut back or ride it out?\n
-  Just my read, not financial advice."
+  Energy costs don't stay in the boiler, they end up in your shopping. Would you cut back or ride it out?"
+  Don't add a source credit or "not financial advice": post.py appends both to every YouTube description.
 - `hashtags` 6–8 tags, lowercase, no #, no spaces: the people and companies by name ("elonmusk", "nvidia"), the topic
   ("ai", "chips", "inflation"), and 1–2 popular reach tags that fit ("tech", "business", "stocks", "worldnews",
   "breakingnews"). Broad tags (#finance #news #shorts #money #stockmarket) are appended automatically, max 12 total.

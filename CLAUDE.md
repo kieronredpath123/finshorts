@@ -50,7 +50,7 @@ The cloud session's network can't reach RSS, TTS or image hosts, which is why re
    opinion or prediction spoken as yours, historical or scale context, and a number on screen. Set an `analysis_type`
    and a `hook_type`, each different from the last two scripts, and don't reuse the retired stock phrases. Every script also needs a face-first opening (famous name in the first words, that person as visuals[0], title_card = the payoff question; no bare-number openers), and usually 1–2 `data` cards built only from figures in the headline/summary.
 4. Validate: `python run.py check scripts/finance/<id>.json` (stdlib only, no install needed). Fix every ERROR line
-   (word count, rotation, retired phrases, missing opinion/money line/not-advice note, metadata limits) and re-run
+   (word count, rotation, retired phrases, missing opinion or money line, metadata limits) and re-run
    until it prints OK. Reword any phrase a WARN line lists unless it's a name or a number.
 5. Commit "script: <title_card>" and push to `main`. The push starts the `produce` workflow. Done.
 
