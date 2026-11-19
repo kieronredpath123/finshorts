@@ -1,16 +1,16 @@
 {
-  "updated": "2026-11-19T13:51:55+00:00",
+  "updated": "2026-11-19T23:15:19+00:00",
   "monetisation": {
     "youtube": {
       "label": "YouTube Partner Program (Shorts route)",
       "followers": 9.0,
       "followers_goal": 1000,
       "followers_word": "subscribers",
-      "views": 1662.0,
+      "views": 5232.0,
       "views_goal": 10000000,
       "window_days": 90,
-      "views_source": "sum of our videos' views; channel totals lag a few days",
-      "views_per_day_7d": 50.0,
+      "views_source": "channel daily views (33 of 90 days recorded)",
+      "views_per_day_7d": 747.4285714285714,
       "followers_per_day_7d": 1.6666666666666667,
       "met": false
     },
@@ -19,30 +19,30 @@
       "followers": 5.0,
       "followers_goal": 10000,
       "followers_word": "followers",
-      "views": 3131.0,
+      "views": 3829.0,
       "views_goal": 100000,
       "window_days": 30,
       "views_source": "sum of our videos' views; channel totals lag a few days",
-      "views_per_day_7d": 232.85714285714286,
+      "views_per_day_7d": 394.85714285714283,
       "followers_per_day_7d": 0.6666666666666666,
       "met": false
     }
   },
   "platforms": {
     "tiktok": {
-      "videos": 12,
-      "mature_videos": 8,
-      "avg_views_48h": 325.625,
+      "videos": 14,
+      "mature_videos": 10,
+      "avg_views_48h": 312.8,
       "format": [
         {
           "value": "standard",
-          "avg_views": 359,
-          "n": 6
+          "avg_views": 347,
+          "n": 7
         },
         {
           "value": "asmr",
-          "avg_views": 224,
-          "n": 2
+          "avg_views": 233,
+          "n": 3
         }
       ],
       "hook_type": [
@@ -53,8 +53,8 @@
         },
         {
           "value": "contrarian",
-          "avg_views": 575,
-          "n": 1
+          "avg_views": 417,
+          "n": 2
         },
         {
           "value": "you",
@@ -68,13 +68,20 @@
         },
         {
           "value": "consequence",
-          "avg_views": 213,
+          "avg_views": 214,
           "n": 2
         },
         {
           "value": "question",
-          "avg_views": 133,
-          "n": 2
+          "avg_views": 176,
+          "n": 3
+        }
+      ],
+      "analysis_type": [
+        {
+          "value": "none",
+          "avg_views": 313,
+          "n": 10
         }
       ],
       "source": [
@@ -85,13 +92,18 @@
         },
         {
           "value": "CNBC",
-          "avg_views": 299,
-          "n": 2
+          "avg_views": 287,
+          "n": 3
         },
         {
           "value": "FT",
-          "avg_views": 262,
+          "avg_views": 264,
           "n": 5
+        },
+        {
+          "value": "TechCrunch",
+          "avg_views": 249,
+          "n": 1
         }
       ],
       "topics": [
@@ -112,18 +124,13 @@
         },
         {
           "value": "ban",
-          "avg_views": 575,
+          "avg_views": 585,
           "n": 1
         },
         {
           "value": "huang",
           "avg_views": 412,
           "n": 3
-        },
-        {
-          "value": "billion",
-          "avg_views": 339,
-          "n": 1
         },
         {
           "value": "buffett",
@@ -136,6 +143,11 @@
           "n": 1
         },
         {
+          "value": "billion",
+          "avg_views": 301,
+          "n": 2
+        },
+        {
           "value": "ceo",
           "avg_views": 280,
           "n": 1
@@ -146,33 +158,53 @@
           "n": 2
         },
         {
+          "value": "deepmind",
+          "avg_views": 263,
+          "n": 1
+        },
+        {
           "value": "trump",
           "avg_views": 259,
           "n": 1
         },
         {
+          "value": "google",
+          "avg_views": 256,
+          "n": 2
+        },
+        {
+          "value": "amazon",
+          "avg_views": 249,
+          "n": 1
+        },
+        {
+          "value": "anthropic",
+          "avg_views": 249,
+          "n": 1
+        },
+        {
           "value": "ai",
-          "avg_views": 184,
+          "avg_views": 211,
+          "n": 3
+        },
+        {
+          "value": "ipo",
+          "avg_views": 128,
           "n": 2
         },
         {
           "value": "oil",
-          "avg_views": 87,
+          "avg_views": 88,
           "n": 1
         },
         {
           "value": "strike",
-          "avg_views": 87,
+          "avg_views": 88,
           "n": 1
         },
         {
           "value": "deal",
-          "avg_views": 87,
-          "n": 1
-        },
-        {
-          "value": "ipo",
-          "avg_views": 7,
+          "avg_views": 88,
           "n": 1
         },
         {
@@ -194,12 +226,17 @@
         },
         {
           "value": "gold",
-          "avg_views": 428,
+          "avg_views": 432,
           "n": 2
         },
         {
           "value": "lilac",
           "avg_views": 339,
+          "n": 1
+        },
+        {
+          "value": "mint",
+          "avg_views": 263,
           "n": 1
         },
         {
@@ -209,20 +246,20 @@
         },
         {
           "value": "asmr",
-          "avg_views": 224,
-          "n": 2
+          "avg_views": 233,
+          "n": 3
         }
       ],
       "slot": [
         {
-          "value": "17:00",
-          "avg_views": 575,
-          "n": 1
-        },
-        {
           "value": "12:00",
           "avg_views": 446,
           "n": 3
+        },
+        {
+          "value": "17:00",
+          "avg_views": 424,
+          "n": 2
         },
         {
           "value": "20:00",
@@ -235,8 +272,13 @@
           "n": 1
         },
         {
+          "value": "18:00",
+          "avg_views": 249,
+          "n": 1
+        },
+        {
           "value": "23:00",
-          "avg_views": 87,
+          "avg_views": 88,
           "n": 1
         },
         {
@@ -254,7 +296,7 @@
         {
           "id": "de2a43789729",
           "headline": "Leak of 15mn Deutsche Bank files exposes systemic failures",
-          "views_48h": 575.0
+          "views_48h": 585.0
         },
         {
           "id": "6a7f2271c1fb",
@@ -274,14 +316,14 @@
       ],
       "bottom": [
         {
-          "id": "f5b40b49f970",
-          "headline": "Trump’s accounts traded up to $97.5 million in Nvidia as Huang gained White House access",
-          "views_48h": 259.0
+          "id": "6908e71926e8",
+          "headline": "Amazon and Google will together own nearly 30% of Anthropic after its IPO",
+          "views_48h": 249.0
         },
         {
           "id": "9d49be1cb8e6",
           "headline": "Diamondback strikes $5bn deal to expand drilling in oil-rich Permian Basin",
-          "views_48h": 87.0
+          "views_48h": 88.0
         },
         {
           "id": "c6390a45896e",
@@ -293,48 +335,78 @@
         "asmr": {
           "asmr": {
             "n": 3,
-            "settled": 2,
-            "median_views_48h": 224.5,
-            "avg_watch_pct": 0.045402202609037635,
-            "median_avg_watch_s": 2.82,
+            "settled": 3,
+            "median_views_48h": 249.0,
+            "avg_watch_pct": 0.04641958492740744,
+            "median_avg_watch_s": 2.89,
             "kept_2s": 0.44,
-            "for_you": 0.906,
+            "for_you": 0.909,
             "followers_per_1k": 0.0
           },
           "standard": {
-            "n": 8,
-            "settled": 5,
-            "median_views_48h": 339.0,
-            "avg_watch_pct": 0.13450896255179284,
-            "median_avg_watch_s": 9.77,
-            "kept_2s": 0.495,
-            "for_you": 0.8925000000000001,
-            "followers_per_1k": 1.1792452830188678
+            "n": 9,
+            "settled": 6,
+            "median_views_48h": 309.5,
+            "avg_watch_pct": 0.13710926813338375,
+            "median_avg_watch_s": 8.46,
+            "kept_2s": 0.49,
+            "for_you": 0.935,
+            "followers_per_1k": 0.9621552277100706
           }
+        }
+      },
+      "length_test": {
+        "40s": {
+          "n": 1,
+          "settled": 0,
+          "views": 5.0,
+          "followers": 0,
+          "median_views_48h": null,
+          "avg_views_48h": null,
+          "avg_watch_pct": 0.03971291866028708,
+          "median_avg_watch_s": 1.66,
+          "full_watch": 0.0,
+          "kept_2s": 0.5,
+          "for_you": 1.0,
+          "followers_per_1k": 0.0
+        },
+        "60s+": {
+          "n": 1,
+          "settled": 0,
+          "views": 185.0,
+          "followers": 0,
+          "median_views_48h": null,
+          "avg_views_48h": null,
+          "avg_watch_pct": 0.11803519061583578,
+          "median_avg_watch_s": 8.05,
+          "full_watch": 0.0152,
+          "kept_2s": 0.41,
+          "for_you": 0.959,
+          "followers_per_1k": 0.0
         }
       }
     },
     "youtube": {
-      "videos": 20,
-      "mature_videos": 15,
-      "avg_views_48h": 57.93333333333333,
+      "videos": 24,
+      "mature_videos": 18,
+      "avg_views_48h": 53.77777777777778,
       "format": [
         {
           "value": "standard",
-          "avg_views": 66,
-          "n": 12
+          "avg_views": 59,
+          "n": 15
         },
         {
           "value": "asmr",
-          "avg_views": 26,
+          "avg_views": 27,
           "n": 3
         }
       ],
       "hook_type": [
         {
           "value": "consequence",
-          "avg_views": 120,
-          "n": 2
+          "avg_views": 89,
+          "n": 3
         },
         {
           "value": "name_number",
@@ -343,46 +415,48 @@
         },
         {
           "value": "contrarian",
-          "avg_views": 26,
-          "n": 2
-        },
-        {
-          "value": "question",
-          "avg_views": 13,
-          "n": 2
+          "avg_views": 31,
+          "n": 3
         },
         {
           "value": "you",
-          "avg_views": 8,
+          "avg_views": 14,
+          "n": 3
+        },
+        {
+          "value": "question",
+          "avg_views": 14,
           "n": 2
+        }
+      ],
+      "analysis_type": [
+        {
+          "value": "none",
+          "avg_views": 54,
+          "n": 18
         }
       ],
       "source": [
         {
           "value": "The Guardian",
-          "avg_views": 81,
+          "avg_views": 82,
           "n": 3
         },
         {
           "value": "CNBC",
-          "avg_views": 68,
-          "n": 7
+          "avg_views": 59,
+          "n": 9
         },
         {
           "value": "FT",
-          "avg_views": 30,
-          "n": 5
+          "avg_views": 32,
+          "n": 6
         }
       ],
       "topics": [
         {
-          "value": "openai",
-          "avg_views": 201,
-          "n": 1
-        },
-        {
           "value": "hack",
-          "avg_views": 201,
+          "avg_views": 202,
           "n": 1
         },
         {
@@ -411,6 +485,11 @@
           "n": 2
         },
         {
+          "value": "openai",
+          "avg_views": 122,
+          "n": 2
+        },
+        {
           "value": "investor",
           "avg_views": 109,
           "n": 2
@@ -436,14 +515,24 @@
           "n": 3
         },
         {
-          "value": "ai",
-          "avg_views": 59,
-          "n": 4
+          "value": "trump",
+          "avg_views": 57,
+          "n": 2
         },
         {
-          "value": "trump",
-          "avg_views": 56,
-          "n": 2
+          "value": "ai",
+          "avg_views": 51,
+          "n": 6
+        },
+        {
+          "value": "loss",
+          "avg_views": 41,
+          "n": 1
+        },
+        {
+          "value": "sued",
+          "avg_views": 41,
+          "n": 1
         },
         {
           "value": "buffett",
@@ -452,11 +541,21 @@
         },
         {
           "value": "billion",
-          "avg_views": 26,
+          "avg_views": 27,
           "n": 3
         },
         {
           "value": "cut",
+          "avg_views": 26,
+          "n": 1
+        },
+        {
+          "value": "plunge",
+          "avg_views": 26,
+          "n": 1
+        },
+        {
+          "value": "price",
           "avg_views": 26,
           "n": 1
         },
@@ -472,27 +571,27 @@
         },
         {
           "value": "shares",
-          "avg_views": 23,
+          "avg_views": 24,
           "n": 2
         },
         {
           "value": "ban",
-          "avg_views": 22,
+          "avg_views": 23,
           "n": 1
         },
         {
           "value": "tax",
-          "avg_views": 22,
+          "avg_views": 23,
           "n": 1
         },
         {
           "value": "anthropic",
-          "avg_views": 15,
+          "avg_views": 16,
           "n": 1
         },
         {
           "value": "ipo",
-          "avg_views": 13,
+          "avg_views": 14,
           "n": 2
         },
         {
@@ -519,27 +618,27 @@
       "style": [
         {
           "value": "gold",
-          "avg_views": 123,
-          "n": 3
+          "avg_views": 102,
+          "n": 4
         },
         {
           "value": "lilac",
-          "avg_views": 38,
-          "n": 1
+          "avg_views": 32,
+          "n": 2
         },
         {
           "value": "asmr",
-          "avg_views": 26,
+          "avg_views": 27,
           "n": 3
         },
         {
           "value": "ice",
-          "avg_views": 16,
-          "n": 2
+          "avg_views": 20,
+          "n": 3
         },
         {
           "value": "mint",
-          "avg_views": 15,
+          "avg_views": 16,
           "n": 1
         },
         {
@@ -556,22 +655,27 @@
         },
         {
           "value": "18:00",
-          "avg_views": 106,
-          "n": 2
-        },
-        {
-          "value": "20:00",
-          "avg_views": 52,
+          "avg_views": 80,
           "n": 3
         },
         {
+          "value": "20:00",
+          "avg_views": 46,
+          "n": 4
+        },
+        {
+          "value": "23:00",
+          "avg_views": 41,
+          "n": 1
+        },
+        {
           "value": "07:00",
-          "avg_views": 26,
+          "avg_views": 27,
           "n": 3
         },
         {
           "value": "15:00",
-          "avg_views": 22,
+          "avg_views": 23,
           "n": 1
         },
         {
@@ -594,7 +698,7 @@
         {
           "id": "7d4307f50c7a",
           "headline": "California sues OpenAI over safety concerns after rogue agent hacking",
-          "views_48h": 201.0
+          "views_48h": 202.0
         },
         {
           "id": "8ffd60a26139",
@@ -609,7 +713,7 @@
         {
           "id": "daa9959cb12c",
           "headline": "Nvidia doubles revenue in first earnings since Jensen Huang’s resignation",
-          "views_48h": 40.0
+          "views_48h": 42.0
         }
       ],
       "bottom": [
@@ -643,8 +747,8 @@
           },
           "standard": {
             "n": 11,
-            "settled": 8,
-            "median_views_48h": 18.5,
+            "settled": 11,
+            "median_views_48h": 26.0,
             "avg_watch_pct": 2.1467682968546145,
             "median_avg_watch_s": 0.0,
             "kept_2s": null,
