@@ -1,0 +1,150 @@
+{
+  "id": "73b84a666fa7",
+  "source": "CNBC",
+  "headline": "Trump bought Nvidia, Palantir, SpaceX in September as federal deals, White House ties grew",
+  "url": "https://www.cnbc.com/2026/11/19/trump-nvidia-spacex-palantir-stock-trades-september.html",
+  "title_card": "Who really wins when Trump buys Nvidia?",
+  "hook_type": "question",
+  "analysis_type": "history",
+  "script": "Why is Donald Trump buying Nvidia shares? The answer might be sitting in your pension. The President just disclosed his September trades. Nvidia stock. Palantir. Tesla shares. SpaceX debt. Plus millions of dollars in other investments. Those same companies were growing their federal deals and White House ties at the time. Nobody's saying a rule was broken. It just looks strange. This used to work differently. Many past presidents parked their money in a blind trust, so they couldn't see what they owned. Jimmy Carter even handed over his peanut farm. The logic was simple. If you can't see your portfolio, you can't be tempted to help it. That habit is now gone. Now check your own money. If you hold an S and P five hundred tracker, you almost certainly own Nvidia, Tesla and Palantir too. So whenever the White House favours those firms, your pension quietly wins alongside the President. Honestly? I think that's why this won't become a real scandal. Half the country owns the same shares. Call me cynical, but I expect more filings like this, not fewer. If Congress forces a blind trust rule, I'm wrong. So who is riding along with Trump's trades? Probably you. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {
+      "at": "disclosed",
+      "big": "DISCLOSED",
+      "small": "Trump's September trades"
+    },
+    {
+      "at": "federal",
+      "big": "FED DEALS",
+      "small": "and White House ties"
+    },
+    {
+      "at": "blind",
+      "big": "BLIND TRUST",
+      "small": "the old way"
+    },
+    {
+      "at": "tracker",
+      "big": "YOUR FUND",
+      "small": "owns the same shares"
+    }
+  ],
+  "data": [
+    {
+      "at": "SpaceX",
+      "kind": "compare",
+      "title": "Trump's September buys",
+      "items": [
+        {
+          "label": "Nvidia",
+          "value": 100,
+          "display": "STOCK"
+        },
+        {
+          "label": "Palantir",
+          "value": 100,
+          "display": "STOCK"
+        },
+        {
+          "label": "Tesla",
+          "value": 100,
+          "display": "STOCK"
+        },
+        {
+          "label": "SpaceX",
+          "value": 100,
+          "display": "DEBT"
+        }
+      ]
+    },
+    {
+      "at": "millions",
+      "kind": "big",
+      "title": "Other investments disclosed",
+      "items": [
+        {
+          "label": "on top of the big names",
+          "display": "$MILLIONS"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "strange",
+      "text": "AWKWARD."
+    },
+    {
+      "at": "gone",
+      "text": "GONE."
+    },
+    {
+      "at": "cynical",
+      "text": "CALL ME CYNICAL"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Donald Trump official portrait",
+      "type": "person",
+      "at": "Donald"
+    },
+    {
+      "q": "Nvidia",
+      "type": "entity",
+      "at": "Nvidia"
+    },
+    {
+      "q": "Trump signing executive order",
+      "type": "gov",
+      "at": "President"
+    },
+    {
+      "q": "Palantir Technologies",
+      "type": "entity",
+      "at": "Palantir"
+    },
+    {
+      "q": "Tesla",
+      "type": "entity",
+      "at": "Tesla"
+    },
+    {
+      "q": "SpaceX",
+      "type": "entity",
+      "at": "SpaceX"
+    },
+    {
+      "q": "White House",
+      "type": "gov",
+      "at": "White"
+    },
+    {
+      "q": "Jimmy Carter official portrait",
+      "type": "person",
+      "at": "Jimmy"
+    },
+    {
+      "q": "New York Stock Exchange",
+      "type": "place",
+      "at": "tracker"
+    },
+    {
+      "q": "United States Capitol",
+      "type": "gov",
+      "at": "Congress"
+    }
+  ],
+  "yt_title": "Trump bought Nvidia and SpaceX. So did your pension",
+  "caption": "Trump disclosed buying Nvidia, Palantir, Tesla and SpaceX debt in September. If you've got an S&P tracker, you're on the same trade.",
+  "description": "Trump's September filing shows Nvidia, Palantir and Tesla shares plus SpaceX debt, while those firms were getting closer to the White House.\nPresidents used to use blind trusts for exactly this reason. Should that be the rule again, or does it not matter when everyone owns the same stocks?",
+  "hashtags": [
+    "trump",
+    "nvidia",
+    "palantir",
+    "spacex",
+    "tesla",
+    "stocks",
+    "business"
+  ]
+}
