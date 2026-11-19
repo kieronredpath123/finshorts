@@ -327,13 +327,21 @@
     "results": []
   },
   "4c0a9c32d6a7": {
-    "at": "2026-11-19T05:41:19+00:00",
+    "at": "2026-11-19T08:00:02+00:00",
     "visibility": "public",
     "platforms": [
       "youtube"
     ],
-    "request_id": "f7840c80a9004d1b94bdd7f9126832f6",
-    "status": "scheduled",
-    "results": []
+    "request_id": "0c661226bdd94701a778133e9a5ae4d5",
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": false,
+        "platform_post_id": null,
+        "post_url": null,
+        "error_message": "YouTube rate limit exceeded. Please retry later. Please wait and try again later.. Learn more: https://docs.upload-post.com/resources/common-errors#rate-limits."
+      }
+    ]
   }
 }
