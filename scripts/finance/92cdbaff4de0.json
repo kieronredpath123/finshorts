@@ -1,0 +1,131 @@
+{
+  "id": "92cdbaff4de0",
+  "source": "CNBC",
+  "headline": "Anthropic IPO raises over $81 billion in largest offering on record, topping SpaceX",
+  "url": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html",
+  "title_card": "Who really pays for Anthropic's record $81bn IPO?",
+  "hook_type": "name_number",
+  "analysis_type": "history",
+  "length": 60,
+  "face_first": false,
+  "script": "Anthropic just raised eighty one billion dollars. And the people most at risk aren't the founders. The company behind the Claude chatbot sold shares at eighty three dollars each, above its expected range. That values Anthropic at about one point five trillion. It's the largest stock market offering on record, beating SpaceX. Trading starts today on the Nasdaq. Why so hungry? Investors want a direct slice of the AI boom, and pure AI companies are rare. Scarcity pushes the price up. We've seen this film before. In the dot-com era, hot tech listings soared on day one. Plenty were worth a fraction of that years later. And this year's biggest listings have mostly lost investors money. Honestly? I think Anthropic is a real business, not a dot-com shell. But a great company can still be a bad price. At that valuation, it walks in near the top ten US companies before proving it belongs. So how does this reach you? If it joins the major indices, tracker funds have to buy it. That's your pension, buying the hype without asking. The founders win either way. The risk sits with whoever buys last. And that's who is really at risk. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {
+      "at": "each",
+      "big": "$83",
+      "small": "per share, above range"
+    },
+    {
+      "at": "Nasdaq",
+      "big": "ANT",
+      "small": "its Nasdaq ticker"
+    },
+    {
+      "at": "pension",
+      "big": "PENSION",
+      "small": "trackers buy big firms"
+    }
+  ],
+  "data": [
+    {
+      "at": "largest",
+      "kind": "big",
+      "title": "Anthropic IPO raised",
+      "items": [
+        {
+          "label": "largest offering on record",
+          "display": "$81bn"
+        }
+      ]
+    },
+    {
+      "at": "values",
+      "kind": "big",
+      "title": "Anthropic's valuation",
+      "items": [
+        {
+          "label": "at $83 a share",
+          "display": "$1.5tn"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "Scarcity",
+      "text": "SCARCITY."
+    },
+    {
+      "at": "bad",
+      "text": "BAD PRICE?"
+    },
+    {
+      "at": "last",
+      "text": "WHO BUYS LAST?"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Anthropic",
+      "type": "entity",
+      "at": "Anthropic"
+    },
+    {
+      "q": "Claude AI chatbot",
+      "type": "thing",
+      "at": "Claude"
+    },
+    {
+      "q": "SpaceX",
+      "type": "entity",
+      "at": "SpaceX"
+    },
+    {
+      "q": "Nasdaq MarketSite Times Square",
+      "type": "place",
+      "at": "Nasdaq"
+    },
+    {
+      "q": "stock exchange trading floor",
+      "type": "thing",
+      "at": "Investors"
+    },
+    {
+      "q": "stock ticker board",
+      "type": "thing",
+      "at": "era"
+    },
+    {
+      "q": "Wall Street sign New York",
+      "type": "place",
+      "at": "listings"
+    },
+    {
+      "q": "data center servers",
+      "type": "thing",
+      "at": "business"
+    },
+    {
+      "q": "retirement savings jar",
+      "type": "thing",
+      "at": "pension"
+    },
+    {
+      "q": "dollar bills stack",
+      "type": "thing",
+      "at": "founders"
+    }
+  ],
+  "yt_title": "Anthropic's record $81bn IPO and who's left holding it",
+  "caption": "Anthropic just pulled off the biggest IPO ever at a $1.5tn valuation. The founders are fine. The last buyer, maybe not.",
+  "description": "Anthropic sold its shares at $83, above the range, and raised over $81bn, beating SpaceX for the biggest listing on record.\nGreat company, sure, but the dot-com years showed a great company can still be a terrible price. Would you buy on day one?",
+  "hashtags": [
+    "anthropic",
+    "ipo",
+    "claude",
+    "ai",
+    "stocks",
+    "tech",
+    "wallstreet"
+  ]
+}
