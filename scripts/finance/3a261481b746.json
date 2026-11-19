@@ -1,0 +1,140 @@
+{
+  "id": "3a261481b746",
+  "source": "CNBC",
+  "headline": "Fed officials expect more rate hikes, worry about AI impact on inflation, minutes show",
+  "url": "https://www.cnbc.com/2026/11/18/fed-minutes-october-2026.html",
+  "title_card": "Why does the Fed think AI could raise your mortgage?",
+  "hook_type": "you",
+  "analysis_type": "ripple",
+  "script": "The Federal Reserve just put your mortgage on notice. And the reason is the same thing powering your favourite chatbot. Minutes from its October meeting landed on Wednesday. Rates stayed put, between three point seven five and four percent. But officials said they expect more hikes ahead. And they flagged a new worry. Artificial intelligence pushing up inflation. Strange, right? AI is meant to make things cheaper. So follow the chain, link by link. Link one. Tech giants pour fortunes into data centres, chips and electricity. That fight for power and land pushes prices up. Link two. Prices climbing everywhere is exactly what the Fed exists to stop. Its main tool is raising rates. Link three. Higher US rates tend to drag mortgage, car loan and credit card rates up with them,. Link four lands on you. A dearer remortgage, a bigger card bill. The upside? Savings accounts usually pay a bit more. Honestly, I think this is the most important AI story of the week, and it isn't Anthropic. I suspect markets are underpricing it, because everyone assumes AI only pushes prices down. If the next few inflation reports cool, I'm wrong. If not, that's your mortgage on notice. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {
+      "at": "worry",
+      "big": "AI WORRY",
+      "small": "AI could lift inflation"
+    },
+    {
+      "at": "data",
+      "big": "BUILD-OUT",
+      "small": "chips, power, land"
+    },
+    {
+      "at": "remortgage",
+      "big": "YOUR BILL",
+      "small": "dearer loans and cards"
+    },
+    {
+      "at": "savings",
+      "big": "SAVERS",
+      "small": "may earn a bit more"
+    }
+  ],
+  "data": [
+    {
+      "at": "percent",
+      "kind": "big",
+      "title": "Fed interest rate, held in October",
+      "items": [
+        {
+          "label": "benchmark range",
+          "display": "3.75-4%"
+        }
+      ]
+    },
+    {
+      "at": "hikes",
+      "kind": "compare",
+      "title": "The Fed's next move",
+      "items": [
+        {
+          "label": "October",
+          "value": 100,
+          "display": "HOLD"
+        },
+        {
+          "label": "Expected",
+          "value": 120,
+          "display": "HIKES"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "strange",
+      "text": "STRANGE."
+    },
+    {
+      "at": "underpricing",
+      "text": "UNDERPRICED"
+    },
+    {
+      "at": "wrong",
+      "text": "PROVE ME WRONG"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Federal Reserve Eccles Building",
+      "type": "gov",
+      "at": "Federal"
+    },
+    {
+      "q": "house keys sold sign",
+      "type": "thing",
+      "at": "mortgage"
+    },
+    {
+      "q": "Federal Reserve FOMC meeting",
+      "type": "gov",
+      "at": "Minutes"
+    },
+    {
+      "q": "AI computer chip",
+      "type": "thing",
+      "at": "Artificial"
+    },
+    {
+      "q": "data center server racks",
+      "type": "thing",
+      "at": "data"
+    },
+    {
+      "q": "electricity pylons power lines",
+      "type": "thing",
+      "at": "electricity"
+    },
+    {
+      "q": "supermarket price tags",
+      "type": "thing",
+      "at": "prices"
+    },
+    {
+      "q": "credit card",
+      "type": "thing",
+      "at": "credit"
+    },
+    {
+      "q": "piggy bank coins",
+      "type": "thing",
+      "at": "savings"
+    },
+    {
+      "q": "Wall Street sign New York",
+      "type": "place",
+      "at": "markets"
+    }
+  ],
+  "yt_title": "The Fed thinks AI could make your mortgage dearer",
+  "caption": "The Fed held rates but expects more hikes, and AI is now on its list of inflation worries. Here's how that reaches your mortgage.",
+  "description": "Fed minutes are out. Rates held at 3.75 to 4% in October, but officials expect more hikes and they're nervous about AI pushing prices up.\nEveryone assumes AI makes stuff cheaper. What if it does the opposite first?",
+  "hashtags": [
+    "federalreserve",
+    "interestrates",
+    "inflation",
+    "mortgages",
+    "ai",
+    "economy",
+    "stocks"
+  ]
+}
