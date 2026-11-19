@@ -21,6 +21,7 @@ CAP_SIZE = 92
 SEG_MIN, SEG_MAX = 1.8, 3.4   # seconds per background image, cut on phrase boundaries
 XFADE = 0.0                   # hard cut on the word (Kieron prefers a static switch, no fade/sway)
 MIN_DUR = 61.0         # TikTok Creator Rewards needs videos over 60s
+SHORT_DUR = (34.0, 46.0)  # TikTok length test (Kieron 2026-11-19): "length": 40 scripts land in this window
 
 
 # Visual styles rotate video to video so the channel never looks like one template.
@@ -483,13 +484,17 @@ def render(script_path, channel_name):
     voice = av.get("voice") or ch["voice"]
     words = tts.synthesize(sc["script"], voice, rate, work, **tkw)
     dur = min(tts.duration(work) + 0.4, words[-1]["e"] + 0.25) if words else tts.duration(work) + 0.4
-    if dur < MIN_DUR:
-        # slow the voice just enough to clear 60s (TikTok Creator Rewards minimum), at most to -12%
+    short = int(sc.get("length") or 0) and int(sc.get("length")) < 60
+    lo, hi = SHORT_DUR if short else (MIN_DUR, None)
+    if dur < lo or (hi and dur > hi):
+        # re-voice just enough to land in the window: slow down (at most -12%) or, for a 40s cut, speed up (at most +20%)
         cur = int(rate.rstrip("%"))
-        need = (1 + cur / 100) * dur / (MIN_DUR + 0.8) - 1
-        new = max(-12, min(cur - 1, int(need * 100) - 1))
+        goal = lo + 0.8 if dur < lo else hi - 1.0
+        need = (1 + cur / 100) * dur / goal - 1
+        new = int(need * 100) + (1 if dur > goal else -1)
+        new = max(-12, min(cur - 1, new)) if dur < lo else min(20, max(cur + 1, new))
         rate = f"{new:+d}%"
-        print(f"  audio {dur:.1f}s is under {MIN_DUR}s, re-voicing at rate {rate}")
+        print(f"  audio {dur:.1f}s is outside {lo:.0f}-{hi or 'any'}s, re-voicing at rate {rate}")
         words = tts.synthesize(sc["script"], voice, rate, work, **tkw)
         dur = tts.duration(work) + 0.4
     # retention: the voice starts on frame one, no lead-in silence
@@ -507,8 +512,10 @@ def render(script_path, channel_name):
     # cut right after the last word so the loop back to the hook is tight
     if words:
         dur = min(dur, words[-1]["e"] + 0.25)
-    if dur < MIN_DUR:
-        raise RuntimeError(f"video would be {dur:.1f}s, under the {MIN_DUR}s minimum; script too short")
+    if dur < lo:
+        raise RuntimeError(f"video would be {dur:.1f}s, under the {lo:.0f}s minimum; script too short")
+    if hi and dur > hi + 2:
+        raise RuntimeError(f"40s cut would be {dur:.1f}s, over {hi:.0f}s; script too long (aim for 110-125 words)")
     if asmr and not os.environ.get("FINSHORTS_FAKE_TTS"):
         tts.soften(work)
 
@@ -827,6 +834,7 @@ def render(script_path, channel_name):
         "description": sc.get("description") or sc.get("caption", ""),
         "credits": credits,
         "hook_type": sc.get("hook_type"), "style": ST.get("name"), "format": fmt,
+        "length": sc.get("length"),
     }
     write_json(OUT / f"{vid}.json", meta)
     used = read_json(sd / "used.json", [])

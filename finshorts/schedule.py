@@ -71,7 +71,7 @@ def format_for(channel_name, now=None):
         if f:
             made[f] = made.get(f, 0) + 1
     for name, e in exps.items():
-        if name.startswith("_") or not e.get("active", True):
+        if name.startswith("_") or name == "length_test" or not e.get("active", True):
             continue
         count = e.get("count", len(e.get("slots", [])))
         done = made.get(name, 0)
@@ -84,6 +84,34 @@ def format_for(channel_name, now=None):
         if done < due:  # catch up a missed slot
             return name
     return "standard"
+
+
+def length_for(channel_name, now=None):
+    """TikTok length A/B test (state/<ch>/experiments.json "length_test", Kieron 2026-11-19): 40 or 60 for a
+    TikTok-only slot while the test runs, else None (normal 60s+ video). A slot shared with YouTube is never in
+    the test, because YouTube stays over 60s. Today's TikTok-only slots alternate short/long and the pattern
+    flips every day, so both lengths get every posting hour."""
+    now = now or datetime.now(LONDON)
+    ch = channel(channel_name)
+    t = read_json(state_dir(channel_name) / "experiments.json", {}).get("length_test") or {}
+    if not t.get("active", True) or not t:
+        return None
+    today = now.date()
+    if not (date.fromisoformat(t["start"]) <= today < date.fromisoformat(t["end"])):
+        return None
+    plat = t.get("platform", "tiktok")
+    slot = current_slot(ch, now)
+    if slot is None or platforms_for(ch, now, quiet=True) != [plat]:
+        return None
+    only = []
+    for h in ch.get("slots", []):
+        at = now.replace(hour=int(h), minute=int(round((h % 1) * 60)), second=0, microsecond=0)
+        if platforms_for(ch, at, quiet=True) == [plat]:
+            only.append(h)
+    if slot not in only:
+        return None
+    short = (today.toordinal() + only.index(slot)) % 2 == 0
+    return int(t.get("short", 40)) if short else 60
 
 
 def filled_by(channel_name, now=None):
@@ -114,4 +142,4 @@ def plan(channel_name, now=None):
     ch = channel(channel_name)
     now = now or datetime.now(LONDON)
     return {"slot": current_slot(ch, now), "platforms": platforms_for(ch, now, quiet=True),
-            "format": format_for(channel_name, now), "filled_by": filled_by(channel_name, now)}
+            "format": format_for(channel_name, now), "length": length_for(channel_name, now), "filled_by": filled_by(channel_name, now)}

@@ -1,19 +1,59 @@
 {
   "_note": "Kieron asked (2026-11-16) for 10 ASMR-style videos to compare against normal ones. Slots are spread over different hours and both platforms so posting time doesn't skew the comparison; 12:00 goes to YouTube and TikTok, 17/23 TikTok only, the rest YouTube only. `python run.py plan` tells the scheduled run when to write one. A missed slot is made up at the next run.",
   "asmr": {
-    "active": true,
+    "active": false,
     "count": 10,
     "slots": [
-      {"date": "2026-11-17", "slot": 12},
-      {"date": "2026-11-17", "slot": 20},
-      {"date": "2026-11-17", "slot": 23},
-      {"date": "2026-11-18", "slot": 7},
-      {"date": "2026-11-18", "slot": 17},
-      {"date": "2026-11-19", "slot": 12},
-      {"date": "2026-11-19", "slot": 18},
-      {"date": "2026-11-19", "slot": 23},
-      {"date": "2026-11-20", "slot": 12},
-      {"date": "2026-11-20", "slot": 15}
-    ]
+      {
+        "date": "2026-11-17",
+        "slot": 12
+      },
+      {
+        "date": "2026-11-17",
+        "slot": 20
+      },
+      {
+        "date": "2026-11-17",
+        "slot": 23
+      },
+      {
+        "date": "2026-11-18",
+        "slot": 7
+      },
+      {
+        "date": "2026-11-18",
+        "slot": 17
+      },
+      {
+        "date": "2026-11-19",
+        "slot": 12
+      },
+      {
+        "date": "2026-11-19",
+        "slot": 18
+      },
+      {
+        "date": "2026-11-19",
+        "slot": 23
+      },
+      {
+        "date": "2026-11-20",
+        "slot": 12
+      },
+      {
+        "date": "2026-11-20",
+        "slot": 15
+      }
+    ],
+    "stopped": "2026-11-19",
+    "_stopped_note": "Kieron stopped the ASMR experiment on 2026-11-19 after 5 videos (TikTok: 3s median average watch vs 11s for standard, 0 followers). Don't make more ASMR videos."
+  },
+  "length_test": {
+    "_note": "Kieron 2026-11-19: one-month TikTok test of 40-second videos against the usual 60s+ ones. Only TikTok-only slots take part (a slot shared with YouTube stays 60s+, because YouTube stays over 60s). Within each day the TikTok-only slots alternate 40/60 and the pattern flips every day, so each length gets every posting hour. `python run.py plan` prints length=40 or length=60; the script records it as \"length\". Compared in reports/finance/latest.md; decided on 2026-12-19.",
+    "active": true,
+    "platform": "tiktok",
+    "start": "2026-11-19",
+    "end": "2026-12-19",
+    "short": 40
   }
 }

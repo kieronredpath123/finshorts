@@ -38,6 +38,12 @@ def post(vid, channel_name, visibility=None, platforms=None):
     mp4 = OUT / f"{vid}.mp4"
     if not meta or not mp4.exists():
         raise FileNotFoundError(f"{vid}: render it first")
+    if int(meta.get("length") or 0) and int(meta["length"]) < 60 and "youtube" in platforms:
+        # 40s cuts are a TikTok-only test (Kieron 2026-11-19); YouTube videos stay over 60s
+        platforms = [p for p in platforms if p != "youtube"]
+        print(f"[{vid}] {meta['length']}s cut: not posting to YouTube")
+        if not platforms:
+            return None
     public = visibility == "public"
     data = [
         ("user", ch["upload_post_user"]),

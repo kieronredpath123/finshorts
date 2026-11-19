@@ -156,7 +156,19 @@ Optional but expected in most videos: `data`, `punch`. Visual style (colours, ca
   **TikTok gets exactly 5**: your first 4 tags + #finance, so put the 4 most specific, searchable tags first
   (the person, the company, the topic).
 
-## ASMR format (experiment, 10 videos from 17 Nov 2026)
+## 40-second TikTok cut (length test, 19 Nov to 19 Dec 2026)
+`python run.py plan` prints `length=40` or `length=60` on TikTok-only slots while Kieron's one-month length test runs
+(see `state/finance/experiments.json` → `length_test`). Always copy it into the script as `"length": 40` or `"length": 60`,
+because that tag is how the report compares the two. No `length=` printed (a slot shared with YouTube, or after
+the test ends) means a normal 185–210 word video with no `length` field.
+- `length=60`: a normal video, exactly as above (185–210 words, past 61s).
+- `length=40`: **110–125 words** (the renderer aims for 34–46 seconds and refuses anything far outside it). Same rules
+  as every video: famous name in the first words, `title_card` = payoff question, curiosity gap by second 4, facts
+  only, a real take, hook rotation, sign-off. Compress, don't skip: hook + gap (2 sentences), the fact (1–2), the
+  mechanism (1–2), why it matters to you (1), the take + what's next (2), then the sign-off. Use 1–2 data cards, 1–2
+  punch words, 5–7 visuals. A 40s video is never posted to YouTube (post.py drops it).
+
+## ASMR format (STOPPED 19 Nov 2026 by Kieron; never write `"format": "asmr"` again)
 `python run.py plan` prints `format=asmr` when this run is one of the planned ASMR slots (see
 `state/finance/experiments.json`). Then add `"format": "asmr"` to the script and write it this way. Everything above
 still applies (story choice, facts only, face-first opening, `title_card` = payoff question, hook rotation, original

@@ -280,6 +280,7 @@ def report(ch_name):
                 "headline": sc.get("headline", ""), "source": sc.get("source") or meta.get("source"),
                 "hook_type": sc.get("hook_type") or meta.get("hook_type"), "style": meta.get("style"),
                 "format": sc.get("format") or meta.get("format") or "standard",
+                "length": sc.get("length") or meta.get("length"),
                 "has_data": bool(sc.get("data")), "topics": _topics(sc.get("headline", ""), ch),
                 "slot": _slot(posted_at, ch), "age_h": age_h,
                 "views": _num(m.get("views")), "likes": _num(m.get("likes")),
@@ -352,6 +353,10 @@ def report(ch_name):
         if exp:
             L += exp["lines"]
             pi["experiments"] = exp["data"]
+        lt = length_lines(ch_name, p, rows)
+        if lt:
+            L += lt["lines"]
+            pi["length_test"] = lt["data"]
         insights["platforms"][p] = pi
 
     rdir = ROOT / "reports" / ch_name
@@ -378,7 +383,7 @@ def experiment_lines(ch_name, p, rows):
     exps = read_json(state_dir(ch_name) / "experiments.json", {})
     out, data = [], {}
     for name, e in exps.items():
-        if name.startswith("_"):
+        if name.startswith("_") or name == "length_test":
             continue
         test = [r for r in rows if r["format"] == name]
         if not test:
@@ -420,6 +425,53 @@ def experiment_lines(ch_name, p, rows):
         if min(a["settled"], b["settled"]) < 3:
             out += ["_Too early to call: needs at least 3 settled videos on each side._", ""]
     return {"lines": out, "data": data} if out else None
+
+
+def length_lines(ch_name, p, rows):
+    """TikTok length test (Kieron 2026-11-19): 40-second videos vs the 60s+ videos from the same alternating slots."""
+    t = read_json(state_dir(ch_name) / "experiments.json", {}).get("length_test") or {}
+    if not t or p != t.get("platform", "tiktok"):
+        return None
+    short = int(t.get("short", 40))
+    arms = {f"{short}s": [r for r in rows if r.get("length") and int(r["length"]) < 60],
+            "60s+": [r for r in rows if r.get("length") and int(r["length"]) >= 60]}
+    if not any(arms.values()):
+        return None
+
+    def summ(rs):
+        settled = [r for r in rs if r["age_h"] >= 24]
+        watch = [r["avg_watch"] / r["duration"] for r in rs if r["avg_watch"] and r["duration"]]
+        views = sum(r["views"] or 0 for r in rs)
+        fol = sum(r["new_followers"] or 0 for r in rs)
+        return {"n": len(rs), "settled": len(settled), "views": views, "followers": fol,
+                "median_views_48h": _median([r["score"] for r in settled]),
+                "avg_views_48h": sum(r["score"] for r in settled) / len(settled) if settled else None,
+                "avg_watch_pct": sum(watch) / len(watch) if watch else None,
+                "median_avg_watch_s": _median([r["avg_watch"] for r in rs]),
+                "full_watch": _median([r["full_rate"] for r in rs]),
+                "kept_2s": _median([r["kept_2s"] for r in rs]),
+                "for_you": _median([r["for_you"] for r in rs]),
+                "followers_per_1k": fol / views * 1000 if views else None}
+
+    d = {k: summ(v) for k, v in arms.items()}
+    a, b = d[f"{short}s"], d["60s+"]
+    pct = lambda x: "n/a" if x is None else f"{x:.0%}"
+    num = lambda x: "n/a" if x is None else _fmt(x)
+    sec = lambda x: "n/a" if x is None else f"{x:.0f}s"
+    f1k = lambda x: "n/a" if x is None else f"{x:.1f}"
+    row = lambda label, f, k: f"| {label} | {f(a[k])} | {f(b[k])} |"
+    out = [f"### {short}s vs 60s+ test on {NAMES.get(p, p)} ({t['start']} to {t['end']})", "",
+           f"| | {short}s | 60s+ |", "|---|---|---|",
+           f"| Videos (older than a day) | {a['n']} ({a['settled']}) | {b['n']} ({b['settled']}) |",
+           row("Total views", num, "views"), row("Median views ~48h", num, "median_views_48h"),
+           row("Average views ~48h", num, "avg_views_48h"),
+           row("Average watch (% of video)", pct, "avg_watch_pct"), row("Median average watch", sec, "median_avg_watch_s"),
+           row("Watched to the end (median)", pct, "full_watch"), row("Still watching at 2s (median)", pct, "kept_2s"),
+           row("Views from For You (median)", pct, "for_you"), row("New followers", num, "followers"),
+           row("New followers per 1k views", f1k, "followers_per_1k"), ""]
+    if min(a["settled"], b["settled"]) < 10:
+        out += ["_Too early to call: needs at least 10 settled videos on each side._", ""]
+    return {"lines": out, "data": d}
 
 
 # ---------------------------------------------------------------- weekly progress score + email

@@ -31,16 +31,17 @@ The cloud session's network can't reach RSS, TTS or image hosts, which is why re
    "Lean into" / "Avoid" notes come from real performance data and should steer which story you pick and
    which hook type you use, but never override the hard rules below or the hook rotation.
    Run `python run.py plan`: it prints this run's slot, platforms and `format`. If it says no platform posts in this slot, or prints a `filled_by=` line,
-   this slot already has a video (e.g. one Kieron asked for by hand): stop without writing or pushing anything. If it says `format=asmr`,
-   write this video in the ASMR format (SCRIPT_GUIDE.md "ASMR format": 140–165 words, `"format": "asmr"`,
-   and the story must be core finance: markets, companies, rates, prices, money).
+   this slot already has a video (e.g. one Kieron asked for by hand): stop without writing or pushing anything. If it prints
+   `length=40` or `length=60` (TikTok length test, 19 Nov to 19 Dec 2026), put `"length": 40` / `"length": 60` in the
+   script; `length=40` means a 110–125 word script (SCRIPT_GUIDE.md "40-second TikTok cut"). The ASMR experiment is
+   stopped: never write `"format": "asmr"`.
 2. Pick the best unused candidate (high score, catchy story with a clear market angle (finance, tech CEOs, big companies, AI, world events that move markets), varied topic and source
    versus the last few files in `scripts/finance/`). Avoid opinion pieces, obituaries, politics or world news with no market link,
    or anything you can't explain from the headline + summary alone.
    If candidates.json is older than ~6h or empty, trigger ingest (`gh workflow run ingest` if available)
    or pick from what is there; never invent a story.
 3. Write `scripts/finance/<id>.json` exactly per `SCRIPT_GUIDE.md` (id = candidate id; copy source, headline, url).
-   Count words: 185–210. Include `yt_title`, `caption`, `description` and `hashtags` per the guide's
+   Count words: 185–210 (110–125 when `length=40`). Include `yt_title`, `caption`, `description` and `hashtags` per the guide's
    "Upload metadata" section: they must read like the channel owner wrote them, never like AI.
    `visuals` must be typed objects (person/gov/entity/place/thing) specific to this story: named people and
    companies first (e.g. Donald Trump, Nvidia HQ), then concrete objects matching the narration.
@@ -48,7 +49,7 @@ The cloud session's network can't reach RSS, TTS or image hosts, which is why re
    Every script needs an original take (opinion + why it matters + what's next), a `hook_type` different from the
    last two scripts, a face-first opening (famous name in the first words, that person as visuals[0], title_card = the payoff question; no bare-number openers), and usually 1–2 `data` cards built only from figures in the headline/summary.
 4. Validate: `python -c "import json;d=json.load(open('scripts/finance/<id>.json'));print(len(d['script'].split()))"`
-   (185–210 words, or 140–165 for `format: asmr`).
+   (185–210 words, or 110–125 for `"length": 40`).
 5. Commit "script: <title_card>" and push to `main`. The push starts the `produce` workflow. Done.
 
 ## Weekly review procedure (Mondays)

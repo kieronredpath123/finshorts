@@ -8,7 +8,7 @@
   python run.py produce [--channel finance]          # render + post everything pending (used by CI)
   python run.py analytics [--channel finance]        # pull channel + per-video stats, write reports/<ch>/latest.md
   python run.py report  [--channel finance]          # rebuild the report from stored stats (no API calls)
-  python run.py plan    [--channel finance]          # this run's slot, platforms and format (standard / asmr)
+  python run.py plan    [--channel finance]          # this run's slot, platforms and format and TikTok length test arm
   python run.py recheck [--channel finance]          # record real outcomes of recent posts; retry transient failures
 """
 import argparse
@@ -46,7 +46,8 @@ def main():
         elif a.cmd == "plan":
             from finshorts.schedule import plan
             pl = plan(ch)
-            print(f"slot={pl['slot']} platforms={','.join(pl['platforms']) or 'none'} format={pl['format']}")
+            print(f"slot={pl['slot']} platforms={','.join(pl['platforms']) or 'none'} format={pl['format']}"
+                  + (f" length={pl['length']}" if pl.get("length") else ""))
             if not pl["platforms"]:
                 print("No platform posts in this slot today. Stop: don't write or push a script.")
             elif pl["filled_by"]:
