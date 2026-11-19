@@ -1,0 +1,154 @@
+{
+  "id": "be5a39e34318",
+  "source": "FT",
+  "headline": "Nvidia insists Huang will not return as CEO as it reports strong sales",
+  "url": "https://www.ft.com/content/3a8881b8-068c-4950-9238-4f8eb1efc870",
+  "figures_source": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+  "slot_date": "2026-11-18",
+  "slot": 12,
+  "title_card": "Is Nvidia still a good bet after Jensen Huang?",
+  "hook_type": "name_number",
+  "script": "Jensen Huang's old company just made sixty five billion dollars. In three months. And the bulls think the best part hasn't happened yet. Here's Nvidia's quarter against the same quarter last year. Revenue: one hundred and fifteen point eight billion dollars. A year ago? Fifty seven. Up one hundred and three percent. Profit: sixty five point three billion, up from thirty one point nine. More than double. Data centres did the heavy lifting. One hundred and seven point six billion, up one hundred and ten percent. Edge computing, home of its gaming chips, grew forty two percent. And the shares jumped after hours. So here's the bull case. One: AI spending isn't slowing. Nvidia expects one hundred and thirty billion next quarter. Two: it keeps nearly seventy five cents of every sales dollar as gross margin. Three: it handed twenty eight billion back to shareholders in a single quarter. My take? Huang built the machine. It's running fine without him. The risks are real, though. China is gone from the forecast, margins are guided lower, and regulators are circling. So watch that one thirty number next quarter. If it lands, the bulls were right. Follow for tomorrow's market story in sixty seconds. This is not financial advice.",
+  "callouts": [
+    {
+      "at": "Profit",
+      "big": "$65.3bn",
+      "small": "profit, up from $31.9bn"
+    },
+    {
+      "at": "centres",
+      "big": "$107.6bn",
+      "small": "data centres, +110%"
+    },
+    {
+      "at": "margin",
+      "big": "74.8%",
+      "small": "gross margin"
+    },
+    {
+      "at": "China",
+      "big": "$0",
+      "small": "China in the forecast"
+    }
+  ],
+  "data": [
+    {
+      "at": "Revenue",
+      "kind": "compare",
+      "title": "Nvidia quarterly revenue",
+      "items": [
+        {
+          "label": "Q3 last year",
+          "value": 57.0,
+          "display": "$57.0bn"
+        },
+        {
+          "label": "Q3 this year",
+          "value": 115.8,
+          "display": "$115.8bn"
+        }
+      ]
+    },
+    {
+      "at": "jumped",
+      "kind": "stock",
+      "title": "Nvidia shares after hours",
+      "items": [
+        {
+          "value": 4,
+          "display": "UP"
+        }
+      ]
+    },
+    {
+      "at": "thirty",
+      "kind": "compare",
+      "title": "Nvidia revenue outlook",
+      "items": [
+        {
+          "label": "This quarter",
+          "value": 115.8,
+          "display": "$115.8bn"
+        },
+        {
+          "label": "Next quarter",
+          "value": 130.0,
+          "display": "$130bn"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "double",
+      "text": "DOUBLED."
+    },
+    {
+      "at": "case",
+      "text": "THE BULL CASE"
+    },
+    {
+      "at": "risks",
+      "text": "THE RISKS"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Jensen Huang",
+      "type": "person",
+      "at": "Jensen"
+    },
+    {
+      "q": "Nvidia",
+      "type": "entity",
+      "at": "Nvidia's"
+    },
+    {
+      "q": "dollar bills stack",
+      "type": "thing",
+      "at": "Profit"
+    },
+    {
+      "q": "data center servers",
+      "type": "thing",
+      "at": "Data"
+    },
+    {
+      "q": "Nvidia GeForce graphics card",
+      "type": "thing",
+      "at": "gaming"
+    },
+    {
+      "q": "New York Stock Exchange trading floor",
+      "type": "place",
+      "at": "shares"
+    },
+    {
+      "q": "Nvidia GPU chip",
+      "type": "thing",
+      "at": "AI"
+    },
+    {
+      "q": "Nvidia headquarters Santa Clara",
+      "type": "entity",
+      "at": "machine"
+    },
+    {
+      "q": "Securities and Exchange Commission building",
+      "type": "gov",
+      "at": "regulators"
+    }
+  ],
+  "yt_title": "Nvidia doubled its profit. Here's the bull case",
+  "caption": "Nvidia made $65bn profit in one quarter, double last year. Here's why the bulls still like it, and what could go wrong.",
+  "description": "Nvidia's Q3 vs the same quarter last year: revenue $115.8bn (was $57bn), profit $65.3bn (was $31.9bn), data centres up 110%. Figures from Nvidia's own results release.\nThe bull case is strong but China's out of the forecast and margins are guided lower. Not financial advice. Would you hold it?",
+  "hashtags": [
+    "nvidia",
+    "nvidiaearnings",
+    "stocks",
+    "ai",
+    "jensenhuang",
+    "investing",
+    "tech"
+  ]
+}

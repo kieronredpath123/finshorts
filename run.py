@@ -9,6 +9,7 @@
   python run.py analytics [--channel finance]        # pull channel + per-video stats, write reports/<ch>/latest.md
   python run.py report  [--channel finance]          # rebuild the report from stored stats (no API calls)
   python run.py plan    [--channel finance]          # this run's slot, platforms and format (standard / asmr)
+  python run.py recheck [--channel finance]          # record real outcomes of recent posts; retry transient failures
 """
 import argparse
 import os
@@ -31,7 +32,7 @@ def unposted(ch):
 def main():
     load_env()
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["ingest", "pending", "render", "post", "produce", "analytics", "report", "plan"])
+    ap.add_argument("cmd", choices=["ingest", "pending", "render", "post", "produce", "analytics", "report", "plan", "recheck"])
     ap.add_argument("args", nargs="*")
     ap.add_argument("--channel", default="finance")
     ap.add_argument("--visibility", default=None)
@@ -46,6 +47,33 @@ def main():
             from finshorts.schedule import plan
             pl = plan(ch)
             print(f"slot={pl['slot']} platforms={','.join(pl['platforms']) or 'none'} format={pl['format']}")
+            if not pl["platforms"]:
+                print("No platform posts in this slot today. Stop: don't write or push a script.")
+            elif pl["filled_by"]:
+                print(f"filled_by={pl['filled_by']}: this slot already has a video today. Stop: don't write or push a script.")
+        elif a.cmd == "recheck":
+            from finshorts.recheck import check
+            todo = check(ch)
+            print(f"retry: {todo or 'nothing'}")
+            if todo and "dry" not in a.args:
+                from finshorts.post import post
+                from finshorts.recheck import mark_retry
+                from finshorts.render import render
+                os.environ["POST_JITTER"] = "false"  # the slot has passed: post straight away
+                for vid, plats in todo:
+                    old = read_json(state_dir(ch) / "posted.json", {}).get(vid, {})
+                    try:
+                        if not (OUT / f"{vid}.mp4").exists():
+                            render(scripts_dir(ch) / f"{vid}.json", ch)
+                        res = post(vid, ch, "public", plats)
+                    except Exception as e:
+                        print(f"!! retry {vid}: {e}")
+                        res = None
+                    if res is not None:
+                        mark_retry(ch, vid, old)
+            elif todo and os.environ.get("GITHUB_OUTPUT"):
+                with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+                    f.write("retry=1\n")
         elif a.cmd == "pending":
             for p in pending(ch):
                 print(p.relative_to(ROOT))
@@ -80,7 +108,10 @@ def main():
             plats = [p.strip() for p in os.environ.get("REPOST_PLATFORMS", "").split(",") if p.strip()] or None
             render(scripts_dir(ch) / f"{vid}.json", ch)
             res = post(vid, ch, a.visibility, plats)
-            if not res or res.get("status") not in ("completed", "scheduled"):
+            ok = res and (res.get("status") == "scheduled"
+                          or (res.get("status") == "completed" and all(r.get("success") for r in res.get("results", []))))
+            if not ok:
+                print(f"!! repost {vid} was not accepted by every platform (see status above)")
                 sys.exit(1)
         elif a.cmd == "produce":
             from finshorts.render import render

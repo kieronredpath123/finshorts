@@ -64,7 +64,7 @@ def post(vid, channel_name, visibility=None, platforms=None):
     if slot is not None and os.environ.get("POST_JITTER", "true") == "true":
         london = ZoneInfo("Europe/London")
         now = datetime.now(london)
-        target = now.replace(hour=slot, minute=0, second=0, microsecond=0) + timedelta(minutes=random.randint(-25, 25))
+        target = now.replace(hour=int(slot), minute=round(slot % 1 * 60), second=0, microsecond=0) + timedelta(minutes=random.randint(-25, 25))
         if target > now + timedelta(minutes=3):
             data.append(("scheduled_date", target.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")))
             print(f"[{vid}] scheduled for {target:%H:%M} London")

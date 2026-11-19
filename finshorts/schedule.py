@@ -86,8 +86,32 @@ def format_for(channel_name, now=None):
     return "standard"
 
 
+def filled_by(channel_name, now=None):
+    """Id of a video already made for this run's slot today, else None, so a slot is never posted twice.
+    A slot counts as filled when a script names it ("slot_date" + "slot", used for hand-made requests) or
+    when state/<ch>/posted.json shows a post submitted today that was aimed at the same slot."""
+    ch = channel(channel_name)
+    now = now or datetime.now(LONDON)
+    slot = current_slot(ch, now)
+    if slot is None:
+        return None
+    today = now.date().isoformat()
+    for p in scripts_dir(channel_name).glob("*.json"):
+        d = read_json(p, {})
+        if d.get("slot_date") == today and d.get("slot") == slot:
+            return p.stem
+    for vid, rec in read_json(state_dir(channel_name) / "posted.json", {}).items():
+        try:
+            at = datetime.fromisoformat(rec.get("at", "")).astimezone(LONDON)
+        except (TypeError, ValueError):
+            continue
+        if at.date() == now.date() and current_slot(ch, at) == slot:
+            return vid
+    return None
+
+
 def plan(channel_name, now=None):
     ch = channel(channel_name)
     now = now or datetime.now(LONDON)
     return {"slot": current_slot(ch, now), "platforms": platforms_for(ch, now, quiet=True),
-            "format": format_for(channel_name, now)}
+            "format": format_for(channel_name, now), "filled_by": filled_by(channel_name, now)}

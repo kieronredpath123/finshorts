@@ -1,0 +1,137 @@
+{
+  "id": "4c0a9c32d62d",
+  "source": "BBC",
+  "headline": "Pretending to be in New Zealand, booking leave and buying consoles - the lengths fans are going to for GTA 6",
+  "url": "https://www.bbc.co.uk/news/articles/cm4gn9xnn1ppo",
+  "figures_source": "Pre-orders: Sensor Tower via BBC (17 Nov 2026). Analyst estimates: DFC Intelligence ($3.2bn first-year revenue), BMO Capital Markets (55m copies in Take-Two FY27), via GameSpot/Yahoo Finance. Take-Two FY27 net bookings guidance $8.0-8.2bn. GTA V $1bn in 3 days (2013, Guinness World Records).",
+  "slot_date": "2026-11-18",
+  "slot": 23,
+  "title_card": "Who really gets rich from GTA 6?",
+  "hook_type": "name_number",
+  "script": "Rockstar Games made a billion dollars before anyone pressed start. And the real winner isn't even Rockstar. Grand Theft Auto Six launches this week. Sensor Tower estimates pre-orders have brought in one point one eight billion dollars. On PlayStation and Xbox. For scale, Grand Theft Auto Five hit a billion dollars in three days in twenty thirteen. That was a world record. Six got there before day one. Now the analyst estimates. DFC Intelligence expects three point two billion dollars in year one. BMO thinks fifty five million copies by next March. Forecasts, not facts. Here's why Wall Street cares. Rockstar is owned by Take-Two Interactive. Take-Two has guided eight to eight point two billion dollars of bookings this financial year, and this game is the engine. One title can swing a whole listed company. My take? This isn't a game launch. It's an earnings event with a soundtrack. And if you hold an S and P five hundred tracker, you probably own a sliver of Take-Two. So the real winner is the shareholder. Quietly. Watch the first week sales number. Beat the estimates, and the shares could follow. Miss, and it's a very expensive game. Follow for tomorrow's market story in sixty seconds. This is not financial advice.",
+  "callouts": [
+    {
+      "at": "Sensor",
+      "big": "$1.18bn",
+      "small": "pre-orders (Sensor Tower)"
+    },
+    {
+      "at": "BMO",
+      "big": "55m",
+      "small": "copies by Mar 2027 (BMO est.)"
+    },
+    {
+      "at": "guided",
+      "big": "$8bn+",
+      "small": "Take-Two bookings guide"
+    }
+  ],
+  "data": [
+    {
+      "at": "Five",
+      "kind": "compare",
+      "title": "How fast to $1bn",
+      "items": [
+        {
+          "label": "GTA 5 (2013)",
+          "value": 3,
+          "display": "3 days after launch"
+        },
+        {
+          "label": "GTA 6",
+          "value": 0.4,
+          "display": "Before launch"
+        }
+      ]
+    },
+    {
+      "at": "DFC",
+      "kind": "big",
+      "title": "Analyst estimate: first-year revenue",
+      "items": [
+        {
+          "label": "DFC Intelligence forecast",
+          "display": "$3.2bn"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "record",
+      "text": "WORLD RECORD"
+    },
+    {
+      "at": "engine",
+      "text": "THE ENGINE"
+    },
+    {
+      "at": "Quietly",
+      "text": "SHAREHOLDERS"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Rockstar Games",
+      "type": "entity",
+      "at": "Rockstar"
+    },
+    {
+      "q": "Rockstar North office Edinburgh",
+      "type": "entity",
+      "at": "launches"
+    },
+    {
+      "q": "PlayStation 5 console",
+      "type": "thing",
+      "at": "PlayStation"
+    },
+    {
+      "q": "Xbox Series X console",
+      "type": "thing",
+      "at": "Xbox"
+    },
+    {
+      "q": "game controller",
+      "type": "thing",
+      "at": "analyst"
+    },
+    {
+      "q": "Wall Street sign New York",
+      "type": "place",
+      "at": "Wall"
+    },
+    {
+      "q": "Take-Two Interactive",
+      "type": "entity",
+      "at": "Take-Two"
+    },
+    {
+      "q": "Nasdaq MarketSite Times Square",
+      "type": "place",
+      "at": "listed"
+    },
+    {
+      "q": "dollar bills stack",
+      "type": "thing",
+      "at": "shareholder"
+    },
+    {
+      "q": "stock market chart",
+      "type": "thing",
+      "at": "shares"
+    }
+  ],
+  "yt_title": "GTA 6 made $1.18bn before anyone pressed start",
+  "caption": "GTA 6 has reportedly pulled in $1.18bn in pre-orders before launch. Rockstar's happy. Take-Two shareholders are happier.",
+  "description": "Sensor Tower reckons GTA 6 pre-orders are already past $1.18bn, and it isn't even out yet. GTA 5 needed three days to hit a billion.\nThe analyst numbers are huge but they're still estimates. Would you bet on it beating them?",
+  "hashtags": [
+    "gta6",
+    "rockstargames",
+    "taketwo",
+    "gaming",
+    "stocks",
+    "videogames",
+    "business"
+  ]
+}

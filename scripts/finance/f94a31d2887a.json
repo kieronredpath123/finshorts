@@ -1,0 +1,38 @@
+{
+  "id": "f94a31d2887a",
+  "source": "CNBC",
+  "headline": "Homebuilder sentiment plunges to 14-year low, leading more builders to drop prices",
+  "url": "https://www.cnbc.com/2026/11/17/homebuilder-sentiment-plunges-to-14-year-low-leading-more-builders-to-drop-prices.html",
+  "title_card": "Why are new homes suddenly getting cheaper?",
+  "hook_type": "you",
+  "script": "Your next home might actually get cheaper. But the reason should worry you. American homebuilders are the gloomiest they've been in fourteen years. And more of them are now cutting prices. Why so glum? Mortgage rates are still high, so buyers can't stretch. Meanwhile building costs keep climbing. Energy, labor and materials all cost more. Builders get squeezed from both sides. Costs up. Buyers gone. Here's why that matters to you. A builder sitting on unsold houses has to move them. That means price cuts, free upgrades, maybe help with your mortgage. If you're buying, your bargaining power just went up. If you already own, cheap new builds nearby can drag on what yours is worth. My take? This isn't a crash signal. It's a stalemate. Prices can't rise much when buyers are tapped out. But builders can't keep cutting while their costs rise. So watch mortgage rates. If they fall, buyers rush back and the discounts vanish fast. If they don't, expect fewer new homes to get built. And fewer homes means higher prices later. So yes, today's discount is real. It just comes from builders who are scared. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {"at": "Mortgage", "big": "HIGH", "small": "mortgage rates"},
+    {"at": "Energy", "big": "COSTS UP", "small": "energy, labor, materials"},
+    {"at": "bargaining", "big": "LEVERAGE", "small": "buyers' bargaining power"}
+  ],
+  "data": [
+    {"at": "fourteen", "kind": "big", "title": "Homebuilder sentiment", "items": [{"label": "lowest in years", "display": "14-yr low"}]}
+  ],
+  "punch": [
+    {"at": "gone", "text": "BUYERS GONE."},
+    {"at": "stalemate", "text": "STALEMATE."},
+    {"at": "scared", "text": "SCARED."}
+  ],
+  "visuals": [
+    {"q": "new homes construction", "type": "thing", "at": "home"},
+    {"q": "house construction framing", "type": "thing", "at": "homebuilders"},
+    {"q": "house for sale sign", "type": "thing", "at": "prices"},
+    {"q": "Federal Reserve Eccles Building", "type": "gov", "at": "Mortgage"},
+    {"q": "lumber stack", "type": "thing", "at": "materials"},
+    {"q": "construction workers", "type": "thing", "at": "squeezed"},
+    {"q": "empty new house", "type": "thing", "at": "unsold"},
+    {"q": "house keys", "type": "thing", "at": "buying"},
+    {"q": "suburban housing development", "type": "thing", "at": "nearby"},
+    {"q": "crane construction site", "type": "thing", "at": "built"}
+  ],
+  "yt_title": "Homebuilders just hit a 14-year low. Buyers win, for now",
+  "caption": "Builders are the gloomiest in 14 years and cutting prices. Good news for buyers, for now.",
+  "description": "US homebuilder sentiment just hit a 14 year low and more builders are dropping prices to shift houses.\nGreat if you're buying, less great if it means fewer homes get built. Would you buy a new build right now?",
+  "hashtags": ["housingmarket", "realestate", "mortgagerates", "homebuyers", "economy", "business", "usa"]
+}

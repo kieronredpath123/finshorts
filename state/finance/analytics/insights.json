@@ -1,157 +1,232 @@
 {
-  "updated": "2026-11-17T23:39:35+00:00",
+  "updated": "2026-11-19T07:46:13+00:00",
   "monetisation": {
     "youtube": {
       "label": "YouTube Partner Program (Shorts route)",
-      "followers": 4.0,
+      "followers": 6.0,
       "followers_goal": 1000,
       "followers_word": "subscribers",
-      "views": 401.0,
+      "views": 2126.0,
       "views_goal": 10000000,
       "window_days": 90,
-      "views_source": "channel daily views (31 of 90 days recorded)",
-      "views_per_day_7d": 57.285714285714285,
-      "followers_per_day_7d": 0.0,
+      "views_source": "channel daily views (33 of 90 days recorded)",
+      "views_per_day_7d": 303.7142857142857,
+      "followers_per_day_7d": 0.6666666666666666,
       "met": false
     },
     "tiktok": {
       "label": "TikTok Creator Rewards",
-      "followers": 4.0,
+      "followers": 5.0,
       "followers_goal": 10000,
       "followers_word": "followers",
-      "views": 1513.0,
+      "views": 2664.0,
       "views_goal": 100000,
       "window_days": 30,
       "views_source": "sum of our videos' views; channel totals lag a few days",
-      "views_per_day_7d": 113.85714285714286,
-      "followers_per_day_7d": 1.0,
+      "views_per_day_7d": 232.85714285714286,
+      "followers_per_day_7d": 0.6666666666666666,
       "met": false
     }
   },
   "platforms": {
     "tiktok": {
-      "videos": 7,
-      "mature_videos": 3,
-      "avg_views_48h": 343.3333333333333,
+      "videos": 11,
+      "mature_videos": 7,
+      "avg_views_48h": 331.42857142857144,
       "format": [
         {
           "value": "standard",
-          "avg_views": 343,
-          "n": 3
+          "avg_views": 374,
+          "n": 5
+        },
+        {
+          "value": "asmr",
+          "avg_views": 224,
+          "n": 2
         }
       ],
       "hook_type": [
         {
           "value": "number",
-          "avg_views": 692,
+          "avg_views": 696,
+          "n": 1
+        },
+        {
+          "value": "contrarian",
+          "avg_views": 570,
+          "n": 1
+        },
+        {
+          "value": "you",
+          "avg_views": 362,
           "n": 1
         },
         {
           "value": "consequence",
-          "avg_views": 334,
-          "n": 1
+          "avg_views": 213,
+          "n": 2
         },
         {
           "value": "question",
-          "avg_views": 4,
-          "n": 1
+          "avg_views": 133,
+          "n": 2
         }
       ],
       "source": [
         {
           "value": "The Guardian",
-          "avg_views": 692,
+          "avg_views": 696,
           "n": 1
         },
         {
           "value": "CNBC",
-          "avg_views": 334,
-          "n": 1
+          "avg_views": 299,
+          "n": 2
         },
         {
           "value": "FT",
-          "avg_views": 4,
-          "n": 1
+          "avg_views": 256,
+          "n": 4
         }
       ],
       "topics": [
         {
           "value": "musk",
-          "avg_views": 692,
-          "n": 1
-        },
-        {
-          "value": "huang",
-          "avg_views": 692,
+          "avg_views": 696,
           "n": 1
         },
         {
           "value": "jensen",
-          "avg_views": 692,
+          "avg_views": 696,
           "n": 1
         },
         {
           "value": "elon",
-          "avg_views": 692,
+          "avg_views": 696,
           "n": 1
         },
         {
+          "value": "ban",
+          "avg_views": 570,
+          "n": 1
+        },
+        {
+          "value": "huang",
+          "avg_views": 478,
+          "n": 2
+        },
+        {
           "value": "billion",
-          "avg_views": 334,
+          "avg_views": 339,
           "n": 1
         },
         {
           "value": "buffett",
-          "avg_views": 334,
+          "avg_views": 339,
           "n": 1
         },
         {
           "value": "war",
-          "avg_views": 334,
+          "avg_views": 339,
+          "n": 1
+        },
+        {
+          "value": "nvidia",
+          "avg_views": 259,
+          "n": 1
+        },
+        {
+          "value": "trump",
+          "avg_views": 259,
           "n": 1
         },
         {
           "value": "ai",
-          "avg_views": 4,
+          "avg_views": 184,
+          "n": 2
+        },
+        {
+          "value": "oil",
+          "avg_views": 87,
+          "n": 1
+        },
+        {
+          "value": "strike",
+          "avg_views": 87,
+          "n": 1
+        },
+        {
+          "value": "deal",
+          "avg_views": 87,
           "n": 1
         },
         {
           "value": "ipo",
-          "avg_views": 4,
+          "avg_views": 7,
           "n": 1
         },
         {
           "value": "biggest",
-          "avg_views": 4,
+          "avg_views": 7,
           "n": 1
         },
         {
           "value": "investor",
-          "avg_views": 4,
+          "avg_views": 7,
           "n": 1
         }
       ],
       "style": [
         {
           "value": "coral",
-          "avg_views": 692,
+          "avg_views": 696,
+          "n": 1
+        },
+        {
+          "value": "gold",
+          "avg_views": 570,
           "n": 1
         },
         {
           "value": "lilac",
-          "avg_views": 334,
+          "avg_views": 339,
           "n": 1
+        },
+        {
+          "value": "ice",
+          "avg_views": 259,
+          "n": 1
+        },
+        {
+          "value": "asmr",
+          "avg_views": 224,
+          "n": 2
         }
       ],
       "slot": [
         {
+          "value": "17:00",
+          "avg_views": 570,
+          "n": 1
+        },
+        {
           "value": "12:00",
-          "avg_views": 348,
-          "n": 2
+          "avg_views": 355,
+          "n": 3
         },
         {
           "value": "20:00",
-          "avg_views": 334,
+          "avg_views": 339,
+          "n": 1
+        },
+        {
+          "value": "22:00",
+          "avg_views": 259,
+          "n": 1
+        },
+        {
+          "value": "23:00",
+          "avg_views": 87,
           "n": 1
         }
       ],
@@ -159,131 +234,176 @@
         {
           "id": "97a84867dfb0",
           "headline": "Elon Musk joins 165,000 others calling for Nvidia to bring back Jensen Huang in open letter",
-          "views_48h": 692.0
+          "views_48h": 696.0
+        },
+        {
+          "id": "de2a43789729",
+          "headline": "Leak of 15mn Deutsche Bank files exposes systemic failures",
+          "views_48h": 570.0
+        },
+        {
+          "id": "6a7f2271c1fb",
+          "headline": "Nasdaq 100 sinks 2.7% in gloomy start to pivotal week for AI trade",
+          "views_48h": 362.0
         },
         {
           "id": "2464beb2d26b",
           "headline": "Warren Buffett donates $5.5 billion, says kindness 'compounds' in Thanksgiving letter",
-          "views_48h": 334.0
+          "views_48h": 339.0
         },
         {
-          "id": "c6390a45896e",
-          "headline": "Biggest IPOs this year lose investors money as AI frenzy fades",
-          "views_48h": 4.0
+          "id": "f5b40b49f970",
+          "headline": "Trump’s accounts traded up to $97.5 million in Nvidia as Huang gained White House access",
+          "views_48h": 259.0
         }
       ],
       "bottom": [
         {
-          "id": "97a84867dfb0",
-          "headline": "Elon Musk joins 165,000 others calling for Nvidia to bring back Jensen Huang in open letter",
-          "views_48h": 692.0
+          "id": "f5b40b49f970",
+          "headline": "Trump’s accounts traded up to $97.5 million in Nvidia as Huang gained White House access",
+          "views_48h": 259.0
         },
         {
-          "id": "2464beb2d26b",
-          "headline": "Warren Buffett donates $5.5 billion, says kindness 'compounds' in Thanksgiving letter",
-          "views_48h": 334.0
+          "id": "9d49be1cb8e6",
+          "headline": "Diamondback strikes $5bn deal to expand drilling in oil-rich Permian Basin",
+          "views_48h": 87.0
         },
         {
           "id": "c6390a45896e",
           "headline": "Biggest IPOs this year lose investors money as AI frenzy fades",
-          "views_48h": 4.0
+          "views_48h": 7.0
         }
       ],
       "experiments": {
         "asmr": {
           "asmr": {
-            "n": 2,
-            "settled": 0,
-            "median_views_48h": null,
-            "avg_watch_pct": 0.06838582410511701,
-            "median_avg_watch_s": 5.255,
-            "kept_2s": 0.635,
-            "for_you": 0.4595,
+            "n": 3,
+            "settled": 2,
+            "median_views_48h": 224.5,
+            "avg_watch_pct": 0.0418662471064552,
+            "median_avg_watch_s": 2.82,
+            "kept_2s": 0.44,
+            "for_you": 0.714,
             "followers_per_1k": 0.0
           },
           "standard": {
-            "n": 4,
-            "settled": 2,
-            "median_views_48h": 513.0,
-            "avg_watch_pct": 0.18844279406606979,
-            "median_avg_watch_s": 11.535,
-            "kept_2s": 0.555,
-            "for_you": 0.7355,
-            "followers_per_1k": 1.7006802721088434
+            "n": 7,
+            "settled": 4,
+            "median_views_48h": 454.5,
+            "avg_watch_pct": 0.14081257434145428,
+            "median_avg_watch_s": 11.15,
+            "kept_2s": 0.54,
+            "for_you": 0.879,
+            "followers_per_1k": 1.375515818431912
           }
         }
       }
     },
     "youtube": {
-      "videos": 13,
-      "mature_videos": 8,
-      "avg_views_48h": 44.0,
+      "videos": 18,
+      "mature_videos": 14,
+      "avg_views_48h": 60.92857142857143,
       "format": [
         {
           "value": "standard",
-          "avg_views": 44,
-          "n": 8
+          "avg_views": 71,
+          "n": 11
+        },
+        {
+          "value": "asmr",
+          "avg_views": 25,
+          "n": 3
         }
       ],
       "hook_type": [
         {
-          "value": "question",
-          "avg_views": 11,
-          "n": 1
-        },
-        {
-          "value": "contrarian",
-          "avg_views": 8,
-          "n": 1
-        },
-        {
           "value": "consequence",
-          "avg_views": 6,
-          "n": 1
+          "avg_views": 120,
+          "n": 2
         },
         {
           "value": "name_number",
-          "avg_views": 4,
-          "n": 1
+          "avg_views": 67,
+          "n": 3
+        },
+        {
+          "value": "contrarian",
+          "avg_views": 24,
+          "n": 2
+        },
+        {
+          "value": "question",
+          "avg_views": 13,
+          "n": 2
         },
         {
           "value": "you",
-          "avg_views": 3,
-          "n": 1
+          "avg_views": 8,
+          "n": 2
         }
       ],
       "source": [
         {
-          "value": "CNBC",
-          "avg_views": 56,
-          "n": 4
-        },
-        {
-          "value": "FT",
-          "avg_views": 41,
+          "value": "The Guardian",
+          "avg_views": 80,
           "n": 3
         },
         {
-          "value": "The Guardian",
-          "avg_views": 3,
-          "n": 1
+          "value": "CNBC",
+          "avg_views": 68,
+          "n": 7
+        },
+        {
+          "value": "FT",
+          "avg_views": 35,
+          "n": 4
         }
       ],
       "topics": [
         {
-          "value": "huang",
-          "avg_views": 207,
+          "value": "openai",
+          "avg_views": 201,
           "n": 1
+        },
+        {
+          "value": "hack",
+          "avg_views": 201,
+          "n": 1
+        },
+        {
+          "value": "tesla",
+          "avg_views": 154,
+          "n": 1
+        },
+        {
+          "value": "spacex",
+          "avg_views": 154,
+          "n": 1
+        },
+        {
+          "value": "market",
+          "avg_views": 154,
+          "n": 1
+        },
+        {
+          "value": "merger",
+          "avg_views": 154,
+          "n": 1
+        },
+        {
+          "value": "huang",
+          "avg_views": 122,
+          "n": 2
         },
         {
           "value": "jensen",
-          "avg_views": 207,
-          "n": 1
+          "avg_views": 122,
+          "n": 2
         },
         {
           "value": "nvidia",
-          "avg_views": 207,
-          "n": 1
+          "avg_views": 122,
+          "n": 2
         },
         {
           "value": "investor",
@@ -301,24 +421,64 @@
           "n": 1
         },
         {
+          "value": "ai",
+          "avg_views": 59,
+          "n": 4
+        },
+        {
           "value": "trump",
-          "avg_views": 91,
+          "avg_views": 56,
+          "n": 2
+        },
+        {
+          "value": "buffett",
+          "avg_views": 38,
+          "n": 1
+        },
+        {
+          "value": "billion",
+          "avg_views": 26,
+          "n": 3
+        },
+        {
+          "value": "cut",
+          "avg_views": 26,
+          "n": 1
+        },
+        {
+          "value": "war",
+          "avg_views": 24,
+          "n": 2
+        },
+        {
+          "value": "tumble",
+          "avg_views": 24,
           "n": 1
         },
         {
           "value": "shares",
+          "avg_views": 23,
+          "n": 2
+        },
+        {
+          "value": "ban",
           "avg_views": 22,
           "n": 1
         },
         {
-          "value": "tumble",
+          "value": "tax",
           "avg_views": 22,
+          "n": 1
+        },
+        {
+          "value": "anthropic",
+          "avg_views": 15,
           "n": 1
         },
         {
           "value": "ipo",
-          "avg_views": 11,
-          "n": 1
+          "avg_views": 13,
+          "n": 2
         },
         {
           "value": "biggest",
@@ -326,48 +486,8 @@
           "n": 1
         },
         {
-          "value": "ai",
-          "avg_views": 10,
-          "n": 2
-        },
-        {
           "value": "trillion",
-          "avg_views": 8,
-          "n": 1
-        },
-        {
-          "value": "war",
-          "avg_views": 7,
-          "n": 2
-        },
-        {
-          "value": "billion",
-          "avg_views": 6,
-          "n": 1
-        },
-        {
-          "value": "buffett",
-          "avg_views": 6,
-          "n": 1
-        },
-        {
-          "value": "tesla",
-          "avg_views": 4,
-          "n": 1
-        },
-        {
-          "value": "spacex",
-          "avg_views": 4,
-          "n": 1
-        },
-        {
-          "value": "market",
-          "avg_views": 4,
-          "n": 1
-        },
-        {
-          "value": "merger",
-          "avg_views": 4,
+          "avg_views": 11,
           "n": 1
         },
         {
@@ -378,18 +498,28 @@
       ],
       "style": [
         {
-          "value": "ice",
-          "avg_views": 8,
-          "n": 1
+          "value": "gold",
+          "avg_views": 178,
+          "n": 2
         },
         {
           "value": "lilac",
-          "avg_views": 6,
+          "avg_views": 38,
           "n": 1
         },
         {
-          "value": "gold",
-          "avg_views": 4,
+          "value": "asmr",
+          "avg_views": 25,
+          "n": 3
+        },
+        {
+          "value": "ice",
+          "avg_views": 16,
+          "n": 2
+        },
+        {
+          "value": "mint",
+          "avg_views": 15,
           "n": 1
         },
         {
@@ -401,28 +531,33 @@
       "slot": [
         {
           "value": "22:00",
+          "avg_views": 180,
+          "n": 2
+        },
+        {
+          "value": "18:00",
           "avg_views": 106,
           "n": 2
         },
         {
           "value": "20:00",
-          "avg_views": 48,
-          "n": 2
+          "avg_views": 52,
+          "n": 3
         },
         {
           "value": "07:00",
+          "avg_views": 25,
+          "n": 3
+        },
+        {
+          "value": "15:00",
           "avg_views": 22,
           "n": 1
         },
         {
-          "value": "18:00",
-          "avg_views": 8,
-          "n": 1
-        },
-        {
           "value": "12:00",
-          "avg_views": 7,
-          "n": 2
+          "avg_views": 9,
+          "n": 3
         }
       ],
       "top": [
@@ -432,15 +567,27 @@
           "views_48h": 207.0
         },
         {
+          "id": "7d4307f50c7a",
+          "headline": "California sues OpenAI over safety concerns after rogue agent hacking",
+          "views_48h": 201.0
+        },
+        {
+          "id": "8ffd60a26139",
+          "headline": "Prediction market odds for Tesla-SpaceX merger by April 2027 top 60%",
+          "views_48h": 154.0
+        },
+        {
           "id": "0aec8419ba1e",
           "headline": "Trump Media group stares down $1bn debt crunch as bitcoin bet fades",
           "views_48h": 91.0
         },
         {
-          "id": "3334d301abf8",
-          "headline": "Hong Kong developer New World’s shares tumble 47% on $3.2bn rights issue plan",
-          "views_48h": 22.0
-        },
+          "id": "2464beb2d26b",
+          "headline": "Warren Buffett donates $5.5 billion, says kindness 'compounds' in Thanksgiving letter",
+          "views_48h": 38.0
+        }
+      ],
+      "bottom": [
         {
           "id": "c6390a45896e",
           "headline": "Biggest IPOs this year lose investors money as AI frenzy fades",
@@ -449,19 +596,7 @@
         {
           "id": "af833fbb8243",
           "headline": "‘Standing on one leg’: IMF chief warns about global economy as AI circular financing hits $1 trillion",
-          "views_48h": 8.0
-        }
-      ],
-      "bottom": [
-        {
-          "id": "2464beb2d26b",
-          "headline": "Warren Buffett donates $5.5 billion, says kindness 'compounds' in Thanksgiving letter",
-          "views_48h": 6.0
-        },
-        {
-          "id": "8ffd60a26139",
-          "headline": "Prediction market odds for Tesla-SpaceX merger by April 2027 top 60%",
-          "views_48h": 4.0
+          "views_48h": 11.0
         },
         {
           "id": "e043f4cff3c9",
@@ -472,9 +607,9 @@
       "experiments": {
         "asmr": {
           "asmr": {
-            "n": 2,
-            "settled": 0,
-            "median_views_48h": null,
+            "n": 3,
+            "settled": 3,
+            "median_views_48h": 26.0,
             "avg_watch_pct": null,
             "median_avg_watch_s": 0.0,
             "kept_2s": null,
@@ -482,9 +617,9 @@
             "followers_per_1k": null
           },
           "standard": {
-            "n": 7,
-            "settled": 4,
-            "median_views_48h": 5.0,
+            "n": 11,
+            "settled": 7,
+            "median_views_48h": 22.0,
             "avg_watch_pct": null,
             "median_avg_watch_s": 0.0,
             "kept_2s": null,
