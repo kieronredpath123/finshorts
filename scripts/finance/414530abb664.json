@@ -1,0 +1,140 @@
+{
+  "id": "414530abb664",
+  "source": "CNBC",
+  "headline": "Trump arrives in China for historic meeting with Xi, Putin",
+  "url": "https://www.cnbc.com/2026/11/18/trump-xi-putin-china-apec.html",
+  "slot_date": "2026-11-19",
+  "slot": 12,
+  "requested_by": "Kieron (hand-made for the 12:00 slot)",
+  "figures_source": [
+    "https://www.cnbc.com/2026/11/16/trump-xi-putin-ukraine-nuclear-tariffs-russia-iran-.html",
+    "https://www.aljazeera.com/news/liveblog/2026/11/19/apec-live-trump-xi-and-putin-to-meet-in-historic-three-way-china-summit",
+    "https://www.cnbc.com/2026/11/18/china-xi-trade-investment-barriers.html",
+    "https://www.cnbc.com/2026/11/18/putin-apec-eu-trump-xi-meeting.html",
+    "https://www.bbc.co.uk/news/articles/cwq6e2qgvmlgo",
+    "https://www.washingtontimes.com/news/2026/may/14/trump-xi-concur-need-reopen-strait-hormuz-white-house-says/"
+  ],
+  "title_card": "What does Trump, Xi and Putin's meeting cost you?",
+  "cover_text": "3 nuclear giants. One room. First time ever.",
+  "lineup": [
+    "Donald Trump",
+    "Xi Jinping",
+    "Vladimir Putin"
+  ],
+  "lineup_labels": [
+    "TRUMP",
+    "XI",
+    "PUTIN"
+  ],
+  "hook_type": "contrarian",
+  "script": "Trump, Xi and Putin made history today. But the handshake isn't the story. The real story is a narrow strip of sea, and you pay for it. This is the first time the three have ever met together. Shenzhen, China, on the edge of the APEC summit. Trump saw each of them alone first. On the table: nuclear arms cuts, the war in Ukraine, the Iran war and trade. Xi called it groundbreaking. He says the three should be partners and friends. So why should your wallet care? Oil. Back in May, Trump and Xi agreed the Strait of Hormuz must stay open. The Iran war still threatens that route. Then chips. Xi is promising more access to China's market, while Washington keeps tightening chip exports. Any thaw there moves Nvidia and its rivals. Meanwhile Putin spent the week insisting Russia shrugs off sanctions. My take? This was a photo shoot first and a deal second. Analysts expected little on paper. Markets don't trade handshakes. They trade signatures. So watch for one thing: a written promise on Hormuz. Get it, and fuel could ease. Miss it, and nothing changes at the pump. That's what this meeting costs you. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {
+      "at": "Shenzhen",
+      "big": "SHENZHEN",
+      "small": "APEC summit, China"
+    },
+    {
+      "at": "Hormuz",
+      "big": "HORMUZ",
+      "small": "the oil route to watch"
+    },
+    {
+      "at": "sanctions",
+      "big": "SANCTIONS",
+      "small": "Putin: Russia shrugs them off"
+    }
+  ],
+  "data": [
+    {
+      "at": "first",
+      "kind": "big",
+      "title": "Trump, Xi and Putin",
+      "items": [
+        {
+          "label": "three-way meeting ever",
+          "display": "1st"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "Oil",
+      "text": "OIL."
+    },
+    {
+      "at": "chips",
+      "text": "CHIPS."
+    },
+    {
+      "at": "signatures",
+      "text": "SIGNATURES."
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Donald Trump",
+      "type": "person",
+      "at": "Trump"
+    },
+    {
+      "q": "Xi Jinping",
+      "type": "person",
+      "at": "Xi"
+    },
+    {
+      "q": "Vladimir Putin",
+      "type": "person",
+      "at": "Putin"
+    },
+    {
+      "q": "oil tanker ship",
+      "type": "thing",
+      "at": "sea"
+    },
+    {
+      "q": "Shenzhen skyline",
+      "type": "place",
+      "at": "Shenzhen"
+    },
+    {
+      "q": "oil refinery",
+      "type": "thing",
+      "at": "Oil"
+    },
+    {
+      "q": "computer chip",
+      "type": "thing",
+      "at": "chips"
+    },
+    {
+      "q": "Nvidia",
+      "type": "entity",
+      "at": "Nvidia"
+    },
+    {
+      "q": "handshake business",
+      "type": "thing",
+      "at": "handshakes"
+    },
+    {
+      "q": "petrol pump nozzle",
+      "type": "thing",
+      "at": "pump"
+    }
+  ],
+  "yt_title": "Trump, Xi and Putin met. Watch the oil, not the handshake",
+  "caption": "Trump, Xi Jinping and Putin met together for the first time in Shenzhen. The bit that hits your wallet is oil, not the photo.",
+  "description": "First ever three-way meeting between Trump, Xi and Putin, on the edge of APEC in Shenzhen. Nukes, Ukraine, Iran and trade all on the table.\nHonestly it looked more like a photo shoot than a deal. The thing I'd watch is anything in writing on Hormuz. Think they'll sign anything?",
+  "hashtags": [
+    "trump",
+    "xijinping",
+    "putin",
+    "stocks",
+    "oil",
+    "worldnews",
+    "china",
+    "economy"
+  ]
+}

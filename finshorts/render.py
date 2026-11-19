@@ -527,8 +527,18 @@ def render(script_path, channel_name):
     sd = state_dir(channel_name)
     seen = read_json(sd / "images_used.json", [])
     print(f"[{vid}] {nseg} cuts timed to the narration; fetching images for {len(queries)} visuals…")
-    groups, vis, used_urls, credits = visuals.fetch_groups(queries, nseg, seen)
-    write_json(sd / "images_used.json", (seen + used_urls)[-3000:])
+    # several famous people (e.g. a summit): frame one + cover show them all together. A real free group photo
+    # if one exists, otherwise clearly separate labelled portraits side by side (never a faked meeting photo)
+    lineup, lineup_urls, lineup_credits = None, [], []
+    if sc.get("lineup"):
+        lineup, lineup_urls, lineup_credits = visuals.lineup(sc["lineup"], seen, sc.get("lineup_labels"), accent)
+        if lineup is not None:
+            # hold it past 1s (TikTok's cover frame) instead of the usual fast opening cut
+            starts = [0.0] + [s for s in starts[1:] if s >= 1.8]
+            nseg = len(starts)
+    groups, vis, used_urls, credits = visuals.fetch_groups(queries, nseg, seen + lineup_urls)
+    credits = list(dict.fromkeys(lineup_credits + credits))
+    write_json(sd / "images_used.json", (seen + lineup_urls + used_urls)[-3000:])
     prepped = {}
 
     def prep(im):
@@ -542,6 +552,8 @@ def render(script_path, channel_name):
     if not any(groups):
         print("  no images found, using generated chart backgrounds")
         bgs = [prep_bg(visuals.chart_frame(f"{vid}{k}", accent)) for k in range(nseg)]
+        if lineup is not None:
+            bgs[0] = prep(lineup)
     else:
         anchors = visual_anchors(vis, words, dur)
         hashes = {}
@@ -598,6 +610,8 @@ def render(script_path, channel_name):
         starts = keep_starts
         nseg = len(starts)
         assert len(bgs) == nseg and len({id(b) for b in bgs}) == nseg, "duplicate background image in video"
+        if lineup is not None:
+            bgs[0] = prep(lineup)
         print("  cuts at: " + ", ".join(f"{x:.1f}" for x in starts))
 
     # layers
@@ -782,9 +796,11 @@ def render(script_path, channel_name):
     try:
         cov = kb_frame(bgs[0], 0.3, 0).convert("RGBA")
         cov.alpha_composite(vig)
-        lines, f, _ = wrap((sc.get("title_card") or sc["headline"]).upper(), "Black", 104, SAFE_W - 40, 64)
+        lines, f, _ = wrap((sc.get("cover_text") or sc.get("title_card") or sc["headline"]).upper(), "Black", 104,
+                           SAFE_W - 40, 64)
         big = panel([(ln, f, (255, 255, 255)) for ln in lines], pad=40, alpha=200)
-        cov.alpha_composite(big, ((W - big.width) // 2, H - big.height - 380))  # lower third: keep the face clear
+        # lower third keeps the face clear; a line-up puts it just under the portrait panels
+        cov.alpha_composite(big, ((W - big.width) // 2, 1050 if lineup is not None else H - big.height - 380))
         cov.convert("RGB").save(OUT / f"{vid}_cover.jpg", quality=92)
     except Exception as e:
         print(f"  ! custom cover failed ({e}); using the 1s frame")

@@ -18,7 +18,7 @@ import numpy as np
 import requests
 from PIL import Image, ImageDraw, ImageFilter
 
-from .config import CACHE, H, W
+from .config import CACHE, FONTS, H, W
 
 # never show these behind news: glamour/romance/age-stereotype stock shots look spammy and off-topic
 BLOCK_TAGS = {"woman", "women", "girl", "girls", "model", "fashion", "beauty", "sexy", "lingerie", "bikini",
@@ -402,3 +402,122 @@ def chart_frame(seed, accent):
     d.polygon(pts + [(gw, gh), (0, gh)], fill=(28, 26, 10))
     d.line(pts, fill=accent, width=6)
     return img
+
+
+# ---------- opening "line-up" for stories about several famous people (e.g. Trump, Xi and Putin) ----------
+
+def _group_photo(names):
+    """A real, freely licensed photo with every named person in it (file name must name them all and the event)."""
+    surnames = [n.split()[-1].lower() for n in names]
+    r = _get("https://commons.wikimedia.org/w/api.php", params={
+        "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
+        "gsrsearch": "filetype:bitmap " + " ".join(surnames), "gsrlimit": 20,
+        "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": 1600})
+    for p in sorted(r.json().get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99)):
+        title = p.get("title", "").lower()
+        tw = set(re.findall(r"[a-z0-9]+", title))
+        if not all(s in tw for s in surnames) or not ({"2026", "shenzhen", "apec"} & tw):
+            continue
+        ii = (p.get("imageinfo") or [{}])[0]
+        meta = ii.get("extmetadata", {})
+        lic = re.sub(r"<[^>]+>", "", meta.get("LicenseShortName", {}).get("value", "")).strip()
+        if not lic.lower().startswith(OK_LICENSES) or ii.get("width", 0) < 900:
+            continue
+        artist = re.sub(r"<[^>]+>", "", meta.get("Artist", {}).get("value", "")).strip()[:60]
+        return ii.get("thumburl") or ii["url"], f"{artist or 'Wikimedia Commons'} ({lic})"
+    return None
+
+
+def _face_crop(img, a):
+    """Head-and-shoulders crop of a portrait to aspect a (w/h): keep the top of the picture, centred."""
+    w, h = img.size
+    ch = min(h * 0.80, w / a)
+    cw = ch * a
+    x = (w - cw) / 2
+    y = min(h * 0.03, h - ch)
+    return img.crop((int(x), int(y), int(x + cw), int(y + ch)))
+
+
+def lineup(names, seen=(), labels=None, accent=(255, 196, 0), font_path=None):
+    """Opening frame / cover showing several people. Uses a real free group photo if Commons has one;
+    otherwise three (or more) separate portraits side by side in clearly separate, labelled panels,
+    so it reads as a composite and never as a faked meeting photo.
+    Returns (image, used_urls, credits) or (None, [], [])."""
+    from PIL import ImageFont
+    try:
+        hit = _group_photo(names)
+    except Exception as e:
+        print(f"  ! group photo search: {e}")
+        hit = None
+    if hit:
+        try:
+            im = _download(hit[0])
+            print(f"  line-up: real group photo {hit[0]}")
+            return im, [hit[0]], [hit[1]]
+        except Exception as e:
+            print(f"  ! group photo download: {e}")
+    seen = set(seen)
+    faces, urls, credits = [], [], []
+    for n in names:
+        others = [m.split()[-1].lower() for m in names if m != n]
+        got, wide = None, None
+        for src in (_usgov, _wikimedia):
+            try:
+                res = [x if isinstance(x, tuple) else (x, None) for x in src(n, 6)]
+            except Exception as e:
+                print(f"  ! line-up {src.__name__} '{n}': {e}")
+                continue
+            # one face per panel: skip files that name someone else too (a two-person photo would crop badly)
+            res = [x for x in res if not any(o in x[0].lower().rsplit("/", 1)[-1] for o in others)]
+            for url, credit in [x for x in res if x[0] not in seen] + [x for x in res if x[0] in seen]:
+                try:
+                    im = _download(url)
+                except Exception as e:
+                    print(f"  ! line-up download: {e}")
+                    continue
+                if im.width > im.height * 1.15:   # wide event shot: keep only as a last resort
+                    wide = wide or (im, url, credit)
+                    continue
+                got = (im, url, credit)
+                break
+            if got:
+                break
+        got = got or wide
+        if not got:
+            print(f"  ! line-up: no photo for {n}, skipping the line-up")
+            return None, [], []
+        faces.append(got[0])
+        urls.append(got[1])
+        if got[2]:
+            credits.append(got[2])
+    # canvas matches the renderer's 1.18x background size; the whole canvas is visible
+    cw, chh = int(W * 1.18), int(H * 1.18)
+    y = np.linspace(0, 1, chh)[:, None, None]
+    base = (np.array([14, 18, 30]) * (1 - y) + np.array([3, 4, 9]) * y).astype(np.uint8)
+    canvas = Image.fromarray(np.repeat(base, cw, axis=1), "RGB")
+    gap, margin = 16, 24
+    k = len(faces)
+    pw = (cw - 2 * margin - (k - 1) * gap) // k
+    top, ph = int(chh * 0.20), int(chh * 0.30)   # under the title; the cover caption goes below the panels
+    d = ImageDraw.Draw(canvas)
+    fp = font_path or str(FONTS / "Inter-Black.otf")
+    try:
+        f = ImageFont.truetype(fp, 44)
+    except Exception:
+        f = ImageFont.load_default()
+    labels = labels or [n.split()[-1].upper() for n in names]
+    for i, im in enumerate(faces):
+        x = margin + i * (pw + gap)
+        face = _face_crop(im, pw / ph).resize((pw, ph), Image.LANCZOS)
+        d.rounded_rectangle([x - 5, top - 5, x + pw + 4, top + ph + 4], 22, fill=(255, 255, 255))
+        mask = Image.new("L", (pw, ph), 0)
+        ImageDraw.Draw(mask).rounded_rectangle([0, 0, pw - 1, ph - 1], 18, fill=255)
+        canvas.paste(face, (x, top), mask)
+        lb = labels[i]
+        lh = 70
+        d.rounded_rectangle([x + 18, top + ph - lh // 2, x + pw - 18, top + ph + lh // 2], 14, fill=accent)
+        d.text((x + pw // 2, top + ph), lb, font=f, fill=(10, 10, 10), anchor="mm")
+    canvas.info["src"] = "lineup:" + "|".join(urls)
+    canvas.info["logo"] = True   # renderer: no crop, no darkening
+    print(f"  line-up: side-by-side composite of {', '.join(names)}")
+    return canvas, urls, credits
