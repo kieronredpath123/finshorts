@@ -1,0 +1,37 @@
+{
+  "id": "676ff91fd9e7",
+  "source": "The Guardian",
+  "headline": "Grade I interiors, gold bars, cost fears: Bank of England faces headache over £160m revamp",
+  "url": "https://www.theguardian.com/business/2026/nov/19/bank-of-england-revamp",
+  "length": 40,
+  "title_card": "Why is Trump's Fed fight a warning for Britain?",
+  "hook_type": "consequence",
+  "analysis_type": "prediction",
+  "script": "Donald Trump already fought one central bank over a building. Britain's could be next, and bricks aren't the risk. The Bank of England plans a secretive one hundred and sixty million pound revamp. Grade one interiors. Gold bars. Growing cost fears. Spread across Britain, that's over two pounds a head. Not huge. But remember the Federal Reserve. Its expensive refit ended in a public clash with Trump. My bet? Andrew Bailey quietly shrinks or delays this plan by spring. If the full budget survives, I'm wrong. Here's where it reaches you. A central bank defending its spending is a central bank under pressure. Pressure on the people who set your mortgage rate. That's the real price tag. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {"at": "secretive", "big": "SECRETIVE", "small": "Bank of England revamp"},
+    {"at": "Federal", "big": "THE FED", "small": "refit sparked a Trump clash"},
+    {"at": "mortgage", "big": "YOUR RATE", "small": "set by the same people"}
+  ],
+  "data": [
+    {"at": "pound", "kind": "big", "title": "Bank of England revamp", "items": [{"label": "estimated cost", "display": "£160m"}]},
+    {"at": "head", "kind": "big", "title": "£160m across Britain", "items": [{"label": "per person, roughly", "display": "£2+"}]}
+  ],
+  "punch": [
+    {"at": "huge", "text": "NOT HUGE."},
+    {"at": "bet", "text": "MY BET"}
+  ],
+  "visuals": [
+    {"q": "Donald Trump official portrait", "type": "person", "at": "Donald"},
+    {"q": "Federal Reserve Eccles Building", "type": "gov", "at": "building"},
+    {"q": "Bank of England building", "type": "entity", "at": "Bank"},
+    {"q": "gold bars", "type": "thing", "at": "Gold"},
+    {"q": "Jerome Powell", "type": "gov", "at": "Federal"},
+    {"q": "Andrew Bailey official portrait", "type": "person", "at": "Andrew"},
+    {"q": "house keys sold sign", "type": "thing", "at": "mortgage"}
+  ],
+  "yt_title": "Trump's Fed fight is a warning for the Bank of England",
+  "caption": "The Bank of England has a £160m revamp brewing. The Fed's refit ended in a fight with Trump. Andrew Bailey won't want round two.",
+  "description": "The Bank of England is sitting on a £160m revamp of its HQ, gold bars and Grade I interiors included, and the costs are already worrying people.\nThe Fed's refit turned into a row with Trump. Does Bailey scale it back or push on?",
+  "hashtags": ["bankofengland", "trump", "andrewbailey", "interestrates", "economy", "worldnews", "business"]
+}
