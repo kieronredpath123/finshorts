@@ -1,17 +1,17 @@
 {
-  "updated": "2026-11-19T07:46:13+00:00",
+  "updated": "2026-11-19T13:51:55+00:00",
   "monetisation": {
     "youtube": {
       "label": "YouTube Partner Program (Shorts route)",
-      "followers": 6.0,
+      "followers": 9.0,
       "followers_goal": 1000,
       "followers_word": "subscribers",
-      "views": 2126.0,
+      "views": 1662.0,
       "views_goal": 10000000,
       "window_days": 90,
-      "views_source": "channel daily views (33 of 90 days recorded)",
-      "views_per_day_7d": 303.7142857142857,
-      "followers_per_day_7d": 0.6666666666666666,
+      "views_source": "sum of our videos' views; channel totals lag a few days",
+      "views_per_day_7d": 50.0,
+      "followers_per_day_7d": 1.6666666666666667,
       "met": false
     },
     "tiktok": {
@@ -19,7 +19,7 @@
       "followers": 5.0,
       "followers_goal": 10000,
       "followers_word": "followers",
-      "views": 2664.0,
+      "views": 3131.0,
       "views_goal": 100000,
       "window_days": 30,
       "views_source": "sum of our videos' views; channel totals lag a few days",
@@ -30,14 +30,14 @@
   },
   "platforms": {
     "tiktok": {
-      "videos": 11,
-      "mature_videos": 7,
-      "avg_views_48h": 331.42857142857144,
+      "videos": 12,
+      "mature_videos": 8,
+      "avg_views_48h": 325.625,
       "format": [
         {
           "value": "standard",
-          "avg_views": 374,
-          "n": 5
+          "avg_views": 359,
+          "n": 6
         },
         {
           "value": "asmr",
@@ -53,12 +53,17 @@
         },
         {
           "value": "contrarian",
-          "avg_views": 570,
+          "avg_views": 575,
           "n": 1
         },
         {
           "value": "you",
           "avg_views": 362,
+          "n": 1
+        },
+        {
+          "value": "name_number",
+          "avg_views": 280,
           "n": 1
         },
         {
@@ -85,8 +90,8 @@
         },
         {
           "value": "FT",
-          "avg_views": 256,
-          "n": 4
+          "avg_views": 262,
+          "n": 5
         }
       ],
       "topics": [
@@ -107,13 +112,13 @@
         },
         {
           "value": "ban",
-          "avg_views": 570,
+          "avg_views": 575,
           "n": 1
         },
         {
           "value": "huang",
-          "avg_views": 478,
-          "n": 2
+          "avg_views": 412,
+          "n": 3
         },
         {
           "value": "billion",
@@ -131,9 +136,14 @@
           "n": 1
         },
         {
-          "value": "nvidia",
-          "avg_views": 259,
+          "value": "ceo",
+          "avg_views": 280,
           "n": 1
+        },
+        {
+          "value": "nvidia",
+          "avg_views": 270,
+          "n": 2
         },
         {
           "value": "trump",
@@ -184,8 +194,8 @@
         },
         {
           "value": "gold",
-          "avg_views": 570,
-          "n": 1
+          "avg_views": 428,
+          "n": 2
         },
         {
           "value": "lilac",
@@ -206,12 +216,12 @@
       "slot": [
         {
           "value": "17:00",
-          "avg_views": 570,
+          "avg_views": 575,
           "n": 1
         },
         {
           "value": "12:00",
-          "avg_views": 355,
+          "avg_views": 446,
           "n": 3
         },
         {
@@ -228,6 +238,11 @@
           "value": "23:00",
           "avg_views": 87,
           "n": 1
+        },
+        {
+          "value": "08:30",
+          "avg_views": 7,
+          "n": 1
         }
       ],
       "top": [
@@ -239,7 +254,7 @@
         {
           "id": "de2a43789729",
           "headline": "Leak of 15mn Deutsche Bank files exposes systemic failures",
-          "views_48h": 570.0
+          "views_48h": 575.0
         },
         {
           "id": "6a7f2271c1fb",
@@ -252,9 +267,9 @@
           "views_48h": 339.0
         },
         {
-          "id": "f5b40b49f970",
-          "headline": "Trump’s accounts traded up to $97.5 million in Nvidia as Huang gained White House access",
-          "views_48h": 259.0
+          "id": "be5a39e34318",
+          "headline": "Nvidia insists Huang will not return as CEO as it reports strong sales",
+          "views_48h": 280.0
         }
       ],
       "bottom": [
@@ -280,38 +295,38 @@
             "n": 3,
             "settled": 2,
             "median_views_48h": 224.5,
-            "avg_watch_pct": 0.0418662471064552,
+            "avg_watch_pct": 0.045402202609037635,
             "median_avg_watch_s": 2.82,
             "kept_2s": 0.44,
-            "for_you": 0.714,
+            "for_you": 0.906,
             "followers_per_1k": 0.0
           },
           "standard": {
-            "n": 7,
-            "settled": 4,
-            "median_views_48h": 454.5,
-            "avg_watch_pct": 0.14081257434145428,
-            "median_avg_watch_s": 11.15,
-            "kept_2s": 0.54,
-            "for_you": 0.879,
-            "followers_per_1k": 1.375515818431912
+            "n": 8,
+            "settled": 5,
+            "median_views_48h": 339.0,
+            "avg_watch_pct": 0.13450896255179284,
+            "median_avg_watch_s": 9.77,
+            "kept_2s": 0.495,
+            "for_you": 0.8925000000000001,
+            "followers_per_1k": 1.1792452830188678
           }
         }
       }
     },
     "youtube": {
-      "videos": 18,
-      "mature_videos": 14,
-      "avg_views_48h": 60.92857142857143,
+      "videos": 20,
+      "mature_videos": 15,
+      "avg_views_48h": 57.93333333333333,
       "format": [
         {
           "value": "standard",
-          "avg_views": 71,
-          "n": 11
+          "avg_views": 66,
+          "n": 12
         },
         {
           "value": "asmr",
-          "avg_views": 25,
+          "avg_views": 26,
           "n": 3
         }
       ],
@@ -323,12 +338,12 @@
         },
         {
           "value": "name_number",
-          "avg_views": 67,
-          "n": 3
+          "avg_views": 54,
+          "n": 4
         },
         {
           "value": "contrarian",
-          "avg_views": 24,
+          "avg_views": 26,
           "n": 2
         },
         {
@@ -345,7 +360,7 @@
       "source": [
         {
           "value": "The Guardian",
-          "avg_views": 80,
+          "avg_views": 81,
           "n": 3
         },
         {
@@ -355,8 +370,8 @@
         },
         {
           "value": "FT",
-          "avg_views": 35,
-          "n": 4
+          "avg_views": 30,
+          "n": 5
         }
       ],
       "topics": [
@@ -391,18 +406,8 @@
           "n": 1
         },
         {
-          "value": "huang",
-          "avg_views": 122,
-          "n": 2
-        },
-        {
           "value": "jensen",
-          "avg_views": 122,
-          "n": 2
-        },
-        {
-          "value": "nvidia",
-          "avg_views": 122,
+          "avg_views": 124,
           "n": 2
         },
         {
@@ -419,6 +424,16 @@
           "value": "debt",
           "avg_views": 91,
           "n": 1
+        },
+        {
+          "value": "huang",
+          "avg_views": 87,
+          "n": 3
+        },
+        {
+          "value": "nvidia",
+          "avg_views": 87,
+          "n": 3
         },
         {
           "value": "ai",
@@ -481,6 +496,11 @@
           "n": 2
         },
         {
+          "value": "ceo",
+          "avg_views": 13,
+          "n": 1
+        },
+        {
           "value": "biggest",
           "avg_views": 11,
           "n": 1
@@ -499,8 +519,8 @@
       "style": [
         {
           "value": "gold",
-          "avg_views": 178,
-          "n": 2
+          "avg_views": 123,
+          "n": 3
         },
         {
           "value": "lilac",
@@ -509,7 +529,7 @@
         },
         {
           "value": "asmr",
-          "avg_views": 25,
+          "avg_views": 26,
           "n": 3
         },
         {
@@ -546,7 +566,7 @@
         },
         {
           "value": "07:00",
-          "avg_views": 25,
+          "avg_views": 26,
           "n": 3
         },
         {
@@ -555,8 +575,13 @@
           "n": 1
         },
         {
+          "value": "08:30",
+          "avg_views": 11,
+          "n": 1
+        },
+        {
           "value": "12:00",
-          "avg_views": 9,
+          "avg_views": 10,
           "n": 3
         }
       ],
@@ -582,9 +607,9 @@
           "views_48h": 91.0
         },
         {
-          "id": "2464beb2d26b",
-          "headline": "Warren Buffett donates $5.5 billion, says kindness 'compounds' in Thanksgiving letter",
-          "views_48h": 38.0
+          "id": "daa9959cb12c",
+          "headline": "Nvidia doubles revenue in first earnings since Jensen Huang’s resignation",
+          "views_48h": 40.0
         }
       ],
       "bottom": [
@@ -618,9 +643,9 @@
           },
           "standard": {
             "n": 11,
-            "settled": 7,
-            "median_views_48h": 22.0,
-            "avg_watch_pct": null,
+            "settled": 8,
+            "median_views_48h": 18.5,
+            "avg_watch_pct": 2.1467682968546145,
             "median_avg_watch_s": 0.0,
             "kept_2s": null,
             "for_you": null,
