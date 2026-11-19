@@ -1,0 +1,41 @@
+{
+  "id": "28509d8a3a74",
+  "source": "TechCrunch",
+  "headline": "Nvidia is abandoning China after Jensen Huang’s ouster",
+  "url": "https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster/",
+  "title_card": "Who really pays for Nvidia quitting China?",
+  "hook_type": "consequence",
+  "analysis_type": "follow_money",
+  "script": "Jensen Huang is gone. And Nvidia just walked out of China. The real bill lands somewhere you wouldn't expect. Nvidia's interim boss says the company is done selling chips to China. Full stop. It comes days after Huang's ouster. No accident. Huang famously lobbied to keep selling there. My read? Without him, nobody in the boardroom wants that fight with Washington. So let's trace the money. The first loser is Nvidia itself. China used to be a big market for its chips, and those sales don't come back. The second loser is China's AI labs, who now have to make do with homegrown chips. The quiet winners are Chinese chipmakers, handed captive customers overnight. And the last link in the chain is you. Nvidia is one of the heaviest weights in the big American index funds. If your pension or ISA holds a global tracker, you own a slice of this decision. Honestly, I think Wall Street shrugs at first, because demand for AI chips everywhere else is enormous. But I'd bet the real cost shows up years from now, as China builds rivals with nobody to beat. That's the bill. A gift to Beijing, paid by anyone holding Nvidia. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {"at": "ouster", "big": "OUSTED", "small": "Huang out as CEO"},
+    {"at": "lobbied", "big": "LOBBYIST", "small": "Huang fought for China"},
+    {"at": "winners", "big": "WINNERS", "small": "Chinese chipmakers"},
+    {"at": "pension", "big": "YOUR FUND", "small": "Nvidia sits in trackers"}
+  ],
+  "data": [
+    {"at": "done", "kind": "big", "title": "Nvidia chip sales to China", "items": [{"label": "from now on", "display": "ZERO"}]},
+    {"at": "loser", "kind": "compare", "title": "Who gains from the exit", "items": [{"label": "Nvidia", "value": -5, "display": "LOSES"}, {"label": "China's AI labs", "value": -5, "display": "LOSE"}, {"label": "Chinese chipmakers", "value": 5, "display": "WIN"}]}
+  ],
+  "punch": [
+    {"at": "stop", "text": "FULL STOP."},
+    {"at": "accident", "text": "NO ACCIDENT"},
+    {"at": "gift", "text": "A GIFT."}
+  ],
+  "visuals": [
+    {"q": "Jensen Huang", "type": "person", "at": "Jensen"},
+    {"q": "Nvidia headquarters", "type": "entity", "at": "Nvidia"},
+    {"q": "Shanghai skyline Pudong", "type": "place", "at": "China"},
+    {"q": "Nvidia GPU chip", "type": "thing", "at": "chips"},
+    {"q": "White House", "type": "gov", "at": "Washington"},
+    {"q": "data center server racks", "type": "thing", "at": "labs"},
+    {"q": "silicon wafer semiconductor", "type": "thing", "at": "chipmakers"},
+    {"q": "pension savings jar coins", "type": "thing", "at": "pension"},
+    {"q": "Wall Street sign New York", "type": "place", "at": "Wall"},
+    {"q": "Beijing Forbidden City", "type": "place", "at": "Beijing"}
+  ],
+  "yt_title": "Nvidia just quit China, and your pension feels it",
+  "caption": "Jensen Huang's gone and Nvidia says it's done selling chips to China. The winners aren't who you'd guess.",
+  "description": "A few days after Jensen Huang's exit, Nvidia's interim boss says no more chip sales to China.\nLoads of us own Nvidia through a tracker without knowing it. Smart move or a gift to Beijing?",
+  "hashtags": ["nvidia", "jensenhuang", "china", "chips", "ai", "stocks", "tech"]
+}
