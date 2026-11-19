@@ -46,10 +46,12 @@ The cloud session's network can't reach RSS, TTS or image hosts, which is why re
    `visuals` must be typed objects (person/gov/entity/place/thing) specific to this story: named people and
    companies first (e.g. Donald Trump, Nvidia HQ), then concrete objects matching the narration.
    Each visual has an `at` word (spoken in the script) so the picture appears exactly when it's mentioned.
-   Every script needs an original take (opinion + why it matters + what's next), a `hook_type` different from the
-   last two scripts, a face-first opening (famous name in the first words, that person as visuals[0], title_card = the payoff question; no bare-number openers), and usually 1–2 `data` cards built only from figures in the headline/summary.
-4. Validate: `python -c "import json;d=json.load(open('scripts/finance/<id>.json'));print(len(d['script'].split()))"`
-   (185–210 words, or 110–125 for `"length": 40`).
+   Every script is at least half analysis (SCRIPT_GUIDE.md "Analysis"): what it means for the viewer's money, an
+   opinion or prediction spoken as yours, historical or scale context, and a number on screen. Set an `analysis_type`
+   and a `hook_type`, each different from the last two scripts, and don't reuse the retired stock phrases. Every script also needs a face-first opening (famous name in the first words, that person as visuals[0], title_card = the payoff question; no bare-number openers), and usually 1–2 `data` cards built only from figures in the headline/summary.
+4. Validate: `python run.py check scripts/finance/<id>.json` (stdlib only, no install needed). Fix every ERROR line
+   (word count, rotation, retired phrases, missing opinion/money line/not-advice note, metadata limits) and re-run
+   until it prints OK. Reword any phrase a WARN line lists unless it's a name or a number.
 5. Commit "script: <title_card>" and push to `main`. The push starts the `produce` workflow. Done.
 
 ## Weekly review procedure (Mondays)

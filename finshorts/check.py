@@ -1,0 +1,149 @@
+"""Pre-push check for a new script: `python run.py check scripts/finance/<id>.json`.
+
+Catches the things that make a channel look mass-produced (same hook or analysis angle as the last two
+videos, stock phrases repeated video after video, no money angle, no opinion) plus the hard rules
+(word count, sign-off, title/hashtag limits). Stdlib only, so the scheduled session can run it without
+installing anything. Prints ERROR lines (fix before pushing) and WARN lines (fix unless there's a reason).
+"""
+import json
+import re
+from pathlib import Path
+
+from .config import read_json, scripts_dir, state_dir
+
+HOOK_TYPES = {"name_number", "question", "contrarian", "you", "consequence"}
+ANALYSIS_TYPES = {"history", "follow_money", "bull_bear", "prediction", "myth", "scale", "ripple"}
+REQUIRED = ["id", "source", "headline", "url", "title_card", "hook_type", "analysis_type", "script",
+            "callouts", "visuals", "yt_title", "caption", "description", "hashtags"]
+SIGN_OFF = "follow for tomorrow's market story in sixty seconds"
+
+# Phrases the first ~30 scripts leaned on so often that they became a template. Retired 19 Nov 2026.
+RETIRED = ["my take", "here's why that matters", "here's where you come in", "here's why wall street cares",
+           "so why should your wallet care", "so why should a money channel care", "watch two things",
+           "watch for one thing", "so watch the", "here's the thing", "why should you care",
+           "what happens next", "this is a warning sign"]
+
+# A spoken label that marks the take as opinion (any one of these, or similar first-person framing).
+OPINION = re.compile(r"\b(i think|i reckon|i'd|i would|i'm|i don't|i doubt|i suspect|i'll bet|i bet|my read|"
+                     r"my guess|my bet|my view|honestly|if you ask me|personally|in my view|opinion|"
+                     r"my money's on|call me|i'm calling)\b", re.I)
+NOT_ADVICE = re.compile(r"not (financial|investment) advice|not advice|isn't advice|not a tip|"
+                        r"not telling you to buy|nfa\b", re.I)
+
+
+def _words(text):
+    return re.findall(r"[a-z0-9']+", text.lower().replace("’", "'"))
+
+
+def recent_scripts(ch, exclude, n):
+    """The last n scripts in posting order (used.json order, then any not yet rendered)."""
+    sd = scripts_dir(ch)
+    order = [u["id"] if isinstance(u, dict) else u for u in read_json(state_dir(ch) / "used.json", [])]
+    seen = set(order)
+    order += sorted(p.stem for p in sd.glob("*.json") if p.stem not in seen)
+    out = []
+    for vid in reversed(order):
+        if vid == exclude:
+            continue
+        sc = read_json(sd / f"{vid}.json", None)
+        if sc:
+            out.append(sc)
+        if len(out) == n:
+            break
+    return out
+
+
+def _ngrams(text, k=4):
+    w = _words(text)
+    return {" ".join(w[i:i + k]) for i in range(len(w) - k + 1)}
+
+
+def check(path, ch="finance"):
+    errors, warns = [], []
+    try:
+        sc = json.loads(Path(path).read_text())
+    except Exception as e:
+        return [f"not valid JSON: {e}"], []
+
+    for f in REQUIRED:
+        if not sc.get(f):
+            errors.append(f"missing field `{f}`")
+    if sc.get("format") == "asmr":
+        errors.append("ASMR is stopped: remove \"format\": \"asmr\"")
+
+    script = sc.get("script", "")
+    low = script.lower().replace("’", "'")
+    n = len(script.split())
+    length = sc.get("length")
+    lo, hi = (110, 125) if length == 40 else (185, 210)
+    if not lo <= n <= hi:
+        errors.append(f"script is {n} words; needs {lo}-{hi}" + (" (length 40)" if length == 40 else ""))
+    if SIGN_OFF not in low:
+        errors.append("sign-off missing: \"Follow for tomorrow's market story in sixty seconds.\"")
+
+    recent = recent_scripts(ch, sc.get("id"), 6)
+    last2 = recent[:2]
+    ht, at = sc.get("hook_type"), sc.get("analysis_type")
+    if ht and ht not in HOOK_TYPES:
+        errors.append(f"hook_type `{ht}` not one of {sorted(HOOK_TYPES)}")
+    if ht and ht in {r.get("hook_type") for r in last2}:
+        errors.append(f"hook_type `{ht}` was used in one of the last two scripts: pick another")
+    if at and at not in ANALYSIS_TYPES:
+        errors.append(f"analysis_type `{at}` not one of {sorted(ANALYSIS_TYPES)}")
+    if at and at in {r.get("analysis_type") for r in last2}:
+        errors.append(f"analysis_type `{at}` was used in one of the last two scripts: pick another")
+
+    # The analysis itself
+    if not re.search(r"\b(you|your|you're)\b", low):
+        errors.append("no line about the viewer's money: say what this means for *you* (pension, prices, job...)")
+    if not OPINION.search(script):
+        errors.append("no spoken opinion label: frame the take as yours (\"I think\", \"Honestly?\", \"My bet\"...)")
+    for p in RETIRED:
+        if p in low:
+            errors.append(f"retired stock phrase \"{p}\": say it a fresh way")
+    desc = sc.get("description", "")
+    if not NOT_ADVICE.search(desc):
+        errors.append("description needs a short not-advice note in your own words (e.g. \"My opinion, not financial advice.\")")
+    if not sc.get("data"):
+        warns.append("no data cards: most videos should show at least one number from the story")
+
+    # Template check: 4-word phrases this script shares with 2+ of the last 6 (names and numbers aside)
+    body = low.replace(SIGN_OFF, "")
+    mine = _ngrams(body)
+    counts = {}
+    for r in recent:
+        for g in mine & _ngrams(r.get("script", "").lower().replace(SIGN_OFF, "")):
+            counts[g] = counts.get(g, 0) + 1
+    stale = sorted(g for g, c in counts.items() if c >= 2)
+    if stale:
+        warns.append("phrases repeated from recent videos (reword unless it's a name/number): "
+                     + "; ".join(f"\"{g}\"" for g in stale[:8]))
+
+    # Upload metadata limits
+    yt = sc.get("yt_title", "")
+    if len(yt) > 60:
+        errors.append(f"yt_title is {len(yt)} chars (max 60)")
+    if "#" in yt:
+        errors.append("no hashtags in yt_title")
+    tags = sc.get("hashtags") or []
+    if not 6 <= len(tags) <= 8:
+        errors.append(f"{len(tags)} hashtags; needs 6-8 (TikTok gets the first 4 + #finance = exactly 5)")
+    if len(sc.get("caption", "")) > 150:
+        errors.append("caption over 150 chars")
+    if len(sc.get("title_card", "")) > 70:
+        errors.append("title_card over 70 chars")
+    return errors, warns
+
+
+def main(paths, ch="finance"):
+    bad = False
+    for p in paths:
+        errors, warns = check(p, ch)
+        for e in errors:
+            print(f"ERROR {p}: {e}")
+        for w in warns:
+            print(f"WARN  {p}: {w}")
+        if not errors:
+            print(f"OK    {p}" + (" (with warnings)" if warns else ""))
+        bad = bad or bool(errors)
+    return 1 if bad else 0

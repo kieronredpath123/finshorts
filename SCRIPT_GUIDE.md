@@ -21,19 +21,49 @@ The renderer refuses to post anything under 61s (it slows the voice slightly fir
    screen ("VIA FT") and in the description. Just say what happened. Keep reported claims hedged where needed
    ("reportedly", "is said to", "alleged") so nothing is stated as more certain than the source said.
 3. **The mechanism.** Why it happened, in plain English, one idea.
-4. **Why it matters to you.** Pension, mortgage, rent, savings, job, prices.
-5. **Pay off the open loop**, then the open question: what to watch next.
+4. **The analysis** (see "Analysis" below): the money-for-you line, context, the take, shaped by this video's
+   `analysis_type`. This is the biggest part of the video.
+5. **Pay off the open loop**, then close on whatever the angle calls for (a prediction, a test, a question).
 6. **Sign-off, verbatim (channel catchphrase):** "Follow for tomorrow's market story in sixty seconds."
    Write the sentence before it so the video **loops**: it should flow naturally back into the hook when the
    video restarts (e.g. end on "...and that's why it matters." so the first line feels like an answer).
 
-## Original take (required — this is what keeps the channel monetisable)
-YouTube and TikTok demonetise "reused/unoriginal" content. Every script must add analysis the headline doesn't:
-- **My take:** one clear, defensible opinion in the persona's voice ("Honestly? This is a warning sign, not a blip.")
-  clearly framed as opinion, never as fact.
-- **Why it matters:** the mechanism and the knock-on effect for the viewer, reasoned from the facts given.
-- **What happens next:** the one thing to watch, and what it would mean either way.
-At most ~30% of the script may restate the news; the rest is explanation, consequence and the take.
+## Analysis (required in every video; this is what keeps the channel monetisable)
+YouTube and TikTok refuse to pay "inauthentic", mass-produced or reused content. A video that summarises a headline
+over stock photos is exactly that. So every script is **at least half analysis**: the news itself gets ~30% of the
+words at most, the rest is explanation, context, consequence and a take you would defend in an argument.
+
+**Four things every script must have** (in whatever order fits the story):
+1. **What it means for the viewer's money.** Concrete, not "this could affect markets": their pension tracker, mortgage
+   rate, petrol, rent, phone price, job, savings rate. Reason it through in one or two steps ("Your tracker fund holds
+   Take-Two, and this one game is most of Take-Two's year").
+2. **A real opinion or prediction, spoken as yours.** Pick a side and give the reason. Label it as opinion in the
+   words themselves ("I think", "Honestly?", "My bet", "I'd be nervous", "Call me cynical, but"). Where it fits, say
+   what would prove you wrong. Never buy/sell calls, price targets or "you should invest". Predictions are about what
+   happens, not what the viewer should do.
+3. **Context the headline doesn't give.** A historical comparison (has this happened before, and what came next?)
+   or a sense of scale (the number in human terms). Historical context must be well known and certain (the 2008
+   crash, the dot-com bust, GTA Five's launch record). If you're not sure of a past figure, describe it without the
+   number. Never invent a statistic to make a comparison work.
+4. **A number made visible.** At least one `data`, `stock` or `big` card, ideally on the analysis rather than just the
+   headline figure. Cards use only figures from the headline/summary, or simple maths on them (a rise from 100 to 159 is
+   +59%; five billion spread over ten years is half a billion a year). Spell out any maths in the narration.
+
+**Analysis angle (`analysis_type`, rotate like hook types: never the same as either of the last two scripts).**
+This sets the shape of the middle of the video, so consecutive videos don't follow one template:
+- `history`: "This has happened before." The closest past parallel, what happened next, and whether this time is different.
+- `follow_money`: who wins and who loses, in order, ending with where the viewer sits.
+- `bull_bear`: the best case and the worst case in a sentence each, then pick one and say why.
+- `prediction`: one specific call with a time frame ("by the spring results") and the sign that would prove it wrong.
+- `myth`: what most people will assume from the headline, and why the numbers say otherwise.
+- `scale`: make the figure physical (per person, per day, versus something familiar), then why the size matters.
+- `ripple`: the chain of knock-on effects, step by step, from the boardroom to the viewer's bills.
+
+**Say it fresh every time.** The first ~30 scripts reused the same scaffolding ("Why should you care?" in 16 of 29,
+"My take?" in 18, a "Watch..." line in every one). That repetition is itself what a reviewer flags as templated.
+Those phrases are retired (`python run.py check` lists them and refuses them). Vary where the take lands (it can open
+the second half, or come as a reply to a rhetorical question), vary how you hand over to the viewer, and end with
+whatever fits the angle: a question, a prediction, a test, a verdict. "What to watch next" is one option, not a rule.
 
 ## Striking first frame (Kieron's rule; the Elon Musk TikTok with Musk's face up front got 650 views)
 The first frame is also the thumbnail and TikTok cover, so it must stop the scroll: a recognisable, attention-grabbing
@@ -108,12 +138,13 @@ If the story has no usable numbers, omit `data`. A card hides callouts while it'
 - Facts only from the headline and feed summary in `candidates.json`. Never invent figures, quotes or causes.
   The mechanism and "why it matters" are analysis, so frame them as reasoning, not reporting.
 - Write numbers as words in the narration ("four point two trillion"); put the figure in a callout instead.
-- No financial advice, no "buy/sell", no price targets.
+- No financial advice, no "buy/sell", no price targets. Opinions and predictions are fine (and required) when
+  spoken as opinion and about what will happen, not about what the viewer should buy.
 - Scandals and allegations: "alleged", "reported", stick to what the outlet says.
 - Short sentences. One story per video. No article text pasted, no outlet branding in visuals.
 
 ## JSON fields
-Required: `id, source, headline, url, title_card, hook_type, script, callouts, visuals, yt_title, caption, description, hashtags`.
+Required: `id, source, headline, url, title_card, hook_type, analysis_type, script, callouts, visuals, yt_title, caption, description, hashtags`.
 Optional but expected in most videos: `data`, `punch`. Visual style (colours, caption look, layout) rotates automatically.
 - `title_card` ≤70 chars: the payoff question the video answers, naming the person, shown from the first frame for 3 seconds.
 - `callouts` 2–4 items: `at` = a word that is actually spoken (first occurrence after the previous callout),
@@ -147,8 +178,11 @@ Optional but expected in most videos: `data`, `punch`. Visual style (colours, ca
   Vary the phrasing every time. A line of context, then the "so what" or a question for the comments.
   Banned AI tells: "In this video", "dive into", "delve", "let's explore", "unpack", "game-changer",
   "buckle up", "navigate", "landscape", "in today's world", em dashes, and lists. No hashtags (added automatically).
+  End with a short not-advice note in your own words, varied each time ("My opinion, not financial advice.",
+  "Just my read, not advice."). `python run.py check` looks for it.
   Example: "Heating oil's up 59% on last year and some families in Maine are already asking for help.\n
-  Energy costs don't stay in the boiler, they end up in your shopping. Would you cut back or ride it out?"
+  Energy costs don't stay in the boiler, they end up in your shopping. Would you cut back or ride it out?\n
+  Just my read, not financial advice."
 - `hashtags` 6–8 tags, lowercase, no #, no spaces: the people and companies by name ("elonmusk", "nvidia"), the topic
   ("ai", "chips", "inflation"), and 1–2 popular reach tags that fit ("tech", "business", "stocks", "worldnews",
   "breakingnews"). Broad tags (#finance #news #shorts #money #stockmarket) are appended automatically, max 12 total.
@@ -164,8 +198,9 @@ the test ends) means a normal 185–210 word video with no `length` field.
 - `length=60`: a normal video, exactly as above (185–210 words, past 61s).
 - `length=40`: **110–125 words** (the renderer aims for 34–46 seconds and refuses anything far outside it). Same rules
   as every video: famous name in the first words, `title_card` = payoff question, curiosity gap by second 4, facts
-  only, a real take, hook rotation, sign-off. Compress, don't skip: hook + gap (2 sentences), the fact (1–2), the
-  mechanism (1–2), why it matters to you (1), the take + what's next (2), then the sign-off. Use 1–2 data cards, 1–2
+  only, all four analysis ingredients, hook and analysis-angle rotation, sign-off. Compress, don't skip: hook + gap
+  (2 sentences), the fact (1–2), then at least half the words on the analysis (money-for-you line, one piece of
+  context, the opinion), then the sign-off. Use 1–2 data cards, 1–2
   punch words, 5–7 visuals. A 40s video is never posted to YouTube (post.py drops it).
 
 ## ASMR format (STOPPED 19 Nov 2026 by Kieron; never write `"format": "asmr"` again)

@@ -9,6 +9,7 @@
   python run.py analytics [--channel finance]        # pull channel + per-video stats, write reports/<ch>/latest.md
   python run.py report  [--channel finance]          # rebuild the report from stored stats (no API calls)
   python run.py plan    [--channel finance]          # this run's slot, platforms and format and TikTok length test arm
+  python run.py check   [--channel finance] scripts/finance/<id>.json   # pre-push check of a new script
   python run.py recheck [--channel finance]          # record real outcomes of recent posts; retry transient failures
 """
 import argparse
@@ -32,7 +33,7 @@ def unposted(ch):
 def main():
     load_env()
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["ingest", "pending", "render", "post", "produce", "analytics", "report", "plan", "recheck"])
+    ap.add_argument("cmd", choices=["ingest", "pending", "render", "post", "produce", "analytics", "report", "plan", "recheck", "check"])
     ap.add_argument("args", nargs="*")
     ap.add_argument("--channel", default="finance")
     ap.add_argument("--visibility", default=None)
@@ -57,6 +58,9 @@ def main():
                 print("No platform posts in this slot today. Stop: don't write or push a script.")
             elif pl["filled_by"]:
                 print(f"filled_by={pl['filled_by']}: this slot already has a video today. Stop: don't write or push a script.")
+        elif a.cmd == "check":
+            from finshorts.check import main as check_main
+            sys.exit(check_main(a.args, ch))
         elif a.cmd == "recheck":
             from finshorts.recheck import check
             todo = check(ch)

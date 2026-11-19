@@ -278,7 +278,8 @@ def report(ch_name):
             rows_by_p.setdefault(p, []).append({
                 "id": vid, "title": meta.get("youtube_title") or sc.get("title_card") or sc.get("headline", vid),
                 "headline": sc.get("headline", ""), "source": sc.get("source") or meta.get("source"),
-                "hook_type": sc.get("hook_type") or meta.get("hook_type"), "style": meta.get("style"),
+                "hook_type": sc.get("hook_type") or meta.get("hook_type"),
+                "analysis_type": sc.get("analysis_type") or "none", "style": meta.get("style"),
                 "format": sc.get("format") or meta.get("format") or "standard",
                 "length": sc.get("length") or meta.get("length"),
                 "has_data": bool(sc.get("data")), "topics": _topics(sc.get("headline", ""), ch),
@@ -337,7 +338,7 @@ def report(ch_name):
             avg = sum(r["score"] for r in mature) / len(mature)
             pi["avg_views_48h"] = avg
             L += [f"### What's working on {NAMES.get(p, p)} (views ~48h after posting; {len(mature)} videos, avg {_fmt(avg)})", ""]
-            for key, label in (("format", "Format"), ("hook_type", "Hook type"), ("source", "Source"), ("topics", "Topic keywords"),
+            for key, label in (("format", "Format"), ("hook_type", "Hook type"), ("analysis_type", "Analysis angle"), ("source", "Source"), ("topics", "Topic keywords"),
                                ("style", "Visual style"), ("slot", "Posting hour (UK)")):
                 g = [t for t in _group(mature, key) if t[2] >= 1]
                 pi[key] = [{"value": k, "avg_views": round(a), "n": n} for k, a, n in g]
