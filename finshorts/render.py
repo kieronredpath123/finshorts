@@ -531,7 +531,8 @@ def render(script_path, channel_name):
     # if one exists, otherwise clearly separate labelled portraits side by side (never a faked meeting photo)
     lineup, lineup_urls, lineup_credits = None, [], []
     if sc.get("lineup"):
-        lineup, lineup_urls, lineup_credits = visuals.lineup(sc["lineup"], seen, sc.get("lineup_labels"), accent)
+        lineup, lineup_urls, lineup_credits = visuals.lineup(sc["lineup"], seen, sc.get("lineup_labels"), accent,
+                                                                    files=sc.get("lineup_files"))
         if lineup is not None:
             # hold it past 1s (TikTok's cover frame) instead of the usual fast opening cut
             starts = [0.0] + [s for s in starts[1:] if s >= 1.8]
@@ -800,7 +801,7 @@ def render(script_path, channel_name):
                            SAFE_W - 40, 64)
         big = panel([(ln, f, (255, 255, 255)) for ln in lines], pad=40, alpha=200)
         # lower third keeps the face clear; a line-up puts it just under the portrait panels
-        cov.alpha_composite(big, ((W - big.width) // 2, 1050 if lineup is not None else H - big.height - 380))
+        cov.alpha_composite(big, ((W - big.width) // 2, 1100 if lineup is not None else H - big.height - 380))
         cov.convert("RGB").save(OUT / f"{vid}_cover.jpg", quality=92)
     except Exception as e:
         print(f"  ! custom cover failed ({e}); using the 1s frame")

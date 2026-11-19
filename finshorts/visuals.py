@@ -438,7 +438,29 @@ def _face_crop(img, a):
     return img.crop((int(x), int(y), int(x + cw), int(y + ch)))
 
 
-def lineup(names, seen=(), labels=None, accent=(255, 196, 0), font_path=None):
+def _commons_file(title):
+    """Exact Commons file (hand-picked portrait): returns (PIL image, url, credit). No size floor."""
+    r = _get("https://commons.wikimedia.org/w/api.php", params={
+        "action": "query", "format": "json", "titles": "File:" + title.removeprefix("File:"),
+        "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": 1200})
+    p = next(iter(r.json()["query"]["pages"].values()))
+    ii = p["imageinfo"][0]
+    meta = ii.get("extmetadata", {})
+    lic = re.sub(r"<[^>]+>", "", meta.get("LicenseShortName", {}).get("value", "")).strip()
+    if not (lic.lower().startswith(OK_LICENSES) or "public domain" in lic.lower()):
+        raise ValueError(f"licence not free: {lic}")
+    artist = re.sub(r"<[^>]+>", "", meta.get("Artist", {}).get("value", "")).strip()[:60]
+    url = ii.get("thumburl") or ii["url"]
+    CACHE.mkdir(parents=True, exist_ok=True)
+    path = CACHE / ("img_" + hashlib.sha1(url.encode()).hexdigest()[:16] + ".jpg")
+    if not path.exists():
+        Image.open(io.BytesIO(_get(url).content)).convert("RGB").save(path, quality=92)
+    im = Image.open(path).convert("RGB")
+    im.info["src"] = url
+    return im, url, f"{artist or 'Wikimedia Commons'} ({lic})"
+
+
+def lineup(names, seen=(), labels=None, accent=(255, 196, 0), font_path=None, files=None):
     """Opening frame / cover showing several people. Uses a real free group photo if Commons has one;
     otherwise three (or more) separate portraits side by side in clearly separate, labelled panels,
     so it reads as a composite and never as a faked meeting photo.
@@ -458,7 +480,16 @@ def lineup(names, seen=(), labels=None, accent=(255, 196, 0), font_path=None):
             print(f"  ! group photo download: {e}")
     seen = set(seen)
     faces, urls, credits = [], [], []
-    for n in names:
+    for i, n in enumerate(names):
+        if files and i < len(files) and files[i]:
+            try:
+                im, url, credit = _commons_file(files[i])
+                faces.append(im)
+                urls.append(url)
+                credits.append(credit)
+                continue
+            except Exception as e:
+                print(f"  ! line-up file '{files[i]}': {e}; searching instead")
         others = [m.split()[-1].lower() for m in names if m != n]
         got, wide = None, None
         for src in (_usgov, _wikimedia):
@@ -498,7 +529,7 @@ def lineup(names, seen=(), labels=None, accent=(255, 196, 0), font_path=None):
     gap, margin = 16, 24
     k = len(faces)
     pw = (cw - 2 * margin - (k - 1) * gap) // k
-    top, ph = int(chh * 0.20), int(chh * 0.30)   # under the title; the cover caption goes below the panels
+    top, ph = int(chh * 0.27), int(chh * 0.27)   # under the title; the cover caption goes below the panels
     d = ImageDraw.Draw(canvas)
     fp = font_path or str(FONTS / "Inter-Black.otf")
     try:
