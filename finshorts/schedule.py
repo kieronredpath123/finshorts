@@ -104,10 +104,15 @@ def length_for(channel_name, now=None):
     if slot is None or platforms_for(ch, now, quiet=True) != [plat]:
         return None
     only = []
-    for h in ch.get("slots", []):
-        at = now.replace(hour=int(h), minute=int(round((h % 1) * 60)), second=0, microsecond=0)
-        if platforms_for(ch, at, quiet=True) == [plat]:
-            only.append(h)
+    forced = os.environ.pop("FORCE_SLOT", None)  # look at the real day's slots, not the forced one
+    try:
+        for h in ch.get("slots", []):
+            at = now.replace(hour=int(h), minute=int(round((h % 1) * 60)), second=0, microsecond=0)
+            if platforms_for(ch, at, quiet=True) == [plat]:
+                only.append(h)
+    finally:
+        if forced is not None:
+            os.environ["FORCE_SLOT"] = forced
     if slot not in only:
         return None
     short = (today.toordinal() + only.index(slot)) % 2 == 0
