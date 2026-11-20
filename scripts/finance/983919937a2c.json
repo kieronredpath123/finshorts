@@ -1,0 +1,39 @@
+{
+  "id": "983919937a2c",
+  "source": "FT",
+  "headline": "Trump to host memecoin dinner as Democrats take aim at ‘conflicts of interest’",
+  "url": "https://www.ft.com/content/0cb87e56-2b97-4c91-bfa7-a7ab616fd58e?syn-25a6b1a6=1",
+  "title_card": "Why is Trump's memecoin down 99%?",
+  "hook_type": "name_number",
+  "analysis_type": "scale",
+  "script": "Donald Trump's memecoin is down nearly ninety nine percent. And he's throwing it a dinner anyway. The dinner isn't the strangest part. The token launched in January last year and hit seventy five dollars. Today it trades around ninety five cents. Now Trump is set to host a dinner for its holders. Democrats are calling that a conflict of interest. So how big is that fall? Picture putting a thousand dollars in at the top. You'd have roughly thirteen dollars left. That's lunch money. Here's the mechanism. A memecoin has no profits, no factory, no dividend. Its price is pure attention. When attention fades, there's nothing underneath to catch it. Interest in this one faded. Honestly? I think that's the real lesson here. A famous name can launch an asset. It can't hold one up. The dot-com bust taught the same thing, with logos instead of faces. Where does that leave your money? Probably nowhere near this coin. But hype assets creep into apps, adverts and group chats. My bet is a dinner lifts the price for a week, not a year. If it's back above a dollar by spring, I'm wrong. So the strangest part? The asset is the attention. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {"at": "January", "big": "$75", "small": "peak after launch"},
+    {"at": "Democrats", "big": "CONFLICT?", "small": "Democrats take aim"},
+    {"at": "dividend", "big": "NO PROFITS", "small": "nothing underneath"}
+  ],
+  "data": [
+    {"at": "trades", "kind": "stock", "title": "Trump memecoin price", "items": [{"value": -98.7, "display": "-98.7%"}]},
+    {"at": "thousand", "kind": "compare", "title": "$1,000 in at the top", "items": [{"label": "At $75", "value": 1000, "display": "$1,000"}, {"label": "At $0.95", "value": 12.67, "display": "$12.67"}]}
+  ],
+  "punch": [
+    {"at": "lunch", "text": "LUNCH MONEY."},
+    {"at": "Honestly", "text": "HONESTLY?"},
+    {"at": "bet", "text": "MY BET"}
+  ],
+  "visuals": [
+    {"q": "Donald Trump official portrait", "type": "person", "at": "Donald"},
+    {"q": "White House state dinner", "type": "gov", "at": "dinner"},
+    {"q": "cryptocurrency coins", "type": "thing", "at": "token"},
+    {"q": "United States Capitol", "type": "gov", "at": "Democrats"},
+    {"q": "dollar bills stack", "type": "thing", "at": "thousand"},
+    {"q": "smartphone crypto app", "type": "thing", "at": "attention"},
+    {"q": "Nasdaq MarketSite Times Square", "type": "place", "at": "dot-com"},
+    {"q": "Trump speaking at podium", "type": "gov", "at": "money"},
+    {"q": "smartphone group chat", "type": "thing", "at": "apps"}
+  ],
+  "yt_title": "Trump's memecoin fell from $75 to 95 cents. Now a dinner",
+  "caption": "Trump's memecoin went from $75 to 95 cents and he's hosting a dinner for holders. A famous name can launch a coin, it can't hold one up.",
+  "description": "Trump's memecoin peaked at $75 not long after it launched and now sits around 95 cents, and he's hosting a dinner for holders while Democrats cry conflict of interest.\nA grand in at the top would be worth about thirteen dollars now. Does a dinner move the price at all?",
+  "hashtags": ["trump", "memecoin", "crypto", "donaldtrump", "business", "stocks"]
+}
