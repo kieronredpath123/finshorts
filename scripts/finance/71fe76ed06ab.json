@@ -1,0 +1,40 @@
+{
+  "id": "71fe76ed06ab",
+  "source": "CNBC",
+  "headline": "SoftBank plunges over 16% as AI sell-off hits Asian tech stocks following Anthropic debut",
+  "url": "https://www.cnbc.com/2026/11/20/softbank-ai-tech-stocks-slide-anthropic-debut.html",
+  "title_card": "Why did Anthropic's big day sink Masayoshi Son's SoftBank?",
+  "hook_type": "contrarian",
+  "analysis_type": "myth",
+  "script": "Masayoshi Son isn't celebrating Anthropic's big day. And the reason says a lot about where AI money goes next. SoftBank shares plunged more than sixteen percent on Friday. Roughly a sixth of the company, gone. Japanese and South Korean tech stocks fell sharply alongside it. This came right after Anthropic's record stock market debut. Most people will assume a giant AI listing is good news for every AI stock. Friday's numbers say the opposite. Think of investor money as a pot that doesn't grow overnight. When a shiny new AI name arrives, plenty of buyers pay for it by selling the AI shares they already own. Those older names suddenly look pricey by comparison. And SoftBank is famous for betting enormous sums on OpenAI, Anthropic's biggest rival. So a hot competitor hurts it twice. Now your money. A global tracker or a tech fund almost certainly holds Asian tech firms. Friday probably took a small bite out of it. Honestly, I read this as a rotation, not a crash. The money moved, it didn't vanish. If Anthropic itself starts sliding next week, I'm wrong, and this is a real AI scare. Until then, that's why Masayoshi Son isn't celebrating. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {"at": "rival", "big": "RIVAL", "small": "SoftBank backs OpenAI"},
+    {"at": "rotation", "big": "ROTATION", "small": "money moved, not lost"}
+  ],
+  "data": [
+    {"at": "plunged", "kind": "stock", "title": "SoftBank shares", "items": [{"value": -16, "display": "-16%"}]},
+    {"at": "sixth", "kind": "big", "title": "SoftBank value lost in one day", "items": [{"label": "roughly", "display": "1/6"}]},
+    {"at": "pot", "kind": "compare", "title": "Where Friday's AI money went", "items": [{"label": "Anthropic debut", "value": 100, "display": "BOUGHT"}, {"label": "SoftBank", "value": 84, "display": "-16%"}]}
+  ],
+  "punch": [
+    {"at": "opposite", "text": "WRONG."},
+    {"at": "twice", "text": "HIT TWICE"},
+    {"at": "vanish", "text": "NOT A CRASH"}
+  ],
+  "visuals": [
+    {"q": "Masayoshi Son", "type": "person", "at": "Masayoshi"},
+    {"q": "Anthropic", "type": "entity", "at": "Anthropic's"},
+    {"q": "SoftBank Group", "type": "entity", "at": "SoftBank"},
+    {"q": "Tokyo Stock Exchange", "type": "place", "at": "Japanese"},
+    {"q": "Nasdaq MarketSite Times Square", "type": "place", "at": "debut"},
+    {"q": "stock market chart red", "type": "thing", "at": "numbers"},
+    {"q": "dollar bills stack", "type": "thing", "at": "pot"},
+    {"q": "OpenAI", "type": "entity", "at": "OpenAI"},
+    {"q": "computer chip semiconductor", "type": "thing", "at": "tracker"},
+    {"q": "Dario Amodei", "type": "person", "at": "sliding"}
+  ],
+  "yt_title": "Anthropic's huge debut just cost SoftBank 16%",
+  "caption": "Anthropic had the biggest IPO ever and Masayoshi Son's SoftBank dropped 16% the next morning. Rotation, not a crash, if you ask me.",
+  "description": "SoftBank fell more than 16% on Friday as Japanese and Korean tech stocks slid, right after Anthropic's record listing.\nI think it's money rotating into the new name rather than the AI trade breaking. Am I being too relaxed about it?",
+  "hashtags": ["softbank", "masayoshison", "anthropic", "aistocks", "openai", "japan", "stocks"]
+}
