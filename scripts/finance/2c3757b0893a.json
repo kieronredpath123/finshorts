@@ -1,0 +1,45 @@
+{
+  "id": "2c3757b0893a",
+  "source": "The Guardian",
+  "headline": "California investigates Nvidia over whether chip exports ended up in China",
+  "url": "https://www.theguardian.com/technology/2026/nov/20/california-investigates-nvidia-over-whether-chip-exports-ended-up-in-china",
+  "title_card": "Jensen Huang is gone. Why is California still chasing Nvidia?",
+  "hook_type": "question",
+  "analysis_type": "prediction",
+  "script": "Jensen Huang is gone, so why is California chasing Nvidia? And the real target isn't China at all. California has served Nvidia with an investigative subpoena. Attorney General Rob Bonta says the scandal raises bright red flags. He wants two answers. Did Nvidia chips end up in China? And did the company mislead investors? That second question is the one that touches your money. Export rules are a fight with Washington. Misleading investors is a fight with shareholders, and those fights tend to get expensive. Nvidia is one of the biggest weights in almost every US tracker fund. So if you have a pension, you own a slice of this probe. Here's my prediction. This doesn't end with a quiet fine and a shrug. I think other states follow California within months, because the template now exists and nobody wants to look slow. Every new probe is another headache the next boss inherits before day one. What would prove me wrong? A fast settlement, or Nvidia showing clean paperwork for every shipment. Until then, the hottest stock of the AI boom is a story about lawyers. So the target was never just China. It's investor trust, and that's why California moved. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {"at": "subpoena", "big": "SUBPOENA", "small": "served on Nvidia"},
+    {"at": "flags", "big": "RED FLAGS", "small": "says Rob Bonta"},
+    {"at": "pension", "big": "YOUR PENSION", "small": "owns a slice of this"}
+  ],
+  "data": [
+    {"at": "answers", "kind": "compare", "title": "What California wants to know", "items": [
+      {"label": "Chips in China?", "value": 100, "display": "Q1"},
+      {"label": "Investors misled?", "value": 100, "display": "Q2"}
+    ]},
+    {"at": "tracker", "kind": "big", "title": "Nvidia in your tracker fund", "items": [
+      {"label": "among the biggest weights", "display": "TOP"}
+    ]}
+  ],
+  "punch": [
+    {"at": "expensive", "text": "EXPENSIVE."},
+    {"at": "prediction", "text": "MY CALL"},
+    {"at": "lawyers", "text": "LAWYERS."}
+  ],
+  "visuals": [
+    {"q": "Jensen Huang", "type": "person", "at": "Jensen"},
+    {"q": "Nvidia", "type": "entity", "at": "Nvidia"},
+    {"q": "California State Capitol Sacramento", "type": "place", "at": "California"},
+    {"q": "Rob Bonta", "type": "person", "at": "Bonta"},
+    {"q": "Nvidia GPU chip", "type": "thing", "at": "chips"},
+    {"q": "cargo shipping containers port", "type": "thing", "at": "China"},
+    {"q": "United States Capitol", "type": "gov", "at": "Washington"},
+    {"q": "Nvidia headquarters Santa Clara", "type": "entity", "at": "shareholders"},
+    {"q": "court gavel", "type": "thing", "at": "probe"},
+    {"q": "legal documents stack", "type": "thing", "at": "paperwork"}
+  ],
+  "yt_title": "Jensen Huang quit. California is still coming for Nvidia",
+  "caption": "The China question is the headline. The investor question is the one that costs money.",
+  "description": "California just subpoenaed Nvidia over whether its chips ended up in China and whether investors were misled.\nThe second bit is what matters if you've got a pension. Do other states pile in or does this fizzle out?",
+  "hashtags": ["nvidia", "jensenhuang", "california", "chips", "china", "ai", "stocks", "tech"]
+}
