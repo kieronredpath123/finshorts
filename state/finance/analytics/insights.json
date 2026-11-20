@@ -1,17 +1,17 @@
 {
-  "updated": "2026-11-19T23:15:19+00:00",
+  "updated": "2026-11-20T07:36:59+00:00",
   "monetisation": {
     "youtube": {
       "label": "YouTube Partner Program (Shorts route)",
-      "followers": 9.0,
+      "followers": 12.0,
       "followers_goal": 1000,
       "followers_word": "subscribers",
-      "views": 5232.0,
+      "views": 6762.0,
       "views_goal": 10000000,
       "window_days": 90,
-      "views_source": "channel daily views (33 of 90 days recorded)",
-      "views_per_day_7d": 747.4285714285714,
-      "followers_per_day_7d": 1.6666666666666667,
+      "views_source": "channel daily views (34 of 90 days recorded)",
+      "views_per_day_7d": 966.0,
+      "followers_per_day_7d": 2.0,
       "met": false
     },
     "tiktok": {
@@ -19,25 +19,25 @@
       "followers": 5.0,
       "followers_goal": 10000,
       "followers_word": "followers",
-      "views": 3829.0,
+      "views": 4095.0,
       "views_goal": 100000,
       "window_days": 30,
       "views_source": "sum of our videos' views; channel totals lag a few days",
       "views_per_day_7d": 394.85714285714283,
-      "followers_per_day_7d": 0.6666666666666666,
+      "followers_per_day_7d": 0.5,
       "met": false
     }
   },
   "platforms": {
     "tiktok": {
       "videos": 14,
-      "mature_videos": 10,
-      "avg_views_48h": 312.8,
+      "mature_videos": 11,
+      "avg_views_48h": 306.90909090909093,
       "format": [
         {
           "value": "standard",
-          "avg_views": 347,
-          "n": 7
+          "avg_views": 335,
+          "n": 8
         },
         {
           "value": "asmr",
@@ -63,8 +63,8 @@
         },
         {
           "value": "name_number",
-          "avg_views": 280,
-          "n": 1
+          "avg_views": 264,
+          "n": 2
         },
         {
           "value": "consequence",
@@ -80,8 +80,8 @@
       "analysis_type": [
         {
           "value": "none",
-          "avg_views": 313,
-          "n": 10
+          "avg_views": 307,
+          "n": 11
         }
       ],
       "source": [
@@ -103,6 +103,11 @@
         {
           "value": "TechCrunch",
           "avg_views": 249,
+          "n": 1
+        },
+        {
+          "value": "BBC",
+          "avg_views": 248,
           "n": 1
         }
       ],
@@ -235,14 +240,14 @@
           "n": 1
         },
         {
-          "value": "mint",
-          "avg_views": 263,
-          "n": 1
-        },
-        {
           "value": "ice",
           "avg_views": 259,
           "n": 1
+        },
+        {
+          "value": "mint",
+          "avg_views": 256,
+          "n": 2
         },
         {
           "value": "asmr",
@@ -278,8 +283,8 @@
         },
         {
           "value": "23:00",
-          "avg_views": 88,
-          "n": 1
+          "avg_views": 168,
+          "n": 2
         },
         {
           "value": "08:30",
@@ -316,9 +321,9 @@
       ],
       "bottom": [
         {
-          "id": "6908e71926e8",
-          "headline": "Amazon and Google will together own nearly 30% of Anthropic after its IPO",
-          "views_48h": 249.0
+          "id": "4c0a9c32d62d",
+          "headline": "Pretending to be in New Zealand, booking leave and buying consoles - the lengths fans are going to for GTA 6",
+          "views_48h": 248.0
         },
         {
           "id": "9d49be1cb8e6",
@@ -345,13 +350,13 @@
           },
           "standard": {
             "n": 9,
-            "settled": 6,
-            "median_views_48h": 309.5,
-            "avg_watch_pct": 0.13710926813338375,
+            "settled": 7,
+            "median_views_48h": 280.0,
+            "avg_watch_pct": 0.13600203640965777,
             "median_avg_watch_s": 8.46,
             "kept_2s": 0.49,
             "for_you": 0.935,
-            "followers_per_1k": 0.9621552277100706
+            "followers_per_1k": 0.9380863039399625
           }
         }
       },
@@ -359,29 +364,29 @@
         "40s": {
           "n": 1,
           "settled": 0,
-          "views": 5.0,
+          "views": 191.0,
           "followers": 0,
           "median_views_48h": null,
           "avg_views_48h": null,
-          "avg_watch_pct": 0.03971291866028708,
-          "median_avg_watch_s": 1.66,
-          "full_watch": 0.0,
-          "kept_2s": 0.5,
-          "for_you": 1.0,
+          "avg_watch_pct": 0.1861244019138756,
+          "median_avg_watch_s": 7.78,
+          "full_watch": 0.0412,
+          "kept_2s": 0.6,
+          "for_you": 0.985,
           "followers_per_1k": 0.0
         },
         "60s+": {
           "n": 1,
           "settled": 0,
-          "views": 185.0,
+          "views": 261.0,
           "followers": 0,
           "median_views_48h": null,
           "avg_views_48h": null,
-          "avg_watch_pct": 0.11803519061583578,
-          "median_avg_watch_s": 8.05,
-          "full_watch": 0.0152,
-          "kept_2s": 0.41,
-          "for_you": 0.959,
+          "avg_watch_pct": 0.10630498533724339,
+          "median_avg_watch_s": 7.25,
+          "full_watch": 0.0139,
+          "kept_2s": 0.39,
+          "for_you": 0.973,
           "followers_per_1k": 0.0
         }
       }
@@ -389,7 +394,7 @@
     "youtube": {
       "videos": 24,
       "mature_videos": 18,
-      "avg_views_48h": 53.77777777777778,
+      "avg_views_48h": 54.0,
       "format": [
         {
           "value": "standard",
@@ -405,7 +410,7 @@
       "hook_type": [
         {
           "value": "consequence",
-          "avg_views": 89,
+          "avg_views": 90,
           "n": 3
         },
         {
@@ -415,7 +420,7 @@
         },
         {
           "value": "contrarian",
-          "avg_views": 31,
+          "avg_views": 32,
           "n": 3
         },
         {
@@ -526,17 +531,27 @@
         },
         {
           "value": "loss",
-          "avg_views": 41,
+          "avg_views": 42,
           "n": 1
         },
         {
           "value": "sued",
-          "avg_views": 41,
+          "avg_views": 42,
           "n": 1
         },
         {
           "value": "buffett",
           "avg_views": 38,
+          "n": 1
+        },
+        {
+          "value": "plunge",
+          "avg_views": 27,
+          "n": 1
+        },
+        {
+          "value": "price",
+          "avg_views": 27,
           "n": 1
         },
         {
@@ -546,16 +561,6 @@
         },
         {
           "value": "cut",
-          "avg_views": 26,
-          "n": 1
-        },
-        {
-          "value": "plunge",
-          "avg_views": 26,
-          "n": 1
-        },
-        {
-          "value": "price",
           "avg_views": 26,
           "n": 1
         },
@@ -618,12 +623,12 @@
       "style": [
         {
           "value": "gold",
-          "avg_views": 102,
+          "avg_views": 103,
           "n": 4
         },
         {
           "value": "lilac",
-          "avg_views": 32,
+          "avg_views": 34,
           "n": 2
         },
         {
@@ -665,7 +670,7 @@
         },
         {
           "value": "23:00",
-          "avg_views": 41,
+          "avg_views": 42,
           "n": 1
         },
         {
@@ -748,7 +753,7 @@
           "standard": {
             "n": 11,
             "settled": 11,
-            "median_views_48h": 26.0,
+            "median_views_48h": 27.0,
             "avg_watch_pct": 2.1467682968546145,
             "median_avg_watch_s": 0.0,
             "kept_2s": null,
