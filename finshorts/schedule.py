@@ -146,5 +146,8 @@ def filled_by(channel_name, now=None):
 def plan(channel_name, now=None):
     ch = channel(channel_name)
     now = now or datetime.now(LONDON)
-    return {"slot": current_slot(ch, now), "platforms": platforms_for(ch, now, quiet=True),
+    plats = platforms_for(ch, now, quiet=True)
+    # Kieron 2026-11-20: TikTok-only videos open on a bold statement, not a question (YouTube keeps the question)
+    opener = "statement" if plats == ["tiktok"] else "question"
+    return {"slot": current_slot(ch, now), "platforms": plats, "opener": opener,
             "format": format_for(channel_name, now), "length": length_for(channel_name, now), "filled_by": filled_by(channel_name, now)}

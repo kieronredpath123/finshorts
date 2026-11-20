@@ -127,6 +127,14 @@ def check(path, ch="finance"):
         errors.append("caption over 150 chars")
     if len(sc.get("title_card", "")) > 70:
         errors.append("title_card over 70 chars")
+    if sc.get("opener") == "statement":
+        if "?" in sc.get("title_card", ""):
+            errors.append("opener is statement: title_card must be a bold statement, not a question")
+        if sc.get("hook_type") == "question":
+            errors.append("opener is statement: hook_type can't be \"question\"")
+        first = re.split(r"(?<=[.!?])\s", script.strip(), maxsplit=1)[0] if script.strip() else ""
+        if first.endswith("?"):
+            errors.append("opener is statement: the first sentence must not be a question")
     return errors, warns
 
 

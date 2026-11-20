@@ -33,7 +33,8 @@ The cloud session's network can't reach RSS, TTS or image hosts, which is why re
    Run `python run.py plan`: it prints this run's slot, platforms and `format`. If it says no platform posts in this slot, or prints a `filled_by=` line,
    this slot already has a video (e.g. one Kieron asked for by hand): stop without writing or pushing anything. If it prints
    `length=40` or `length=60` (TikTok length test, 19 Nov to 19 Dec 2026), put `"length": 40` / `"length": 60` in the
-   script; `length=40` means a 110–125 word script (SCRIPT_GUIDE.md "40-second TikTok cut"). The ASMR experiment is
+   script; `length=40` means a 110–125 word script (SCRIPT_GUIDE.md "40-second TikTok cut"). If it prints `opener=statement` (a TikTok-only video), add `"opener": "statement"` and open on a bold
+   statement, not a question (SCRIPT_GUIDE.md "Statement opener"). The ASMR experiment is
    stopped: never write `"format": "asmr"`.
 2. Pick the best unused candidate (high score, catchy story with a clear market angle (finance, tech CEOs, big companies, AI, world events that move markets), varied topic and source
    versus the last few files in `scripts/finance/`). Prefer stories where Trump or another major

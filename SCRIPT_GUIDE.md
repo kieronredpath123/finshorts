@@ -102,7 +102,7 @@ TikTok data: a bare-number opener ("One hundred and sixty five thousand people..
   country's leader, the company itself: "Meta just got fined...").
 - **visuals[0] = that person's photo** (`type: person`, or `entity` if it's a company), with `at` = the name in the
   first sentence. It is on screen from frame one (the renderer moves the first person visual to the front if needed).
-- **`title_card` = the payoff question**, shown on screen from the first frame: "Why does Musk want Huang back?"
+- **`title_card` = the payoff question** (a bold statement instead on TikTok-only videos, see "Statement opener"), shown on screen from the first frame: "Why does Musk want Huang back?"
   The narration answers it at the end.
 - **Never open on a bare number or statistic.** Numbers go in sentence two or a data card.
 
@@ -197,6 +197,18 @@ Optional but expected in most videos: `data`, `punch`. Visual style (colours, ca
   They go in the YouTube description (up to 12) and the TikTok caption, never in the YouTube title.
   **TikTok gets exactly 5**: your first 4 tags + #finance, so put the 4 most specific, searchable tags first
   (the person, the company, the topic).
+
+## Statement opener (TikTok-only videos, Kieron 20 Nov 2026)
+`python run.py plan` prints `opener=statement` when only TikTok gets this video (the 17:00 and 23:00 slots for now,
+plus 07:00 from 30 Nov). TikTok loses about half its viewers by second 2 with the question title, so these videos open on a claim:
+- Add `"opener": "statement"` to the script.
+- `title_card` = the boldest true claim in the story as a short statement, ≤60 chars, **no question mark**:
+  "Elon Musk just called himself foolish", "Trump is buying Nvidia with your pension's money" (only if the facts say so).
+  It names the famous person, like every title card. It is still the payoff the video explains.
+- Sentence 1 is a statement too (never a question), and `hook_type` can be anything except `question`.
+- Everything else is unchanged: face first, curiosity gap by second 4, facts only, analysis, sign-off.
+- `opener=question` (YouTube or shared slots) means the usual payoff-question `title_card`, with no `opener` field needed.
+  `python run.py check` enforces the statement rules.
 
 ## 40-second TikTok cut (length test, 19 Nov to 19 Dec 2026)
 `python run.py plan` prints `length=40` or `length=60` on TikTok-only slots while Kieron's one-month length test runs

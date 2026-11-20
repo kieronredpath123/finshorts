@@ -282,6 +282,7 @@ def report(ch_name):
                 "analysis_type": sc.get("analysis_type") or "none", "style": meta.get("style"),
                 "format": sc.get("format") or meta.get("format") or "standard",
                 "length": sc.get("length") or meta.get("length"),
+                "opener": sc.get("opener") or "question",
                 "has_data": bool(sc.get("data")), "topics": _topics(sc.get("headline", ""), ch),
                 "slot": _slot(posted_at, ch), "age_h": age_h,
                 "views": _num(m.get("views")), "likes": _num(m.get("likes")),
@@ -338,7 +339,7 @@ def report(ch_name):
             avg = sum(r["score"] for r in mature) / len(mature)
             pi["avg_views_48h"] = avg
             L += [f"### What's working on {NAMES.get(p, p)} (views ~48h after posting; {len(mature)} videos, avg {_fmt(avg)})", ""]
-            for key, label in (("format", "Format"), ("hook_type", "Hook type"), ("analysis_type", "Analysis angle"), ("source", "Source"), ("topics", "Topic keywords"),
+            for key, label in (("format", "Format"), ("opener", "Opener"), ("hook_type", "Hook type"), ("analysis_type", "Analysis angle"), ("source", "Source"), ("topics", "Topic keywords"),
                                ("style", "Visual style"), ("slot", "Posting hour (UK)")):
                 g = [t for t in _group(mature, key) if t[2] >= 1]
                 pi[key] = [{"value": k, "avg_views": round(a), "n": n} for k, a, n in g]
