@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-20T12:39:11+00:00",
+  "updated": "2026-11-20T13:33:54+00:00",
   "monetisation": {
     "youtube": {
       "label": "YouTube Partner Program (Shorts route)",
       "followers": 12.0,
       "followers_goal": 1000,
       "followers_word": "subscribers",
-      "views": 5942.0,
+      "views": 5995.0,
       "views_goal": 10000000,
       "window_days": 90,
       "views_source": "sum of our videos' views; channel totals lag a few days",
@@ -19,7 +19,7 @@
       "followers": 5.0,
       "followers_goal": 10000,
       "followers_word": "followers",
-      "views": 4212.0,
+      "views": 4292.0,
       "views_goal": 100000,
       "window_days": 30,
       "views_source": "sum of our videos' views; channel totals lag a few days",
@@ -369,11 +369,11 @@
             "n": 9,
             "settled": 8,
             "median_views_48h": 273.0,
-            "avg_watch_pct": 0.136197323884626,
+            "avg_watch_pct": 0.13639282730593588,
             "median_avg_watch_s": 8.46,
             "kept_2s": 0.49,
             "for_you": 0.935,
-            "followers_per_1k": 0.9372071227741331
+            "followers_per_1k": 0.9369144284821986
           }
         }
       },
@@ -385,9 +385,9 @@
           "followers": 0,
           "median_views_48h": null,
           "avg_views_48h": null,
-          "avg_watch_pct": 0.18516746411483256,
-          "median_avg_watch_s": 7.74,
-          "full_watch": 0.0393,
+          "avg_watch_pct": 0.18660287081339713,
+          "median_avg_watch_s": 7.8,
+          "full_watch": 0.0389,
           "kept_2s": 0.65,
           "for_you": 0.986,
           "followers_per_1k": 0.0
@@ -395,13 +395,13 @@
         "60s+": {
           "n": 1,
           "settled": 0,
-          "views": 263.0,
+          "views": 264.0,
           "followers": 0,
           "median_views_48h": null,
           "avg_views_48h": null,
-          "avg_watch_pct": 0.10850439882697947,
-          "median_avg_watch_s": 7.4,
-          "full_watch": 0.0138,
+          "avg_watch_pct": 0.11026392961876831,
+          "median_avg_watch_s": 7.52,
+          "full_watch": 0.0137,
           "kept_2s": 0.4,
           "for_you": 0.973,
           "followers_per_1k": 0.0
@@ -411,11 +411,11 @@
     "youtube": {
       "videos": 26,
       "mature_videos": 20,
-      "avg_views_48h": 111.55,
+      "avg_views_48h": 111.7,
       "format": [
         {
           "value": "standard",
-          "avg_views": 126,
+          "avg_views": 127,
           "n": 17
         },
         {
@@ -449,7 +449,7 @@
         },
         {
           "value": "you",
-          "avg_views": 15,
+          "avg_views": 16,
           "n": 3
         },
         {
@@ -490,17 +490,17 @@
       "topics": [
         {
           "value": "putin",
-          "avg_views": 1165,
+          "avg_views": 1166,
           "n": 1
         },
         {
           "value": "china",
-          "avg_views": 1165,
+          "avg_views": 1166,
           "n": 1
         },
         {
           "value": "trump",
-          "avg_views": 426,
+          "avg_views": 427,
           "n": 3
         },
         {
@@ -585,12 +585,12 @@
         },
         {
           "value": "plunge",
-          "avg_views": 29,
+          "avg_views": 31,
           "n": 1
         },
         {
           "value": "price",
-          "avg_views": 29,
+          "avg_views": 31,
           "n": 1
         },
         {
@@ -672,7 +672,7 @@
         },
         {
           "value": "ice",
-          "avg_views": 37,
+          "avg_views": 38,
           "n": 4
         },
         {
@@ -694,7 +694,7 @@
       "slot": [
         {
           "value": "12:00",
-          "avg_views": 298,
+          "avg_views": 299,
           "n": 4
         },
         {
@@ -737,7 +737,7 @@
         {
           "id": "414530abb664",
           "headline": "Trump arrives in China for historic meeting with Xi, Putin",
-          "views_48h": 1165.0
+          "views_48h": 1166.0
         },
         {
           "id": "9a2034b63080",
@@ -792,7 +792,7 @@
           "standard": {
             "n": 11,
             "settled": 11,
-            "median_views_48h": 29.0,
+            "median_views_48h": 30.0,
             "avg_watch_pct": 2.1467682968546145,
             "median_avg_watch_s": 0.0,
             "kept_2s": null,
