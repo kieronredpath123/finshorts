@@ -1,0 +1,125 @@
+{
+  "id": "4c9b2bfe3c7c",
+  "source": "FT",
+  "headline": "Meta pauses plans to create non-voting share class after investor lawsuit",
+  "url": "https://www.ft.com/content/3c97ea69-1a32-4280-b067-f37f2874f987?syn-25a6b1a6=1",
+  "title_card": "Why can't Mark Zuckerberg sell Meta and keep control?",
+  "hook_type": "question",
+  "analysis_type": "history",
+  "script": "Why can't Mark Zuckerberg sell Meta and keep control? Because shareholders just stood in his way. And not for the first time. Meta has paused plans for a new class of shares with no votes attached. It came after an investor lawsuit. Under the plan, Zuckerberg could have sold down his stake without losing any control. Right now, his voting power rides on the shares he holds. Sell shares, lose votes. A no-vote class breaks that link. In theory, he could sell a mountain of stock and still run everything. And this has happened before. Back in twenty sixteen, Facebook proposed almost exactly this. Shareholders sued then too. In twenty seventeen, Zuckerberg dropped it shortly before the case went to trial. So what's different this time? Honestly, very little. Now your money. If you own a tracker fund, you almost certainly own a sliver of Meta. Your fund's votes already count for far less than his. A no-vote class would lock that in. My bet: paused doesn't mean dead. Two attempts in ten years tells you he wants this badly. If Meta scraps it for good, I'm wrong. Until then, the question keeps coming back. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {
+      "at": "lawsuit",
+      "big": "SUED",
+      "small": "investors took Meta on"
+    },
+    {
+      "at": "tracker",
+      "big": "YOUR FUND",
+      "small": "owns a sliver of Meta"
+    }
+  ],
+  "data": [
+    {
+      "at": "paused",
+      "kind": "big",
+      "title": "Meta's no-vote share plan",
+      "items": [
+        {
+          "label": "after an investor lawsuit",
+          "display": "PAUSED"
+        }
+      ]
+    },
+    {
+      "at": "seventeen",
+      "kind": "compare",
+      "title": "Zuckerberg's no-vote share plans",
+      "items": [
+        {
+          "label": "Facebook, 2016",
+          "value": 100,
+          "display": "DROPPED"
+        },
+        {
+          "label": "Meta, 2026",
+          "value": 100,
+          "display": "PAUSED"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "link",
+      "text": "LINK BROKEN"
+    },
+    {
+      "at": "dead",
+      "text": "NOT DEAD"
+    },
+    {
+      "at": "badly",
+      "text": "ATTEMPT TWO"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Mark Zuckerberg",
+      "type": "person",
+      "at": "Zuckerberg"
+    },
+    {
+      "q": "Meta Platforms",
+      "type": "entity",
+      "at": "Meta"
+    },
+    {
+      "q": "stock certificate shares",
+      "type": "thing",
+      "at": "shares"
+    },
+    {
+      "q": "courthouse gavel",
+      "type": "thing",
+      "at": "lawsuit"
+    },
+    {
+      "q": "Meta headquarters Menlo Park",
+      "type": "entity",
+      "at": "control"
+    },
+    {
+      "q": "ballot box voting",
+      "type": "thing",
+      "at": "votes"
+    },
+    {
+      "q": "Facebook",
+      "type": "entity",
+      "at": "Facebook"
+    },
+    {
+      "q": "courtroom",
+      "type": "thing",
+      "at": "trial"
+    },
+    {
+      "q": "stock market chart screen",
+      "type": "thing",
+      "at": "tracker"
+    }
+  ],
+  "yt_title": "Mark Zuckerberg wanted Meta's no-vote shares. Again.",
+  "caption": "Mark Zuckerberg tried to sell Meta shares without giving up control. Investors sued, plan paused. Second time this has happened.",
+  "description": "Meta has paused its plan for shares with no votes after investors sued. Zuckerberg could have sold down his stake and kept full control.\nFacebook tried the same thing in 2016 and dropped it. Think he tries a third time?",
+  "hashtags": [
+    "markzuckerberg",
+    "meta",
+    "shareholders",
+    "facebook",
+    "bigtech",
+    "stocks",
+    "tech"
+  ]
+}
