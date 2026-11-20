@@ -1,13 +1,33 @@
-# Strategy notes (rewritten every Monday from the analytics report)
+# Strategy notes (data-backed; rewritten 20 Nov 2026 from the 07:36 UTC report, next rewrite Monday)
 
-Too early: fewer than 3 videos older than a day on each platform, so no data-backed steering yet.
-Follow SCRIPT_GUIDE.md and CLAUDE.md as written.
+YouTube took off on 19 Nov: four videos from that day are at 984 to 1,204 views each, while the 19 videos
+before them averaged about 60 views. YouTube impressions went 401 (17 Nov) -> 1,952 -> 5,232 (19 Nov).
+All four are about the biggest names in the world. Same-day videos without a mega name stayed low.
 
 ## Lean into
-- (none yet)
+- Mega names only, as the main subject: Musk 1,204, Trump + Xi + Putin 1,156, Trump buying Nvidia 995,
+  Nvidia/Huang leaving China 984 (YouTube). On TikTok too, Musk/Huang (697) and Nvidia (280-362) lead.
+- World-scale stakes with a money link: summits, China, wars, sanctions, Big Tech vs governments.
+  "Trump, Xi and Putin met. Watch the oil, not the handshake" is the model: big names + a sharp contrarian angle.
+- yt_title = mega name first + what they did + a sharp consequence, under 60 chars
+  ("Elon Musk says his $446m midterm splurge was foolish"). The name carries the title, not "your".
+- When two candidates are close, the one with the bigger name wins, even over a higher score.
 
 ## Avoid
-- (none yet)
+- Lesser-known bosses and investors as the subject: Gerstner 16, D'Amaro/Disney 26, Warsh 29, New World 26,
+  Deutsche Bank on YouTube 24, Hassabis 18 (TikTok, before the Trump/PEP change).
+- Sector stories with no famous face: homebuilders 27, GTA 6 83, IMF debt loop 11, IPO round-up 11.
+- "Your X" titles on their own don't work without a big name: Italy/Meta "your photos" 3, Warsh "your rates" 29.
 
-## Experiments this week
-- (none yet)
+## TikTok (still the weak platform)
+- About 250 views per video and it stops there: roughly half of viewers are gone by second 2
+  (median 2s hold 49%, average watch 7-12s). The first two seconds matter more than anything else.
+- The first 40-second cut (Trump/Fed, 19 Nov) held 60% at 2s, the best of the last six. One video: too early.
+- Same rules: mega name in the first words, their face as frame one.
+
+## Experiments running
+- TikTok 40s vs 60s+ length test until 19 Dec (follow `python run.py plan`). Don't change lengths by hand.
+
+Too early to call: hook type (every type has 2-4 videos and the winners use four different types),
+posting hour, and analysis angle (only started 19 Nov). YouTube retention figures for the 19 Nov videos
+haven't arrived yet (YouTube reports them 2-3 days late).
