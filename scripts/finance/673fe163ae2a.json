@@ -1,0 +1,113 @@
+{
+  "id": "673fe163ae2a",
+  "source": "The Guardian",
+  "headline": "Nvidia approaches Arm boss Rene Haas in search for new CEO",
+  "url": "https://www.theguardian.com/technology/2026/nov/19/nvidia-new-ceo-search-jensen-huang-arm-rene-haas",
+  "length": 40,
+  "opener": "statement",
+  "title_card": "Jensen Huang's job could go to the boss of Arm",
+  "hook_type": "consequence",
+  "analysis_type": "bull_bear",
+  "script": "Jensen Huang's job could go to Arm's boss. And Nvidia once tried to buy his company. Nvidia's headhunters have reportedly approached Rene Haas, who runs Cambridge-based Arm. He's seen as the leading contender after Huang's dramatic exit. Back in twenty twenty, Nvidia offered forty billion dollars for Arm. Regulators killed that deal. Now it might just hire the boss. Your pension cares. Nvidia is a top weight in most US tracker funds. Best case, a chip insider takes over and investors calm down. Worst case, a messy search drags on the shares. I'd bet on the calm version. Haas knows chips better than any outsider. An outsider pick proves me wrong. That's the company Nvidia couldn't buy. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {
+      "at": "contender",
+      "big": "FRONTRUNNER",
+      "small": "Arm's Rene Haas"
+    },
+    {
+      "at": "tracker",
+      "big": "TRACKERS",
+      "small": "Nvidia is a top weight"
+    }
+  ],
+  "data": [
+    {
+      "at": "forty",
+      "kind": "big",
+      "title": "Nvidia's bid for Arm, 2020",
+      "items": [
+        {
+          "label": "blocked by regulators",
+          "display": "$40bn"
+        }
+      ]
+    },
+    {
+      "at": "Best",
+      "kind": "compare",
+      "title": "Nvidia's CEO search",
+      "items": [
+        {
+          "label": "Insider like Haas",
+          "value": 100,
+          "display": "CALM"
+        },
+        {
+          "label": "Long search",
+          "value": 40,
+          "display": "MESSY"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "killed",
+      "text": "BLOCKED."
+    },
+    {
+      "at": "calm",
+      "text": "MY BET"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Jensen Huang",
+      "type": "person",
+      "at": "Jensen"
+    },
+    {
+      "q": "Nvidia headquarters",
+      "type": "entity",
+      "at": "Nvidia"
+    },
+    {
+      "q": "Rene Haas Arm",
+      "type": "person",
+      "at": "Rene"
+    },
+    {
+      "q": "Arm Holdings",
+      "type": "entity",
+      "at": "Cambridge-based"
+    },
+    {
+      "q": "computer chip semiconductor",
+      "type": "thing",
+      "at": "twenty"
+    },
+    {
+      "q": "stock market chart",
+      "type": "thing",
+      "at": "pension"
+    },
+    {
+      "q": "Nvidia GPU",
+      "type": "thing",
+      "at": "insider"
+    }
+  ],
+  "yt_title": "Nvidia might hire the Arm boss to replace Jensen Huang",
+  "caption": "Nvidia's headhunters have reportedly gone after Arm boss Rene Haas to replace Jensen Huang. The company it once tried to buy for $40bn.",
+  "description": "Nvidia's search for Jensen Huang's replacement has reportedly reached Rene Haas at Arm.\nFunny twist given Nvidia tried to buy Arm in 2020 and got blocked. Is an insider the right call?",
+  "hashtags": [
+    "nvidia",
+    "jensenhuang",
+    "arm",
+    "renehaas",
+    "chips",
+    "ai",
+    "stocks"
+  ]
+}
