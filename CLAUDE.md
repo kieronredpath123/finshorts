@@ -38,7 +38,8 @@ The cloud session's network can't reach RSS, TTS or image hosts, which is why re
    stopped: never write `"format": "asmr"`.
 2. Pick the best unused candidate (high score, catchy story with a clear market angle (finance, tech CEOs, big companies, AI, world events that move markets), varied topic and source
    versus the last few files in `scripts/finance/`). Prefer stories where Trump or another major
-   political figure is genuinely named in the candidate, and open on them (SCRIPT_GUIDE.md "Trump and big political names"). Avoid opinion pieces, obituaries, politics or world news with no market link,
+   political figure is genuinely named in the candidate, and open on them (SCRIPT_GUIDE.md "Trump and big political names"). Trump is the anchor for
+   about a third of videos (never two in a row, max 3 in any 8, always politically neutral); every other video leads with a mega name. Avoid opinion pieces, obituaries, politics or world news with no market link,
    or anything you can't explain from the headline + summary alone.
    If candidates.json is older than ~6h or empty, trigger ingest (`gh workflow run ingest` if available)
    or pick from what is there; never invent a story.

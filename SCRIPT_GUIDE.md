@@ -11,6 +11,14 @@ for the viewer's wallet. A world or tech story with no money link at all is not 
 Talks to the viewer like a clever friend who happens to read the FT every morning.
 
 ## Trump and big political names (Kieron, 19 Nov 2026: these get views)
+**Trump is the channel's anchor (Kieron, 20 Nov 2026), for about a third of videos.** Make a Trump-led video whenever a
+candidate genuinely names him with a real money angle, but never two in a row and at most 3 in any 8 videos
+(`python run.py check` enforces both). Every other video leads with another mega name: Musk, Jensen Huang/Nvidia,
+Sam Altman/OpenAI, Xi, Putin, Zuckerberg, Bezos, Tim Cook, Buffett, or a world leader. Never a lesser-known person.
+**Stay politically neutral:** the story is always what his move means for markets and the viewer's money. No praise,
+no mockery, no view on him or his politics. The opinion in the script is about the money (markets, prices, winners
+and losers), never about whether he is right.
+
 - **Story choice:** when two candidates are close, pick the one where Donald Trump or another major politically
   exposed person (a head of state or government, or a top politician such as Xi Jinping, Putin, Starmer, Modi, Macron,
   a Fed chair or a US cabinet secretary) is genuinely part of the story. A strong Trump/world-leader story with a

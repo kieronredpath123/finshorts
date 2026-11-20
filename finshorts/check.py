@@ -51,6 +51,13 @@ def recent_scripts(ch, exclude, n):
     return out
 
 
+def trump_led(sc):
+    """A video whose main face is Trump: visuals[0] is Trump or the title card leads with him."""
+    v0 = (sc.get("visuals") or [{}])[0]
+    q = (v0.get("q", "") if isinstance(v0, dict) else str(v0)).lower()
+    return "trump" in q or "trump" in " ".join(_words(sc.get("title_card", ""))[:4])
+
+
 def _ngrams(text, k=4):
     w = _words(text)
     return {" ".join(w[i:i + k]) for i in range(len(w) - k + 1)}
@@ -79,7 +86,13 @@ def check(path, ch="finance"):
     if SIGN_OFF not in low:
         errors.append("sign-off missing: \"Follow for tomorrow's market story in sixty seconds.\"")
 
-    recent = recent_scripts(ch, sc.get("id"), 6)
+    recent = recent_scripts(ch, sc.get("id"), 7)
+    # Trump anchor (Kieron 2026-11-20): about a third of videos, never back to back, at most 3 in any 8 in a row
+    if trump_led(sc):
+        if recent and trump_led(recent[0]):
+            errors.append("Trump led the previous video too: pick another mega-name story (never two Trump videos in a row)")
+        elif sum(trump_led(r) for r in recent[:7]) >= 3:
+            errors.append("already 3 Trump-led videos in the last 7: pick another mega-name story this time")
     last2 = recent[:2]
     ht, at = sc.get("hook_type"), sc.get("analysis_type")
     if ht and ht not in HOOK_TYPES:
@@ -106,7 +119,7 @@ def check(path, ch="finance"):
     body = low.replace(SIGN_OFF, "")
     mine = _ngrams(body)
     counts = {}
-    for r in recent:
+    for r in recent[:6]:
         for g in mine & _ngrams(r.get("script", "").lower().replace(SIGN_OFF, "")):
             counts[g] = counts.get(g, 0) + 1
     stale = sorted(g for g, c in counts.items() if c >= 2)

@@ -13,6 +13,10 @@ All four are about the biggest names in the world. Same-day videos without a meg
   ("Elon Musk says his $446m midterm splurge was foolish"). The name carries the title, not "your".
 - When two candidates are close, the one with the bigger name wins, even over a higher score.
 
+- Trump anchor (Kieron 20 Nov): about a third of videos are Trump-led when there's a genuine Trump money story
+  (YouTube: Trump-led average 566 vs other mega names 292 vs the rest 40). Never two in a row, max 3 in any 8.
+  Neutral: the take is about the money, never about him.
+
 ## Avoid
 - Lesser-known bosses and investors as the subject: Gerstner 16, D'Amaro/Disney 26, Warsh 29, New World 26,
   Deutsche Bank on YouTube 24, Hassabis 18 (TikTok, before the Trump/PEP change).
