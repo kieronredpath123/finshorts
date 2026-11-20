@@ -1,0 +1,41 @@
+{
+  "id": "f1dd0bea0b97",
+  "source": "TechCrunch",
+  "headline": "Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO",
+  "url": "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/",
+  "title_card": "Who really won Anthropic's record IPO?",
+  "hook_type": "contrarian",
+  "analysis_type": "follow_money",
+  "face_first": false,
+  "script": "Anthropic's seven founders just got very rich. And the person who should care most is you. At the upgraded IPO price of eighty three dollars a share, each founder pocketed two hundred and eighty million dollars. Together, that's nearly two billion. The company itself took in nearly one hundred and five billion. A record-breaking listing. Everyone is toasting the founders. I'd stare at the bigger number instead. So let's follow it. First in line, the seven founders, paid on day one. Next, the company. That cash buys chips and data centres, so it flows straight to the giants renting out computing power. Then the early backers, who probably finally have a public price for their bet. Last in line? Ordinary investors buying after the bell. Honestly, that's the seat I'd be nervous in. During the dot-com bust, plenty of hyped listings were worth far less a few years later. Here's the scale. The founders' two billion is under two cents of every dollar raised. Small for them to sell. Huge for you to buy. And if Anthropic joins the big indexes, your tracker fund ends up holding it anyway. So who really won? The people who sold, not the people who bought. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {"at": "eighty", "big": "$83", "small": "IPO price per share"},
+    {"at": "nearly", "big": "~$2bn", "small": "all seven founders"},
+    {"at": "bust", "big": "2000", "small": "dot-com crash"}
+  ],
+  "data": [
+    {"at": "pocketed", "kind": "big", "title": "Each founder's payday", "items": [{"label": "per founder", "display": "$280m"}]},
+    {"at": "company", "kind": "compare", "title": "Who took what from the IPO", "items": [{"label": "7 founders", "value": 1.96, "display": "$1.96bn"}, {"label": "Anthropic", "value": 105, "display": "~$105bn"}]},
+    {"at": "cents", "kind": "big", "title": "Founders' share of the haul", "items": [{"label": "of every dollar raised", "display": "<2%"}]}
+  ],
+  "punch": [
+    {"at": "bell", "text": "LAST IN LINE"},
+    {"at": "sold", "text": "THEY SOLD."}
+  ],
+  "visuals": [
+    {"q": "Anthropic", "type": "entity", "at": "Anthropic's"},
+    {"q": "Nasdaq MarketSite Times Square", "type": "place", "at": "IPO"},
+    {"q": "dollar bills stack", "type": "thing", "at": "founder"},
+    {"q": "Anthropic office San Francisco", "type": "entity", "at": "company"},
+    {"q": "stock exchange trading floor", "type": "place", "at": "toasting"},
+    {"q": "computer chips", "type": "thing", "at": "chips"},
+    {"q": "data center server racks", "type": "thing", "at": "centres"},
+    {"q": "Wall Street sign New York", "type": "place", "at": "investors"},
+    {"q": "stock market chart red", "type": "thing", "at": "dot-com"},
+    {"q": "pension savings jar coins", "type": "thing", "at": "tracker"}
+  ],
+  "yt_title": "Anthropic's founders made $280m each. Who pays?",
+  "caption": "Seven founders, $280m each, on day one of Anthropic's record IPO. The bigger question is who's buying.",
+  "description": "Anthropic's seven founders took home about $280m each at the $83 IPO price, nearly $2bn between them.\nThe company raised close to $105bn, and the people buying after the bell carry the risk. Would you buy in this early?",
+  "hashtags": ["anthropic", "ipo", "ai", "claude", "stocks", "tech", "business"]
+}
