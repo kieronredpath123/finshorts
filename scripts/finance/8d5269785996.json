@@ -1,0 +1,129 @@
+{
+  "id": "8d5269785996",
+  "source": "FT",
+  "headline": "Lenders aim to bar SpaceX from launching $40bn of chips into orbit",
+  "url": "https://www.ft.com/content/33b5643c-2957-4d42-9116-5e34a3c54e29?syn-25a6b1a6=1",
+  "title_card": "Why won't lenders let Musk's SpaceX fly $40bn of chips?",
+  "hook_type": "name_number",
+  "analysis_type": "myth",
+  "script": "Elon Musk's SpaceX has a forty billion dollar problem. And it isn't the rockets. Lenders behind a new chip financing deal want to stop SpaceX launching those chips into orbit. Forty billion dollars of semiconductors, legally grounded. Most people will read that as Wall Street doubting Musk's rockets. I don't think that's it at all. Look at the word the investors care about: collateral. When you borrow against something, the lender wants the right to take it back. Your mortgage works the same way. Miss enough payments and the bank takes the house. Now imagine the house is circling the planet. Nobody can repossess a chip in orbit. Nobody can sell it on either. So the moment it leaves the ground, their security is gone. Banks learned in two thousand and eight that collateral is only worth what you can actually seize. Why does this touch you? Loans like this pay for the AI build-out, and your tracker fund is stuffed with AI shares. Tighter lenders mean dearer chips and thinner profits. My bet? Every big chip loan soon carries a no-orbit clause. If SpaceX finds lenders who don't care, I'd ask why. Because you can't send bailiffs to space. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {
+      "at": "chip",
+      "big": "$40bn",
+      "small": "of chips at stake"
+    },
+    {
+      "at": "collateral",
+      "big": "SECURITY",
+      "small": "what lenders can seize"
+    },
+    {
+      "at": "bailiffs",
+      "big": "NO-GO",
+      "small": "chips can't be seized in orbit"
+    }
+  ],
+  "data": [
+    {
+      "at": "semiconductors",
+      "kind": "big",
+      "title": "Chips lenders want kept on Earth",
+      "items": [
+        {
+          "label": "in chip financing",
+          "display": "$40bn"
+        }
+      ]
+    },
+    {
+      "at": "eight",
+      "kind": "big",
+      "title": "When banks learned collateral matters",
+      "items": [
+        {
+          "label": "financial crisis",
+          "display": "2008"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "grounded",
+      "text": "GROUNDED."
+    },
+    {
+      "at": "gone",
+      "text": "GONE."
+    },
+    {
+      "at": "clause",
+      "text": "NO ORBIT"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Elon Musk",
+      "type": "person",
+      "at": "Elon"
+    },
+    {
+      "q": "SpaceX",
+      "type": "entity",
+      "at": "SpaceX"
+    },
+    {
+      "q": "Falcon 9 rocket launch",
+      "type": "thing",
+      "at": "rockets"
+    },
+    {
+      "q": "computer chips",
+      "type": "thing",
+      "at": "chip"
+    },
+    {
+      "q": "Starlink satellites orbit",
+      "type": "thing",
+      "at": "orbit"
+    },
+    {
+      "q": "Wall Street sign New York",
+      "type": "place",
+      "at": "Wall"
+    },
+    {
+      "q": "house keys sold sign",
+      "type": "thing",
+      "at": "mortgage"
+    },
+    {
+      "q": "Earth from space",
+      "type": "thing",
+      "at": "planet"
+    },
+    {
+      "q": "data center server racks",
+      "type": "thing",
+      "at": "build-out"
+    },
+    {
+      "q": "Elon Musk SpaceX",
+      "type": "person",
+      "at": "bet"
+    }
+  ],
+  "yt_title": "Why lenders won't let SpaceX send $40bn of chips to space",
+  "caption": "Lenders want SpaceX's $40bn of chips kept on Earth. It's not about the rockets, it's about who can take them back.",
+  "description": "Lenders on a big chip financing deal want SpaceX barred from launching $40bn of chips into orbit.\nIt's a collateral problem, you can't repossess something circling the planet. Would you lend against chips in space?",
+  "hashtags": [
+    "elonmusk",
+    "spacex",
+    "chips",
+    "ai",
+    "space",
+    "tech",
+    "business"
+  ]
+}
