@@ -1,0 +1,141 @@
+{
+  "id": "1d796e9f4618",
+  "source": "The Guardian",
+  "headline": "‘A new record for entertainment’: Grand Theft Auto VI sales hit $3.8bn on first day of release, developer says",
+  "url": "https://www.theguardian.com/games/2026/nov/21/a-new-record-for-entertainment-grand-theft-auto-vi-sales-hit-38bn-on-first-day-of-release-developer-says",
+  "figures_source": "$3.79bn day-one retail (company estimate) and beating the highest-grossing film's entire box office run, from this candidate. Per hour/minute = 3.79bn/24 and /1440. Bear market context from same-day candidate 216ce7678f97 (FT, US tech stocks plunge into bear market). Take-Two owns Rockstar (well known).",
+  "title_card": "Why did GTA 6 just out-earn the biggest film ever?",
+  "hook_type": "question",
+  "analysis_type": "scale",
+  "script": "Why did Grand Theft Auto Six just beat Hollywood? And the most surprising part is what that money says about you. Rockstar Games says the game took three point seven nine billion dollars in retail sales on day one. That's its own estimate, and it calls it the biggest entertainment launch in history. Let's make that number physical. Across twenty four hours, it's about one hundred and fifty eight million dollars an hour. Roughly two and a half million every minute. In one day it beat the entire cinema run of the highest grossing film ever. Not its opening weekend. Its whole life on screens. Why does the size matter? Timing. US tech stocks just slid into bear territory on AI fears. Meanwhile a video game is the biggest money story of the week. Honestly, I think people still file gaming under teenage hobby. The numbers say it's Hollywood now. My bet is studios and streamers chase games harder from here. I'd change my mind if sales fall off a cliff after week one. Rockstar sits inside Take-Two, and plenty of tracker funds hold Take-Two. So if you bought a copy, your pension might own a sliver of what you paid for. Follow for tomorrow's market story in sixty seconds.",
+  "data": [
+    {
+      "at": "retail",
+      "kind": "big",
+      "title": "GTA 6 day-one sales (company estimate)",
+      "items": [
+        {
+          "label": "in 24 hours",
+          "display": "$3.79bn"
+        }
+      ]
+    },
+    {
+      "at": "hour",
+      "kind": "big",
+      "title": "GTA 6 sales per hour, day one",
+      "items": [
+        {
+          "label": "$3.79bn / 24",
+          "display": "$158m"
+        }
+      ]
+    },
+    {
+      "at": "cinema",
+      "kind": "big",
+      "title": "Highest-grossing film ever",
+      "items": [
+        {
+          "label": "entire cinema run",
+          "display": "BEATEN IN 1 DAY"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "minute",
+      "text": "EVERY MINUTE"
+    },
+    {
+      "at": "Hollywood",
+      "text": "HOLLYWOOD."
+    },
+    {
+      "at": "sliver",
+      "text": "YOU OWN IT"
+    }
+  ],
+  "callouts": [
+    {
+      "at": "history",
+      "big": "#1 LAUNCH",
+      "small": "any entertainment ever"
+    },
+    {
+      "at": "bear",
+      "big": "BEAR MKT",
+      "small": "US tech this week"
+    },
+    {
+      "at": "Take-Two",
+      "big": "TAKE-TWO",
+      "small": "owns Rockstar Games"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Grand Theft Auto VI logo",
+      "type": "entity",
+      "at": "Grand"
+    },
+    {
+      "q": "Rockstar Games",
+      "type": "entity",
+      "at": "Rockstar"
+    },
+    {
+      "q": "video game shop shelves",
+      "type": "thing",
+      "at": "sales"
+    },
+    {
+      "q": "clock face",
+      "type": "thing",
+      "at": "twenty"
+    },
+    {
+      "q": "dollar bills stack",
+      "type": "thing",
+      "at": "million"
+    },
+    {
+      "q": "cinema auditorium screen",
+      "type": "thing",
+      "at": "film"
+    },
+    {
+      "q": "Wall Street sign New York",
+      "type": "place",
+      "at": "stocks"
+    },
+    {
+      "q": "game controller",
+      "type": "thing",
+      "at": "gaming"
+    },
+    {
+      "q": "Hollywood sign",
+      "type": "place",
+      "at": "Hollywood"
+    },
+    {
+      "q": "Take-Two Interactive",
+      "type": "entity",
+      "at": "Take-Two,"
+    }
+  ],
+  "yt_title": "GTA 6 made $3.8bn in a day. That's a cinema record too",
+  "caption": "$3.79bn in one day. GTA 6 just beat the biggest film ever's entire cinema run. Gaming isn't a hobby anymore, it's Hollywood.",
+  "description": "Rockstar says GTA 6 did $3.79bn on day one, more than the top grossing film made in its whole run.\nAll this while tech stocks are in a bear market. Did you grab a copy or are you waiting?",
+  "hashtags": [
+    "gta6",
+    "rockstargames",
+    "taketwo",
+    "gaming",
+    "videogames",
+    "business",
+    "stocks"
+  ]
+}
