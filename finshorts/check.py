@@ -76,6 +76,21 @@ def check(path, ch="finance"):
     if sc.get("format") == "asmr":
         errors.append("ASMR is stopped: remove \"format\": \"asmr\"")
 
+    if sc.get("format") == "whiteboard":
+        every = (read_json(Path(__file__).resolve().parent.parent / "channels.json", {}).get(ch, {})
+                 .get("whiteboard_every") or 10)
+        if any(r.get("format") == "whiteboard" for r in recent_scripts(ch, sc.get("id"), every - 1)):
+            errors.append(f"whiteboard is 1 video in {every}: one of the last {every - 1} was already whiteboard, "
+                          "drop \"format\": \"whiteboard\"")
+    # whiteboard board scenes (SCRIPT_GUIDE "Whiteboard style")
+    from .icons import ICONS
+    for v in sc.get("visuals") or []:
+        if isinstance(v, dict):
+            if v.get("icon") and v["icon"] not in ICONS:
+                errors.append(f"visual icon `{v['icon']}` is not one of the doodles listed in SCRIPT_GUIDE.md")
+            if v.get("text") and len(str(v["text"]).split()) > 7:
+                warns.append(f"board heading `{v['text']}` is long; keep it to 2-6 words")
+
     script = sc.get("script", "")
     low = script.lower().replace("’", "'")
     n = len(script.split())

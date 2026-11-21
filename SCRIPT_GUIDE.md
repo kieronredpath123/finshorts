@@ -161,6 +161,25 @@ If the story has no usable numbers, omit `data`. A card hides callouts while it'
 - Scandals and allegations: "alleged", "reported", stick to what the outlet says.
 - Short sentences. One story per video. No article text pasted, no outlet branding in visuals.
 
+## Whiteboard style (1 video in 10, Kieron 21 Nov 2026)
+The first whiteboard video (20 Nov) flopped when tried on its own, so it is now an occasional change of pace, not the
+default: about 1 video in every 10. `python run.py plan` prints `format=whiteboard` when this run is the one; then put
+`"format": "whiteboard"` in the script (`check` refuses it if one of the last 9 was already whiteboard). The video is
+drawn live on a white board by a marker hand: the hook keeps a real, sharp photo of the person (frame one and cover),
+then bold black headings, doodle icons, pencil-sketch portraits, logos drawn in, self-drawing charts and a red caption
+banner. What changes for you in a whiteboard script:
+- Each visual is one board scene. Add `"text"`: the 2–6 word heading written while it's on screen (a claim or number,
+  e.g. "$81BN RAISED AT $1.5TN", "YOUR PENSION OWNS THEM ALL"), not the search term. Numbers in it turn red.
+  `visuals[0]`'s heading is always the `title_card`, so leave its `text` out.
+- `person`/`gov` become a sketched portrait with the name underneath; `entity` becomes the company logo drawn in.
+- `thing` (and abstract ideas) become a doodle: set `"icon"` to one of: coin, cash, moneybag, chart_up, chart_down,
+  bank, factory, chip, barrel, oilrig, house, car, phone, globe, rocket, piggy, cart, gavel, scales, ballot, ship,
+  plane, bolt, battery, robot, server, skyline, warning, briefcase, gold, pill, tariff, fire, crown, flag, person,
+  people, handshake, calendar, clock, up, down, percent, magnifier, lock, bitcoin. Without `icon` one is picked from `q`.
+- Use 10–14 visuals so the board changes every 3–5 seconds; long gaps get filled with doodles automatically.
+- `data` cards are drawn as whiteboard charts (`stock` = a line drawing itself to the move, `big` = a circled number,
+  `compare`/`bars` = hand-drawn bars). `punch` words are written huge with a red underline.
+
 ## JSON fields
 Required: `id, source, headline, url, title_card, hook_type, analysis_type, script, callouts, visuals, yt_title, caption, description, hashtags`.
 Optional but expected in most videos: `data`, `punch`. Visual style (colours, caption look, layout) rotates automatically.

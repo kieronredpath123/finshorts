@@ -1,0 +1,165 @@
+{
+  "id": "0451baefe030",
+  "source": "FT",
+  "headline": "Anthropic shares slide as fears over AI boom dominate",
+  "url": "https://www.ft.com/content/c7ad2e0c-efd1-40c2-a5a8-819ced8acf5b?syn-25a6b1a6=1",
+  "figures_source": "Other figures from same-day candidates: 983919937a2c (FT, memecoin $75 to $0.95), 630d879cad57 (FT, $81bn raise at $1.5tn), 90a7bf9e8ca4 (CNBC, +17% day one, -8% premarket), 4ace466209c6 (CNBC, Senate passes AI-backed permitting bill), cc1749453604 (FT, Nvidia vs AIG), c990fb121000 (TechCrunch, Amazon and Google could keep profiting)",
+  "format": "whiteboard",
+  "title_card": "Will AI pop like Trump's memecoin did?",
+  "hook_type": "name_number",
+  "analysis_type": "myth",
+  "script": "Donald Trump's memecoin is down almost ninety nine percent. Remember that number. AI could be next. The coin peaked at seventy five dollars just after launch. It now trades under a dollar. That's what a bubble looks like when it pops. Now AI. Anthropic raised eighty one billion dollars in the biggest listing ever, at a one point five trillion dollar valuation. Shares jumped seventeen percent on day one. A day later they slid eight percent before the open, dragging Nvidia down with them. A bill to fast track AI data centres just passed the Senate, on its way toward Trump's desk. Washington is all in. Here's the bear case, and it's grim. Big tech is spending on a scale never seen, betting AI pays it back. Critics now compare Nvidia to AIG before the 2008 crash. If Anthropic stumbles, the doom scenario is a crash worse than 2008, maybe even the Great Depression. Honestly? I think that's overdone. In 2008 the bad bets sat inside banks. Today most of this money comes from cash rich giants like Amazon and Google. But your pension owns them all. So who cashes in if it pops? Whoever sold early, just like that coin. Follow for tomorrow's market story in sixty seconds.",
+  "data": [
+    {
+      "at": "trades",
+      "kind": "big",
+      "title": "Trump's memecoin",
+      "items": [
+        {
+          "label": "from $75 at its peak to $0.95",
+          "display": "-98.7%"
+        }
+      ]
+    },
+    {
+      "at": "slid",
+      "kind": "stock",
+      "title": "Anthropic, day two before the open",
+      "items": [
+        {
+          "label": "pre-market",
+          "value": -8,
+          "display": "-8%"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "pops",
+      "text": "POP."
+    },
+    {
+      "at": "all",
+      "text": "ALL IN"
+    },
+    {
+      "at": "overdone",
+      "text": "OVERDONE?"
+    }
+  ],
+  "callouts": [
+    {
+      "at": "Remember",
+      "big": "REMEMBER THIS NUMBER",
+      "small": "AI could be next"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Donald Trump",
+      "type": "person",
+      "at": "Donald"
+    },
+    {
+      "q": "Anthropic",
+      "type": "entity",
+      "at": "Anthropic",
+      "text": "$81BN RAISED AT $1.5TN"
+    },
+    {
+      "q": "rocket",
+      "type": "thing",
+      "at": "jumped",
+      "icon": "chart_up",
+      "text": "+17% ON DAY ONE"
+    },
+    {
+      "q": "Nvidia",
+      "type": "entity",
+      "at": "Nvidia",
+      "text": "NVIDIA DRAGGED DOWN"
+    },
+    {
+      "q": "data centre",
+      "type": "thing",
+      "at": "bill",
+      "icon": "server",
+      "text": "FAST TRACK FOR AI DATA CENTRES"
+    },
+    {
+      "q": "United States Capitol",
+      "type": "gov",
+      "at": "Senate",
+      "icon": "ballot",
+      "text": "PASSED THE SENATE"
+    },
+    {
+      "q": "bear case",
+      "type": "thing",
+      "at": "bear",
+      "icon": "chart_down",
+      "text": "THE BEAR CASE"
+    },
+    {
+      "q": "spending",
+      "type": "thing",
+      "at": "spending",
+      "icon": "moneybag",
+      "text": "SPENDING NEVER SEEN BEFORE"
+    },
+    {
+      "q": "AIG",
+      "type": "thing",
+      "at": "AIG",
+      "icon": "warning",
+      "text": "NVIDIA = AIG IN 2008?"
+    },
+    {
+      "q": "great depression",
+      "type": "thing",
+      "at": "Great",
+      "icon": "people",
+      "text": "WORSE THAN 1929?"
+    },
+    {
+      "q": "banks",
+      "type": "thing",
+      "at": "banks",
+      "icon": "bank",
+      "text": "2008: THE RISK SAT IN BANKS"
+    },
+    {
+      "q": "Amazon",
+      "type": "entity",
+      "at": "Amazon",
+      "text": "TODAY: CASH RICH GIANTS"
+    },
+    {
+      "q": "pension",
+      "type": "thing",
+      "at": "pension",
+      "icon": "piggy",
+      "text": "YOUR PENSION OWNS THEM ALL"
+    },
+    {
+      "q": "cash",
+      "type": "thing",
+      "at": "cashes",
+      "icon": "cash",
+      "text": "WHO CASHES IN?"
+    }
+  ],
+  "yt_title": "Trump's memecoin fell 99%. Is AI the next bubble to pop?",
+  "caption": "Trump's coin went from $75 to under a dollar. Anthropic just slid 8% on day two. Is AI next, or is the crash talk overdone?",
+  "description": "Trump's memecoin peaked at $75 and now trades under $1. Anthropic raised $81bn at a $1.5tn valuation, jumped 17%, then slid 8% the next morning.\nThe doom crowd says an AI bust could be worse than 2008. I think that's overdone, but your pension owns the lot. Who do you think cashes in?",
+  "hashtags": [
+    "anthropic",
+    "aibubble",
+    "trump",
+    "nvidia",
+    "stocks",
+    "investing",
+    "stockmarket"
+  ]
+}

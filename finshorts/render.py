@@ -518,6 +518,8 @@ def render(script_path, channel_name):
         raise RuntimeError(f"40s cut would be {dur:.1f}s, over {hi:.0f}s; script too long (aim for 110-125 words)")
     if asmr and not os.environ.get("FINSHORTS_FAKE_TTS"):
         tts.soften(work)
+    if fmt == "whiteboard":
+        return render_whiteboard(sc, ch, channel_name, words, dur, work)
 
     # backgrounds: cut on phrase boundaries in the narration; each visual appears when it is mentioned
     seg_min, seg_max = ST.get("seg", (SEG_MIN, SEG_MAX))
@@ -817,6 +819,15 @@ def render(script_path, channel_name):
                     f"fps={8 / dur:.4f},scale=200:-1,tile=8x1", "-frames:v", "1", "-q:v", "4",
                     str(OUT / f"{vid}_preview.jpg")], check=False)
 
+    finish(sc, ch, channel_name, dur, credits, fmt)
+    print(f"[{vid}] done -> {out_mp4}")
+    return out_mp4
+
+
+def finish(sc, ch, channel_name, dur, credits, fmt):
+    """Write out/<id>.json (upload metadata) and mark the story used."""
+    vid = sc["id"]
+    sd = state_dir(channel_name)
     story = [h.lstrip("#").lower().replace(" ", "") for h in sc.get("hashtags", [])]
     base = ch.get("hashtags_base", [])
     tags = list(dict.fromkeys(story[:8] + base))[:12]   # YouTube ignores all tags past 15
@@ -839,5 +850,43 @@ def render(script_path, channel_name):
     if vid not in {u["id"] if isinstance(u, dict) else u for u in used}:
         used.append({"id": vid, "headline": sc["headline"], "rendered": True})
         write_json(sd / "used.json", used)
+
+
+def render_whiteboard(sc, ch, channel_name, words, dur, work):
+    """Whiteboard style: every frame drawn live by whiteboard.Board (no photo backgrounds)."""
+    from . import whiteboard
+    vid = sc["id"]
+    print(f"[{vid}] whiteboard: planning the board…")
+    board, credits = whiteboard.build(sc, words, dur)
+    print(f"[{vid}] {len(board.scenes)} board scenes at: " + ", ".join(f"{s:.1f}" for s, _ in board.scenes))
+    out_mp4 = OUT / f"{vid}.mp4"
+    cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+           "-r", str(FPS), "-i", "-", "-i", str(work)]
+    music = sorted((Path(__file__).resolve().parent.parent / "assets" / "music").glob("*.mp3"))
+    if music:
+        m = music[hash(vid) % len(music)]
+        cmd += ["-stream_loop", "-1", "-i", str(m), "-filter_complex",
+                "[2:a]volume=0.08[m];[1:a][m]amix=inputs=2:duration=first:dropout_transition=0[a]",
+                "-map", "0:v", "-map", "[a]"]
+    else:
+        cmd += ["-map", "0:v", "-map", "1:a"]
+    cmd += ["-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-tune", "animation",
+            "-c:a", "aac", "-b:a", "160k", "-t", f"{dur:.2f}", "-movflags", "+faststart", str(out_mp4)]
+    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    nframes = int(dur * FPS)
+    print(f"[{vid}] rendering {nframes} frames ({dur:.1f}s)…")
+    for fi in range(nframes):
+        proc.stdin.write(board.frame(fi / FPS).tobytes())
+    proc.stdin.close()
+    if proc.wait() != 0:
+        raise RuntimeError("ffmpeg failed")
+    work.unlink(missing_ok=True)
+    board.cover().save(OUT / f"{vid}_cover.jpg", quality=92)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(out_mp4), "-vf",
+                    f"fps={8 / dur:.4f},scale=200:-1,tile=8x1", "-frames:v", "1", "-q:v", "4",
+                    str(OUT / f"{vid}_preview.jpg")], check=False)
+    global ST
+    ST = {"name": "whiteboard"}
+    finish(sc, ch, channel_name, dur, credits, "whiteboard")
     print(f"[{vid}] done -> {out_mp4}")
     return out_mp4
