@@ -867,8 +867,19 @@
       "youtube"
     ],
     "request_id": "2eb491443a7540c78dc986db116e492b",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "gaIynnnsS2U",
+        "post_url": "https://www.youtube.com/watch?v=gaIynnnsS2U",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-11-21T20:23:04.361Z"
+      }
+    ],
+    "checked_at": "2026-11-21T22:05:18+00:00"
   },
   "41ad7f35d848": {
     "at": "2026-11-21T21:25:49+00:00",
@@ -877,7 +888,18 @@
       "youtube"
     ],
     "request_id": "581695d0fdd344fe976d63afdb3e7952",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "njjcKYGQrgk",
+        "post_url": "https://www.youtube.com/watch?v=njjcKYGQrgk",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-11-21T21:45:05.932Z"
+      }
+    ],
+    "checked_at": "2026-11-21T22:05:18+00:00"
   }
 }
