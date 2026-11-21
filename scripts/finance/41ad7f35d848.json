@@ -1,0 +1,40 @@
+{
+  "id": "41ad7f35d848",
+  "source": "CNBC",
+  "headline": "Warren Buffett quadruples Thanksgiving gifts: A breakdown of how much wealth he's giving away",
+  "url": "https://www.cnbc.com/2026/11/21/warren-buffett-quadruples-thanksgiving-gifts.html",
+  "title_card": "Why did Warren Buffett just quadruple his giving?",
+  "hook_type": "consequence",
+  "analysis_type": "scale",
+  "script": "Warren Buffett is giving his fortune away faster. And the real clue isn't the size of the cheque. It's the timing. This Thanksgiving, Buffett more than quadrupled his donations to four family foundations. The total? Five point five billion dollars. Quick maths. Five point five divided by four is about one point four billion. So last year's gift was smaller than that. Now make it physical. Five point five billion is roughly sixteen dollars for every person in America. Handed out by one man, in one week, before the turkey's even carved. Spent at a million dollars a day, it would last over fifteen years. Here's why the size matters. Buffett has pledged nearly all his wealth to charity, and most of that wealth is Berkshire Hathaway shares. Berkshire sits inside almost every US tracker fund. Got a pension? Then a sliver of what he's handing over is already yours. I think the jump tells you something. Buffett is in his nineties and has already stepped back from running Berkshire. Honestly? This looks like a man speeding up the handover while he can still choose who gets it. My bet is next Thanksgiving's number is bigger again. That's the timing.\nFollow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {"at": "foundations", "big": "4", "small": "family foundations"},
+    {"at": "sixteen", "big": "~$16", "small": "per American"},
+    {"at": "nineties", "big": "90s", "small": "and still giving"}
+  ],
+  "data": [
+    {"at": "billion", "kind": "big", "title": "Buffett's Thanksgiving gifts", "items": [{"label": "to four family foundations", "display": "$5.5bn"}]},
+    {"at": "smaller", "kind": "compare", "title": "Thanksgiving gifts", "items": [{"label": "Last year", "value": 100, "display": "under $1.4bn"}, {"label": "This year", "value": 400, "display": "$5.5bn"}]},
+    {"at": "fifteen", "kind": "big", "title": "At $1m a day it lasts", "items": [{"label": "years", "display": "15+"}]}
+  ],
+  "punch": [
+    {"at": "faster", "text": "FASTER."},
+    {"at": "physical", "text": "MAKE IT REAL"},
+    {"at": "handover", "text": "THE HANDOVER"}
+  ],
+  "visuals": [
+    {"q": "Warren Buffett", "type": "person", "at": "Warren"},
+    {"q": "Thanksgiving turkey dinner", "type": "thing", "at": "Thanksgiving"},
+    {"q": "dollar bills stack", "type": "thing", "at": "dollars"},
+    {"q": "American flag crowd", "type": "thing", "at": "America"},
+    {"q": "Berkshire Hathaway", "type": "entity", "at": "pledged"},
+    {"q": "Berkshire Hathaway annual meeting Omaha", "type": "place", "at": "tracker"},
+    {"q": "pension savings jar coins", "type": "thing", "at": "pension"},
+    {"q": "Warren Buffett Berkshire meeting", "type": "person", "at": "nineties"},
+    {"q": "Omaha Nebraska skyline", "type": "place", "at": "bet"}
+  ],
+  "yt_title": "Warren Buffett just gave away $5.5bn in one Thanksgiving",
+  "caption": "Buffett more than quadrupled his Thanksgiving gift to $5.5bn. The number is big, the timing is the interesting bit.",
+  "description": "Buffett more than quadrupled his Thanksgiving gift this year, $5.5bn split across four family foundations.\nThat's about $16 for every American, from one man in one week. Is he speeding up the handover, or is this just Buffett being Buffett?",
+  "hashtags": ["warrenbuffett", "berkshirehathaway", "buffett", "philanthropy", "investing", "business", "stocks"]
+}
