@@ -1,0 +1,43 @@
+{
+  "id": "dc970c88db82",
+  "source": "CNBC",
+  "headline": "Nvidia stock plunges 14%, wraps up longest weekly losing streak since 2008 financial crisis",
+  "url": "https://www.cnbc.com/2026/11/20/nvidias-7-week-losing-streak-is-longest-since-2008-financial-crisis.html",
+  "figures_source": "Other facts from same-day candidates: 216ce7678f97 (FT, US tech stocks in bear market, worst week since Covid, Anthropic and Nvidia tumble on AI spending fears), 62d012cbeab2 (CNBC, former Nvidia CEO Jensen Huang), fd2811614640 (Guardian, investors question huge sums poured into AI buildout), ce9fd7efc3bc (CNBC, record IPO)",
+  "title_card": "Is Nvidia's crash the end of the AI boom?",
+  "hook_type": "contrarian",
+  "analysis_type": "history",
+  "script": "Jensen Huang is gone, and Nvidia just cracked. Everyone's calling it the end of AI. History disagrees. Nvidia stock plunged fourteen percent this week. That wraps up its longest weekly losing streak since the 2008 financial crisis. Once the most valuable company on Earth, it now ranks fourth. Apple, Microsoft and Alphabet are all ahead of it. And it dragged the whole sector down. US tech stocks fell into a bear market, their worst week since the Covid crash. Anthropic tumbled too, days after its record listing. Why? Investors doubt the giant sums being poured into AI. Now the history lesson. After the 2008 crash, and again after Covid, the strongest companies came back. The weakest never did. The panic wasn't the end. It was the sorting. Nvidia's leadership crisis is real, but the demand for its chips didn't vanish in a week. I think this is a shakeout, not a collapse. I'd change my mind if the biggest AI spenders start cutting their budgets. And this is already your problem. If you hold a tracker fund or a pension, you own Nvidia whether you chose it or not. So is the AI boom over? Not yet. The bill just arrived. Follow for tomorrow's market story in sixty seconds.",
+  "data": [
+    {"at": "plunged", "kind": "stock", "title": "Nvidia shares this week", "items": [{"label": "weekly move", "value": -14, "display": "-14%"}]},
+    {"at": "fourth", "kind": "compare", "title": "Most valuable companies now", "items": [{"label": "Apple", "value": 4, "display": "1st"}, {"label": "Microsoft", "value": 3, "display": "2nd"}, {"label": "Alphabet", "value": 2, "display": "3rd"}, {"label": "Nvidia", "value": 1, "display": "4th"}]},
+    {"at": "bear", "kind": "big", "title": "US tech stocks", "items": [{"label": "worst week since Covid", "display": "BEAR MARKET"}]}
+  ],
+  "punch": [
+    {"at": "sorting", "text": "THE SORTING"},
+    {"at": "shakeout", "text": "SHAKEOUT."},
+    {"at": "arrived", "text": "THE BILL"}
+  ],
+  "callouts": [
+    {"at": "streak", "big": "SINCE 2008", "small": "longest losing streak"},
+    {"at": "Anthropic", "big": "AI ROUT", "small": "Anthropic tumbles too"},
+    {"at": "pension", "big": "YOU OWN IT", "small": "via trackers + pensions"}
+  ],
+  "visuals": [
+    {"q": "Jensen Huang", "type": "person", "at": "Jensen"},
+    {"q": "Nvidia headquarters", "type": "entity", "at": "Nvidia"},
+    {"q": "stock market chart red", "type": "thing", "at": "plunged"},
+    {"q": "Apple Park", "type": "entity", "at": "Apple"},
+    {"q": "Microsoft", "type": "entity", "at": "Microsoft"},
+    {"q": "Wall Street sign New York", "type": "place", "at": "tech"},
+    {"q": "Anthropic", "type": "entity", "at": "Anthropic"},
+    {"q": "data center servers", "type": "thing", "at": "AI"},
+    {"q": "trading floor", "type": "thing", "at": "panic"},
+    {"q": "graphics processing unit chip", "type": "thing", "at": "chips"},
+    {"q": "dollar bills stack", "type": "thing", "at": "pension"}
+  ],
+  "yt_title": "Nvidia just fell to 4th. Is the AI boom over?",
+  "caption": "Nvidia down 14% in a week and its longest losing run since 2008. Shakeout or the start of the AI bust? I know which way I lean.",
+  "description": "Nvidia dropped 14% this week, its longest losing streak since 2008, and it's now only the 4th most valuable company.\nTech's in a bear market but I reckon this is a shakeout, not the end. If you've got a pension you own a slice of this either way. Shakeout or bust?",
+  "hashtags": ["nvidia", "jensenhuang", "aibubble", "techstocks", "anthropic", "stocks", "investing"]
+}
