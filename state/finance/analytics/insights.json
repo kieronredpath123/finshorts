@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-21T13:00:41+00:00",
+  "updated": "2026-11-21T16:48:55+00:00",
   "monetisation": {
     "youtube": {
       "label": "YouTube Partner Program (Shorts route)",
       "followers": 20.0,
       "followers_goal": 1000,
       "followers_word": "subscribers",
-      "views": 8290.0,
+      "views": 8375.0,
       "views_goal": 10000000,
       "window_days": 90,
       "views_source": "sum of our videos' views; channel totals lag a few days",
@@ -19,7 +19,7 @@
       "followers": 5.0,
       "followers_goal": 10000,
       "followers_word": "followers",
-      "views": 4578.0,
+      "views": 4618.0,
       "views_goal": 100000,
       "window_days": 30,
       "views_source": "sum of our videos' views; channel totals lag a few days",
@@ -31,13 +31,13 @@
   "platforms": {
     "tiktok": {
       "videos": 18,
-      "mature_videos": 15,
-      "avg_views_48h": 293.53333333333336,
+      "mature_videos": 16,
+      "avg_views_48h": 279.75,
       "format": [
         {
           "value": "standard",
-          "avg_views": 309,
-          "n": 12
+          "avg_views": 291,
+          "n": 13
         },
         {
           "value": "asmr",
@@ -50,6 +50,11 @@
           "value": "question",
           "avg_views": 294,
           "n": 15
+        },
+        {
+          "value": "statement",
+          "avg_views": 73,
+          "n": 1
         }
       ],
       "hook_type": [
@@ -75,8 +80,8 @@
         },
         {
           "value": "consequence",
-          "avg_views": 232,
-          "n": 3
+          "avg_views": 192,
+          "n": 4
         },
         {
           "value": "question",
@@ -99,13 +104,18 @@
           "value": "history",
           "avg_views": 246,
           "n": 2
+        },
+        {
+          "value": "bull_bear",
+          "avg_views": 73,
+          "n": 1
         }
       ],
       "source": [
         {
           "value": "The Guardian",
-          "avg_views": 482,
-          "n": 2
+          "avg_views": 346,
+          "n": 3
         },
         {
           "value": "CNBC",
@@ -168,16 +178,6 @@
           "value": "billion",
           "avg_views": 289,
           "n": 3
-        },
-        {
-          "value": "ceo",
-          "avg_views": 281,
-          "n": 1
-        },
-        {
-          "value": "nvidia",
-          "avg_views": 270,
-          "n": 2
         },
         {
           "value": "bank of england",
@@ -250,6 +250,16 @@
           "n": 3
         },
         {
+          "value": "nvidia",
+          "avg_views": 204,
+          "n": 3
+        },
+        {
+          "value": "ceo",
+          "avg_views": 177,
+          "n": 2
+        },
+        {
           "value": "ipo",
           "avg_views": 173,
           "n": 3
@@ -297,11 +307,6 @@
           "n": 3
         },
         {
-          "value": "ice",
-          "avg_views": 259,
-          "n": 1
-        },
-        {
           "value": "mint",
           "avg_views": 246,
           "n": 3
@@ -310,14 +315,14 @@
           "value": "asmr",
           "avg_views": 233,
           "n": 3
+        },
+        {
+          "value": "ice",
+          "avg_views": 166,
+          "n": 2
         }
       ],
       "slot": [
-        {
-          "value": "17:00",
-          "avg_views": 424,
-          "n": 2
-        },
         {
           "value": "12:00",
           "avg_views": 367,
@@ -327,6 +332,11 @@
           "value": "20:00",
           "avg_views": 339,
           "n": 1
+        },
+        {
+          "value": "17:00",
+          "avg_views": 307,
+          "n": 3
         },
         {
           "value": "22:00",
@@ -378,14 +388,14 @@
       ],
       "bottom": [
         {
-          "id": "4c9b2bfe3c7c",
-          "headline": "Meta pauses plans to create non-voting share class after investor lawsuit",
-          "views_48h": 228.0
-        },
-        {
           "id": "9d49be1cb8e6",
           "headline": "Diamondback strikes $5bn deal to expand drilling in oil-rich Permian Basin",
           "views_48h": 88.0
+        },
+        {
+          "id": "673fe163ae2a",
+          "headline": "Nvidia approaches Arm boss Rene Haas in search for new CEO",
+          "views_48h": 73.0
         },
         {
           "id": "c6390a45896e",
@@ -420,11 +430,11 @@
       "length_test": {
         "40s": {
           "n": 2,
-          "settled": 1,
+          "settled": 2,
           "views": 341.0,
           "followers": 0,
-          "median_views_48h": 268.0,
-          "avg_views_48h": 268.0,
+          "median_views_48h": 170.5,
+          "avg_views_48h": 170.5,
           "avg_watch_pct": 0.19679918873188934,
           "median_avg_watch_s": 8.32,
           "full_watch": 0.0368,
@@ -449,13 +459,13 @@
       }
     },
     "youtube": {
-      "videos": 32,
+      "videos": 33,
       "mature_videos": 26,
-      "avg_views_48h": 276.6923076923077,
+      "avg_views_48h": 277.15384615384613,
       "format": [
         {
           "value": "standard",
-          "avg_views": 309,
+          "avg_views": 310,
           "n": 23
         },
         {
@@ -479,7 +489,7 @@
         },
         {
           "value": "question",
-          "avg_views": 396,
+          "avg_views": 398,
           "n": 4
         },
         {
@@ -506,12 +516,12 @@
         },
         {
           "value": "myth",
-          "avg_views": 945,
+          "avg_views": 947,
           "n": 1
         },
         {
           "value": "history",
-          "avg_views": 778,
+          "avg_views": 784,
           "n": 2
         },
         {
@@ -533,7 +543,7 @@
         },
         {
           "value": "BBC",
-          "avg_views": 655,
+          "avg_views": 654,
           "n": 2
         },
         {
@@ -543,7 +553,7 @@
         },
         {
           "value": "FT",
-          "avg_views": 104,
+          "avg_views": 106,
           "n": 7
         },
         {
@@ -555,22 +565,22 @@
       "topics": [
         {
           "value": "record",
-          "avg_views": 1222,
+          "avg_views": 1221,
           "n": 1
         },
         {
           "value": "musk",
-          "avg_views": 1222,
+          "avg_views": 1221,
           "n": 1
         },
         {
           "value": "elon",
-          "avg_views": 1222,
+          "avg_views": 1221,
           "n": 1
         },
         {
           "value": "us",
-          "avg_views": 1222,
+          "avg_views": 1221,
           "n": 1
         },
         {
@@ -590,7 +600,7 @@
         },
         {
           "value": "stock",
-          "avg_views": 945,
+          "avg_views": 947,
           "n": 1
         },
         {
@@ -610,12 +620,12 @@
         },
         {
           "value": "lawsuit",
-          "avg_views": 528,
+          "avg_views": 540,
           "n": 1
         },
         {
           "value": "plunge",
-          "avg_views": 488,
+          "avg_views": 489,
           "n": 2
         },
         {
@@ -635,12 +645,12 @@
         },
         {
           "value": "meta",
-          "avg_views": 266,
+          "avg_views": 272,
           "n": 2
         },
         {
           "value": "investor",
-          "avg_views": 249,
+          "avg_views": 253,
           "n": 3
         },
         {
@@ -777,7 +787,7 @@
         },
         {
           "value": "mint",
-          "avg_views": 524,
+          "avg_views": 528,
           "n": 3
         },
         {
@@ -819,7 +829,7 @@
         },
         {
           "value": "12:00",
-          "avg_views": 346,
+          "avg_views": 348,
           "n": 5
         },
         {
@@ -847,7 +857,7 @@
         {
           "id": "253230d17cbe",
           "headline": "Elon Musk says record $446m spending on US midterms was 'pretty foolish'",
-          "views_48h": 1222.0
+          "views_48h": 1221.0
         },
         {
           "id": "414530abb664",
@@ -867,7 +877,7 @@
         {
           "id": "71fe76ed06ab",
           "headline": "SoftBank plunges over 16% as AI sell-off hits Asian tech stocks following Anthropic debut",
-          "views_48h": 945.0
+          "views_48h": 947.0
         }
       ],
       "bottom": [
