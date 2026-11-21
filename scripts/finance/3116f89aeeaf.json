@@ -1,0 +1,102 @@
+{
+  "id": "3116f89aeeaf",
+  "source": "CNBC",
+  "headline": "Trump says he discussed Jensen Huang with Xi; Bessent tells CNBC Nvidia chip export policy is unchanged",
+  "url": "https://www.cnbc.com/2026/11/20/treasury-secretary-scott-bessent.html",
+  "figures_source": "Nvidia's longest weekly losing streak since 2008 is from same-day candidate 0382cab26d50 (CNBC, Anthropic's record IPO collides with tech's worst week on Wall Street since 2020).",
+  "opener": "statement",
+  "length": 40,
+  "title_card": "Trump just raised Jensen Huang with Xi Jinping",
+  "hook_type": "contrarian",
+  "analysis_type": "prediction",
+  "script": "Donald Trump just put Jensen Huang on the table with Xi Jinping. Yet chip rules haven't moved an inch. Trump says he discussed the ousted Nvidia boss with China's president. Scott Bessent says Huang never came up in his own China talks. And chip export rules? Unchanged. So who do you believe? Here's my bet. Nothing moves on chips before Christmas. Huang stays a talking point, not a policy. A new export rule this winter means I called it wrong. Now your money. Nvidia just finished its longest weekly losing streak since two thousand eight. Your US tracker fund holds plenty of Nvidia. Mixed signals from Washington keep that slide alive. Calm words, nervous shares. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {
+      "at": "discussed",
+      "big": "HUANG",
+      "small": "raised with Xi, says Trump"
+    },
+    {
+      "at": "Unchanged",
+      "big": "UNCHANGED",
+      "small": "chip export policy"
+    },
+    {
+      "at": "tracker",
+      "big": "YOUR FUND",
+      "small": "Nvidia is a top holding"
+    }
+  ],
+  "data": [
+    {
+      "at": "streak",
+      "kind": "stock",
+      "title": "Nvidia shares",
+      "items": [
+        {
+          "value": -5,
+          "display": "WORST SINCE 2008"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "believe",
+      "text": "WHO'S RIGHT?"
+    },
+    {
+      "at": "nervous",
+      "text": "NERVOUS SHARES"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Donald Trump official portrait",
+      "type": "person",
+      "at": "Donald"
+    },
+    {
+      "q": "Jensen Huang",
+      "type": "person",
+      "at": "Jensen"
+    },
+    {
+      "q": "Xi Jinping",
+      "type": "person",
+      "at": "Xi"
+    },
+    {
+      "q": "Scott Bessent",
+      "type": "person",
+      "at": "Scott"
+    },
+    {
+      "q": "Nvidia",
+      "type": "entity",
+      "at": "chip"
+    },
+    {
+      "q": "New York Stock Exchange",
+      "type": "place",
+      "at": "losing"
+    },
+    {
+      "q": "White House",
+      "type": "gov",
+      "at": "Washington"
+    }
+  ],
+  "yt_title": "Trump raised Jensen Huang with Xi. Chip rules didn't move",
+  "caption": "Trump says he raised Jensen Huang with Xi. Bessent says chip rules haven't moved. Nvidia shares didn't love the mixed messages.",
+  "description": "Trump says Jensen Huang came up with Xi, Bessent says it didn't in his talks and chip export rules are the same.\nNvidia just had its worst losing run since 2008. Does Washington ever change course on chips, or is this all noise?",
+  "hashtags": [
+    "trump",
+    "jensenhuang",
+    "nvidia",
+    "xijinping",
+    "chips",
+    "china",
+    "stocks"
+  ]
+}
