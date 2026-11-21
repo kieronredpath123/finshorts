@@ -26,12 +26,15 @@ All four are about the biggest names in the world. Same-day videos without a meg
 ## TikTok (still the weak platform)
 - About 250 views per video and it stops there: roughly half of viewers are gone by second 2
   (median 2s hold 49%, average watch 7-12s). The first two seconds matter more than anything else.
-- The first 40-second cut (Trump/Fed, 19 Nov) held 60% at 2s, the best of the last six. One video: too early.
 - Same rules: mega name in the first words, their face as frame one.
 
 ## Experiments running
 - TikTok 40s vs 60s+ length test until 19 Dec (follow `python run.py plan`). Don't change lengths by hand.
 
-Too early to call: hook type (every type has 2-4 videos and the winners use four different types),
-posting hour, and analysis angle (only started 19 Nov). YouTube retention figures for the 19 Nov videos
-haven't arrived yet (YouTube reports them 2-3 days late).
+## Update 21 Nov (views dipping; from the 16:48 UTC report)
+- YouTube: today's starters are slow. Nvidia-fell-to-4th (no face) 82 views after 7h, Zuckerberg's $300 gadget 4
+  after 5h, GTA 6 again (last GTA got 87). The 19-20 Nov mega-name videos did 540-1,221.
+- TikTok: last three at 59-73 views vs ~250 before; account impressions grew only +82 on 20-21 Nov.
+- Pick a famous PERSON in a power fight or high-stakes move (Trump, Huang, Musk, Xi, Putin, Zuckerberg vs
+  regulators), not a product, a game or a share-price move on its own. A "record" number is not enough.
+- Avoid: gadget/product launches, video games, "X stock fell" with no person (GTA 87, gadget 4, Nvidia 4th 82).
