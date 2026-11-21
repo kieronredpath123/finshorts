@@ -1,0 +1,42 @@
+{
+  "id": "b0341a0ae375",
+  "source": "The Verge",
+  "headline": "Meta’s Muse Charm might cost $300",
+  "url": "https://www.theverge.com/tech/1038087/meta-muse-charm-ai-price",
+  "figures_source": "Bear market context from same-day candidate 216ce7678f97 (FT, US tech stocks plunge into bear market in worst week since Covid-19 crisis, fears over the AI spending boom). $25 a month = $300 / 12.",
+  "title_card": "Who is Zuckerberg's $300 AI gadget really for?",
+  "hook_type": "you",
+  "analysis_type": "bull_bear",
+  "script": "Mark Zuckerberg wants three hundred dollars of your Christmas money. And the gadget is the least interesting part. Meta is reportedly planning to price the Muse Charm at three hundred dollars. It's a little gadget with a screen for chatting with your Muse AI agent. Zuckerberg revealed it earlier this year. He said it should ship in time for the holidays in December. US tech stocks just fell into a bear market. Investors are spooked by how much big tech is pouring into AI. So Meta needs to show that spending can actually earn money. A gadget people pay for is the simplest proof. The bull case: millions unwrap one, chat every day, and AI finally has a price tag. The bear case: it joins the Humane AI Pin in the drawer of forgotten AI gadgets by February. Honestly? I lean bear. Your phone already chats with AI for free. Three hundred dollars is twenty five dollars a month for a year. And you're paying for Meta's AI bet either way. Got a tracker fund or pension? Then a slice of Meta is already yours. So who is the Charm really for? Not you. It's for Wall Street. Follow for tomorrow's market story in sixty seconds.",
+  "data": [
+    {"at": "price", "kind": "big", "title": "Muse Charm price (reported)", "items": [{"label": "per gadget", "display": "$300"}]},
+    {"at": "bear", "kind": "big", "title": "US tech stocks", "items": [{"label": "worst week since Covid", "display": "BEAR MARKET"}]},
+    {"at": "month", "kind": "compare", "title": "What $300 really costs", "items": [{"label": "Upfront", "value": 300, "display": "$300"}, {"label": "Per month, 1 year", "value": 25, "display": "$25"}]}
+  ],
+  "punch": [
+    {"at": "proof", "text": "PROOF."},
+    {"at": "drawer", "text": "THE DRAWER"},
+    {"at": "Street", "text": "WALL STREET"}
+  ],
+  "callouts": [
+    {"at": "screen", "big": "AI GADGET", "small": "chats with Muse AI"},
+    {"at": "December", "big": "DEC 2026", "small": "holiday launch target"},
+    {"at": "pension", "big": "YOU OWN IT", "small": "via trackers + pensions"}
+  ],
+  "visuals": [
+    {"q": "Mark Zuckerberg", "type": "person", "at": "Mark"},
+    {"q": "Meta Platforms headquarters", "type": "entity", "at": "Meta"},
+    {"q": "small touchscreen gadget", "type": "thing", "at": "gadget"},
+    {"q": "Christmas gift box", "type": "thing", "at": "holidays"},
+    {"q": "Wall Street sign New York", "type": "place", "at": "stocks"},
+    {"q": "data center servers", "type": "thing", "at": "pouring"},
+    {"q": "Humane AI Pin", "type": "thing", "at": "Humane"},
+    {"q": "smartphone in hand", "type": "thing", "at": "phone"},
+    {"q": "dollar bills stack", "type": "thing", "at": "twenty"},
+    {"q": "New York Stock Exchange", "type": "place", "at": "Wall"}
+  ],
+  "yt_title": "Zuckerberg's $300 AI gadget isn't really for you",
+  "caption": "Meta reportedly wants $300 for a little screen you talk to. I think the real customer here is Wall Street, not you.",
+  "description": "Meta's Muse Charm is reportedly going to cost $300 and Zuckerberg wants it out for the holidays.\nWith tech in a bear market over AI spending, this feels more like a pitch to investors than to shoppers. Would you actually buy one?",
+  "hashtags": ["markzuckerberg", "meta", "ai", "gadgets", "tech", "techstocks", "business"]
+}
