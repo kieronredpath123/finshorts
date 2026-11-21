@@ -1,0 +1,118 @@
+{
+  "id": "62d012cbeab2",
+  "source": "CNBC",
+  "headline": "Jensen Huang to testify publicly before Senate banking panel, Chairman Scott says",
+  "url": "https://www.cnbc.com/2026/11/20/jensen-huang-nvidia-senate-testimony.html",
+  "title_card": "Why is Jensen Huang facing the Senate in public?",
+  "hook_type": "question",
+  "analysis_type": "history",
+  "script": "Why would Jensen Huang face the Senate in public? He doesn't even run Nvidia anymore. And the people with most at stake won't be in the room. Senate banking chairman Tim Scott says the former Nvidia chief will testify publicly. Huang has faced a flurry of criticism on Capitol Hill over his alleged involvement with a suspected Chinese spy. Why a banking panel? Because this stopped being a tech story. It's chips, China, and who knew what. This has happened before. In twenty eighteen, Mark Zuckerberg sat in front of senators after the Cambridge Analytica scandal. Everyone expected a bloodbath. Instead, half the questions showed senators barely understood Facebook, and its shares actually rose while he spoke. Will Huang get off that lightly? Honestly, I doubt it. Zuckerberg still ran Facebook. Huang has no job left to protect, so he has more reason to talk. That's the risk. Every answer lands on a company he no longer controls. Nvidia is one of the biggest holdings in most US tracker funds. So if you have a pension, you own a slice of whatever he says under oath. That's who's really in the room.\nFollow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {
+      "at": "Scott",
+      "big": "PUBLIC",
+      "small": "Senate banking hearing"
+    },
+    {
+      "at": "eighteen",
+      "big": "2018",
+      "small": "Zuckerberg's hearing"
+    },
+    {
+      "at": "tracker",
+      "big": "NVIDIA",
+      "small": "in most US trackers"
+    }
+  ],
+  "data": [
+    {
+      "at": "rose",
+      "kind": "stock",
+      "title": "Facebook shares, 2018 hearing",
+      "items": [
+        {
+          "value": 5,
+          "display": "ROSE"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "chips",
+      "text": "CHIPS. CHINA."
+    },
+    {
+      "at": "doubt",
+      "text": "I DOUBT IT"
+    },
+    {
+      "at": "oath",
+      "text": "UNDER OATH"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Jensen Huang",
+      "type": "person",
+      "at": "Jensen"
+    },
+    {
+      "q": "Nvidia headquarters",
+      "type": "entity",
+      "at": "Nvidia"
+    },
+    {
+      "q": "Tim Scott official portrait",
+      "type": "person",
+      "at": "Scott"
+    },
+    {
+      "q": "United States Capitol",
+      "type": "gov",
+      "at": "Capitol"
+    },
+    {
+      "q": "computer chip",
+      "type": "thing",
+      "at": "chips"
+    },
+    {
+      "q": "Mark Zuckerberg",
+      "type": "person",
+      "at": "Zuckerberg"
+    },
+    {
+      "q": "United States Senate hearing room",
+      "type": "gov",
+      "at": "senators"
+    },
+    {
+      "q": "Facebook",
+      "type": "entity",
+      "at": "Facebook"
+    },
+    {
+      "q": "Jensen Huang Nvidia keynote",
+      "type": "person",
+      "at": "Huang"
+    },
+    {
+      "q": "piggy bank savings",
+      "type": "thing",
+      "at": "pension"
+    }
+  ],
+  "yt_title": "Jensen Huang is heading to the Senate, in public",
+  "caption": "Zuckerberg walked out of his Senate hearing with Facebook shares up. Huang has a lot less to protect.",
+  "description": "Jensen Huang is going to testify in public before the Senate banking committee, and he's not even Nvidia's boss anymore.\nLast time a tech giant did this, Zuckerberg got an easy ride. Do you think Huang gets the same?",
+  "hashtags": [
+    "jensenhuang",
+    "nvidia",
+    "senate",
+    "chips",
+    "zuckerberg",
+    "stocks",
+    "tech"
+  ]
+}
