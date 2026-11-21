@@ -1,0 +1,44 @@
+{
+  "id": "4fa85ae7ae72",
+  "source": "BBC",
+  "headline": "Trump threatens ban on US firms building AI data centres overseas",
+  "url": "https://www.bbc.co.uk/news/articles/cmde1lw9y54ko?at_medium=RSS&at_campaign=rss",
+  "figures_source": "Bear market / worst week since Covid context from same-day candidate 216ce7678f97 (FT, US tech stocks plunge into bear market in worst week since Covid-19 crisis, fears over the AI spending boom).",
+  "opener": "statement",
+  "length": 60,
+  "title_card": "Trump just threatened to ban AI data centres abroad",
+  "hook_type": "consequence",
+  "analysis_type": "ripple",
+  "script": "Donald Trump just threatened America's AI giants. And the bill might land on your doorstep, not theirs. The president says he could ban US firms from building AI data centres overseas. He gave almost no detail. He even said parts of his own team were hearing it for the first time. So is this real policy, or a bargaining chip? Follow the chain if it's real. First, every new American AI server farm gets built at home. Second, those buildings swallow huge amounts of electricity, water and land. Third, power demand jumps in the same towns where people live. When demand jumps, prices tend to follow. Your energy bill joins the AI race. Fourth, building only in America is slower and dearer, so the AI boom costs even more. And investors are terrified of that price tag. Tech shares just hit bear market territory after their worst week since Covid. Honestly? I think this is a negotiating threat first, aimed at countries chasing American investment. My bet is it softens into tax breaks for building at home. A signed order would prove me wrong. Until then, the giants pay in uncertainty. You might pay at the meter, and that's the real cost. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {"at": "ban", "big": "BAN?", "small": "US AI data centres abroad"},
+    {"at": "detail", "big": "NO DETAIL", "small": "team heard it first time"},
+    {"at": "electricity", "big": "POWER", "small": "AI's hidden appetite"},
+    {"at": "Covid", "big": "WORST WEEK", "small": "since Covid"}
+  ],
+  "data": [
+    {"at": "bear", "kind": "stock", "title": "US tech stocks", "items": [{"value": -5, "display": "BEAR MARKET"}]}
+  ],
+  "punch": [
+    {"at": "chip", "text": "BARGAINING CHIP"},
+    {"at": "bill", "text": "YOUR BILL"},
+    {"at": "meter", "text": "AT THE METER"}
+  ],
+  "visuals": [
+    {"q": "Donald Trump official portrait", "type": "person", "at": "Donald"},
+    {"q": "White House", "type": "gov", "at": "president"},
+    {"q": "data center server room", "type": "thing", "at": "overseas"},
+    {"q": "Trump speaking press conference", "type": "gov", "at": "team"},
+    {"q": "server racks", "type": "thing", "at": "server"},
+    {"q": "electricity pylons", "type": "thing", "at": "swallow"},
+    {"q": "power plant cooling towers", "type": "thing", "at": "demand"},
+    {"q": "electricity meter", "type": "thing", "at": "energy"},
+    {"q": "construction site crane", "type": "thing", "at": "slower"},
+    {"q": "New York Stock Exchange", "type": "place", "at": "investors"},
+    {"q": "Trump signing executive order", "type": "gov", "at": "signed"}
+  ],
+  "yt_title": "Trump wants to keep America's AI data centres at home",
+  "caption": "Trump wants AI data centres kept in America. Guess who might end up paying for the electricity.",
+  "description": "Trump floated banning US companies from building AI data centres abroad, and even his own team sounded surprised.\nIf it happens those power-hungry buildings come home, and somebody pays for the electricity. Real policy or just leverage?",
+  "hashtags": ["trump", "datacenters", "ai", "electricity", "bigtech", "stocks", "business"]
+}
