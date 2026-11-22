@@ -1,0 +1,129 @@
+{
+  "id": "f1c7ef38a91f",
+  "source": "TechCrunch",
+  "headline": "Startup sues Apple in India over tap-to-share contacts feature",
+  "url": "https://techcrunch.com/2026/11/20/startup-sues-apple-in-india-over-tap-to-share-contacts-feature/",
+  "title_card": "Why could a tiny startup block Apple's iPhones in India?",
+  "hook_type": "consequence",
+  "analysis_type": "scale",
+  "script": "Apple could see iPhone imports into India blocked. And the threat isn't a government. It's one small startup. A US startup is suing Apple in India over the tap-to-share contacts feature. It wants one hundred and sixty-two million dollars in damages. It also wants an injunction hitting iPhone and Apple Watch imports into India. That second part is the real weapon. One hundred and sixty-two million sounds enormous. For Apple, it's roughly a few hours of sales. An import block is a different animal. India is widely seen as Apple's next big growth market. Lose access there, even for a few weeks, and investors notice fast. Honestly? I think the damages figure is a bargaining chip. Small firms suing giants usually want a settlement. The injunction is the pressure that makes a cheque easier to sign. Got a tracker fund? Then you own a slice of Apple. A drawn-out fight in a market it's betting on is a risk you're quietly carrying. My bet is this settles before a single iPhone gets stopped at a border. If a judge grants that injunction early, I'm wrong. So who's really holding the cards? Not Apple. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {
+      "at": "startup",
+      "big": "LAWSUIT",
+      "small": "filed in India"
+    },
+    {
+      "at": "weapon",
+      "big": "BAN?",
+      "small": "iPhone + Watch imports"
+    },
+    {
+      "at": "settlement",
+      "big": "SETTLE",
+      "small": "the usual endgame"
+    }
+  ],
+  "data": [
+    {
+      "at": "damages",
+      "kind": "big",
+      "title": "Damages sought from Apple",
+      "items": [
+        {
+          "label": "claimed by a US startup",
+          "display": "$162m"
+        }
+      ]
+    },
+    {
+      "at": "Watch",
+      "kind": "big",
+      "title": "Imports the injunction targets",
+      "items": [
+        {
+          "label": "iPhone + Apple Watch",
+          "display": "2"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "animal",
+      "text": "DIFFERENT"
+    },
+    {
+      "at": "cheque",
+      "text": "PAY UP"
+    },
+    {
+      "at": "wrong",
+      "text": "PROVE ME WRONG"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Apple Park",
+      "type": "entity",
+      "at": "Apple"
+    },
+    {
+      "q": "iPhone",
+      "type": "thing",
+      "at": "iPhone"
+    },
+    {
+      "q": "India Gate New Delhi",
+      "type": "place",
+      "at": "India"
+    },
+    {
+      "q": "smartphones side by side",
+      "type": "thing",
+      "at": "tap-to-share"
+    },
+    {
+      "q": "dollar bills stack",
+      "type": "thing",
+      "at": "dollars"
+    },
+    {
+      "q": "Apple Watch",
+      "type": "thing",
+      "at": "Watch"
+    },
+    {
+      "q": "Apple BKC Mumbai store",
+      "type": "entity",
+      "at": "growth"
+    },
+    {
+      "q": "judge gavel",
+      "type": "thing",
+      "at": "settlement"
+    },
+    {
+      "q": "stock market screen",
+      "type": "thing",
+      "at": "tracker"
+    },
+    {
+      "q": "cargo containers port",
+      "type": "thing",
+      "at": "border"
+    }
+  ],
+  "yt_title": "A tiny startup wants iPhones blocked in India",
+  "caption": "A US startup wants $162m from Apple and a block on iPhone imports into India. The money isn't the scary part.",
+  "description": "A US startup is suing Apple in India over the tap-to-share contacts thing, $162m plus a push to hit iPhone and Watch imports.\nThe cash is pocket change for Apple. The import block isn't. Settle or fight, what would you do?",
+  "hashtags": [
+    "apple",
+    "iphone",
+    "india",
+    "lawsuit",
+    "tech",
+    "business",
+    "stocks"
+  ]
+}
