@@ -1,0 +1,35 @@
+{
+ "id": "d33170f1159c",
+ "source": "FT",
+ "headline": "Jamie Dimon vows to claw back ‘unfair’ UK bank tax",
+ "url": "https://www.ft.com/content/4dd143d0-0b10-4bb8-ac15-e04702fa8b9a?syn-25a6b1a6=1",
+ "title_card": "Who really pays for Jamie Dimon's tax fight?",
+ "hook_type": "question",
+ "analysis_type": "follow_money",
+ "script": "Jamie Dimon is picking a fight with Britain. And the bill could land somewhere you didn't expect. The JPMorgan boss says a UK bank tax rise is unfair. The government announced the increase last month. Dimon's answer? He'll find ways to claw it back. So how does a bank claw back a tax? A tax is a cost, like rent or wages. Banks rarely swallow costs. They pass them along. Who pays? First in line, the Treasury, which wants more from banks. Second, JPMorgan's British arm, which now has to find savings. Third, the part nobody puts in a press release: customers and staff. Offsetting a tax usually means stingier savings rates, pricier loans, fewer hires, or work quietly moved abroad. Britain started leaning on banks after the two thousand eight crash, when taxpayers bailed them out. The idea was payback. Honestly? I think Dimon holds the stronger hand. JPMorgan can move jobs to Paris or Frankfurt faster than London can replace them. My bet is the government softens this within a year. If the other big banks stay quiet and just pay, I've got it wrong. Because when a banker calls a tax unfair, he's telling you who pays. Follow for tomorrow's market story in sixty seconds.",
+ "callouts": [
+  {"at": "increase", "big": "TAX RISE", "small": "announced last month"},
+  {"at": "crash", "big": "2008", "small": "taxpayers bailed banks out"},
+  {"at": "year", "big": "< 1 YEAR", "small": "my bet: it gets softened"}
+ ],
+ "punch": [
+  {"at": "along", "text": "PASSED ON."},
+  {"at": "hand", "text": "DIMON'S HAND"}
+ ],
+ "visuals": [
+  {"q": "Jamie Dimon", "type": "person", "at": "Jamie"},
+  {"q": "JPMorgan Chase", "type": "entity", "at": "JPMorgan"},
+  {"q": "Houses of Parliament London", "type": "place", "at": "government"},
+  {"q": "calculator receipt", "type": "thing", "at": "cost"},
+  {"q": "HM Treasury building London", "type": "place", "at": "Treasury"},
+  {"q": "JPMorgan Canary Wharf London", "type": "entity", "at": "British"},
+  {"q": "bank savings passbook", "type": "thing", "at": "savings"},
+  {"q": "Lehman Brothers headquarters", "type": "place", "at": "crash"},
+  {"q": "Frankfurt banking district skyline", "type": "place", "at": "Frankfurt"},
+  {"q": "City of London skyline", "type": "place", "at": "unfair"}
+ ],
+ "yt_title": "Jamie Dimon says Britain's bank tax is unfair",
+ "caption": "Jamie Dimon wants his UK bank tax back. Banks don't eat costs, so guess who ends up paying.",
+ "description": "JPMorgan's Jamie Dimon called the UK's new bank tax unfair and says he'll find a way to offset it.\nBanks rarely eat a cost, it shows up in savings rates, loans or jobs. Does London blink first or does JPMorgan pay up?",
+ "hashtags": ["jamiedimon", "jpmorgan", "banktax", "uk", "banking", "business", "stocks"]
+}
