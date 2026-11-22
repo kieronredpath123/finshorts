@@ -1,17 +1,17 @@
 {
-  "updated": "2026-11-21T21:55:01+00:00",
+  "updated": "2026-11-22T10:05:10+00:00",
   "monetisation": {
     "youtube": {
       "label": "YouTube Partner Program (Shorts route)",
       "followers": 21.0,
       "followers_goal": 1000,
       "followers_word": "subscribers",
-      "views": 8644.0,
+      "views": 9605.0,
       "views_goal": 10000000,
       "window_days": 90,
       "views_source": "sum of our videos' views; channel totals lag a few days",
-      "views_per_day_7d": 305.2857142857143,
-      "followers_per_day_7d": 3.4,
+      "views_per_day_7d": 935.0,
+      "followers_per_day_7d": 2.8333333333333335,
       "met": false
     },
     "tiktok": {
@@ -24,15 +24,15 @@
       "window_days": 30,
       "views_source": "channel daily views (30 of 30 days recorded)",
       "views_per_day_7d": 701.1428571428571,
-      "followers_per_day_7d": 0.4,
+      "followers_per_day_7d": 0.3333333333333333,
       "met": false
     }
   },
   "platforms": {
     "tiktok": {
-      "videos": 19,
-      "mature_videos": 16,
-      "avg_views_48h": 279.8125,
+      "videos": 20,
+      "mature_videos": 17,
+      "avg_views_48h": 268.0,
       "format": [
         {
           "value": "standard",
@@ -43,13 +43,18 @@
           "value": "asmr",
           "avg_views": 233,
           "n": 3
+        },
+        {
+          "value": "whiteboard",
+          "avg_views": 75,
+          "n": 1
         }
       ],
       "opener": [
         {
           "value": "question",
-          "avg_views": 294,
-          "n": 15
+          "avg_views": 280,
+          "n": 16
         },
         {
           "value": "statement",
@@ -75,8 +80,8 @@
         },
         {
           "value": "name_number",
-          "avg_views": 264,
-          "n": 3
+          "avg_views": 217,
+          "n": 4
         },
         {
           "value": "consequence",
@@ -102,8 +107,13 @@
         },
         {
           "value": "history",
-          "avg_views": 246,
+          "avg_views": 248,
           "n": 2
+        },
+        {
+          "value": "myth",
+          "avg_views": 75,
+          "n": 1
         },
         {
           "value": "bull_bear",
@@ -123,11 +133,6 @@
           "n": 5
         },
         {
-          "value": "FT",
-          "avg_views": 259,
-          "n": 6
-        },
-        {
           "value": "TechCrunch",
           "avg_views": 249,
           "n": 1
@@ -136,6 +141,11 @@
           "value": "BBC",
           "avg_views": 248,
           "n": 1
+        },
+        {
+          "value": "FT",
+          "avg_views": 233,
+          "n": 7
         }
       ],
       "topics": [
@@ -230,24 +240,14 @@
           "n": 1
         },
         {
-          "value": "anthropic",
-          "avg_views": 249,
-          "n": 1
-        },
-        {
           "value": "meta",
-          "avg_views": 229,
+          "avg_views": 233,
           "n": 1
         },
         {
           "value": "lawsuit",
-          "avg_views": 229,
+          "avg_views": 233,
           "n": 1
-        },
-        {
-          "value": "ai",
-          "avg_views": 211,
-          "n": 3
         },
         {
           "value": "nvidia",
@@ -260,13 +260,23 @@
           "n": 2
         },
         {
+          "value": "ai",
+          "avg_views": 177,
+          "n": 4
+        },
+        {
           "value": "ipo",
           "avg_views": 173,
           "n": 3
         },
         {
+          "value": "anthropic",
+          "avg_views": 162,
+          "n": 2
+        },
+        {
           "value": "investor",
-          "avg_views": 118,
+          "avg_views": 120,
           "n": 2
         },
         {
@@ -282,6 +292,11 @@
         {
           "value": "deal",
           "avg_views": 88,
+          "n": 1
+        },
+        {
+          "value": "shares",
+          "avg_views": 75,
           "n": 1
         },
         {
@@ -308,7 +323,7 @@
         },
         {
           "value": "mint",
-          "avg_views": 247,
+          "avg_views": 248,
           "n": 3
         },
         {
@@ -325,7 +340,7 @@
       "slot": [
         {
           "value": "12:00",
-          "avg_views": 367,
+          "avg_views": 368,
           "n": 5
         },
         {
@@ -350,8 +365,8 @@
         },
         {
           "value": "23:00",
-          "avg_views": 201,
-          "n": 3
+          "avg_views": 170,
+          "n": 4
         },
         {
           "value": "08:30",
@@ -388,9 +403,9 @@
       ],
       "bottom": [
         {
-          "id": "9d49be1cb8e6",
-          "headline": "Diamondback strikes $5bn deal to expand drilling in oil-rich Permian Basin",
-          "views_48h": 88.0
+          "id": "0451baefe030",
+          "headline": "Anthropic shares slide as fears over AI boom dominate",
+          "views_48h": 75.0
         },
         {
           "id": "673fe163ae2a",
@@ -409,8 +424,8 @@
             "n": 3,
             "settled": 3,
             "median_views_48h": 249.0,
-            "avg_watch_pct": 0.04909661428837462,
-            "median_avg_watch_s": 3.51,
+            "avg_watch_pct": 0.04896708060961815,
+            "median_avg_watch_s": 3.48,
             "kept_2s": 0.44,
             "for_you": 0.909,
             "followers_per_1k": 0.0
@@ -419,78 +434,83 @@
             "n": 9,
             "settled": 9,
             "median_views_48h": 266.0,
-            "avg_watch_pct": 0.1361316018793045,
+            "avg_watch_pct": 0.13647014839898894,
             "median_avg_watch_s": 8.46,
             "kept_2s": 0.49,
             "for_you": 0.935,
-            "followers_per_1k": 0.9348706762231225
+            "followers_per_1k": 0.9337068160597572
           }
         }
       },
       "length_test": {
         "40s": {
-          "n": 2,
+          "n": 3,
           "settled": 2,
-          "views": 341.0,
+          "views": 403.0,
           "followers": 0,
           "median_views_48h": 170.5,
           "avg_views_48h": 170.5,
-          "avg_watch_pct": 0.19679918873188934,
-          "median_avg_watch_s": 8.32,
-          "full_watch": 0.0368,
-          "kept_2s": 0.62,
-          "for_you": 0.9325,
+          "avg_watch_pct": 0.1673238610684685,
+          "median_avg_watch_s": 7.74,
+          "full_watch": 0.0353,
+          "kept_2s": 0.59,
+          "for_you": 0.885,
           "followers_per_1k": 0.0
         },
         "60s+": {
           "n": 2,
           "settled": 1,
-          "views": 324.0,
+          "views": 325.0,
           "followers": 0,
           "median_views_48h": 264.0,
           "avg_views_48h": 264.0,
-          "avg_watch_pct": 0.09824530770751902,
-          "median_avg_watch_s": 6.765,
+          "avg_watch_pct": 0.09781489163865245,
+          "median_avg_watch_s": 6.734999999999999,
           "full_watch": 0.00685,
-          "kept_2s": 0.405,
-          "for_you": 0.9550000000000001,
+          "kept_2s": 0.4,
+          "for_you": 0.948,
           "followers_per_1k": 0.0
         }
       }
     },
     "youtube": {
-      "videos": 36,
-      "mature_videos": 28,
-      "avg_views_48h": 283.39285714285717,
+      "videos": 37,
+      "mature_videos": 31,
+      "avg_views_48h": 279.9032258064516,
       "format": [
         {
           "value": "standard",
-          "avg_views": 314,
-          "n": 25
+          "avg_views": 317,
+          "n": 27
         },
         {
           "value": "asmr",
           "avg_views": 27,
           "n": 3
+        },
+        {
+          "value": "whiteboard",
+          "avg_views": 24,
+          "n": 1
         }
       ],
       "opener": [
         {
           "value": "question",
-          "avg_views": 283,
-          "n": 28
+          "avg_views": 280,
+          "n": 31
         }
       ],
       "hook_type": [
         {
           "value": "question",
-          "avg_views": 400,
-          "n": 4
+          "avg_views": 418,
+          "n": 5
         },
         {
           "value": "contrarian",
-          "avg_views": 389,
-          "n": 6
+          "avg_views": 359,
+          "n": 7
         },
         {
           "value": "consequence",
@@ -504,25 +524,30 @@
         },
         {
           "value": "name_number",
-          "avg_views": 150,
-          "n": 6
+          "avg_views": 139,
+          "n": 7
         }
       ],
       "analysis_type": [
         {
           "value": "history",
-          "avg_views": 788,
+          "avg_views": 588,
+          "n": 3
+        },
+        {
+          "value": "follow_money",
+          "avg_views": 575,
           "n": 2
         },
         {
           "value": "myth",
-          "avg_views": 774,
-          "n": 2
+          "avg_views": 540,
+          "n": 3
         },
         {
-          "value": "follow_money",
-          "avg_views": 574,
-          "n": 2
+          "value": "prediction",
+          "avg_views": 480,
+          "n": 1
         },
         {
           "value": "ripple",
@@ -543,23 +568,23 @@
         },
         {
           "value": "TechCrunch",
-          "avg_views": 574,
+          "avg_views": 575,
           "n": 2
         },
         {
           "value": "CNBC",
-          "avg_views": 299,
-          "n": 13
-        },
-        {
-          "value": "FT",
-          "avg_views": 168,
-          "n": 8
+          "avg_views": 290,
+          "n": 14
         },
         {
           "value": "The Guardian",
-          "avg_views": 82,
-          "n": 3
+          "avg_views": 182,
+          "n": 4
+        },
+        {
+          "value": "FT",
+          "avg_views": 158,
+          "n": 9
         }
       ],
       "topics": [
@@ -584,23 +609,18 @@
           "n": 1
         },
         {
-          "value": "china",
-          "avg_views": 1167,
-          "n": 1
-        },
-        {
           "value": "deal",
           "avg_views": 1026,
           "n": 1
         },
         {
-          "value": "stock",
-          "avg_views": 952,
-          "n": 1
+          "value": "china",
+          "avg_views": 824,
+          "n": 2
         },
         {
           "value": "ban",
-          "avg_views": 670,
+          "avg_views": 671,
           "n": 3
         },
         {
@@ -610,22 +630,17 @@
         },
         {
           "value": "chips",
-          "avg_views": 596,
-          "n": 1
-        },
-        {
-          "value": "chip",
-          "avg_views": 596,
+          "avg_views": 642,
           "n": 1
         },
         {
           "value": "launch",
-          "avg_views": 596,
+          "avg_views": 642,
           "n": 1
         },
         {
           "value": "spacex",
-          "avg_views": 592,
+          "avg_views": 607,
           "n": 3
         },
         {
@@ -634,23 +649,33 @@
           "n": 4
         },
         {
-          "value": "lawsuit",
-          "avg_views": 549,
-          "n": 1
-        },
-        {
-          "value": "plunge",
-          "avg_views": 492,
+          "value": "stock",
+          "avg_views": 567,
           "n": 2
         },
         {
-          "value": "nvidia",
-          "avg_views": 465,
-          "n": 5
+          "value": "chip",
+          "avg_views": 561,
+          "n": 2
+        },
+        {
+          "value": "lawsuit",
+          "avg_views": 558,
+          "n": 1
         },
         {
           "value": "jensen",
           "avg_views": 428,
+          "n": 3
+        },
+        {
+          "value": "nvidia",
+          "avg_views": 427,
+          "n": 7
+        },
+        {
+          "value": "plunge",
+          "avg_views": 388,
           "n": 3
         },
         {
@@ -660,12 +685,12 @@
         },
         {
           "value": "meta",
-          "avg_views": 276,
+          "avg_views": 280,
           "n": 2
         },
         {
           "value": "investor",
-          "avg_views": 256,
+          "avg_views": 259,
           "n": 3
         },
         {
@@ -685,8 +710,8 @@
         },
         {
           "value": "ai",
-          "avg_views": 184,
-          "n": 8
+          "avg_views": 166,
+          "n": 9
         },
         {
           "value": "tesla",
@@ -720,8 +745,8 @@
         },
         {
           "value": "anthropic",
-          "avg_views": 64,
-          "n": 2
+          "avg_views": 51,
+          "n": 3
         },
         {
           "value": "loss",
@@ -771,7 +796,7 @@
         {
           "value": "shares",
           "avg_views": 24,
-          "n": 2
+          "n": 3
         },
         {
           "value": "tax",
@@ -797,8 +822,8 @@
       "style": [
         {
           "value": "mint",
-          "avg_views": 534,
-          "n": 3
+          "avg_views": 522,
+          "n": 4
         },
         {
           "value": "lilac",
@@ -807,13 +832,13 @@
         },
         {
           "value": "gold",
-          "avg_views": 328,
+          "avg_views": 336,
           "n": 6
         },
         {
           "value": "ice",
-          "avg_views": 236,
-          "n": 5
+          "avg_views": 226,
+          "n": 6
         },
         {
           "value": "coral",
@@ -834,18 +859,18 @@
         },
         {
           "value": "22:00",
-          "avg_views": 462,
-          "n": 3
-        },
-        {
-          "value": "08:30",
-          "avg_views": 350,
-          "n": 3
+          "avg_views": 467,
+          "n": 4
         },
         {
           "value": "12:00",
-          "avg_views": 349,
+          "avg_views": 351,
           "n": 5
+        },
+        {
+          "value": "08:30",
+          "avg_views": 308,
+          "n": 4
         },
         {
           "value": "18:00",
@@ -854,13 +879,13 @@
         },
         {
           "value": "20:00",
-          "avg_views": 164,
+          "avg_views": 171,
           "n": 6
         },
         {
           "value": "23:00",
-          "avg_views": 48,
-          "n": 1
+          "avg_views": 36,
+          "n": 2
         },
         {
           "value": "07:00",
@@ -892,7 +917,7 @@
         {
           "id": "71fe76ed06ab",
           "headline": "SoftBank plunges over 16% as AI sell-off hits Asian tech stocks following Anthropic debut",
-          "views_48h": 952.0
+          "views_48h": 954.0
         }
       ],
       "bottom": [
@@ -918,8 +943,8 @@
             "n": 3,
             "settled": 3,
             "median_views_48h": 26.0,
-            "avg_watch_pct": null,
-            "median_avg_watch_s": null,
+            "avg_watch_pct": 0.6282599181067622,
+            "median_avg_watch_s": 33.0,
             "kept_2s": null,
             "for_you": null,
             "followers_per_1k": null
@@ -928,8 +953,8 @@
             "n": 11,
             "settled": 11,
             "median_views_48h": 31.0,
-            "avg_watch_pct": null,
-            "median_avg_watch_s": null,
+            "avg_watch_pct": 0.9207959753768825,
+            "median_avg_watch_s": 41.0,
             "kept_2s": null,
             "for_you": null,
             "followers_per_1k": null
