@@ -1,0 +1,132 @@
+{
+  "id": "d8c2c59313cb",
+  "source": "FT",
+  "headline": "Nvidia faces US regulator’s probe into its accounting",
+  "url": "https://www.ft.com/content/9b28ed72-aac4-4291-9734-bf60b66645ab?syn-25a6b1a6=1",
+  "figures_source": "Nvidia's longest weekly losing streak since 2008 is from same-feed candidate 0382cab26d50 (CNBC); S&P 500 10% off its record from ef625298acf3 (CNBC); revenue doubling from the earlier Nvidia results headline (daa9959cb12c).",
+  "title_card": "Why is the SEC digging into Nvidia after Jensen Huang?",
+  "hook_type": "contrarian",
+  "analysis_type": "myth",
+  "script": "Jensen Huang walked away from Nvidia. The trouble didn't. And the scariest part isn't the word probe. America's Securities and Exchange Commission is reportedly investigating Nvidia's accounting. It lands just after Huang's resignation, on a company already reeling. Nvidia shares just finished their longest weekly losing streak since two thousand eight. The S&P 500 is in correction territory, ten percent off its record. Here's what most people will assume. Accounting probe? Must be the next Enron. The numbers argue otherwise. Nvidia just doubled its revenue in its first results without Huang. Invented demand rarely looks like that. Real customers, real cash. An investigation is a question, not a verdict. So why does it still matter? Because markets price fear long before they price facts. Honestly, I think the real danger here is time. Probes can drag on for months, with a cloud over the shares. Now your money. Nvidia is one of the heaviest weights in most US tracker funds. If your pension follows the S&P, you own a slice of this probe. My bet is choppy shares until the regulator says something. A quick, quiet ending would prove me wrong. So the scary part isn't fraud. It's the waiting. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {
+      "at": "investigating",
+      "big": "SEC PROBE",
+      "small": "into Nvidia's accounting"
+    },
+    {
+      "at": "Enron",
+      "big": "ENRON?",
+      "small": "the headline reflex"
+    },
+    {
+      "at": "pension",
+      "big": "YOU",
+      "small": "own a slice of Nvidia"
+    }
+  ],
+  "data": [
+    {
+      "at": "streak",
+      "kind": "stock",
+      "title": "Nvidia shares",
+      "items": [
+        {
+          "value": -5,
+          "display": "WORST SINCE 2008"
+        }
+      ]
+    },
+    {
+      "at": "correction",
+      "kind": "big",
+      "title": "S&P 500 from its record",
+      "items": [
+        {
+          "label": "correction territory",
+          "display": "-10%"
+        }
+      ]
+    },
+    {
+      "at": "doubled",
+      "kind": "big",
+      "title": "Nvidia revenue after Huang",
+      "items": [
+        {
+          "label": "first results without him",
+          "display": "2x"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "verdict",
+      "text": "NOT A VERDICT"
+    },
+    {
+      "at": "waiting",
+      "text": "THE WAIT"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Jensen Huang",
+      "type": "person",
+      "at": "Jensen"
+    },
+    {
+      "q": "Nvidia headquarters",
+      "type": "entity",
+      "at": "Nvidia"
+    },
+    {
+      "q": "Securities and Exchange Commission headquarters",
+      "type": "gov",
+      "at": "Securities"
+    },
+    {
+      "q": "accounting ledger",
+      "type": "thing",
+      "at": "accounting"
+    },
+    {
+      "q": "New York Stock Exchange",
+      "type": "place",
+      "at": "shares"
+    },
+    {
+      "q": "Enron",
+      "type": "entity",
+      "at": "Enron"
+    },
+    {
+      "q": "data center servers",
+      "type": "thing",
+      "at": "customers"
+    },
+    {
+      "q": "stopwatch",
+      "type": "thing",
+      "at": "time"
+    },
+    {
+      "q": "pension savings jar",
+      "type": "thing",
+      "at": "pension"
+    }
+  ],
+  "yt_title": "Jensen Huang is gone. Now the SEC is checking Nvidia's books",
+  "caption": "Huang's out and now the SEC is looking at Nvidia's accounting. Everyone will say Enron. I don't think that's the real risk.",
+  "description": "The SEC is reportedly looking into Nvidia's accounting, right after Jensen Huang stepped down and in the middle of a rough losing run for the shares.\nA probe isn't a verdict, but markets hate waiting. Do you think this drags on into next year?",
+  "hashtags": [
+    "nvidia",
+    "jensenhuang",
+    "sec",
+    "chips",
+    "ai",
+    "stocks",
+    "tech"
+  ]
+}
