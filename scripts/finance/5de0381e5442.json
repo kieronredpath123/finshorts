@@ -1,0 +1,96 @@
+{
+  "id": "5de0381e5442",
+  "source": "FT",
+  "headline": "Traders start to move US copper to China as Trump tariff fears ease",
+  "url": "https://www.ft.com/content/b84dbcb1-f216-422e-89c7-f203e0ab2757?syn-25a6b1a6=1",
+  "opener": "statement",
+  "length": 40,
+  "title_card": "Trump tariff fears fade and US copper heads to China",
+  "hook_type": "you",
+  "analysis_type": "follow_money",
+  "script": "Donald Trump's tariff scare is fading, and your copper is leaving America. And the bill lands on you. Traders are now shipping US copper to China. Trump tariff fears eased. China has an acute shortage, so buyers there pay a high premium. Buy cheap here, sell dear there. So who gets paid? Traders first, pocketing that gap. Chinese factories next, getting their metal. American buyers come last, because less copper stays at home. That metal sits in wiring, car batteries and air conditioners. I think that gap closes fast, and US buyers feel the pinch first. Remember the chip shortage after lockdown? Scarce parts ended up in car prices. Cheap copper never stays cheap for long. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {
+      "at": "premium",
+      "big": "PREMIUM",
+      "small": "China pays more for copper"
+    },
+    {
+      "at": "wiring",
+      "big": "WIRING",
+      "small": "cars, batteries, AC units"
+    }
+  ],
+  "data": [
+    {
+      "at": "shortage",
+      "kind": "big",
+      "title": "China copper",
+      "items": [
+        {
+          "label": "acute shortage",
+          "display": "SHORTAGE"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "dear",
+      "text": "SELL DEAR"
+    },
+    {
+      "at": "last",
+      "text": "YOU PAY LAST"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Donald Trump official portrait",
+      "type": "person",
+      "at": "Donald"
+    },
+    {
+      "q": "copper cathodes",
+      "type": "thing",
+      "at": "copper"
+    },
+    {
+      "q": "cargo ship containers port",
+      "type": "thing",
+      "at": "shipping"
+    },
+    {
+      "q": "Shanghai skyline",
+      "type": "place",
+      "at": "China"
+    },
+    {
+      "q": "copper wire spool",
+      "type": "thing",
+      "at": "wiring"
+    },
+    {
+      "q": "electric car battery",
+      "type": "thing",
+      "at": "batteries"
+    },
+    {
+      "q": "car dealership lot",
+      "type": "thing",
+      "at": "prices"
+    }
+  ],
+  "yt_title": "Trump's tariff scare faded. Now US copper is going to China",
+  "caption": "Trump tariff fears eased, China is short of copper, and traders are shipping US metal over there for a fat premium.",
+  "description": "Traders are moving US copper to China now the Trump tariff worry has calmed down. China's short and paying up.\nCopper ends up in wiring, cars and AC units, so who do you think pays for this in the end?",
+  "hashtags": [
+    "trump",
+    "copper",
+    "tariffs",
+    "china",
+    "commodities",
+    "economy",
+    "stocks"
+  ]
+}
