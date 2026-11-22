@@ -1,0 +1,45 @@
+{
+  "id": "5d3c578d0e03",
+  "source": "FT",
+  "headline": "The American dream of home ownership recedes as mortgage rates surge",
+  "url": "https://www.ft.com/content/168a7d3f-6e70-44da-9860-623bcf4fc023?syn-25a6b1a6=1",
+  "opener": "statement",
+  "length": 60,
+  "title_card": "Trump promised 3% mortgages. Rates just passed 7%",
+  "hook_type": "name_number",
+  "analysis_type": "ripple",
+  "script": "Donald Trump promised three percent mortgages. The benchmark rate just passed seven. And the people paying for that gap aren't only homebuyers. Trump pledged to cut homeowners' borrowing costs to three percent. Instead, the benchmark mortgage rate has surged past seven percent. That's more than double the promise. Now the rough maths. Borrow a hundred thousand dollars at three percent, and the first year's interest is about three thousand. At seven, it's about seven thousand. Same house. Four thousand dollars more, every year, for every hundred thousand borrowed. Now follow the chain. Buyers can't stretch that far, so fewer homes sell. Owners sitting on cheap old loans don't move, so fewer homes get listed. Would-be buyers keep renting instead, which keeps pressure on rents. Builders, movers and furniture shops feel the slowdown next. And if you rent? You're in this chain too, even without a mortgage. I think presidents can promise rates, but bond markets set them. A three percent mortgage needs cheap borrowing across the whole economy, and nothing in this story points there yet. My bet: the ownership dream stays on hold well into next year. So the bill for that gap lands on renters as well. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {"at": "promised", "big": "3%", "small": "Trump's mortgage pledge"},
+    {"at": "seven", "big": "7%+", "small": "benchmark rate now"},
+    {"at": "renting", "big": "RENTS", "small": "pressure stays on"}
+  ],
+  "data": [
+    {"at": "double", "kind": "compare", "title": "Mortgage rate", "items": [
+      {"label": "Trump's pledge", "value": 3, "display": "3%"},
+      {"label": "Now", "value": 7, "display": "7%+"}]},
+    {"at": "Four", "kind": "big", "title": "Extra interest, year one", "items": [
+      {"label": "per $100k borrowed", "display": "$4,000"}]}
+  ],
+  "punch": [
+    {"at": "chain", "text": "THE CHAIN"},
+    {"at": "bond", "text": "BONDS DECIDE"},
+    {"at": "hold", "text": "ON HOLD"}
+  ],
+  "visuals": [
+    {"q": "Donald Trump official portrait", "type": "person", "at": "Donald"},
+    {"q": "house for sale sign", "type": "thing", "at": "homebuyers"},
+    {"q": "Trump signing executive order", "type": "gov", "at": "pledged"},
+    {"q": "dollar bills stack", "type": "thing", "at": "maths"},
+    {"q": "house keys", "type": "thing", "at": "house"},
+    {"q": "row of houses", "type": "thing", "at": "listed"},
+    {"q": "apartment building", "type": "thing", "at": "renting"},
+    {"q": "house construction site", "type": "thing", "at": "Builders"},
+    {"q": "US Treasury building", "type": "gov", "at": "bond"},
+    {"q": "for rent sign", "type": "thing", "at": "renters"}
+  ],
+  "yt_title": "Trump promised 3% mortgages. Rates just hit 7%",
+  "caption": "Promised 3%. Got 7%. And if you rent, you're paying for that gap too.",
+  "description": "Trump said mortgages would get down to 3%. The benchmark rate is now over 7%.\nThat gap doesn't stay with buyers, it shows up in rents and in anyone trying to move. How long do you think it lasts?",
+  "hashtags": ["trump", "mortgagerates", "housing", "interestrates", "realestate", "economy", "renting"]
+}
