@@ -1,0 +1,157 @@
+{
+  "id": "7623e0edafde",
+  "source": "FT",
+  "headline": "Amazon closes in on $7.5bn deal to buy AI start-up Decart",
+  "url": "https://www.ft.com/content/dc7749dc-0f40-44a6-80bc-7f747d383616?syn-25a6b1a6=1",
+  "title_card": "Why is Amazon paying $7.5bn to chase Nvidia?",
+  "hook_type": "consequence",
+  "analysis_type": "bull_bear",
+  "format": "whiteboard",
+  "script": "Amazon is coming for Nvidia's crown. And the company it's buying is not the real target. Amazon is reportedly closing in on a seven point five billion dollar deal for Decart, an AI start-up. The goal is computing power. Amazon's cloud arm, AWS, wants to compete with Nvidia in the race to run AI. Think of Nvidia as the toll road of the AI boom. Everyone building AI pays the toll. Amazon would rather own a road than keep paying. The bull case? AWS buys brains and tech, leans less on Nvidia, and AI computing gets cheaper over time. The bear case? Seven point five billion buys a start-up, not a chip empire. Catching Nvidia could take years. Honestly, I'd back Amazon here, just slowly. It has done this before. Its cloud business began as a side project and grew into its profit engine. For scale, this deal is still smaller than Whole Foods back in twenty seventeen. Now your money. A tracker fund almost certainly owns both Amazon and Nvidia. So this fight is a hedge you never asked for. Whoever wins, you hold a piece. So who is Amazon really hunting? Not Decart. Nvidia's grip on the price of AI. Follow for tomorrow's market story in sixty seconds.",
+  "data": [
+    {
+      "at": "deal",
+      "kind": "big",
+      "title": "Amazon's reported offer for Decart",
+      "items": [
+        {
+          "label": "for one AI start-up",
+          "display": "$7.5bn"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "toll",
+      "text": "TOLL ROAD"
+    },
+    {
+      "at": "slowly",
+      "text": "SLOWLY."
+    },
+    {
+      "at": "hedge",
+      "text": "FREE HEDGE"
+    }
+  ],
+  "callouts": [
+    {
+      "at": "AWS",
+      "big": "AWS",
+      "small": "Amazon's cloud arm"
+    },
+    {
+      "at": "years",
+      "big": "YEARS",
+      "small": "to catch Nvidia"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Amazon",
+      "type": "entity",
+      "at": "Amazon"
+    },
+    {
+      "q": "Nvidia",
+      "type": "entity",
+      "at": "Nvidia's",
+      "text": "NVIDIA'S CROWN"
+    },
+    {
+      "q": "AI company",
+      "type": "thing",
+      "at": "company",
+      "icon": "rocket",
+      "text": "NOT THE REAL TARGET"
+    },
+    {
+      "q": "Decart",
+      "type": "thing",
+      "at": "Decart",
+      "icon": "robot",
+      "text": "$7.5BN FOR DECART"
+    },
+    {
+      "q": "data centre servers",
+      "type": "thing",
+      "at": "computing",
+      "icon": "server",
+      "text": "THE PRIZE: COMPUTING POWER"
+    },
+    {
+      "q": "Amazon Web Services",
+      "type": "entity",
+      "at": "cloud",
+      "text": "AWS VS NVIDIA"
+    },
+    {
+      "q": "toll road",
+      "type": "thing",
+      "at": "road",
+      "icon": "cash",
+      "text": "EVERYONE PAYS THE TOLL"
+    },
+    {
+      "q": "bull case",
+      "type": "thing",
+      "at": "bull",
+      "icon": "chart_up",
+      "text": "BULL: CHEAPER AI"
+    },
+    {
+      "q": "bear case",
+      "type": "thing",
+      "at": "bear",
+      "icon": "chart_down",
+      "text": "BEAR: A START-UP, NOT AN EMPIRE"
+    },
+    {
+      "q": "clock",
+      "type": "thing",
+      "at": "Catching",
+      "icon": "clock",
+      "text": "COULD TAKE YEARS"
+    },
+    {
+      "q": "cloud servers",
+      "type": "thing",
+      "at": "side",
+      "icon": "moneybag",
+      "text": "SIDE PROJECT TO PROFIT ENGINE"
+    },
+    {
+      "q": "Whole Foods Market",
+      "type": "entity",
+      "at": "scale",
+      "text": "STILL SMALLER THAN WHOLE FOODS"
+    },
+    {
+      "q": "pension",
+      "type": "thing",
+      "at": "tracker",
+      "icon": "piggy",
+      "text": "YOUR TRACKER OWNS BOTH"
+    },
+    {
+      "q": "magnifier",
+      "type": "thing",
+      "at": "hunting",
+      "icon": "magnifier",
+      "text": "THE REAL TARGET"
+    }
+  ],
+  "yt_title": "Amazon's $7.5bn move to break Nvidia's grip on AI",
+  "caption": "Amazon wants to stop paying Nvidia's toll. $7.5bn for one AI start-up is the opening move, not the endgame.",
+  "description": "Amazon is reportedly close to buying AI start-up Decart for $7.5bn so AWS can take on Nvidia for computing power.\nI'd back Amazon long term, but it won't be quick. If you've got a tracker fund you own both sides of this fight anyway. Who blinks first?",
+  "hashtags": [
+    "amazon",
+    "nvidia",
+    "aws",
+    "ai",
+    "tech",
+    "stocks",
+    "business"
+  ]
+}
