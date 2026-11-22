@@ -982,8 +982,19 @@
       "youtube"
     ],
     "request_id": "e85f6c1333264651bd4e0107534937c6",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "5HmYexUBV3I",
+        "post_url": "https://www.youtube.com/watch?v=5HmYexUBV3I",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-11-22T15:16:04.652Z"
+      }
+    ],
+    "checked_at": "2026-11-22T20:29:34+00:00"
   },
   "5de0381e5442": {
     "at": "2026-11-22T16:24:27+00:00",
@@ -992,8 +1003,19 @@
       "tiktok"
     ],
     "request_id": "8f6e590366834cc19fe552400fc85c21",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7711042819510652192",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7711042819510652192",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-11-22T17:05:37.298Z"
+      }
+    ],
+    "checked_at": "2026-11-22T20:29:34+00:00"
   },
   "f1c7ef38a91f": {
     "at": "2026-11-22T17:28:54+00:00",
@@ -1002,8 +1024,19 @@
       "youtube"
     ],
     "request_id": "0776bed2842340ba944493b485bfcd62",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "zWMLnOZU-ow",
+        "post_url": "https://www.youtube.com/watch?v=zWMLnOZU-ow",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-11-22T18:23:04.655Z"
+      }
+    ],
+    "checked_at": "2026-11-22T20:29:34+00:00"
   },
   "0ea430def483": {
     "at": "2026-11-22T19:26:02+00:00",
@@ -1012,7 +1045,18 @@
       "youtube"
     ],
     "request_id": "bd712af8f9a84fb08ca7bcf23364ace5",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "RM-vTE37Huo",
+        "post_url": "https://www.youtube.com/watch?v=RM-vTE37Huo",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-11-22T20:15:07.053Z"
+      }
+    ],
+    "checked_at": "2026-11-22T20:29:34+00:00"
   }
 }
