@@ -1,0 +1,39 @@
+{
+  "id": "0ea430def483",
+  "source": "The Guardian",
+  "headline": "Howard Lutnick has been Trump’s ally for decades. His ties to Nvidia may spell his downfall",
+  "url": "https://www.theguardian.com/us-news/2026/nov/22/howard-lutnick-nvidia-china",
+  "title_card": "Could Nvidia's China chips cost Trump his commerce chief?",
+  "hook_type": "question",
+  "analysis_type": "prediction",
+  "script": "Could Trump lose his commerce chief over Nvidia? And the person who replaces him matters more than the scandal. Howard Lutnick, the billionaire commerce secretary, has backed Donald Trump for decades. Now a scandal has reportedly exposed his role in Nvidia chip sales to China. The outcry is bipartisan. He is refusing to resign. And Democrats take control of Congress in January, with Lutnick reportedly their prime target. So why would a cabinet row move markets? The Commerce Department controls export licences. It decides which chips can legally be shipped to China. Lutnick sits right on that tap. Now my prediction. I think Lutnick is gone before the spring. Not because of one headline. Because January brings hearings and months of televised questions. Very few cabinet careers survive that when the critics come from both parties. What would prove me wrong? Trump standing beside him publicly once the hearings start. And the knock-on for you? Any replacement would want to look tough on China. Tougher licences mean fewer chips sold there. Nvidia is one of the heaviest weights in most tracker funds. So your pension feels that decision too. The real risk isn't the scandal. It's who gets the keys next. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {"at": "bipartisan", "big": "BOTH SIDES", "small": "calls to resign"},
+    {"at": "licences", "big": "LICENCES", "small": "Commerce Dept decides"},
+    {"at": "pension", "big": "YOUR FUND", "small": "Nvidia is a top holding"}
+  ],
+  "data": [
+    {"at": "January", "kind": "big", "title": "Democrats take Congress", "items": [{"label": "Lutnick their prime target", "display": "JAN 2027"}]},
+    {"at": "spring", "kind": "big", "title": "My call on Lutnick", "items": [{"label": "gone before", "display": "SPRING"}]}
+  ],
+  "punch": [
+    {"at": "tap", "text": "THE TAP"},
+    {"at": "keys", "text": "WHO'S NEXT?"}
+  ],
+  "visuals": [
+    {"q": "Donald Trump official portrait", "type": "gov", "at": "Trump"},
+    {"q": "Howard Lutnick official portrait", "type": "person", "at": "Lutnick"},
+    {"q": "Nvidia", "type": "entity", "at": "Nvidia"},
+    {"q": "computer chip", "type": "thing", "at": "chip"},
+    {"q": "United States Capitol", "type": "gov", "at": "Congress"},
+    {"q": "Herbert C. Hoover Building Commerce Department", "type": "gov", "at": "Department"},
+    {"q": "cargo ship containers", "type": "thing", "at": "shipped"},
+    {"q": "congressional hearing", "type": "gov", "at": "hearings"},
+    {"q": "Nvidia headquarters", "type": "entity", "at": "heaviest"},
+    {"q": "stock market screen", "type": "thing", "at": "tracker"}
+  ],
+  "yt_title": "Trump's commerce chief could fall over Nvidia's China chips",
+  "caption": "Lutnick's Nvidia problem isn't really about Lutnick. It's about who controls the chip tap to China next.",
+  "description": "Howard Lutnick is refusing to quit while Democrats line up hearings for January.\nThe bit that matters for markets is who signs off Nvidia's China licences after him. Does he last till spring?",
+  "hashtags": ["howardlutnick", "trump", "nvidia", "chips", "china", "stocks", "worldnews"]
+}
