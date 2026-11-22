@@ -1,0 +1,125 @@
+{
+  "id": "0382cab26d50",
+  "source": "CNBC",
+  "headline": "Anthropic’s record IPO collides with tech’s worst week on Wall Street since 2020",
+  "url": "https://www.cnbc.com/2026/11/21/anthropic-ipo-tech-selloff.html",
+  "title_card": "Did Anthropic pick the worst week to go public?",
+  "hook_type": "contrarian",
+  "analysis_type": "history",
+  "script": "Anthropic just had a record stock market debut. Everyone calls it a triumph. I'm not convinced, and the real warning came from elsewhere. Anthropic held its historic Nasdaq debut. One day later, Nvidia closed out its longest weekly losing streak since two thousand and eight. Tech had its worst week on Wall Street since twenty twenty. So the biggest AI listing ever landed in the middle of an AI sell-off. Timing like that has a history. Think back to the dot-com bust. Big internet names listed close to the top, and plenty spent years below their first-day price. A record debut measures demand on one day, not value over ten years. Is this time different? Partly. Unlike many dot-com names, Anthropic already sells a product people use. But Nvidia is the AI trade's thermometer. When its shares fall week after week, investors are questioning the whole build-out, not one company. And for you? Nvidia sits near the top of most tracker funds. So that losing streak has already touched your pension. Honestly? I'd expect Anthropic's shares to swing hard for months. Less a verdict on the company, more on the mood. So the warning wasn't Anthropic's. It was Nvidia's. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {
+      "at": "Nasdaq",
+      "big": "RECORD IPO",
+      "small": "Anthropic's debut"
+    },
+    {
+      "at": "dot-com",
+      "big": "DOT-COM",
+      "small": "listed near the top"
+    },
+    {
+      "at": "pension",
+      "big": "YOUR FUND",
+      "small": "Nvidia is a top holding"
+    }
+  ],
+  "data": [
+    {
+      "at": "losing",
+      "kind": "stock",
+      "title": "Nvidia shares",
+      "items": [
+        {
+          "value": -5,
+          "display": "SINKING"
+        }
+      ]
+    },
+    {
+      "at": "worst",
+      "kind": "big",
+      "title": "Tech's worst week",
+      "items": [
+        {
+          "label": "on Wall Street",
+          "display": "SINCE 2020"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "thermometer",
+      "text": "THE THERMOMETER"
+    },
+    {
+      "at": "mood",
+      "text": "IT'S THE MOOD"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Anthropic",
+      "type": "entity",
+      "at": "Anthropic"
+    },
+    {
+      "q": "Nasdaq MarketSite Times Square",
+      "type": "place",
+      "at": "Nasdaq"
+    },
+    {
+      "q": "Nvidia",
+      "type": "entity",
+      "at": "Nvidia"
+    },
+    {
+      "q": "Wall Street sign New York",
+      "type": "place",
+      "at": "Wall"
+    },
+    {
+      "q": "stock market screen red",
+      "type": "thing",
+      "at": "sell-off"
+    },
+    {
+      "q": "trading floor stock exchange",
+      "type": "thing",
+      "at": "bust"
+    },
+    {
+      "q": "Nvidia headquarters",
+      "type": "entity",
+      "at": "thermometer"
+    },
+    {
+      "q": "data center server racks",
+      "type": "thing",
+      "at": "build-out"
+    },
+    {
+      "q": "piggy bank coins",
+      "type": "thing",
+      "at": "pension"
+    },
+    {
+      "q": "Anthropic office",
+      "type": "entity",
+      "at": "swing"
+    }
+  ],
+  "yt_title": "Anthropic's record IPO landed in tech's worst week",
+  "caption": "Anthropic got its record debut. Then Nvidia had its longest losing streak since 2008. That's the part I'd watch.",
+  "description": "Anthropic listed on the Nasdaq a day before Nvidia finished its longest weekly losing streak since 2008.\nRecord debuts and rough weeks have met before and it didn't always end well. Bad luck or a real warning?",
+  "hashtags": [
+    "anthropic",
+    "nvidia",
+    "ipo",
+    "aistocks",
+    "stocks",
+    "tech",
+    "wallstreet"
+  ]
+}
