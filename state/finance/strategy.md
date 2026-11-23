@@ -31,4 +31,4 @@ YouTube: the four ~1k videos (19-20 Nov) were all mega names in high-stakes move
 ## Experiments this week
 - TikTok 40s vs 60s+ length test until 19 Dec (follow `python run.py plan`). Don't change lengths by hand.
 - Name spread rule above (max 2 in 8 per subject): judge next Monday on YouTube avg views ~48h vs 276 now.
-- Whiteboard stays 1 in 10 (25 YouTube / 75 TikTok on its one test); variety only.
+- Whiteboard (hand-drawn) style is STOPPED (Kieron 23 Nov: no views). Photo style only.

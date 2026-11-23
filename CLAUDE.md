@@ -34,9 +34,9 @@ The cloud session's network can't reach RSS, TTS or image hosts, which is why re
    this slot already has a video (e.g. one Kieron asked for by hand): stop without writing or pushing anything. If it prints
    `length=40` or `length=60` (TikTok length test, 19 Nov to 19 Dec 2026), put `"length": 40` / `"length": 60` in the
    script; `length=40` means a 110–125 word script (SCRIPT_GUIDE.md "40-second TikTok cut"). If it prints `opener=statement` (a TikTok-only video), add `"opener": "statement"` and open on a bold
-   statement, not a question (SCRIPT_GUIDE.md "Statement opener"). If it prints `format=whiteboard` (about 1 video in 10), add `"format": "whiteboard"` and give the
-   visuals `text`/`icon` per SCRIPT_GUIDE.md "Whiteboard style"; otherwise never set `format`. The ASMR experiment is
-   stopped: never write `"format": "asmr"`.
+   statement, not a question (SCRIPT_GUIDE.md "Statement opener"). Never set `format`: the ASMR and
+   hand-drawn whiteboard experiments are both stopped (no views), so never write `"format": "asmr"` or
+   `"format": "whiteboard"`; every video uses the photo style.
 2. Pick the best unused candidate (high score, catchy story with a clear market angle (finance, tech CEOs, big companies, AI, world events that move markets), varied topic and source
    versus the last few files in `scripts/finance/`). Prefer stories where Trump or another major
    political figure is genuinely named in the candidate, and open on them (SCRIPT_GUIDE.md "Trump and big political names"). Trump is the anchor for

@@ -83,12 +83,7 @@ def format_for(channel_name, now=None):
         due = sum(1 for d, h in planned if (d, h) < (now.date(), slot or 0))
         if done < due:  # catch up a missed slot
             return name
-    # whiteboard style (Kieron 21 Nov 2026): about 1 video in every 10, the rest stay in the photo style
-    every = ch.get("whiteboard_every")
-    if every:
-        from .check import recent_scripts
-        if not any(r.get("format") == "whiteboard" for r in recent_scripts(channel_name, None, every - 1)):
-            return "whiteboard"
+    # whiteboard style stopped (Kieron 23 Nov 2026: no views); every video uses the photo style
     return "standard"
 
 

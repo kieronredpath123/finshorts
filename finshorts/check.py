@@ -77,11 +77,7 @@ def check(path, ch="finance"):
         errors.append("ASMR is stopped: remove \"format\": \"asmr\"")
 
     if sc.get("format") == "whiteboard":
-        every = (read_json(Path(__file__).resolve().parent.parent / "channels.json", {}).get(ch, {})
-                 .get("whiteboard_every") or 10)
-        if any(r.get("format") == "whiteboard" for r in recent_scripts(ch, sc.get("id"), every - 1)):
-            errors.append(f"whiteboard is 1 video in {every}: one of the last {every - 1} was already whiteboard, "
-                          "drop \"format\": \"whiteboard\"")
+        errors.append("whiteboard style is stopped (no views): remove \"format\": \"whiteboard\"")
     # whiteboard board scenes (SCRIPT_GUIDE "Whiteboard style")
     from .icons import ICONS
     for v in sc.get("visuals") or []:
