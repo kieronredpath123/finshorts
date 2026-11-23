@@ -5,23 +5,23 @@
   "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
   "slot_date": "2026-11-23",
   "slot": 17,
-  "title_card": "Jensen Huang is back. Did Trump make it happen?",
+  "title_card": "Did Trump's government just bring Jensen Huang back?",
   "hook_type": "contrarian",
   "analysis_type": "follow_money",
   "lineup": [
-    "Jensen Huang",
-    "Donald Trump"
+    "Donald Trump",
+    "Jensen Huang"
   ],
   "lineup_labels": [
-    "HUANG",
-    "TRUMP"
+    "TRUMP",
+    "HUANG"
   ],
   "lineup_files": [
-    null,
-    "Official Presidential Portrait of President Donald J. Trump (2025) (3x4 close cropped).jpg"
+    "Official Presidential Portrait of President Donald J. Trump (2025) (3x4 close cropped).jpg",
+    null
   ],
   "cover_text": "Trump wanted him back. He's back.",
-  "script": "Jensen Huang is Nvidia's boss again. And Donald Trump wanted exactly that. But the real price of this comeback isn't on your screen. Nvidia just reinstated Huang as chief executive, a startling reversal on its disgraced co-founder. Yesterday, Trump publicly called for his return. Today, the board voted unanimously to bring him back, after input from senior levels of the US government. The stock skyrocketed twenty seven percent. So who wins? Follow the money. First, shareholders. Investors trust Huang more than any stand-in, and a twenty seven percent jump says so. Second, Washington. A government that can lean on the boardroom of the biggest AI chipmaker has serious leverage. Third, Huang, who walks back in with political cover. The loser? Board independence. Boards are meant to hire and fire bosses without outside pressure. Blur that line and every big company starts to look political. Honestly? I think this rally is real but fragile. The scandal hasn't gone away, and senators still want answers on those chips. Got a pension or an S&P tracker? Nvidia sits near the very top of it, so this U-turn just moved your money. The hidden price is Washington's ear in the boardroom. Follow for tomorrow's market story in sixty seconds.",
+  "script": "Donald Trump wanted Jensen Huang back. Now Huang is Nvidia's boss again. But the real price of this comeback isn't on your screen. Nvidia just reinstated Huang as chief executive, a startling reversal on its disgraced co-founder. Yesterday, Trump publicly called for his return. Today, the board voted unanimously to bring him back, after input from senior levels of the US government. The stock skyrocketed twenty seven percent. So who wins? Follow the money. First, shareholders. Investors trust Huang more than any stand-in, and a twenty seven percent jump says so. Second, Washington. A government that can lean on the boardroom of the biggest AI chipmaker has serious leverage. Third, Huang, who walks back in with political cover. The loser? Board independence. Boards are meant to hire and fire bosses without outside pressure. Blur that line and every big company starts to look political. Honestly? I think this rally is real but fragile. The scandal hasn't gone away, and senators still want answers on those chips. Got a pension or an S&P tracker? Nvidia sits near the very top of it, so this U-turn just moved your money. The hidden price is Washington's ear in the boardroom. Follow for tomorrow's market story in sixty seconds.",
   "callouts": [
     {
       "at": "reversal",
@@ -90,14 +90,14 @@
   ],
   "visuals": [
     {
-      "q": "Jensen Huang",
-      "type": "person",
-      "at": "Jensen"
-    },
-    {
       "q": "Donald Trump official portrait",
       "type": "person",
       "at": "Donald"
+    },
+    {
+      "q": "Jensen Huang",
+      "type": "person",
+      "at": "Jensen"
     },
     {
       "q": "Nvidia headquarters",
