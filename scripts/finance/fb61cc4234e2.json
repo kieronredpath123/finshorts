@@ -1,0 +1,36 @@
+{
+  "id": "fb61cc4234e2",
+  "source": "The Guardian",
+  "headline": "Jensen Huang’s reported affair was ‘most expensive sex since Helen of Troy’, US senator says",
+  "url": "https://www.theguardian.com/us-news/2026/nov/22/jensen-huang-nvidia-john-kennedy",
+  "title_card": "Why is Jensen Huang's affair now Nvidia's problem?",
+  "hook_type": "consequence",
+  "analysis_type": "bull_bear",
+  "script": "Jensen Huang's reported affair just reached the US Senate. And the bill for it might land somewhere you'd never look. Senator John Kennedy called it the most expensive sex since Helen of Troy. The former Nvidia boss reportedly had an affair with a suspected Chinese spy. Kennedy, a Louisiana Republican, wants Trump's team to explain one thing. How did China evidently get around export controls on Nvidia's top AI chips? That's the real story. Not the romance. The chips. Here's the bull case. Nvidia is bigger than any one person, demand for its chips is still there, and scandals fade by the next earnings call. Here's the bear case. If Washington thinks the controls leaked, it tightens them. Tighter rules mean fewer sales to China and more paperwork everywhere else. And a company built around one famous founder now has to prove it works without him. Honestly? I lean bear for the next few months. Not for the gossip. Senators asking how controls failed usually ends in new rules. Got an an American tracker fund? Then you almost certainly own Nvidia. So a Senate row about one man's private life could quietly move your pension. That's why Helen of Troy matters again. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {"at": "Helen", "big": "TROY", "small": "Senator Kennedy's line"},
+    {"at": "controls", "big": "AI CHIPS", "small": "export controls bypassed?"},
+    {"at": "tracker", "big": "NVIDIA", "small": "inside most US trackers"}
+  ],
+  "punch": [
+    {"at": "romance", "text": "NOT THE ROMANCE"},
+    {"at": "Honestly", "text": "I LEAN BEAR"},
+    {"at": "pension", "text": "YOUR PENSION"}
+  ],
+  "visuals": [
+    {"q": "Jensen Huang", "type": "person", "at": "Jensen"},
+    {"q": "United States Capitol", "type": "gov", "at": "Senate"},
+    {"q": "John Kennedy Louisiana senator official portrait", "type": "person", "at": "Kennedy"},
+    {"q": "Nvidia headquarters", "type": "entity", "at": "Nvidia"},
+    {"q": "White House", "type": "gov", "at": "Trump's"},
+    {"q": "Nvidia GPU chip", "type": "thing", "at": "chips"},
+    {"q": "stock market trading screen", "type": "thing", "at": "earnings"},
+    {"q": "cargo ship containers", "type": "thing", "at": "China"},
+    {"q": "Senate hearing room", "type": "gov", "at": "Senators"},
+    {"q": "piggy bank coins", "type": "thing", "at": "pension"}
+  ],
+  "yt_title": "Jensen Huang's affair just landed in the US Senate",
+  "caption": "The romance is the gossip. The chips are the story. And if you own a tracker fund, you're in it.",
+  "description": "A US senator called Jensen Huang's reported affair the most expensive sex since Helen of Troy, and he wants to know how China got around the chip export rules.\nThe gossip fades, new rules don't. Do you think Washington tightens the screws on Nvidia?",
+  "hashtags": ["jensenhuang", "nvidia", "chips", "china", "ai", "tech", "stocks"]
+}
