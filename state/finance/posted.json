@@ -1123,13 +1123,21 @@
     "results": []
   },
   "e3a79f42fb3c": {
-    "at": "2026-11-23T14:33:55+00:00",
+    "at": "2026-11-23T14:40:31+00:00",
     "visibility": "public",
     "platforms": [
       "youtube"
     ],
-    "request_id": "6157997c10b944469bce2331901cdd87",
-    "status": "scheduled",
-    "results": []
+    "request_id": "0df73db8bdaf4688b92ce155e80f2105",
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "Kaqug8pEaRw",
+        "post_url": "https://www.youtube.com/watch?v=Kaqug8pEaRw",
+        "error_message": null
+      }
+    ]
   }
 }
