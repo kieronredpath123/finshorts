@@ -1,0 +1,101 @@
+{
+  "id": "6a7990e1ad10",
+  "source": "TechCrunch",
+  "headline": "Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
+  "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
+  "opener": "statement",
+  "length": 40,
+  "face_first": false,
+  "title_card": "Amazon just paid $7.5bn for a startup born in 2023",
+  "hook_type": "name_number",
+  "analysis_type": "prediction",
+  "script": "Amazon just paid seven and a half billion dollars for a startup that didn't exist four years ago. And the real target is Nvidia's grip on AI chips. Amazon is buying Decart's AI optimization tech and research team in a reported seven and a half billion dollar deal, readying to sell its own Trainium chips. Decart, founded in twenty twenty three, makes software that lets developers move AI models across different chips. That's the lock Amazon needs to pick. Most AI code is built for Nvidia. Make switching easy and Trainium becomes a real rival. For you, more chip competition means cheaper AI tools. My bet: this is the first of several deals like it. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {
+      "at": "Decart's",
+      "big": "$7.5B",
+      "small": "reported deal size"
+    },
+    {
+      "at": "founded",
+      "big": "2023",
+      "small": "Decart founded"
+    },
+    {
+      "at": "cheaper",
+      "big": "CHEAPER AI",
+      "small": "if chips compete"
+    }
+  ],
+  "data": [
+    {
+      "at": "Trainium",
+      "kind": "big",
+      "title": "Amazon's bet",
+      "items": [
+        {
+          "label": "for Decart's tech + team",
+          "display": "$7.5bn"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "lock",
+      "text": "THE LOCK"
+    },
+    {
+      "at": "rival",
+      "text": "REAL RIVAL"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Amazon",
+      "type": "entity",
+      "at": "Amazon"
+    },
+    {
+      "q": "Nvidia",
+      "type": "entity",
+      "at": "Nvidia's"
+    },
+    {
+      "q": "AI researchers working on laptops",
+      "type": "thing",
+      "at": "research"
+    },
+    {
+      "q": "computer chip close up",
+      "type": "thing",
+      "at": "chips"
+    },
+    {
+      "q": "data center server racks",
+      "type": "thing",
+      "at": "models"
+    },
+    {
+      "q": "padlock and key",
+      "type": "thing",
+      "at": "lock"
+    },
+    {
+      "q": "Amazon Web Services",
+      "type": "entity",
+      "at": "rival"
+    }
+  ],
+  "yt_title": "Amazon just paid $7.5bn for a startup born in 2023",
+  "caption": "Amazon is buying Decart's AI tech for a reported $7.5bn. This is about Trainium chips and Nvidia.",
+  "description": "Amazon is buying Decart's AI optimization tech and team, reportedly for $7.5bn, right as it gets ready to sell Trainium chips.\nDecart's software moves AI models between chips. Does Nvidia finally have a real rival here?",
+  "hashtags": [
+    "amazon",
+    "nvidia",
+    "aichips",
+    "trainium",
+    "tech",
+    "stocks"
+  ]
+}
