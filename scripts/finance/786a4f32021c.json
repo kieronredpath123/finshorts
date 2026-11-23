@@ -1,0 +1,136 @@
+{
+  "id": "786a4f32021c",
+  "source": "The Verge",
+  "headline": "Oregon and Virginia sue SpaceX over Grok’s porn deepfakes",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit",
+  "title_card": "Who really pays for Elon Musk's Grok lawsuits?",
+  "hook_type": "consequence",
+  "analysis_type": "ripple",
+  "script": "Elon Musk's Grok just dragged SpaceX into court. Twice. And the bill won't land where you'd expect.\n\nOn Monday, Oregon and Virginia filed separate lawsuits over Grok's porn deepfakes. Both say SpaceX broke state consumer protection laws. The claim: it ignored industry-standard safeguards, then sold X and Grok as safe. Virginia's complaint goes further, accusing Musk himself of wilful conduct.\n\nSo who actually pays? Trace the ripple, step by step.\n\nStep one, SpaceX. A rocket company now carries a chatbot's legal risk. Fines and settlements come out of the same pot that funds launches.\n\nStep two, advertisers. Brands hate sitting next to a scandal. When X had trouble before, big advertisers paused spending.\n\nStep three, every other AI company. Two states just wrote the playbook. Forty-eight more could copy it, and lawyers love a ready-made case.\n\nStep four is you. Safety teams, filters and court fights all cost money. AI firms recover that through pricier subscriptions or thinner profits in tech funds you might hold.\n\nI think this is the start of a pattern, not a one-off. Musk usually fights rather than settles. Honestly, that makes a long, expensive case more likely.\n\nSo the bill lands on everyone using AI. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {
+      "at": "Monday",
+      "big": "2 STATES",
+      "small": "sued on the same day"
+    },
+    {
+      "at": "safeguards",
+      "big": "IGNORED?",
+      "small": "industry-standard safeguards"
+    },
+    {
+      "at": "conduct",
+      "big": "WILFUL",
+      "small": "Virginia's claim vs Musk"
+    }
+  ],
+  "data": [
+    {
+      "at": "playbook",
+      "kind": "big",
+      "title": "States suing SpaceX over Grok",
+      "items": [
+        {
+          "label": "lawsuits filed Monday",
+          "display": "2"
+        }
+      ]
+    },
+    {
+      "at": "Forty-eight",
+      "kind": "compare",
+      "title": "US states",
+      "items": [
+        {
+          "label": "Already suing",
+          "value": 2,
+          "display": "2"
+        },
+        {
+          "label": "Could copy the case",
+          "value": 48,
+          "display": "48"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "ripple",
+      "text": "THE RIPPLE"
+    },
+    {
+      "at": "launches",
+      "text": "SAME POT"
+    },
+    {
+      "at": "settles",
+      "text": "HE FIGHTS."
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Elon Musk",
+      "type": "person",
+      "at": "Elon"
+    },
+    {
+      "q": "Grok xAI",
+      "type": "entity",
+      "at": "Grok"
+    },
+    {
+      "q": "SpaceX",
+      "type": "entity",
+      "at": "SpaceX"
+    },
+    {
+      "q": "Oregon State Capitol Salem",
+      "type": "place",
+      "at": "Oregon"
+    },
+    {
+      "q": "Virginia State Capitol Richmond",
+      "type": "place",
+      "at": "Virginia"
+    },
+    {
+      "q": "X social media",
+      "type": "entity",
+      "at": "safe"
+    },
+    {
+      "q": "Falcon 9 rocket launch",
+      "type": "thing",
+      "at": "rocket"
+    },
+    {
+      "q": "advertising billboard",
+      "type": "thing",
+      "at": "advertisers"
+    },
+    {
+      "q": "courtroom gavel",
+      "type": "thing",
+      "at": "lawyers"
+    },
+    {
+      "q": "smartphone subscription payment",
+      "type": "thing",
+      "at": "subscriptions"
+    }
+  ],
+  "yt_title": "Elon Musk's Grok just got SpaceX sued by two states",
+  "caption": "Two states are suing SpaceX over Grok's deepfakes. Musk rarely settles, so this could get expensive.",
+  "description": "Oregon and Virginia both sued SpaceX on Monday over Grok's porn deepfakes, and Virginia names Musk himself.\nFines, nervous advertisers, copycat cases from other states. Who do you reckon ends up paying for it?",
+  "hashtags": [
+    "elonmusk",
+    "grok",
+    "spacex",
+    "ai",
+    "deepfakes",
+    "lawsuit",
+    "tech",
+    "business"
+  ]
+}
