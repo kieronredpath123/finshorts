@@ -1,0 +1,163 @@
+{
+  "id": "b01bb1ad4975",
+  "source": "FT",
+  "headline": "CrowdStrike to buy Zscaler in $44bn deal as cyber threats mount",
+  "url": "https://www.ft.com/content/762bd05d-8e20-4abf-9bc5-4e6f9bf628cb?syn-25a6b1a6=1",
+  "title_card": "Why is CrowdStrike paying $44bn without spending cash?",
+  "hook_type": "name_number",
+  "analysis_type": "myth",
+  "format": "whiteboard",
+  "script": "CrowdStrike just bet forty four billion dollars on chaos. And how it's paying tells you everything. CrowdStrike is buying its rival Zscaler. Cyber threats are mounting. Businesses and governments worldwide are grappling with a wave of tech outages. Every crash is a sales pitch for security. Most people hear forty four billion and picture a giant cheque. There is no cheque. This is an all stock deal. It pays in its own shares. For scale, that's about a hundred and twenty million dollars for every day of a year. In twenty twenty four, a faulty CrowdStrike update grounded flights around the world. Today chaos is its best customer. Now, your money. If you hold an S and P five hundred tracker, you already own a slice of CrowdStrike. New shares mean every existing owner holds a smaller piece of a bigger company. That only works if the merged business grows faster than the new stock. Honestly? I think it will. Outages aren't slowing down. But I'd be nervous if regulators drag it out. How it's paying. Companies spend shares when they think shares are their most expensive currency. CrowdStrike is betting on chaos, and spending its own stock to do it. Follow for tomorrow's market story in sixty seconds.",
+  "data": [
+    {
+      "at": "cheque",
+      "kind": "big",
+      "title": "CrowdStrike's offer for Zscaler",
+      "items": [
+        {
+          "label": "all paid in shares",
+          "display": "$44bn"
+        }
+      ]
+    },
+    {
+      "at": "day",
+      "kind": "big",
+      "title": "$44bn spread over a year",
+      "items": [
+        {
+          "label": "per day",
+          "display": "$120m"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "There",
+      "text": "NO CHEQUE."
+    },
+    {
+      "at": "customer",
+      "text": "CHAOS PAYS"
+    },
+    {
+      "at": "nervous",
+      "text": "UNLESS..."
+    }
+  ],
+  "callouts": [
+    {
+      "at": "rival",
+      "big": "$44BN",
+      "small": "all-stock deal"
+    },
+    {
+      "at": "tracker",
+      "big": "S&P 500",
+      "small": "you likely own a slice"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "CrowdStrike",
+      "type": "entity",
+      "at": "CrowdStrike"
+    },
+    {
+      "q": "Zscaler",
+      "type": "entity",
+      "at": "Zscaler",
+      "text": "BUYING ZSCALER"
+    },
+    {
+      "q": "hacker",
+      "type": "thing",
+      "at": "threats",
+      "icon": "lock",
+      "text": "CYBER THREATS MOUNTING"
+    },
+    {
+      "q": "outage",
+      "type": "thing",
+      "at": "outages",
+      "icon": "warning",
+      "text": "A WAVE OF TECH OUTAGES"
+    },
+    {
+      "q": "sales pitch",
+      "type": "thing",
+      "at": "pitch",
+      "icon": "briefcase",
+      "text": "EVERY CRASH = A SALES PITCH"
+    },
+    {
+      "q": "shares",
+      "type": "thing",
+      "at": "stock",
+      "icon": "chart_up",
+      "text": "PAID IN SHARES, NOT CASH"
+    },
+    {
+      "q": "flight grounded",
+      "type": "thing",
+      "at": "flights",
+      "icon": "plane",
+      "text": "2024: FLIGHTS GROUNDED"
+    },
+    {
+      "q": "money",
+      "type": "thing",
+      "at": "money",
+      "icon": "piggy",
+      "text": "YOUR TRACKER OWNS IT"
+    },
+    {
+      "q": "slice",
+      "type": "thing",
+      "at": "smaller",
+      "icon": "percent",
+      "text": "SMALLER SLICE, BIGGER PIE"
+    },
+    {
+      "q": "growth",
+      "type": "thing",
+      "at": "grows",
+      "icon": "up",
+      "text": "GROWTH MUST BEAT DILUTION"
+    },
+    {
+      "q": "regulators",
+      "type": "thing",
+      "at": "regulators",
+      "icon": "gavel",
+      "text": "THE RISK: REGULATORS"
+    },
+    {
+      "q": "currency",
+      "type": "thing",
+      "at": "currency",
+      "icon": "coin",
+      "text": "SHARES AS CURRENCY"
+    },
+    {
+      "q": "chaos",
+      "type": "thing",
+      "at": "betting",
+      "icon": "fire",
+      "text": "BETTING ON CHAOS"
+    }
+  ],
+  "yt_title": "CrowdStrike's $44bn Zscaler deal has no cash in it",
+  "caption": "CrowdStrike is buying Zscaler for $44bn and paying entirely in its own shares. Smart timing or a warning sign?",
+  "description": "CrowdStrike wants Zscaler for $44bn, all in stock, while businesses and governments keep getting hit by outages.\nNo cash changes hands, so anyone holding the shares ends up with a smaller slice. Would you back the merger?",
+  "hashtags": [
+    "crowdstrike",
+    "zscaler",
+    "cybersecurity",
+    "merger",
+    "tech",
+    "stocks",
+    "business"
+  ]
+}
