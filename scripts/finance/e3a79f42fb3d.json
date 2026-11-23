@@ -1,0 +1,155 @@
+{
+  "id": "e3a79f42fb3d",
+  "source": "CNBC",
+  "headline": "Nvidia reinstates Jensen Huang as CEO. Stock skyrockets 27%",
+  "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+  "slot_date": "2026-11-23",
+  "slot": 17,
+  "title_card": "Jensen Huang is back. Did Trump make it happen?",
+  "hook_type": "contrarian",
+  "analysis_type": "follow_money",
+  "lineup": [
+    "Jensen Huang",
+    "Donald Trump"
+  ],
+  "lineup_labels": [
+    "HUANG",
+    "TRUMP"
+  ],
+  "lineup_files": [
+    null,
+    "Official Presidential Portrait of President Donald J. Trump (2025) (3x4 close cropped).jpg"
+  ],
+  "cover_text": "Trump wanted him back. He's back.",
+  "script": "Jensen Huang is Nvidia's boss again. And Donald Trump wanted exactly that. But the real price of this comeback isn't on your screen. Nvidia just reinstated Huang as chief executive, a startling reversal on its disgraced co-founder. Yesterday, Trump publicly called for his return. Today, the board voted unanimously to bring him back, after input from senior levels of the US government. The stock skyrocketed twenty seven percent. So who wins? Follow the money. First, shareholders. Investors trust Huang more than any stand-in, and a twenty seven percent jump says so. Second, Washington. A government that can lean on the boardroom of the biggest AI chipmaker has serious leverage. Third, Huang, who walks back in with political cover. The loser? Board independence. Boards are meant to hire and fire bosses without outside pressure. Blur that line and every big company starts to look political. Honestly? I think this rally is real but fragile. The scandal hasn't gone away, and senators still want answers on those chips. Got a pension or an S&P tracker? Nvidia sits near the very top of it, so this U-turn just moved your money. The hidden price is Washington's ear in the boardroom. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {
+      "at": "reversal",
+      "big": "U-TURN",
+      "small": "board reverses itself"
+    },
+    {
+      "at": "senior",
+      "big": "US GOV",
+      "small": "'input' from senior levels"
+    },
+    {
+      "at": "tracker",
+      "big": "NVIDIA",
+      "small": "a top S&P 500 holding"
+    }
+  ],
+  "punch": [
+    {
+      "at": "loser",
+      "text": "THE LOSER"
+    },
+    {
+      "at": "fragile",
+      "text": "REAL BUT FRAGILE"
+    },
+    {
+      "at": "moved",
+      "text": "YOUR MONEY"
+    }
+  ],
+  "data": [
+    {
+      "at": "skyrocketed",
+      "kind": "stock",
+      "title": "Nvidia shares",
+      "items": [
+        {
+          "value": 27,
+          "display": "+27%"
+        }
+      ]
+    },
+    {
+      "at": "First",
+      "kind": "compare",
+      "title": "Who wins from Huang's return",
+      "items": [
+        {
+          "label": "Shareholders",
+          "value": 3,
+          "display": "WIN"
+        },
+        {
+          "label": "Washington",
+          "value": 3,
+          "display": "WIN"
+        },
+        {
+          "label": "Board independence",
+          "value": 1,
+          "display": "LOSES"
+        }
+      ]
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Jensen Huang",
+      "type": "person",
+      "at": "Jensen"
+    },
+    {
+      "q": "Donald Trump official portrait",
+      "type": "person",
+      "at": "Donald"
+    },
+    {
+      "q": "Nvidia headquarters",
+      "type": "entity",
+      "at": "Nvidia"
+    },
+    {
+      "q": "White House",
+      "type": "gov",
+      "at": "Yesterday"
+    },
+    {
+      "q": "United States Department of the Treasury building",
+      "type": "gov",
+      "at": "government"
+    },
+    {
+      "q": "Jensen Huang Computex keynote",
+      "type": "person",
+      "at": "Third"
+    },
+    {
+      "q": "Nvidia GPU chip",
+      "type": "thing",
+      "at": "chipmaker"
+    },
+    {
+      "q": "boardroom table meeting",
+      "type": "thing",
+      "at": "Boards"
+    },
+    {
+      "q": "United States Capitol",
+      "type": "gov",
+      "at": "senators"
+    },
+    {
+      "q": "piggy bank coins",
+      "type": "thing",
+      "at": "pension"
+    }
+  ],
+  "yt_title": "Trump wanted Jensen Huang back. Now he is back",
+  "caption": "Trump asked for him back on Sunday. By Monday Nvidia's board had changed its mind and the stock jumped 27%. So who runs Nvidia now?",
+  "description": "Nvidia has put Jensen Huang back in charge, a day after Trump called for it, and the board says it heard from senior levels of the US government. The stock jumped 27%.\nI think the rally's real but the board just gave Washington a seat at the table. Good for your pension or a bad sign?",
+  "hashtags": [
+    "jensenhuang",
+    "nvidia",
+    "trump",
+    "ai",
+    "stocks",
+    "tech",
+    "breakingnews"
+  ]
+}
