@@ -146,6 +146,29 @@ for single figures (e.g. "-2.2%", "$887m", "165,000").
 - big: `{"at": "...", "kind": "big", "title": "Discount on new shares", "items": [{"label": "below market price", "display": "82%"}]}`
 If the story has no usable numbers, omit `data`. A card hides callouts while it's on screen, so don't put a callout on the same word.
 
+## Quote cards (Kieron 23 Nov 2026: show what the big names actually posted)
+When the headline or summary reports a public figure's own words (a Truth Social or X post, an Instagram/LinkedIn
+post, or a company/person's public statement), put it on screen as a quote card. It looks like a clean social post
+we draw ourselves: their photo in a circle (taken from their `person` visual), name, handle, a platform badge, the
+words appearing one by one, and "Posted on Truth Social" underneath. It is never a screenshot of a news site.
+```
+"quotes": [{"at": "posted", "name": "Donald Trump", "handle": "@realDonaldTrump", "platform": "truth_social",
+            "text": "needs"}]
+```
+- `text` is **word for word** what the headline/summary quotes, and only that. Cut with `...` but never reword,
+  merge two quotes, or quote a paraphrase ("Trump congratulated Nvidia" is reporting, not a quote). `check` refuses
+  any text it can't find in the candidate. A one-word quote like "GREAT" is fine if that's all the source gives.
+- `platform`: `truth_social`, `x`, `instagram`, `threads`, `linkedin`, `facebook`, or `statement` (press release,
+  board statement, spoken remark). If the source doesn't say where it was posted, use `statement`.
+- `handle` only when you're sure of it (@realDonaldTrump, @elonmusk); otherwise leave it out.
+- `at` is the spoken word where the card pops up ("posted", "wrote", "statement"), after the first 3.4 seconds.
+  Name the person in the narration around it. The card stays up 4-7 seconds, so the next sentence can be your take
+  on what the post means for the viewer's money: that's analysis, which keeps the video original.
+- Give the person a `person` visual somewhere in the video so the card has their real face (else it shows initials).
+- At most 2 per video, only when a source really reports the words. Never invent a post or a quote.
+- If Kieron sends the exact words himself (a screenshot), add `"from": "kieron"` to that quote; `check` then lets it
+  through with a warning.
+
 ## Keep them watching (without bending facts)
 - Open loop in the first 5 seconds: tease the payoff ("and the people paying for it aren't who you'd think").
 - A pattern break every ~10 seconds: a one-line sentence, a rhetorical question, a sharp contrast ("Up for them. Down for you.").
@@ -168,7 +191,7 @@ add board `text`/`icon` fields to visuals; `check` refuses a whiteboard script.
 
 ## JSON fields
 Required: `id, source, headline, url, title_card, hook_type, analysis_type, script, callouts, visuals, yt_title, caption, description, hashtags`.
-Optional but expected in most videos: `data`, `punch`. Visual style (colours, caption look, layout) rotates automatically.
+Optional but expected in most videos: `data`, `punch`. Add `quotes` whenever the source reports a big name's own words. Visual style (colours, caption look, layout) rotates automatically.
 - `title_card` ≤70 chars: the payoff question the video answers, naming the person, shown from the first frame for 3 seconds.
 - `callouts` 2–4 items: `at` = a word that is actually spoken (first occurrence after the previous callout),
   `big` ≤10 chars (e.g. "-$4.2tn", "4.75%"), `small` ≤24 chars.

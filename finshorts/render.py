@@ -12,7 +12,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageEnhance, ImageFont
 
-from . import tts, visuals
+from . import quotecard, tts, visuals
 from .config import FONTS, FPS, H, OUT, W, channel, read_json, state_dir, write_json
 
 SAFE_W = 920            # caption max width (TikTok's right rail eats ~140px)
@@ -667,6 +667,22 @@ def render(script_path, channel_name):
                 break
         else:
             print(f"  ! data card trigger '{card.get('at')}' not found in narration")
+    # quote cards: a public figure's real post, shown on the word where the narration mentions it
+    wi = 0
+    for q in (sc.get("quotes") or [])[:2]:
+        target = norm((q.get("at") or "").split()[0]) if q.get("at") else ""
+        for j in range(wi, len(words)):
+            if target and norm(words[j]["w"]).startswith(target) and words[j]["s"] >= 3.4:
+                av = quotecard.find_avatar(q, groups, vis) if any(groups) else None
+                cards.append((words[j]["s"], words[j]["s"] + quotecard.card_seconds(q),
+                              dict(q, kind="quote", _avatar=av), {}))
+                wi = j + 1
+                break
+        else:
+            print(f"  ! quote trigger '{q.get('at')}' not found in narration (or inside the opening 3.4s)")
+    cards.sort(key=lambda c: c[0])
+    cards = [(cs, min(ce, cards[i + 1][0]) if i + 1 < len(cards) else ce, cd, cc)
+             for i, (cs, ce, cd, cc) in enumerate(cards)]
 
     # kinetic punch words: a huge full-screen word slammed in for ~0.9s on a key beat (pattern break)
     punches, wi = [], 0
@@ -756,10 +772,16 @@ def render(script_path, channel_name):
                 break
         if card_on:
             cs, card, cache_ = card_on
-            nst = 25 if card.get("kind") == "stock" else 10
-            step = min(nst, int((t - cs) / 0.06))
+            if card.get("kind") == "quote":
+                nst = 40  # words finish appearing half way through, so only the first 21 frames differ
+                step = min(nst // 2, int((t - cs) / quotecard.card_seconds(card) * nst))
+            else:
+                nst = 25 if card.get("kind") == "stock" else 10
+                step = min(nst, int((t - cs) / 0.06))
             if step not in cache_:
-                cache_[step] = data_card(card, accent, step / nst)
+                cache_[step] = (quotecard.quote_card(card, card.get("_avatar"), step / nst, font, wrap, text_w,
+                                                     SAFE_W, max(600, ST.get("cap_y", CAP_Y) - 300))
+                                if card.get("kind") == "quote" else data_card(card, accent, step / nst))
             lay = cache_[step]
             top = max(170, min(300, ST.get("cap_y", CAP_Y) - 130 - lay.height))
             frame.alpha_composite(lay, ((W - lay.width) // 2, top))

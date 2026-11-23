@@ -807,6 +807,11 @@ def build(sc, words, dur, fetch=True):
         if t is not None:
             events.append((t, 6, "data", card))
     wi = 0
+    for q in (sc.get("quotes") or [])[:2]:
+        t, wi = _find(words, q.get("at"), wi)
+        if t is not None and t > 3:
+            events.append((t, 7, "quote", q))
+    wi = 0
     for pu in (sc.get("punch") or [])[:3]:
         t, wi = _find(words, pu.get("at"), wi)
         if t is not None and t > 3:
@@ -860,6 +865,11 @@ def build(sc, words, dur, fetch=True):
             head = p.get("title")
         elif kind == "callout":
             head = p.get("big")
+        elif kind == "quote":
+            from .config import QUOTE_PLATFORMS
+            who = (p.get("name") or "").split()[-1] if p.get("name") else ""
+            plat = QUOTE_PLATFORMS.get(p.get("platform") or "statement", QUOTE_PLATFORMS["statement"])[0]
+            head = f"{who} on {plat}" if p.get("platform") not in (None, "statement") else f"{who} said"
         if head:
             h = heading_el(head)
             if si == 0:
@@ -914,6 +924,12 @@ def build(sc, words, dur, fetch=True):
                 els += big_number_els(p, box, rnd)
             else:
                 els += bars_els(p, box, rnd)
+        elif kind == "quote":
+            # the exact words written out in marker inside big hand-drawn quote marks
+            x0, y0, x1, y1 = box
+            q_txt = "\u201c" + str(p.get("text", "")).strip("\"\u201c\u201d ") + "\u201d"
+            els.append(text_el(q_txt, (x0 + 20, y0 + 20, x1 - 20, y1 - 20), 1.4, weight="ExtraBold", size=96,
+                               max_lines=6, min_size=50))
         elif kind == "punch":
             els += punch_els(p.get("text", ""), rnd)
         elif kind == "callout":

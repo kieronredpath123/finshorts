@@ -375,6 +375,8 @@ def fetch_groups(visuals, count, seen=None):
         pool = _generic_pool(len(missing) * 2, seen)
         for k, i in enumerate(missing):
             groups[i] = pool[2 * k % len(pool): 2 * k % len(pool) + 2] if pool else []
+            for im in groups[i]:
+                im.info["generic"] = True  # never used as a person's face (quote card avatars)
             print(f"  visual '{vis[i]['q']}': no relevant match, using generic finance images")
     return groups, vis, used, list(dict.fromkeys(credits))
 

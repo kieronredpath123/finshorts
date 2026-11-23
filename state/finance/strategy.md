@@ -32,3 +32,5 @@ YouTube: the four ~1k videos (19-20 Nov) were all mega names in high-stakes move
 - TikTok 40s vs 60s+ length test until 19 Dec (follow `python run.py plan`). Don't change lengths by hand.
 - Name spread rule above (max 2 in 8 per subject): judge next Monday on YouTube avg views ~48h vs 276 now.
 - Whiteboard (hand-drawn) style is STOPPED (Kieron 23 Nov: no views). Photo style only.
+- Quote cards (new 23 Nov): when the summary quotes a big name's post, show it (SCRIPT_GUIDE "Quote cards").
+  Judge next Monday: avg view % of videos with a card vs without (need 3+ with a card to call it).

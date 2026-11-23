@@ -53,3 +53,16 @@ def read_json(path, default):
 def write_json(path, data):
     Path(path).parent.mkdir(parents=True, exist_ok=True)
     Path(path).write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
+
+
+# Quote cards (Kieron 23 Nov 2026): a public figure's post shown on screen, styled by us (never a screenshot of a
+# news site). Key -> (label shown on the card, badge colour, badge letter). Stdlib only so check.py can use it.
+QUOTE_PLATFORMS = {
+    "truth_social": ("Truth Social", (84, 72, 238), "T"),
+    "x": ("X", (15, 20, 25), "X"),
+    "instagram": ("Instagram", (225, 48, 108), "IG"),
+    "threads": ("Threads", (15, 20, 25), "@"),
+    "linkedin": ("LinkedIn", (10, 102, 194), "in"),
+    "facebook": ("Facebook", (24, 119, 242), "f"),
+    "statement": ("Statement", (90, 96, 110), "“"),
+}

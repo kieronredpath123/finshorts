@@ -9,7 +9,7 @@ import json
 import re
 from pathlib import Path
 
-from .config import read_json, scripts_dir, state_dir
+from .config import QUOTE_PLATFORMS, read_json, scripts_dir, state_dir
 
 HOOK_TYPES = {"name_number", "question", "contrarian", "you", "consequence"}
 ANALYSIS_TYPES = {"history", "follow_money", "bull_bear", "prediction", "myth", "scale", "ripple"}
@@ -61,6 +61,58 @@ def trump_led(sc):
 def _ngrams(text, k=4):
     w = _words(text)
     return {" ".join(w[i:i + k]) for i in range(len(w) - k + 1)}
+
+
+def _in_source(text, source):
+    """Every fragment of the quote (split on ...) appears word for word in the source text."""
+    src = " ".join(_words(source))
+    frags = [f for f in re.split(r"\.\.\.|…", text) if _words(f)]
+    return bool(frags) and all(" ".join(_words(f)) in src for f in frags)
+
+
+def check_quotes(sc, ch, low):
+    """Quote cards (SCRIPT_GUIDE "Quote cards"): exact words a source reports, never invented or paraphrased."""
+    errors, warns = [], []
+    quotes = sc.get("quotes") or []
+    if not quotes:
+        return errors, warns
+    if not isinstance(quotes, list):
+        return ["`quotes` must be a list"], warns
+    if len(quotes) > 2:
+        errors.append(f"{len(quotes)} quote cards; max 2 per video")
+    cand = next((c for c in read_json(state_dir(ch) / "candidates.json", []) if c.get("id") == sc.get("id")), None)
+    source = f"{cand.get('headline', '')} {cand.get('summary', '')}" if cand else \
+        f"{sc.get('headline', '')} {sc.get('summary', '')}"
+    spoken = set(_words(low))
+    for i, q in enumerate(quotes):
+        tag = f"quote {i + 1}"
+        if not isinstance(q, dict):
+            errors.append(f"{tag} must be an object")
+            continue
+        for f in ("name", "platform", "text", "at"):
+            if not q.get(f):
+                errors.append(f"{tag}: missing `{f}`")
+        if q.get("platform") and q["platform"] not in QUOTE_PLATFORMS:
+            errors.append(f"{tag}: platform `{q['platform']}` not one of {sorted(QUOTE_PLATFORMS)}")
+        text = str(q.get("text") or "")
+        n = len(_words(text))
+        if n > 35:
+            errors.append(f"{tag}: {n} words; keep quotes to 35 words or fewer (use ... to cut)")
+        if q.get("at") and _words(q["at"]) and not any(w.startswith(_words(q["at"])[0]) for w in spoken):
+            errors.append(f"{tag}: `at` word \"{q['at']}\" is not spoken in the script")
+        sn = (_words(q.get("name", "")) or [""])[-1]
+        if sn and sn not in spoken:
+            warns.append(f"{tag}: the narration never names {q.get('name')}; say who posted it")
+        if text and not _in_source(text, source):
+            if q.get("from") == "kieron":
+                warns.append(f"{tag}: not in the headline/summary; OK only because Kieron supplied these exact words")
+            else:
+                errors.append(f"{tag}: \"{text[:60]}\" is not word for word in the candidate's headline/summary. "
+                              "Quote only exact words a source reports (cut with ...), or drop the card")
+        h = str(q.get("handle") or "")
+        if h and not re.fullmatch(r"@[A-Za-z0-9_.]{1,30}", h):
+            errors.append(f"{tag}: handle `{h}` should look like @name (or leave it out)")
+    return errors, warns
 
 
 def check(path, ch="finance"):
@@ -125,6 +177,9 @@ def check(path, ch="finance"):
             errors.append(f"retired stock phrase \"{p}\": say it a fresh way")
     if not sc.get("data"):
         warns.append("no data cards: most videos should show at least one number from the story")
+    e2, w2 = check_quotes(sc, ch, low)
+    errors += e2
+    warns += w2
 
     # Template check: 4-word phrases this script shares with 2+ of the last 6 (names and numbers aside)
     body = low.replace(SIGN_OFF, "")
