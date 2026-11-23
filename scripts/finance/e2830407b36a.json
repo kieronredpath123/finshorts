@@ -1,0 +1,39 @@
+{
+  "id": "e2830407b36a",
+  "source": "the FT and BBC",
+  "headline": "Ukraine blows up Russian warship in Libya's Benghazi naval base",
+  "url": "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo",
+  "slot_date": "2026-11-23",
+  "slot": 12,
+  "title_card": "Why does Putin's warship blast in Libya hit your wallet?",
+  "hook_type": "question",
+  "analysis_type": "history",
+  "script": "Why is a Vladimir Putin warship burning in Libya? The answer could end up on your fuel receipt. Ukraine reportedly blew up a Russian warship inside Benghazi's naval base. Libya's eastern government says the ship had stopped for fuel and supplies on its way home to Russia. Officials there suspect a drone. That's a long way from Ukraine. The sea war just left the Black Sea. And this has happened before. In April twenty twenty-two, Ukraine sank the Moskva, the flagship of Russia's Black Sea Fleet. Then in late twenty twenty-three, Houthi attacks in the Red Sea pushed cargo ships the long way round Africa. Freight and insurance costs jumped, and shoppers paid a slice of that. So is this time different? One ship in port isn't a blockade. But Libya pumps oil and sells most of it to Europe. If insurers start treating Libyan ports as a war zone, every barrel loaded there costs more to move. European defence shares, already up hard since the invasion, get another reason to stay popular. My bet? Oil barely flinches this week. A second hit outside the Black Sea would change that fast. That's how a fire in Benghazi reaches your tank. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {"at": "Benghazi's", "big": "BENGHAZI", "small": "Russian warship hit"},
+    {"at": "Moskva", "big": "2022", "small": "Ukraine sank the Moskva"},
+    {"at": "Houthi", "big": "RED SEA", "small": "ships rerouted, costs up"},
+    {"at": "insurers", "big": "WAR RISK", "small": "the cost to watch"}
+  ],
+  "punch": [
+    {"at": "left", "text": "NEW FRONT"},
+    {"at": "blockade", "text": "NOT YET"},
+    {"at": "flinches", "text": "FOR NOW"}
+  ],
+  "visuals": [
+    {"q": "Vladimir Putin official portrait", "type": "person", "at": "Putin"},
+    {"q": "Russian Navy warship", "type": "thing", "at": "warship"},
+    {"q": "Benghazi Libya", "type": "place", "at": "Benghazi's"},
+    {"q": "military drone", "type": "thing", "at": "drone"},
+    {"q": "Black Sea Fleet Sevastopol", "type": "place", "at": "Black"},
+    {"q": "cruiser Moskva", "type": "thing", "at": "Moskva"},
+    {"q": "container ship at sea", "type": "thing", "at": "Houthi"},
+    {"q": "oil tanker", "type": "thing", "at": "oil"},
+    {"q": "oil barrels", "type": "thing", "at": "barrel"},
+    {"q": "petrol pump nozzle", "type": "thing", "at": "tank"}
+  ],
+  "yt_title": "Putin's warship blown up in Libya, and oil is watching",
+  "caption": "A Russian warship hit in Libya, miles from Ukraine. One ship won't move oil. A second one might.",
+  "description": "A Russian warship reportedly got blown up while refuelling at Benghazi on its way home to Russia.\nLast time the sea war spread, shipping and insurance costs went up for everyone. Does oil care yet or not?",
+  "hashtags": ["putin", "ukraine", "russia", "oil", "libya", "shipping", "worldnews"]
+}
