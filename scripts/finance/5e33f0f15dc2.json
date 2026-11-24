@@ -1,0 +1,143 @@
+{
+  "id": "5e33f0f15dc2",
+  "source": "FT",
+  "headline": "Jensen Huang says he still does not believe in succession planning",
+  "url": "https://giftarticle.ft.com/giftarticle/actions/redeem/1cd7c26f-b4d5-4a82-88df-a30ddcdb6e93",
+  "summary": "A day after Nvidia's board reinstated him as chief executive on Monday, Jensen Huang told staff at an all-hands meeting that Nvidia does not need succession planning the way a normal organisation does, because it has several capable leaders running different parts of the company, and that a formal plan would create unnecessary hierarchy. About 60 executives report directly to him. He apologised, said he let staff down and is in therapy: \"I hurt all of you,\" he said, according to a person in the room. Huang, 63, resigned on November 12 after reported affairs, and was reinstated 11 days later. The week he left was Nvidia's worst week since 2008; the shares surged more than 30% when his return was announced, adding about $1tn, and fell on Tuesday.",
+  "figures_source": "FT headline (Kieron's gift link) + CNBC 24 Nov all-hands report, ABC 12-13 Nov, Guardian 23 Nov",
+  "repeat_ok": true,
+  "slot_date": "2026-11-24",
+  "slot": 22,
+  "title_card": "Why does Jensen Huang say Nvidia needs no successor?",
+  "hook_type": "you",
+  "analysis_type": "bull_bear",
+  "script": "Jensen Huang says Nvidia doesn't need a successor. And the person carrying that risk might be you. A day after the board put him back in charge, Huang told staff he still doesn't believe in succession planning. His reason? Nvidia has several capable leaders running different parts of the company. A formal plan, he reportedly said, would only create unnecessary hierarchy. He also apologised, reportedly telling the room, quote, I hurt all of you. He resigned on November twelfth and was reinstated eleven days later. The week he left was Nvidia's worst since two thousand eight. When he came back, the shares surged over thirty percent. The bull case. Around sixty executives report straight to him. That flat, founder-run setup built the most valuable chip company on the planet. Now the bear case. A stock that swings that hard on one man's comings and goings is priced on a person, not a plan. I'm with the bears. Honestly, no plan isn't a strategy. It's a hope. Got an S&P tracker or a workplace pension? Nvidia is one of its biggest holdings. So his choices sit inside your retirement. Genius founder or reckless gamble? Pick a side in the comments. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {
+      "at": "hierarchy",
+      "big": "NO PLAN",
+      "small": "'unnecessary hierarchy'"
+    },
+    {
+      "at": "tracker",
+      "big": "NVIDIA",
+      "small": "a top S&P 500 holding"
+    }
+  ],
+  "punch": [
+    {
+      "at": "bull",
+      "text": "BULL CASE"
+    },
+    {
+      "at": "hope",
+      "text": "IT'S A HOPE"
+    },
+    {
+      "at": "side",
+      "text": "PICK A SIDE"
+    }
+  ],
+  "data": [
+    {
+      "at": "eleven",
+      "kind": "big",
+      "title": "Huang out of the top job",
+      "items": [
+        {
+          "label": "days before reinstatement",
+          "display": "11"
+        }
+      ]
+    },
+    {
+      "at": "surged",
+      "kind": "stock",
+      "title": "Nvidia shares on his return",
+      "items": [
+        {
+          "value": 30,
+          "display": "+30%"
+        }
+      ]
+    },
+    {
+      "at": "sixty",
+      "kind": "big",
+      "title": "Executives reporting to Huang",
+      "items": [
+        {
+          "label": "direct reports",
+          "display": "~60"
+        }
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "at": "quote",
+      "name": "Jensen Huang",
+      "platform": "statement",
+      "text": "I hurt all of you"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Jensen Huang",
+      "type": "person",
+      "at": "Jensen"
+    },
+    {
+      "q": "Nvidia headquarters",
+      "type": "entity",
+      "at": "Nvidia"
+    },
+    {
+      "q": "boardroom table meeting",
+      "type": "thing",
+      "at": "board"
+    },
+    {
+      "q": "office team meeting room",
+      "type": "thing",
+      "at": "leaders"
+    },
+    {
+      "q": "Nasdaq MarketSite Times Square",
+      "type": "place",
+      "at": "worst"
+    },
+    {
+      "q": "Nvidia GPU chip",
+      "type": "thing",
+      "at": "chip"
+    },
+    {
+      "q": "stock market chart red",
+      "type": "thing",
+      "at": "bear"
+    },
+    {
+      "q": "New York Stock Exchange",
+      "type": "place",
+      "at": "tracker"
+    },
+    {
+      "q": "retirement savings piggy bank",
+      "type": "thing",
+      "at": "retirement"
+    }
+  ],
+  "yt_title": "Jensen Huang says Nvidia doesn't need a successor",
+  "caption": "Huang's back one day and already telling staff Nvidia doesn't need a succession plan. Bold or reckless?",
+  "description": "Back as Nvidia boss for one day and Huang tells staff he still doesn't believe in succession planning. Says a plan would just add hierarchy.\nThe stock moved 30% on him coming back, so I'm not convinced. Genius founder or reckless gamble, which is it?",
+  "hashtags": [
+    "jensenhuang",
+    "nvidia",
+    "ceo",
+    "stocks",
+    "ai",
+    "tech",
+    "business"
+  ]
+}
