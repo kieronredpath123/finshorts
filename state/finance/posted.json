@@ -1294,8 +1294,9 @@
       "tiktok"
     ],
     "request_id": "594c0ead79a44aa69561eda3b6fc4d7c",
-    "status": "scheduled",
-    "results": []
+    "status": "failed",
+    "results": [],
+    "checked_at": "2026-11-24T16:31:54+00:00"
   },
   "37551dd6b5d4": {
     "at": "2026-11-24T11:38:34+00:00",
@@ -1335,8 +1336,19 @@
       "youtube"
     ],
     "request_id": "3b279dcab6fd4f7ca6f885c35b733531",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "7NKoMlnQe_w",
+        "post_url": "https://www.youtube.com/watch?v=7NKoMlnQe_w",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-11-24T14:51:04.601Z"
+      }
+    ],
+    "checked_at": "2026-11-24T16:31:54+00:00"
   },
   "2f322f0fd1eb": {
     "at": "2026-11-24T16:22:39+00:00",
