@@ -1,0 +1,40 @@
+{
+  "id": "59d568112f25",
+  "source": "CNBC",
+  "headline": "Trump hosts crypto gala as his meme coin falls below $1",
+  "url": "https://www.cnbc.com/2026/11/23/trump-meme-coin-gala.html",
+  "title_card": "Why is Trump's meme coin now worth under a dollar?",
+  "hook_type": "question",
+  "analysis_type": "myth",
+  "script": "Why is Donald Trump's own coin now worth under a dollar? And why does the answer have almost nothing to do with him? Trump just hosted a dinner for the top holders of his meme coin. That coin has fallen below one dollar. The same week, Bitcoin dropped to its lowest level since September twenty twenty four, before bouncing back. Here's what most people will assume. A president's name on a coin means it can't really fail. The numbers say otherwise. A meme coin has no profits, no dividend, no product. Its price is simply what the next buyer will pay. Fame brings that buyer in. Fame can't make them stay. We've seen this movie before. In the dot-com bust, famous brands didn't save companies that never made money. Honestly? I think this slide says more about crypto's mood than about Trump. When Bitcoin itself sinks to a two-year low, the riskiest tokens fall hardest. That's the pecking order, every time. For you, the lesson is dull but real. If any of your savings sit near crypto, a famous face is marketing, not a floor. So was that dinner a thank you or a rescue? Pick a side in the comments. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {"at": "dinner", "big": "GALA", "small": "for top coin holders"},
+    {"at": "profits,", "big": "$0", "small": "profits behind it"},
+    {"at": "floor.", "big": "NO FLOOR", "small": "fame isn't a safety net"}
+  ],
+  "data": [
+    {"at": "below", "kind": "stock", "title": "Trump meme coin", "items": [{"value": -5, "display": "UNDER $1"}]},
+    {"at": "lowest", "kind": "big", "title": "Bitcoin low", "items": [{"label": "lowest level since", "display": "Sep 2024"}]}
+  ],
+  "punch": [
+    {"at": "otherwise.", "text": "WRONG."},
+    {"at": "stay.", "text": "FAME FADES"},
+    {"at": "rescue?", "text": "RESCUE?"}
+  ],
+  "visuals": [
+    {"q": "Donald Trump official portrait", "type": "person", "at": "Donald"},
+    {"q": "gala dinner banquet table", "type": "thing", "at": "dinner"},
+    {"q": "crypto coin gold", "type": "thing", "at": "meme"},
+    {"q": "bitcoin coin", "type": "thing", "at": "Bitcoin"},
+    {"q": "Donald Trump speaking", "type": "person", "at": "president's"},
+    {"q": "crypto trading screen red", "type": "thing", "at": "buyer"},
+    {"q": "Nasdaq MarketSite Times Square", "type": "place", "at": "dot-com"},
+    {"q": "bitcoin price chart", "type": "thing", "at": "sinks"},
+    {"q": "savings jar coins", "type": "thing", "at": "savings"},
+    {"q": "Donald Trump at a rally", "type": "person", "at": "thank"}
+  ],
+  "yt_title": "Trump threw a gala as his meme coin fell under $1",
+  "caption": "Trump hosted his biggest coin holders for dinner. The coin is now under a dollar. Was it a thank you or a rescue?",
+  "description": "Trump hosted a dinner for the top holders of his meme coin, and the coin has now slipped below a dollar while Bitcoin hit its lowest since September 2024.\nA famous name brings buyers in but it doesn't keep them. Thank you dinner or rescue mission?",
+  "hashtags": ["trump", "memecoin", "bitcoin", "crypto", "cryptonews", "business", "stocks"]
+}
