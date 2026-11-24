@@ -1,0 +1,39 @@
+{
+  "id": "33613d30a88c",
+  "source": "CNBC",
+  "headline": "Yemen's Houthis claim attacks on Saudi oil refinery as Trump warns of new strikes next year",
+  "url": "https://www.cnbc.com/2026/11/23/trump-iran-war-hormuz-saudi-.html",
+  "title_card": "Why does Trump's strike warning matter for your fuel bill?",
+  "hook_type": "question",
+  "analysis_type": "history",
+  "script": "Why is Donald Trump warning of new strikes next year? And why would a refinery in Saudi Arabia end up on your receipt? Yemen's Iran-aligned Houthis claim they hit Saudi Arabia's Rabigh oil refinery. At the same time, Trump is warning of new strikes next year. And talks to end the war reportedly face long odds. The mechanism is simple. A refinery turns crude oil into petrol, diesel and jet fuel. Knock one offline and those fuels get scarcer, fast. This has happened before. In twenty nineteen, an attack on Saudi Arabia's Abqaiq plant briefly knocked out about half the kingdom's oil output. Oil had its biggest one-day jump in decades. Then it faded within weeks, because the Saudis repaired fast and had spare supply. Is this time different? I think it is, for one reason. Twenty nineteen was a single shock. This is a war with no end date, and a president openly talking about next year. Markets can shrug off a one-off. They struggle to price a threat that keeps coming back. For you, that's a slow drip, not a spike. Dearer diesel moves your food, parcels and flights. So the warning matters more than the fire. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {"at": "Rabigh", "big": "RABIGH", "small": "Saudi refinery hit"},
+    {"at": "nineteen", "big": "2019", "small": "Abqaiq attack"},
+    {"at": "diesel", "big": "DIESEL", "small": "moves food and parcels"}
+  ],
+  "data": [
+    {"at": "threat", "kind": "big", "title": "Trump's warning", "items": [{"label": "new strikes threatened for", "display": "2027"}]}
+  ],
+  "punch": [
+    {"at": "faded", "text": "IT FADED."},
+    {"at": "different", "text": "THIS TIME?"},
+    {"at": "spike", "text": "NOT A SPIKE"}
+  ],
+  "visuals": [
+    {"q": "Donald Trump official portrait", "type": "person", "at": "Donald"},
+    {"q": "oil refinery at night", "type": "thing", "at": "refinery"},
+    {"q": "Sanaa Yemen", "type": "place", "at": "Yemen's"},
+    {"q": "Saudi Aramco", "type": "entity", "at": "Rabigh"},
+    {"q": "crude oil barrels", "type": "thing", "at": "crude"},
+    {"q": "petrol pump nozzle", "type": "thing", "at": "petrol"},
+    {"q": "Abqaiq oil processing facility", "type": "place", "at": "Abqaiq"},
+    {"q": "oil tanker ship", "type": "thing", "at": "spare"},
+    {"q": "Donald Trump speaking", "type": "person", "at": "president"},
+    {"q": "delivery lorry motorway", "type": "thing", "at": "parcels"}
+  ],
+  "yt_title": "Trump warns of new strikes as Houthis hit Saudi oil",
+  "caption": "The Houthis say they hit a Saudi refinery and Trump is already talking about next year. The fire isn't the scary part.",
+  "description": "The Houthis are claiming an attack on Saudi Arabia's Rabigh refinery, and Trump is warning of new strikes next year.\nAbqaiq in 2019 faded in weeks. A war with no end date is a different thing for fuel prices. Would this one fade too?",
+  "hashtags": ["trump", "saudiarabia", "houthis", "oilprices", "oil", "worldnews", "stocks"]
+}
