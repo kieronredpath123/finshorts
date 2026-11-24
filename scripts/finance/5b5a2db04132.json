@@ -1,0 +1,135 @@
+{
+  "id": "5b5a2db04132",
+  "source": "CNBC",
+  "headline": "Fed's John Williams indicates higher interest rates likely 'over time' to address inflation",
+  "url": "https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html",
+  "title_card": "Why is the Fed warning about rates as inflation cools?",
+  "hook_type": "you",
+  "analysis_type": "follow_money",
+  "script": "The Fed just hinted your borrowing gets pricier. And the timing is the strange part.\n\nJohn Williams, a top Fed voice, says higher interest rates are likely over time. His reason is inflation. Yet in the same breath, he expects inflation to get closer to the Fed's two percent target in twenty twenty-seven.\n\nSo why talk tougher while prices cool? Follow the money.\n\nThe winners are savers. Higher rates mean better interest on cash in the bank.\n\nNow the losers. Anyone on a variable-rate mortgage, or carrying a credit card balance. Each rise lands straight on the monthly bill.\n\nThen growth stocks. Tech shares are priced on profits years away. Higher rates make those future profits worth less today, and that hits the tracker fund in your pension.\n\nWe've seen this before. In twenty twenty-two the Fed hiked fast, and American mortgage rates more than doubled within a year.\n\nSo where do you sit? Owe more than you save, and you're on the losing side.\n\nHonestly? My read is a warning shot, not a plan. Central bankers talk tough so they don't have to act. I'd be wrong if prices jump again this winter.\n\nThat's why the timing matters. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {
+      "at": "likely",
+      "big": "HIGHER",
+      "small": "rates likely 'over time'"
+    },
+    {
+      "at": "inflation",
+      "big": "INFLATION",
+      "small": "the Fed's stated reason"
+    },
+    {
+      "at": "warning",
+      "big": "BLUFF?",
+      "small": "talk now, act later"
+    }
+  ],
+  "data": [
+    {
+      "at": "target",
+      "kind": "big",
+      "title": "Fed inflation target",
+      "items": [
+        {
+          "label": "Williams sees it closer in 2027",
+          "display": "2%"
+        }
+      ]
+    },
+    {
+      "at": "losers",
+      "kind": "compare",
+      "title": "Who higher rates help",
+      "items": [
+        {
+          "label": "Savers",
+          "value": 100,
+          "display": "WIN"
+        },
+        {
+          "label": "Borrowers",
+          "value": 30,
+          "display": "LOSE"
+        },
+        {
+          "label": "Growth stocks",
+          "value": 20,
+          "display": "LOSE"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "money",
+      "text": "FOLLOW IT"
+    },
+    {
+      "at": "doubled",
+      "text": "DOUBLED."
+    },
+    {
+      "at": "act",
+      "text": "ALL TALK?"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Federal Reserve Eccles Building",
+      "type": "gov",
+      "at": "Fed"
+    },
+    {
+      "q": "John C. Williams Federal Reserve",
+      "type": "person",
+      "at": "Williams"
+    },
+    {
+      "q": "supermarket price tags",
+      "type": "thing",
+      "at": "inflation"
+    },
+    {
+      "q": "piggy bank coins",
+      "type": "thing",
+      "at": "savers"
+    },
+    {
+      "q": "house keys sold sign",
+      "type": "thing",
+      "at": "mortgage"
+    },
+    {
+      "q": "credit card payment",
+      "type": "thing",
+      "at": "credit"
+    },
+    {
+      "q": "Nasdaq MarketSite Times Square",
+      "type": "place",
+      "at": "Tech"
+    },
+    {
+      "q": "Jerome Powell press conference",
+      "type": "gov",
+      "at": "hiked"
+    },
+    {
+      "q": "Federal Reserve FOMC meeting",
+      "type": "gov",
+      "at": "Central"
+    }
+  ],
+  "yt_title": "The Fed just hinted your loans are getting dearer",
+  "caption": "The Fed's John Williams says higher interest rates are likely over time. Savers win, borrowers don't. Is he bluffing?",
+  "description": "John Williams at the Fed reckons rates go higher over time, even though he sees inflation nearing 2% by 2027.\nGood news if you've got savings, not so much with a mortgage or a card balance. Do you think they actually hike or is it just talk?",
+  "hashtags": [
+    "federalreserve",
+    "interestrates",
+    "inflation",
+    "mortgage",
+    "economy",
+    "stocks",
+    "business"
+  ]
+}
