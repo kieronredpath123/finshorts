@@ -71,6 +71,12 @@
             "likes": 3,
             "comments": 3,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 88,
+            "likes": 3,
+            "comments": 3,
+            "favorites": 0
           }
         },
         "post_id": "kdMEPwXigos",
@@ -86,7 +92,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "9a2034b63080": {
     "posted_at": "2026-11-15T21:51:16+00:00",
@@ -160,6 +166,12 @@
             "likes": 2,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 200,
+            "likes": 2,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "t8Wmvet75jU",
@@ -175,7 +187,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "3334d301abf8": {
     "posted_at": "2026-11-16T06:52:45+00:00",
@@ -249,12 +261,18 @@
             "likes": 3,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 32,
+            "likes": 3,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "XqizNVFmGYw",
         "url": "https://www.youtube.com/watch?v=XqizNVFmGYw",
         "metrics": {
-          "views": 31,
+          "views": 32,
           "likes": 3,
           "comments": 0,
           "favorites": 0,
@@ -264,7 +282,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "c6390a45896e": {
     "posted_at": "2026-11-16T09:30:05+00:00",
@@ -334,6 +352,12 @@
             "watch_time_minutes": 5
           },
           "2026-11-23": {
+            "views": 11,
+            "likes": 1,
+            "comments": 0,
+            "favorites": 0
+          },
+          "2026-11-24": {
             "views": 11,
             "likes": 1,
             "comments": 0,
@@ -425,6 +449,16 @@
             "full_video_watched_rate": 0.0588
           },
           "2026-11-23": {
+            "views": 7,
+            "likes": 3,
+            "comments": 3,
+            "shares": 0,
+            "favorites": 0,
+            "new_followers": 0,
+            "average_time_watched": 11.98,
+            "full_video_watched_rate": 0.0588
+          },
+          "2026-11-24": {
             "views": 7,
             "likes": 3,
             "comments": 3,
@@ -718,6 +752,10 @@
           ],
           "impression_sources": [
             {
+              "impression_source": "Follow",
+              "percentage": 0
+            },
+            {
               "impression_source": "For You",
               "percentage": 0
             },
@@ -740,17 +778,9 @@
             {
               "impression_source": "Direct Message",
               "percentage": 0.118
-            },
-            {
-              "impression_source": "Follow",
-              "percentage": 0
             }
           ],
           "audience_types": [
-            {
-              "percentage": 0.24,
-              "type": "FOLLOWER_PERCENT"
-            },
             {
               "percentage": 0.57,
               "type": "NEW_VIEWER"
@@ -762,6 +792,10 @@
             {
               "percentage": 0.43,
               "type": "RETURN_VIEWER"
+            },
+            {
+              "percentage": 0.24,
+              "type": "FOLLOWER_PERCENT"
             }
           ],
           "avg_watch_seconds": 11.98,
@@ -770,7 +804,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "e043f4cff3c9": {
     "posted_at": "2026-11-16T12:00:18+00:00",
@@ -840,6 +874,12 @@
             "likes": 1,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 3,
+            "likes": 1,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "MnxZtLExRK0",
@@ -855,7 +895,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "97a84867dfb0": {
     "posted_at": "2026-11-16T12:19:57+00:00",
@@ -941,12 +981,22 @@
             "new_followers": 0,
             "average_time_watched": 8.19,
             "full_video_watched_rate": 0.0179
+          },
+          "2026-11-24": {
+            "views": 699,
+            "likes": 33,
+            "comments": 0,
+            "shares": 0,
+            "favorites": 1,
+            "new_followers": 0,
+            "average_time_watched": 8.19,
+            "full_video_watched_rate": 0.0179
           }
         },
         "post_id": "7708742587456179488",
         "url": "https://www.tiktok.com/@finshorts60/video/7708742587456179488",
         "metrics": {
-          "views": 698,
+          "views": 699,
           "likes": 33,
           "comments": 0,
           "shares": 0,
@@ -1226,18 +1276,6 @@
           ],
           "impression_sources": [
             {
-              "impression_source": "Direct Message",
-              "percentage": 0
-            },
-            {
-              "impression_source": "Follow",
-              "percentage": 0
-            },
-            {
-              "impression_source": "For You",
-              "percentage": 0.947
-            },
-            {
               "impression_source": "Others",
               "percentage": 0.006
             },
@@ -1252,13 +1290,21 @@
             {
               "impression_source": "Sound",
               "percentage": 0
+            },
+            {
+              "impression_source": "Direct Message",
+              "percentage": 0
+            },
+            {
+              "impression_source": "Follow",
+              "percentage": 0
+            },
+            {
+              "impression_source": "For You",
+              "percentage": 0.947
             }
           ],
           "audience_types": [
-            {
-              "percentage": 1,
-              "type": "NON_FOLLOWER_PERCENT"
-            },
             {
               "percentage": 0.01,
               "type": "RETURN_VIEWER"
@@ -1270,6 +1316,10 @@
             {
               "percentage": 0.99,
               "type": "NEW_VIEWER"
+            },
+            {
+              "percentage": 1,
+              "type": "NON_FOLLOWER_PERCENT"
             }
           ],
           "audience": {
@@ -1277,30 +1327,6 @@
               {
                 "country": "FR",
                 "percentage": 0.034
-              },
-              {
-                "country": "NL",
-                "percentage": 0.041
-              },
-              {
-                "country": "DE",
-                "percentage": 0.09
-              },
-              {
-                "country": "US",
-                "percentage": 0.025
-              },
-              {
-                "country": "ES",
-                "percentage": 0.046
-              },
-              {
-                "country": "PL",
-                "percentage": 0.054
-              },
-              {
-                "country": "GB",
-                "percentage": 0.244
               },
               {
                 "country": "IT",
@@ -1311,54 +1337,78 @@
                 "percentage": 0.04
               },
               {
+                "country": "DE",
+                "percentage": 0.09
+              },
+              {
+                "country": "PL",
+                "percentage": 0.054
+              },
+              {
                 "country": "SE",
                 "percentage": 0.04
               },
               {
+                "country": "US",
+                "percentage": 0.025
+              },
+              {
+                "country": "GB",
+                "percentage": 0.244
+              },
+              {
                 "country": "Others",
                 "percentage": 0.32
+              },
+              {
+                "country": "ES",
+                "percentage": 0.046
+              },
+              {
+                "country": "NL",
+                "percentage": 0.041
               }
             ],
             "cities": [
               {
-                "city_name": "ES Madrid",
-                "percentage": 0.0056
-              },
-              {
-                "city_name": "US Union",
-                "percentage": 0.0014
+                "city_name": "US Other",
+                "percentage": 0.0167
               },
               {
                 "city_name": "ES Biscay",
                 "percentage": 0.0028
               },
               {
-                "city_name": "ES Other",
-                "percentage": 0.0223
-              },
-              {
-                "city_name": "US Cook",
+                "city_name": "ES Las Palmas",
                 "percentage": 0.0028
               },
               {
-                "city_name": "US Other",
-                "percentage": 0.0167
+                "city_name": "ES Madrid",
+                "percentage": 0.0056
               },
               {
-                "city_name": "ES Barcelona",
-                "percentage": 0.0084
+                "city_name": "US Lake",
+                "percentage": 0.0014
+              },
+              {
+                "city_name": "US Union",
+                "percentage": 0.0014
               },
               {
                 "city_name": "ES Valencia",
                 "percentage": 0.0042
               },
               {
-                "city_name": "ES Las Palmas",
+                "city_name": "US Cook",
                 "percentage": 0.0028
               },
               {
-                "city_name": "US Lake",
-                "percentage": 0.0014
+                "city_name": "ES Barcelona",
+                "percentage": 0.0084
+              },
+              {
+                "city_name": "ES Other",
+                "percentage": 0.0223
               },
               {
                 "city_name": "US Los Angeles",
@@ -1386,7 +1436,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "af833fbb8243": {
     "posted_at": "2026-11-16T18:19:06+00:00",
@@ -1450,6 +1500,12 @@
             "likes": 1,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 11,
+            "likes": 1,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "YpX6W81087M",
@@ -1465,7 +1521,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "2464beb2d26b": {
     "posted_at": "2026-11-16T19:39:04+00:00",
@@ -1525,6 +1581,12 @@
             "watch_time_minutes": 19
           },
           "2026-11-23": {
+            "views": 38,
+            "likes": 1,
+            "comments": 0,
+            "favorites": 0
+          },
+          "2026-11-24": {
             "views": 38,
             "likes": 1,
             "comments": 0,
@@ -1606,6 +1668,16 @@
             "full_video_watched_rate": 0.0187
           },
           "2026-11-23": {
+            "views": 342,
+            "likes": 9,
+            "comments": 0,
+            "shares": 0,
+            "favorites": 1,
+            "new_followers": 2,
+            "average_time_watched": 12.08,
+            "full_video_watched_rate": 0.0187
+          },
+          "2026-11-24": {
             "views": 342,
             "likes": 9,
             "comments": 0,
@@ -1911,18 +1983,6 @@
           ],
           "impression_sources": [
             {
-              "impression_source": "For You",
-              "percentage": 0.872
-            },
-            {
-              "impression_source": "Others",
-              "percentage": 0.016
-            },
-            {
-              "impression_source": "Personal Profile",
-              "percentage": 0.045
-            },
-            {
               "impression_source": "Search",
               "percentage": 0.067
             },
@@ -1937,13 +1997,21 @@
             {
               "impression_source": "Follow",
               "percentage": 0
+            },
+            {
+              "impression_source": "For You",
+              "percentage": 0.872
+            },
+            {
+              "impression_source": "Others",
+              "percentage": 0.016
+            },
+            {
+              "impression_source": "Personal Profile",
+              "percentage": 0.045
             }
           ],
           "audience_types": [
-            {
-              "percentage": 0.98,
-              "type": "NON_FOLLOWER_PERCENT"
-            },
             {
               "percentage": 0.03,
               "type": "RETURN_VIEWER"
@@ -1955,10 +2023,22 @@
             {
               "percentage": 0.97,
               "type": "NEW_VIEWER"
+            },
+            {
+              "percentage": 0.98,
+              "type": "NON_FOLLOWER_PERCENT"
             }
           ],
           "audience": {
             "countries": [
+              {
+                "country": "CH",
+                "percentage": 0.021
+              },
+              {
+                "country": "DK",
+                "percentage": 0.032
+              },
               {
                 "country": "BR",
                 "percentage": 0.048
@@ -1966,30 +2046,6 @@
               {
                 "country": "GB",
                 "percentage": 0.434
-              },
-              {
-                "country": "SE",
-                "percentage": 0.04
-              },
-              {
-                "country": "BG",
-                "percentage": 0.027
-              },
-              {
-                "country": "DK",
-                "percentage": 0.032
-              },
-              {
-                "country": "Others",
-                "percentage": 0.299
-              },
-              {
-                "country": "CA",
-                "percentage": 0.019
-              },
-              {
-                "country": "CH",
-                "percentage": 0.021
               },
               {
                 "country": "NL",
@@ -2000,8 +2056,24 @@
                 "percentage": 0.024
               },
               {
+                "country": "SE",
+                "percentage": 0.04
+              },
+              {
                 "country": "US",
                 "percentage": 0.024
+              },
+              {
+                "country": "BG",
+                "percentage": 0.027
+              },
+              {
+                "country": "CA",
+                "percentage": 0.019
+              },
+              {
+                "country": "Others",
+                "percentage": 0.299
               }
             ],
             "cities": [
@@ -2010,23 +2082,7 @@
                 "percentage": 0.0027
               },
               {
-                "city_name": "US Other",
-                "percentage": 0.0107
-              },
-              {
-                "city_name": "CA Longueuil",
-                "percentage": 0.0027
-              },
-              {
-                "city_name": "CA Edmonton",
-                "percentage": 0.0027
-              },
-              {
-                "city_name": "BR Other",
-                "percentage": 0.0027
-              },
-              {
-                "city_name": "CA Saskatoon",
+                "city_name": "US Lake",
                 "percentage": 0.0027
               },
               {
@@ -2034,27 +2090,7 @@
                 "percentage": 0.0027
               },
               {
-                "city_name": "US New York",
-                "percentage": 0.0027
-              },
-              {
-                "city_name": "BR Fortaleza",
-                "percentage": 0.0027
-              },
-              {
-                "city_name": "CA Greater Vancouver",
-                "percentage": 0.0081
-              },
-              {
-                "city_name": "BR Nova Iguacu",
-                "percentage": 0.0133
-              },
-              {
-                "city_name": "US Lake",
-                "percentage": 0.0027
-              },
-              {
-                "city_name": "US Livingston County",
+                "city_name": "CA Edmonton",
                 "percentage": 0.0027
               },
               {
@@ -2062,19 +2098,51 @@
                 "percentage": 0.0053
               },
               {
+                "city_name": "CA Longueuil",
+                "percentage": 0.0027
+              },
+              {
+                "city_name": "BR Fortaleza",
+                "percentage": 0.0027
+              },
+              {
+                "city_name": "CA Saskatoon",
+                "percentage": 0.0027
+              },
+              {
+                "city_name": "US Other",
+                "percentage": 0.0107
+              },
+              {
                 "city_name": "CA La Nouvelle Beauce",
+                "percentage": 0.0027
+              },
+              {
+                "city_name": "BR Nova Iguacu",
+                "percentage": 0.0133
+              },
+              {
+                "city_name": "CA Greater Vancouver",
+                "percentage": 0.0081
+              },
+              {
+                "city_name": "US Livingston County",
                 "percentage": 0.0027
               },
               {
                 "city_name": "BR Valenca",
                 "percentage": 0.024
+              },
+              {
+                "city_name": "BR Other",
+                "percentage": 0.0027
+              },
+              {
+                "city_name": "US New York",
+                "percentage": 0.0027
               }
             ],
             "genders": [
-              {
-                "gender": "other_vv",
-                "percentage": 0
-              },
               {
                 "gender": "female_vv",
                 "percentage": 0.29
@@ -2082,6 +2150,10 @@
               {
                 "gender": "male_vv",
                 "percentage": 0.71
+              },
+              {
+                "gender": "other_vv",
+                "percentage": 0
               }
             ]
           },
@@ -2091,7 +2163,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "8ffd60a26139": {
     "posted_at": "2026-11-16T21:42:05+00:00",
@@ -2155,6 +2227,12 @@
             "likes": 2,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 181,
+            "likes": 2,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "8Ki05z9evp4",
@@ -2170,7 +2248,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "1468dfc1dd78": {
     "posted_at": "2026-11-17T07:00:08+00:00",
@@ -2234,6 +2312,12 @@
             "likes": 3,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 16,
+            "likes": 3,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "bVDDWpkLEzs",
@@ -2249,7 +2333,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "6a7f2271c1fb": {
     "posted_at": "2026-11-17T11:42:05+00:00",
@@ -2305,6 +2389,12 @@
             "watch_time_minutes": 4
           },
           "2026-11-23": {
+            "views": 13,
+            "likes": 1,
+            "comments": 0,
+            "favorites": 0
+          },
+          "2026-11-24": {
             "views": 13,
             "likes": 1,
             "comments": 0,
@@ -2386,6 +2476,16 @@
             "full_video_watched_rate": 0.01
           },
           "2026-11-23": {
+            "views": 375,
+            "likes": 31,
+            "comments": 0,
+            "shares": 0,
+            "favorites": 0,
+            "new_followers": 0,
+            "average_time_watched": 5.68,
+            "full_video_watched_rate": 0.0097
+          },
+          "2026-11-24": {
             "views": 375,
             "likes": 31,
             "comments": 0,
@@ -2723,6 +2823,14 @@
           ],
           "impression_sources": [
             {
+              "impression_source": "Sound",
+              "percentage": 0
+            },
+            {
+              "impression_source": "Direct Message",
+              "percentage": 0
+            },
+            {
               "impression_source": "Follow",
               "percentage": 0
             },
@@ -2741,21 +2849,9 @@
             {
               "impression_source": "Search",
               "percentage": 0.039
-            },
-            {
-              "impression_source": "Sound",
-              "percentage": 0
-            },
-            {
-              "impression_source": "Direct Message",
-              "percentage": 0
             }
           ],
           "audience_types": [
-            {
-              "percentage": 0.07,
-              "type": "RETURN_VIEWER"
-            },
             {
               "percentage": 0,
               "type": "FOLLOWER_PERCENT"
@@ -2767,26 +2863,14 @@
             {
               "percentage": 1,
               "type": "NON_FOLLOWER_PERCENT"
+            },
+            {
+              "percentage": 0.07,
+              "type": "RETURN_VIEWER"
             }
           ],
           "audience": {
             "countries": [
-              {
-                "country": "BR",
-                "percentage": 0.043
-              },
-              {
-                "country": "GB",
-                "percentage": 0.292
-              },
-              {
-                "country": "IT",
-                "percentage": 0.06
-              },
-              {
-                "country": "US",
-                "percentage": 0.053
-              },
               {
                 "country": "ES",
                 "percentage": 0.029
@@ -2796,27 +2880,59 @@
                 "percentage": 0.029
               },
               {
-                "country": "PL",
-                "percentage": 0.039
-              },
-              {
-                "country": "SE",
-                "percentage": 0.039
-              },
-              {
-                "country": "FR",
-                "percentage": 0.039
+                "country": "US",
+                "percentage": 0.053
               },
               {
                 "country": "Others",
                 "percentage": 0.295
               },
               {
+                "country": "PL",
+                "percentage": 0.039
+              },
+              {
                 "country": "DE",
                 "percentage": 0.082
+              },
+              {
+                "country": "SE",
+                "percentage": 0.039
+              },
+              {
+                "country": "BR",
+                "percentage": 0.043
+              },
+              {
+                "country": "FR",
+                "percentage": 0.039
+              },
+              {
+                "country": "GB",
+                "percentage": 0.292
+              },
+              {
+                "country": "IT",
+                "percentage": 0.06
               }
             ],
             "cities": [
+              {
+                "city_name": "US Los Angeles County",
+                "percentage": 0.0072
+              },
+              {
+                "city_name": "ES Biscay",
+                "percentage": 0.0024
+              },
+              {
+                "city_name": "ES Santa Cruz De Tenerife",
+                "percentage": 0.0024
+              },
+              {
+                "city_name": "ES Other",
+                "percentage": 0.0145
+              },
               {
                 "city_name": "US Dallas County",
                 "percentage": 0.0024
@@ -2830,20 +2946,12 @@
                 "percentage": 0.0239
               },
               {
-                "city_name": "ES Santa Cruz De Tenerife",
-                "percentage": 0.0024
+                "city_name": "ES Madrid",
+                "percentage": 0.0048
               },
               {
-                "city_name": "US King County",
-                "percentage": 0.0096
-              },
-              {
-                "city_name": "US Los Angeles County",
-                "percentage": 0.0072
-              },
-              {
-                "city_name": "BR Nova Iguacu",
-                "percentage": 0.0143
+                "city_name": "US Other",
+                "percentage": 0.029
               },
               {
                 "city_name": "ES Lugo",
@@ -2854,15 +2962,7 @@
                 "percentage": 0.0024
               },
               {
-                "city_name": "ES Madrid",
-                "percentage": 0.0048
-              },
-              {
-                "city_name": "ES Other",
-                "percentage": 0.0145
-              },
-              {
-                "city_name": "ES Biscay",
+                "city_name": "US City And County Of San Francisco",
                 "percentage": 0.0024
               },
               {
@@ -2870,12 +2970,12 @@
                 "percentage": 0.0024
               },
               {
-                "city_name": "US Other",
-                "percentage": 0.029
+                "city_name": "BR Nova Iguacu",
+                "percentage": 0.0143
               },
               {
-                "city_name": "US City And County Of San Francisco",
-                "percentage": 0.0024
+                "city_name": "US King County",
+                "percentage": 0.0096
               }
             ],
             "genders": [
@@ -2899,7 +2999,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "e12cc7917ed3": {
     "posted_at": "2026-11-17T14:53:05+00:00",
@@ -2959,12 +3059,18 @@
             "likes": 1,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 26,
+            "likes": 1,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "yJ9chIgOHAo",
         "url": "https://www.youtube.com/watch?v=yJ9chIgOHAo",
         "metrics": {
-          "views": 25,
+          "views": 26,
           "likes": 1,
           "comments": 0,
           "favorites": 0,
@@ -2974,7 +3080,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "de2a43789729": {
     "posted_at": "2026-11-17T16:57:36+00:00",
@@ -3050,12 +3156,22 @@
             "new_followers": 0,
             "average_time_watched": 14.53,
             "full_video_watched_rate": 0.0357
+          },
+          "2026-11-24": {
+            "views": 600,
+            "likes": 23,
+            "comments": 1,
+            "shares": 2,
+            "favorites": 2,
+            "new_followers": 0,
+            "average_time_watched": 14.47,
+            "full_video_watched_rate": 0.0355
           }
         },
         "post_id": "7709185325091786017",
         "url": "https://www.tiktok.com/@finshorts60/video/7709185325091786017",
         "metrics": {
-          "views": 598,
+          "views": 600,
           "likes": 23,
           "comments": 1,
           "shares": 2,
@@ -3063,9 +3179,9 @@
           "favorites": 2,
           "new_followers": 0,
           "profile_views": 0,
-          "full_video_watched_rate": 0.0357,
-          "average_time_watched": 14.53,
-          "total_time_watched": 9371,
+          "full_video_watched_rate": 0.0355,
+          "average_time_watched": 14.47,
+          "total_time_watched": 9375,
           "is_ai_generated": true,
           "retention": [
             {
@@ -3081,7 +3197,7 @@
               "second": "2"
             },
             {
-              "percentage": 0.47,
+              "percentage": 0.46,
               "second": "3"
             },
             {
@@ -3201,7 +3317,7 @@
               "second": "32"
             },
             {
-              "percentage": 0.1,
+              "percentage": 0.09,
               "second": "33"
             },
             {
@@ -3221,7 +3337,7 @@
               "second": "37"
             },
             {
-              "percentage": 0.09,
+              "percentage": 0.08,
               "second": "38"
             },
             {
@@ -3257,11 +3373,11 @@
               "second": "46"
             },
             {
-              "percentage": 0.07,
+              "percentage": 0.06,
               "second": "47"
             },
             {
-              "percentage": 0.07,
+              "percentage": 0.06,
               "second": "48"
             },
             {
@@ -3343,12 +3459,20 @@
           ],
           "impression_sources": [
             {
+              "impression_source": "For You",
+              "percentage": 0.516
+            },
+            {
+              "impression_source": "Others",
+              "percentage": 0.002
+            },
+            {
               "impression_source": "Personal Profile",
               "percentage": 0.029
             },
             {
               "impression_source": "Search",
-              "percentage": 0.453
+              "percentage": 0.451
             },
             {
               "impression_source": "Sound",
@@ -3361,17 +3485,13 @@
             {
               "impression_source": "Follow",
               "percentage": 0
-            },
-            {
-              "impression_source": "For You",
-              "percentage": 0.514
-            },
-            {
-              "impression_source": "Others",
-              "percentage": 0.002
             }
           ],
           "audience_types": [
+            {
+              "percentage": 0,
+              "type": "FOLLOWER_PERCENT"
+            },
             {
               "percentage": 0.98,
               "type": "NEW_VIEWER"
@@ -3383,17 +3503,17 @@
             {
               "percentage": 0.02,
               "type": "RETURN_VIEWER"
-            },
-            {
-              "percentage": 0,
-              "type": "FOLLOWER_PERCENT"
             }
           ],
           "audience": {
             "countries": [
               {
-                "country": "CH",
-                "percentage": 0.016
+                "country": "DE",
+                "percentage": 0.204
+              },
+              {
+                "country": "NL",
+                "percentage": 0.031
               },
               {
                 "country": "Others",
@@ -3404,31 +3524,27 @@
                 "percentage": 0.04
               },
               {
-                "country": "DE",
-                "percentage": 0.202
-              },
-              {
-                "country": "FR",
-                "percentage": 0.014
-              },
-              {
-                "country": "GB",
-                "percentage": 0.093
-              },
-              {
-                "country": "ES",
-                "percentage": 0.016
-              },
-              {
-                "country": "NL",
-                "percentage": 0.031
-              },
-              {
-                "country": "US",
-                "percentage": 0.415
+                "country": "CH",
+                "percentage": 0.015
               },
               {
                 "country": "IT",
+                "percentage": 0.014
+              },
+              {
+                "country": "ES",
+                "percentage": 0.015
+              },
+              {
+                "country": "GB",
+                "percentage": 0.094
+              },
+              {
+                "country": "US",
+                "percentage": 0.414
+              },
+              {
+                "country": "FR",
                 "percentage": 0.014
               },
               {
@@ -3438,43 +3554,31 @@
             ],
             "cities": [
               {
-                "city_name": "US Los Angeles County",
-                "percentage": 0.0091
-              },
-              {
-                "city_name": "ES Santa Cruz De Tenerife",
-                "percentage": 0.0016
-              },
-              {
-                "city_name": "BR Rio De Janeiro",
+                "city_name": "BR Boa Vista",
                 "percentage": 0.0031
               },
               {
-                "city_name": "ES Cantabria",
-                "percentage": 0.0016
-              },
-              {
-                "city_name": "US Other",
-                "percentage": 0.3187
-              },
-              {
-                "city_name": "BR Duque De Caxias",
+                "city_name": "ES Balearic Islands",
                 "percentage": 0.0015
               },
               {
+                "city_name": "BR Valenca",
+                "percentage": 0.02
+              },
+              {
                 "city_name": "ES Other",
-                "percentage": 0.0048
+                "percentage": 0.0045
               },
               {
-                "city_name": "US Bronx County",
-                "percentage": 0.0079
+                "city_name": "ES Madrid",
+                "percentage": 0.003
               },
               {
-                "city_name": "US Kings County",
-                "percentage": 0.0403
+                "city_name": "ES Barcelona",
+                "percentage": 0.003
               },
               {
-                "city_name": "BR Other",
+                "city_name": "ES Santa Cruz De Tenerife",
                 "percentage": 0.0015
               },
               {
@@ -3482,39 +3586,47 @@
                 "percentage": 0.0079
               },
               {
-                "city_name": "ES Barcelona",
-                "percentage": 0.0032
+                "city_name": "BR Other",
+                "percentage": 0.0015
               },
               {
-                "city_name": "ES Madrid",
-                "percentage": 0.0032
-              },
-              {
-                "city_name": "ES Balearic Islands",
-                "percentage": 0.0016
-              },
-              {
-                "city_name": "BR Boa Vista",
-                "percentage": 0.0031
+                "city_name": "US Los Angeles County",
+                "percentage": 0.0091
               },
               {
                 "city_name": "US King County",
                 "percentage": 0.0311
               },
               {
-                "city_name": "BR Valenca",
-                "percentage": 0.02
+                "city_name": "US Bronx County",
+                "percentage": 0.0079
+              },
+              {
+                "city_name": "BR Rio De Janeiro",
+                "percentage": 0.0031
               },
               {
                 "city_name": "BR Nova Iguacu",
                 "percentage": 0.0108
+              },
+              {
+                "city_name": "ES Cantabria",
+                "percentage": 0.0015
+              },
+              {
+                "city_name": "US Kings County",
+                "percentage": 0.0402
+              },
+              {
+                "city_name": "US Other",
+                "percentage": 0.318
+              },
+              {
+                "city_name": "BR Duque De Caxias",
+                "percentage": 0.0015
               }
             ],
             "genders": [
-              {
-                "gender": "female_vv",
-                "percentage": 0.46
-              },
               {
                 "gender": "male_vv",
                 "percentage": 0.53
@@ -3522,16 +3634,20 @@
               {
                 "gender": "other_vv",
                 "percentage": 0.01
+              },
+              {
+                "gender": "female_vv",
+                "percentage": 0.46
               }
             ]
           },
-          "avg_watch_seconds": 14.53,
-          "watch_time_seconds": 9371.0,
-          "completion_rate": 3.57
+          "avg_watch_seconds": 14.47,
+          "watch_time_seconds": 9375.0,
+          "completion_rate": 3.55
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "7d4307f50c7a": {
     "posted_at": "2026-11-17T17:38:07+00:00",
@@ -3591,6 +3707,12 @@
             "likes": 4,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 201,
+            "likes": 4,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "TWT4EBTFoeA",
@@ -3606,7 +3728,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "8c1ef7e8c246": {
     "posted_at": "2026-11-17T20:19:05+00:00",
@@ -3666,6 +3788,12 @@
             "likes": 2,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 26,
+            "likes": 2,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "5VV9isy6wpQ",
@@ -3681,7 +3809,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "f5b40b49f970": {
     "posted_at": "2026-11-17T21:59:48+00:00",
@@ -3757,12 +3885,22 @@
             "new_followers": 0,
             "average_time_watched": 11.78,
             "full_video_watched_rate": 0.025
+          },
+          "2026-11-24": {
+            "views": 275,
+            "likes": 7,
+            "comments": 0,
+            "shares": 0,
+            "favorites": 0,
+            "new_followers": 0,
+            "average_time_watched": 11.49,
+            "full_video_watched_rate": 0.0237
           }
         },
         "post_id": "7709263025949216032",
         "url": "https://www.tiktok.com/@finshorts60/video/7709263025949216032",
         "metrics": {
-          "views": 260,
+          "views": 275,
           "likes": 7,
           "comments": 0,
           "shares": 0,
@@ -3770,9 +3908,9 @@
           "favorites": 0,
           "new_followers": 0,
           "profile_views": 0,
-          "full_video_watched_rate": 0.025,
-          "average_time_watched": 11.78,
-          "total_time_watched": 3297,
+          "full_video_watched_rate": 0.0237,
+          "average_time_watched": 11.49,
+          "total_time_watched": 3389,
           "is_ai_generated": true,
           "retention": [
             {
@@ -3784,15 +3922,15 @@
               "second": "1"
             },
             {
-              "percentage": 0.57,
+              "percentage": 0.56,
               "second": "2"
             },
             {
-              "percentage": 0.47,
+              "percentage": 0.46,
               "second": "3"
             },
             {
-              "percentage": 0.4,
+              "percentage": 0.39,
               "second": "4"
             },
             {
@@ -3804,15 +3942,15 @@
               "second": "6"
             },
             {
-              "percentage": 0.26,
+              "percentage": 0.25,
               "second": "7"
             },
             {
-              "percentage": 0.25,
+              "percentage": 0.24,
               "second": "8"
             },
             {
-              "percentage": 0.24,
+              "percentage": 0.23,
               "second": "9"
             },
             {
@@ -3820,7 +3958,7 @@
               "second": "10"
             },
             {
-              "percentage": 0.23,
+              "percentage": 0.22,
               "second": "11"
             },
             {
@@ -3832,15 +3970,15 @@
               "second": "13"
             },
             {
-              "percentage": 0.2,
+              "percentage": 0.19,
               "second": "14"
             },
             {
-              "percentage": 0.19,
+              "percentage": 0.18,
               "second": "15"
             },
             {
-              "percentage": 0.19,
+              "percentage": 0.18,
               "second": "16"
             },
             {
@@ -3880,11 +4018,11 @@
               "second": "25"
             },
             {
-              "percentage": 0.16,
+              "percentage": 0.15,
               "second": "26"
             },
             {
-              "percentage": 0.16,
+              "percentage": 0.15,
               "second": "27"
             },
             {
@@ -3920,7 +4058,7 @@
               "second": "35"
             },
             {
-              "percentage": 0.1,
+              "percentage": 0.09,
               "second": "36"
             },
             {
@@ -4008,7 +4146,7 @@
               "second": "57"
             },
             {
-              "percentage": 0.04,
+              "percentage": 0.03,
               "second": "58"
             },
             {
@@ -4059,11 +4197,11 @@
           "impression_sources": [
             {
               "impression_source": "Others",
-              "percentage": 0.004
+              "percentage": 0.003
             },
             {
               "impression_source": "Personal Profile",
-              "percentage": 0.054
+              "percentage": 0.051
             },
             {
               "impression_source": "Search",
@@ -4083,10 +4221,14 @@
             },
             {
               "impression_source": "For You",
-              "percentage": 0.935
+              "percentage": 0.939
             }
           ],
           "audience_types": [
+            {
+              "percentage": 0.89,
+              "type": "NEW_VIEWER"
+            },
             {
               "percentage": 0.99,
               "type": "NON_FOLLOWER_PERCENT"
@@ -4098,133 +4240,129 @@
             {
               "percentage": 0.01,
               "type": "FOLLOWER_PERCENT"
-            },
-            {
-              "percentage": 0.89,
-              "type": "NEW_VIEWER"
             }
           ],
           "audience": {
             "countries": [
               {
-                "country": "IE",
-                "percentage": 0.029
-              },
-              {
-                "country": "CH",
-                "percentage": 0.029
-              },
-              {
-                "country": "NL",
-                "percentage": 0.05
-              },
-              {
-                "country": "PL",
-                "percentage": 0.029
-              },
-              {
-                "country": "SE",
-                "percentage": 0.043
+                "country": "US",
+                "percentage": 0.058
               },
               {
                 "country": "ES",
-                "percentage": 0.05
+                "percentage": 0.058
               },
               {
-                "country": "GB",
-                "percentage": 0.324
+                "country": "NL",
+                "percentage": 0.047
               },
               {
-                "country": "BE",
-                "percentage": 0.032
+                "country": "SE",
+                "percentage": 0.044
               },
               {
                 "country": "BR",
-                "percentage": 0.046
+                "percentage": 0.044
+              },
+              {
+                "country": "IE",
+                "percentage": 0.027
               },
               {
                 "country": "Others",
-                "percentage": 0.307
+                "percentage": 0.305
               },
               {
-                "country": "US",
-                "percentage": 0.061
+                "country": "CH",
+                "percentage": 0.027
+              },
+              {
+                "country": "DK",
+                "percentage": 0.027
+              },
+              {
+                "country": "GB",
+                "percentage": 0.332
+              },
+              {
+                "country": "BE",
+                "percentage": 0.031
               }
             ],
             "cities": [
               {
-                "city_name": "BR Nova Iguacu",
-                "percentage": 0.0212
-              },
-              {
-                "city_name": "US Los Angeles County",
-                "percentage": 0.0072
-              },
-              {
-                "city_name": "US Sandoval County",
-                "percentage": 0.0036
-              },
-              {
-                "city_name": "US New York",
-                "percentage": 0.0072
+                "city_name": "BR Valenca",
+                "percentage": 0.0169
               },
               {
                 "city_name": "ES Jaen",
-                "percentage": 0.0072
-              },
-              {
-                "city_name": "ES Malaga",
-                "percentage": 0.0036
-              },
-              {
-                "city_name": "ES Other",
-                "percentage": 0.0072
-              },
-              {
-                "city_name": "US Essex County",
-                "percentage": 0.0036
-              },
-              {
-                "city_name": "US San Diego",
-                "percentage": 0.0036
-              },
-              {
-                "city_name": "BR Betim",
-                "percentage": 0.0035
+                "percentage": 0.0068
               },
               {
                 "city_name": "ES Ciudad Real",
-                "percentage": 0.0036
+                "percentage": 0.0034
               },
               {
-                "city_name": "BR Valenca",
-                "percentage": 0.0177
+                "city_name": "US Los Angeles County",
+                "percentage": 0.0068
               },
               {
                 "city_name": "ES Granada",
-                "percentage": 0.0036
-              },
-              {
-                "city_name": "US Other",
-                "percentage": 0.0358
+                "percentage": 0.0034
               },
               {
                 "city_name": "ES Madrid",
-                "percentage": 0.0251
+                "percentage": 0.034
+              },
+              {
+                "city_name": "US Sandoval County",
+                "percentage": 0.0034
+              },
+              {
+                "city_name": "BR Nova Iguacu",
+                "percentage": 0.0203
               },
               {
                 "city_name": "BR Boa Vista",
-                "percentage": 0.0035
+                "percentage": 0.0034
+              },
+              {
+                "city_name": "US Essex County",
+                "percentage": 0.0034
+              },
+              {
+                "city_name": "BR Betim",
+                "percentage": 0.0034
+              },
+              {
+                "city_name": "US Other",
+                "percentage": 0.034
+              },
+              {
+                "city_name": "US San Diego",
+                "percentage": 0.0034
+              },
+              {
+                "city_name": "ES Other",
+                "percentage": 0.0068
+              },
+              {
+                "city_name": "US New York",
+                "percentage": 0.0068
+              },
+              {
+                "city_name": "ES Malaga",
+                "percentage": 0.0034
               }
             ],
             "genders": [
               {
                 "gender": "female_vv",
-                "percentage": 0.28
+                "percentage": 0.29
               },
               {
                 "gender": "male_vv",
-                "percentage": 0.72
+                "percentage": 0.71
               },
               {
                 "gender": "other_vv",
@@ -4232,13 +4370,13 @@
               }
             ]
           },
-          "avg_watch_seconds": 11.78,
-          "watch_time_seconds": 3297.0,
-          "completion_rate": 2.5
+          "avg_watch_seconds": 11.49,
+          "watch_time_seconds": 3389.0,
+          "completion_rate": 2.37
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "9d49be1cb8e6": {
     "posted_at": "2026-11-17T22:45:54+00:00",
@@ -4314,12 +4452,22 @@
             "new_followers": 0,
             "average_time_watched": 3.46,
             "full_video_watched_rate": 0
+          },
+          "2026-11-24": {
+            "views": 97,
+            "likes": 2,
+            "comments": 0,
+            "shares": 0,
+            "favorites": 0,
+            "new_followers": 0,
+            "average_time_watched": 3.49,
+            "full_video_watched_rate": 0
           }
         },
         "post_id": "7709274971469581600",
         "url": "https://www.tiktok.com/@finshorts60/video/7709274971469581600",
         "metrics": {
-          "views": 93,
+          "views": 97,
           "likes": 2,
           "comments": 0,
           "shares": 0,
@@ -4328,8 +4476,8 @@
           "new_followers": 0,
           "profile_views": 0,
           "full_video_watched_rate": 0,
-          "average_time_watched": 3.46,
-          "total_time_watched": 353,
+          "average_time_watched": 3.49,
+          "total_time_watched": 373,
           "is_ai_generated": true,
           "retention": [
             {
@@ -4361,7 +4509,7 @@
               "second": "6"
             },
             {
-              "percentage": 0.06,
+              "percentage": 0.07,
               "second": "7"
             },
             {
@@ -4377,19 +4525,19 @@
               "second": "10"
             },
             {
-              "percentage": 0.03,
+              "percentage": 0.04,
               "second": "11"
             },
             {
-              "percentage": 0.03,
+              "percentage": 0.04,
               "second": "12"
             },
             {
-              "percentage": 0.02,
+              "percentage": 0.03,
               "second": "13"
             },
             {
-              "percentage": 0.02,
+              "percentage": 0.03,
               "second": "14"
             },
             {
@@ -4652,19 +4800,19 @@
             },
             {
               "impression_source": "For You",
-              "percentage": 0.617
+              "percentage": 0.589
             },
             {
               "impression_source": "Others",
-              "percentage": 0.01
+              "percentage": 0.009
             },
             {
               "impression_source": "Personal Profile",
-              "percentage": 0.059
+              "percentage": 0.056
             },
             {
               "impression_source": "Search",
-              "percentage": 0.314
+              "percentage": 0.346
             },
             {
               "impression_source": "Sound",
@@ -4693,13 +4841,13 @@
               "type": "RETURN_VIEWER"
             }
           ],
-          "avg_watch_seconds": 3.46,
-          "watch_time_seconds": 353.0,
+          "avg_watch_seconds": 3.49,
+          "watch_time_seconds": 373.0,
           "completion_rate": 0.0
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "daa9959cb12c": {
     "posted_at": "2026-11-18T06:50:06+00:00",
@@ -4753,12 +4901,18 @@
             "likes": 0,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 44,
+            "likes": 0,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "Xiw9rkpUAbo",
         "url": "https://www.youtube.com/watch?v=Xiw9rkpUAbo",
         "metrics": {
-          "views": 42,
+          "views": 44,
           "likes": 0,
           "comments": 0,
           "favorites": 0,
@@ -4768,7 +4922,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "be5a39e34318": {
     "posted_at": "2026-11-18T11:40:07+00:00",
@@ -4822,12 +4976,18 @@
             "likes": 0,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 20,
+            "likes": 0,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "glJmh8_W0Wg",
         "url": "https://www.youtube.com/watch?v=glJmh8_W0Wg",
         "metrics": {
-          "views": 15,
+          "views": 20,
           "likes": 0,
           "comments": 0,
           "favorites": 0,
@@ -4897,12 +5057,22 @@
             "new_followers": 1,
             "average_time_watched": 11.14,
             "full_video_watched_rate": 0.02
+          },
+          "2026-11-24": {
+            "views": 287,
+            "likes": 13,
+            "comments": 0,
+            "shares": 1,
+            "favorites": 1,
+            "new_followers": 1,
+            "average_time_watched": 11.03,
+            "full_video_watched_rate": 0.0197
           }
         },
         "post_id": "7709474966093172000",
         "url": "https://www.tiktok.com/@finshorts60/video/7709474966093172000",
         "metrics": {
-          "views": 283,
+          "views": 287,
           "likes": 13,
           "comments": 0,
           "shares": 1,
@@ -4910,9 +5080,9 @@
           "favorites": 1,
           "new_followers": 1,
           "profile_views": 0,
-          "full_video_watched_rate": 0.02,
-          "average_time_watched": 11.14,
-          "total_time_watched": 3342,
+          "full_video_watched_rate": 0.0197,
+          "average_time_watched": 11.03,
+          "total_time_watched": 3363,
           "is_ai_generated": true,
           "retention": [
             {
@@ -4924,7 +5094,7 @@
               "second": "1"
             },
             {
-              "percentage": 0.64,
+              "percentage": 0.65,
               "second": "2"
             },
             {
@@ -4940,7 +5110,7 @@
               "second": "5"
             },
             {
-              "percentage": 0.34,
+              "percentage": 0.33,
               "second": "6"
             },
             {
@@ -4956,11 +5126,11 @@
               "second": "9"
             },
             {
-              "percentage": 0.22,
+              "percentage": 0.21,
               "second": "10"
             },
             {
-              "percentage": 0.21,
+              "percentage": 0.2,
               "second": "11"
             },
             {
@@ -4976,11 +5146,11 @@
               "second": "14"
             },
             {
-              "percentage": 0.18,
+              "percentage": 0.17,
               "second": "15"
             },
             {
-              "percentage": 0.18,
+              "percentage": 0.17,
               "second": "16"
             },
             {
@@ -5000,7 +5170,7 @@
               "second": "20"
             },
             {
-              "percentage": 0.16,
+              "percentage": 0.15,
               "second": "21"
             },
             {
@@ -5036,11 +5206,11 @@
               "second": "29"
             },
             {
-              "percentage": 0.1,
+              "percentage": 0.09,
               "second": "30"
             },
             {
-              "percentage": 0.1,
+              "percentage": 0.09,
               "second": "31"
             },
             {
@@ -5144,7 +5314,7 @@
               "second": "56"
             },
             {
-              "percentage": 0.06,
+              "percentage": 0.05,
               "second": "57"
             },
             {
@@ -5202,12 +5372,16 @@
           ],
           "impression_sources": [
             {
+              "impression_source": "Others",
+              "percentage": 0.013
+            },
+            {
               "impression_source": "Personal Profile",
               "percentage": 0.02
             },
             {
               "impression_source": "Search",
-              "percentage": 0.063
+              "percentage": 0.066
             },
             {
               "impression_source": "Sound",
@@ -5223,11 +5397,7 @@
             },
             {
               "impression_source": "For You",
-              "percentage": 0.904
-            },
-            {
-              "impression_source": "Others",
-              "percentage": 0.013
+              "percentage": 0.901
             }
           ],
           "audience_types": [
@@ -5251,101 +5421,97 @@
           "audience": {
             "countries": [
               {
-                "country": "ES",
-                "percentage": 0.04
-              },
-              {
-                "country": "SE",
-                "percentage": 0.057
-              },
-              {
-                "country": "DK",
-                "percentage": 0.05
-              },
-              {
-                "country": "GB",
-                "percentage": 0.257
-              },
-              {
                 "country": "NL",
-                "percentage": 0.05
-              },
-              {
-                "country": "IT",
-                "percentage": 0.067
-              },
-              {
-                "country": "PT",
-                "percentage": 0.037
-              },
-              {
-                "country": "US",
-                "percentage": 0.057
-              },
-              {
-                "country": "BE",
-                "percentage": 0.04
-              },
-              {
-                "country": "DE",
-                "percentage": 0.08
+                "percentage": 0.049
               },
               {
                 "country": "Others",
-                "percentage": 0.265
+                "percentage": 0.276
+              },
+              {
+                "country": "US",
+                "percentage": 0.056
+              },
+              {
+                "country": "ES",
+                "percentage": 0.039
+              },
+              {
+                "country": "GB",
+                "percentage": 0.252
+              },
+              {
+                "country": "SE",
+                "percentage": 0.059
+              },
+              {
+                "country": "BE",
+                "percentage": 0.039
+              },
+              {
+                "country": "DK",
+                "percentage": 0.049
+              },
+              {
+                "country": "IT",
+                "percentage": 0.066
+              },
+              {
+                "country": "PT",
+                "percentage": 0.036
+              },
+              {
+                "country": "DE",
+                "percentage": 0.079
               }
             ],
             "cities": [
               {
-                "city_name": "US Other",
-                "percentage": 0.0335
-              },
-              {
-                "city_name": "ES A Coruna",
+                "city_name": "US Brevard County",
                 "percentage": 0.0033
-              },
-              {
-                "city_name": "ES Santa Cruz De Tenerife",
-                "percentage": 0.01
-              },
-              {
-                "city_name": "ES Malaga",
-                "percentage": 0.0033
-              },
-              {
-                "city_name": "US Clark County",
-                "percentage": 0.0034
-              },
-              {
-                "city_name": "US Jackson County",
-                "percentage": 0.0067
-              },
-              {
-                "city_name": "US King County",
-                "percentage": 0.0067
               },
               {
                 "city_name": "US New York",
-                "percentage": 0.0034
+                "percentage": 0.0033
               },
               {
                 "city_name": "ES Barcelona",
-                "percentage": 0.02
+                "percentage": 0.0195
               },
               {
-                "city_name": "US Brevard County",
-                "percentage": 0.0034
+                "city_name": "ES Santa Cruz De Tenerife",
+                "percentage": 0.0098
               },
               {
                 "city_name": "ES Balearic Islands",
+                "percentage": 0.0032
+              },
+              {
+                "city_name": "US King County",
+                "percentage": 0.0066
+              },
+              {
+                "city_name": "US Other",
+                "percentage": 0.0329
+              },
+              {
+                "city_name": "ES Malaga",
+                "percentage": 0.0032
+              },
+              {
+                "city_name": "US Clark County",
                 "percentage": 0.0033
+              },
+              {
+                "city_name": "US Jackson County",
+                "percentage": 0.0066
+              },
+              {
+                "city_name": "ES A Coruna",
+                "percentage": 0.0032
               }
             ],
             "genders": [
-              {
-                "gender": "male_vv",
-                "percentage": 0.68
-              },
               {
                 "gender": "other_vv",
                 "percentage": 0
@@ -5353,16 +5519,20 @@
               {
                 "gender": "female_vv",
                 "percentage": 0.32
+              },
+              {
+                "gender": "male_vv",
+                "percentage": 0.68
               }
             ]
           },
-          "avg_watch_seconds": 11.14,
-          "watch_time_seconds": 3342.0,
-          "completion_rate": 2.0
+          "avg_watch_seconds": 11.03,
+          "watch_time_seconds": 3363.0,
+          "completion_rate": 1.97
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "347b6a04b156": {
     "posted_at": "2026-11-18T16:55:25+00:00",
@@ -5420,6 +5590,16 @@
             "full_video_watched_rate": 0
           },
           "2026-11-23": {
+            "views": 263,
+            "likes": 2,
+            "comments": 0,
+            "shares": 0,
+            "favorites": 0,
+            "new_followers": 0,
+            "average_time_watched": 3.3,
+            "full_video_watched_rate": 0
+          },
+          "2026-11-24": {
             "views": 263,
             "likes": 2,
             "comments": 0,
@@ -5733,18 +5913,6 @@
           ],
           "impression_sources": [
             {
-              "impression_source": "Search",
-              "percentage": 0.01
-            },
-            {
-              "impression_source": "Sound",
-              "percentage": 0
-            },
-            {
-              "impression_source": "Direct Message",
-              "percentage": 0
-            },
-            {
               "impression_source": "Follow",
               "percentage": 0
             },
@@ -5759,6 +5927,18 @@
             {
               "impression_source": "Personal Profile",
               "percentage": 0.017
+            },
+            {
+              "impression_source": "Search",
+              "percentage": 0.01
+            },
+            {
+              "impression_source": "Sound",
+              "percentage": 0
+            },
+            {
+              "impression_source": "Direct Message",
+              "percentage": 0
             }
           ],
           "audience_types": [
@@ -5782,32 +5962,16 @@
           "audience": {
             "countries": [
               {
-                "country": "NO",
-                "percentage": 0.017
+                "country": "DE",
+                "percentage": 0.014
               },
               {
                 "country": "Others",
                 "percentage": 0.206
               },
               {
-                "country": "RO",
-                "percentage": 0.028
-              },
-              {
-                "country": "GB",
-                "percentage": 0.547
-              },
-              {
-                "country": "IT",
-                "percentage": 0.021
-              },
-              {
-                "country": "FR",
-                "percentage": 0.021
-              },
-              {
-                "country": "NL",
-                "percentage": 0.021
+                "country": "ES",
+                "percentage": 0.063
               },
               {
                 "country": "US",
@@ -5818,21 +5982,37 @@
                 "percentage": 0.038
               },
               {
-                "country": "DE",
-                "percentage": 0.014
+                "country": "IT",
+                "percentage": 0.021
               },
               {
-                "country": "ES",
-                "percentage": 0.063
+                "country": "NO",
+                "percentage": 0.017
+              },
+              {
+                "country": "NL",
+                "percentage": 0.021
+              },
+              {
+                "country": "FR",
+                "percentage": 0.021
+              },
+              {
+                "country": "GB",
+                "percentage": 0.547
+              },
+              {
+                "country": "RO",
+                "percentage": 0.028
               }
             ],
             "cities": [
               {
-                "city_name": "US Lincoln Parish",
+                "city_name": "US Cook",
                 "percentage": 0.0034
               },
               {
-                "city_name": "US Miami-Dade",
+                "city_name": "US Los Angeles",
                 "percentage": 0.0034
               },
               {
@@ -5840,23 +6020,11 @@
                 "percentage": 0.007
               },
               {
-                "city_name": "ES Other",
-                "percentage": 0.0175
-              },
-              {
-                "city_name": "ES Tarragona",
-                "percentage": 0.0035
-              },
-              {
-                "city_name": "US Los Angeles",
-                "percentage": 0.0034
-              },
-              {
                 "city_name": "US Other",
                 "percentage": 0.0068
               },
               {
-                "city_name": "US Cook",
+                "city_name": "US Lincoln Parish",
                 "percentage": 0.0034
               },
               {
@@ -5864,16 +6032,28 @@
                 "percentage": 0.0034
               },
               {
-                "city_name": "ES Madrid",
-                "percentage": 0.0105
+                "city_name": "ES Tarragona",
+                "percentage": 0.0035
+              },
+              {
+                "city_name": "ES Valencia",
+                "percentage": 0.014
+              },
+              {
+                "city_name": "US Miami-Dade",
+                "percentage": 0.0034
+              },
+              {
+                "city_name": "ES Other",
+                "percentage": 0.0175
               },
               {
                 "city_name": "ES Barcelona",
                 "percentage": 0.0105
               },
               {
-                "city_name": "ES Valencia",
-                "percentage": 0.014
+                "city_name": "ES Madrid",
+                "percentage": 0.0105
               }
             ],
             "genders": [
@@ -5897,7 +6077,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "6908e71926e8": {
     "posted_at": "2026-11-18T17:08:07+00:00",
@@ -5955,6 +6135,16 @@
             "full_video_watched_rate": 0.0036
           },
           "2026-11-23": {
+            "views": 249,
+            "likes": 2,
+            "comments": 0,
+            "shares": 0,
+            "favorites": 0,
+            "new_followers": 0,
+            "average_time_watched": 2.5,
+            "full_video_watched_rate": 0.0036
+          },
+          "2026-11-24": {
             "views": 249,
             "likes": 2,
             "comments": 0,
@@ -6320,6 +6510,18 @@
           ],
           "impression_sources": [
             {
+              "impression_source": "Direct Message",
+              "percentage": 0
+            },
+            {
+              "impression_source": "Follow",
+              "percentage": 0
+            },
+            {
+              "impression_source": "For You",
+              "percentage": 0.953
+            },
+            {
               "impression_source": "Others",
               "percentage": 0.004
             },
@@ -6334,29 +6536,9 @@
             {
               "impression_source": "Sound",
               "percentage": 0
-            },
-            {
-              "impression_source": "Direct Message",
-              "percentage": 0
-            },
-            {
-              "impression_source": "Follow",
-              "percentage": 0
-            },
-            {
-              "impression_source": "For You",
-              "percentage": 0.953
             }
           ],
           "audience_types": [
-            {
-              "percentage": 0.08,
-              "type": "RETURN_VIEWER"
-            },
-            {
-              "percentage": 0,
-              "type": "FOLLOWER_PERCENT"
-            },
             {
               "percentage": 0.92,
               "type": "NEW_VIEWER"
@@ -6364,6 +6546,14 @@
             {
               "percentage": 1,
               "type": "NON_FOLLOWER_PERCENT"
+            },
+            {
+              "percentage": 0.08,
+              "type": "RETURN_VIEWER"
+            },
+            {
+              "percentage": 0,
+              "type": "FOLLOWER_PERCENT"
             }
           ],
           "audience": {
@@ -6373,40 +6563,40 @@
                 "percentage": 0.018
               },
               {
-                "country": "GB",
-                "percentage": 0.551
-              },
-              {
-                "country": "BR",
-                "percentage": 0.018
-              },
-              {
-                "country": "DE",
-                "percentage": 0.022
-              },
-              {
-                "country": "NO",
-                "percentage": 0.029
-              },
-              {
-                "country": "FI",
-                "percentage": 0.018
+                "country": "IT",
+                "percentage": 0.04
               },
               {
                 "country": "FR",
                 "percentage": 0.029
               },
               {
-                "country": "ES",
-                "percentage": 0.054
+                "country": "GB",
+                "percentage": 0.551
+              },
+              {
+                "country": "NO",
+                "percentage": 0.029
               },
               {
                 "country": "Others",
                 "percentage": 0.188
               },
               {
-                "country": "IT",
-                "percentage": 0.04
+                "country": "ES",
+                "percentage": 0.054
+              },
+              {
+                "country": "DE",
+                "percentage": 0.022
+              },
+              {
+                "country": "BR",
+                "percentage": 0.018
+              },
+              {
+                "country": "FI",
+                "percentage": 0.018
               },
               {
                 "country": "US",
@@ -6414,6 +6604,34 @@
               }
             ],
             "cities": [
+              {
+                "city_name": "BR Belem",
+                "percentage": 0.0036
+              },
+              {
+                "city_name": "BR Boa Vista",
+                "percentage": 0.0036
+              },
+              {
+                "city_name": "ES Lleida",
+                "percentage": 0.0036
+              },
+              {
+                "city_name": "ES Other",
+                "percentage": 0.0179
+              },
+              {
+                "city_name": "ES Las Palmas",
+                "percentage": 0.0036
+              },
+              {
+                "city_name": "US New York",
+                "percentage": 0.0037
+              },
+              {
+                "city_name": "US Woodbury",
+                "percentage": 0.0037
+              },
               {
                 "city_name": "ES Madrid",
                 "percentage": 0.0144
@@ -6423,11 +6641,19 @@
                 "percentage": 0.0036
               },
               {
+                "city_name": "BR Valenca",
+                "percentage": 0.0108
+              },
+              {
+                "city_name": "US Denver",
+                "percentage": 0.0037
+              },
+              {
                 "city_name": "US Other",
                 "percentage": 0.0147
               },
               {
-                "city_name": "US Woodbury",
+                "city_name": "US Suffolk",
                 "percentage": 0.0037
               },
               {
@@ -6435,51 +6661,11 @@
                 "percentage": 0.0108
               },
               {
-                "city_name": "ES Lleida",
-                "percentage": 0.0036
-              },
-              {
-                "city_name": "BR Belem",
-                "percentage": 0.0036
-              },
-              {
-                "city_name": "ES Other",
-                "percentage": 0.0179
-              },
-              {
-                "city_name": "US Denver",
-                "percentage": 0.0037
-              },
-              {
-                "city_name": "BR Valenca",
-                "percentage": 0.0108
-              },
-              {
-                "city_name": "US Suffolk",
-                "percentage": 0.0037
-              },
-              {
-                "city_name": "US New York",
-                "percentage": 0.0037
-              },
-              {
-                "city_name": "BR Boa Vista",
-                "percentage": 0.0036
-              },
-              {
                 "city_name": "US Los Angeles County",
                 "percentage": 0.0037
-              },
-              {
-                "city_name": "ES Las Palmas",
-                "percentage": 0.0036
               }
             ],
             "genders": [
-              {
-                "gender": "other_vv",
-                "percentage": 0
-              },
               {
                 "gender": "female_vv",
                 "percentage": 0.4
@@ -6487,6 +6673,10 @@
               {
                 "gender": "male_vv",
                 "percentage": 0.6
+              },
+              {
+                "gender": "other_vv",
+                "percentage": 0
               }
             ]
           },
@@ -6496,7 +6686,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "f94a31d2887a": {
     "posted_at": "2026-11-18T18:21:04+00:00",
@@ -6546,12 +6736,18 @@
             "likes": 1,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 36,
+            "likes": 1,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "m6o6_eVL5DA",
         "url": "https://www.youtube.com/watch?v=m6o6_eVL5DA",
         "metrics": {
-          "views": 31,
+          "views": 36,
           "likes": 1,
           "comments": 0,
           "favorites": 0,
@@ -6561,7 +6757,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "c1e5edac8890": {
     "posted_at": "2026-11-18T20:00:29+00:00",
@@ -6611,12 +6807,18 @@
             "likes": 1,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 36,
+            "likes": 1,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "oUUH8p_5xvg",
         "url": "https://www.youtube.com/watch?v=oUUH8p_5xvg",
         "metrics": {
-          "views": 35,
+          "views": 36,
           "likes": 1,
           "comments": 0,
           "favorites": 0,
@@ -6626,7 +6828,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "4c3bfdc0bd4c": {
     "posted_at": "2026-11-18T22:08:04+00:00",
@@ -6676,12 +6878,18 @@
             "likes": 1,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 49,
+            "likes": 1,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "xat9hG6gqqY",
         "url": "https://www.youtube.com/watch?v=xat9hG6gqqY",
         "metrics": {
-          "views": 48,
+          "views": 49,
           "likes": 1,
           "comments": 0,
           "favorites": 0,
@@ -6691,7 +6899,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "4c0a9c32d62d": {
     "posted_at": "2026-11-18T23:24:56+00:00",
@@ -6739,6 +6947,16 @@
             "full_video_watched_rate": 0.0212
           },
           "2026-11-23": {
+            "views": 248,
+            "likes": 6,
+            "comments": 0,
+            "shares": 0,
+            "favorites": 1,
+            "new_followers": 0,
+            "average_time_watched": 8.46,
+            "full_video_watched_rate": 0.0212
+          },
+          "2026-11-24": {
             "views": 248,
             "likes": 6,
             "comments": 0,
@@ -7052,6 +7270,10 @@
           ],
           "impression_sources": [
             {
+              "impression_source": "Direct Message",
+              "percentage": 0
+            },
+            {
               "impression_source": "Follow",
               "percentage": 0
             },
@@ -7074,17 +7296,9 @@
             {
               "impression_source": "Sound",
               "percentage": 0
-            },
-            {
-              "impression_source": "Direct Message",
-              "percentage": 0
             }
           ],
           "audience_types": [
-            {
-              "percentage": 0.01,
-              "type": "FOLLOWER_PERCENT"
-            },
             {
               "percentage": 0.97,
               "type": "NEW_VIEWER"
@@ -7096,6 +7310,10 @@
             {
               "percentage": 0.03,
               "type": "RETURN_VIEWER"
+            },
+            {
+              "percentage": 0.01,
+              "type": "FOLLOWER_PERCENT"
             }
           ],
           "audience": {
@@ -7109,40 +7327,40 @@
                 "percentage": 0.039
               },
               {
-                "country": "GB",
-                "percentage": 0.322
-              },
-              {
-                "country": "CA",
-                "percentage": 0.028
+                "country": "DK",
+                "percentage": 0.039
               },
               {
                 "country": "FR",
                 "percentage": 0.032
               },
               {
+                "country": "NL",
+                "percentage": 0.042
+              },
+              {
                 "country": "Others",
                 "percentage": 0.314
               },
               {
-                "country": "DK",
-                "percentage": 0.039
+                "country": "CA",
+                "percentage": 0.028
               },
               {
-                "country": "IE",
-                "percentage": 0.028
+                "country": "GB",
+                "percentage": 0.322
               },
               {
                 "country": "IT",
                 "percentage": 0.067
               },
               {
-                "country": "NL",
-                "percentage": 0.042
-              },
-              {
                 "country": "DE",
                 "percentage": 0.057
+              },
+              {
+                "country": "IE",
+                "percentage": 0.028
               }
             ],
             "cities": [
@@ -7153,16 +7371,16 @@
             ],
             "genders": [
               {
+                "gender": "female_vv",
+                "percentage": 0.29
+              },
+              {
                 "gender": "male_vv",
                 "percentage": 0.71
               },
               {
                 "gender": "other_vv",
                 "percentage": 0
-              },
-              {
-                "gender": "female_vv",
-                "percentage": 0.29
               }
             ]
           },
@@ -7172,7 +7390,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "4c0a9c32d6a7": {
     "posted_at": "2026-11-19T08:10:45+00:00",
@@ -7216,6 +7434,12 @@
             "likes": 6,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 88,
+            "likes": 6,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "rI88s9qtmvA",
@@ -7231,7 +7455,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "414530abb664": {
     "posted_at": "2026-11-19T11:47:05+00:00",
@@ -7271,6 +7495,12 @@
             "watch_time_minutes": 477
           },
           "2026-11-23": {
+            "views": 1169,
+            "likes": 18,
+            "comments": 1,
+            "favorites": 0
+          },
+          "2026-11-24": {
             "views": 1169,
             "likes": 18,
             "comments": 1,
@@ -7332,6 +7562,16 @@
             "full_video_watched_rate": 0.0211
           },
           "2026-11-23": {
+            "views": 266,
+            "likes": 3,
+            "comments": 0,
+            "shares": 0,
+            "favorites": 0,
+            "new_followers": 0,
+            "average_time_watched": 7.15,
+            "full_video_watched_rate": 0.0211
+          },
+          "2026-11-24": {
             "views": 266,
             "likes": 3,
             "comments": 0,
@@ -7633,6 +7873,18 @@
           ],
           "impression_sources": [
             {
+              "impression_source": "Follow",
+              "percentage": 0
+            },
+            {
+              "impression_source": "For You",
+              "percentage": 0.978
+            },
+            {
+              "impression_source": "Others",
+              "percentage": 0.004
+            },
+            {
               "impression_source": "Personal Profile",
               "percentage": 0
             },
@@ -7647,18 +7899,6 @@
             {
               "impression_source": "Direct Message",
               "percentage": 0
-            },
-            {
-              "impression_source": "Follow",
-              "percentage": 0
-            },
-            {
-              "impression_source": "For You",
-              "percentage": 0.978
-            },
-            {
-              "impression_source": "Others",
-              "percentage": 0.004
             }
           ],
           "audience_types": [
@@ -7682,28 +7922,8 @@
           "audience": {
             "countries": [
               {
-                "country": "NO",
-                "percentage": 0.021
-              },
-              {
-                "country": "PL",
-                "percentage": 0.028
-              },
-              {
-                "country": "FR",
-                "percentage": 0.028
-              },
-              {
-                "country": "Others",
-                "percentage": 0.319
-              },
-              {
-                "country": "SE",
-                "percentage": 0.032
-              },
-              {
-                "country": "NL",
-                "percentage": 0.032
+                "country": "DK",
+                "percentage": 0.042
               },
               {
                 "country": "HR",
@@ -7714,7 +7934,27 @@
                 "percentage": 0.413
               },
               {
+                "country": "NO",
+                "percentage": 0.021
+              },
+              {
+                "country": "PL",
+                "percentage": 0.028
+              },
+              {
+                "country": "SE",
+                "percentage": 0.032
+              },
+              {
+                "country": "FR",
+                "percentage": 0.028
+              },
+              {
                 "country": "IE",
+                "percentage": 0.032
+              },
+              {
+                "country": "NL",
                 "percentage": 0.032
               },
               {
@@ -7722,8 +7962,8 @@
                 "percentage": 0.032
               },
               {
-                "country": "DK",
-                "percentage": 0.042
+                "country": "Others",
+                "percentage": 0.319
               }
             ],
             "cities": [],
@@ -7748,7 +7988,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "253230d17cbe": {
     "posted_at": "2026-11-19T14:49:05+00:00",
@@ -7788,12 +8028,18 @@
             "likes": 20,
             "comments": 3,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 1244,
+            "likes": 20,
+            "comments": 3,
+            "favorites": 0
           }
         },
         "post_id": "2clzPR_0nsE",
         "url": "https://www.youtube.com/watch?v=2clzPR_0nsE",
         "metrics": {
-          "views": 1243,
+          "views": 1244,
           "likes": 20,
           "comments": 3,
           "favorites": 0,
@@ -7803,7 +8049,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "92cdbaff4de0": {
     "posted_at": "2026-11-19T17:02:37+00:00",
@@ -7851,6 +8097,16 @@
             "full_video_watched_rate": 0.0137
           },
           "2026-11-23": {
+            "views": 264,
+            "likes": 2,
+            "comments": 0,
+            "shares": 0,
+            "favorites": 0,
+            "new_followers": 0,
+            "average_time_watched": 7.6,
+            "full_video_watched_rate": 0.0137
+          },
+          "2026-11-24": {
             "views": 264,
             "likes": 2,
             "comments": 0,
@@ -8186,10 +8442,6 @@
           ],
           "audience_types": [
             {
-              "percentage": 0.1,
-              "type": "RETURN_VIEWER"
-            },
-            {
               "percentage": 0.02,
               "type": "FOLLOWER_PERCENT"
             },
@@ -8200,13 +8452,45 @@
             {
               "percentage": 0.98,
               "type": "NON_FOLLOWER_PERCENT"
+            },
+            {
+              "percentage": 0.1,
+              "type": "RETURN_VIEWER"
             }
           ],
           "audience": {
             "countries": [
               {
+                "country": "FR",
+                "percentage": 0.014
+              },
+              {
+                "country": "GB",
+                "percentage": 0.482
+              },
+              {
+                "country": "IT",
+                "percentage": 0.208
+              },
+              {
+                "country": "ES",
+                "percentage": 0.027
+              },
+              {
                 "country": "IE",
                 "percentage": 0.017
+              },
+              {
+                "country": "SE",
+                "percentage": 0.027
+              },
+              {
+                "country": "US",
+                "percentage": 0.038
+              },
+              {
+                "country": "DE",
+                "percentage": 0.01
               },
               {
                 "country": "NL",
@@ -8217,62 +8501,26 @@
                 "percentage": 0.13
               },
               {
-                "country": "SE",
-                "percentage": 0.027
-              },
-              {
                 "country": "BE",
                 "percentage": 0.02
-              },
-              {
-                "country": "IT",
-                "percentage": 0.208
-              },
-              {
-                "country": "DE",
-                "percentage": 0.01
-              },
-              {
-                "country": "US",
-                "percentage": 0.038
-              },
-              {
-                "country": "ES",
-                "percentage": 0.027
-              },
-              {
-                "country": "FR",
-                "percentage": 0.014
-              },
-              {
-                "country": "GB",
-                "percentage": 0.482
               }
             ],
             "cities": [
               {
-                "city_name": "US Other",
-                "percentage": 0.0207
+                "city_name": "US Monmouth",
+                "percentage": 0.0035
               },
               {
                 "city_name": "US Richland County",
                 "percentage": 0.0069
               },
               {
-                "city_name": "ES Malaga",
-                "percentage": 0.0135
-              },
-              {
-                "city_name": "US Monmouth",
-                "percentage": 0.0035
-              },
-              {
                 "city_name": "ES Barcelona",
                 "percentage": 0.0034
               },
               {
-                "city_name": "US Essex County",
-                "percentage": 0.0035
+                "city_name": "ES Other",
+                "percentage": 0.0034
               },
               {
                 "city_name": "ES Madrid",
@@ -8287,8 +8535,16 @@
                 "percentage": 0.0035
               },
               {
-                "city_name": "ES Other",
-                "percentage": 0.0034
+                "city_name": "US Other",
+                "percentage": 0.0207
+              },
+              {
+                "city_name": "ES Malaga",
+                "percentage": 0.0135
+              },
+              {
+                "city_name": "US Essex County",
+                "percentage": 0.0035
               }
             ],
             "genders": [
@@ -8312,7 +8568,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "28509d8a3a74": {
     "posted_at": "2026-11-19T17:43:05+00:00",
@@ -8352,12 +8608,18 @@
             "likes": 11,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 1045,
+            "likes": 11,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "kAJGI0qSQAI",
         "url": "https://www.youtube.com/watch?v=kAJGI0qSQAI",
         "metrics": {
-          "views": 1044,
+          "views": 1045,
           "likes": 11,
           "comments": 0,
           "favorites": 0,
@@ -8367,7 +8629,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "3a261481b746": {
     "posted_at": "2026-11-19T19:38:04+00:00",
@@ -8407,6 +8669,12 @@
             "likes": 2,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 198,
+            "likes": 2,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "NDefjI57sRs",
@@ -8422,7 +8690,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "73b84a666fa7": {
     "posted_at": "2026-11-19T21:41:05+00:00",
@@ -8462,12 +8730,18 @@
             "likes": 10,
             "comments": 3,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 1024,
+            "likes": 10,
+            "comments": 3,
+            "favorites": 0
           }
         },
         "post_id": "dbQyOaaOCNo",
         "url": "https://www.youtube.com/watch?v=dbQyOaaOCNo",
         "metrics": {
-          "views": 1023,
+          "views": 1024,
           "likes": 10,
           "comments": 3,
           "favorites": 0,
@@ -8477,7 +8751,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "676ff91fd9e7": {
     "posted_at": "2026-11-19T22:43:45+00:00",
@@ -8525,6 +8799,16 @@
             "full_video_watched_rate": 0.0383
           },
           "2026-11-23": {
+            "views": 268,
+            "likes": 4,
+            "comments": 0,
+            "shares": 0,
+            "favorites": 0,
+            "new_followers": 0,
+            "average_time_watched": 7.74,
+            "full_video_watched_rate": 0.0383
+          },
+          "2026-11-24": {
             "views": 268,
             "likes": 4,
             "comments": 0,
@@ -8752,6 +9036,10 @@
           ],
           "audience_types": [
             {
+              "percentage": 0.05,
+              "type": "RETURN_VIEWER"
+            },
+            {
               "percentage": 0.01,
               "type": "FOLLOWER_PERCENT"
             },
@@ -8762,36 +9050,40 @@
             {
               "percentage": 0.99,
               "type": "NON_FOLLOWER_PERCENT"
-            },
-            {
-              "percentage": 0.05,
-              "type": "RETURN_VIEWER"
             }
           ],
           "audience": {
             "countries": [
               {
-                "country": "CA",
-                "percentage": 0.017
-              },
-              {
-                "country": "US",
-                "percentage": 0.024
+                "country": "NL",
+                "percentage": 0.031
               },
               {
                 "country": "BR",
                 "percentage": 0.024
               },
               {
+                "country": "ES",
+                "percentage": 0.017
+              },
+              {
                 "country": "GB",
                 "percentage": 0.644
+              },
+              {
+                "country": "IE",
+                "percentage": 0.024
               },
               {
                 "country": "IT",
                 "percentage": 0.017
               },
               {
-                "country": "NL",
+                "country": "Others",
+                "percentage": 0.143
+              },
+              {
+                "country": "DE",
                 "percentage": 0.031
               },
               {
@@ -8799,29 +9091,17 @@
                 "percentage": 0.028
               },
               {
-                "country": "ES",
-                "percentage": 0.017
-              },
-              {
-                "country": "DE",
-                "percentage": 0.031
-              },
-              {
-                "country": "IE",
+                "country": "US",
                 "percentage": 0.024
               },
               {
-                "country": "Others",
-                "percentage": 0.143
+                "country": "CA",
+                "percentage": 0.017
               }
             ],
             "cities": [
               {
-                "city_name": "CA Canmore",
-                "percentage": 0.0034
-              },
-              {
-                "city_name": "US Cook County",
+                "city_name": "ES Lleida",
                 "percentage": 0.0034
               },
               {
@@ -8833,47 +9113,11 @@
                 "percentage": 0.0069
               },
               {
+                "city_name": "BR Recife",
+                "percentage": 0.0034
+              },
+              {
                 "city_name": "BR Fortaleza",
-                "percentage": 0.0034
-              },
-              {
-                "city_name": "ES Lleida",
-                "percentage": 0.0034
-              },
-              {
-                "city_name": "ES Other",
-                "percentage": 0.0034
-              },
-              {
-                "city_name": "US Los Angeles",
-                "percentage": 0.0034
-              },
-              {
-                "city_name": "BR Other",
-                "percentage": 0.0069
-              },
-              {
-                "city_name": "US St. Lucie",
-                "percentage": 0.0034
-              },
-              {
-                "city_name": "ES Murcia",
-                "percentage": 0.0034
-              },
-              {
-                "city_name": "ES Valencia",
-                "percentage": 0.0034
-              },
-              {
-                "city_name": "US Maricopa County",
-                "percentage": 0.0068
-              },
-              {
-                "city_name": "BR Boa Vista",
-                "percentage": 0.0103
-              },
-              {
-                "city_name": "CA Greater Vancouver",
                 "percentage": 0.0034
               },
               {
@@ -8881,19 +9125,55 @@
                 "percentage": 0.0068
               },
               {
+                "city_name": "ES Valencia",
+                "percentage": 0.0034
+              },
+              {
                 "city_name": "ES Madrid",
                 "percentage": 0.0034
               },
               {
-                "city_name": "BR Recife",
+                "city_name": "ES Other",
+                "percentage": 0.0034
+              },
+              {
+                "city_name": "US Cook County",
+                "percentage": 0.0034
+              },
+              {
+                "city_name": "BR Boa Vista",
+                "percentage": 0.0103
+              },
+              {
+                "city_name": "CA Canmore",
+                "percentage": 0.0034
+              },
+              {
+                "city_name": "CA Greater Vancouver",
+                "percentage": 0.0034
+              },
+              {
+                "city_name": "BR Other",
+                "percentage": 0.0069
+              },
+              {
+                "city_name": "ES Murcia",
+                "percentage": 0.0034
+              },
+              {
+                "city_name": "US Los Angeles",
+                "percentage": 0.0034
+              },
+              {
+                "city_name": "US Maricopa County",
+                "percentage": 0.0068
+              },
+              {
+                "city_name": "US St. Lucie",
                 "percentage": 0.0034
               }
             ],
             "genders": [
-              {
-                "gender": "female_vv",
-                "percentage": 0.33
-              },
               {
                 "gender": "male_vv",
                 "percentage": 0.67
@@ -8901,6 +9181,10 @@
               {
                 "gender": "other_vv",
                 "percentage": 0
+              },
+              {
+                "gender": "female_vv",
+                "percentage": 0.33
               }
             ]
           },
@@ -8910,7 +9194,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "71fe76ed06ab": {
     "posted_at": "2026-11-20T08:36:04+00:00",
@@ -8944,12 +9228,18 @@
             "likes": 12,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 965,
+            "likes": 12,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "WWqhBQwBc4c",
         "url": "https://www.youtube.com/watch?v=WWqhBQwBc4c",
         "metrics": {
-          "views": 962,
+          "views": 965,
           "likes": 12,
           "comments": 0,
           "favorites": 0,
@@ -8959,7 +9249,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "4c9b2bfe3c7c": {
     "posted_at": "2026-11-20T12:16:03+00:00",
@@ -8993,12 +9283,18 @@
             "likes": 6,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 561,
+            "likes": 6,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "lAKh6dflpEM",
         "url": "https://www.youtube.com/watch?v=lAKh6dflpEM",
         "metrics": {
-          "views": 560,
+          "views": 561,
           "likes": 6,
           "comments": 0,
           "favorites": 0,
@@ -9048,22 +9344,32 @@
             "new_followers": 0,
             "average_time_watched": 7.29,
             "full_video_watched_rate": 0.0035
+          },
+          "2026-11-24": {
+            "views": 235,
+            "likes": 6,
+            "comments": 0,
+            "shares": 0,
+            "favorites": 1,
+            "new_followers": 0,
+            "average_time_watched": 7.27,
+            "full_video_watched_rate": 0.0035
           }
         },
         "post_id": "7710226410169765153",
         "url": "https://www.tiktok.com/@finshorts60/video/7710226410169765153",
         "metrics": {
-          "views": 234,
+          "views": 235,
           "likes": 6,
           "comments": 0,
           "shares": 0,
-          "reach": 231,
+          "reach": 234,
           "favorites": 1,
           "new_followers": 0,
           "profile_views": 0,
           "full_video_watched_rate": 0.0035,
-          "average_time_watched": 7.29,
-          "total_time_watched": 2069,
+          "average_time_watched": 7.27,
+          "total_time_watched": 2071,
           "is_ai_generated": true,
           "retention": [
             {
@@ -9333,6 +9639,10 @@
           ],
           "impression_sources": [
             {
+              "impression_source": "Sound",
+              "percentage": 0
+            },
+            {
               "impression_source": "Direct Message",
               "percentage": 0
             },
@@ -9342,7 +9652,7 @@
             },
             {
               "impression_source": "For You",
-              "percentage": 0.222
+              "percentage": 0.221
             },
             {
               "impression_source": "Others",
@@ -9354,16 +9664,12 @@
             },
             {
               "impression_source": "Search",
-              "percentage": 0.767
-            },
-            {
-              "impression_source": "Sound",
-              "percentage": 0
+              "percentage": 0.768
             }
           ],
           "audience_types": [
             {
-              "percentage": 0.98,
+              "percentage": 0.97,
               "type": "NEW_VIEWER"
             },
             {
@@ -9371,7 +9677,7 @@
               "type": "NON_FOLLOWER_PERCENT"
             },
             {
-              "percentage": 0.02,
+              "percentage": 0.03,
               "type": "RETURN_VIEWER"
             },
             {
@@ -9382,32 +9688,16 @@
           "audience": {
             "countries": [
               {
-                "country": "MY",
-                "percentage": 0.032
-              },
-              {
-                "country": "Others",
-                "percentage": 0.25
-              },
-              {
-                "country": "ID",
-                "percentage": 0.37
+                "country": "PH",
+                "percentage": 0.028
               },
               {
                 "country": "US",
                 "percentage": 0.056
               },
               {
-                "country": "VN",
-                "percentage": 0.021
-              },
-              {
-                "country": "CA",
-                "percentage": 0.018
-              },
-              {
-                "country": "PH",
-                "percentage": 0.028
+                "country": "ZA",
+                "percentage": 0.025
               },
               {
                 "country": "BR",
@@ -9418,21 +9708,37 @@
                 "percentage": 0.165
               },
               {
-                "country": "IQ",
-                "percentage": 0.014
+                "country": "ID",
+                "percentage": 0.367
               },
               {
-                "country": "ZA",
-                "percentage": 0.025
+                "country": "MY",
+                "percentage": 0.032
+              },
+              {
+                "country": "Others",
+                "percentage": 0.253
+              },
+              {
+                "country": "VN",
+                "percentage": 0.021
+              },
+              {
+                "country": "CA",
+                "percentage": 0.018
+              },
+              {
+                "country": "IQ",
+                "percentage": 0.014
               }
             ],
             "cities": [
               {
-                "city_name": "US Orleans Parish",
-                "percentage": 0.0035
+                "city_name": "US Other",
+                "percentage": 0.0314
               },
               {
-                "city_name": "BR Rio De Janeiro",
+                "city_name": "BR Carapicuiba",
                 "percentage": 0.0035
               },
               {
@@ -9440,31 +9746,19 @@
                 "percentage": 0.0036
               },
               {
-                "city_name": "US Other",
-                "percentage": 0.0314
-              },
-              {
-                "city_name": "BR Belo Horizonte",
-                "percentage": 0.0035
-              },
-              {
-                "city_name": "US Bronx County",
-                "percentage": 0.0035
-              },
-              {
-                "city_name": "US Seneca County",
-                "percentage": 0.0035
-              },
-              {
                 "city_name": "US New York",
                 "percentage": 0.007
+              },
+              {
+                "city_name": "US Orleans Parish",
+                "percentage": 0.0035
               },
               {
                 "city_name": "BR Aracaju",
                 "percentage": 0.007
               },
               {
-                "city_name": "BR Carapicuiba",
+                "city_name": "US Seneca County",
                 "percentage": 0.0035
               },
               {
@@ -9472,16 +9766,28 @@
                 "percentage": 0.0108
               },
               {
-                "city_name": "BR Pau Dos Ferros",
+                "city_name": "BR Belo Horizonte",
                 "percentage": 0.0035
+              },
+              {
+                "city_name": "US King County",
+                "percentage": 0.007
               },
               {
                 "city_name": "CA Central Okanagan",
                 "percentage": 0.0036
               },
               {
-                "city_name": "US King County",
-                "percentage": 0.007
+                "city_name": "US Bronx County",
+                "percentage": 0.0035
+              },
+              {
+                "city_name": "BR Pau Dos Ferros",
+                "percentage": 0.0035
+              },
+              {
+                "city_name": "BR Rio De Janeiro",
+                "percentage": 0.0035
               }
             ],
             "genders": [
@@ -9499,13 +9805,13 @@
               }
             ]
           },
-          "avg_watch_seconds": 7.29,
-          "watch_time_seconds": 2069.0,
+          "avg_watch_seconds": 7.27,
+          "watch_time_seconds": 2071.0,
           "completion_rate": 0.35
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "673fe163ae2a": {
     "posted_at": "2026-11-20T16:43:24+00:00",
@@ -9543,6 +9849,16 @@
             "full_video_watched_rate": 0.0353
           },
           "2026-11-23": {
+            "views": 74,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "favorites": 0,
+            "new_followers": 0,
+            "average_time_watched": 8.99,
+            "full_video_watched_rate": 0.0349
+          },
+          "2026-11-24": {
             "views": 74,
             "likes": 1,
             "comments": 0,
@@ -9744,6 +10060,14 @@
           ],
           "impression_sources": [
             {
+              "impression_source": "Others",
+              "percentage": 0.023
+            },
+            {
+              "impression_source": "Personal Profile",
+              "percentage": 0
+            },
+            {
               "impression_source": "Search",
               "percentage": 0.105
             },
@@ -9762,17 +10086,13 @@
             {
               "impression_source": "For You",
               "percentage": 0.872
-            },
-            {
-              "impression_source": "Others",
-              "percentage": 0.023
-            },
-            {
-              "impression_source": "Personal Profile",
-              "percentage": 0
             }
           ],
           "audience_types": [
+            {
+              "percentage": 0.95,
+              "type": "NEW_VIEWER"
+            },
             {
               "percentage": 0.98,
               "type": "NON_FOLLOWER_PERCENT"
@@ -9784,10 +10104,6 @@
             {
               "percentage": 0.02,
               "type": "FOLLOWER_PERCENT"
-            },
-            {
-              "percentage": 0.95,
-              "type": "NEW_VIEWER"
             }
           ],
           "avg_watch_seconds": 8.99,
@@ -9796,7 +10112,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "f1dd0bea0b97": {
     "posted_at": "2026-11-20T17:44:05+00:00",
@@ -9830,6 +10146,12 @@
             "likes": 1,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 117,
+            "likes": 1,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "okO7UN7ADaU",
@@ -9845,7 +10167,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "8d5269785996": {
     "posted_at": "2026-11-20T20:20:06+00:00",
@@ -9879,12 +10201,18 @@
             "likes": 9,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 677,
+            "likes": 9,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "5P0IIkaI-A0",
         "url": "https://www.youtube.com/watch?v=5P0IIkaI-A0",
         "metrics": {
-          "views": 674,
+          "views": 677,
           "likes": 9,
           "comments": 0,
           "favorites": 0,
@@ -9894,7 +10222,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "2c3757b0893a": {
     "posted_at": "2026-11-20T21:57:04+00:00",
@@ -9928,6 +10256,12 @@
             "likes": 7,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 532,
+            "likes": 7,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "8Ix6nXpQJkk",
@@ -9943,7 +10277,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "0451baefe030": {
     "posted_at": "2026-11-20T23:02:23+00:00",
@@ -9971,6 +10305,16 @@
             "full_video_watched_rate": 0.0256
           },
           "2026-11-23": {
+            "views": 75,
+            "likes": 3,
+            "comments": 0,
+            "shares": 0,
+            "favorites": 0,
+            "new_followers": 0,
+            "average_time_watched": 5.79,
+            "full_video_watched_rate": 0.0256
+          },
+          "2026-11-24": {
             "views": 75,
             "likes": 3,
             "comments": 0,
@@ -10284,6 +10628,14 @@
           ],
           "impression_sources": [
             {
+              "impression_source": "For You",
+              "percentage": 0.859
+            },
+            {
+              "impression_source": "Others",
+              "percentage": 0.038
+            },
+            {
               "impression_source": "Personal Profile",
               "percentage": 0
             },
@@ -10302,23 +10654,11 @@
             {
               "impression_source": "Follow",
               "percentage": 0
-            },
-            {
-              "impression_source": "For You",
-              "percentage": 0.859
-            },
-            {
-              "impression_source": "Others",
-              "percentage": 0.038
             }
           ],
           "audience_types": [
             {
-              "percentage": 1,
-              "type": "NON_FOLLOWER_PERCENT"
-            },
-            {
-              "percentage": 0.13,
+              "percentage": 0.14,
               "type": "RETURN_VIEWER"
             },
             {
@@ -10326,8 +10666,12 @@
               "type": "FOLLOWER_PERCENT"
             },
             {
-              "percentage": 0.87,
+              "percentage": 0.86,
               "type": "NEW_VIEWER"
+            },
+            {
+              "percentage": 1,
+              "type": "NON_FOLLOWER_PERCENT"
             }
           ],
           "avg_watch_seconds": 5.79,
@@ -10336,7 +10680,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "0451baefe0a7": {
     "posted_at": "2026-11-20T23:04:04+00:00",
@@ -10364,6 +10708,12 @@
             "likes": 0,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 29,
+            "likes": 0,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "fKRgjGTw35c",
@@ -10379,7 +10729,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "dc970c88db82": {
     "posted_at": "2026-11-21T08:41:04+00:00",
@@ -10407,12 +10757,18 @@
             "likes": 2,
             "comments": 3,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 220,
+            "likes": 2,
+            "comments": 3,
+            "favorites": 0
           }
         },
         "post_id": "QXlu_h2ZedM",
         "url": "https://www.youtube.com/watch?v=QXlu_h2ZedM",
         "metrics": {
-          "views": 215,
+          "views": 220,
           "likes": 2,
           "comments": 3,
           "favorites": 0,
@@ -10422,7 +10778,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "b0341a0ae375": {
     "posted_at": "2026-11-21T12:24:04+00:00",
@@ -10446,6 +10802,12 @@
             "watch_time_minutes": 0
           },
           "2026-11-23": {
+            "views": 54,
+            "likes": 0,
+            "comments": 0,
+            "favorites": 0
+          },
+          "2026-11-24": {
             "views": 54,
             "likes": 0,
             "comments": 0,
@@ -10487,6 +10849,16 @@
             "full_video_watched_rate": 0.0303
           },
           "2026-11-23": {
+            "views": 62,
+            "likes": 2,
+            "comments": 0,
+            "shares": 0,
+            "favorites": 0,
+            "new_followers": 0,
+            "average_time_watched": 6.51,
+            "full_video_watched_rate": 0.0303
+          },
+          "2026-11-24": {
             "views": 62,
             "likes": 2,
             "comments": 0,
@@ -10768,14 +11140,6 @@
           ],
           "impression_sources": [
             {
-              "impression_source": "Personal Profile",
-              "percentage": 0
-            },
-            {
-              "impression_source": "Search",
-              "percentage": 0
-            },
-            {
               "impression_source": "Sound",
               "percentage": 0
             },
@@ -10794,9 +11158,21 @@
             {
               "impression_source": "Others",
               "percentage": 0.03
+            },
+            {
+              "impression_source": "Personal Profile",
+              "percentage": 0
+            },
+            {
+              "impression_source": "Search",
+              "percentage": 0
             }
           ],
           "audience_types": [
+            {
+              "percentage": 0.11,
+              "type": "RETURN_VIEWER"
+            },
             {
               "percentage": 0,
               "type": "FOLLOWER_PERCENT"
@@ -10808,10 +11184,6 @@
             {
               "percentage": 1,
               "type": "NON_FOLLOWER_PERCENT"
-            },
-            {
-              "percentage": 0.11,
-              "type": "RETURN_VIEWER"
             }
           ],
           "avg_watch_seconds": 6.51,
@@ -10820,7 +11192,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "1d796e9f4618": {
     "posted_at": "2026-11-21T15:13:04+00:00",
@@ -10848,6 +11220,12 @@
             "likes": 0,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 12,
+            "likes": 0,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "Nqb0GoVgxTM",
@@ -10863,7 +11241,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "4fa85ae7ae72": {
     "posted_at": "2026-11-21T16:53:56+00:00",
@@ -10891,6 +11269,16 @@
             "full_video_watched_rate": 0
           },
           "2026-11-23": {
+            "views": 63,
+            "likes": 2,
+            "comments": 0,
+            "shares": 0,
+            "favorites": 0,
+            "new_followers": 0,
+            "average_time_watched": 5.81,
+            "full_video_watched_rate": 0
+          },
+          "2026-11-24": {
             "views": 63,
             "likes": 2,
             "comments": 0,
@@ -11234,7 +11622,7 @@
               "type": "FOLLOWER_PERCENT"
             },
             {
-              "percentage": 0.88,
+              "percentage": 0.85,
               "type": "NEW_VIEWER"
             },
             {
@@ -11242,7 +11630,7 @@
               "type": "NON_FOLLOWER_PERCENT"
             },
             {
-              "percentage": 0.12,
+              "percentage": 0.15,
               "type": "RETURN_VIEWER"
             }
           ],
@@ -11252,7 +11640,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "6e3dfb6996c3": {
     "posted_at": "2026-11-21T18:05:07+00:00",
@@ -11280,13 +11668,19 @@
             "likes": 17,
             "comments": 3,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 555,
+            "likes": 19,
+            "comments": 3,
+            "favorites": 0
           }
         },
         "post_id": "QIkgwdzKRZY",
         "url": "https://www.youtube.com/watch?v=QIkgwdzKRZY",
         "metrics": {
-          "views": 532,
-          "likes": 17,
+          "views": 555,
+          "likes": 19,
           "comments": 3,
           "favorites": 0,
           "warnings": [
@@ -11295,7 +11689,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "62d012cbeab2": {
     "posted_at": "2026-11-21T20:23:04+00:00",
@@ -11323,12 +11717,18 @@
             "likes": 10,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 778,
+            "likes": 10,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "gaIynnnsS2U",
         "url": "https://www.youtube.com/watch?v=gaIynnnsS2U",
         "metrics": {
-          "views": 730,
+          "views": 778,
           "likes": 10,
           "comments": 0,
           "favorites": 0,
@@ -11338,7 +11738,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "41ad7f35d848": {
     "posted_at": "2026-11-21T21:45:05+00:00",
@@ -11366,6 +11766,12 @@
             "likes": 2,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 97,
+            "likes": 2,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "njjcKYGQrgk",
@@ -11381,7 +11787,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "3116f89aeeaf": {
     "posted_at": "2026-11-21T22:42:24+00:00",
@@ -11407,6 +11813,16 @@
             "new_followers": 0,
             "average_time_watched": 4.51,
             "full_video_watched_rate": 0
+          },
+          "2026-11-24": {
+            "views": 63,
+            "likes": 3,
+            "comments": 0,
+            "shares": 0,
+            "favorites": 0,
+            "new_followers": 0,
+            "average_time_watched": 4.51,
+            "full_video_watched_rate": 0
           }
         },
         "post_id": "7710758547281251617",
@@ -11416,7 +11832,7 @@
           "likes": 3,
           "comments": 0,
           "shares": 0,
-          "reach": 30,
+          "reach": 63,
           "favorites": 0,
           "new_followers": 0,
           "profile_views": 0,
@@ -11596,6 +12012,10 @@
           ],
           "impression_sources": [
             {
+              "impression_source": "Others",
+              "percentage": 0.014
+            },
+            {
               "impression_source": "Personal Profile",
               "percentage": 0
             },
@@ -11618,28 +12038,24 @@
             {
               "impression_source": "For You",
               "percentage": 0.859
-            },
-            {
-              "impression_source": "Others",
-              "percentage": 0.014
             }
           ],
           "audience_types": [
-            {
-              "percentage": 0.07,
-              "type": "RETURN_VIEWER"
-            },
             {
               "percentage": 0,
               "type": "FOLLOWER_PERCENT"
             },
             {
-              "percentage": 0.93,
+              "percentage": 0.88,
               "type": "NEW_VIEWER"
             },
             {
               "percentage": 1,
               "type": "NON_FOLLOWER_PERCENT"
+            },
+            {
+              "percentage": 0.12,
+              "type": "RETURN_VIEWER"
             }
           ],
           "avg_watch_seconds": 4.51,
@@ -11648,7 +12064,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "d33170f1159c": {
     "posted_at": "2026-11-22T08:09:03+00:00",
@@ -11670,12 +12086,18 @@
             "likes": 0,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 49,
+            "likes": 0,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "cxoM9T9_9os",
         "url": "https://www.youtube.com/watch?v=cxoM9T9_9os",
         "metrics": {
-          "views": 47,
+          "views": 49,
           "likes": 0,
           "comments": 0,
           "favorites": 0,
@@ -11685,7 +12107,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "7623e0edafde": {
     "posted_at": "2026-11-22T11:46:03+00:00",
@@ -11703,12 +12125,18 @@
             "likes": 1,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 36,
+            "likes": 1,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "grAnGWLCnXU",
         "url": "https://www.youtube.com/watch?v=grAnGWLCnXU",
         "metrics": {
-          "views": 33,
+          "views": 36,
           "likes": 1,
           "comments": 0,
           "favorites": 0,
@@ -11738,6 +12166,16 @@
             "new_followers": 0,
             "average_time_watched": 4.36,
             "full_video_watched_rate": 0
+          },
+          "2026-11-24": {
+            "views": 67,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "favorites": 0,
+            "new_followers": 0,
+            "average_time_watched": 4.36,
+            "full_video_watched_rate": 0
           }
         },
         "post_id": "7710960843185294624",
@@ -11747,7 +12185,7 @@
           "likes": 1,
           "comments": 0,
           "shares": 0,
-          "reach": 0,
+          "reach": 59,
           "favorites": 0,
           "new_followers": 0,
           "profile_views": 0,
@@ -12047,6 +12485,10 @@
           ],
           "impression_sources": [
             {
+              "impression_source": "For You",
+              "percentage": 0.919
+            },
+            {
               "impression_source": "Others",
               "percentage": 0.027
             },
@@ -12069,10 +12511,6 @@
             {
               "impression_source": "Follow",
               "percentage": 0
-            },
-            {
-              "impression_source": "For You",
-              "percentage": 0.919
             }
           ],
           "audience_types": [
@@ -12081,7 +12519,7 @@
               "type": "FOLLOWER_PERCENT"
             },
             {
-              "percentage": 0,
+              "percentage": 0.8,
               "type": "NEW_VIEWER"
             },
             {
@@ -12089,7 +12527,7 @@
               "type": "NON_FOLLOWER_PERCENT"
             },
             {
-              "percentage": 0,
+              "percentage": 0.2,
               "type": "RETURN_VIEWER"
             }
           ],
@@ -12099,7 +12537,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "d8c2c59313cb": {
     "posted_at": "2026-11-22T15:16:04+00:00",
@@ -12117,12 +12555,18 @@
             "likes": 1,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 151,
+            "likes": 1,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "5HmYexUBV3I",
         "url": "https://www.youtube.com/watch?v=5HmYexUBV3I",
         "metrics": {
-          "views": 115,
+          "views": 151,
           "likes": 1,
           "comments": 0,
           "favorites": 0,
@@ -12132,7 +12576,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "5de0381e5442": {
     "posted_at": "2026-11-22T17:05:37+00:00",
@@ -12158,6 +12602,16 @@
             "new_followers": 0,
             "average_time_watched": 4.22,
             "full_video_watched_rate": 0
+          },
+          "2026-11-24": {
+            "views": 67,
+            "likes": 2,
+            "comments": 0,
+            "shares": 0,
+            "favorites": 0,
+            "new_followers": 0,
+            "average_time_watched": 4.22,
+            "full_video_watched_rate": 0
           }
         },
         "post_id": "7711042819510652192",
@@ -12167,7 +12621,7 @@
           "likes": 2,
           "comments": 0,
           "shares": 0,
-          "reach": 0,
+          "reach": 63,
           "favorites": 0,
           "new_followers": 0,
           "profile_views": 0,
@@ -12355,6 +12809,18 @@
           ],
           "impression_sources": [
             {
+              "impression_source": "Others",
+              "percentage": 0.028
+            },
+            {
+              "impression_source": "Personal Profile",
+              "percentage": 0
+            },
+            {
+              "impression_source": "Search",
+              "percentage": 0.014
+            },
+            {
               "impression_source": "Sound",
               "percentage": 0
             },
@@ -12369,27 +12835,11 @@
             {
               "impression_source": "For You",
               "percentage": 0.958
-            },
-            {
-              "impression_source": "Others",
-              "percentage": 0.028
-            },
-            {
-              "impression_source": "Personal Profile",
-              "percentage": 0
-            },
-            {
-              "impression_source": "Search",
-              "percentage": 0.014
             }
           ],
           "audience_types": [
             {
-              "percentage": 0.01,
-              "type": "FOLLOWER_PERCENT"
-            },
-            {
-              "percentage": 0,
+              "percentage": 0.81,
               "type": "NEW_VIEWER"
             },
             {
@@ -12397,8 +12847,12 @@
               "type": "NON_FOLLOWER_PERCENT"
             },
             {
-              "percentage": 0,
+              "percentage": 0.19,
               "type": "RETURN_VIEWER"
+            },
+            {
+              "percentage": 0.01,
+              "type": "FOLLOWER_PERCENT"
             }
           ],
           "avg_watch_seconds": 4.22,
@@ -12407,7 +12861,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "f1c7ef38a91f": {
     "posted_at": "2026-11-22T18:23:04+00:00",
@@ -12425,12 +12879,18 @@
             "likes": 0,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 49,
+            "likes": 0,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "zWMLnOZU-ow",
         "url": "https://www.youtube.com/watch?v=zWMLnOZU-ow",
         "metrics": {
-          "views": 43,
+          "views": 49,
           "likes": 0,
           "comments": 0,
           "favorites": 0,
@@ -12440,7 +12900,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "0ea430def483": {
     "posted_at": "2026-11-22T20:15:07+00:00",
@@ -12458,12 +12918,18 @@
             "likes": 0,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 155,
+            "likes": 0,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "RM-vTE37Huo",
         "url": "https://www.youtube.com/watch?v=RM-vTE37Huo",
         "metrics": {
-          "views": 112,
+          "views": 155,
           "likes": 0,
           "comments": 0,
           "favorites": 0,
@@ -12473,7 +12939,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "0382cab26d50": {
     "posted_at": "2026-11-22T21:40:10+00:00",
@@ -12491,12 +12957,18 @@
             "likes": 0,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 20,
+            "likes": 0,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "pcaAihSqmd4",
         "url": "https://www.youtube.com/watch?v=pcaAihSqmd4",
         "metrics": {
-          "views": 15,
+          "views": 20,
           "likes": 0,
           "comments": 0,
           "favorites": 0,
@@ -12506,7 +12978,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "5d3c578d0e03": {
     "posted_at": "2026-11-22T23:07:54+00:00",
@@ -12514,6 +12986,16 @@
       "tiktok": {
         "history": {
           "2026-11-23": {
+            "views": 77,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "favorites": 0,
+            "new_followers": 0,
+            "average_time_watched": 8.96,
+            "full_video_watched_rate": 0.026
+          },
+          "2026-11-24": {
             "views": 77,
             "likes": 1,
             "comments": 0,
@@ -12531,7 +13013,7 @@
           "likes": 1,
           "comments": 0,
           "shares": 0,
-          "reach": 0,
+          "reach": 24,
           "favorites": 0,
           "new_followers": 0,
           "profile_views": 0,
@@ -12823,6 +13305,10 @@
           ],
           "impression_sources": [
             {
+              "impression_source": "Direct Message",
+              "percentage": 0
+            },
+            {
               "impression_source": "Follow",
               "percentage": 0
             },
@@ -12845,19 +13331,11 @@
             {
               "impression_source": "Sound",
               "percentage": 0
-            },
-            {
-              "impression_source": "Direct Message",
-              "percentage": 0
             }
           ],
           "audience_types": [
             {
-              "percentage": 0.97,
-              "type": "NON_FOLLOWER_PERCENT"
-            },
-            {
-              "percentage": 0,
+              "percentage": 0.12,
               "type": "RETURN_VIEWER"
             },
             {
@@ -12865,8 +13343,12 @@
               "type": "FOLLOWER_PERCENT"
             },
             {
-              "percentage": 0,
+              "percentage": 0.88,
               "type": "NEW_VIEWER"
+            },
+            {
+              "percentage": 0.97,
+              "type": "NON_FOLLOWER_PERCENT"
             }
           ],
           "avg_watch_seconds": 8.96,
@@ -12875,7 +13357,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "fb61cc4234e2": {
     "posted_at": "2026-11-23T08:36:03+00:00",
@@ -12887,12 +13369,18 @@
             "likes": 0,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 73,
+            "likes": 0,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "JwBwreJbqRk",
         "url": "https://www.youtube.com/watch?v=JwBwreJbqRk",
         "metrics": {
-          "views": 46,
+          "views": 73,
           "likes": 0,
           "comments": 0,
           "favorites": 0,
@@ -12902,7 +13390,7 @@
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   },
   "e2830407b36a": {
     "posted_at": "2026-11-23T12:23:06+00:00",
@@ -12914,13 +13402,19 @@
             "likes": 1,
             "comments": 0,
             "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 326,
+            "likes": 2,
+            "comments": 0,
+            "favorites": 0
           }
         },
         "post_id": "F6oB5MX6aho",
         "url": "https://www.youtube.com/watch?v=F6oB5MX6aho",
         "metrics": {
-          "views": 132,
-          "likes": 1,
+          "views": 326,
+          "likes": 2,
           "comments": 0,
           "favorites": 0,
           "warnings": [
@@ -12939,22 +13433,32 @@
             "new_followers": 0,
             "average_time_watched": 8.57,
             "full_video_watched_rate": 0.0156
+          },
+          "2026-11-24": {
+            "views": 80,
+            "likes": 3,
+            "comments": 0,
+            "shares": 0,
+            "favorites": 0,
+            "new_followers": 0,
+            "average_time_watched": 10.9,
+            "full_video_watched_rate": 0.0349
           }
         },
         "post_id": "7711341465254759712",
         "url": "https://www.tiktok.com/@finshorts60/video/7711341465254759712",
         "metrics": {
-          "views": 63,
-          "likes": 1,
+          "views": 80,
+          "likes": 3,
           "comments": 0,
           "shares": 0,
           "reach": 0,
           "favorites": 0,
           "new_followers": 0,
           "profile_views": 0,
-          "full_video_watched_rate": 0.0156,
-          "average_time_watched": 8.57,
-          "total_time_watched": 548,
+          "full_video_watched_rate": 0.0349,
+          "average_time_watched": 10.9,
+          "total_time_watched": 937,
           "is_ai_generated": true,
           "retention": [
             {
@@ -12962,15 +13466,15 @@
               "second": "0"
             },
             {
-              "percentage": 0.71,
+              "percentage": 0.68,
               "second": "1"
             },
             {
-              "percentage": 0.56,
+              "percentage": 0.54,
               "second": "2"
             },
             {
-              "percentage": 0.44,
+              "percentage": 0.42,
               "second": "3"
             },
             {
@@ -12982,191 +13486,633 @@
               "second": "5"
             },
             {
-              "percentage": 0.18,
+              "percentage": 0.19,
               "second": "6"
             },
             {
-              "percentage": 0.17,
+              "percentage": 0.18,
               "second": "7"
             },
             {
-              "percentage": 0.17,
+              "percentage": 0.18,
               "second": "8"
             },
             {
-              "percentage": 0.14,
+              "percentage": 0.16,
               "second": "9"
             },
             {
-              "percentage": 0.14,
+              "percentage": 0.16,
               "second": "10"
             },
             {
-              "percentage": 0.14,
+              "percentage": 0.16,
               "second": "11"
             },
             {
-              "percentage": 0.14,
+              "percentage": 0.15,
               "second": "12"
             },
             {
-              "percentage": 0.13,
+              "percentage": 0.14,
               "second": "13"
             },
             {
-              "percentage": 0.12,
+              "percentage": 0.13,
               "second": "14"
             },
             {
-              "percentage": 0.1,
+              "percentage": 0.12,
               "second": "15"
             },
             {
-              "percentage": 0.1,
+              "percentage": 0.12,
               "second": "16"
             },
             {
-              "percentage": 0.09,
+              "percentage": 0.11,
               "second": "17"
             },
             {
-              "percentage": 0.09,
+              "percentage": 0.11,
               "second": "18"
             },
             {
-              "percentage": 0.09,
+              "percentage": 0.11,
               "second": "19"
             },
             {
-              "percentage": 0.06,
+              "percentage": 0.09,
               "second": "20"
             },
             {
-              "percentage": 0.06,
+              "percentage": 0.09,
               "second": "21"
             },
             {
-              "percentage": 0.06,
+              "percentage": 0.09,
               "second": "22"
             },
             {
-              "percentage": 0.06,
+              "percentage": 0.09,
               "second": "23"
             },
             {
-              "percentage": 0.06,
+              "percentage": 0.09,
               "second": "24"
             },
             {
-              "percentage": 0.06,
+              "percentage": 0.09,
               "second": "25"
             },
             {
-              "percentage": 0.06,
+              "percentage": 0.09,
               "second": "26"
             },
             {
-              "percentage": 0.06,
+              "percentage": 0.09,
               "second": "27"
             },
             {
-              "percentage": 0.06,
+              "percentage": 0.09,
               "second": "28"
             },
             {
-              "percentage": 0.05,
+              "percentage": 0.08,
               "second": "29"
             },
             {
-              "percentage": 0.05,
+              "percentage": 0.08,
               "second": "30"
             },
             {
-              "percentage": 0.05,
+              "percentage": 0.08,
               "second": "31"
             },
             {
-              "percentage": 0.05,
+              "percentage": 0.07,
               "second": "32"
             },
             {
-              "percentage": 0.04,
+              "percentage": 0.06,
               "second": "33"
             },
             {
-              "percentage": 0.04,
+              "percentage": 0.06,
               "second": "34"
             },
             {
-              "percentage": 0.04,
+              "percentage": 0.06,
               "second": "35"
             },
             {
-              "percentage": 0.04,
+              "percentage": 0.06,
               "second": "36"
             },
             {
-              "percentage": 0.04,
+              "percentage": 0.06,
               "second": "37"
             },
             {
-              "percentage": 0.04,
+              "percentage": 0.06,
               "second": "38"
             },
             {
-              "percentage": 0.04,
+              "percentage": 0.06,
               "second": "39"
             },
             {
-              "percentage": 0.03,
+              "percentage": 0.05,
               "second": "40"
             },
             {
-              "percentage": 0.03,
+              "percentage": 0.05,
               "second": "41"
             },
             {
-              "percentage": 0.03,
+              "percentage": 0.05,
               "second": "42"
             },
             {
-              "percentage": 0.03,
+              "percentage": 0.05,
               "second": "43"
             },
             {
-              "percentage": 0.03,
+              "percentage": 0.05,
               "second": "44"
             },
             {
-              "percentage": 0.03,
+              "percentage": 0.05,
               "second": "45"
             },
             {
-              "percentage": 0.03,
+              "percentage": 0.05,
               "second": "46"
             },
             {
-              "percentage": 0.03,
+              "percentage": 0.05,
               "second": "47"
             },
             {
-              "percentage": 0.03,
+              "percentage": 0.05,
               "second": "48"
             },
             {
-              "percentage": 0.03,
+              "percentage": 0.05,
               "second": "49"
             },
             {
-              "percentage": 0.03,
+              "percentage": 0.05,
               "second": "50"
             },
             {
-              "percentage": 0.03,
+              "percentage": 0.05,
               "second": "51"
             },
             {
+              "percentage": 0.05,
+              "second": "52"
+            },
+            {
+              "percentage": 0.04,
+              "second": "53"
+            },
+            {
+              "percentage": 0.04,
+              "second": "54"
+            },
+            {
+              "percentage": 0.04,
+              "second": "55"
+            },
+            {
+              "percentage": 0.04,
+              "second": "56"
+            },
+            {
+              "percentage": 0.04,
+              "second": "57"
+            },
+            {
+              "percentage": 0.04,
+              "second": "58"
+            },
+            {
               "percentage": 0.03,
+              "second": "59"
+            },
+            {
+              "percentage": 0.03,
+              "second": "60"
+            },
+            {
+              "percentage": 0.03,
+              "second": "61"
+            },
+            {
+              "percentage": 0.03,
+              "second": "62"
+            },
+            {
+              "percentage": 0.03,
+              "second": "63"
+            },
+            {
+              "percentage": 0.03,
+              "second": "64"
+            },
+            {
+              "percentage": 0.03,
+              "second": "65"
+            },
+            {
+              "percentage": 0.03,
+              "second": "66"
+            },
+            {
+              "percentage": 0.03,
+              "second": "67"
+            }
+          ],
+          "impression_sources": [
+            {
+              "impression_source": "Search",
+              "percentage": 0.186
+            },
+            {
+              "impression_source": "Sound",
+              "percentage": 0
+            },
+            {
+              "impression_source": "Direct Message",
+              "percentage": 0
+            },
+            {
+              "impression_source": "Follow",
+              "percentage": 0
+            },
+            {
+              "impression_source": "For You",
+              "percentage": 0.779
+            },
+            {
+              "impression_source": "Others",
+              "percentage": 0.035
+            },
+            {
+              "impression_source": "Personal Profile",
+              "percentage": 0
+            }
+          ],
+          "audience_types": [
+            {
+              "percentage": 0,
+              "type": "NEW_VIEWER"
+            },
+            {
+              "percentage": 0.99,
+              "type": "NON_FOLLOWER_PERCENT"
+            },
+            {
+              "percentage": 0,
+              "type": "RETURN_VIEWER"
+            },
+            {
+              "percentage": 0.01,
+              "type": "FOLLOWER_PERCENT"
+            }
+          ],
+          "avg_watch_seconds": 10.9,
+          "watch_time_seconds": 937.0,
+          "completion_rate": 3.49
+        }
+      }
+    },
+    "fetched_at": "2026-11-24T03:02:07+00:00"
+  },
+  "e3a79f42fb3c": {
+    "posted_at": "2026-11-23T14:40:25+00:00",
+    "platforms": {
+      "youtube": {
+        "history": {
+          "2026-11-23": {
+            "views": 2,
+            "likes": 1,
+            "comments": 0,
+            "favorites": 0
+          },
+          "2026-11-24": {
+            "views": 150,
+            "likes": 3,
+            "comments": 0,
+            "favorites": 0
+          }
+        },
+        "post_id": "Kaqug8pEaRw",
+        "url": "https://www.youtube.com/watch?v=Kaqug8pEaRw",
+        "metrics": {
+          "views": 150,
+          "likes": 3,
+          "comments": 0,
+          "favorites": 0,
+          "warnings": [
+            "YouTube watch time, average view duration and retention are temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. Views, likes and comments are current."
+          ]
+        }
+      }
+    },
+    "fetched_at": "2026-11-24T03:02:07+00:00"
+  },
+  "b01bb1ad4975": {
+    "posted_at": "2026-11-23T17:36:04+00:00",
+    "platforms": {
+      "youtube": {
+        "history": {
+          "2026-11-24": {
+            "views": 4,
+            "likes": 0,
+            "comments": 0,
+            "favorites": 0
+          }
+        },
+        "post_id": "lvkFvTbQptQ",
+        "url": "https://www.youtube.com/watch?v=lvkFvTbQptQ",
+        "metrics": {
+          "views": 4,
+          "likes": 0,
+          "comments": 0,
+          "favorites": 0,
+          "warnings": [
+            "YouTube watch time, average view duration and retention are temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. Views, likes and comments are current."
+          ]
+        }
+      }
+    },
+    "fetched_at": "2026-11-24T03:02:07+00:00"
+  },
+  "106e5d1cffec": {
+    "posted_at": "2026-11-23T20:13:05+00:00",
+    "platforms": {
+      "youtube": {
+        "history": {
+          "2026-11-24": {
+            "views": 1,
+            "likes": 0,
+            "comments": 0,
+            "favorites": 0
+          }
+        },
+        "post_id": "KeWdSSI2fdc",
+        "url": "https://www.youtube.com/watch?v=KeWdSSI2fdc",
+        "metrics": {
+          "views": 1,
+          "likes": 0,
+          "comments": 0,
+          "favorites": 0,
+          "warnings": [
+            "YouTube watch time, average view duration and retention are temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. Views, likes and comments are current."
+          ]
+        }
+      },
+      "tiktok": {
+        "history": {
+          "2026-11-24": {
+            "views": 63,
+            "likes": 3,
+            "comments": 0,
+            "shares": 0,
+            "favorites": 0,
+            "new_followers": 0,
+            "average_time_watched": 3.03,
+            "full_video_watched_rate": 0.0145
+          }
+        },
+        "post_id": "7711462584125328672",
+        "url": "https://www.tiktok.com/@finshorts60/video/7711462584125328672",
+        "metrics": {
+          "views": 63,
+          "likes": 3,
+          "comments": 0,
+          "shares": 0,
+          "reach": 0,
+          "favorites": 0,
+          "new_followers": 0,
+          "profile_views": 0,
+          "full_video_watched_rate": 0.0145,
+          "average_time_watched": 3.03,
+          "total_time_watched": 209,
+          "is_ai_generated": true,
+          "retention": [
+            {
+              "percentage": 1,
+              "second": "0"
+            },
+            {
+              "percentage": 0.69,
+              "second": "1"
+            },
+            {
+              "percentage": 0.32,
+              "second": "2"
+            },
+            {
+              "percentage": 0.2,
+              "second": "3"
+            },
+            {
+              "percentage": 0.11,
+              "second": "4"
+            },
+            {
+              "percentage": 0.07,
+              "second": "5"
+            },
+            {
+              "percentage": 0.06,
+              "second": "6"
+            },
+            {
+              "percentage": 0.06,
+              "second": "7"
+            },
+            {
+              "percentage": 0.04,
+              "second": "8"
+            },
+            {
+              "percentage": 0.04,
+              "second": "9"
+            },
+            {
+              "percentage": 0.04,
+              "second": "10"
+            },
+            {
+              "percentage": 0.04,
+              "second": "11"
+            },
+            {
+              "percentage": 0.01,
+              "second": "12"
+            },
+            {
+              "percentage": 0.01,
+              "second": "13"
+            },
+            {
+              "percentage": 0.01,
+              "second": "14"
+            },
+            {
+              "percentage": 0.01,
+              "second": "15"
+            },
+            {
+              "percentage": 0.01,
+              "second": "16"
+            },
+            {
+              "percentage": 0.01,
+              "second": "17"
+            },
+            {
+              "percentage": 0.01,
+              "second": "18"
+            },
+            {
+              "percentage": 0.01,
+              "second": "19"
+            },
+            {
+              "percentage": 0.01,
+              "second": "20"
+            },
+            {
+              "percentage": 0.01,
+              "second": "21"
+            },
+            {
+              "percentage": 0.01,
+              "second": "22"
+            },
+            {
+              "percentage": 0.01,
+              "second": "23"
+            },
+            {
+              "percentage": 0.01,
+              "second": "24"
+            },
+            {
+              "percentage": 0.01,
+              "second": "25"
+            },
+            {
+              "percentage": 0.01,
+              "second": "26"
+            },
+            {
+              "percentage": 0.01,
+              "second": "27"
+            },
+            {
+              "percentage": 0.01,
+              "second": "28"
+            },
+            {
+              "percentage": 0.01,
+              "second": "29"
+            },
+            {
+              "percentage": 0.01,
+              "second": "30"
+            },
+            {
+              "percentage": 0.01,
+              "second": "31"
+            },
+            {
+              "percentage": 0.01,
+              "second": "32"
+            },
+            {
+              "percentage": 0.01,
+              "second": "33"
+            },
+            {
+              "percentage": 0.01,
+              "second": "34"
+            },
+            {
+              "percentage": 0.01,
+              "second": "35"
+            },
+            {
+              "percentage": 0.01,
+              "second": "36"
+            },
+            {
+              "percentage": 0.01,
+              "second": "37"
+            },
+            {
+              "percentage": 0.01,
+              "second": "38"
+            },
+            {
+              "percentage": 0.01,
+              "second": "39"
+            },
+            {
+              "percentage": 0.01,
+              "second": "40"
+            },
+            {
+              "percentage": 0.01,
+              "second": "41"
+            },
+            {
+              "percentage": 0.01,
+              "second": "42"
+            },
+            {
+              "percentage": 0.01,
+              "second": "43"
+            },
+            {
+              "percentage": 0.01,
+              "second": "44"
+            },
+            {
+              "percentage": 0.01,
+              "second": "45"
+            },
+            {
+              "percentage": 0.01,
+              "second": "46"
+            },
+            {
+              "percentage": 0.01,
+              "second": "47"
+            },
+            {
+              "percentage": 0.01,
+              "second": "48"
+            },
+            {
+              "percentage": 0.01,
+              "second": "49"
+            },
+            {
+              "percentage": 0.01,
+              "second": "50"
+            },
+            {
+              "percentage": 0.01,
+              "second": "51"
+            },
+            {
+              "percentage": 0.01,
               "second": "52"
             },
             {
@@ -13220,24 +14166,300 @@
             {
               "percentage": 0.01,
               "second": "65"
-            },
-            {
-              "percentage": 0.01,
-              "second": "66"
-            },
-            {
-              "percentage": 0.01,
-              "second": "67"
             }
           ],
           "impression_sources": [
+            {
+              "impression_source": "Direct Message",
+              "percentage": 0
+            },
+            {
+              "impression_source": "Follow",
+              "percentage": 0
+            },
+            {
+              "impression_source": "For You",
+              "percentage": 0.769
+            },
+            {
+              "impression_source": "Others",
+              "percentage": 0.014
+            },
             {
               "impression_source": "Personal Profile",
               "percentage": 0
             },
             {
               "impression_source": "Search",
-              "percentage": 0.203
+              "percentage": 0.217
+            },
+            {
+              "impression_source": "Sound",
+              "percentage": 0
+            }
+          ],
+          "audience_types": [
+            {
+              "percentage": 0,
+              "type": "RETURN_VIEWER"
+            },
+            {
+              "percentage": 0,
+              "type": "FOLLOWER_PERCENT"
+            },
+            {
+              "percentage": 0,
+              "type": "NEW_VIEWER"
+            },
+            {
+              "percentage": 1,
+              "type": "NON_FOLLOWER_PERCENT"
+            }
+          ],
+          "avg_watch_seconds": 3.03,
+          "watch_time_seconds": 209.0,
+          "completion_rate": 1.45
+        }
+      }
+    },
+    "fetched_at": "2026-11-24T03:02:07+00:00"
+  },
+  "786a4f32021c": {
+    "posted_at": "2026-11-23T22:23:04+00:00",
+    "platforms": {
+      "youtube": {
+        "history": {
+          "2026-11-24": {
+            "views": 84,
+            "likes": 3,
+            "comments": 1,
+            "favorites": 0
+          }
+        },
+        "post_id": "pg9WZZCx9No",
+        "url": "https://www.youtube.com/watch?v=pg9WZZCx9No",
+        "metrics": {
+          "views": 84,
+          "likes": 3,
+          "comments": 1,
+          "favorites": 0,
+          "warnings": [
+            "YouTube watch time, average view duration and retention are temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. Views, likes and comments are current."
+          ]
+        }
+      }
+    },
+    "fetched_at": "2026-11-24T03:02:07+00:00"
+  },
+  "6a7990e1ad10": {
+    "posted_at": "2026-11-23T22:53:34+00:00",
+    "platforms": {
+      "tiktok": {
+        "history": {
+          "2026-11-24": {
+            "views": 61,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "favorites": 0,
+            "new_followers": 0,
+            "average_time_watched": 5.11,
+            "full_video_watched_rate": 0.0167
+          }
+        },
+        "post_id": "7711503551159143713",
+        "url": "https://www.tiktok.com/@finshorts60/video/7711503551159143713",
+        "metrics": {
+          "views": 61,
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "reach": 0,
+          "favorites": 0,
+          "new_followers": 0,
+          "profile_views": 0,
+          "full_video_watched_rate": 0.0167,
+          "average_time_watched": 5.11,
+          "total_time_watched": 306,
+          "is_ai_generated": true,
+          "retention": [
+            {
+              "percentage": 1,
+              "second": "0"
+            },
+            {
+              "percentage": 0.48,
+              "second": "1"
+            },
+            {
+              "percentage": 0.3,
+              "second": "2"
+            },
+            {
+              "percentage": 0.25,
+              "second": "3"
+            },
+            {
+              "percentage": 0.22,
+              "second": "4"
+            },
+            {
+              "percentage": 0.2,
+              "second": "5"
+            },
+            {
+              "percentage": 0.19,
+              "second": "6"
+            },
+            {
+              "percentage": 0.16,
+              "second": "7"
+            },
+            {
+              "percentage": 0.13,
+              "second": "8"
+            },
+            {
+              "percentage": 0.13,
+              "second": "9"
+            },
+            {
+              "percentage": 0.13,
+              "second": "10"
+            },
+            {
+              "percentage": 0.13,
+              "second": "11"
+            },
+            {
+              "percentage": 0.11,
+              "second": "12"
+            },
+            {
+              "percentage": 0.11,
+              "second": "13"
+            },
+            {
+              "percentage": 0.11,
+              "second": "14"
+            },
+            {
+              "percentage": 0.11,
+              "second": "15"
+            },
+            {
+              "percentage": 0.11,
+              "second": "16"
+            },
+            {
+              "percentage": 0.11,
+              "second": "17"
+            },
+            {
+              "percentage": 0.11,
+              "second": "18"
+            },
+            {
+              "percentage": 0.11,
+              "second": "19"
+            },
+            {
+              "percentage": 0.11,
+              "second": "20"
+            },
+            {
+              "percentage": 0.11,
+              "second": "21"
+            },
+            {
+              "percentage": 0.11,
+              "second": "22"
+            },
+            {
+              "percentage": 0.09,
+              "second": "23"
+            },
+            {
+              "percentage": 0.08,
+              "second": "24"
+            },
+            {
+              "percentage": 0.06,
+              "second": "25"
+            },
+            {
+              "percentage": 0.06,
+              "second": "26"
+            },
+            {
+              "percentage": 0.06,
+              "second": "27"
+            },
+            {
+              "percentage": 0.06,
+              "second": "28"
+            },
+            {
+              "percentage": 0.06,
+              "second": "29"
+            },
+            {
+              "percentage": 0.05,
+              "second": "30"
+            },
+            {
+              "percentage": 0.03,
+              "second": "31"
+            },
+            {
+              "percentage": 0.03,
+              "second": "32"
+            },
+            {
+              "percentage": 0.02,
+              "second": "33"
+            },
+            {
+              "percentage": 0.02,
+              "second": "34"
+            },
+            {
+              "percentage": 0.02,
+              "second": "35"
+            },
+            {
+              "percentage": 0.02,
+              "second": "36"
+            },
+            {
+              "percentage": 0.02,
+              "second": "37"
+            },
+            {
+              "percentage": 0.02,
+              "second": "38"
+            },
+            {
+              "percentage": 0.02,
+              "second": "39"
+            },
+            {
+              "percentage": 0.02,
+              "second": "40"
+            }
+          ],
+          "impression_sources": [
+            {
+              "impression_source": "Others",
+              "percentage": 0
+            },
+            {
+              "impression_source": "Personal Profile",
+              "percentage": 0
+            },
+            {
+              "impression_source": "Search",
+              "percentage": 0.067
             },
             {
               "impression_source": "Sound",
@@ -13253,64 +14475,33 @@
             },
             {
               "impression_source": "For You",
-              "percentage": 0.797
-            },
-            {
-              "impression_source": "Others",
-              "percentage": 0
+              "percentage": 0.933
             }
           ],
           "audience_types": [
             {
               "percentage": 0,
-              "type": "NEW_VIEWER"
-            },
-            {
-              "percentage": 0.98,
-              "type": "NON_FOLLOWER_PERCENT"
-            },
-            {
-              "percentage": 0,
               "type": "RETURN_VIEWER"
             },
             {
-              "percentage": 0.02,
+              "percentage": 0,
               "type": "FOLLOWER_PERCENT"
+            },
+            {
+              "percentage": 0,
+              "type": "NEW_VIEWER"
+            },
+            {
+              "percentage": 1,
+              "type": "NON_FOLLOWER_PERCENT"
             }
           ],
-          "avg_watch_seconds": 8.57,
-          "watch_time_seconds": 548.0,
-          "completion_rate": 1.56
+          "avg_watch_seconds": 5.11,
+          "watch_time_seconds": 306.0,
+          "completion_rate": 1.67
         }
       }
     },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
-  },
-  "e3a79f42fb3c": {
-    "posted_at": "2026-11-23T14:40:25+00:00",
-    "platforms": {
-      "youtube": {
-        "history": {
-          "2026-11-23": {
-            "views": 2,
-            "likes": 1,
-            "comments": 0,
-            "favorites": 0
-          }
-        },
-        "post_id": "Kaqug8pEaRw",
-        "url": "https://www.youtube.com/watch?v=Kaqug8pEaRw",
-        "metrics": {
-          "views": 2,
-          "likes": 1,
-          "comments": 0,
-          "favorites": 0,
-          "warnings": [
-            "YouTube watch time, average view duration and retention are temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. Views, likes and comments are current."
-          ]
-        }
-      }
-    },
-    "fetched_at": "2026-11-23T15:16:17+00:00"
+    "fetched_at": "2026-11-24T03:02:07+00:00"
   }
 }
