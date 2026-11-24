@@ -1,0 +1,150 @@
+{
+ "id": "c32e65acfc49",
+ "source": "TechCrunch",
+ "headline": "CrowdStrike to acquire Zscaler for $44 billion",
+ "url": "https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/",
+ "title_card": "Who really pays for CrowdStrike's $44bn deal?",
+ "hook_type": "consequence",
+ "analysis_type": "ripple",
+ "script": "CrowdStrike is about to guard even more of the internet. And the final bill might quietly land on you.\n\nThe cybersecurity giant is buying its rival Zscaler for forty-four billion dollars. Zscaler sells zero-trust security to big companies. Every single login gets checked. CrowdStrike says the deal helps customers use AI agents, bots that work inside company systems on their own.\n\nHere's how it travels. Step one, the boardroom. Zscaler shareholders and the bankers get paid either way.\n\nStep two, the market. Big companies get one fewer security supplier to pick from. Fewer choices usually mean higher prices over time.\n\nStep three, the risk. In twenty twenty-four, one faulty CrowdStrike update crashed Windows computers worldwide. Flights were grounded. Banks and hospitals scrambled.\n\nHonestly? I think the size is the real danger, not the price. One company guarding more systems means one mistake travels further. Two calm years with no major outage would prove me wrong.\n\nStep four, you. Your bank, your insurer and your employer buy this protection. They pass it on through fees, premiums and smaller pay rises.\n\nOne giant guard, or lots of small ones? Tell me below. Either way, one company now guards a lot more. Follow for tomorrow's market story in sixty seconds.",
+ "callouts": [
+  {
+   "at": "rival",
+   "big": "ZSCALER",
+   "small": "CrowdStrike's new buy"
+  },
+  {
+   "at": "agents",
+   "big": "AI AGENTS",
+   "small": "the reason given"
+  },
+  {
+   "at": "supplier",
+   "big": "-1",
+   "small": "fewer security suppliers"
+  },
+  {
+   "at": "premiums",
+   "big": "YOU PAY",
+   "small": "fees, premiums, pay"
+  }
+ ],
+ "data": [
+  {
+   "at": "dollars",
+   "kind": "big",
+   "title": "CrowdStrike's price for Zscaler",
+   "items": [
+    {
+     "label": "cash for one rival",
+     "display": "$44bn"
+    }
+   ]
+  },
+  {
+   "at": "market",
+   "kind": "compare",
+   "title": "Who the deal pays",
+   "items": [
+    {
+     "label": "Zscaler shareholders",
+     "value": 100,
+     "display": "WIN"
+    },
+    {
+     "label": "Bankers & lawyers",
+     "value": 80,
+     "display": "WIN"
+    },
+    {
+     "label": "Big-company customers",
+     "value": 30,
+     "display": "LOSE"
+    },
+    {
+     "label": "You",
+     "value": 20,
+     "display": "LOSE"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "either",
+   "text": "PAID ANYWAY"
+  },
+  {
+   "at": "crashed",
+   "text": "CRASHED."
+  },
+  {
+   "at": "further",
+   "text": "ONE MISTAKE"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "CrowdStrike",
+   "type": "entity",
+   "at": "CrowdStrike"
+  },
+  {
+   "q": "Zscaler",
+   "type": "entity",
+   "at": "Zscaler"
+  },
+  {
+   "q": "computer login password screen",
+   "type": "thing",
+   "at": "login"
+  },
+  {
+   "q": "AI robot",
+   "type": "thing",
+   "at": "bots"
+  },
+  {
+   "q": "boardroom meeting table",
+   "type": "thing",
+   "at": "boardroom"
+  },
+  {
+   "q": "Wall Street sign New York",
+   "type": "place",
+   "at": "bankers"
+  },
+  {
+   "q": "server room data centre",
+   "type": "thing",
+   "at": "supplier"
+  },
+  {
+   "q": "airport departures board",
+   "type": "thing",
+   "at": "Flights"
+  },
+  {
+   "q": "cyber security padlock",
+   "type": "thing",
+   "at": "guarding"
+  },
+  {
+   "q": "bank card payment",
+   "type": "thing",
+   "at": "bank"
+  }
+ ],
+ "yt_title": "CrowdStrike's $44bn Zscaler buy could land on your bills",
+ "caption": "The company that crashed the world's computers in 2024 now wants to guard even more of them.",
+ "description": "CrowdStrike is buying Zscaler for $44 billion, pitched as security for the AI agent era.\nBigger guard, bigger blast radius if it slips again. Would you rather one giant protects everything, or lots of smaller firms?",
+ "hashtags": [
+  "crowdstrike",
+  "zscaler",
+  "cybersecurity",
+  "ai",
+  "tech",
+  "business",
+  "stocks"
+ ]
+}
