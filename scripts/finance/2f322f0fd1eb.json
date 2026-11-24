@@ -1,0 +1,110 @@
+{
+ "id": "2f322f0fd1eb",
+ "source": "The Guardian",
+ "headline": "Nvidia shares surge more than 30% on Jensen Huang‘s return, adding $1tn to company value – business live",
+ "url": "https://www.theguardian.com/business/live/2026/nov/23/tech-sell-off-ai-stock-market-support-measures-deployed-south-korea-taiwan-china-ftse-nasdaq-latest-news-updates",
+ "opener": "statement",
+ "length": 40,
+ "title_card": "Jensen Huang just walked back in worth $1tn",
+ "hook_type": "contrarian",
+ "analysis_type": "scale",
+ "script": "Jensen Huang walked back into Nvidia and the market handed him a trillion dollars. Everyone is cheering. I think the cheering is the warning sign. Nvidia shares surged more than thirty percent on Huang's surprise return as CEO, adding one trillion dollars in value. Donald Trump called him a great patriot and national treasure. Now the scale. One trillion dollars in a single day is more than almost every company on Earth is worth in total. That wasn't a product. That was one man. If your pension tracks the big US index, you just saw how much of it rides on a single founder. My read: that dependence is the real risk here, not the scandal. Follow for tomorrow's market story in sixty seconds.",
+ "callouts": [
+  {
+   "at": "founder",
+   "big": "ONE MAN",
+   "small": "your pension's hidden bet"
+  }
+ ],
+ "data": [
+  {
+   "at": "surged",
+   "kind": "stock",
+   "title": "Nvidia shares",
+   "items": [
+    {
+     "value": 30,
+     "display": "+30%"
+    }
+   ]
+  },
+  {
+   "at": "scale",
+   "kind": "big",
+   "title": "Added to Nvidia's value",
+   "items": [
+    {
+     "label": "after Huang's return",
+     "display": "$1tn"
+    }
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "at": "called",
+   "name": "Donald Trump",
+   "handle": "@realDonaldTrump",
+   "platform": "statement",
+   "text": "great patriot and national treasure"
+  }
+ ],
+ "punch": [
+  {
+   "at": "warning",
+   "text": "WARNING SIGN"
+  },
+  {
+   "at": "dependence",
+   "text": "ONE POINT OF FAILURE"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Jensen Huang",
+   "type": "person",
+   "at": "Jensen"
+  },
+  {
+   "q": "Nvidia",
+   "type": "entity",
+   "at": "Nvidia"
+  },
+  {
+   "q": "stock exchange trading floor",
+   "type": "place",
+   "at": "cheering"
+  },
+  {
+   "q": "Donald Trump",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "Earth from space",
+   "type": "thing",
+   "at": "Earth"
+  },
+  {
+   "q": "retirement savings piggy bank",
+   "type": "thing",
+   "at": "pension"
+  },
+  {
+   "q": "New York Stock Exchange",
+   "type": "place",
+   "at": "risk"
+  }
+ ],
+ "yt_title": "Jensen Huang came back and Nvidia added $1tn in a day",
+ "caption": "Huang's back and Nvidia jumped 30%. Great for shareholders, but it shows how much rides on one guy",
+ "description": "Nvidia shares jumped more than 30% when Jensen Huang returned as CEO, adding about $1tn in value. Trump called him a great patriot and national treasure.\nIs one founder carrying too much of the market, or is this just the price of genius?",
+ "hashtags": [
+  "jensenhuang",
+  "nvidia",
+  "stocks",
+  "ai",
+  "trump",
+  "tech"
+ ]
+}
