@@ -1,0 +1,49 @@
+{
+  "id": "37551dd6b5d4",
+  "source": "FT",
+  "headline": "Trump made up to $15mn on Nvidia shares after Huang’s return",
+  "url": "https://www.ft.com/content/67b0a070-c2a9-4229-885a-383cca657763",
+  "slot_date": "2026-11-24",
+  "slot": 12,
+  "title_card": "Did Trump really just make $15mn on Nvidia?",
+  "hook_type": "name_number",
+  "analysis_type": "myth",
+  "lineup": ["Donald Trump", "Jensen Huang"],
+  "lineup_labels": ["TRUMP", "HUANG"],
+  "lineup_files": ["Official Presidential Portrait of President Donald J. Trump (2025) (3x4 close cropped).jpg", null],
+  "cover_text": "Up to $15mn. On Nvidia.",
+  "script": "Donald Trump just made up to fifteen million dollars. On Nvidia. And two tiny words change the whole story. Here's what happened. Trump's latest financial disclosure includes Nvidia shares. Then Jensen Huang returned as boss, and the stock jumped thirty percent. Now work it backwards. Fifteen million is thirty percent of fifty million dollars. That's the most he could have owned, based on the disclosure. So here's the myth. Most people will read this as a president pocketing fifteen million in a day. The numbers don't say that. These disclosures list holdings in wide ranges, not exact amounts. Fifteen million is the ceiling. The real gain could be far smaller. That's tiny word one: up to. Tiny word two: could have. Nobody outside his accountants knows the true figure. Here's the bit that touches you. Got a pension or an S&P tracker? You almost certainly own Nvidia too. You rode the same thirty percent jump, just on a smaller stake. My bet? This turns into a fight about presidents owning single stocks, not about this one trade. So pick a side. Should a sitting president be allowed to own individual stocks? Yes or no, tell me below. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {"at": "disclosure", "big": "DISCLOSED", "small": "Nvidia in his filing"},
+    {"at": "ceiling", "big": "MAX", "small": "a range, not a receipt"},
+    {"at": "tracker", "big": "NVIDIA", "small": "a top S&P 500 holding"}
+  ],
+  "punch": [
+    {"at": "myth", "text": "THE MYTH"},
+    {"at": "up", "text": "UP TO"},
+    {"at": "side", "text": "PICK A SIDE"}
+  ],
+  "data": [
+    {"at": "jumped", "kind": "stock", "title": "Nvidia shares", "items": [{"value": 30, "display": "+30%"}]},
+    {"at": "backwards", "kind": "compare", "title": "Trump's Nvidia stake, at most", "items": [
+      {"label": "Max holding", "value": 50, "display": "$50mn"},
+      {"label": "Max gain (30%)", "value": 15, "display": "$15mn"}]},
+    {"at": "smaller", "kind": "big", "title": "Trump's gain", "items": [{"label": "the most it could be", "display": "$15mn"}]}
+  ],
+  "visuals": [
+    {"q": "Donald Trump official portrait", "type": "person", "at": "Donald"},
+    {"q": "Nvidia headquarters", "type": "entity", "at": "Nvidia"},
+    {"q": "financial disclosure form document", "type": "thing", "at": "financial"},
+    {"q": "Jensen Huang", "type": "person", "at": "Jensen"},
+    {"q": "Nvidia GPU chip", "type": "thing", "at": "boss"},
+    {"q": "Donald Trump speaking", "type": "gov", "at": "president"},
+    {"q": "calculator paperwork", "type": "thing", "at": "ranges"},
+    {"q": "Jensen Huang Computex keynote", "type": "person", "at": "ceiling"},
+    {"q": "piggy bank coins", "type": "thing", "at": "pension"},
+    {"q": "United States Capitol", "type": "gov", "at": "rule"}
+  ],
+  "yt_title": "Trump made up to $15mn on Nvidia. Here's the catch",
+  "caption": "Trump's Nvidia shares jumped 30% when Huang came back. Up to $15mn, but 'up to' is doing a lot of work here.",
+  "description": "Trump could have made as much as $15mn on Nvidia after the 30% jump when Jensen Huang came back, going by the top of the range in his latest disclosure.\nThe real number could be a lot lower, and if you've got a tracker fund you rode the same jump. Should a sitting president be allowed to own single stocks at all?",
+  "hashtags": ["trump", "nvidia", "jensenhuang", "stocks", "ai", "business", "breakingnews"]
+}
