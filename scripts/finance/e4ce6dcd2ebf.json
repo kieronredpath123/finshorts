@@ -1,0 +1,118 @@
+{
+  "id": "e4ce6dcd2ebf",
+  "source": "CNBC",
+  "headline": "Iran says three tankers hit mines in Hormuz despite U.S. escort, as Treasury widens sanctions",
+  "url": "https://www.cnbc.com/2026/11/24/iran-trump-hormuz-crude-.html",
+  "title_card": "Why do three burning tankers matter for your petrol?",
+  "hook_type": "name_number",
+  "analysis_type": "follow_money",
+  "script": "Iran says three oil tankers just hit mines. And the scariest part isn't the fire. It's the escort. Iran says the ships caught fire in the Strait of Hormuz. They hit naval mines, despite a U.S. escort. Meanwhile, the U.S. Treasury is widening sanctions to cut off Tehran's money. Now the scale. Roughly a fifth of the world's oil sails through that narrow strait. Mines don't need to sink anything. They just need to scare. So follow the money. First to pay are tanker owners and their insurers. Every trip through Hormuz now costs more to cover. Next, the oil buyers in Asia and Europe, who swallow that cost. Who wins? Producers outside the Gulf, like American shale, selling oil that never goes near a mine. And you? You're at the end of the queue. Shipping and insurance costs leak into petrol, flights and anything delivered by lorry. This has a famous rhyme. In the nineteen eighties tanker war, the U.S. escorted tankers through the Gulf. One hit a mine on the very first convoy. Honestly? I think markets are underpricing this. An escort that can't stop mines is a warning, not a fix. And that's why the escort is the story. Follow for tomorrow's market story in sixty seconds.",
+  "callouts": [
+    {
+      "at": "Hormuz",
+      "big": "HORMUZ",
+      "small": "oil's busiest chokepoint"
+    },
+    {
+      "at": "Treasury",
+      "big": "SANCTIONS",
+      "small": "US Treasury widens them"
+    },
+    {
+      "at": "eighties",
+      "big": "1980s",
+      "small": "the tanker war"
+    }
+  ],
+  "data": [
+    {
+      "at": "caught",
+      "kind": "big",
+      "title": "Oil tankers hit by mines",
+      "items": [
+        {
+          "label": "on fire in Hormuz",
+          "display": "3"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "scare",
+      "text": "JUST SCARE"
+    },
+    {
+      "at": "wins",
+      "text": "WHO WINS?"
+    },
+    {
+      "at": "underpricing",
+      "text": "UNDERPRICED"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "oil tanker on fire",
+      "type": "thing",
+      "at": "Iran"
+    },
+    {
+      "q": "Strait of Hormuz",
+      "type": "place",
+      "at": "Strait"
+    },
+    {
+      "q": "naval mine",
+      "type": "thing",
+      "at": "mines"
+    },
+    {
+      "q": "US Navy destroyer escort",
+      "type": "gov",
+      "at": "escort"
+    },
+    {
+      "q": "US Treasury building",
+      "type": "gov",
+      "at": "Treasury"
+    },
+    {
+      "q": "Tehran skyline",
+      "type": "place",
+      "at": "Tehran's"
+    },
+    {
+      "q": "crude oil tanker ship",
+      "type": "thing",
+      "at": "sails"
+    },
+    {
+      "q": "Lloyd's of London building",
+      "type": "entity",
+      "at": "insurers"
+    },
+    {
+      "q": "shale oil pump jack",
+      "type": "thing",
+      "at": "shale"
+    },
+    {
+      "q": "petrol pump nozzle",
+      "type": "thing",
+      "at": "petrol"
+    }
+  ],
+  "yt_title": "Iran says 3 tankers hit mines despite a US escort",
+  "caption": "Three tankers hit mines in Hormuz with a US escort nearby. That last bit is what markets should be worried about.",
+  "description": "Iran says three oil tankers caught fire after hitting mines in the Strait of Hormuz, US escort and all.\nInsurers pay first, oil buyers next, and it ends up in petrol and flights. Is the market too calm about this one?",
+  "hashtags": [
+    "iran",
+    "hormuz",
+    "oilprices",
+    "oil",
+    "sanctions",
+    "worldnews",
+    "stocks"
+  ]
+}
