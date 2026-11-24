@@ -1390,5 +1390,23 @@
     "request_id": "cfbb221f90f54cda9d40846808abb893",
     "status": "scheduled",
     "results": []
+  },
+  "5e33f0f15dc2": {
+    "at": "2026-11-24T21:46:27+00:00",
+    "visibility": "public",
+    "platforms": [
+      "youtube"
+    ],
+    "request_id": "f143164e923e4ce0a5325c889f8f7486",
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "pT9HtSEP7I4",
+        "post_url": "https://www.youtube.com/watch?v=pT9HtSEP7I4",
+        "error_message": null
+      }
+    ]
   }
 }
