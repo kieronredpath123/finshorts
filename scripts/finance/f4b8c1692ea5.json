@@ -1,0 +1,128 @@
+{
+ "id": "f4b8c1692ea5",
+ "source": "TechCrunch",
+ "headline": "Trump reportedly says pardoning Jensen Huang is ‘an option’",
+ "url": "https://techcrunch.com/2026/11/24/trump-reportedly-says-pardoning-jensen-huang-is-an-option-but-that-he-doesnt-think-it-will-be-necessary/",
+ "split": "flood",
+ "title_card": "Would a Trump pardon for Jensen Huang help Nvidia?",
+ "hook_type": "consequence",
+ "analysis_type": "ripple",
+ "script": "Donald Trump just made Jensen Huang's China problem louder. And Nvidia shareholders may pay for it.\n\nThe part that hits your money isn't the pardon itself.\n\nTrump reportedly says pardoning the Nvidia boss is an option. Huang faces questions about his relationship with Alice Huang. She's an executive with alleged ties to Chinese intelligence. She previously worked for a company accused of illegally diverting Nvidia chips to China.\n\nNow trace the ripple. Step one: pardon talk keeps this in the headlines. Step two: Congress keeps asking questions, because the chip angle is about China. Step three: China questions usually mean tighter limits on Nvidia sales. Step four: tighter limits can dent sales, and sales drive the share price.\n\nStep five is you. Nvidia is one of the heaviest weights in most US tracker funds. Got a workplace pension? You probably own a slice.\n\nPardons floated this early are rare. Gerald Ford pardoned Richard Nixon before any charge, and it shadowed his whole term.\n\nHonestly? I think a pardon fixes a legal problem, not a business one. The China question stays either way.\n\nSo does a pardon help Nvidia or hurt it? Pick a side in the comments. Because the chips matter more than the courtroom.",
+ "callouts": [
+  {
+   "at": "Alice",
+   "big": "ALLEGED",
+   "small": "China intel ties"
+  },
+  {
+   "at": "Congress",
+   "big": "CONGRESS",
+   "small": "still asking questions"
+  },
+  {
+   "at": "pension",
+   "big": "YOUR FUND",
+   "small": "Nvidia is a top weight"
+  },
+  {
+   "at": "Nixon",
+   "big": "1974",
+   "small": "Ford pardons Nixon"
+  }
+ ],
+ "data": [
+  {
+   "at": "ripple",
+   "kind": "big",
+   "title": "From a pardon to your pension",
+   "items": [
+    {
+     "label": "steps in the ripple",
+     "display": "5 STEPS"
+    }
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "at": "says",
+   "name": "Donald Trump",
+   "platform": "statement",
+   "text": "an option"
+  }
+ ],
+ "punch": [
+  {
+   "at": "diverting",
+   "text": "CHIPS TO CHINA?"
+  },
+  {
+   "at": "stays",
+   "text": "IT STAYS."
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "Jensen Huang",
+   "type": "person",
+   "at": "Jensen"
+  },
+  {
+   "q": "Nvidia",
+   "type": "entity",
+   "at": "Nvidia"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Congress"
+  },
+  {
+   "q": "computer chip",
+   "type": "thing",
+   "at": "limits"
+  },
+  {
+   "q": "stock market chart",
+   "type": "thing",
+   "at": "share"
+  },
+  {
+   "q": "piggy bank coins",
+   "type": "thing",
+   "at": "pension"
+  },
+  {
+   "q": "Gerald Ford",
+   "type": "person",
+   "at": "Gerald"
+  },
+  {
+   "q": "Richard Nixon",
+   "type": "person",
+   "at": "Nixon"
+  },
+  {
+   "q": "judge gavel",
+   "type": "thing",
+   "at": "legal"
+  }
+ ],
+ "yt_title": "Trump says a Jensen Huang pardon is an option",
+ "caption": "Trump says pardoning Jensen Huang is an option. The bigger risk for Nvidia has nothing to do with a courtroom.",
+ "description": "Trump reportedly says a pardon for Jensen Huang is on the table, while questions about a China-linked exec keep coming.\nA pardon sorts out the legal side, not the chip side. Does this help Nvidia or hurt it?",
+ "hashtags": [
+  "donaldtrump",
+  "jensenhuang",
+  "nvidia",
+  "chips",
+  "china",
+  "stocks",
+  "business"
+ ]
+}
