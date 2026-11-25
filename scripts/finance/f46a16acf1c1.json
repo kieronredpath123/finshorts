@@ -1,0 +1,138 @@
+{
+ "id": "f46a16acf1c1",
+ "source": "CNBC",
+ "headline": "Ukraine tells Putin to ‘stop complaining’ over oil refinery attacks as Russia promises retaliation",
+ "url": "https://www.cnbc.com/2026/11/25/ukraine-putin-russia-oil-refinery-attacks.html",
+ "split": "drop",
+ "title_card": "Will Putin's refinery fight raise your fuel bill?",
+ "hook_type": "you",
+ "analysis_type": "myth",
+ "script": "Vladimir Putin's oil fight could reach your pump. Just not the way most people expect.\n\nUkraine keeps hitting Russian oil refineries. Putin says retaliation is inevitable. Ukraine's foreign minister told him to stop complaining, and to end the war if he wants the strikes to stop.\n\nWhy refineries? They turn crude oil into diesel and petrol. Selling that fuel abroad helps pay for the war. Hit the plant, and you hit the cash.\n\nMost people assume oil prices must spike. History says not always. In twenty nineteen, drones hit Saudi Arabia's biggest oil site. Prices jumped hard, then gave most of it back within weeks. Markets panic fast and calm down fast.\n\nThis time feels different in one way. A wrecked refinery can't be fixed overnight. Fewer working Russian refineries means less diesel for sale. Diesel moves lorries, and lorries move your weekly shopping.\n\nHonestly? I think the bigger risk is the retaliation, not the strikes. If Russia hits energy sites back, traders start pricing in a longer fight. I'll admit I'm wrong if prices barely move after the next attack.\n\nSo does Putin's fight reach your fuel bill? Slowly, through diesel, I think yes. Would you fill up now or wait? Tell me below.",
+ "callouts": [
+  {
+   "at": "crude",
+   "big": "FUEL = CASH",
+   "small": "exports fund the war"
+  },
+  {
+   "at": "panic",
+   "big": "SPIKE, FADE",
+   "small": "what 2019 taught us"
+  },
+  {
+   "at": "lorries",
+   "big": "DIESEL",
+   "small": "moves your shopping"
+  }
+ ],
+ "data": [
+  {
+   "at": "twenty",
+   "kind": "big",
+   "title": "Drones hit Saudi oil",
+   "items": [
+    {
+     "label": "prices jumped, then faded",
+     "display": "2019"
+    }
+   ]
+  },
+  {
+   "at": "less",
+   "kind": "big",
+   "title": "Russian diesel for sale",
+   "items": [
+    {
+     "label": "after each refinery strike",
+     "display": "LESS"
+    }
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "at": "says",
+   "name": "Vladimir Putin",
+   "platform": "statement",
+   "text": "inevitable"
+  }
+ ],
+ "punch": [
+  {
+   "at": "cash",
+   "text": "HIT THE CASH"
+  },
+  {
+   "at": "retaliation",
+   "text": "RETALIATION"
+  },
+  {
+   "at": "yes",
+   "text": "YES."
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Vladimir Putin",
+   "type": "person",
+   "at": "Vladimir"
+  },
+  {
+   "q": "petrol station pump",
+   "type": "thing",
+   "at": "pump"
+  },
+  {
+   "q": "oil refinery",
+   "type": "thing",
+   "at": "refineries"
+  },
+  {
+   "q": "Moscow Kremlin",
+   "type": "place",
+   "at": "retaliation"
+  },
+  {
+   "q": "Kyiv Independence Square",
+   "type": "place",
+   "at": "minister"
+  },
+  {
+   "q": "diesel fuel nozzle",
+   "type": "thing",
+   "at": "diesel"
+  },
+  {
+   "q": "Saudi Aramco",
+   "type": "entity",
+   "at": "Saudi"
+  },
+  {
+   "q": "oil tanker ship",
+   "type": "thing",
+   "at": "refinery"
+  },
+  {
+   "q": "lorry motorway",
+   "type": "thing",
+   "at": "lorries"
+  },
+  {
+   "q": "supermarket trolley",
+   "type": "thing",
+   "at": "shopping"
+  }
+ ],
+ "yt_title": "Putin vows revenge for refinery strikes. Watch diesel",
+ "caption": "Putin says retaliation is inevitable. Ukraine says stop complaining. The bit that reaches you is diesel.",
+ "description": "Ukraine keeps hitting Russian refineries and Putin says retaliation is inevitable.\nLast time drones hit a big oil site, prices spiked and faded within weeks. Do you think this one sticks?",
+ "hashtags": [
+  "putin",
+  "russia",
+  "ukraine",
+  "oil",
+  "diesel",
+  "worldnews",
+  "business"
+ ]
+}
