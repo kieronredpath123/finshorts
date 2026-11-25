@@ -1,0 +1,102 @@
+{
+ "id": "06b931fd4c68",
+ "source": "CNBC",
+ "headline": "Tech rout deepens globally; Softbank falls 15%, Nvidia down 4.5% premarket",
+ "url": "https://www.cnbc.com/2026/11/25/tech-stocks-softbank-group-advantest-sk-hynix-samsung.html",
+ "opener": "statement",
+ "length": 40,
+ "split": "dominoes",
+ "title_card": "SoftBank just fell 15% on fresh AI fears",
+ "hook_type": "name_number",
+ "analysis_type": "follow_money",
+ "script": "SoftBank just lost fifteen percent in a single day. And it won't be the last to pay. Tech stocks tumbled worldwide on Wednesday as fresh doubts about the AI trade rattled investors. Nvidia slid four and a half percent before New York even opened. Follow the money. The biggest AI backers lose first, and SoftBank bet louder than almost anyone. Chipmakers come next, because they sell the shovels. Then it reaches you. If your pension tracks global stocks, a big slice of it rides on this same AI bet. Honestly? I don't think this is the crash yet. SoftBank survived the dot-com bust, and one bad day isn't a burst bubble. So is this a wobble, or the dot-com sequel?",
+ "callouts": [
+  {
+   "at": "pension",
+   "big": "AI BET",
+   "small": "inside your tracker fund"
+  }
+ ],
+ "data": [
+  {
+   "at": "lost",
+   "kind": "stock",
+   "title": "SoftBank shares",
+   "items": [
+    {
+     "value": -15,
+     "display": "-15%"
+    }
+   ]
+  },
+  {
+   "at": "slid",
+   "kind": "stock",
+   "title": "Nvidia shares, premarket",
+   "items": [
+    {
+     "value": -4.5,
+     "display": "-4.5%"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "first,",
+   "text": "FIRST TO FALL"
+  },
+  {
+   "at": "shovels.",
+   "text": "THE SHOVELS"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "SoftBank",
+   "type": "entity",
+   "at": "SoftBank"
+  },
+  {
+   "q": "stock market chart red",
+   "type": "thing",
+   "at": "tumbled"
+  },
+  {
+   "q": "Nvidia",
+   "type": "entity",
+   "at": "Nvidia"
+  },
+  {
+   "q": "New York Stock Exchange",
+   "type": "place",
+   "at": "York"
+  },
+  {
+   "q": "semiconductor wafer",
+   "type": "thing",
+   "at": "Chipmakers"
+  },
+  {
+   "q": "retirement savings piggy bank",
+   "type": "thing",
+   "at": "pension"
+  },
+  {
+   "q": "Nasdaq MarketSite Times Square",
+   "type": "place",
+   "at": "dot-com"
+  }
+ ],
+ "yt_title": "SoftBank just dropped 15% and the AI trade is shaking",
+ "caption": "SoftBank down 15%, Nvidia down 4.5% before the open. The AI backers fall first, then the chipmakers, then your pension",
+ "description": "SoftBank fell 15% and Nvidia was down 4.5% premarket as the AI trade wobbled again.\nThe big AI backers get hit first, but tracker funds hold all of them. Wobble or the start of a dot-com sequel?",
+ "hashtags": [
+  "softbank",
+  "nvidia",
+  "aibubble",
+  "techstocks",
+  "stocks",
+  "ai"
+ ]
+}
