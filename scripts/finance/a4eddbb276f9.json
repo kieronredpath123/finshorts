@@ -1,0 +1,137 @@
+{
+ "id": "a4eddbb276f9",
+ "source": "FT",
+ "headline": "Elon Musk’s $3.5tn M&A endgame",
+ "url": "https://www.ft.com/content/bb527e98-eb07-4bb1-93e7-39cdbf5a59ff?syn-25a6b1a6=1",
+ "opener": "statement",
+ "length": 60,
+ "split": "sort",
+ "title_card": "Elon Musk doesn't get the final say on his $3.5tn deal",
+ "hook_type": "name_number",
+ "analysis_type": "bull_bear",
+ "script": "Elon Musk's three point five trillion dollar deal isn't his call. Five people decide, and your pension might be along for the ride.\n\nSpaceX and Tesla are lining up what would be the largest merger of all time. Both companies have handed its fate to five directors.\n\nWhy not let Musk decide? Because he sits on both sides of the table. Selling to yourself is business's oldest conflict. So outsiders judge whether the price is fair.\n\nThe best case? One giant company with one famous boss, and Tesla shareholders finally get a piece of the rockets.\n\nThe worst case is history repeating. The last deal sold as the merger of the century was AOL and Time Warner in two thousand. Within a few years it was a byword for disaster, and shareholders paid for it.\n\nTesla sits inside almost every S and P five hundred tracker. If this goes through, your pension could end up owning a slice of rockets too.\n\nHonestly? I lean bull. Five careful directors are the brake AOL never had. Them saying no to Musk would be a first.\n\nSo, rockets in your pension: smart or reckless? Tell me below. Because it isn't Musk who decides.",
+ "callouts": [
+  {
+   "at": "table",
+   "big": "BOTH SIDES",
+   "small": "Musk runs Tesla and SpaceX"
+  },
+  {
+   "at": "fair",
+   "big": "FAIR?",
+   "small": "five directors judge the price"
+  },
+  {
+   "at": "disaster",
+   "big": "AOL 2000",
+   "small": "the last 'deal of the century'"
+  },
+  {
+   "at": "tracker",
+   "big": "S&P 500",
+   "small": "Tesla is in your tracker"
+  }
+ ],
+ "data": [
+  {
+   "at": "trillion",
+   "kind": "big",
+   "title": "SpaceX + Tesla merger",
+   "items": [
+    {
+     "label": "largest merger of all time",
+     "display": "$3.5tn"
+    }
+   ]
+  },
+  {
+   "at": "directors",
+   "kind": "big",
+   "title": "Who decides",
+   "items": [
+    {
+     "label": "directors, not Musk",
+     "display": "5"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "conflict",
+   "text": "CONFLICT."
+  },
+  {
+   "at": "worst",
+   "text": "WORST CASE"
+  },
+  {
+   "at": "bull",
+   "text": "BULL."
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Elon Musk",
+   "type": "person",
+   "at": "Elon"
+  },
+  {
+   "q": "SpaceX",
+   "type": "entity",
+   "at": "SpaceX"
+  },
+  {
+   "q": "Tesla, Inc.",
+   "type": "entity",
+   "at": "Tesla"
+  },
+  {
+   "q": "boardroom table meeting",
+   "type": "thing",
+   "at": "directors"
+  },
+  {
+   "q": "Falcon 9 rocket launch",
+   "type": "thing",
+   "at": "sides"
+  },
+  {
+   "q": "AOL",
+   "type": "entity",
+   "at": "AOL"
+  },
+  {
+   "q": "Time Warner Center New York",
+   "type": "place",
+   "at": "Warner"
+  },
+  {
+   "q": "Tesla Model 3",
+   "type": "thing",
+   "at": "boss"
+  },
+  {
+   "q": "New York Stock Exchange",
+   "type": "place",
+   "at": "tracker"
+  },
+  {
+   "q": "Starship rocket",
+   "type": "thing",
+   "at": "rockets"
+  }
+ ],
+ "yt_title": "Elon Musk wants to merge SpaceX and Tesla for $3.5tn",
+ "caption": "Elon Musk's SpaceX and Tesla merger would be the biggest ever, and five directors decide it. Not Musk.",
+ "description": "SpaceX and Tesla are lining up a $3.5tn merger, the biggest ever, and five directors get the final call.\nIf you've got an S&P tracker you already own Tesla. Rockets in your pension, smart or reckless?",
+ "hashtags": [
+  "elonmusk",
+  "spacex",
+  "tesla",
+  "merger",
+  "stocks",
+  "business",
+  "tech"
+ ]
+}
