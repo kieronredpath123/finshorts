@@ -1,0 +1,135 @@
+{
+ "id": "4a9836dddd44",
+ "source": "FT",
+ "headline": "An $87bn debt gamble tests the limits of the Ellison family fortune",
+ "url": "https://www.ft.com/content/f269760e-e9e4-4bf9-b88b-a5daaa5b5b52?syn-25a6b1a6=1",
+ "split": "stack",
+ "title_card": "Who really pays for Larry Ellison's $87bn bet?",
+ "hook_type": "question",
+ "analysis_type": "follow_money",
+ "script": "Why would Larry Ellison's family need to borrow? The bill may land on people who never met him.\n\nThe Ellison family is behind an eighty seven billion dollar debt gamble. The money funds their Hollywood ambitions. Credit markets are rattled, and thousands of lay-offs could follow.\n\nMy guess: selling Oracle shares would mean giving up control. Borrowing keeps the shares and hands the risk to lenders.\n\nSo follow the money. Bankers win first, collecting fees the day the loans are signed. The family wins if Hollywood pays off, and keeps its shares either way. Lenders carry the risk if it doesn't. And workers lose first, because job cuts help pay the interest.\n\nWhere do you sit? If you hold a bond fund or a pension, you may own a slice of this kind of debt. When credit markets get nervous, those funds get bumpier.\n\nDebt-fuelled buyouts boomed in two thousand seven. Then credit dried up, and the weakest deals broke first.\n\nHonestly? I think this works for the family and hurts the staff. Eighty seven billion is a lot of interest to cover with cuts.\n\nWould you lend the Ellisons eighty seven billion? Tell me below. Because it isn't only the family's money on the line.",
+ "callouts": [
+  {
+   "at": "control",
+   "big": "CONTROL",
+   "small": "borrow, don't sell"
+  },
+  {
+   "at": "fees",
+   "big": "FEES",
+   "small": "bankers get paid upfront"
+  },
+  {
+   "at": "pension",
+   "big": "BONDS",
+   "small": "your fund may hold this"
+  },
+  {
+   "at": "buyouts",
+   "big": "2007",
+   "small": "the last debt boom"
+  }
+ ],
+ "data": [
+  {
+   "at": "eighty",
+   "kind": "big",
+   "title": "The Ellison debt gamble",
+   "items": [
+    {
+     "label": "borrowed for Hollywood",
+     "display": "$87bn"
+    }
+   ]
+  },
+  {
+   "at": "thousands",
+   "kind": "big",
+   "title": "Jobs at risk",
+   "items": [
+    {
+     "label": "lay-offs expected",
+     "display": "THOUSANDS"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "lose",
+   "text": "WORKERS LOSE"
+  },
+  {
+   "at": "bumpier",
+   "text": "BUMPIER."
+  },
+  {
+   "at": "broke",
+   "text": "BROKE FIRST"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Larry Ellison",
+   "type": "person",
+   "at": "Larry"
+  },
+  {
+   "q": "dollar bills stack",
+   "type": "thing",
+   "at": "debt"
+  },
+  {
+   "q": "Hollywood Sign",
+   "type": "place",
+   "at": "Hollywood"
+  },
+  {
+   "q": "Oracle Corporation",
+   "type": "entity",
+   "at": "Oracle"
+  },
+  {
+   "q": "Wall Street sign New York",
+   "type": "place",
+   "at": "Bankers"
+  },
+  {
+   "q": "film studio sound stage",
+   "type": "thing",
+   "at": "Hollywood"
+  },
+  {
+   "q": "office worker cardboard box",
+   "type": "thing",
+   "at": "workers"
+  },
+  {
+   "q": "bond certificate",
+   "type": "thing",
+   "at": "bond"
+  },
+  {
+   "q": "New York Stock Exchange trading floor",
+   "type": "place",
+   "at": "buyouts"
+  },
+  {
+   "q": "calculator interest rate",
+   "type": "thing",
+   "at": "interest"
+  }
+ ],
+ "yt_title": "Larry Ellison's $87bn Hollywood debt gamble",
+ "caption": "Larry Ellison's family is borrowing $87bn for Hollywood. Bankers win first, workers lose first. Here's the money trail.",
+ "description": "The Ellison family's $87bn Hollywood debt bet has spooked credit markets, and thousands of jobs could go.\nBankers get their fees whatever happens. Would you lend them the money?",
+ "hashtags": [
+  "larryellison",
+  "ellison",
+  "hollywood",
+  "debt",
+  "oracle",
+  "business",
+  "stocks"
+ ]
+}
