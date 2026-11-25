@@ -1,0 +1,119 @@
+{
+  "id": "7672707d4c4b",
+  "source": "FT",
+  "headline": "Trump readies raft of new tariffs on major economies",
+  "url": "https://www.ft.com/content/335b593d-1478-4550-ab0a-71fec6280eb0?syn-25a6b1a6=1",
+  "title_card": "What will Trump's new tariffs cost you?",
+  "hook_type": "consequence",
+  "analysis_type": "myth",
+  "split": "snake",
+  "script": "Donald Trump is about to hit four giants with tariffs. And the bill lands somewhere most people won't look. The US president is reportedly readying a raft of new levies. China, the European Union, Japan and South Korea are all expected to be targets. He's doubling down, not backing off. Most people hear that and assume China pays. Or Europe. The mechanics say otherwise. A tariff is a tax collected at the American border, paid by the importer. Not by Beijing. Not by Brussels. Markets have lived this before. In April twenty twenty five, a wave of tariff announcements sent global stocks sliding within days. Then came pauses, deals and a sharp rebound. Panic first, negotiate later. I think the shock will be smaller this time, because investors know the playbook. But four of America's biggest trading partners at once is not a small move. So where does your money come in? Japan and Korea ship cars and electronics. Europe ships medicines. If importers pay more, some of that cost drifts onto shelf prices. And your tracker fund owns the exporters getting squeezed. So where does the bill land? With the importer first, then quietly at your till. Panic now, or shrug it off? Pick a side below.",
+  "callouts": [
+    {
+      "at": "importer.",
+      "big": "IMPORTER",
+      "small": "pays the tariff first"
+    },
+    {
+      "at": "pauses,",
+      "big": "PAUSED",
+      "small": "then deals, then rebound"
+    },
+    {
+      "at": "exporters",
+      "big": "SQUEEZED",
+      "small": "inside your tracker fund"
+    }
+  ],
+  "data": [
+    {
+      "at": "targets.",
+      "kind": "big",
+      "title": "Economies expected to be hit",
+      "items": [
+        {
+          "label": "China, EU, Japan, South Korea",
+          "display": "4"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "Brussels.",
+      "text": "NOT THEM."
+    },
+    {
+      "at": "playbook.",
+      "text": "SEEN IT."
+    },
+    {
+      "at": "till.",
+      "text": "YOU PAY."
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Donald Trump official portrait",
+      "type": "person",
+      "at": "Donald"
+    },
+    {
+      "q": "Trump signing executive order",
+      "type": "gov",
+      "at": "president"
+    },
+    {
+      "q": "Shanghai skyline",
+      "type": "place",
+      "at": "China,"
+    },
+    {
+      "q": "Berlaymont building Brussels",
+      "type": "place",
+      "at": "European"
+    },
+    {
+      "q": "Tokyo skyline",
+      "type": "place",
+      "at": "Japan"
+    },
+    {
+      "q": "Seoul skyline",
+      "type": "place",
+      "at": "Korea"
+    },
+    {
+      "q": "shipping containers port",
+      "type": "thing",
+      "at": "border,"
+    },
+    {
+      "q": "New York Stock Exchange",
+      "type": "place",
+      "at": "April"
+    },
+    {
+      "q": "car carrier ship export",
+      "type": "thing",
+      "at": "cars"
+    },
+    {
+      "q": "supermarket checkout",
+      "type": "thing",
+      "at": "shelf"
+    }
+  ],
+  "yt_title": "Trump is lining up new tariffs on China, EU and Japan",
+  "caption": "Trump's got China, the EU, Japan and South Korea in his sights again. Last time markets panicked first. This time?",
+  "description": "Trump is reportedly getting a new round of tariffs ready, with China, the EU, Japan and South Korea all expected to get hit.\nLast year's tariff wave sank stocks for days before the deals came. Do you think markets panic again or have they seen this film before?",
+  "hashtags": [
+    "trump",
+    "tariffs",
+    "tradewar",
+    "china",
+    "stocks",
+    "business",
+    "worldnews"
+  ]
+}
