@@ -1,0 +1,162 @@
+{
+ "id": "5b0ad5da71df",
+ "source": "CNBC",
+ "headline": "Dell earnings beat on AI strength, company authorizes $25 billion buyback",
+ "url": "https://www.cnbc.com/2026/11/24/dell-earnings-report-q3-2027.html",
+ "title_card": "Why is Dell spending $25bn on its own shares?",
+ "hook_type": "name_number",
+ "analysis_type": "follow_money",
+ "script": "Michael Dell's company just doubled its sales. And that's not even the interesting part.\n\nDell's third-quarter sales more than doubled on a year ago. The reason is AI servers, the machines that run chatbots. Earnings beat what Wall Street expected. Then the board approved a twenty-five billion dollar share buyback.\n\nA buyback means Dell buys its own shares and retires them. Fewer shares, so every share left owns a bigger slice.\n\nSo who actually gets paid? First, the biggest shareholders, and Michael Dell is famously one of them. Second, the chip makers selling Dell the parts inside every server. Third, ordinary savers. If your pension holds an S and P five hundred tracker, you probably own a sliver of Dell.\n\nNow the awkward history. In the dot-com boom, Dell was the hottest computer maker on earth. Then demand cooled, and the shares spent years below their peak.\n\nHonestly? I think spending this much on buybacks during an AI spending spree is a bet that the orders never slow down. Two more quarters of rising server sales would prove me wrong.\n\nSo is twenty-five billion confidence, or a sign the boom is peaking? Tell me below. That's the part worth watching. Follow for tomorrow's market story in sixty seconds.",
+ "callouts": [
+  {
+   "at": "servers",
+   "big": "AI SERVERS",
+   "small": "what's driving sales"
+  },
+  {
+   "at": "retires",
+   "big": "FEWER",
+   "small": "shares left in play"
+  },
+  {
+   "at": "pension",
+   "big": "S&P 500",
+   "small": "Dell is in your tracker"
+  },
+  {
+   "at": "peak",
+   "big": "DOT-COM",
+   "small": "last time Dell was hot"
+  }
+ ],
+ "data": [
+  {
+   "at": "doubled",
+   "kind": "compare",
+   "title": "Dell sales, third quarter",
+   "items": [
+    {
+     "label": "A year ago",
+     "value": 100,
+     "display": "1x"
+    },
+    {
+     "label": "This year",
+     "value": 200,
+     "display": "2x+"
+    }
+   ]
+  },
+  {
+   "at": "buyback",
+   "kind": "big",
+   "title": "Dell's share buyback",
+   "items": [
+    {
+     "label": "approved by the board",
+     "display": "$25bn"
+    }
+   ]
+  },
+  {
+   "at": "paid",
+   "kind": "compare",
+   "title": "Who the buyback pays",
+   "items": [
+    {
+     "label": "Big shareholders",
+     "value": 100,
+     "display": "MOST"
+    },
+    {
+     "label": "Chip makers",
+     "value": 70,
+     "display": "WIN"
+    },
+    {
+     "label": "Your pension",
+     "value": 35,
+     "display": "A SLIVER"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "beat",
+   "text": "BEAT."
+  },
+  {
+   "at": "awkward",
+   "text": "AWKWARD."
+  },
+  {
+   "at": "slow",
+   "text": "NEVER SLOW?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Michael Dell",
+   "type": "person",
+   "at": "Michael"
+  },
+  {
+   "q": "Dell Technologies",
+   "type": "entity",
+   "at": "Dell's"
+  },
+  {
+   "q": "server room data centre",
+   "type": "thing",
+   "at": "machines"
+  },
+  {
+   "q": "Wall Street sign New York",
+   "type": "place",
+   "at": "Wall"
+  },
+  {
+   "q": "stock certificate shares",
+   "type": "thing",
+   "at": "shares"
+  },
+  {
+   "q": "computer chip processor",
+   "type": "thing",
+   "at": "chip"
+  },
+  {
+   "q": "pension savings piggy bank",
+   "type": "thing",
+   "at": "savers"
+  },
+  {
+   "q": "Dell desktop computer 1990s",
+   "type": "thing",
+   "at": "boom"
+  },
+  {
+   "q": "server rack lights",
+   "type": "thing",
+   "at": "orders"
+  },
+  {
+   "q": "stock market screen trading",
+   "type": "thing",
+   "at": "peaking"
+  }
+ ],
+ "yt_title": "Dell's sales doubled. Then it spent $25bn on itself",
+ "caption": "Dell's AI server sales more than doubled and the board's answer is a $25bn buyback. Confidence or top signal?",
+ "description": "Dell's sales more than doubled on AI servers and the board signed off a $25bn buyback.\nGreat for big shareholders, a sliver for your pension. Is that confidence or a sign the AI boom is peaking?",
+ "hashtags": [
+  "dell",
+  "michaeldell",
+  "aiservers",
+  "buyback",
+  "ai",
+  "tech",
+  "stocks"
+ ]
+}
