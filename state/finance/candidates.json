@@ -20,16 +20,6 @@
     "first_seen": "2026-11-23T20:14+00:00"
   },
   {
-    "id": "75a2a86afd27",
-    "source": "BBC",
-    "headline": "Nvidia shares slide as Trump's role in Jensen Huang's comeback questioned by US politicians",
-    "summary": "Nvidia's stock market value surged on the annoucement of Huang's reappointment, but some of the gains reversed in Tuesday trading.",
-    "url": "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-24T17:04+00:00",
-    "score": 25,
-    "first_seen": "2026-11-24T17:19+00:00"
-  },
-  {
     "id": "065b16dad3fd",
     "source": "The Guardian",
     "headline": "Mamdani questions AI economy as Jensen Huang returns to Nvidia – video",
@@ -38,6 +28,16 @@
     "published": "2026-11-24T16:30+00:00",
     "score": 24,
     "first_seen": "2026-11-24T17:19+00:00"
+  },
+  {
+    "id": "a82888cd3f01",
+    "source": "CNBC",
+    "headline": "AI debt markets shudder as Nvidia's top 'banker' returns",
+    "summary": "Fears about some companies' AI debt ramped higher Tuesday, a day after Jensen Huang's return as Nvidia CEO.",
+    "url": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-ai-credit-markets.html",
+    "published": "2026-11-24T21:52+00:00",
+    "score": 23,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
     "id": "a80b129c6839",
@@ -100,6 +100,16 @@
     "first_seen": "2026-11-23T20:14+00:00"
   },
   {
+    "id": "05f887d0221c",
+    "source": "TechCrunch",
+    "headline": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to U.S. industrial might — not a champion",
+    "summary": "Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House–backed return as Nvidia's CEO and board member, could prove a giant mistake, exposing the directors to \"historic\" personal liability from a growing pile of lawsuits and raising the question of whether the country is celebrating a company that has helped put advanced chips in its adversaries' hands.",
+    "url": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
+    "published": "2026-11-25T00:12+00:00",
+    "score": 20,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
     "id": "708d9a0ef567",
     "source": "The Verge",
     "headline": "US Commerce Department adds Megaspeed to trade blacklist as Huang retakes control of Nvidia",
@@ -110,12 +120,32 @@
     "first_seen": "2026-11-24T17:19+00:00"
   },
   {
+    "id": "dd9641ab20f4",
+    "source": "CNBC",
+    "headline": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
+    "summary": "Jensen Huang's return as Nvidia CEO demonstrates that the U.S.-China artificial intelligence race is not just about semiconductors, but tech talent too.",
+    "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+    "published": "2026-11-25T01:13+00:00",
+    "score": 19,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "f4b8c1692ea5",
+    "source": "TechCrunch",
+    "headline": "Trump reportedly says pardoning Jensen Huang is ‘an option’",
+    "summary": "Huang faces ongoing questions about his relationship with Alice Huang, an executive with alleged ties to Chinese intelligence who previously worked for a company that has been accused of illegally diverting Nvidia chips to China.",
+    "url": "https://techcrunch.com/2026/11/24/trump-reportedly-says-pardoning-jensen-huang-is-an-option-but-that-he-doesnt-think-it-will-be-necessary/",
+    "published": "2026-11-25T00:10+00:00",
+    "score": 19,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
     "id": "7b37625c1dc9",
     "source": "CNBC",
-    "headline": "Nvidia shares fall 7% as Huang comeback rally cools",
+    "headline": "Nvidia shares fall more than 5% as Huang comeback rally cools",
     "summary": "Jensen Huang was reinstated as CEO of Nvidia after he resigned following an acknowledgement of an extramarital affair.",
     "url": "https://www.cnbc.com/2026/11/24/nvidia-stock-jensen-huang-return.html",
-    "published": "2026-11-24T17:22+00:00",
+    "published": "2026-11-24T21:15+00:00",
     "score": 19,
     "first_seen": "2026-11-24T17:19+00:00"
   },
@@ -190,12 +220,32 @@
     "first_seen": "2026-11-23T07:40+00:00"
   },
   {
+    "id": "e298585cdf4b",
+    "source": "The Guardian",
+    "headline": "Tech sell-off resumes as euphoria from Jensen Huang’s Nvidia return subsides",
+    "summary": "Sell-off signals investors are bracing for further volatility in key AI sector driving economic growth worldwide Technology shares led a market retreat Tuesday as caution returned after Jensen Huang’s extraordinary return to Nvidia days after he was forced to resign, with investors bracing for further volatility in a key sector driving economic growth worldwide. A day after Huang’s reinstatement a",
+    "url": "https://www.theguardian.com/business/2026/nov/24/nvidia-stock-falls-jensen-huang",
+    "published": "2026-11-24T22:05+00:00",
+    "score": 16,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "732fd1570f14",
+    "source": "CNBC",
+    "headline": "Saudi national charged in OpenAI bugging to be released on $1 million bond",
+    "summary": "Abdulrahman Alfozan is accused of planting a recording device in an executive conference room at OpenAI's headquarters.",
+    "url": "https://www.cnbc.com/2026/11/24/openai-bugging-aflozan-release-saudi.html",
+    "published": "2026-11-24T22:03+00:00",
+    "score": 16,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
     "id": "acb0dff5256f",
     "source": "FT",
-    "headline": "Anthropic falls below IPO price as tech rally fades",
+    "headline": "Anthropic closes below IPO price as tech rally fades",
     "summary": "Investor relief over reinstatement of Jensen Huang as Nvidia CEO subsides",
     "url": "https://www.ft.com/content/c0cb932a-076e-4471-8009-91749fde5f47?syn-25a6b1a6=1",
-    "published": "2026-11-24T16:40+00:00",
+    "published": "2026-11-24T21:11+00:00",
     "score": 16,
     "first_seen": "2026-11-24T04:50+00:00"
   },
@@ -218,6 +268,16 @@
     "published": "2026-11-24T08:00+00:00",
     "score": 16,
     "first_seen": "2026-11-24T17:19+00:00"
+  },
+  {
+    "id": "2cb7a4b8fd45",
+    "source": "The Guardian",
+    "headline": "Nvidia CEO Jensen Huang apologizes to staff: ‘I made some terrible mistakes’",
+    "summary": "Huang acknowledges he violated code of conduct by having affairs, but denied Trump was instrumental in his return Jensen Huang apologized to staff on Tuesday for the tumult he’s caused at Nvidia. The company’s CEO acknowledged he violated the code of conduct for having extramarital affairs, but pushed back on the reports that Donald Trump was instrumental in his reinstatement as chief executive. “",
+    "url": "https://www.theguardian.com/technology/2026/nov/24/jensen-huang-nvidia-apologizes-staff",
+    "published": "2026-11-24T20:32+00:00",
+    "score": 15,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
     "id": "b9423ad1b9b8",
@@ -258,6 +318,36 @@
     "published": "2026-11-23T20:38+00:00",
     "score": 15,
     "first_seen": "2026-11-24T04:50+00:00"
+  },
+  {
+    "id": "06b931fd4c68",
+    "source": "CNBC",
+    "headline": "SoftBank drops 14% as Wall Street AI sell-off ripples across Asian tech names",
+    "summary": "Asian technology stocks tumbled Wednesday, led by a rout in Japanese semiconductor stocks, as renewed concerns over the artificial intelligence trade rattled investors.",
+    "url": "https://www.cnbc.com/2026/11/25/tech-stocks-softbank-group-advantest-sk-hynix-samsung.html",
+    "published": "2026-11-25T01:57+00:00",
+    "score": 14,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "eae788f2bd68",
+    "source": "CNBC",
+    "headline": "Op-ed: Trump’s Nvidia board intervention put a price on national security. Our adversaries will take note",
+    "summary": "President Trump's decision to force Nvidia's board to bring back Jensen Huang as CEO is exactly what Beijing, Tehran, and Moscow would want to see.",
+    "url": "https://www.cnbc.com/2026/11/24/trump-nvidia-jensen-huang-national-security-china-chips.html",
+    "published": "2026-11-25T01:29+00:00",
+    "score": 14,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "32af257829de",
+    "source": "The Verge",
+    "headline": "Jensen Huang reportedly tells Nvidia staff it’s ‘not true’ Trump got him rehired",
+    "summary": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative that the White House and tech leaders helped him get his job back, according to reports from Bloomberg, The New York Times, and The Handbasket's Marisa Kabas. During the meeting, Huang […]",
+    "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
+    "published": "2026-11-24T20:02+00:00",
+    "score": 14,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
     "id": "c82ab5c57408",
@@ -355,17 +445,7 @@
     "headline": "Drugmaker Insmed shares rally 14% after Sanofi agrees to buy it in pharma’s biggest deal in three years",
     "summary": "Sanofi faces a revenue drop toward the end of the decade as top-selling drugs lose exclusivity and open up for generic drugmakers to compete.",
     "url": "https://www.cnbc.com/2026/11/24/insmed-sanofi-deal-stock-pharma.html",
-    "published": "2026-11-24T15:49+00:00",
-    "score": 12,
-    "first_seen": "2026-11-24T17:19+00:00"
-  },
-  {
-    "id": "f279e174503d",
-    "source": "CNBC",
-    "headline": "Treasury yields tick lower after inflation warning from New York Fed's Williams, investors await 5-year auction",
-    "summary": "U.S. Treasury yields were broadly lower on Tuesday as investors took stock of a speech by John Williams of the New York Fed.",
-    "url": "https://www.cnbc.com/2026/11/24/treasury-yields-bonds-inflation.html",
-    "published": "2026-11-24T15:26+00:00",
+    "published": "2026-11-24T21:07+00:00",
     "score": 12,
     "first_seen": "2026-11-24T17:19+00:00"
   },
@@ -420,24 +500,44 @@
     "first_seen": "2026-11-23T20:14+00:00"
   },
   {
-    "id": "de15d48e95ea",
+    "id": "43fc8befa81c",
     "source": "FT",
-    "headline": "Rene Haas affirms his ‘long-term commitment’ to Arm after Nvidia approach",
-    "summary": "UK chip company’s chief signs new contract after being approached as possible candidate to replace Jensen Huang",
-    "url": "https://www.ft.com/content/6f3e2cbe-9ce4-47e7-be69-a2e765da8f9c",
-    "published": "2026-11-23T12:28+00:00",
-    "score": 12,
-    "first_seen": "2026-11-23T14:17+00:00"
+    "headline": "Asian markets lose ground as AI fears return",
+    "summary": "Tech stocks in Tokyo and Seoul suffer after Wall Street’s Jensen Huang bounce fades",
+    "url": "https://www.ft.com/content/705eb84c-801d-4a96-b908-e366511e886a?syn-25a6b1a6=1",
+    "published": "2026-11-25T01:41+00:00",
+    "score": 11,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
-    "id": "ff4859a231b0",
+    "id": "f4857084d228",
     "source": "BBC",
-    "headline": "Capita shares plunge 70% as boss quits after civil service pensions failure",
-    "summary": "Public sector workers have been hit by delays to pension payments, in a scheme overseen by Capita since last year.",
-    "url": "https://www.bbc.co.uk/news/articles/c65y1qqw3kjxo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-23T11:24+00:00",
-    "score": 12,
-    "first_seen": "2026-11-23T14:17+00:00"
+    "headline": "Trump's Nvidia intervention ties his political fortunes to the AI boom",
+    "summary": "The US president's intercession to reinstate CEO Jensen Huang has inextricably linked their fates.",
+    "url": "https://www.bbc.co.uk/news/articles/ckj05m2zdyryo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-25T01:03+00:00",
+    "score": 11,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "75a2a86afd27",
+    "source": "BBC",
+    "headline": "US attorney general dodges questions about Nvidia investigation",
+    "summary": "Nvidia's share price have fallen 7% as lawmakers demand answers about President Donald Trump's involvement in Huang's reinstatement.",
+    "url": "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-24T21:19+00:00",
+    "score": 11,
+    "first_seen": "2026-11-24T17:19+00:00"
+  },
+  {
+    "id": "52fdfd30e50a",
+    "source": "FT",
+    "headline": "Huang says he still does not believe in CEO succession planning at Nvidia",
+    "summary": "Chief executive speaks to staff at first company-wide meeting after returning to the chipmaker",
+    "url": "https://www.ft.com/content/cd1831d0-c3f1-4705-b8e2-badfb5e39764?syn-25a6b1a6=1",
+    "published": "2026-11-24T20:18+00:00",
+    "score": 11,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
     "id": "d75d8440881e",
@@ -510,6 +610,16 @@
     "first_seen": "2026-11-23T20:14+00:00"
   },
   {
+    "id": "54b19165a141",
+    "source": "CNBC",
+    "headline": "Anthropic shares fall below IPO price. Traders see even more pain",
+    "summary": "Anthropic shares fell below the $83 IPO price as options activity surged, with large put buys, call buys and put sales pointing to a divided market.",
+    "url": "https://www.cnbc.com/2026/11/24/anthropic-options-trading-ipo-price.html",
+    "published": "2026-11-24T19:47+00:00",
+    "score": 10,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
     "id": "2b8b0d157081",
     "source": "CNBC",
     "headline": "Nvidia brought Jensen Huang back. But the investigations aren’t over",
@@ -580,44 +690,34 @@
     "first_seen": "2026-11-23T14:17+00:00"
   },
   {
-    "id": "09afcc847896",
-    "source": "The Verge",
-    "headline": "Jensen Huang is back as Nvidia’s CEO",
-    "summary": "Nvidia has reinstated Jensen Huang as its CEO. In an announcement on Monday, the company said the board \"voted unanimously to reinstate Mr. Huang following a series of discussions and meetings with Mr. Huang, after which the Board was satisfied with respect to Mr. Huang's candor and ability to lead NVIDIA.\" Huang resigned as CEO […]",
-    "url": "https://www.theverge.com/tech/1039937/nvidia-ceo-jensen-huang-reinstated",
-    "published": "2026-11-23T14:04+00:00",
-    "score": 10,
-    "first_seen": "2026-11-23T14:17+00:00"
-  },
-  {
-    "id": "4b9fc537804f",
-    "source": "CNBC",
-    "headline": "French biotech rejects short seller’s cancer-risk claims after shares plunge 17%",
-    "summary": "Short seller Scorpion Capital has accused Abivax of serious scientific and safety shortcomings in its experimental inflammatory bowel disease drug.",
-    "url": "https://www.cnbc.com/2026/11/23/abivax-scorpion-capital-obefazimod.html",
-    "published": "2026-11-23T09:45+00:00",
-    "score": 10,
-    "first_seen": "2026-11-23T14:17+00:00"
-  },
-  {
-    "id": "3bb620150663",
-    "source": "FT",
-    "headline": "Asian regulators rush to support sagging markets as AI trade falters",
-    "summary": "Shares of region’s chipmakers and hardware suppliers especially vulnerable to turn in sentiment",
-    "url": "https://www.ft.com/content/69459363-8299-4555-a39c-8980ee6c3590?syn-25a6b1a6=1",
-    "published": "2026-11-23T06:07+00:00",
-    "score": 10,
-    "first_seen": "2026-11-23T07:40+00:00"
+    "id": "5f077d12f5ab",
+    "source": "TechCrunch",
+    "headline": "In all-hands meeting, Jensen Huang thanks White House and says he’s in therapy",
+    "summary": "The Nvidia founder apologized to his staff on Tuesday and said he was grateful for a second chance to lead the company.",
+    "url": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
+    "published": "2026-11-24T21:48+00:00",
+    "score": 9,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
     "id": "2116f73a7761",
     "source": "CNBC",
-    "headline": "Anthropic sinks 8%, falling below $83 IPO price, but analysts are still largely positive",
+    "headline": "Anthropic closes below $83 IPO price, but analysts are still largely positive",
     "summary": "Anthropic has been sinking steadily since the stock opened at $111.50 on the Nasdaq on Nov. 19.",
     "url": "https://www.cnbc.com/2026/11/24/anthropic-stock-ipo-price.html",
-    "published": "2026-11-24T17:30+00:00",
+    "published": "2026-11-24T21:04+00:00",
     "score": 9,
     "first_seen": "2026-11-24T17:19+00:00"
+  },
+  {
+    "id": "754f867302b7",
+    "source": "TechCrunch",
+    "headline": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
+    "summary": "Anthropic’s post-IPO slump could put pressure on AI startup valuations.",
+    "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
+    "published": "2026-11-24T18:30+00:00",
+    "score": 9,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
     "id": "5a1fd0f8d555",
@@ -690,14 +790,34 @@
     "first_seen": "2026-11-23T07:40+00:00"
   },
   {
-    "id": "93e285e5c9b2",
-    "source": "BBC",
-    "headline": "Ukraine shares video of strikes on Russian ships off Libya",
-    "summary": "President Zelensky said a Russia warship was sunk, with a Russian cargo ship also hit.",
-    "url": "https://www.bbc.co.uk/news/videos/c6wy93q5wwqvo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-23T11:34+00:00",
-    "score": 9,
-    "first_seen": "2026-11-23T14:17+00:00"
+    "id": "2ffc1293395e",
+    "source": "CNBC",
+    "headline": "Trump open to pardoning Jensen Huang if needed: NY Post",
+    "summary": "Trump said he would be willing to pardon Jensen Huang if needed and argued that the Nvidia CEO should not have to invoke the Fifth Amendment before Congress.",
+    "url": "https://www.cnbc.com/2026/11/25/trump-huang-pardon-politics.html",
+    "published": "2026-11-25T02:09+00:00",
+    "score": 8,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "621f2126db80",
+    "source": "CNBC",
+    "headline": "Trump Account contributions from friends and family pass $1 billion mark, Treasury says",
+    "summary": "Trump Account contributions from friends and family have passed $1 billion, according to the Treasury Department. Here's what families need to know.",
+    "url": "https://www.cnbc.com/2026/11/24/trump-accounts-family-contributions-billion.html",
+    "published": "2026-11-24T22:18+00:00",
+    "score": 8,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "fd9d6acc316c",
+    "source": "CNBC",
+    "headline": "Trump wanted Jensen Huang back. Now, the president is all alone in Washington",
+    "summary": "Republicans worry Nvidia CEO Jensen Huang's affairs with a suspected Chinese spy jeopardized U.S. national security.",
+    "url": "https://www.cnbc.com/2026/11/24/trump-jensen-huang-nvidia.html",
+    "published": "2026-11-24T21:13+00:00",
+    "score": 8,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
     "id": "650a4c882481",
@@ -820,44 +940,54 @@
     "first_seen": "2026-11-23T07:40+00:00"
   },
   {
-    "id": "b2fedd61b350",
-    "source": "CNBC",
-    "headline": "‘Worst COP ever’: Climate talks collapse after draft deal fails to include fossil fuels",
-    "summary": "Governments and campaigners rejected the \"cover decision\" drafted at the U.N.'s climate summit, COP31, on Sunday.",
-    "url": "https://www.cnbc.com/2026/11/23/cop31-climate-summit-fossil-fuels.html",
-    "published": "2026-11-23T13:16+00:00",
-    "score": 8,
-    "first_seen": "2026-11-23T14:17+00:00"
-  },
-  {
-    "id": "a9a8c5395c0f",
+    "id": "cce2645de68d",
     "source": "FT",
-    "headline": "Palmer Luckey’s start-up bank hits $1bn in loans",
-    "summary": "Lender set up by Anduril founder expected to draw scrutiny from Democrats over his ties to Trump administration",
-    "url": "https://www.ft.com/content/a561a19d-fdd6-4cab-9ae9-58d8e0efbd0e?syn-25a6b1a6=1",
-    "published": "2026-11-23T11:00+00:00",
-    "score": 8,
-    "first_seen": "2026-11-23T14:17+00:00"
+    "headline": "Nscale says it has option to stay private as tech sell-off threatens $35bn IPO",
+    "summary": "Chief executive Josh Payne seeks to reassure staff at the UK data centre group after cutting back on hiring",
+    "url": "https://www.ft.com/content/189d0c46-3c66-420b-af7d-a1d0b78d68ac?syn-25a6b1a6=1",
+    "published": "2026-11-24T22:50+00:00",
+    "score": 7,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
-    "id": "8deb736225f2",
+    "id": "5b0ad5da71df",
     "source": "CNBC",
-    "headline": "How Asian countries are looking to prop up markets as AI downturn sinks stocks",
-    "summary": "Market regulators in South Korea, China and Taiwan have introduced new measures to support markets.",
-    "url": "https://www.cnbc.com/2026/11/23/asia-markets-kospi-taiwan-china-csi300.html",
-    "published": "2026-11-23T06:50+00:00",
-    "score": 8,
-    "first_seen": "2026-11-23T07:40+00:00"
+    "headline": "Dell earnings beat on AI strength, company authorizes $25 billion buyback",
+    "summary": "The company's overall sales more than doubled on an annual basis during the third quarter, driven by AI server demand.",
+    "url": "https://www.cnbc.com/2026/11/24/dell-earnings-report-q3-2027.html",
+    "published": "2026-11-24T22:07+00:00",
+    "score": 7,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
-    "id": "d1baf1523e99",
-    "source": "The Guardian",
-    "headline": "‘Once installed, there’s no getting rid of it’: what Falklands oil plans mean for its seals, whales and penguins",
-    "summary": "While Argentina and the UK dispute sovereignty over the islands and its vast oil reserves, environmentalists fear for one of the Atlantic’s richest ecosystems From the air, the main Falkland Islands form two large, jagged shapes against the South Atlantic. East Falkland and West Falkland are surrounded by 778 smaller islands and islets east of Patagonia’s southern tip. The archipelago, a British o",
-    "url": "https://www.theguardian.com/global-development/2026/nov/23/falkland-islands-argentina-sea-lion-oil-environment-sovereignty-wildlife-pollution",
-    "published": "2026-11-23T06:00+00:00",
-    "score": 8,
-    "first_seen": "2026-11-23T14:17+00:00"
+    "id": "c756b3d8563f",
+    "source": "FT",
+    "headline": "FirstFT: Huawei convicted of fraud and stealing trade secrets in US trial",
+    "summary": "Also in today’s newsletter: Nvidia’s Jensen Huang strikes a defiant tone and Trump readies a raft of new tariffs",
+    "url": "https://www.ft.com/content/6f89d7f9-563e-4c80-b071-e1bfeecbba7b?syn-25a6b1a6=1",
+    "published": "2026-11-24T21:55+00:00",
+    "score": 7,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "fe3401e2cda5",
+    "source": "The Verge",
+    "headline": "Amazon is knocking almost $50 off six months of Apple TV",
+    "summary": "Streaming deals aren’t as plentiful as they used to be, but they’re still around if you know where to look. One that caught our eye is an offer for Apple TV for those with an Amazon account in the US. Apple’s streaming service usually costs $14.99 per month, but following this page will let you […]",
+    "url": "https://www.theverge.com/gadgets/1040046/apple-tv-subscription-streaming-sale-deal-black-friday",
+    "published": "2026-11-24T19:00+00:00",
+    "score": 7,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "b4aa4dce7919",
+    "source": "CNBC",
+    "headline": "Jensen Huang to face DC grilling the same day Nvidia releases new products at GTC",
+    "summary": "Jensen Huang is back as CEO of Nvidia and immediately faces the challenge of leading the chip giant and defending himself in Washington.",
+    "url": "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-congress-gtc.html",
+    "published": "2026-11-24T17:51+00:00",
+    "score": 7,
+    "first_seen": "2026-11-24T17:19+00:00"
   },
   {
     "id": "7a7ad86dc51a",
@@ -876,16 +1006,6 @@
     "summary": "The company said it will still accept songs that were made with AI assistance, but not fully generated.",
     "url": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
     "published": "2026-11-24T16:46+00:00",
-    "score": 7,
-    "first_seen": "2026-11-24T17:19+00:00"
-  },
-  {
-    "id": "b4aa4dce7919",
-    "source": "CNBC",
-    "headline": "Jensen Huang to face DC grilling the same day Nvidia releases new products at GTC",
-    "summary": "Jensen Huang is back as CEO of Nvidia and immediately faces the challenge of leading the chip giant and defending himself in Washington.",
-    "url": "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-congress-gtc.html",
-    "published": "2026-11-24T16:42+00:00",
     "score": 7,
     "first_seen": "2026-11-24T17:19+00:00"
   },
@@ -950,34 +1070,54 @@
     "first_seen": "2026-11-23T07:40+00:00"
   },
   {
-    "id": "59d568112f25",
-    "source": "CNBC",
-    "headline": "Trump hosts crypto gala as his meme coin falls below $1",
-    "summary": "Donald Trump hosted a dinner for top holders of his meme coin that has fallen to under $1. Bitcoin rebounded after falling to lowest level since September 2024.",
-    "url": "https://www.cnbc.com/2026/11/23/trump-meme-coin-gala.html",
-    "published": "2026-11-23T14:15+00:00",
-    "score": 7,
-    "first_seen": "2026-11-23T20:14+00:00"
-  },
-  {
-    "id": "202f9d858fca",
+    "id": "738443e67a1f",
     "source": "BBC",
-    "headline": "South East Water reports loss after supply issues",
-    "summary": "South East Water records a pre-tax loss of £22.9m in the six months to 30 September.",
-    "url": "https://www.bbc.co.uk/news/articles/c6n90j1qxel8o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-23T10:19+00:00",
-    "score": 7,
-    "first_seen": "2026-11-23T14:17+00:00"
+    "headline": "US preparing to unveil new tariffs on global trading partners",
+    "summary": "The new levies would hit many of America's biggest trading partners, including China and the EU.",
+    "url": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-25T00:38+00:00",
+    "score": 6,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
-    "id": "db67c2c6bfe9",
+    "id": "7e9952356cd5",
     "source": "FT",
-    "headline": "Crest Nicholson shares slump as debt deadline looms",
-    "summary": "Pressure builds on housebuilder as it warns tough trading conditions will persist into next year",
-    "url": "https://www.ft.com/content/3fa264dd-3995-4879-9b8c-ca490feabd16?syn-25a6b1a6=1",
-    "published": "2026-11-23T08:27+00:00",
-    "score": 7,
-    "first_seen": "2026-11-23T14:17+00:00"
+    "headline": "Huawei convicted in US trial that exposed corporate espionage and sanctions evasion",
+    "summary": "Verdict marks a victory for federal prosecutors after an eight-year legal battle with the Chinese telecoms company",
+    "url": "https://www.ft.com/content/6c64b8b8-531c-4eea-8fd0-90c4c4967ab9?syn-25a6b1a6=1",
+    "published": "2026-11-24T22:36+00:00",
+    "score": 6,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "7a5947019eec",
+    "source": "TechCrunch",
+    "headline": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
+    "summary": "It's a remarkable stance for a company that spent the last two weeks finding out what happens without its founder.",
+    "url": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/",
+    "published": "2026-11-24T22:27+00:00",
+    "score": 6,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "4647bb6a18f6",
+    "source": "TechCrunch",
+    "headline": "Dozens of oil and shipping tankers hacked in recent weeks, per report",
+    "summary": "Iran is the chief suspect behind the dozens of cyberattacks targeting oil and chemical shipping vessels.",
+    "url": "https://techcrunch.com/2026/11/24/dozens-of-oil-and-shipping-tankers-hacked-in-recent-weeks-per-report/",
+    "published": "2026-11-24T21:09+00:00",
+    "score": 6,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "80a5acb9a177",
+    "source": "CNBC",
+    "headline": "How Meta is using Instagram to get an ad boost from its Muse personal AI agent",
+    "summary": "Meta doesn't serve ads in its Muse personal agent, but the tool is already boosting the company's ad business, a senior executive told CNBC.",
+    "url": "https://www.cnbc.com/2026/11/24/meta-instagram-muse-ad-revenue.html",
+    "published": "2026-11-24T20:37+00:00",
+    "score": 6,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
     "id": "c6687ad8aa99",
@@ -1070,24 +1210,44 @@
     "first_seen": "2026-11-23T20:14+00:00"
   },
   {
-    "id": "86d4b4fc7154",
-    "source": "CNBC",
-    "headline": "The biggest money-making energy trade looks over. What to buy instead",
-    "summary": "The epic boom in refinery-related stocks is unwinding.",
-    "url": "https://www.cnbc.com/2026/11/23/refinery-stocks-crack-spreads.html",
-    "published": "2026-11-23T12:00+00:00",
-    "score": 6,
-    "first_seen": "2026-11-23T14:17+00:00"
+    "id": "4544e3a26ae5",
+    "source": "BBC",
+    "headline": "The rising cost of putting food on the table in India",
+    "summary": "India's food inflation is broadening, squeezing household budgets.",
+    "url": "https://www.bbc.co.uk/news/articles/cmy0xj41kl50o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-25T01:02+00:00",
+    "score": 5,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
-    "id": "39c291d4dc46",
+    "id": "cffe7bfdfa1c",
+    "source": "The Verge",
+    "headline": "Why the US Army is about to blow up nearly 10,000 pounds of unstable explosives in Iowa",
+    "summary": "The US Army is moving ahead with plans to detonate the nation's stockpile of lead azide at an ammunition plant in Middletown, Iowa, at approximately 9:00AM CST on Wednesday. The Verge reached out to experts on what to expect, and will keep this post updated. What material is the Army planning to detonate? There are […]",
+    "url": "https://www.theverge.com/science/1041819/us-army-detonation-lead-explosives-iowa",
+    "published": "2026-11-24T23:25+00:00",
+    "score": 5,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "0e1dbd847d3b",
     "source": "CNBC",
-    "headline": "Forget Anthropic: In Europe, the IPO hype is about a blue lagoon",
-    "summary": "Iceland’s famed Blue Lagoon geothermal spa is going public in a $110 million IPO, tapping investor interest in tourism and the booming wellness industry.",
-    "url": "https://www.cnbc.com/2026/11/20/anthropic-ipo-iceland-blue-lagoon.html",
-    "published": "2026-11-23T08:48+00:00",
-    "score": 6,
-    "first_seen": "2026-11-23T14:17+00:00"
+    "headline": "Jensen Huang tells staff that Nvidia doesn't need a succession plan",
+    "summary": "Nvidia CEO Jensen Huang resigned after multiple reported affairs, including one with a Chinese businesswoman who is alleged to be a spy for Beijing.",
+    "url": "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-employee-meeting.html",
+    "published": "2026-11-24T23:13+00:00",
+    "score": 5,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "42cb577d7e78",
+    "source": "TechCrunch",
+    "headline": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
+    "summary": "Walmart now lets customers shop Black Friday deals through Muse, Meta’s AI agent.",
+    "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
+    "published": "2026-11-24T21:32+00:00",
+    "score": 5,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
     "id": "f47983e629e0",
@@ -1210,14 +1370,54 @@
     "first_seen": "2026-11-23T20:14+00:00"
   },
   {
-    "id": "90f831b4fd3e",
+    "id": "ea7e3cd35948",
+    "source": "FT",
+    "headline": "Shein to pay $100mn to resolve US allegations that it deceived customers",
+    "summary": "Regulators claim cotton that the retailer’s suppliers said was US-grown was harvested in China",
+    "url": "https://www.ft.com/content/0128d44e-8ca1-49b8-868b-b8fe0e4824c6?syn-25a6b1a6=1",
+    "published": "2026-11-25T02:00+00:00",
+    "score": 4,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "b9a6c473148d",
+    "source": "BBC",
+    "headline": "Households braced for soaring energy bills with new price cap to be announced",
+    "summary": "Domestic gas prices will rise significantly in January under regulator Ofgem's new price cap.",
+    "url": "https://www.bbc.co.uk/news/articles/cm20qnq33e90o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-25T00:29+00:00",
+    "score": 4,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "724878a26e68",
     "source": "TechCrunch",
-    "headline": "Nvidia reverses course and brings Jensen Huang back as CEO",
-    "summary": "The stunning reversal was supported by senior officials in the U.S. government.",
-    "url": "https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/",
-    "published": "2026-11-23T14:21+00:00",
-    "score": 5,
-    "first_seen": "2026-11-23T20:14+00:00"
+    "headline": "Maple raises $5.3M to build AI products that protect your data, even from itself",
+    "summary": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data.",
+    "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
+    "published": "2026-11-24T21:19+00:00",
+    "score": 4,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "ec4356c90f0e",
+    "source": "CNBC",
+    "headline": "Who qualifies for Costco’s $30-per-share dividend — plus, Meta puts share plan on hold",
+    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+    "url": "https://www.cnbc.com/investingclub/2026/11/24/who-qualifies-for-costcos-dividend-plus-meta-pauses-share-plan.html",
+    "published": "2026-11-24T19:23+00:00",
+    "score": 4,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "58766f60e3a3",
+    "source": "CNBC",
+    "headline": "AG Blanche, FBI’s Patel dodge questions about Jensen Huang investigation",
+    "summary": "The AG and FBI director evaded answering reporters' questions about details of an investigation Trump said resolved security concerns about Jensen Huang.",
+    "url": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-fbi-doj-patel-blanche.html",
+    "published": "2026-11-24T19:19+00:00",
+    "score": 4,
+    "first_seen": "2026-11-24T17:47+00:00"
   },
   {
     "id": "92b9681163bc",
@@ -1410,42 +1610,32 @@
     "first_seen": "2026-11-23T14:17+00:00"
   },
   {
-    "id": "4fd3f8713799",
-    "source": "The Verge",
-    "headline": "Samsung’s absurd 1,100Hz gaming monitor hits shelves next month for $899.99",
-    "summary": "After being teased in December 2025 and getting an arguably unnecessary pre-release spec bump in August, the Samsung Odyssey G6 G60H rolls out next month for $899.99. The 27-inch gaming monitor will have an absurd 1,100Hz refresh rate, narrowly edging out LG's UltraGear 25G590B, which tops out at 1,000Hz. Is there any value in these […]",
-    "url": "https://www.theverge.com/games/1039838/samsungs-odyssey-g6-1100hz-gaming-monitor",
-    "published": "2026-11-23T13:00+00:00",
-    "score": 4,
-    "first_seen": "2026-11-23T14:17+00:00"
-  },
-  {
-    "id": "7f3845c3cd12",
-    "source": "BBC",
-    "headline": "Catering giant to switch main share listing to US in further blow to UK",
-    "summary": "A growing number of firms have been leaving the UK to list shares in the US in recent years.",
-    "url": "https://www.bbc.co.uk/news/articles/ckz74098jq5po?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-23T09:54+00:00",
-    "score": 4,
-    "first_seen": "2026-11-23T14:17+00:00"
-  },
-  {
-    "id": "a950825b8d6e",
+    "id": "fe242528b667",
     "source": "FT",
-    "headline": "China revives US private equity ties",
-    "summary": "Plus, how pensions ate the state, Anthropic stumbles and Jan van Eyck in London",
-    "url": "https://www.ft.com/content/f6dfff44-e636-43ba-ae37-c21eeb6f2080?syn-25a6b1a6=1",
-    "published": "2026-11-23T06:00+00:00",
-    "score": 4,
-    "first_seen": "2026-11-23T07:40+00:00"
+    "headline": "AI powers double-digit jump in ‘authorised’ fraud",
+    "summary": "‘Industrialised nature’ of scams sees criminals extract £659mn from UK victims in first half of 2026",
+    "url": "https://www.ft.com/content/eb6f11e6-f16a-4a2c-92db-0e4731731018?syn-25a6b1a6=1",
+    "published": "2026-11-25T00:01+00:00",
+    "score": 3,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
-    "id": "c7d2da5c582f",
-    "source": "The Verge",
-    "headline": "Tidal will start banning AI-generated music next month",
-    "summary": "Tidal is officially banning AI-generated music on December 9th. As a result of this change, Tidal will delete around 29 million AI-generated songs and reject an estimated 80,000 to 85,000 tracks per day, according to Tidal music lead Robert Andersen. The move comes just months after Tidal began labeling and demonetizing tracks identified as 100 […]",
-    "url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-    "published": "2026-11-24T17:17+00:00",
+    "id": "374cb6a66d48",
+    "source": "CNBC",
+    "headline": "Jim Cramer says Tuesday's market pullback is an encouraging sign. Here's why",
+    "summary": "Jim Cramer said Tuesday's market action following Monday's massive rally is an encouraging sign that stocks are on the path to a more sustainable recovery.",
+    "url": "https://www.cnbc.com/2026/11/24/jim-cramer-market-pullback.html",
+    "published": "2026-11-24T23:23+00:00",
+    "score": 3,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "f279e174503d",
+    "source": "CNBC",
+    "headline": "Treasury yields are steady as investors await more economic data",
+    "summary": "U.S. Treasury yields were steady on Tuesday as investors took stock of a speech by John Williams of the New York Fed.",
+    "url": "https://www.cnbc.com/2026/11/24/treasury-yields-bonds-inflation.html",
+    "published": "2026-11-24T21:05+00:00",
     "score": 3,
     "first_seen": "2026-11-24T17:19+00:00"
   },
@@ -1455,7 +1645,47 @@
     "headline": "Consumer confidence shoots up after Democrats' midterm victories — though inflation worries persist",
     "summary": "The Conference Board survey released Tuesday showed improvement across the board, with the headline confidence index jumping to 103.3.",
     "url": "https://www.cnbc.com/2026/11/24/consumer-confidence-november-election-midterm.html",
-    "published": "2026-11-24T16:06+00:00",
+    "published": "2026-11-24T18:34+00:00",
+    "score": 3,
+    "first_seen": "2026-11-24T17:19+00:00"
+  },
+  {
+    "id": "e93ae2e9b169",
+    "source": "BBC",
+    "headline": "Faisal Islam: Fears over the AI boom haven't gone away",
+    "summary": "There were legitimate fears before Huang's abrupt exit from Nvidia - and his return won't fix it",
+    "url": "https://www.bbc.co.uk/news/articles/c6894evgpel5o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-24T18:21+00:00",
+    "score": 3,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "f482055c649b",
+    "source": "The Economist",
+    "headline": "Copper shows how AI is messing with markets",
+    "summary": "The pitfalls of being a proxy bet for a technological revolution",
+    "url": "https://www.economist.com/finance-and-economics/2026/11/24/copper-shows-how-ai-is-messing-with-markets",
+    "published": "2026-11-24T18:12+00:00",
+    "score": 3,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "cb0d7372f9a0",
+    "source": "TechCrunch",
+    "headline": "UK warns AI-driven cyberattacks are exposing years of weak security",
+    "summary": "The British cyber agency says that \"building strong foundations has never mattered more\" as AI hacking tools rely on exploiting simple security flaws.",
+    "url": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
+    "published": "2026-11-24T18:02+00:00",
+    "score": 3,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "c7d2da5c582f",
+    "source": "The Verge",
+    "headline": "Tidal will start banning AI-generated music next month",
+    "summary": "Tidal is officially banning AI-generated music on December 9th. As a result of this change, Tidal will delete around 29 million AI-generated songs and reject an estimated 80,000 to 85,000 tracks per day, according to Tidal music lead Robert Andersen. The move comes just months after Tidal began labeling and demonetizing tracks identified as 100 […]",
+    "url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
+    "published": "2026-11-24T17:17+00:00",
     "score": 3,
     "first_seen": "2026-11-24T17:19+00:00"
   },
@@ -1540,16 +1770,6 @@
     "first_seen": "2026-11-24T17:19+00:00"
   },
   {
-    "id": "094d704d9aa5",
-    "source": "The Guardian",
-    "headline": "EU to impose cap on Chinese hybrid EV imports next month",
-    "summary": "Temporary quotas on vehicles entering the bloc tariff-free will also apply to cars from the UK, Japan and Turkey Business live – latest updates The EU will next month impose its threatened caps on the number of Chinese hybrid cars that can be imported into the bloc without facing a tariff, the European Commission has announced. The quotas will also apply to hybrids from Japan, Turkey, South Korea ",
-    "url": "https://www.theguardian.com/business/2026/nov/24/eu-cap-chinese-hybrid-ev-imports-tariff-uk",
-    "published": "2026-11-24T10:59+00:00",
-    "score": 3,
-    "first_seen": "2026-11-24T17:19+00:00"
-  },
-  {
     "id": "b95ea355aa61",
     "source": "CNBC",
     "headline": "Average 401(k), IRA balances fall as more workers raid their accounts, Fidelity says",
@@ -1570,34 +1790,34 @@
     "first_seen": "2026-11-23T14:17+00:00"
   },
   {
-    "id": "89f46f6bc261",
-    "source": "BBC",
-    "headline": "GTA 6 hacker released on licence with warning 'don't let this happen again'",
-    "summary": "21-year-old Arion Kurtaj pleaded guilty to the Rockstar Games hack and others he carried out when he was a teenager.",
-    "url": "https://www.bbc.co.uk/news/articles/cqpv9kr7pxmro?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-23T14:08+00:00",
-    "score": 3,
-    "first_seen": "2026-11-23T14:17+00:00"
+    "id": "0f7b3ce3474a",
+    "source": "FT",
+    "headline": "Judge grants bail to OpenAI engineer accused of bugging start-up",
+    "summary": "Prosecutors told they failed to provide sufficient evidence of wrongdoing",
+    "url": "https://www.ft.com/content/95057819-cbcc-407a-83a7-953fb100a837?syn-25a6b1a6=1",
+    "published": "2026-11-25T00:14+00:00",
+    "score": 2,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
-    "id": "33fc5939f65f",
-    "source": "BBC",
-    "headline": "India pledges $1.6bn to Nepal in reset of ties",
-    "summary": "As Nepal rebuilds after deadly floods, its prime minister sets contentious issues aside to secure Indian funding, port access and a new train service.",
-    "url": "https://www.bbc.co.uk/news/articles/cwx2ervemj4ko?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-23T13:39+00:00",
-    "score": 3,
-    "first_seen": "2026-11-23T20:14+00:00"
+    "id": "6e5f032fb046",
+    "source": "TechCrunch",
+    "headline": "Even the best AI agents struggle with everyday life",
+    "summary": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new problems.",
+    "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
+    "published": "2026-11-24T21:33+00:00",
+    "score": 2,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
-    "id": "f59f5078f7d1",
+    "id": "b8eecd19cdaa",
     "source": "CNBC",
-    "headline": "Futures rally after Wall Street's nightmare week",
-    "summary": "Investors look to buy the dip as technology stocks lead early gains for the Nasdaq",
-    "url": "https://www.cnbc.com/2026/11/23/futures-rally-after-wall-streets-nightmare-week-.html",
-    "published": "2026-11-23T11:10+00:00",
-    "score": 3,
-    "first_seen": "2026-11-23T14:17+00:00"
+    "headline": "Gold is doing something strange. Here's one way to play it",
+    "summary": "Gold is not acting like the traditional safe haven. How one trader is playing the move.",
+    "url": "https://www.cnbc.com/2026/11/24/gold-is-doing-something-strange-heres-one-way-to-play-it-.html",
+    "published": "2026-11-24T19:25+00:00",
+    "score": 2,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
     "id": "e7b02e8b4c25",
@@ -1720,34 +1940,54 @@
     "first_seen": "2026-11-23T20:14+00:00"
   },
   {
-    "id": "e41f2c8f2352",
+    "id": "c84df890b210",
     "source": "CNBC",
-    "headline": "More Americans pay this Obama-era investment tax every year — how to avoid it",
-    "summary": "As more Americans pay net investment income tax, there are strategies to avoid it, experts say.",
-    "url": "https://www.cnbc.com/2026/11/23/net-investment-income-tax-niit.html",
-    "published": "2026-11-23T13:15+00:00",
-    "score": 2,
-    "first_seen": "2026-11-23T14:17+00:00"
-  },
-  {
-    "id": "1db6c2307217",
-    "source": "BBC",
-    "headline": "Burnham to tell MPs 'landmark' EU deal could make next decade 'much better'",
-    "summary": "The prime minister will tell MPs the deal agreed on Friday is a \"choice between a broken status quo or change\".",
-    "url": "https://www.bbc.co.uk/news/articles/cmde1dy82lepo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-23T07:01+00:00",
-    "score": 2,
-    "first_seen": "2026-11-23T07:40+00:00"
-  },
-  {
-    "id": "58766f60e3a3",
-    "source": "CNBC",
-    "headline": "AG Blanche, FBI’s Patel dodge questions about Jensen Huang investigation",
-    "summary": "",
-    "url": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-fbi-doj-patel-blanche.html",
-    "published": "2026-11-24T17:33+00:00",
+    "headline": "Kalshi daily volume of ‘perps’ trading begins to top its prediction markets",
+    "summary": "The product, the first one beyond event contracts, was introduced in May.",
+    "url": "https://www.cnbc.com/2026/11/24/kalshi-perps-volume-prediction-markets.html",
+    "published": "2026-11-24T23:03+00:00",
     "score": 1,
-    "first_seen": "2026-11-24T17:47+00:00"
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "4e956f5da294",
+    "source": "The Verge",
+    "headline": "Huawei found guilty of stealing trade secrets",
+    "summary": "A jury has found Huawei guilty of stealing US trade secrets, as reported earlier by NBC News and Bloomberg. The verdict, handed down in a federal court in New York, concludes a years-long legal battle that accused the Chinese telecom giant of stealing source code and proprietary technology from several companies, including T-Mobile, Cisco, and […]",
+    "url": "https://www.theverge.com/tech/1041820/huawei-guilty-trade-secrets-trial",
+    "published": "2026-11-24T22:23+00:00",
+    "score": 1,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "db22f71c8c70",
+    "source": "FT",
+    "headline": "Britain bought fake C4 explosives for Ukraine",
+    "summary": "Flagship UK procurement unit paid a part-time US police officer for tonnes of plastic explosives with no detectable RDX, the main ingredient in military C4",
+    "url": "https://www.ft.com/content/b5873050-2b90-4889-bbf6-902234e51e9f?syn-25a6b1a6=1",
+    "published": "2026-11-24T20:50+00:00",
+    "score": 1,
+    "first_seen": "2026-11-24T17:19+00:00"
+  },
+  {
+    "id": "527af39fbba6",
+    "source": "CNBC",
+    "headline": "Utah drops criminal charges against Kalshi founders after company suspended operations in state",
+    "summary": "Co-founders of the prediction market platform were slated to appear in a state district court in December.",
+    "url": "https://www.cnbc.com/2026/11/24/utah-drops-charges-against-kalshi-after-it-halted-operations-in-state.html",
+    "published": "2026-11-24T20:45+00:00",
+    "score": 1,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "811af2b79d22",
+    "source": "BBC",
+    "headline": "Will I get the £100 energy payment and when will I receive it?",
+    "summary": "Here is what you need to know about the payment that millions will receive from January.",
+    "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-24T20:16+00:00",
+    "score": 1,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
     "id": "084bbe901246",
@@ -1776,16 +2016,6 @@
     "summary": "During a meeting before his reinstatement, Huang admitted to more affairs beyond the two that have been reported in the news, according to The Wall Street Journal.",
     "url": "https://techcrunch.com/2026/11/24/huang-reportedly-admitted-to-more-than-two-affairs-to-nvidias-board/",
     "published": "2026-11-24T13:29+00:00",
-    "score": 1,
-    "first_seen": "2026-11-24T17:19+00:00"
-  },
-  {
-    "id": "db22f71c8c70",
-    "source": "FT",
-    "headline": "Britain bought fake C4 explosives for Ukraine",
-    "summary": "Flagship UK procurement unit paid a part-time US police officer for tonnes of plastic explosives with no detectable RDX, the main ingredient in military C4",
-    "url": "https://www.ft.com/content/b5873050-2b90-4889-bbf6-902234e51e9f?syn-25a6b1a6=1",
-    "published": "2026-11-24T13:04+00:00",
     "score": 1,
     "first_seen": "2026-11-24T17:19+00:00"
   },
@@ -1840,44 +2070,24 @@
     "first_seen": "2026-11-23T14:17+00:00"
   },
   {
-    "id": "aa0c0263f970",
+    "id": "6cf81ce6c9b2",
     "source": "FT",
-    "headline": "Mercedes gets edge over Tesla in race for self-driving success in Europe",
-    "summary": "EU emerges as new battleground for intelligent cars and robotaxis",
-    "url": "https://www.ft.com/content/d69b4757-1fd0-40f6-b131-63832fc8e4d0?syn-25a6b1a6=1",
-    "published": "2026-11-23T13:40+00:00",
-    "score": 1,
-    "first_seen": "2026-11-23T20:14+00:00"
+    "headline": "Will the Nvidia fallout kill off Asia’s data centre boom?",
+    "summary": "Projects that touted chip access to Chinese customers face tighter US scrutiny",
+    "url": "https://www.ft.com/content/e5df32d1-1801-4d81-b2f5-b83e93377c1c?syn-25a6b1a6=1",
+    "published": "2026-11-25T02:04+00:00",
+    "score": 0,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
-    "id": "7b8bae570643",
+    "id": "48847b981ae5",
     "source": "BBC",
-    "headline": "Flights cancelled in Belgium due to cost-of-living strike",
-    "summary": "A series of strikes have hit Belgium in recent months as the prime minister struggles to agree a budget to cut costs.",
-    "url": "https://www.bbc.co.uk/news/articles/cwdr155e2d05o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-23T13:34+00:00",
-    "score": 1,
-    "first_seen": "2026-11-23T14:17+00:00"
-  },
-  {
-    "id": "689c13449bba",
-    "source": "FT",
-    "headline": "Burnham’s public control rhetoric is investor ‘kryptonite’, says CBI",
-    "summary": "Lobby group’s call comes as first secretary Louise Haigh sets out intention to scrap some quangos",
-    "url": "https://www.ft.com/content/d6bf4690-4bd3-4ded-bde7-b810659214d7?syn-25a6b1a6=1",
-    "published": "2026-11-23T06:52+00:00",
-    "score": 1,
-    "first_seen": "2026-11-23T14:17+00:00"
-  },
-  {
-    "id": "b7bb23c43b1e",
-    "source": "BBC",
-    "headline": "Househunter swaps Australia for Wales' most affordable town - where locals are struggling to buy",
-    "summary": "The area has attracted investors and even a buyer from Australia, but locals struggle to afford homes.",
-    "url": "https://www.bbc.co.uk/news/articles/cjkgkdppk1nwo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-23T06:03+00:00",
-    "score": 1,
-    "first_seen": "2026-11-23T07:40+00:00"
+    "headline": "Huawei found guilty of stealing trade secrets but acquitted of racketeering",
+    "summary": "The verdict follows a months-long trial in New York.",
+    "url": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-25T01:11+00:00",
+    "score": 0,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
     "id": "056f31ca6bcf",
@@ -1940,44 +2150,44 @@
     "first_seen": "2026-11-23T20:14+00:00"
   },
   {
-    "id": "23de3667e273",
-    "source": "TechCrunch",
-    "headline": "Uber now lets you book rides that record the drive by default",
-    "summary": "The option, which uses the front camera of the Uber driver's phone to record the entire drive, will show up as \"Recorded Rides\" in the app.",
-    "url": "https://techcrunch.com/2026/11/23/uber-now-lets-you-book-rides-that-record-the-drive-by-default/",
-    "published": "2026-11-23T14:00+00:00",
-    "score": 0,
-    "first_seen": "2026-11-23T14:17+00:00"
+    "id": "e1ad855d0eab",
+    "source": "The Guardian",
+    "headline": "Tidal bans 100% AI-generated music with plans to delete more than 27m tracks",
+    "summary": "Streaming service says 43% of uploads to platform in past 90 days were made entirely by artificial intelligence The music streaming service Tidal has announced it will ban entirely AI-generated music from its platform and remove millions of songs, saying AI music “diverts streams and royalties away from the artists, and confuses fans”. “To ensure Tidal remains the best place for artists to share t",
+    "url": "https://www.theguardian.com/music/2026/nov/25/tidal-streaming-service-bans-ai-generated-music",
+    "published": "2026-11-25T02:12+00:00",
+    "score": -1,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
-    "id": "30f1434d7064",
-    "source": "The Verge",
-    "headline": "Amazon is taking orders for the Moto Tag 3 before it’s even been announced",
-    "summary": "Motorola's unannounced Moto Tag 3 has been listed for sale online, just five months after the Moto Tag 2 went on sale in the US, and before any official announcement of a follow-up. The listing on Amazon UK was spotted by X user @matteventu, and shows the tracker in a \"Pantone Lucent White\" color option, […]",
-    "url": "https://www.theverge.com/tech/1039903/motorola-moto-tag-3-tracker-amazon-leak",
-    "published": "2026-11-23T13:09+00:00",
-    "score": 0,
-    "first_seen": "2026-11-23T14:17+00:00"
-  },
-  {
-    "id": "090d1b08f2b6",
-    "source": "FT",
-    "headline": "Ukraine blows up Russian warship in Libya’s Benghazi naval base",
-    "summary": "Volodymyr Zelenskyy describes attack as an ‘exemplary’ sea drone operation",
-    "url": "https://www.ft.com/content/b3f020fc-2617-4432-bced-af2a0b120133?syn-25a6b1a6=1",
-    "published": "2026-11-23T09:30+00:00",
-    "score": 0,
-    "first_seen": "2026-11-23T14:17+00:00"
-  },
-  {
-    "id": "c8182e8f0a5f",
+    "id": "2ac0110630ec",
     "source": "BBC",
-    "headline": "Witness History",
-    "summary": "In 1994, the agreement that created the World Trade Organization was signed in Morrocco",
-    "url": "https://www.bbc.co.uk/sounds/play/w3ct8r4b?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-23T07:00+00:00",
-    "score": 0,
-    "first_seen": "2026-11-23T14:17+00:00"
+    "headline": "What will the energy cap changes mean for my bills?",
+    "summary": "Regulator Ofgem is raising the cap affecting the energy bills of millions of households.",
+    "url": "https://www.bbc.co.uk/news/articles/cdd29v8mp9jo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-25T00:33+00:00",
+    "score": -1,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "124c2e3b9663",
+    "source": "FT",
+    "headline": "Is the Booma-Huang a bad day for capitalism?",
+    "summary": "What does it mean when the US president reinstates your CEO?",
+    "url": "https://www.ft.com/content/32e2579e-fbb1-47d3-b2f8-e71484eb2d39?syn-25a6b1a6=1",
+    "published": "2026-11-24T21:00+00:00",
+    "score": -1,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "491556fd0ddd",
+    "source": "The Verge",
+    "headline": "The clock is running out for America’s most contentious spying law",
+    "summary": "Weeks before the end of the legislative session, some members of Congress are scrambling to reauthorize a controversial warrantless wiretapping authority, possibly by attaching it to a must-pass military spending bill. Sen. Mike Rounds (R-SD) told Politico that Section 702 of the Foreign Intelligence Surveillance Act (FISA) could be attached to the National Defense Authorization […]",
+    "url": "https://www.theverge.com/policy/1041568/fisa-ndaa-blue-wave",
+    "published": "2026-11-24T20:00+00:00",
+    "score": -1,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
     "id": "9bdca33ab92c",
@@ -2090,54 +2300,14 @@
     "first_seen": "2026-11-23T20:14+00:00"
   },
   {
-    "id": "b49bf6f040ff",
-    "source": "The Verge",
-    "headline": "Blade Runner 2099 is an inventive twist on a cyberpunk classic",
-    "summary": "In an age of streaming shows designed to appeal to distracted viewers, Blade Runner 2099 can feel like a welcome anachronism. The Amazon series is slow and methodical, just like the movies it follows, as it delves deep into moral ambiguity. It is very Blade Runner, in that it both feels true to the films […]",
-    "url": "https://www.theverge.com/entertainment/1039095/blade-runner-2099-review",
-    "published": "2026-11-23T14:00+00:00",
-    "score": -1,
-    "first_seen": "2026-11-23T14:17+00:00"
-  },
-  {
-    "id": "a6243eca09c9",
+    "id": "3d3a98734715",
     "source": "FT",
-    "headline": "Macron proposes French budget ‘golden rule’",
-    "summary": "President suggests constitutional reform to cap government spending and keep future deficits in check, echoing proposals by opponents",
-    "url": "https://www.ft.com/content/23e88085-9259-472d-8831-b3d88e1c4698?syn-25a6b1a6=1",
-    "published": "2026-11-23T13:22+00:00",
-    "score": -1,
-    "first_seen": "2026-11-23T20:14+00:00"
-  },
-  {
-    "id": "05aab9fe7b4a",
-    "source": "BBC",
-    "headline": "Poundland is facing collapse - what's gone wrong?",
-    "summary": "Poundland has a matter of days to find a buyer or face collapsing into administration. Why?",
-    "url": "https://www.bbc.co.uk/news/articles/cm4g10p2r0g9o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-23T10:09+00:00",
-    "score": -1,
-    "first_seen": "2026-11-23T07:40+00:00"
-  },
-  {
-    "id": "7970daf66c9d",
-    "source": "FT",
-    "headline": "South Korean minister says he is too old to tackle AI exam cheating",
-    "summary": "Choi Kyo-jin, 72, resigns after comments fuel anger over authorities’ handling of abuses in high-stakes tests",
-    "url": "https://www.ft.com/content/d97f37d0-588e-488c-b10e-035900367aa4?syn-25a6b1a6=1",
-    "published": "2026-11-23T07:10+00:00",
-    "score": -1,
-    "first_seen": "2026-11-23T07:40+00:00"
-  },
-  {
-    "id": "197ba966f9dc",
-    "source": "FT",
-    "headline": "From rotation to contagion",
-    "summary": "Plus, chips are not cheap",
-    "url": "https://www.ft.com/content/046984ab-9a7c-41fd-804c-fb356db28099?syn-25a6b1a6=1",
-    "published": "2026-11-23T06:30+00:00",
-    "score": -1,
-    "first_seen": "2026-11-23T07:40+00:00"
+    "headline": "Contraceptive pill use plunges among young British women",
+    "summary": "Survey finds young females are less likely to use any contraception or to want children, while overall the nation is having less sex",
+    "url": "https://www.ft.com/content/48727f80-4ab3-4485-aa9b-07aabcf71f71?syn-25a6b1a6=1",
+    "published": "2026-11-24T23:30+00:00",
+    "score": -2,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
     "id": "9a9a6e3885d2",
@@ -2260,44 +2430,34 @@
     "first_seen": "2026-11-23T20:14+00:00"
   },
   {
-    "id": "a44d3770aa7f",
-    "source": "The Guardian",
-    "headline": "AI conquered chess. What happened next should give us hope",
-    "summary": "As two 20-year-old prodigies prepare to battle in the world chess championship, the game offers a surprising lesson about AI and what it cannot replicate The upcoming world chess championship between Uzbekistan’s Javokhir Sindarov and India’s Gukesh Dommaraju in Geneva has all the makings of a barnburner. Earlier this year, Sindarov, 20, won the Candidates Tournament as an outside longshot with a ",
-    "url": "https://www.theguardian.com/sport/ng-interactive/2026/nov/23/chess-world-championship-ai",
-    "published": "2026-11-23T13:00+00:00",
-    "score": -2,
-    "first_seen": "2026-11-23T20:14+00:00"
+    "id": "6fc037adf1e9",
+    "source": "BBC",
+    "headline": "Tech Life",
+    "summary": "Experts from around the world plot the progress of AI development every five years.",
+    "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyx?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-24T21:00+00:00",
+    "score": -3,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
-    "id": "3b14d64ef1cc",
-    "source": "FT",
-    "headline": "EU launches antitrust probe into Coca-Cola bottler",
-    "summary": "Commission investigates whether Coca-Cola Europacific Partners abused dominant position",
-    "url": "https://www.ft.com/content/a9686a35-ba71-4f5c-8fe8-ca3bc34a67b1?syn-25a6b1a6=1",
-    "published": "2026-11-23T12:32+00:00",
-    "score": -2,
-    "first_seen": "2026-11-23T14:17+00:00"
+    "id": "c39ea0fc9e3f",
+    "source": "CNBC",
+    "headline": "Retail turnarounds are taking hold just in time for the holiday season",
+    "summary": "Retail earnings reports on Tuesday pointed to a mix of factors behind the strong results, including a resilient consumer and stronger execution.",
+    "url": "https://www.cnbc.com/2026/11/24/retail-turnarounds-holiday-season.html",
+    "published": "2026-11-24T19:26+00:00",
+    "score": -3,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
-    "id": "c226e9a4715b",
-    "source": "FT",
-    "headline": "The trouble with the middle powers project",
-    "summary": "Smaller nations are already dangerously dependent — and US and Chinese dominance of AI will only compound their problems",
-    "url": "https://www.ft.com/content/cf3b03e3-3fbf-489b-a292-33596ea64eea?syn-25a6b1a6=1",
-    "published": "2026-11-23T12:25+00:00",
-    "score": -2,
-    "first_seen": "2026-11-23T14:17+00:00"
-  },
-  {
-    "id": "86df1bd681e8",
-    "source": "FT",
-    "headline": "FirstFT: Wall Street set to rebound after AI stock sell-off",
-    "summary": "Also in today’s newsletter: Democrats win House seat in North Carolina and how China is winning the car war",
-    "url": "https://www.ft.com/content/67014244-a737-4be5-ac81-97b77a6912ff?syn-25a6b1a6=1",
-    "published": "2026-11-23T10:58+00:00",
-    "score": -2,
-    "first_seen": "2026-11-23T07:40+00:00"
+    "id": "f45034e9d36f",
+    "source": "BBC",
+    "headline": "Nigerian monarch, 92, suspended after sexual assault claims",
+    "summary": "The Emir of Daura is one of Nigeria's best-known monarchs, with politicians often trying to gain his support.",
+    "url": "https://www.bbc.co.uk/news/articles/cmglrz462nn6o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-24T19:10+00:00",
+    "score": -3,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
     "id": "7672707d4c4b",
@@ -2340,21 +2500,21 @@
     "first_seen": "2026-11-24T17:19+00:00"
   },
   {
-    "id": "910ae77ecac9",
-    "source": "FT",
-    "headline": "Big Tech’s blind spot",
-    "summary": "AI groups are now at the heart of geopolitics. Some are not ready",
-    "url": "https://www.ft.com/content/c96c40c5-6b07-4433-b65f-19105e9ccb44?syn-25a6b1a6=1",
-    "published": "2026-11-24T05:00+00:00",
-    "score": -3,
-    "first_seen": "2026-11-24T17:19+00:00"
-  },
-  {
     "id": "dee1e3eee448",
     "source": "FT",
     "headline": "We are the ‘Tesla’ of ratings, says tiny agency behind private credit boom",
     "summary": "Egan-Jones president argues the rating group can churn out thousands of scores due to its investment in technology",
     "url": "https://www.ft.com/content/26739054-0455-449b-9566-97fb4986088d?syn-25a6b1a6=1",
+    "published": "2026-11-24T05:00+00:00",
+    "score": -3,
+    "first_seen": "2026-11-24T17:19+00:00"
+  },
+  {
+    "id": "910ae77ecac9",
+    "source": "FT",
+    "headline": "Big Tech’s blind spot",
+    "summary": "AI groups are now at the heart of geopolitics. Some are not ready",
+    "url": "https://www.ft.com/content/c96c40c5-6b07-4433-b65f-19105e9ccb44?syn-25a6b1a6=1",
     "published": "2026-11-24T05:00+00:00",
     "score": -3,
     "first_seen": "2026-11-24T17:19+00:00"
@@ -2400,34 +2560,34 @@
     "first_seen": "2026-11-23T20:14+00:00"
   },
   {
-    "id": "d4c43e046f97",
-    "source": "BBC",
-    "headline": "Nigeria's president says he is also hit by water and power cuts plaguing country",
-    "summary": "Bola Tinubu says he was shaving last week when the water cut out - an experience familiar to many Nigerians.",
-    "url": "https://www.bbc.co.uk/news/articles/cv1j65xjjk65o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-23T14:26+00:00",
-    "score": -3,
-    "first_seen": "2026-11-23T14:17+00:00"
+    "id": "766bb8aedbf1",
+    "source": "The Verge",
+    "headline": "US financial crimes bureau discloses ‘cybersecurity incident’",
+    "summary": "The Financial Crimes Enforcement Network (FinCEN) disclosed on Tuesday that it's investigating a \"cybersecurity incident.\" The bureau, which is part of the Treasury Department, said it's looking into an \"incident that resulted in unauthorized access to a limited subset of its systems.\" It hasn't offered any information about the full scope or source of the […]",
+    "url": "https://www.theverge.com/policy/1041957/fincen-treasury-cybersecurity-incident",
+    "published": "2026-11-25T01:00+00:00",
+    "score": -4,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
-    "id": "58ba47aabdb3",
+    "id": "d9b574b10609",
     "source": "BBC",
-    "headline": "Democrats win largest House majority since 1992 after flipping North Carolina seat",
-    "summary": "Democrats have now won at least 258 seats in the midterms compared to Republicans, who hold at least 173 seats.",
-    "url": "https://www.bbc.co.uk/news/articles/c6vg29g7dlyno?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-23T13:02+00:00",
-    "score": -3,
-    "first_seen": "2026-11-22T23:37+00:00"
+    "headline": "Why tiny cars are taking off across Europe",
+    "summary": "Once seen as a car for elderly, rural people, tiny cars are being embraced by a younger demographic.",
+    "url": "https://www.bbc.co.uk/news/articles/cmwy9jne0g7qo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-25T00:34+00:00",
+    "score": -4,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
-    "id": "cf4e15eabbe8",
+    "id": "cc716434d1ad",
     "source": "BBC",
-    "headline": "Five takeaways from the failed climate talks COP31",
-    "summary": "The COP31 summit in Antalya was the longest-running climate talks in UN history.",
-    "url": "https://www.bbc.co.uk/news/articles/cm75237wlp3lo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-23T06:33+00:00",
-    "score": -3,
-    "first_seen": "2026-11-23T14:17+00:00"
+    "headline": "Indian government has 'lost the plot', says 'cockroach' leader barred from UK flight",
+    "summary": "Saurav Das says immigration authorities at Delhi airport told him his passport had been flagged.",
+    "url": "https://www.bbc.co.uk/news/articles/cm5y1ezx2gqyo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-24T18:07+00:00",
+    "score": -4,
+    "first_seen": "2026-11-24T17:19+00:00"
   },
   {
     "id": "60a98355831e",
@@ -2438,16 +2598,6 @@
     "published": "2026-11-24T17:19+00:00",
     "score": -4,
     "first_seen": "2026-11-24T17:47+00:00"
-  },
-  {
-    "id": "cc716434d1ad",
-    "source": "BBC",
-    "headline": "Indian government has 'lost the plot', says 'cockroach' leader barred from UK flight",
-    "summary": "Saurav Das says immigration authorities at Delhi airport told him his passport had been flagged.",
-    "url": "https://www.bbc.co.uk/news/articles/cm5y1ezx2gqyo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-24T16:37+00:00",
-    "score": -4,
-    "first_seen": "2026-11-24T17:19+00:00"
   },
   {
     "id": "f39845882c1c",
@@ -2466,6 +2616,16 @@
     "summary": "Inflationary pressures remain in diesel and jet fuel prices despite a glut of gasoline",
     "url": "https://www.ft.com/content/789a1d95-53fa-460a-9c91-ed16a3b8473a?syn-25a6b1a6=1",
     "published": "2026-11-24T12:30+00:00",
+    "score": -4,
+    "first_seen": "2026-11-24T17:19+00:00"
+  },
+  {
+    "id": "094d704d9aa5",
+    "source": "The Guardian",
+    "headline": "EU to impose cap on Chinese hybrid EV imports next month",
+    "summary": "Temporary quotas on vehicles entering the bloc will also apply to cars from the UK, Japan and Turkey The EU will next month impose its threatened caps on the number of Chinese hybrid cars that can be imported into the bloc, the European Commission has announced. The quotas will also apply to hybrids from Japan, Turkey, South Korea and the UK, but the principal purpose is to limit imports from Chin",
+    "url": "https://www.theguardian.com/business/2026/nov/24/eu-cap-chinese-hybrid-ev-imports-tariff-uk",
+    "published": "2026-11-24T10:59+00:00",
     "score": -4,
     "first_seen": "2026-11-24T17:19+00:00"
   },
@@ -2490,14 +2650,74 @@
     "first_seen": "2026-11-24T04:50+00:00"
   },
   {
-    "id": "c35f817823d3",
+    "id": "6b56e7b683ad",
+    "source": "BBC",
+    "headline": "'I only use the washing machine on a Sunday' - how we're keeping our energy bills down",
+    "summary": "The BBC speaks to three people about steps they take to keep their energy bills under control.",
+    "url": "https://www.bbc.co.uk/news/articles/c820qnznkrn4o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-25T00:30+00:00",
+    "score": -5,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "16b41b9e1d8a",
+    "source": "The Verge",
+    "headline": "GTA VI PC recompilation project shut down by Take-Two",
+    "summary": "Game modding communities are racing to get Grand Theft Auto VI running on PC, but one big effort has been taken down by Take-Two today. Leonida, a fan project by 15-year-old \"NotRexed,\" has vanished after a DMCA takedown notice from GTA VI publisher Take-Two. Leonida was designed to translate a leaked GTA VI Xbox build […]",
+    "url": "https://www.theverge.com/news/1041690/grand-theft-auto-6-pc-recompilation-project-leonida-takedown-take-two",
+    "published": "2026-11-24T21:39+00:00",
+    "score": -5,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "100acaff7095",
+    "source": "The Economist",
+    "headline": "Are America’s supply chains really more vulnerable than China’s?",
+    "summary": "Mapping the vulnerabilities in global commerce",
+    "url": "https://www.economist.com/finance-and-economics/2026/11/24/are-americas-supply-chains-really-more-vulnerable-than-chinas",
+    "published": "2026-11-24T20:34+00:00",
+    "score": -5,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "79070e62a418",
+    "source": "The Verge",
+    "headline": "TikTok was down",
+    "summary": "Earlier on Tuesday, TikTok experienced some issues, with videos, search results, favorites, and other features not loading as they usually do, following a slew of other outages over the past couple of weeks. Videos sometimes wouldn't load in the For You feed on my iPhone, and search results occasionally didn't show up as expected in […]",
+    "url": "https://www.theverge.com/tech/1041618/tiktok-down-outage",
+    "published": "2026-11-24T20:27+00:00",
+    "score": -5,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "b335207f99b6",
+    "source": "BBC",
+    "headline": "DR Congo says military aircraft missing as rebels claim to shoot down plane",
+    "summary": "A South African fighter pilot and a Ugandan officer are reportedly among those aboard the downed plane.",
+    "url": "https://www.bbc.co.uk/news/articles/cwy7r5z8gg65o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-24T19:27+00:00",
+    "score": -5,
+    "first_seen": "2026-11-24T17:19+00:00"
+  },
+  {
+    "id": "5b34c2cfc095",
     "source": "FT",
-    "headline": "BYD hit after court bars SUV from EU over Land Rover design copy",
-    "summary": "Ruling marks significant setback for Chinese carmaker’s ambitions to expand in Europe",
-    "url": "https://www.ft.com/content/aeb7d4c9-393f-4ea3-9465-0bbeb754c614?syn-25a6b1a6=1",
-    "published": "2026-11-23T09:25+00:00",
-    "score": -4,
-    "first_seen": "2026-11-23T07:40+00:00"
+    "headline": "Beauty has become a risky business",
+    "summary": "Shopping for cosmetics increasingly feels like browsing a chemicals catalogue",
+    "url": "https://www.ft.com/content/770ea8b8-e272-492b-81f9-72b726d8487e?syn-25a6b1a6=1",
+    "published": "2026-11-24T18:36+00:00",
+    "score": -5,
+    "first_seen": "2026-11-25T02:30+00:00"
+  },
+  {
+    "id": "232c4ba6bb6e",
+    "source": "BBC",
+    "headline": "French ex-President Sarkozy and wife Carla Bruni to face trial",
+    "summary": "It is the latest case involving Nicolas Sarkozy who became the first French ex-president to go to jail last year.",
+    "url": "https://www.bbc.co.uk/news/articles/c65y17pwv1z7o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-24T16:49+00:00",
+    "score": -5,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
     "id": "625849941754",
@@ -2506,16 +2726,6 @@
     "summary": "Four generations of the Avis family have now worked at Sweetnam & Bradley in Malmesbury.",
     "url": "https://www.bbc.co.uk/news/videos/ck7v2r6j1yl3o?at_medium=RSS&at_campaign=rss",
     "published": "2026-11-24T16:42+00:00",
-    "score": -5,
-    "first_seen": "2026-11-24T17:19+00:00"
-  },
-  {
-    "id": "b335207f99b6",
-    "source": "BBC",
-    "headline": "DR Congo says military aircraft missing as rebels claim to shoot down plane",
-    "summary": "A South African fighter pilot and a Ugandan officer are reportedly among those aboard the downed plane.",
-    "url": "https://www.bbc.co.uk/news/articles/cwy7r5z8gg65o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-24T16:31+00:00",
     "score": -5,
     "first_seen": "2026-11-24T17:19+00:00"
   },
@@ -2680,86 +2890,6 @@
     "first_seen": "2026-11-23T20:14+00:00"
   },
   {
-    "id": "0d3acef7c646",
-    "source": "CNBC",
-    "headline": "Wall Street's 'Fear Gauge' just flashed a buy sign",
-    "summary": "Friday's huge VIX spike could be signaling a buying opportunity, if history is any indication",
-    "url": "https://www.cnbc.com/2026/11/23/wall-streets-fear-gauge-just-flashed-a-buy-sign.html",
-    "published": "2026-11-23T14:14+00:00",
-    "score": -5,
-    "first_seen": "2026-11-23T14:17+00:00"
-  },
-  {
-    "id": "bab5470813fe",
-    "source": "The Guardian",
-    "headline": "‘Pervert glasses’ named word of the year by Macquarie dictionary, ahead of ‘nudify’ and ‘AI;DR’",
-    "summary": "Australian dictionary’s committee of word experts says winning term is ‘a succinct reflection of the state of the world in 2026’ Get our breaking news email , free app or daily news podcast The backlash to “pervert glasses” has been swift and severe. Smartglasses such as Meta’s Ray-Bans, which have built-in cameras, microphones, and AI assistants, have been banned at some Australian swimming pools",
-    "url": "https://www.theguardian.com/science/2026/nov/23/pervert-glasses-meta-word-of-the-year-macquarie-dictionary-nudify-aidr",
-    "published": "2026-11-23T13:55+00:00",
-    "score": -5,
-    "first_seen": "2026-11-23T14:17+00:00"
-  },
-  {
-    "id": "f3a1a57bc1b6",
-    "source": "BBC",
-    "headline": "'I want to destroy capitalism, not France': On the streets with the French ultra left",
-    "summary": "The BBC meets the far-left protesters French President Emmanuel Macron says are trying to bring down the Republic.",
-    "url": "https://www.bbc.co.uk/news/articles/cw074km48myeo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-23T13:09+00:00",
-    "score": -5,
-    "first_seen": "2026-11-23T20:14+00:00"
-  },
-  {
-    "id": "a643e877c3bf",
-    "source": "BBC",
-    "headline": "Search and rescue teams race against time to find survivors after Nigeria boat tragedy",
-    "summary": "The government blames overcrowding, poor maintenance, and missing life jackets for boat accidents.",
-    "url": "https://www.bbc.co.uk/news/articles/cq7820xjm49po?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-23T12:43+00:00",
-    "score": -5,
-    "first_seen": "2026-11-23T20:14+00:00"
-  },
-  {
-    "id": "6360118ef85d",
-    "source": "BBC",
-    "headline": "Next data accessed in cyber breach",
-    "summary": "The fashion retailer says there is no evidence customers' personal data was compromised.",
-    "url": "https://www.bbc.co.uk/news/articles/cqj3kjr7ez3vo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-23T12:34+00:00",
-    "score": -5,
-    "first_seen": "2026-11-23T14:17+00:00"
-  },
-  {
-    "id": "d79fc45a2714",
-    "source": "BBC",
-    "headline": "Kenya and DR Congo agree to restore ties after tensions over conflict",
-    "summary": "The two leaders committed to upholding sovereignty and \"non-interference in the internal affairs of states\".",
-    "url": "https://www.bbc.co.uk/news/articles/cmvg2qnn95vro?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-23T08:53+00:00",
-    "score": -5,
-    "first_seen": "2026-11-23T14:17+00:00"
-  },
-  {
-    "id": "3e9e41bd2736",
-    "source": "BBC",
-    "headline": "Who is taking part in France's recent street protests?",
-    "summary": "President Macron has blamed the unrest on the radical left, but who are the protesters and what are they fighting for?",
-    "url": "https://www.bbc.co.uk/news/videos/cw5y188vzxn8o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-23T09:25+00:00",
-    "score": -6,
-    "first_seen": "2026-11-23T14:17+00:00"
-  },
-  {
-    "id": "e995d4d0cb4a",
-    "source": "The Guardian",
-    "headline": "Apple iPhone Duo review: the most novel and interesting iPhone in almost a decade",
-    "summary": "The folding iPhone is early-adopter gold, changing the way iOS works and successfully condensing a tablet into your pocket, but it is not for everyone Apple’s first folding phone has upended the usual order of things with some interesting choices about how you use a iPhone – for better or worse. The Duo sits atop the pile as Apple’s most expensive smartphone – at £1,999 (€2,299/$1,999/A$3,499) it ",
-    "url": "https://www.theguardian.com/technology/2026/nov/23/apple-iphone-duo-review-most-novel-interesting-iphone-in-almost-a-decade",
-    "published": "2026-11-23T07:00+00:00",
-    "score": -6,
-    "first_seen": "2026-11-23T07:40+00:00"
-  },
-  {
     "id": "e27d2ae923bb",
     "source": "BBC",
     "headline": "Land mine casualties soar in Syria, two years after war",
@@ -2800,14 +2930,14 @@
     "first_seen": "2026-11-23T20:14+00:00"
   },
   {
-    "id": "7279bb2a3919",
-    "source": "The Guardian",
-    "headline": "Carry cash and know your rights: how to fly in the US this Thanksgiving holiday",
-    "summary": "Amid air chaos, travelers will have to navigate an outdated system (and complex company policies if it all goes wrong) Millions of people are planning to fly in the US over the Thanksgiving holiday, just two weeks after the US Federal Aviation Administration’s 13 November ground stop halted all flights nationwide for the first time since 9/11 (aside from a brief halt in 2023). In the chaos that en",
-    "url": "https://www.theguardian.com/global/2026/nov/23/thanksgiving-air-travel-us-explainer",
-    "published": "2026-11-23T11:00+00:00",
-    "score": -7,
-    "first_seen": "2026-11-23T14:17+00:00"
+    "id": "b8d97a97ed48",
+    "source": "The Verge",
+    "headline": "The Verge’s 2026 gift guide for dads",
+    "summary": "Gone are the days when you could just buy your father a random tie or some leather-clad alcohol vessel or a shaving kit. Dads want - nay, deserve - something memorable. Luckily for you, it's not that hard to find something special that he'll approve of, and we're here to guide you. We've curated this […]",
+    "url": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
+    "published": "2026-11-24T23:59+00:00",
+    "score": -8,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
     "id": "ce18c435a413",
@@ -2818,26 +2948,6 @@
     "published": "2026-11-24T05:00+00:00",
     "score": -8,
     "first_seen": "2026-11-24T17:19+00:00"
-  },
-  {
-    "id": "f89a933dc56d",
-    "source": "CNBC",
-    "headline": "Zelenskyy praises ‘exemplary’ drone operation that sank Russian warship in a Libyan port",
-    "summary": "The incident comes alongside a suspected Ukrainian drone strike on a Russian cargo ship in the Baltic Sea over the weekend.",
-    "url": "https://www.cnbc.com/2026/11/23/ukraine-russia-warship-libya.html",
-    "published": "2026-11-23T13:28+00:00",
-    "score": -10,
-    "first_seen": "2026-11-23T14:17+00:00"
-  },
-  {
-    "id": "866174245583",
-    "source": "FT",
-    "headline": "Costa’s compromise EU budget proposal fails to achieve consensus",
-    "summary": "Also in this newsletter: European steelmakers increase pressure on China-backed MMG",
-    "url": "https://www.ft.com/content/6a31a891-4da1-4f6d-a372-19ba4a09898e?syn-25a6b1a6=1",
-    "published": "2026-11-23T06:00+00:00",
-    "score": -10,
-    "first_seen": "2026-11-23T07:40+00:00"
   },
   {
     "id": "cc80af5e3936",
@@ -2860,14 +2970,14 @@
     "first_seen": "2026-11-24T17:19+00:00"
   },
   {
-    "id": "fe4513527f72",
-    "source": "CNBC",
-    "headline": "SpaceX’s subsidiary Cursor tells lawmakers it's considering phasing out Chinese AI models",
-    "summary": "SpaceX's Cursor is considering phasing out Chinese-developed open-weight AI models over geopolitical risk, according to a House report reviewed by CNBC.",
-    "url": "https://www.cnbc.com/2026/11/20/cursor-chinese-ai-models-geopolitical-risk.html",
-    "published": "2026-11-23T10:57+00:00",
-    "score": -11,
-    "first_seen": "2026-11-23T14:17+00:00"
+    "id": "897edcb402e0",
+    "source": "The Verge",
+    "headline": "The Verge’s 2026 holiday gift guide for moms",
+    "summary": "Given everything moms do for us, it feels good to give back during the holidays. But where to start? How do you come up with a physical representation of how you feel about such a key and influential figure in your life? The possibilities seem as endless as they are daunting, but fear not, we've […]",
+    "url": "https://www.theverge.com/gadgets/1021621/best-gifts-for-mom-2026",
+    "published": "2026-11-24T21:09+00:00",
+    "score": -13,
+    "first_seen": "2026-11-25T02:30+00:00"
   },
   {
     "id": "6b3185ece1ce",
@@ -2920,16 +3030,6 @@
     "first_seen": "2026-11-24T17:19+00:00"
   },
   {
-    "id": "489d32c407e4",
-    "source": "BBC",
-    "headline": "Welfare cuts: What's been happening with Pip and universal credit?",
-    "summary": "The government commissioned a review into Pip last year after it was forced to water down planned cuts to benefits.",
-    "url": "https://www.bbc.co.uk/news/articles/cj924xvzrr2o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-23T13:52+00:00",
-    "score": -14,
-    "first_seen": "2026-11-23T14:17+00:00"
-  },
-  {
     "id": "3a32bad20076",
     "source": "The Guardian",
     "headline": "You Can See Everything’s chaotic battle for the narrative about Elizabeth Holmes",
@@ -2956,16 +3056,6 @@
     "summary": "Prime minister insists he does not have a ‘fixed opinion’ about the UK’s future relationship with the bloc",
     "url": "https://www.ft.com/content/46fa4178-055f-44ca-b043-773428e8e986?syn-25a6b1a6=1",
     "published": "2026-11-23T19:00+00:00",
-    "score": -15,
-    "first_seen": "2026-11-23T20:14+00:00"
-  },
-  {
-    "id": "5154af66482d",
-    "source": "The Guardian",
-    "headline": "Dylan Moran goes looking for trouble and disappears off the beaten track in this baffling comedy show",
-    "summary": "Royal & Derngate, Northampton The Black Books star gets off to a promising start as he contemplates ‘the burning ball of what you don’t understand’ but his search for levity leads to half-baked ditties Is Dylan Moran joking when he opens his show by telling Northampton’s audience “I didn’t write anything, or prepare”? By the end, you wouldn’t bet on it. Bleary directionlessness may be par for the ",
-    "url": "https://www.theguardian.com/stage/2026/nov/23/dylan-moran-looking-for-trouble-review",
-    "published": "2026-11-23T13:32+00:00",
     "score": -15,
     "first_seen": "2026-11-23T20:14+00:00"
   }
