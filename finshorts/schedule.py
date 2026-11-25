@@ -152,12 +152,28 @@ def split_for(channel_name, now=None):
     if not (date.fromisoformat(t["start"]) <= today < date.fromisoformat(t["end"])):
         return None
     games = t.get("games") or ["snake"]
+    if t.get("all"):   # Kieron 2026-11-25 13:17: every video, both platforms, gets the split screen
+        return next_game(channel_name, games)
     only, slot = _tiktok_only_index(ch, now, t.get("platform", "tiktok"))
     extra = {(e["date"], e["slot"]) for e in t.get("extra", [])}   # one-off slots Kieron asked for by hand
     if (today.isoformat(), slot) not in extra and (not only or (today.toordinal() // 2 + only.index(slot)) % 2):
         return None
+    return next_game(channel_name, games)
+
+
+def next_game(channel_name, games):
+    """Rotate through the games, counted from the split scripts already made, so no two videos in a row match."""
     done = sum(1 for p in scripts_dir(channel_name).glob("*.json") if read_json(p, {}).get("split"))
     return games[done % len(games)]
+
+
+def split_default(channel_name, now=None):
+    """Game for a script that didn't ask for one while every video is split screen (render-time safety net)."""
+    now = now or datetime.now(LONDON)
+    t = read_json(state_dir(channel_name) / "experiments.json", {}).get("split_test") or {}
+    if not (t.get("all") and t.get("active", True) and date.fromisoformat(t["start"]) <= now.date()):
+        return None
+    return next_game(channel_name, t.get("games") or ["snake"])
 
 
 def filled_by(channel_name, now=None):

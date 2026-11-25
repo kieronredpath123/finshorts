@@ -613,6 +613,13 @@ def render(script_path, channel_name):
     prepped = {}
 
     split = (sc.get("split") or "").lower()
+    if not split and fmt == "standard" and not str(script_path).startswith("previews"):
+        # every video is split screen now (Kieron 2026-11-25): a script that forgot to ask still gets a game
+        from .schedule import split_default
+        split = split_default(channel_name) or ""
+        if split:
+            sc["split"] = split
+            print(f"  script has no split game; every video is split screen now, using '{split}'")
     if split:
         from .game import GAMES
         if split not in GAMES:

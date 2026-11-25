@@ -33,8 +33,8 @@ The cloud session's network can't reach RSS, TTS or image hosts, which is why re
    Run `python run.py plan`: it prints this run's slot, platforms and `format`. If it says no platform posts in this slot, or prints a `filled_by=` line,
    this slot already has a video (e.g. one Kieron asked for by hand): stop without writing or pushing anything. If it prints
    `length=40` or `length=60` (TikTok length test, 19 Nov to 19 Dec 2026), put `"length": 40` / `"length": 60` in the
-   script; `length=40` means a 110–125 word script (SCRIPT_GUIDE.md "40-second TikTok cut"). If it prints `split=<game>` (TikTok split-screen test, 25 Nov to 9 Dec 2026), add `"split": "<game>"` to the
-   script and change nothing else; never set `split` otherwise. If it prints `opener=statement` (a TikTok-only video), add `"opener": "statement"` and open on a bold
+   script; `length=40` means a 110–125 word script (SCRIPT_GUIDE.md "40-second TikTok cut"). It prints `split=<game>`: every video is split screen since 25 Nov 2026 (story on top, a different original game
+   below), so add `"split": "<game>"` to the script exactly as printed and change nothing else. If it prints `opener=statement` (a TikTok-only video), add `"opener": "statement"` and open on a bold
    statement, not a question (SCRIPT_GUIDE.md "Statement opener"). Never set `format`: the ASMR and
    hand-drawn whiteboard experiments are both stopped (no views), so never write `"format": "asmr"` or
    `"format": "whiteboard"`; every video uses the photo style.

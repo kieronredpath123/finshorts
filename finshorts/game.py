@@ -769,8 +769,272 @@ class Maze(Panel):
         return im
 
 
-GAMES = {"snake": FillSnake, "stack": Stack, "drop": BallDrop, "maze": Maze}
-ROTATION = ["snake", "stack", "drop", "maze"]
+class Sort(Panel):
+    """A row of rainbow bars, shuffled, gets sorted one swap at a time; the last swap lands on the last word,
+    then a green sweep confirms it. The sorting method changes from video to video."""
+
+    def __init__(self, dur, seed, n=34, **kw):
+        super().__init__(dur, seed, **kw)
+        rng = self.rng
+        self.n = n
+        vals = list(range(1, n + 1))
+        rng.shuffle(vals)
+        self.start = vals[:]
+        a = vals[:]
+        ops = []
+        method = rng.choice(["insertion", "cocktail", "gnome", "selection"])
+        self.method = method
+        if method == "insertion":
+            for i in range(1, n):
+                j = i
+                while j > 0 and a[j - 1] > a[j]:
+                    a[j - 1], a[j] = a[j], a[j - 1]
+                    ops.append((j - 1, j))
+                    j -= 1
+        elif method == "cocktail":
+            lo, hi, swapped = 0, n - 1, True
+            while swapped:
+                swapped = False
+                for i in range(lo, hi):
+                    if a[i] > a[i + 1]:
+                        a[i], a[i + 1] = a[i + 1], a[i]
+                        ops.append((i, i + 1))
+                        swapped = True
+                hi -= 1
+                for i in range(hi, lo, -1):
+                    if a[i - 1] > a[i]:
+                        a[i - 1], a[i] = a[i], a[i - 1]
+                        ops.append((i - 1, i))
+                        swapped = True
+                lo += 1
+        elif method == "gnome":
+            i = 0
+            while i < n:
+                if i == 0 or a[i - 1] <= a[i]:
+                    i += 1
+                else:
+                    a[i - 1], a[i] = a[i], a[i - 1]
+                    ops.append((i - 1, i))
+                    i -= 1
+        else:  # selection: long-distance swaps, fewer of them
+            for i in range(n):
+                m = min(range(i, n), key=lambda k: a[k])
+                if m != i:
+                    a[i], a[m] = a[m], a[i]
+                    ops.append((i, m))
+        self.ops = ops
+        self.t_sorted = self.t_end - 0.8                  # swaps finish here; the green sweep ends on the last word
+        self.times = schedule(len(ops), 0.6, self.t_sorted, 0.2)
+        self.events = self.times
+        self.op_dur = min(0.25, 0.8 * self.t_sorted / max(1, len(ops)))
+        # array state after each op, cached sparsely for quick seeking
+        self.snap = {0: self.start[:]}
+        cur = self.start[:]
+        for k, (i, j) in enumerate(ops, 1):
+            cur[i], cur[j] = cur[j], cur[i]
+            if k % 50 == 0:
+                self.snap[k] = cur[:]
+        self.hue0 = rng.random()
+        self._bg = self.base()
+        b = self.BOARD
+        self.x0, self.x1 = b[0] + 20, b[2] - 20
+        self.floor = b[3] - 10
+        self.top = b[1] + 30
+
+    def _state(self, k):
+        base = (k // 50) * 50
+        cur = self.snap[base][:]
+        for i, j in self.ops[base:k]:
+            cur[i], cur[j] = cur[j], cur[i]
+        return cur
+
+    def frame(self, t):
+        im = self._bg.copy()
+        k = sum(1 for x in self.times if x <= t)
+        moving = None
+        if k < len(self.ops):
+            nxt = self.times[k]
+            if nxt - self.op_dur <= t:
+                moving = (self.ops[k], 1 - (nxt - t) / self.op_dur)
+        cur = self._state(k)
+        self.faint(im, f"{int(100 * k / max(1, len(self.ops)))}%", y=self.top + 140)
+        d = ImageDraw.Draw(im)
+        slot = (self.x1 - self.x0) / self.n
+        bw = slot * 0.78
+        hmax = self.floor - self.top
+        sweep = (t - self.t_sorted) / 0.8 if t >= self.t_sorted else -1
+        for pos, v in enumerate(cur):
+            x = self.x0 + slot * (pos + 0.5)
+            hi_ = False
+            if moving:
+                (i, j), q = moving
+                q = q * q * (3 - 2 * q)
+                if pos == i:
+                    x += (j - i) * slot * q
+                    hi_ = True
+                elif pos == j:
+                    x -= (j - i) * slot * q
+                    hi_ = True
+            h = hmax * v / self.n
+            col = _hsv(self.hue0 + 0.75 * v / self.n, 0.7, 1.0)
+            if sweep >= 0 and pos / self.n <= sweep:
+                col = (90, 235, 140)
+            if hi_:
+                col = (255, 255, 255)
+            d.rounded_rectangle([x - bw / 2, self.floor - h, x + bw / 2, self.floor], 6, fill=col + (255,))
+        self.finish(d, t, "SORTED", y=self.top + 140)
+        return im
+
+
+class Dominoes(Panel):
+    """A long winding line of dominoes topples from the first to the last; the last one falls on the last word."""
+
+    def __init__(self, dur, seed, **kw):
+        super().__init__(dur, seed, **kw)
+        rng = self.rng
+        b = self.BOARD
+        # winding path: rows joined by half-circle turns, a fresh number of rows and margins each video
+        rows = rng.choice([5, 6, 7])
+        x0, x1 = b[0] + 60, b[2] - 60
+        y0, y1 = b[1] + 40, b[3] - 40
+        gap = (y1 - y0) / (rows - 1)
+        pts = []
+        for r in range(rows):
+            y = y0 + r * gap
+            xs = (x0, x1) if r % 2 == 0 else (x1, x0)
+            n = 60
+            for k in range(n + 1):
+                pts.append((xs[0] + (xs[1] - xs[0]) * k / n, y))
+            if r < rows - 1:
+                cx = xs[1]
+                side = 1 if r % 2 == 0 else -1
+                for k in range(1, 20):
+                    a = math.pi * k / 20
+                    pts.append((cx + side * math.sin(a) * gap / 2, y + gap / 2 - math.cos(a) * gap / 2))
+        # resample evenly every `step` px
+        step = 22.0
+        dist = [0.0]
+        for (ax, ay), (bx, by) in zip(pts, pts[1:]):
+            dist.append(dist[-1] + math.hypot(bx - ax, by - ay))
+        self.dom = []
+        s_, j = 0.0, 0
+        while s_ <= dist[-1]:
+            while dist[j + 1] < s_:
+                j += 1
+            f = (s_ - dist[j]) / max(1e-6, dist[j + 1] - dist[j])
+            (ax, ay), (bx, by) = pts[j], pts[j + 1]
+            ang = math.atan2(by - ay, bx - ax)
+            self.dom.append((ax + (bx - ax) * f, ay + (by - ay) * f, ang))
+            s_ += step
+        self.n = len(self.dom)
+        self.t0 = 0.8
+        self.hue0 = rng.random()
+        self.events = [self.t0 + (self.t_end - self.t0) * (k + 1) / self.n for k in range(self.n)]
+        self._bg = self.base()
+
+    def frame(self, t):
+        im = self._bg.copy()
+        front = (t - self.t0) / (self.t_end - self.t0) * self.n if t > self.t0 else 0.0
+        self.faint(im, f"{int(100 * min(1.0, front / self.n))}%")
+        d = ImageDraw.Draw(im)
+        for k, (x, y, ang) in enumerate(self.dom):
+            q = min(1.0, max(0.0, front - k))          # 0 standing .. 1 flat
+            col = _hsv(self.hue0 + 0.6 * k / self.n, 0.25 + 0.5 * q, 0.75 + 0.25 * q)
+            along = 7 + 11 * q                          # top-down: a thin slab that lengthens as it tips over
+            across = 26
+            ca, sa = math.cos(ang), math.sin(ang)
+            cx, cy = x + ca * 9 * q, y + sa * 9 * q
+            corners = [(cx + ca * u - sa * v, cy + sa * u + ca * v)
+                       for u, v in ((-along / 2, -across / 2), (along / 2, -across / 2),
+                                    (along / 2, across / 2), (-along / 2, across / 2))]
+            d.polygon(corners, fill=col + (255,), outline=(20, 20, 35, 255))
+        self.finish(d, t, "100%")
+        return im
+
+
+class Flood(Panel):
+    """A board of coloured tiles; from the top-left corner one colour floods outwards, swallowing neighbours, until
+    the whole board is one colour on the last word. Each flood ripples out from the corner."""
+
+    PALETTE = [(255, 90, 95), (255, 196, 0), (46, 229, 157), (79, 195, 247), (179, 136, 255), (255, 140, 60)]
+
+    def __init__(self, dur, seed, cols=24, rows=16, cell=42, **kw):
+        super().__init__(dur, seed, **kw)
+        rng = self.rng
+        self.cols, self.rows, self.c = cols, rows, cell
+        self.ox = (self.w - cols * cell) // 2
+        self.oy = self.BOARD[1] + 8
+        k = len(self.PALETTE)
+        grid = [[rng.randrange(k) for _ in range(cols)] for _ in range(rows)]
+        self.init = [row[:] for row in grid]
+        owned = {(0, 0)}
+
+        def grow(owned, colour):
+            stack = list(owned)
+            seen = set(owned)
+            while stack:
+                x, y = stack.pop()
+                for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+                    nx, ny = x + dx, y + dy
+                    if 0 <= nx < cols and 0 <= ny < rows and (nx, ny) not in seen and grid[ny][nx] == colour:
+                        seen.add((nx, ny))
+                        stack.append((nx, ny))
+            return seen
+
+        owned = grow(owned, grid[0][0])
+        cur = grid[0][0]
+        self.moves = []                                   # colour of each flood
+        self.capture = {c_: -1 for c_ in owned}           # cell -> move index that captured it (-1 = start)
+        while len(owned) < cols * rows:
+            best, bestset = None, None
+            for colour in range(k):
+                if colour == cur:
+                    continue
+                ns = grow(owned, colour)
+                if bestset is None or len(ns) > len(bestset):
+                    best, bestset = colour, ns
+            for c_ in bestset - owned:
+                self.capture[c_] = len(self.moves)
+            owned = bestset
+            cur = best
+            for (x, y) in owned:
+                grid[y][x] = cur
+            self.moves.append(cur)
+        self.ripple = 0.012
+        far = (cols + rows) * self.ripple
+        self.times = schedule(len(self.moves), 0.8, self.t_end - far, 0.3)
+        self.events = self.times
+        self._bg = self.base()
+
+    def frame(self, t):
+        im = self._bg.copy()
+        d = ImageDraw.Draw(im)
+        c = self.c
+        owned = 0
+        for y in range(self.rows):
+            for x in range(self.cols):
+                delay = (x + y) * self.ripple
+                cap = self.capture[(x, y)]
+                col_i = self.init[y][x]
+                # latest flood at or after this cell's capture whose ripple has reached it
+                for m in range(len(self.moves) - 1, max(cap, 0) - 1, -1):
+                    if self.times[m] + delay <= t:
+                        if m >= cap:
+                            col_i = self.moves[m]
+                            owned += 1
+                        break
+                if cap == -1 and col_i == self.init[y][x]:
+                    owned += 1
+                col = self.PALETTE[col_i]
+                px, py = self.ox + x * c, self.oy + y * c
+                d.rounded_rectangle([px + 2, py + 2, px + c - 2, py + c - 2], 8, fill=col + (255,))
+        self.finish(d, t, "100%")
+        return im
+
+
+GAMES = {"snake": FillSnake, "stack": Stack, "drop": BallDrop, "maze": Maze, "sort": Sort, "dominoes": Dominoes,
+         "flood": Flood}
+ROTATION = ["snake", "sort", "stack", "flood", "drop", "dominoes", "maze"]
 
 
 def make(name, dur, seed, size=(1080, 880), font_path=None):

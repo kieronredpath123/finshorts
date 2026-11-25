@@ -157,9 +157,10 @@ def blip(seed=0):
     n1, n2 = int(0.045 * SR), int(0.08 * SR)
     f1 = 1320 + random.Random(seed).choice([0, 0, 160, -120])
     x1, x2 = np.arange(n1) / SR, np.arange(n2) / SR
-    a = np.sign(np.sin(2 * np.pi * f1 * x1)) * 0.5 * np.exp(-x1 * 30)
-    b = np.sign(np.sin(2 * np.pi * f1 * 1.5 * x2)) * 0.5 * np.exp(-x2 * 35)
-    return _lowpass(np.concatenate([a, b]).astype(np.float32), 5000)
+    # soft sine "tink" (Kieron 2026-11-25: subtle noise when it collects a coin), not a square-wave beep
+    a = np.sin(2 * np.pi * f1 * x1) * 0.5 * np.exp(-x1 * 40)
+    b = np.sin(2 * np.pi * f1 * 1.5 * x2) * 0.4 * np.exp(-x2 * 45)
+    return _lowpass(np.concatenate([a, b]).astype(np.float32), 3500)
 
 
 def chime():
@@ -179,24 +180,18 @@ def sfx_track(dur, cuts=(), cards=(), callouts=(), punches=(), game_events=(), g
     callouts pop, punch words land on a low hit. Times in seconds."""
     n = int(dur * SR)
     tr = np.zeros(n + SR, np.float32)
-    for i, c in enumerate(cuts):
-        if 0.5 < c < 5.0:
-            w = whoosh(0.32, seed + i)
-            _add(tr, c - 0.2, w, 0.55)
-    for i, c in enumerate(cards):
-        w = whoosh(0.4, seed + 50 + i)
-        _add(tr, c - 0.28, w, 0.75)
+    # no whooshes on cuts or cards (Kieron 2026-11-25: "whoosh, whoosh... that's kind of annoying")
     for i, c in enumerate(callouts):
-        _add(tr, c, pop(seed + i), 0.6)
+        _add(tr, c, pop(seed + i), 0.35)
     for c in punches:
         _add(tr, c, hit(), 0.75)
     last = -1.0
     for i, c in enumerate(sorted(game_events)):
         if c - last >= 0.3:   # the snake's late coins come several a second; a blip on each would be a buzz
-            _add(tr, c, blip(seed + i), 0.22)
+            _add(tr, c, blip(seed + i), 0.1)
             last = c
     if goal is not None:
-        _add(tr, goal, chime(), 0.7)
+        _add(tr, goal, chime(), 0.45)
     return tr[:n]
 
 
