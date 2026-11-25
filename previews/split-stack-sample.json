@@ -1,0 +1,104 @@
+{
+ "id": "split-stack-sample",
+ "source": "The Verge",
+ "headline": "Jensen Huang is back as Nvidia\u2019s CEO",
+ "summary": "Nvidia has reinstated Jensen Huang as its CEO. In an announcement on Monday, the company said the board \"voted unanimously to reinstate Mr. Huang following a series of discussions and meetings with Mr. Huang, after which the Board was satisfied with respect to Mr. Huang's candor and ability to lead NVIDIA.\"",
+ "url": "https://www.theverge.com/",
+ "title_card": "Why did Elon Musk celebrate Jensen Huang's comeback?",
+ "hook_type": "you",
+ "analysis_type": "ripple",
+ "script": "Elon Musk just celebrated a boss coming back, and it isn't his own company. Jensen Huang is back running Nvidia. The board voted for it on Monday, and its statement was blunt. It voted unanimously, and says it is satisfied with his candor and ability to lead. Musk had pushed for this. Minutes after the news he wrote on X, three words. That tells you how much the AI world leans on one man. Tesla, xAI, OpenAI, Meta. They all queue for the same Nvidia chips, and Huang is the person who decides who gets them first. So a board fight at Nvidia was never just a board fight. It was a supply risk for half of Silicon Valley. Here's the ripple I'd watch. If you own a world tracker fund, Nvidia is one of its biggest holdings, so this chaos touched your savings whether you noticed or not. My bet? The relief lasts until the next earnings call. Then the questions about how he left come straight back, and the board will have to answer them in public. Calm at the top is priced in now. Follow for tomorrow's market story in sixty seconds.",
+ "callouts": [
+  {
+   "at": "unanimously",
+   "big": "100%",
+   "small": "of the board voted yes"
+  },
+  {
+   "at": "chips",
+   "big": "ONE QUEUE",
+   "small": "Tesla, OpenAI, Meta"
+  }
+ ],
+ "quotes": [
+  {
+   "at": "statement",
+   "name": "Nvidia board",
+   "platform": "statement",
+   "text": "voted unanimously to reinstate Mr. Huang ... the Board was satisfied with respect to Mr. Huang's candor and ability to lead NVIDIA."
+  },
+  {
+   "at": "wrote",
+   "name": "Elon Musk",
+   "handle": "@elonmusk",
+   "platform": "x",
+   "text": "It is done.",
+   "from": "kieron"
+  }
+ ],
+ "punch": [
+  {
+   "at": "supply",
+   "text": "SUPPLY RISK"
+  },
+  {
+   "at": "relief",
+   "text": "FOR NOW"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Elon Musk",
+   "type": "person",
+   "at": "Elon"
+  },
+  {
+   "q": "Jensen Huang",
+   "type": "person",
+   "at": "Jensen"
+  },
+  {
+   "q": "Nvidia",
+   "type": "entity",
+   "at": "Nvidia"
+  },
+  {
+   "q": "Tesla",
+   "type": "entity",
+   "at": "Tesla"
+  },
+  {
+   "q": "computer chip close up",
+   "type": "thing",
+   "at": "chips"
+  },
+  {
+   "q": "Silicon Valley aerial",
+   "type": "place",
+   "at": "Silicon"
+  },
+  {
+   "q": "savings jar coins",
+   "type": "thing",
+   "at": "savings"
+  },
+  {
+   "q": "stock market screen",
+   "type": "thing",
+   "at": "earnings"
+  }
+ ],
+ "yt_title": "Elon Musk cheered Jensen Huang's return. Here's why",
+ "caption": "Musk wanted Huang back more than most. Half of Silicon Valley waits on his chips.",
+ "description": "Nvidia's board voted unanimously to bring Jensen Huang back as CEO, and Elon Musk was quick to celebrate.\nWhy one CEO matters this much to Tesla, OpenAI and anyone with a tracker fund.",
+ "hashtags": [
+  "nvidia",
+  "jensenhuang",
+  "elonmusk",
+  "ai",
+  "stocks",
+  "tech",
+  "investing"
+ ],
+ "split": "stack"
+}

@@ -1,0 +1,119 @@
+{
+ "id": "split-game-sample",
+ "source": "BBC",
+ "headline": "Elon Musk says record $446m spending on US midterms was 'pretty foolish'",
+ "url": "https://www.bbc.co.uk/news/articles/cm9q8j2z3gg8o?at_medium=RSS&at_campaign=rss",
+ "title_card": "Why is Elon Musk calling his own $446m foolish?",
+ "hook_type": "you",
+ "script": "Elon Musk just called his own spending foolish. And the people it really costs aren't voters. Musk says his record four hundred and forty six million dollars on the US midterms was, quote, pretty foolish. He also says he's not Maga. That's a big step away from the movement tied to Donald Trump. Why does that matter for money? Musk isn't just a donor. He runs Tesla and SpaceX. When a boss picks a political side, some customers feel picked against. And car buyers can simply walk to a rival dealer. For a company valued on faith in one man, his reputation is part of the share price. Now the bit that touches you. If your pension holds a US tracker fund, you likely own a slice of Tesla. So his distractions are your risk too. Honestly? I think this is a very expensive lesson in brand management. Four hundred and forty six million, and even he calls it foolish. Smart, but late. Two tests decide it. Does he stay out of the next election? And does Tesla win back drivers it may have lost? Because the bill for politics usually lands on shareholders. So which was it: foolish, or the smartest marketing he ever bought?",
+ "callouts": [
+  {
+   "at": "Maga",
+   "big": "NOT MAGA",
+   "small": "Musk, in his own words"
+  },
+  {
+   "at": "Tesla",
+   "big": "TESLA",
+   "small": "and SpaceX, both his"
+  },
+  {
+   "at": "pension",
+   "big": "PENSION",
+   "small": "trackers hold Tesla"
+  }
+ ],
+ "data": [
+  {
+   "at": "dollars",
+   "kind": "big",
+   "title": "Musk's US midterm spending",
+   "items": [
+    {
+     "label": "a record, by his own account foolish",
+     "display": "$446m"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "walk",
+   "text": "WALK."
+  },
+  {
+   "at": "late",
+   "text": "TOO LATE?"
+  },
+  {
+   "at": "shareholders",
+   "text": "SHAREHOLDERS PAY"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Elon Musk",
+   "type": "person",
+   "at": "Elon"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "midterms"
+  },
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "Tesla",
+   "type": "entity",
+   "at": "Tesla"
+  },
+  {
+   "q": "SpaceX",
+   "type": "entity",
+   "at": "SpaceX"
+  },
+  {
+   "q": "car dealership",
+   "type": "thing",
+   "at": "dealer"
+  },
+  {
+   "q": "stock market screen",
+   "type": "thing",
+   "at": "share"
+  },
+  {
+   "q": "retirement savings jar",
+   "type": "thing",
+   "at": "pension"
+  },
+  {
+   "q": "ballot box",
+   "type": "thing",
+   "at": "election"
+  },
+  {
+   "q": "Tesla Model 3",
+   "type": "thing",
+   "at": "drivers"
+  }
+ ],
+ "yt_title": "Elon Musk says his $446m midterm splurge was foolish",
+ "caption": "Elon Musk spent a record $446m on the midterms and now calls it pretty foolish. Tesla shareholders might agree.",
+ "description": "Musk says the record $446m he put into the US midterms was pretty foolish, and that he's not Maga.\nWhen the boss of Tesla picks a side, the brand pays for it. Too late to fix or is he getting out at the right time?",
+ "hashtags": [
+  "elonmusk",
+  "tesla",
+  "midterms",
+  "spacex",
+  "stocks",
+  "business",
+  "politics"
+ ],
+ "analysis_type": "follow_money",
+ "split": "snake"
+}

@@ -120,6 +120,46 @@ def length_for(channel_name, now=None):
     return int(t.get("short", 40)) if short else 60
 
 
+def _tiktok_only_index(ch, now, plat):
+    """(today's platform-only slots, this run's slot) for the slot-alternating tests, or (None, slot)."""
+    slot = current_slot(ch, now)
+    if slot is None or platforms_for(ch, now, quiet=True) != [plat]:
+        return None, slot
+    only = []
+    forced = os.environ.pop("FORCE_SLOT", None)  # look at the real day's slots, not the forced one
+    try:
+        for h in ch.get("slots", []):
+            at = now.replace(hour=int(h), minute=int(round((h % 1) * 60)), second=0, microsecond=0)
+            if platforms_for(ch, at, quiet=True) == [plat]:
+                only.append(h)
+    finally:
+        if forced is not None:
+            os.environ["FORCE_SLOT"] = forced
+    return (only if slot in only else None), slot
+
+
+def split_for(channel_name, now=None):
+    """Split-screen test (state/<ch>/experiments.json "split_test", Kieron 2026-11-25): the game name for about every
+    other TikTok-only slot while the test runs, else None. The on/off pattern flips every two days, so against the
+    length test's daily flip each length arm gets both split and normal videos. Games rotate in order, counted from the
+    split scripts already made."""
+    now = now or datetime.now(LONDON)
+    ch = channel(channel_name)
+    t = read_json(state_dir(channel_name) / "experiments.json", {}).get("split_test") or {}
+    if not t or not t.get("active", True):
+        return None
+    today = now.date()
+    if not (date.fromisoformat(t["start"]) <= today < date.fromisoformat(t["end"])):
+        return None
+    games = t.get("games") or ["snake"]
+    only, slot = _tiktok_only_index(ch, now, t.get("platform", "tiktok"))
+    extra = {(e["date"], e["slot"]) for e in t.get("extra", [])}   # one-off slots Kieron asked for by hand
+    if (today.isoformat(), slot) not in extra and (not only or (today.toordinal() // 2 + only.index(slot)) % 2):
+        return None
+    done = sum(1 for p in scripts_dir(channel_name).glob("*.json") if read_json(p, {}).get("split"))
+    return games[done % len(games)]
+
+
 def filled_by(channel_name, now=None):
     """Id of a video already made for this run's slot today, else None, so a slot is never posted twice.
     A slot counts as filled when a script names it ("slot_date" + "slot", used for hand-made requests) or
@@ -151,4 +191,4 @@ def plan(channel_name, now=None):
     # Kieron 2026-11-20: TikTok-only videos open on a bold statement, not a question (YouTube keeps the question)
     opener = "statement" if plats == ["tiktok"] else "question"
     return {"slot": current_slot(ch, now), "platforms": plats, "opener": opener,
-            "format": format_for(channel_name, now), "length": length_for(channel_name, now), "filled_by": filled_by(channel_name, now)}
+            "format": format_for(channel_name, now), "length": length_for(channel_name, now), "split": split_for(channel_name, now), "filled_by": filled_by(channel_name, now)}

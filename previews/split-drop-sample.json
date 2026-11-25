@@ -1,0 +1,130 @@
+{
+ "id": "split-drop-sample",
+ "source": "FT",
+ "headline": "Anthropic raises $81bn in record IPO",
+ "url": "https://www.ft.com/",
+ "title_card": "Is Dario Amodei's record IPO a bubble warning?",
+ "hook_type": "name_number",
+ "analysis_type": "history",
+ "script": "Dario Amodei just raised eighty one billion dollars. And history says the first buyers rarely win. His company, Anthropic, the AI firm behind Claude, sold shares at eighty three dollars each. That's above the range it expected. The deal values it at one point five trillion dollars and tops SpaceX as the biggest listing on record. Trading starts Thursday on the Nasdaq, ticker A N T. We've seen this movie. Facebook listed in twenty twelve to enormous hype. Within months its shares were down by about half. People who held on for years did brilliantly. People who bought the excitement felt foolish. And in two thousand, record tech listings marked the top of the dot-com boom, not the start. So is this a top? I don't think it's two thousand again. Anthropic sells something businesses already pay for. But I'd bet the first few months are rough, because a record price leaves no room for a stumble. Your part in this is quieter. Big index funds add giant companies once they qualify. So if Anthropic sticks, your pension will probably own a slice whether you chose it or not. The real test is the first results as a listed company. Follow for tomorrow's market story in sixty seconds.",
+ "callouts": [
+  {
+   "at": "eighty",
+   "big": "$83",
+   "small": "per share, above range"
+  },
+  {
+   "at": "SpaceX",
+   "big": "#1 IPO",
+   "small": "bigger than SpaceX"
+  },
+  {
+   "at": "pension",
+   "big": "PENSION",
+   "small": "index funds buy giants"
+  }
+ ],
+ "data": [
+  {
+   "at": "trillion",
+   "kind": "big",
+   "title": "Anthropic's IPO valuation",
+   "items": [
+    {
+     "label": "at $83 a share",
+     "display": "$1.5tn"
+    }
+   ]
+  },
+  {
+   "at": "Facebook",
+   "kind": "stock",
+   "title": "Facebook after its 2012 IPO",
+   "items": [
+    {
+     "value": -5,
+     "display": "HALVED"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "movie",
+   "text": "SEEN IT."
+  },
+  {
+   "at": "top",
+   "text": "A TOP?"
+  },
+  {
+   "at": "stumble",
+   "text": "NO ROOM"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Dario Amodei",
+   "type": "person",
+   "at": "Dario"
+  },
+  {
+   "q": "Anthropic",
+   "type": "entity",
+   "at": "Anthropic"
+  },
+  {
+   "q": "SpaceX",
+   "type": "entity",
+   "at": "SpaceX"
+  },
+  {
+   "q": "Nasdaq MarketSite Times Square",
+   "type": "place",
+   "at": "Nasdaq"
+  },
+  {
+   "q": "Mark Zuckerberg",
+   "type": "person",
+   "at": "Facebook"
+  },
+  {
+   "q": "Meta Platforms",
+   "type": "entity",
+   "at": "shares"
+  },
+  {
+   "q": "stock market crash screen",
+   "type": "thing",
+   "at": "dot"
+  },
+  {
+   "q": "office workers laptops",
+   "type": "thing",
+   "at": "businesses"
+  },
+  {
+   "q": "stock market screen red",
+   "type": "thing",
+   "at": "stumble"
+  },
+  {
+   "q": "retirement savings jar",
+   "type": "thing",
+   "at": "pension"
+  }
+ ],
+ "yt_title": "Anthropic's $81bn IPO and the Facebook warning",
+ "caption": "Record $81bn IPO for Anthropic. Facebook's 2012 debut is the bit of history I'd keep in mind.",
+ "description": "Anthropic sold shares at $83 and raised $81bn, the biggest listing ever.\nLast time a giant tech IPO had this much hype, Facebook halved within months. Different this time or not?",
+ "hashtags": [
+  "anthropic",
+  "ipo",
+  "ai",
+  "darioamodei",
+  "stocks",
+  "tech",
+  "business"
+ ],
+ "split": "drop"
+}

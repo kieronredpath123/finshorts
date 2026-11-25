@@ -206,6 +206,12 @@ def check(path, ch="finance"):
         errors.append("caption over 150 chars")
     if len(sc.get("title_card", "")) > 70:
         errors.append("title_card over 70 chars")
+    if sc.get("split"):
+        exp = Path(__file__).resolve().parent.parent / "state" / ch / "experiments.json"
+        games = (json.loads(exp.read_text()).get("split_test") or {}).get("games", []) if exp.exists() else []
+        if sc["split"] not in games:
+            errors.append(f"split \"{sc['split']}\" isn't one of the test's games ({', '.join(games)}); "
+                          "only set split when `python run.py plan` prints it")
     if sc.get("opener") == "statement":
         if "?" in sc.get("title_card", ""):
             errors.append("opener is statement: title_card must be a bold statement, not a question")

@@ -21,6 +21,8 @@ CAP_SIZE = 92
 SEG_MIN, SEG_MAX = 1.8, 3.4   # seconds per background image, cut on phrase boundaries
 XFADE = 0.0                   # hard cut on the word (Kieron prefers a static switch, no fade/sway)
 MIN_DUR = 61.0         # TikTok Creator Rewards needs videos over 60s
+SPLIT_TOP = 1040        # split-screen experiment: photo story above this line, the game below it
+SPLIT_CROP = 380        # which 1040px band of the normal 1920px frame the top half shows (faces sit mid-frame)
 SHORT_DUR = (34.0, 46.0)  # TikTok length test (Kieron 2026-11-19): "length": 40 scripts land in this window
 
 
@@ -348,6 +350,30 @@ def prep_bg(img):
     return img
 
 
+def band_bg(img, first=False):
+    """Split screen: cover-crop the photo to the shape of the top band (about square) instead of 9:16, so wide
+    shots lose far less and faces aren't cut off, then place it where the band is cut out of the frame."""
+    tw, th = int(W * 1.18), int(H * 1.18)
+    bh = int(SPLIT_TOP * 1.18)
+    s = max(tw / img.width, bh / img.height)
+    im = img.resize((math.ceil(img.width * s), math.ceil(img.height * s)), Image.LANCZOS)
+    l = (im.width - tw) // 2
+    # portraits: keep the upper part, where the face is
+    t = int((im.height - bh) * (0.3 if img.height > img.width else 0.5))
+    im = im.crop((l, t, l + tw, t + bh))
+    im = ImageEnhance.Contrast(ImageEnhance.Brightness(im).enhance(ST.get("brightness", 0.62) * (1.25 if first else 1)
+                                                                   )).enhance(1.08)
+    g = ST.get("grade", "none")
+    if g == "mono":
+        im = ImageEnhance.Color(im).enhance(0.25)
+    elif g in ("cool", "warm"):
+        im = Image.blend(im, Image.new("RGB", im.size, (20, 60, 110) if g == "cool" else (120, 60, 20)), 0.14)
+    out = Image.new("RGB", (tw, th))
+    # kb_frame zooms about the frame centre; the band is cut from SPLIT_CROP .. SPLIT_CROP + SPLIT_TOP
+    out.paste(im, (0, (th - bh) // 2 + round((SPLIT_CROP + SPLIT_TOP / 2 - H / 2) * 1.18)))
+    return out
+
+
 def grade(img):
     img = ImageEnhance.Brightness(img).enhance(ST.get("brightness", 0.62))
     img = ImageEnhance.Contrast(img).enhance(1.08)
@@ -551,9 +577,20 @@ def render(script_path, channel_name):
     write_json(sd / "images_used.json", (seen + lineup_urls + used_urls)[-3000:])
     prepped = {}
 
-    def prep(im):
+    split = (sc.get("split") or "").lower()
+    if split:
+        from .game import GAMES
+        if split not in GAMES:
+            raise RuntimeError(f"unknown split game '{split}' (have: {', '.join(GAMES)})")
+
+    def prep(im, first=False):
         if id(im) not in prepped:
-            out = im.copy() if im.info.get("logo") else prep_bg(im)  # logos: no crop, no darkening
+            if im.info.get("logo"):
+                out = im.copy()   # logos: no crop, no darkening
+            elif split:
+                out = band_bg(im, first)   # split screen: fit the photo to the top half, not a 9:16 crop of it
+            else:
+                out = prep_bg(im)
             if im.info.get("video"):
                 out.info["video"] = im.info["video"]
             prepped[id(im)] = out
@@ -626,6 +663,14 @@ def render(script_path, channel_name):
 
     # layers
     vig = vignette()
+    # split-screen experiment (Kieron, 2026-11-25; off unless a script sets "split"): the story plays in the top
+    # half, an original generated game in the bottom half finishes on the last word, captions sit on the seam
+    game = None
+    if split:
+        from . import game as gamemod
+        ST["cap_y"] = SPLIT_TOP
+        game = gamemod.make(split, dur, sum(map(ord, vid)), size=(W, H - SPLIT_TOP), font_path=FONTS / "Inter-Black.otf")
+        print(f"  split screen: {split} game, goal reached at {game.t_end:.1f}s of {dur:.1f}s")
     title = title_layer(sc.get("title_card") or sc["headline"])
     badge = None
     if False and sc.get("series"):  # series badge removed at Kieron's request
@@ -750,6 +795,10 @@ def render(script_path, channel_name):
             a = a * a * (3 - 2 * a)
             prev = kb_frame(bgs[seg - 1], seg_progress(starts, seg - 1, t, dur), seg - 1)
             frame = Image.blend(prev, frame, a)
+        if game is not None:
+            top = frame.crop((0, SPLIT_CROP, W, SPLIT_CROP + SPLIT_TOP))
+            frame = Image.new("RGB", (W, H))
+            frame.paste(top, (0, 0))
         frame = frame.convert("RGBA")
         frame.alpha_composite(vig)
         d = ImageDraw.Draw(frame)
@@ -799,6 +848,8 @@ def render(script_path, channel_name):
                 frame.alpha_composite(l2, ((W - l2.width) // 2, y0 + (lay.height - l2.height) // 2))
                 break
 
+        if game is not None:
+            frame.alpha_composite(game.frame(t), (0, SPLIT_TOP))
         while ti < len(timeline) - 1 and t >= timeline[ti][1]:
             ti += 1
         s, e, ci = timeline[ti]
@@ -825,12 +876,18 @@ def render(script_path, channel_name):
     # YouTube gets this as a custom thumbnail; TikTok's cover is the frame at 1s, which shows the same photo + question.
     try:
         cov = kb_frame(bgs[0], 0.3, 0).convert("RGBA")
+        if game is not None:   # split screen: the cover shows both halves, like the video's first second
+            top = cov.crop((0, SPLIT_CROP, W, SPLIT_CROP + SPLIT_TOP))
+            cov = Image.new("RGBA", (W, H), (0, 0, 0, 255))
+            cov.alpha_composite(top)
+            cov.alpha_composite(game.frame(min(8.0, game.t_end * 0.25)), (0, SPLIT_TOP))
         cov.alpha_composite(vig)
         lines, f, _ = wrap((sc.get("cover_text") or sc.get("title_card") or sc["headline"]).upper(), "Black", 104,
                            SAFE_W - 40, 64)
         big = panel([(ln, f, (255, 255, 255)) for ln in lines], pad=40, alpha=200)
         # lower third keeps the face clear; a line-up puts it just under the portrait panels
-        cov.alpha_composite(big, ((W - big.width) // 2, 1100 if lineup is not None else H - big.height - 380))
+        cov.alpha_composite(big, ((W - big.width) // 2, SPLIT_TOP - big.height - 40 if game is not None else
+                                  1100 if lineup is not None else H - big.height - 380))
         cov.convert("RGB").save(OUT / f"{vid}_cover.jpg", quality=92)
     except Exception as e:
         print(f"  ! custom cover failed ({e}); using the 1s frame")
@@ -865,7 +922,7 @@ def finish(sc, ch, channel_name, dur, credits, fmt):
         "description": sc.get("description") or sc.get("caption", ""),
         "credits": credits,
         "hook_type": sc.get("hook_type"), "style": ST.get("name"), "format": fmt,
-        "length": sc.get("length"),
+        "length": sc.get("length"), "split": sc.get("split"),
     }
     write_json(OUT / f"{vid}.json", meta)
     used = read_json(sd / "used.json", [])

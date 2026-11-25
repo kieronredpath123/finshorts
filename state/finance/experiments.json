@@ -55,5 +55,18 @@
     "start": "2026-11-19",
     "end": "2026-12-19",
     "short": 40
+  },
+  "split_test": {
+    "_note": "Kieron 2026-11-25: two-week TikTok test of a split screen (story on top, an original generated game below that reaches its goal on the last word) against normal videos. Only TikTok-only slots take part, about every other one; the pattern is offset from the length test so each length arm gets both. Games rotate video to video (Kieron: switch the games each video). `python run.py plan` prints split=<game>; the script records it as \"split\". Judge on average % watched and the 2-second hold, not raw views. Decide on 2026-12-09.",
+    "active": true,
+    "platform": "tiktok",
+    "start": "2026-11-25",
+    "end": "2026-12-09",
+    "games": [
+      "snake",
+      "stack",
+      "drop",
+      "maze"
+    ]
   }
 }

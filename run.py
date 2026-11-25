@@ -48,10 +48,14 @@ def main():
             from finshorts.schedule import plan
             pl = plan(ch)
             print(f"slot={pl['slot']} platforms={','.join(pl['platforms']) or 'none'} format={pl['format']} opener={pl['opener']}"
-                  + (f" length={pl['length']}" if pl.get("length") else ""))
+                  + (f" length={pl['length']}" if pl.get("length") else "")
+                  + (f" split={pl['split']}" if pl.get("split") else ""))
             if pl.get("opener") == "statement" and pl["platforms"] and not pl["filled_by"]:
                 print("OPENER: TikTok-only video. Add \"opener\": \"statement\": title_card is a bold statement (no question "
                       "mark), the first sentence is a statement, and hook_type is not \"question\" (SCRIPT_GUIDE.md \"Statement opener\").")
+            if pl.get("split") and pl["platforms"] and not pl["filled_by"]:
+                print(f"SPLIT TEST: add \"split\": \"{pl['split']}\" to the script (story on top, game below). "
+                      "Nothing else changes: write the script exactly as usual.")
             if pl.get("length") and pl["length"] < 60 and pl["platforms"] and not pl["filled_by"]:
                 print(f"LENGTH TEST: this video is a {pl['length']}-second TikTok cut. Write 110-125 words and add "
                       f"\"length\": {pl['length']} to the script. This overrides any 185-210 word count in your instructions.")

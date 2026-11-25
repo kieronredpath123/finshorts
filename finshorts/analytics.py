@@ -282,7 +282,7 @@ def report(ch_name):
                 "analysis_type": sc.get("analysis_type") or "none", "style": meta.get("style"),
                 "format": sc.get("format") or meta.get("format") or "standard",
                 "length": sc.get("length") or meta.get("length"),
-                "opener": sc.get("opener") or "question",
+                "opener": sc.get("opener") or "question", "split": sc.get("split") or meta.get("split"),
                 "has_data": bool(sc.get("data")), "topics": _topics(sc.get("headline", ""), ch),
                 "slot": _slot(posted_at, ch), "age_h": age_h,
                 "views": _num(m.get("views")), "likes": _num(m.get("likes")),
@@ -355,6 +355,10 @@ def report(ch_name):
         if exp:
             L += exp["lines"]
             pi["experiments"] = exp["data"]
+        sp = split_lines(ch_name, p, rows)
+        if sp:
+            L += sp["lines"]
+            pi["split_test"] = sp["data"]
         lt = length_lines(ch_name, p, rows)
         if lt:
             L += lt["lines"]
@@ -385,7 +389,7 @@ def experiment_lines(ch_name, p, rows):
     exps = read_json(state_dir(ch_name) / "experiments.json", {})
     out, data = [], {}
     for name, e in exps.items():
-        if name.startswith("_") or name == "length_test":
+        if name.startswith("_") or name in ("length_test", "split_test"):
             continue
         test = [r for r in rows if r["format"] == name]
         if not test:
@@ -427,6 +431,50 @@ def experiment_lines(ch_name, p, rows):
         if min(a["settled"], b["settled"]) < 3:
             out += ["_Too early to call: needs at least 3 settled videos on each side._", ""]
     return {"lines": out, "data": data} if out else None
+
+
+def split_lines(ch_name, p, rows):
+    """Split-screen test (Kieron 2026-11-25): split videos vs normal ones from the same TikTok-only slots
+    (the ones in the length test) over the test's dates. Judged on % watched and the 2s hold, not raw views."""
+    t = read_json(state_dir(ch_name) / "experiments.json", {}).get("split_test") or {}
+    if not t or p != t.get("platform", "tiktok"):
+        return None
+    start = datetime.fromisoformat(t["start"]).replace(tzinfo=timezone.utc)
+    pool = [r for r in rows if r.get("length") and r["posted_at"] >= start]
+    arms = {"split": [r for r in pool if r.get("split")], "normal": [r for r in pool if not r.get("split")]}
+    if not arms["split"]:
+        return None
+
+    def summ(rs):
+        settled = [r for r in rs if r["age_h"] >= 24]
+        watch = [r["avg_watch"] / r["duration"] for r in rs if r["avg_watch"] and r["duration"]]
+        views = sum(r["views"] or 0 for r in rs)
+        fol = sum(r["new_followers"] or 0 for r in rs)
+        return {"n": len(rs), "settled": len(settled),
+                "avg_watch_pct": sum(watch) / len(watch) if watch else None,
+                "kept_2s": _median([r["kept_2s"] for r in rs]),
+                "median_views_48h": _median([r["score"] for r in settled]),
+                "followers_per_1k": fol / views * 1000 if views else None}
+
+    a, b = summ(arms["split"]), summ(arms["normal"])
+    games = {}
+    for r in arms["split"]:
+        games.setdefault(r["split"], []).append(r)
+    pct = lambda x: "n/a" if x is None else f"{x:.0%}"
+    num = lambda x: "n/a" if x is None else _fmt(x)
+    f1k = lambda x: "n/a" if x is None else f"{x:.1f}"
+    out = [f"### Split-screen game test on {NAMES.get(p, p)} ({t['start']} to {t['end']})", "",
+           "| | Split screen | Normal |", "|---|---|---|",
+           f"| Videos (older than a day) | {a['n']} ({a['settled']}) | {b['n']} ({b['settled']}) |",
+           f"| Average watch (% of video) | {pct(a['avg_watch_pct'])} | {pct(b['avg_watch_pct'])} |",
+           f"| Still watching at 2s (median) | {pct(a['kept_2s'])} | {pct(b['kept_2s'])} |",
+           f"| Median views ~48h | {num(a['median_views_48h'])} | {num(b['median_views_48h'])} |",
+           f"| New followers per 1k views | {f1k(a['followers_per_1k'])} | {f1k(b['followers_per_1k'])} |", ""]
+    out += ["By game (average watch %): " + ", ".join(
+        f"{g} {pct(summ(rs)['avg_watch_pct'])} (n={len(rs)})" for g, rs in sorted(games.items())), ""]
+    if min(a["settled"], b["settled"]) < 3:
+        out += ["_Too early to call: needs at least 3 settled videos on each side._", ""]
+    return {"lines": out, "data": {"split": a, "normal": b}}
 
 
 def length_lines(ch_name, p, rows):
