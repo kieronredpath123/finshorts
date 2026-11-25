@@ -12,7 +12,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageEnhance, ImageFont
 
-from . import quotecard, tts, visuals
+from . import quotecard, sound, tts, visuals
 from .config import FONTS, FPS, H, OUT, W, channel, read_json, state_dir, write_json
 
 SAFE_W = 920            # caption max width (TikTok's right rail eats ~140px)
@@ -350,6 +350,41 @@ def prep_bg(img):
     return img
 
 
+def framed_bg(img):
+    """Landscape photo shown whole as a framed picture over a blurred, darkened copy of itself.
+    Cover-cropping a wide shot to 9:16 throws away two thirds of it (and blows up the rest); this keeps the
+    whole scene sharp and bright, and mixing framed and full-screen shots breaks up the one-template look."""
+    from PIL import ImageFilter
+    tw, th = int(W * 1.18), int(H * 1.18)
+    s = max(tw / img.width, th / img.height)
+    back = img.resize((math.ceil(img.width * s), math.ceil(img.height * s)), Image.BILINEAR)
+    l, t = (back.width - tw) // 2, (back.height - th) // 2
+    back = back.crop((l, t, l + tw, t + th)).resize((tw // 8, th // 8), Image.BILINEAR)
+    back = back.filter(ImageFilter.GaussianBlur(6)).resize((tw, th), Image.BILINEAR)
+    back = ImageEnhance.Brightness(back).enhance(0.42).convert("RGBA")
+    fw = int(tw * 0.90)
+    fh = min(int(fw * img.height / img.width), int(th * 0.42))
+    fg = img.resize((fw, int(fw * img.height / img.width)), Image.LANCZOS)
+    top_crop = (fg.height - fh) // 2
+    fg = fg.crop((0, top_crop, fw, top_crop + fh))
+    fg = ImageEnhance.Contrast(ImageEnhance.Brightness(fg).enhance(0.96)).enhance(1.06)
+    fx, fy = (tw - fw) // 2, int(th * 0.37) - fh // 2
+    shadow = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
+    ImageDraw.Draw(shadow).rounded_rectangle([fx + 6, fy + 18, fx + fw + 6, fy + fh + 18], 44, fill=(0, 0, 0, 170))
+    back.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(22)))
+    mask = Image.new("L", (fw, fh), 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, fw - 1, fh - 1], 40, fill=255)
+    back.paste(fg.convert("RGBA"), (fx, fy), mask)
+    ImageDraw.Draw(back).rounded_rectangle([fx, fy, fx + fw - 1, fy + fh - 1], 40, outline=ST["accent_rgb"] + (255,),
+                                           width=6)
+    return back.convert("RGB")
+
+
+def frame_it(img):
+    """Wide (landscape) photos get the framed look; faces, logos, maps and clips stay full screen."""
+    return (img.width >= img.height * 1.15 and not any(img.info.get(k) for k in ("logo", "video", "face", "map", "ai")))
+
+
 def band_bg(img, first=False):
     """Split screen: cover-crop the photo to the shape of the top band (about square) instead of 9:16, so wide
     shots lose far less and faces aren't cut off, then place it where the band is cut out of the frame."""
@@ -582,6 +617,7 @@ def render(script_path, channel_name):
         from .game import GAMES
         if split not in GAMES:
             raise RuntimeError(f"unknown split game '{split}' (have: {', '.join(GAMES)})")
+    framed = ch.get("framed", True) and not split   # split screen has its own photo band
 
     def prep(im, first=False):
         if id(im) not in prepped:
@@ -589,8 +625,12 @@ def render(script_path, channel_name):
                 out = im.copy()   # logos: no crop, no darkening
             elif split:
                 out = band_bg(im, first)   # split screen: fit the photo to the top half, not a 9:16 crop of it
+            elif framed and not first and frame_it(im):
+                out = framed_bg(im)
             else:
                 out = prep_bg(im)
+                if first and framed:
+                    out = ImageEnhance.Brightness(out).enhance(1.25)   # hook face: brighter than the rest
             if im.info.get("video"):
                 out.info["video"] = im.info["video"]
             prepped[id(im)] = out
@@ -651,7 +691,7 @@ def render(script_path, channel_name):
                 continue  # no fresh picture left: hold the previous one longer instead of repeating
             used_keys.add(key(pick))
             keep_starts.append(st)
-            bgs.append(prep(pick))
+            bgs.append(prep(pick, first=not bgs))
         if not keep_starts or keep_starts[0] != 0.0:
             keep_starts = [0.0] + keep_starts[1:] if keep_starts else [0.0]
         starts = keep_starts
@@ -764,6 +804,18 @@ def render(script_path, channel_name):
         cmd += ["-stream_loop", "-1", "-i", str(m), "-filter_complex",
                 "[2:a]volume=0.08[m];[1:a][m]amix=inputs=2:duration=first:dropout_transition=0[a]",
                 "-map", "0:v", "-map", "[a]"]
+    elif ch.get("sound", True):
+        # original music bed + sound effects on the edits (finshorts/sound.py); music ducks under the voice
+        mpath, spath = sound.build(vid, dur, OUT, cuts=starts[1:], cards=[c[0] for c in cards],
+                                   callouts=[c[0] for c in callouts], punches=[p[0] for p in punches],
+                                   game_events=list(game.events) if game is not None else (),
+                                   goal=game.t_end if game is not None else None)
+        mv = float(ch.get("music_volume", 0.16))
+        cmd += ["-i", str(mpath), "-i", str(spath), "-filter_complex",
+                f"[1:a]aresample={sound.SR},asplit=2[v][sc];[2:a]volume={mv}[m0];"
+                "[m0][sc]sidechaincompress=threshold=0.03:ratio=5:attack=20:release=400[m];"
+                "[3:a]volume=0.8[s];[v][m][s]amix=inputs=3:duration=first:normalize=0,alimiter=limit=0.95[a]",
+                "-map", "0:v", "-map", "[a]"]
     else:
         cmd += ["-map", "0:v", "-map", "1:a"]
     cmd += ["-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
@@ -779,7 +831,8 @@ def render(script_path, channel_name):
         # the segment that owns this moment once a crossfade is half way through
         seg = max(0, bisect.bisect_right(starts, t + xfade / 2) - 1)
         since = t - starts[seg]
-        punch = 0.0
+        # frame one moves: a fast zoom that settles in the first 0.4s, so the opening never looks like a still
+        punch = 2.0 * max(0.0, 1 - t / 0.4) ** 2 if framed and seg == 0 and lineup is None else 0.0
         frame = None
         if bgs[seg].info.get("video"):
             if seg not in players:
@@ -871,7 +924,8 @@ def render(script_path, channel_name):
     if proc.wait() != 0:
         raise RuntimeError("ffmpeg failed")
     work.unlink(missing_ok=True)
-    (OUT / f"{vid}_taps.wav").unlink(missing_ok=True)
+    for tmp in ("_taps", "_music", "_sfx"):
+        (OUT / f"{vid}{tmp}.wav").unlink(missing_ok=True)
     # cover / thumbnail: the striking opening photo (face/logo) with the question big, no captions over it.
     # YouTube gets this as a custom thumbnail; TikTok's cover is the frame at 1s, which shows the same photo + question.
     try:

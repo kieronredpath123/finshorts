@@ -2,7 +2,7 @@
 
 Catches the things that make a channel look mass-produced (same hook or analysis angle as the last two
 videos, stock phrases repeated video after video, no money angle, no opinion) plus the hard rules
-(word count, sign-off, title/hashtag limits). Stdlib only, so the scheduled session can run it without
+(word count, retired outro, title/hashtag limits). Stdlib only, so the scheduled session can run it without
 installing anything. Prints ERROR lines (fix before pushing) and WARN lines (fix unless there's a reason).
 """
 import json
@@ -146,8 +146,9 @@ def check(path, ch="finance"):
     lo, hi = (110, 125) if length == 40 else (185, 210)
     if not lo <= n <= hi:
         errors.append(f"script is {n} words; needs {lo}-{hi}" + (" (length 40)" if length == 40 else ""))
-    if SIGN_OFF not in low:
-        errors.append("sign-off missing: \"Follow for tomorrow's market story in sixty seconds.\"")
+    if SIGN_OFF in low or "follow for tomorrow" in low:
+        # retired 25 Nov: the same outro on every video is a template tell and a cue to swipe away
+        errors.append("the old sign-off is retired: end on the loop line / comment question instead (SCRIPT_GUIDE step 6)")
 
     recent = recent_scripts(ch, sc.get("id"), 7)
     # Trump anchor (Kieron 2026-11-20): about a third of videos, never back to back, at most 3 in any 8 in a row

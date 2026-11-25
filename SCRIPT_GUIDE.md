@@ -42,9 +42,12 @@ The renderer refuses to post anything under 61s (it slows the voice slightly fir
 4. **The analysis** (see "Analysis" below): the money-for-you line, context, the take, shaped by this video's
    `analysis_type`. This is the biggest part of the video.
 5. **Pay off the open loop**, then close on whatever the angle calls for (a prediction, a test, a question).
-6. **Sign-off, verbatim (channel catchphrase):** "Follow for tomorrow's market story in sixty seconds."
-   Write the sentence before it so the video **loops**: it should flow naturally back into the hook when the
-   video restarts (e.g. end on "...and that's why it matters." so the first line feels like an answer).
+6. **No sign-off (retired 25 Nov 2026).** Don't end with "Follow for tomorrow's market story in sixty seconds" or
+   any fixed outro: the same last line on every video is a template tell, and viewers swipe the moment they hear
+   an outro, which kills watch-to-the-end. End on the last real sentence (the payoff, the prediction or the
+   comment question), written so the video **loops**: it should flow straight back into the hook when the video
+   restarts (e.g. end on "...and that's why it matters." so the first line feels like an answer). Use the freed
+   seconds for analysis, not filler; the word count is unchanged.
 
 ## Analysis (required in every video; this is what keeps the channel monetisable)
 YouTube and TikTok refuse to pay "inauthentic", mass-produced or reused content. A video that summarises a headline
@@ -242,7 +245,7 @@ plus 07:00 from 30 Nov). TikTok loses about half its viewers by second 2 with th
   "Elon Musk just called himself foolish", "Trump is buying Nvidia with your pension's money" (only if the facts say so).
   It names the famous person, like every title card. It is still the payoff the video explains.
 - Sentence 1 is a statement too (never a question), and `hook_type` can be anything except `question`.
-- Everything else is unchanged: face first, curiosity gap by second 4, facts only, analysis, sign-off.
+- Everything else is unchanged: face first, curiosity gap by second 4, facts only, analysis, loop ending.
 - `opener=question` (YouTube or shared slots) means the usual payoff-question `title_card`, with no `opener` field needed.
   `python run.py check` enforces the statement rules.
 
@@ -254,16 +257,16 @@ the test ends) means a normal 185–210 word video with no `length` field.
 - `length=60`: a normal video, exactly as above (185–210 words, past 61s).
 - `length=40`: **110–125 words** (the renderer aims for 34–46 seconds and refuses anything far outside it). Same rules
   as every video: famous name in the first words, `title_card` = payoff question, curiosity gap by second 4, facts
-  only, all four analysis ingredients, hook and analysis-angle rotation, sign-off. Compress, don't skip: hook + gap
+  only, all four analysis ingredients, hook and analysis-angle rotation, loop ending. Compress, don't skip: hook + gap
   (2 sentences), the fact (1–2), then at least half the words on the analysis (money-for-you line, one piece of
-  context, the opinion), then the sign-off. Use 1–2 data cards, 1–2
+  context, the opinion), then the loop ending. Use 1–2 data cards, 1–2
   punch words, 5–7 visuals. A 40s video is never posted to YouTube (post.py drops it).
 
 ## ASMR format (STOPPED 19 Nov 2026 by Kieron; never write `"format": "asmr"` again)
 `python run.py plan` prints `format=asmr` when this run is one of the planned ASMR slots (see
 `state/finance/experiments.json`). Then add `"format": "asmr"` to the script and write it this way. Everything above
 still applies (story choice, facts only, face-first opening, `title_card` = payoff question, hook rotation, original
-take, data cards, sign-off, upload metadata). Only the delivery changes. The renderer does the rest: a soft female
+take, data cards, loop ending, upload metadata). Only the delivery changes. The renderer does the rest: a soft female
 close-mic voice (Ava) with a breath between sentences, a quiet rain-like bed, soft mic taps in some pauses,
 slow dissolves and soft lowercase captions. Write it so it sounds natural in a woman's voice (no "as a guy..." asides).
 - **Finance stories only (Kieron, 2026-11-16).** Pick a story that is about money first: markets and share prices,
