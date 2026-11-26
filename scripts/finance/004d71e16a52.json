@@ -1,0 +1,44 @@
+{
+ "id": "004d71e16a52",
+ "source": "The Guardian",
+ "headline": "Trump proposing new tariffs on 14 partners including China and EU",
+ "url": "https://www.theguardian.com/us-news/2026/nov/25/trump-new-china-tariffs-europe",
+ "split": "gumball",
+ "title_card": "What does Trump's 40% China tariff mean for you?",
+ "hook_type": "name_number",
+ "analysis_type": "scale",
+ "script": "Donald Trump wants a forty percent tax on China. And the number that matters most isn't forty. His trade office has proposed new tariffs on fourteen trading partners. China and the European Union are both on the list. They would kick in early next year. For China, it's an extra twenty percent on imports. That takes the total to about forty. Forty percent sounds abstract. So make it physical. A Chinese-made gadget lands at an American port, valued at one hundred dollars. The importer now owes roughly forty dollars of tax before it reaches a shelf. Not Beijing. The importer. Spread that across phones and toys, and it adds up fast. Now the number I'd actually watch. Fourteen. This isn't one fight with one rival. It's a wall around most of America's big suppliers at once. Fewer places to move production. Honestly? I think this proposal is partly a bargaining chip, timed for talks before it starts. But I'd be wrong if early next year arrives and nothing's been softened. Your angle is simple. Firms that pay forty dollars at the border rarely eat all of it. Some lands in your basket. So is it really about forty? No. It's about fourteen. Bluff or real? Tell me below.",
+ "callouts": [
+  {"at": "fourteen", "big": "14", "small": "trading partners hit"},
+  {"at": "Union", "big": "CHINA + EU", "small": "both on the list"},
+  {"at": "early", "big": "EARLY 2027", "small": "proposed start"}
+ ],
+ "data": [
+  {"at": "extra", "kind": "compare", "title": "US tariff on Chinese imports", "items": [
+   {"label": "Now (about)", "value": 20, "display": "~20%"},
+   {"label": "Proposed total", "value": 40, "display": "~40%"}]},
+  {"at": "valued", "kind": "big", "title": "Tax on a $100 Chinese import", "items": [
+   {"label": "at a ~40% tariff", "display": "$40"}]}
+ ],
+ "punch": [
+  {"at": "importer.", "text": "NOT BEIJING."},
+  {"at": "wall", "text": "A WALL"},
+  {"at": "basket.", "text": "YOUR BASKET"}
+ ],
+ "visuals": [
+  {"q": "Donald Trump official portrait", "type": "person", "at": "Donald"},
+  {"q": "Office of the United States Trade Representative", "type": "gov", "at": "office"},
+  {"q": "European Union flags Brussels", "type": "place", "at": "European"},
+  {"q": "shipping containers port", "type": "thing", "at": "imports."},
+  {"q": "cargo ship container port Los Angeles", "type": "place", "at": "port,"},
+  {"q": "dollar bills stack", "type": "thing", "at": "dollars."},
+  {"q": "toys store shelf", "type": "thing", "at": "toys,"},
+  {"q": "factory assembly line", "type": "thing", "at": "production"},
+  {"q": "Trump signing executive order", "type": "gov", "at": "bargaining"},
+  {"q": "supermarket shopping basket", "type": "thing", "at": "basket."}
+ ],
+ "yt_title": "Trump's new 40% China tariff and the number that matters",
+ "caption": "Trump wants a 40% tariff on China and 13 other countries on the list too. Everyone's looking at the wrong number",
+ "description": "New tariff plan out of Washington: an extra 20% on China, so about 40% total, and 14 trading partners hit from early next year.\nThe 40 grabs headlines but the 14 is what worries me. Bluff to get deals or the real thing?",
+ "hashtags": ["trump", "tariffs", "china", "tradewar", "economy", "worldnews", "stocks"]
+}
