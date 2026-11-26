@@ -1657,8 +1657,19 @@
       "youtube"
     ],
     "request_id": "3d7cb61847bf4dffb0521bcd939e98fb",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "nky2e_DErcE",
+        "post_url": "https://www.youtube.com/watch?v=nky2e_DErcE",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-11-26T08:42:03.535Z"
+      }
+    ],
+    "checked_at": "2026-11-26T15:50:52+00:00"
   },
   "fde82cda1e95": {
     "at": "2026-11-26T11:26:44+00:00",
@@ -1668,8 +1679,28 @@
       "tiktok"
     ],
     "request_id": "a46e305a70c74f31b03f11d6e5405684",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "mtIUaXaBUfg",
+        "post_url": "https://www.youtube.com/watch?v=mtIUaXaBUfg",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-11-26T11:51:04.124Z"
+      },
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7712446464873516321",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7712446464873516321",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-11-26T11:52:55.183Z"
+      }
+    ],
+    "checked_at": "2026-11-26T15:50:52+00:00"
   },
   "092caf82715c": {
     "at": "2026-11-26T14:25:41+00:00",
@@ -1678,7 +1709,18 @@
       "youtube"
     ],
     "request_id": "53f415462e9341518b46fef68285882c",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "MtmDjeZl0NE",
+        "post_url": "https://www.youtube.com/watch?v=MtmDjeZl0NE",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-11-26T15:08:04.937Z"
+      }
+    ],
+    "checked_at": "2026-11-26T15:50:52+00:00"
   }
 }
