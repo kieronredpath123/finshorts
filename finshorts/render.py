@@ -621,7 +621,13 @@ def render(script_path, channel_name):
             sc["split"] = split
             print(f"  script has no split game; every video is split screen now, using '{split}'")
     if split:
-        from .game import GAMES
+        from .game import BANNED, GAMES
+        if split in BANNED:   # e.g. dominoes (Kieron 2026-11-26): never render it, swap in the rotation's next game
+            from .schedule import next_game
+            exp = read_json(state_dir(channel_name) / "experiments.json", {}).get("split_test") or {}
+            split = next_game(channel_name, [g for g in exp.get("games", ["moon"]) if g not in BANNED])
+            sc["split"] = split
+            print(f"  that split game is banned; using '{split}' instead")
         if split not in GAMES:
             raise RuntimeError(f"unknown split game '{split}' (have: {', '.join(GAMES)})")
     framed = ch.get("framed", True) and not split   # split screen has its own photo band

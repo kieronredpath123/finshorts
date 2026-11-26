@@ -63,14 +63,18 @@
     "start": "2026-11-25",
     "end": "2099-12-31",
     "games": [
-      "snake",
       "sort",
+      "gumball",
       "stack",
+      "jelly",
       "flood",
       "drop",
-      "dominoes",
-      "maze"
+      "maze",
+      "moon",
+      "snake",
+      "piggy"
     ],
-    "all": true
+    "all": true,
+    "_games_note": "Kieron 2026-11-26: dominoes removed for good (the SoftBank -15% video looked below standard); four playful cartoon games added: moon, piggy, gumball, jelly."
   }
 }

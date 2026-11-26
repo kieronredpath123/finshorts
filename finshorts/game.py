@@ -6,6 +6,8 @@ planned backwards from the video's length so its goal is reached on the last wor
 - stack: blocks slide in and stop on a rising tower, overhangs sliced off, the last floor tops it out
 - drop:  balls bounce down a peg board into bins and build a perfect bell curve; the last ball fills it
 - maze:  a maze carves itself out, then a gold line races from the entrance to the exit
+(sort and flood were added later; the cartoon games moon, piggy, gumball and jelly live in playful.py. The
+dominoes game was removed for good on 2026-11-26: Kieron found it below standard.)
 
 Every game exposes .t_end (goal moment), .events (times of small hits, for the sound track) and frame(t).
 
@@ -886,72 +888,6 @@ class Sort(Panel):
         return im
 
 
-class Dominoes(Panel):
-    """A long winding line of dominoes topples from the first to the last; the last one falls on the last word."""
-
-    def __init__(self, dur, seed, **kw):
-        super().__init__(dur, seed, **kw)
-        rng = self.rng
-        b = self.BOARD
-        # winding path: rows joined by half-circle turns, a fresh number of rows and margins each video
-        rows = rng.choice([5, 6, 7])
-        x0, x1 = b[0] + 60, b[2] - 60
-        y0, y1 = b[1] + 40, b[3] - 40
-        gap = (y1 - y0) / (rows - 1)
-        pts = []
-        for r in range(rows):
-            y = y0 + r * gap
-            xs = (x0, x1) if r % 2 == 0 else (x1, x0)
-            n = 60
-            for k in range(n + 1):
-                pts.append((xs[0] + (xs[1] - xs[0]) * k / n, y))
-            if r < rows - 1:
-                cx = xs[1]
-                side = 1 if r % 2 == 0 else -1
-                for k in range(1, 20):
-                    a = math.pi * k / 20
-                    pts.append((cx + side * math.sin(a) * gap / 2, y + gap / 2 - math.cos(a) * gap / 2))
-        # resample evenly every `step` px
-        step = 22.0
-        dist = [0.0]
-        for (ax, ay), (bx, by) in zip(pts, pts[1:]):
-            dist.append(dist[-1] + math.hypot(bx - ax, by - ay))
-        self.dom = []
-        s_, j = 0.0, 0
-        while s_ <= dist[-1]:
-            while dist[j + 1] < s_:
-                j += 1
-            f = (s_ - dist[j]) / max(1e-6, dist[j + 1] - dist[j])
-            (ax, ay), (bx, by) = pts[j], pts[j + 1]
-            ang = math.atan2(by - ay, bx - ax)
-            self.dom.append((ax + (bx - ax) * f, ay + (by - ay) * f, ang))
-            s_ += step
-        self.n = len(self.dom)
-        self.t0 = 0.8
-        self.hue0 = rng.random()
-        self.events = [self.t0 + (self.t_end - self.t0) * (k + 1) / self.n for k in range(self.n)]
-        self._bg = self.base()
-
-    def frame(self, t):
-        im = self._bg.copy()
-        front = (t - self.t0) / (self.t_end - self.t0) * self.n if t > self.t0 else 0.0
-        self.faint(im, f"{int(100 * min(1.0, front / self.n))}%")
-        d = ImageDraw.Draw(im)
-        for k, (x, y, ang) in enumerate(self.dom):
-            q = min(1.0, max(0.0, front - k))          # 0 standing .. 1 flat
-            col = _hsv(self.hue0 + 0.6 * k / self.n, 0.25 + 0.5 * q, 0.75 + 0.25 * q)
-            along = 7 + 11 * q                          # top-down: a thin slab that lengthens as it tips over
-            across = 26
-            ca, sa = math.cos(ang), math.sin(ang)
-            cx, cy = x + ca * 9 * q, y + sa * 9 * q
-            corners = [(cx + ca * u - sa * v, cy + sa * u + ca * v)
-                       for u, v in ((-along / 2, -across / 2), (along / 2, -across / 2),
-                                    (along / 2, across / 2), (-along / 2, across / 2))]
-            d.polygon(corners, fill=col + (255,), outline=(20, 20, 35, 255))
-        self.finish(d, t, "100%")
-        return im
-
-
 class Flood(Panel):
     """A board of coloured tiles; from the top-left corner one colour floods outwards, swallowing neighbours, until
     the whole board is one colour on the last word. Each flood ripples out from the corner."""
@@ -1032,9 +968,15 @@ class Flood(Panel):
         return im
 
 
-GAMES = {"snake": FillSnake, "stack": Stack, "drop": BallDrop, "maze": Maze, "sort": Sort, "dominoes": Dominoes,
-         "flood": Flood}
-ROTATION = ["snake", "sort", "stack", "flood", "drop", "dominoes", "maze"]
+from .playful import Gumball, Jelly, Piggy, Rocket  # noqa: E402  (they build on Panel above)
+
+GAMES = {"snake": FillSnake, "stack": Stack, "drop": BallDrop, "maze": Maze, "sort": Sort, "flood": Flood,
+         "moon": Rocket, "piggy": Piggy, "gumball": Gumball, "jelly": Jelly}
+# new playful games are spread through the rotation so one comes round every other video. The order is
+# offset so the count of split scripts made so far lands on "moon" next (state/<ch>/experiments.json is what plan reads)
+ROTATION = ["sort", "gumball", "stack", "jelly", "flood", "drop", "maze", "moon", "snake", "piggy"]
+# Kieron 2026-11-26: the dominoes game (SoftBank -15% video) was below standard. Never use it again.
+BANNED = {"dominoes"}
 
 
 def make(name, dur, seed, size=(1080, 880), font_path=None):
