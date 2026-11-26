@@ -1,0 +1,131 @@
+{
+ "id": "6069ebc63820",
+ "source": "CNBC",
+ "headline": "Futures sink further into the red as tech worries resurge",
+ "url": "https://www.cnbc.com/2026/11/25/futures-sink-further-into-the-red-as-tech-worries-resurge.html",
+ "split": "jelly",
+ "length": 60,
+ "opener": "statement",
+ "title_card": "Jensen Huang just knocked Nvidia's shares lower",
+ "hook_type": "consequence",
+ "analysis_type": "myth",
+ "script": "Jensen Huang just knocked Nvidia's shares lower. And he didn't say a single word about chips. Huang, back as Nvidia's boss, is defying calls for succession planning. The shares slipped lower before the opening bell. Futures sank further as tech worries came back. Most people will read that as one man's ego. I don't. It's about price. When a giant company rests on one face, investors charge extra for the risk he disappears. That's called key person risk. We've seen this film before. Apple investors fretted for years about life after Steve Jobs. When Tim Cook took over, the handover was planned and calm, and the shares kept climbing. Disney is the warning version. Bob Iger left, came back, and the hunt for his successor dragged on for years. Honestly? Nvidia looks more like Disney right now. A boss who just returned, no named heir, and a market already jumpy about tech. Here's why that reaches you. Nvidia sits near the top of most US tracker funds. So your pension carries Huang's key person risk too. I'd change my mind the day Nvidia names a clear number two. So, Apple ending or Disney ending for Huang? Pick one.",
+ "callouts": [
+  {
+   "at": "succession",
+   "big": "NO PLAN",
+   "small": "Huang defies the calls"
+  },
+  {
+   "at": "Jobs.",
+   "big": "JOBS",
+   "small": "Apple's big worry"
+  },
+  {
+   "at": "Iger",
+   "big": "IGER",
+   "small": "left, then came back"
+  }
+ ],
+ "data": [
+  {
+   "at": "slipped",
+   "kind": "stock",
+   "title": "Nvidia shares, premarket",
+   "items": [
+    {
+     "value": -5,
+     "display": "LOWER"
+    }
+   ]
+  },
+  {
+   "at": "key",
+   "kind": "big",
+   "title": "What investors price in",
+   "items": [
+    {
+     "label": "when one boss is the story",
+     "display": "KEY PERSON RISK"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "ego.",
+   "text": "I DON'T."
+  },
+  {
+   "at": "film",
+   "text": "SEEN THIS"
+  },
+  {
+   "at": "heir,",
+   "text": "NO HEIR"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Jensen Huang",
+   "type": "person",
+   "at": "Jensen"
+  },
+  {
+   "q": "Nvidia",
+   "type": "entity",
+   "at": "Nvidia's"
+  },
+  {
+   "q": "New York Stock Exchange trading floor",
+   "type": "place",
+   "at": "bell."
+  },
+  {
+   "q": "stock market screen red",
+   "type": "thing",
+   "at": "Futures"
+  },
+  {
+   "q": "Steve Jobs",
+   "type": "person",
+   "at": "Steve"
+  },
+  {
+   "q": "Tim Cook",
+   "type": "person",
+   "at": "Cook"
+  },
+  {
+   "q": "Apple Park",
+   "type": "entity",
+   "at": "climbing."
+  },
+  {
+   "q": "Bob Iger",
+   "type": "person",
+   "at": "Bob"
+  },
+  {
+   "q": "Nvidia headquarters Santa Clara",
+   "type": "entity",
+   "at": "returned,"
+  },
+  {
+   "q": "retirement savings jar coins",
+   "type": "thing",
+   "at": "pension"
+  }
+ ],
+ "yt_title": "Jensen Huang won't plan his exit and Nvidia shares slipped",
+ "caption": "Jensen Huang is pushing back on succession planning and Nvidia slipped premarket. Apple handled this well. Disney didn't",
+ "description": "Huang is back running Nvidia and he's defying calls to plan who comes after him. Shares slipped before the open.\\nApple got a calm handover from Jobs to Cook, Disney spent years hunting for Iger's successor. Which one is Nvidia heading for?",
+ "hashtags": [
+  "jensenhuang",
+  "nvidia",
+  "succession",
+  "ai",
+  "stocks",
+  "tech"
+ ]
+}
