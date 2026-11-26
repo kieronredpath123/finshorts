@@ -1,0 +1,121 @@
+{
+ "id": "6359c2ce0900",
+ "source": "The Verge",
+ "headline": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
+ "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
+ "split": "maze",
+ "title_card": "Why does Elon Musk want a million AI satellites?",
+ "hook_type": "question",
+ "analysis_type": "myth",
+ "script": "Why does Elon Musk want a million satellites? And they aren't for your internet. On Wednesday, America's FCC cleared SpaceX to launch up to one million satellites packed with AI chips. The project is called Starmind. It's the first approval of its kind, even though Google and Jeff Bezos's Blue Origin want the same thing. Why space? AI data centres need huge amounts of power and land, and every town now argues about both. Up there, the sun shines all day and nobody complains about noise. Most people will hear this and picture a million satellites next year. I doubt it. An approval is a permission slip, not a launch, and a million is a staggering amount to build. Remember the dot-com boom? Firms laid so much fibre-optic cable that much of it sat dark for years. The cable got cheap, and the next wave of companies got rich using it. My bet is Musk builds far fewer, far slower, and still wins, because he owns the rockets. For your money, it's another sign the AI spending race isn't slowing. Your tracker fund already rides on it. So why a million satellites? Because whoever owns the power owns AI. Would you trust data centres in orbit?",
+ "callouts": [
+  {
+   "at": "Starmind.",
+   "big": "STARMIND",
+   "small": "SpaceX's AI satellites"
+  },
+  {
+   "at": "tracker",
+   "big": "AI RACE",
+   "small": "inside your tracker fund"
+  }
+ ],
+ "data": [
+  {
+   "at": "cleared",
+   "kind": "big",
+   "title": "AI satellites SpaceX can launch",
+   "items": [
+    {
+     "label": "approved by the FCC",
+     "display": "1,000,000"
+    }
+   ]
+  },
+  {
+   "at": "approval",
+   "kind": "big",
+   "title": "FCC approvals for space data centres",
+   "items": [
+    {
+     "label": "SpaceX is the first",
+     "display": "1st"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "dark",
+   "text": "SAT DARK"
+  },
+  {
+   "at": "rockets.",
+   "text": "HE OWNS THE ROCKETS"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Elon Musk",
+   "type": "person",
+   "at": "Elon"
+  },
+  {
+   "q": "Federal Communications Commission",
+   "type": "entity",
+   "at": "FCC"
+  },
+  {
+   "q": "SpaceX",
+   "type": "entity",
+   "at": "SpaceX"
+  },
+  {
+   "q": "Starlink satellites",
+   "type": "thing",
+   "at": "Starmind."
+  },
+  {
+   "q": "Google",
+   "type": "entity",
+   "at": "Google"
+  },
+  {
+   "q": "Blue Origin",
+   "type": "entity",
+   "at": "Blue"
+  },
+  {
+   "q": "data center server racks",
+   "type": "thing",
+   "at": "data"
+  },
+  {
+   "q": "satellite solar panels",
+   "type": "thing",
+   "at": "sun"
+  },
+  {
+   "q": "fiber optic cable",
+   "type": "thing",
+   "at": "fibre-optic"
+  },
+  {
+   "q": "Falcon 9 launch",
+   "type": "thing",
+   "at": "rockets."
+  }
+ ],
+ "yt_title": "Elon Musk just got the OK for a million AI satellites",
+ "caption": "Elon Musk's SpaceX can now launch up to a million AI chip satellites. Starmind is the dot-com fibre boom all over again, in orbit",
+ "description": "The FCC just let SpaceX put up to a million AI chip satellites in orbit, the first approval like it even though Google and Blue Origin want in too.\nIt reminds me of all that dark fibre from the dot-com days. Would you trust data centres in orbit?",
+ "hashtags": [
+  "elonmusk",
+  "spacex",
+  "starmind",
+  "aidatacenters",
+  "space",
+  "tech",
+  "stocks"
+ ]
+}
