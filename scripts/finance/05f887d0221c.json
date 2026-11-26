@@ -1,0 +1,113 @@
+{
+ "id": "05f887d0221c",
+ "source": "TechCrunch",
+ "headline": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion",
+ "url": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
+ "split": "piggy",
+ "length": 40,
+ "opener": "statement",
+ "title_card": "Jensen Huang's comeback could cost Nvidia's board",
+ "hook_type": "consequence",
+ "analysis_type": "follow_money",
+ "script": "Jensen Huang's comeback could cost Nvidia's own board. And not in the way the market thinks. On Monday, investors cheered Huang returning as boss, backed by the White House. Yale's Jeffrey Sonnenfeld calls it a giant mistake. A growing pile of lawsuits, he warns, could leave the directors facing historic personal liability. So follow the money. Huang wins his job back. The directors carry the risk. That's rare. Boards normally hide behind insurance. After WorldCom collapsed, some directors paid from their own pockets. Honestly? I think that fear matters more than the lawsuits, because nervous directors stop backing their boss. Nvidia is one of the biggest holdings in most US tracker funds, so your pension owns this drama. Would you back Huang with your money?",
+ "callouts": [
+  {
+   "at": "Monday,",
+   "big": "CHEERED",
+   "small": "market liked the return"
+  },
+  {
+   "at": "WorldCom",
+   "big": "WORLDCOM",
+   "small": "directors paid personally"
+  }
+ ],
+ "data": [
+  {
+   "at": "lawsuits",
+   "kind": "big",
+   "title": "Sonnenfeld's warning for Nvidia directors",
+   "items": [
+    {
+     "label": "personal liability",
+     "display": "HISTORIC"
+    }
+   ]
+  },
+  {
+   "at": "pension",
+   "kind": "big",
+   "title": "Who owns the drama",
+   "items": [
+    {
+     "label": "most US tracker funds hold Nvidia",
+     "display": "YOUR PENSION"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "mistake.",
+   "text": "GIANT MISTAKE"
+  },
+  {
+   "at": "rare.",
+   "text": "RARE."
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Jensen Huang",
+   "type": "person",
+   "at": "Jensen"
+  },
+  {
+   "q": "Nvidia",
+   "type": "entity",
+   "at": "Nvidia's"
+  },
+  {
+   "q": "White House",
+   "type": "gov",
+   "at": "White"
+  },
+  {
+   "q": "Jeffrey Sonnenfeld",
+   "type": "person",
+   "at": "Sonnenfeld"
+  },
+  {
+   "q": "courtroom gavel",
+   "type": "thing",
+   "at": "lawsuits"
+  },
+  {
+   "q": "boardroom table",
+   "type": "thing",
+   "at": "Boards"
+  },
+  {
+   "q": "Nvidia headquarters Santa Clara",
+   "type": "entity",
+   "at": "Nvidia"
+  },
+  {
+   "q": "retirement savings jar coins",
+   "type": "thing",
+   "at": "pension"
+  }
+ ],
+ "yt_title": "Jensen Huang's comeback could cost Nvidia's board",
+ "caption": "Jensen Huang is back at Nvidia and the market loved it. Jeffrey Sonnenfeld thinks the board could end up paying personally",
+ "description": "Nvidia's board brought Jensen Huang back with White House support and the market cheered. Yale's Jeffrey Sonnenfeld reckons the lawsuits could hit the directors personally.\nWorldCom is the last time that really happened. Would you back Huang with your own money?",
+ "hashtags": [
+  "jensenhuang",
+  "nvidia",
+  "lawsuits",
+  "ai",
+  "chips",
+  "stocks",
+  "tech"
+ ]
+}
