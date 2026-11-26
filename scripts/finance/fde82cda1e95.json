@@ -1,0 +1,39 @@
+{
+ "id": "fde82cda1e95",
+ "source": "FT",
+ "headline": "Trump shelves plans for business deals with Russia",
+ "url": "https://www.ft.com/content/36e342f2-17d4-48a7-80f6-2456dfdd6f91?syn-25a6b1a6=1",
+ "split": "moon",
+ "title_card": "Who really loses from Trump's Russia U-turn?",
+ "hook_type": "consequence",
+ "analysis_type": "prediction",
+ "script": "Donald Trump just shut a door on Vladimir Putin. And the people who lose most aren't in Moscow. Trump has reportedly shelved plans for American business deals with Russia. Washington no longer sees economic co-operation as a way to get Putin to end his full-scale invasion of Ukraine. The idea was simple. Dangle trade and investment, and Putin might swap the war for money. That carrot is now off the table. And this has happened before. In twenty twenty-two, when the invasion began, BP, Shell and McDonald's walked out of Russia. They wrote off billions, and those businesses never came back. So who was waiting for a reopening this time? Oil traders, banks and dealmakers hoping Russian energy would flow west again. More Russian supply would have helped drag oil prices down. Without it, your fuel bill has one less reason to fall. Honestly? I think markets had quietly priced in a peace deal with a business sweetener attached. If that hope fades, energy stays pricey, and inflation stays sticky. I'd be wrong if talks restart by the spring. So who loses most? Not the Kremlin. It's everyone hoping for cheaper oil. Would you bet on a deal by next year?",
+ "callouts": [
+  {"at": "Ukraine.", "big": "NO DEAL", "small": "the trade carrot is gone"},
+  {"at": "fuel", "big": "FUEL BILL", "small": "one less reason to fall"}
+ ],
+ "data": [
+  {"at": "shelved", "kind": "big", "title": "Trump's business deals with Russia", "items": [{"label": "plans put on ice", "display": "SHELVED"}]},
+  {"at": "twenty", "kind": "big", "title": "The last big exit from Russia", "items": [{"label": "BP, Shell and McDonald's left", "display": "2022"}]}
+ ],
+ "punch": [
+  {"at": "table.", "text": "OFF THE TABLE"},
+  {"at": "Kremlin.", "text": "NOT THE KREMLIN"}
+ ],
+ "visuals": [
+  {"q": "Donald Trump", "type": "person", "at": "Donald"},
+  {"q": "Vladimir Putin", "type": "person", "at": "Vladimir"},
+  {"q": "Moscow Kremlin", "type": "place", "at": "Moscow."},
+  {"q": "United States Capitol", "type": "gov", "at": "Washington"},
+  {"q": "Kyiv Independence Square", "type": "place", "at": "Ukraine."},
+  {"q": "BP", "type": "entity", "at": "BP,"},
+  {"q": "Shell plc", "type": "entity", "at": "Shell"},
+  {"q": "McDonald's", "type": "entity", "at": "McDonald's"},
+  {"q": "oil tanker", "type": "thing", "at": "Oil"},
+  {"q": "petrol pump nozzle", "type": "thing", "at": "fuel"}
+ ],
+ "yt_title": "Trump just shelved his Russia business plans",
+ "caption": "Trump has reportedly parked his Russia business deals. The Kremlin isn't the one who loses most here, cheap oil hopes are",
+ "description": "Trump's team has reportedly shelved plans for business deals with Russia, so trade is no longer the carrot to end the war in Ukraine.\nLast time companies left Russia they never came back. Do you think a deal still happens by next year?",
+ "hashtags": ["donaldtrump", "putin", "russia", "oilprices", "ukraine", "worldnews", "stocks"]
+}
