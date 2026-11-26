@@ -1,0 +1,121 @@
+{
+ "id": "092caf82715c",
+ "source": "CNBC",
+ "headline": "Prediction markets push OpenAI IPO expectations later into 2027",
+ "url": "https://www.cnbc.com/2026/11/25/openai-ipo-odds-2027-prediction-markets.html",
+ "split": "snake",
+ "title_card": "Why is Sam Altman's OpenAI IPO slipping into 2027?",
+ "hook_type": "you",
+ "analysis_type": "myth",
+ "script": "Sam Altman's OpenAI may keep you waiting longer. And that could be the best news your pension gets. On Kalshi, a prediction market where people bet real money on events, traders have cut the odds of OpenAI confirming a stock market listing before June twenty twenty-seven. Why now? AI stocks and the markets around them have weakened. When AI shares wobble, the bets on OpenAI wobble with them. Most people will read this as a bad sign for AI. I don't buy that. A delay means the mood cooled, not the company. Remember Facebook in twenty twelve? It listed after years of hype, and its shares soon sank well below the starting price. Early buyers waited ages to get even. Before that, the dot-com bust taught Wall Street that a famous name isn't a profit. Honestly? I think a later listing is the healthy outcome. A rushed float into a nervous market tends to punish whoever buys first, usually ordinary investors. If OpenAI lists at its size, big tracker funds would likely end up owning it, so your pension could hold it whether you chose it or not. A calmer debut protects you more than it protects Altman. Would you buy OpenAI shares on day one?",
+ "callouts": [
+  {
+   "at": "Kalshi,",
+   "big": "KALSHI",
+   "small": "traders bet real money"
+  },
+  {
+   "at": "pension",
+   "big": "PENSION",
+   "small": "could hold it anyway"
+  }
+ ],
+ "data": [
+  {
+   "at": "June",
+   "kind": "big",
+   "title": "OpenAI IPO odds cut for before",
+   "items": [
+    {
+     "label": "Kalshi traders pull back",
+     "display": "JUNE 2027"
+    }
+   ]
+  },
+  {
+   "at": "weakened.",
+   "kind": "stock",
+   "title": "AI stocks",
+   "items": [
+    {
+     "value": -5,
+     "display": "WEAKENING"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "dot-com",
+   "text": "DOT-COM"
+  },
+  {
+   "at": "healthy",
+   "text": "HEALTHY"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Sam Altman",
+   "type": "person",
+   "at": "Sam"
+  },
+  {
+   "q": "OpenAI",
+   "type": "entity",
+   "at": "OpenAI"
+  },
+  {
+   "q": "Kalshi",
+   "type": "entity",
+   "at": "Kalshi,"
+  },
+  {
+   "q": "Nasdaq MarketSite Times Square",
+   "type": "place",
+   "at": "listing"
+  },
+  {
+   "q": "stock market screen red",
+   "type": "thing",
+   "at": "wobble,"
+  },
+  {
+   "q": "Facebook",
+   "type": "entity",
+   "at": "Facebook"
+  },
+  {
+   "q": "Wall Street sign New York",
+   "type": "place",
+   "at": "Wall"
+  },
+  {
+   "q": "New York Stock Exchange trading floor",
+   "type": "place",
+   "at": "nervous"
+  },
+  {
+   "q": "retirement savings jar coins",
+   "type": "thing",
+   "at": "pension"
+  },
+  {
+   "q": "OpenAI headquarters San Francisco",
+   "type": "entity",
+   "at": "Altman."
+  }
+ ],
+ "yt_title": "Sam Altman's OpenAI IPO just got pushed back",
+ "caption": "Traders on Kalshi now think Sam Altman's OpenAI won't confirm an IPO before June 2027. Honestly, that might be good for you",
+ "description": "Kalshi traders have cut the odds of OpenAI confirming an IPO before June 2027, mostly because AI stocks have gone soft.\nFacebook's 2012 listing is the warning here, and a slower OpenAI float probably suits normal investors better. Would you buy on day one?",
+ "hashtags": [
+  "openai",
+  "samaltman",
+  "ipo",
+  "kalshi",
+  "ai",
+  "stocks",
+  "tech"
+ ]
+}
