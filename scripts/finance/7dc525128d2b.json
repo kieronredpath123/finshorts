@@ -1,0 +1,126 @@
+{
+ "id": "7dc525128d2b",
+ "source": "The Guardian",
+ "headline": "Elon Musk pledges to give two SpaceX shares to every child in the US",
+ "url": "https://www.theguardian.com/technology/2026/nov/26/elon-musk-pledges-to-give-two-spacex-shares-to-every-child-in-the-us",
+ "split": "sort",
+ "title_card": "Why is Elon Musk giving every US kid SpaceX shares?",
+ "hook_type": "question",
+ "analysis_type": "bull_bear",
+ "script": "Why is Elon Musk giving every US kid free shares? The real prize isn't the money. In a short post on X, the world's richest man made a pledge. Two SpaceX shares for every child in America. That's the space and AI company he runs. The gift is worth almost eighteen billion dollars. Sounds generous. Now think about what it buys him. Millions of kids, and their parents, suddenly own a slice of SpaceX. Britain tried something similar in nineteen eighty-six. It sold British Gas to the public, with an advert telling people to tell Sid. Millions bought a share for the first time. Musk's move rhymes with that. The best case? A generation learns how investing works, and tech firms copy him while they argue over sharing the AI boom. The worst case? Kids own a sliver of one risky company, tied to one man's mood. Honestly, I lean best case, for a selfish reason. He just set the price of looking generous, and rivals will feel it. For your family, two shares probably won't pay for university. But it could be a child's first look at an investing app. So why give away eighteen billion? Because owners stay loyal. Would your kid keep the shares, or sell?",
+ "callouts": [
+  {
+   "at": "X,",
+   "big": "2 SHARES",
+   "small": "for every US child"
+  },
+  {
+   "at": "slice",
+   "big": "MILLIONS",
+   "small": "of new SpaceX owners"
+  },
+  {
+   "at": "eighty-six.",
+   "big": "1986",
+   "small": "British Gas sell-off"
+  }
+ ],
+ "data": [
+  {
+   "at": "eighteen",
+   "kind": "big",
+   "title": "Value of Musk's SpaceX pledge",
+   "items": [
+    {
+     "label": "almost, in total",
+     "display": "$18bn"
+    }
+   ]
+  },
+  {
+   "at": "pledge.",
+   "kind": "big",
+   "title": "SpaceX shares per US child",
+   "items": [
+    {
+     "label": "pledged by Elon Musk",
+     "display": "2"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "rhymes",
+   "text": "SOUND FAMILIAR?"
+  },
+  {
+   "at": "loyal.",
+   "text": "OWNERS STAY LOYAL"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Elon Musk",
+   "type": "person",
+   "at": "Elon"
+  },
+  {
+   "q": "X logo",
+   "type": "entity",
+   "at": "X,"
+  },
+  {
+   "q": "SpaceX",
+   "type": "entity",
+   "at": "SpaceX"
+  },
+  {
+   "q": "Falcon 9 launch",
+   "type": "thing",
+   "at": "space"
+  },
+  {
+   "q": "stock certificate",
+   "type": "thing",
+   "at": "slice"
+  },
+  {
+   "q": "British Gas",
+   "type": "entity",
+   "at": "British"
+  },
+  {
+   "q": "London Stock Exchange",
+   "type": "place",
+   "at": "Sid."
+  },
+  {
+   "q": "Starship rocket",
+   "type": "thing",
+   "at": "rhymes"
+  },
+  {
+   "q": "stock trading app phone",
+   "type": "thing",
+   "at": "app."
+  },
+  {
+   "q": "SpaceX Starbase",
+   "type": "place",
+   "at": "loyal."
+  }
+ ],
+ "yt_title": "Elon Musk is giving every US kid SpaceX shares",
+ "caption": "Elon Musk just pledged two SpaceX shares to every child in America, almost $18bn in total. I don't think it's really about the money",
+ "description": "Musk says every kid in the US gets two SpaceX shares, close to $18bn all in. Reminds me of the British Gas sell-off in the 80s.\nFree shares or a very clever way to make millions of loyal fans? Would your kid keep them or sell?",
+ "hashtags": [
+  "elonmusk",
+  "spacex",
+  "musk",
+  "investing",
+  "ai",
+  "tech",
+  "stocks"
+ ]
+}
