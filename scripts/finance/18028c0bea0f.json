@@ -1,0 +1,130 @@
+{
+  "id": "18028c0bea0f",
+  "source": "CNBC",
+  "headline": "SpaceX shares jump 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
+  "url": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
+  "title_card": "Why did Elon Musk's giveaway push SpaceX shares up?",
+  "hook_type": "name_number",
+  "analysis_type": "bull_bear",
+  "split": "sheep",
+  "script": "Elon Musk just sent SpaceX shares up four percent. And it wasn't a rocket. It was a promise to children. In a post on X, Musk said he'll donate shares to American kids. Not once. Every year. It expands the share gifts already going into Trump Accounts. Traders liked it. SpaceX jumped four percent before the opening bell, helped by a wider tech rally. So why would giving stock away lift the price? A yearly gift turns millions of families into owners. Owners who rarely sell. Fewer sellers usually means a steadier price. Four percent sounds small. On a company this size, that's a fortune appearing before breakfast. The best case? A generation of loyal holders, and a share price with a cushion under it. The worst case? Stocks full of small holders can swing harder, in both directions. Think of the meme stock frenzy of twenty twenty-one. Honestly, I think the worst case is the likelier one. Loyal owners still panic when one man's posts go wrong. For your family, a free share every year adds up quietly. Still, it's one company. A bonus, not a college fund. So who's really getting the gift here, the kids, or Elon Musk?",
+  "callouts": [
+    {
+      "at": "promise",
+      "big": "A PROMISE",
+      "small": "not a rocket"
+    },
+    {
+      "at": "Every",
+      "big": "EVERY YEAR",
+      "small": "shares for US kids"
+    },
+    {
+      "at": "twenty",
+      "big": "2021",
+      "small": "the meme stock frenzy"
+    }
+  ],
+  "data": [
+    {
+      "at": "jumped",
+      "kind": "stock",
+      "title": "SpaceX shares",
+      "items": [
+        {
+          "value": 4,
+          "display": "+4%"
+        }
+      ]
+    },
+    {
+      "at": "small.",
+      "kind": "big",
+      "title": "SpaceX before the bell",
+      "items": [
+        {
+          "label": "in one morning",
+          "display": "+4%"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "once.",
+      "text": "NOT ONCE."
+    },
+    {
+      "at": "worst",
+      "text": "WORST CASE"
+    },
+    {
+      "at": "panic",
+      "text": "PANIC."
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Elon Musk",
+      "type": "person",
+      "at": "Elon"
+    },
+    {
+      "q": "SpaceX",
+      "type": "entity",
+      "at": "SpaceX"
+    },
+    {
+      "q": "SpaceX Falcon 9 launch",
+      "type": "thing",
+      "at": "rocket."
+    },
+    {
+      "q": "smartphone social media app",
+      "type": "thing",
+      "at": "post"
+    },
+    {
+      "q": "stock certificate",
+      "type": "thing",
+      "at": "shares"
+    },
+    {
+      "q": "New York Stock Exchange trading floor",
+      "type": "place",
+      "at": "Traders"
+    },
+    {
+      "q": "stock market chart green",
+      "type": "thing",
+      "at": "price?"
+    },
+    {
+      "q": "dollar bills stack",
+      "type": "thing",
+      "at": "fortune"
+    },
+    {
+      "q": "GameStop store",
+      "type": "entity",
+      "at": "meme"
+    },
+    {
+      "q": "piggy bank coins",
+      "type": "thing",
+      "at": "family,"
+    }
+  ],
+  "yt_title": "Elon Musk's yearly share gift just lifted SpaceX 4%",
+  "caption": "Elon Musk says he'll give SpaceX shares to American kids every year, and the stock jumped 4% before the bell.",
+  "description": "Musk posted that he'll keep donating SpaceX shares to US kids every year, not just once, and the shares popped 4% premarket.\nI think it makes the stock jumpier, not calmer. Smart loyalty play or just good PR, which is it?",
+  "hashtags": [
+    "elonmusk",
+    "spacex",
+    "trumpaccounts",
+    "stocks",
+    "investing",
+    "tech",
+    "business"
+  ]
+}
