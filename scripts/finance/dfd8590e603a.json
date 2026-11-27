@@ -1,0 +1,136 @@
+{
+  "id": "dfd8590e603a",
+  "source": "FT",
+  "headline": "Hawkish Fed poised to raise rates despite stock market turmoil",
+  "url": "https://www.ft.com/content/3890f725-66dd-4613-8a60-d9e3ea38d25a?syn-25a6b1a6=1",
+  "title_card": "Why is the Fed raising rates into a stock sell-off?",
+  "hook_type": "question",
+  "analysis_type": "ripple",
+  "split": "drop",
+  "script": "Why would the Federal Reserve hike rates into a crash? And why is that bad news for your loan, not just Wall Street? Officials at America's central bank are reportedly poised to raise interest rates. Tech stocks are selling off hard. Investors fear for the economy. The Fed doesn't seem to care. Its biggest worry is still inflation. A falling market hurts, but it doesn't push up the price of bread. Inflation does, every month. So the Fed would rather bruise your portfolio than let prices run. Now follow the chain. Step one, a rate rise makes every future dollar of tech profit worth less today. Step two, tech shares fall further, and your pension tracker is full of them. Step three, banks pass the higher rate on. Credit cards, car loans and new mortgages get dearer. The one upside? Savings accounts finally pay a little more. In twenty twenty-two the Fed kept hiking while tech crashed, and prices only calmed later. Honestly? I think they're right, and I think tech gets worse before it gets better. I'd be wrong if inflation suddenly cools and the Fed blinks. So which hurts you more, higher prices or a weaker portfolio? That's the trade the Fed just made for you.",
+  "callouts": [
+    {
+      "at": "raise",
+      "big": "RATES UP",
+      "small": "Fed poised to hike"
+    },
+    {
+      "at": "inflation",
+      "big": "#1 WORRY",
+      "small": "for Fed officials"
+    },
+    {
+      "at": "mortgages",
+      "big": "DEARER",
+      "small": "cards, car loans, mortgages"
+    }
+  ],
+  "data": [
+    {
+      "at": "selling",
+      "kind": "stock",
+      "title": "US tech stocks",
+      "items": [
+        {
+          "value": -5,
+          "display": "SELLING OFF"
+        }
+      ]
+    },
+    {
+      "at": "pay",
+      "kind": "compare",
+      "title": "When rates rise",
+      "items": [
+        {
+          "label": "Loan costs",
+          "value": 100,
+          "display": "UP"
+        },
+        {
+          "label": "Savings rates",
+          "value": 60,
+          "display": "UP A LITTLE"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "care",
+      "text": "UNMOVED."
+    },
+    {
+      "at": "chain",
+      "text": "FOLLOW IT"
+    },
+    {
+      "at": "blinks",
+      "text": "BLINK?"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Federal Reserve Eccles Building",
+      "type": "gov",
+      "at": "Federal"
+    },
+    {
+      "q": "Federal Reserve board meeting",
+      "type": "gov",
+      "at": "Officials"
+    },
+    {
+      "q": "Nasdaq MarketSite Times Square",
+      "type": "place",
+      "at": "Tech"
+    },
+    {
+      "q": "New York Stock Exchange trading floor",
+      "type": "place",
+      "at": "Investors"
+    },
+    {
+      "q": "bread loaf supermarket shelf",
+      "type": "thing",
+      "at": "bread"
+    },
+    {
+      "q": "pension savings statement",
+      "type": "thing",
+      "at": "pension"
+    },
+    {
+      "q": "credit cards",
+      "type": "thing",
+      "at": "Credit"
+    },
+    {
+      "q": "car dealership lot",
+      "type": "thing",
+      "at": "car"
+    },
+    {
+      "q": "house keys sold sign",
+      "type": "thing",
+      "at": "mortgages"
+    },
+    {
+      "q": "piggy bank coins",
+      "type": "thing",
+      "at": "Savings"
+    }
+  ],
+  "yt_title": "The Fed is raising rates into a stock sell-off",
+  "caption": "Stocks are sliding and the Fed still wants higher rates. That's not a mistake, it's the plan.",
+  "description": "The Fed looks set to raise rates even with tech stocks getting hammered. Inflation is still the thing they fear most.\nYour loan gets dearer, your savings pay a bit more. Which would you rather they protect?",
+  "hashtags": [
+    "federalreserve",
+    "interestrates",
+    "inflation",
+    "techstocks",
+    "economy",
+    "stocks",
+    "mortgages"
+  ]
+}
