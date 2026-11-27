@@ -1,0 +1,136 @@
+{
+  "id": "140a281c412e",
+  "source": "The Guardian",
+  "headline": "A vocal cohort of tech leaders celebrates Huang’s Nvidia return, but others are keeping quiet",
+  "url": "https://www.theguardian.com/technology/2026/nov/26/jensen-huang-nvidia-tech",
+  "title_card": "Why are Apple, Google and Meta silent on Jensen Huang?",
+  "hook_type": "question",
+  "analysis_type": "follow_money",
+  "split": "pigeon",
+  "script": "Jensen Huang is back running Nvidia. So why are Apple, Google and Meta saying nothing? And the answer runs straight through your pension. On Monday, the phrase return of the king rippled across social media. Elon Musk and Sam Altman were among the tech bosses rejoicing. Some fans called Huang our Jesus. But the chiefs of Google, Meta and Apple have declined to weigh in. Follow the money and the split makes sense. Winner one is Huang. His loudest fans are also big customers. Musk and Altman buy Nvidia chips by the truckload, so cheering costs them nothing. Google, Apple and Meta design their own chips. They want to need Nvidia less, not more. Praise from them would sound like surrender. We've seen a comeback like this before. Steve Jobs walked back into Apple in nineteen ninety-seven, and rivals who shrugged regretted it. Then there's you. Nvidia and those three quiet giants sit near the top of a typical tracker fund. Their fight is your fight, whether you picked a side or not. Honestly? I think the silent three are hedging, not doubting. I'd be wrong if one of them praises him by Christmas. So who's playing it smarter, the cheerleaders or the quiet ones?",
+  "callouts": [
+    {
+      "at": "king",
+      "big": "THE KING",
+      "small": "Huang's return, Monday"
+    },
+    {
+      "at": "declined",
+      "big": "NO COMMENT",
+      "small": "Google, Meta, Apple"
+    },
+    {
+      "at": "nineteen",
+      "big": "1997",
+      "small": "Jobs returns to Apple"
+    }
+  ],
+  "data": [
+    {
+      "at": "weigh",
+      "kind": "compare",
+      "title": "Big Tech on Huang's return",
+      "items": [
+        {
+          "label": "Cheering (Musk, Altman)",
+          "value": 2,
+          "display": "2"
+        },
+        {
+          "label": "Silent (Google, Meta, Apple)",
+          "value": 3,
+          "display": "3"
+        }
+      ]
+    },
+    {
+      "at": "fund",
+      "kind": "big",
+      "title": "Tech giants in this fight",
+      "items": [
+        {
+          "label": "Nvidia + three silent rivals",
+          "display": "4"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "surrender",
+      "text": "SURRENDER?"
+    },
+    {
+      "at": "regretted",
+      "text": "REGRETTED"
+    },
+    {
+      "at": "hedging",
+      "text": "HEDGING."
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Jensen Huang",
+      "type": "person",
+      "at": "Jensen"
+    },
+    {
+      "q": "Apple Park",
+      "type": "entity",
+      "at": "Apple"
+    },
+    {
+      "q": "Nvidia headquarters",
+      "type": "entity",
+      "at": "Monday"
+    },
+    {
+      "q": "Elon Musk",
+      "type": "person",
+      "at": "Elon"
+    },
+    {
+      "q": "Sam Altman",
+      "type": "person",
+      "at": "Altman"
+    },
+    {
+      "q": "Google",
+      "type": "entity",
+      "at": "Google"
+    },
+    {
+      "q": "Meta Platforms headquarters",
+      "type": "entity",
+      "at": "Meta"
+    },
+    {
+      "q": "Nvidia GPU chip",
+      "type": "thing",
+      "at": "chips"
+    },
+    {
+      "q": "Steve Jobs",
+      "type": "person",
+      "at": "Steve"
+    },
+    {
+      "q": "pension savings statement",
+      "type": "thing",
+      "at": "tracker"
+    }
+  ],
+  "yt_title": "Jensen Huang is back and Apple, Google, Meta went quiet",
+  "caption": "Musk and Altman are cheering Huang's return. Apple, Google and Meta haven't said a word. That silence tells you plenty.",
+  "description": "Huang's back at Nvidia and half of Silicon Valley is celebrating. Google, Meta and Apple are keeping their mouths shut.\nI reckon they're hedging, not doubting. Cheerleaders or quiet ones, who's playing it smarter?",
+  "hashtags": [
+    "jensenhuang",
+    "nvidia",
+    "apple",
+    "google",
+    "meta",
+    "ai",
+    "tech"
+  ]
+}
