@@ -1,0 +1,45 @@
+{
+  "id": "0b6e4500df56",
+  "source": "CNBC",
+  "headline": "Trump demands probe into ‘record setting error’ after third-quarter GDP data gets massive revision higher",
+  "url": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
+  "title_card": "Why does Trump want strong growth numbers investigated?",
+  "hook_type": "consequence",
+  "analysis_type": "myth",
+  "split": "maze",
+  "script": "Donald Trump just got great economic news. And he wants it investigated. The reason matters more for your mortgage than for his polls. The government revised its third-quarter growth figures massively higher. Trump called it a record setting error and said it should be immediately investigated. Most people will read this as a political spat over a statistic. I don't think it is. Here's the myth. A bigger growth number sounds good for everyone. It isn't, if you borrow money. Strong growth tells the central bank the economy can handle high interest rates. So the stronger the official data, the harder it gets to argue for cuts. That's the part markets care about. And this isn't new. Last year Trump fired the head of the jobs statistics agency after a jobs report he disputed. Honestly? My worry is trust, not politics. Bond traders price enormous sums off these releases. If they start doubting the data, they demand extra return for the uncertainty. That can push up the rate on your loan and your credit card. What would prove me wrong? A quiet review that confirms the figure, and markets shrugging it off. So, do you still trust the official numbers? Your borrowing costs are betting that you do.",
+  "callouts": [
+    {"at": "third-quarter", "big": "Q3 GDP", "small": "revised massively higher"},
+    {"at": "cuts", "big": "NO CUTS?", "small": "strong data, high rates"},
+    {"at": "fired", "big": "FIRED", "small": "jobs data chief, last year"},
+    {"at": "loan", "big": "YOUR RATE", "small": "loans and credit cards"}
+  ],
+  "data": [
+    {"at": "revised", "kind": "big", "title": "Third-quarter GDP", "items": [{"label": "revised massively higher", "display": "Q3 ↑"}]}
+  ],
+  "quotes": [
+    {"at": "called", "name": "Donald Trump", "platform": "statement", "text": "record setting error"},
+    {"at": "Most", "name": "Donald Trump", "platform": "statement", "text": "immediately investigated"}
+  ],
+  "punch": [
+    {"at": "myth", "text": "THE MYTH"},
+    {"at": "trust", "text": "IT'S TRUST"},
+    {"at": "wrong", "text": "PROVE ME WRONG"}
+  ],
+  "visuals": [
+    {"q": "Donald Trump official portrait", "type": "person", "at": "Donald"},
+    {"q": "house keys sold sign", "type": "thing", "at": "mortgage"},
+    {"q": "US Department of Commerce building", "type": "gov", "at": "government"},
+    {"q": "Trump speaking at White House event", "type": "gov", "at": "Trump"},
+    {"q": "Federal Reserve Eccles Building", "type": "gov", "at": "central"},
+    {"q": "stock market trading screen", "type": "thing", "at": "markets"},
+    {"q": "US Department of Labor building", "type": "gov", "at": "jobs"},
+    {"q": "US Treasury bond certificate", "type": "thing", "at": "Bond"},
+    {"q": "credit card close up", "type": "thing", "at": "credit"},
+    {"q": "dollar bills stack", "type": "thing", "at": "borrowing"}
+  ],
+  "yt_title": "Trump wants a strong GDP number investigated. Here's why",
+  "caption": "Growth got revised way up and Trump called it an error. The bit that matters is what it does to your borrowing costs.",
+  "description": "Q3 GDP got a big upward revision and Trump says it's a record setting error that should be investigated.\nStrong growth usually means rates stay high, and shaky trust in the data can cost borrowers too. Do you still believe the official numbers?",
+  "hashtags": ["trump", "gdp", "economy", "interestrates", "inflation", "business", "breakingnews"]
+}
