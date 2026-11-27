@@ -1,0 +1,130 @@
+{
+  "id": "30ad4194994a",
+  "source": "FT",
+  "headline": "The Ellisons’ debt-fuelled takeover of Hollywood",
+  "url": "https://www.ft.com/content/627323de-7ad0-4600-97c6-daac931c7ee1?syn-25a6b1a6=1",
+  "title_card": "Why is Larry Ellison's family borrowing $87bn for Hollywood?",
+  "hook_type": "consequence",
+  "analysis_type": "myth",
+  "split": "parkour",
+  "script": "Larry Ellison's family just bet Hollywood on borrowed money. Not cash. And some of that risk could end up with you. The billionaire family has stacked up eighty-seven billion dollars in obligations for its Hollywood takeover. It has reportedly pushed credit markets to their limits. Here's the myth. Most people see a billionaire and assume a bottomless wallet. Larry Ellison co-founded Oracle, so surely he just writes a cheque? Not at this size. Rich families rarely risk their own fortune on a deal like this. They borrow against what they're buying, and hope it earns enough to cover the bill. Put the number in human terms. Paying back one billion a year would take eighty-seven years. We've seen this film before. The big debt-fuelled buyouts of the late nineteen eighties were built the same way, and plenty defaulted when the loans came due. So where do you fit? Debt like this gets sold on to bond funds, and some of those sit inside pensions. Soak up that much lending, and other borrowers can end up paying more. Honestly? I think your streaming bill goes up to help service this. If subscriptions get cheaper next year, call me wrong. So is this a genius move, or a very expensive gamble?",
+  "callouts": [
+    {
+      "at": "borrowed",
+      "big": "BORROWED",
+      "small": "not cash"
+    },
+    {
+      "at": "limits",
+      "big": "MAXED OUT",
+      "small": "credit markets"
+    },
+    {
+      "at": "nineteen",
+      "big": "LATE 1980s",
+      "small": "the buyout boom"
+    }
+  ],
+  "data": [
+    {
+      "at": "obligations",
+      "kind": "big",
+      "title": "Ellison family obligations",
+      "items": [
+        {
+          "label": "for the Hollywood takeover",
+          "display": "$87bn"
+        }
+      ]
+    },
+    {
+      "at": "years",
+      "kind": "big",
+      "title": "Paying back $1bn a year",
+      "items": [
+        {
+          "label": "years to clear $87bn",
+          "display": "87"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "myth",
+      "text": "THE MYTH"
+    },
+    {
+      "at": "defaulted",
+      "text": "DEFAULTED."
+    },
+    {
+      "at": "gamble",
+      "text": "GAMBLE?"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Larry Ellison",
+      "type": "person",
+      "at": "Larry"
+    },
+    {
+      "q": "Hollywood Sign",
+      "type": "place",
+      "at": "Hollywood"
+    },
+    {
+      "q": "David Ellison",
+      "type": "person",
+      "at": "family"
+    },
+    {
+      "q": "dollar bills stack",
+      "type": "thing",
+      "at": "dollars"
+    },
+    {
+      "q": "Oracle Corporation",
+      "type": "entity",
+      "at": "Oracle"
+    },
+    {
+      "q": "film studio lot",
+      "type": "thing",
+      "at": "buying"
+    },
+    {
+      "q": "New York Stock Exchange trading floor",
+      "type": "place",
+      "at": "buyouts"
+    },
+    {
+      "q": "bond certificate",
+      "type": "thing",
+      "at": "bond"
+    },
+    {
+      "q": "pension savings statement",
+      "type": "thing",
+      "at": "pensions"
+    },
+    {
+      "q": "television remote streaming",
+      "type": "thing",
+      "at": "streaming"
+    }
+  ],
+  "yt_title": "Larry Ellison's family took on $87bn to buy into Hollywood",
+  "caption": "Larry Ellison's family didn't pay cash for Hollywood. They piled up $87bn in obligations, and that debt has to land somewhere.",
+  "description": "The Ellisons have stacked up $87bn in obligations on their Hollywood takeover, apparently enough to push credit markets to the limit.\nMy guess is streaming bills end up paying for it. Genius move or expensive gamble, which side are you on?",
+  "hashtags": [
+    "larryellison",
+    "ellison",
+    "hollywood",
+    "debt",
+    "oracle",
+    "business",
+    "stocks"
+  ]
+}
