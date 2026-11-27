@@ -1,0 +1,42 @@
+{
+  "id": "1266bb9606f6",
+  "source": "BBC",
+  "headline": "Musk's plan to send a million SpaceX data satellites into space approved",
+  "url": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
+  "title_card": "Elon Musk just got a million AI satellites approved",
+  "opener": "statement",
+  "hook_type": "name_number",
+  "analysis_type": "scale",
+  "length": 60,
+  "split": "moon",
+  "script": "Elon Musk just got one million satellites approved. Everyone thinks this is a space story. It's really about your electricity bill. Musk's plan to put a million SpaceX data satellites into orbit has been approved. The network is called Starmind. The pitch is simple. AI needs enormous amounts of computing power. Starmind aims to be the cheapest, most energy-efficient way to supply it. Now picture the scale. A million isn't a constellation. It's a city in the sky. Launch one every single minute, day and night, and it still takes almost two years. That's why I'm sceptical about the timeline, not the idea. Here's where your money comes in. On the ground, AI data centres burn through power and water. Plenty of people blame that hunger for rising household energy bills. Every server moved into orbit is one less competing with your kettle. My bet? The first winners are SpaceX's private investors, long before this saves you a penny. What would change my mind? Real launches at serious scale within a couple of years. So is this the end of AI hogging the grid, or just a very expensive sky? Musk is betting it's the fix.",
+  "callouts": [
+    {"at": "Starmind", "big": "STARMIND", "small": "SpaceX data satellites"},
+    {"at": "energy-efficient", "big": "LESS POWER", "small": "the Starmind pitch"},
+    {"at": "bills", "big": "YOUR BILL", "small": "AI is power hungry"}
+  ],
+  "data": [
+    {"at": "picture", "kind": "big", "title": "SpaceX data satellites approved", "items": [{"label": "in the Starmind plan", "display": "1,000,000"}]},
+    {"at": "minute", "kind": "big", "title": "One launch every minute", "items": [{"label": "days to reach a million", "display": "694"}]}
+  ],
+  "punch": [
+    {"at": "sceptical", "text": "SCEPTICAL"},
+    {"at": "kettle", "text": "YOUR KETTLE"},
+    {"at": "investors", "text": "INVESTORS FIRST"}
+  ],
+  "visuals": [
+    {"q": "Elon Musk", "type": "person", "at": "Elon"},
+    {"q": "satellite in orbit above Earth", "type": "thing", "at": "space"},
+    {"q": "electricity meter", "type": "thing", "at": "electricity"},
+    {"q": "SpaceX", "type": "entity", "at": "SpaceX"},
+    {"q": "data center server racks", "type": "thing", "at": "computing"},
+    {"q": "Falcon 9 rocket launch", "type": "thing", "at": "Launch"},
+    {"q": "power lines pylon", "type": "thing", "at": "power"},
+    {"q": "electric kettle", "type": "thing", "at": "kettle"},
+    {"q": "Elon Musk SpaceX", "type": "person", "at": "Musk"}
+  ],
+  "yt_title": "Elon Musk wants a million AI satellites. It's approved",
+  "caption": "Musk's Starmind plan for a million SpaceX data satellites just got approved. The real story is AI's power bill.",
+  "description": "SpaceX's Starmind plan, a million data satellites to run AI up in orbit, has been approved.\nAt one launch a minute that's nearly two years of rockets. Genius fix for AI's power problem or a very expensive sky?",
+  "hashtags": ["elonmusk", "spacex", "ai", "satellites", "datacenters", "tech", "business"]
+}
