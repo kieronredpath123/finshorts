@@ -1891,13 +1891,21 @@
     "checked_at": "2026-11-27T15:39:18+00:00"
   },
   "1266bb9606f6": {
-    "at": "2026-11-27T16:26:06+00:00",
+    "at": "2026-11-27T16:56:10+00:00",
     "visibility": "public",
     "platforms": [
       "tiktok"
     ],
-    "request_id": "d88601f5934947558587a6da9673df0a",
-    "status": "scheduled",
-    "results": []
+    "request_id": "70b268d236284f75aa8f64e09d81e225",
+    "status": "completed",
+    "results": [
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7712895800556260647",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7712895800556260647",
+        "error_message": null
+      }
+    ]
   }
 }
