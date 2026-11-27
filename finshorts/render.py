@@ -23,6 +23,8 @@ XFADE = 0.0                   # hard cut on the word (Kieron prefers a static sw
 MIN_DUR = 61.0         # TikTok Creator Rewards needs videos over 60s
 SPLIT_TOP = 1040        # split-screen experiment: photo story above this line, the game below it
 SPLIT_CROP = 380        # which 1040px band of the normal 1920px frame the top half shows (faces sit mid-frame)
+PACE_SEG = (1.3, 2.4)   # fast pace (Kieron 2026-11-27): a new picture every ~1.3-2.4s instead of 1.8-3.4s
+PACE_REFRAME = 2.0      # ...and any picture held this long or longer jump-zooms in on a word mid-shot (a creator-style punch-in)
 SHORT_DUR = (34.0, 46.0)  # TikTok length test (Kieron 2026-11-19): "length": 40 scripts land in this window
 
 
@@ -35,6 +37,9 @@ STYLES = [
     {"name": "lilac", "accent": "#B388FF", "cap_y": 1260, "case": "upper", "hl": "box",       "title": "panel", "grade": "none", "weight": "ExtraBold"},
 ]
 ST = dict(STYLES[0])
+NUMWORD = re.compile(r"\d|^(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|thirty|"
+                     r"forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand|million|billion|trillion|percent|"
+                     r"half|double|triple|doubled|tripled|quadrupled)$")
 
 # ASMR experiment (Kieron, 2026-11-16): same stories and rules, but a soft close-mic voice with a breath between
 # sentences, a quiet rain-like bed, slow dissolves between longer-held pictures and soft lowercase captions.
@@ -205,6 +210,8 @@ def caption_layer(ws, active, accent):
         f = fa if i == active else fn
         l, tp, r, bt = f.getbbox(t, stroke_width=sw, anchor="ls")
         fill = (255, 255, 255)
+        if ST.get("num_hl") and NUMWORD.search(raw[i].lower()):
+            fill = accent   # fast pace: money/number words always stand out in the accent colour
         if i == active and hl == "color":
             fill = accent
         elif i == active and hl == "box":
@@ -449,14 +456,19 @@ class VideoBg:
             pass
 
 
-def kb_frame(img, p, mode, punch=0.0, zoom=0.06):
-    """Ken Burns crop. p in [0,1]; punch adds a quick zoom-in settle right after a cut."""
+def kb_frame(img, p, mode, punch=0.0, zoom=0.06, extra=0.0, focus_y=None):
+    """Ken Burns crop. p in [0,1]; punch adds a quick zoom-in settle right after a cut; extra is a held jump-zoom
+    (fast pace) about focus_y (a y in the 1920px output frame, e.g. the middle of the split-screen photo band)."""
     tw, th = img.size
-    z = 1.0 + zoom * (p if mode % 2 == 0 else 1 - p) + 0.07 * punch
+    z = 1.0 + zoom * (p if mode % 2 == 0 else 1 - p) + 0.07 * punch + extra
     cw, ch = int(tw / z), int(th / z)
     pan = 0.0  # no sideways drift
     cx = (tw - cw) / 2 + pan
     cy = (th - ch) / 2
+    if focus_y is not None and z > 1.0:
+        fy = focus_y / H * th          # keep the point at focus_y fixed on screen while zooming about it
+        cy = fy - (focus_y / H) * ch
+        cy = max(0, min(cy, th - ch))
     box = (int(max(0, min(cx, tw - cw))), int(cy), int(max(0, min(cx, tw - cw))) + cw, int(cy) + ch)
     return img.crop(box).resize((W, H), Image.BILINEAR)
 
@@ -534,6 +546,7 @@ def render(script_path, channel_name):
     fmt = sc.get("format") or "standard"
     asmr = fmt == "asmr"
     ST = pick_style(channel_name, vid, fmt)
+    ST["num_hl"] = fmt != "asmr" and sc.get("pace", ch.get("pace", True)) is not False
     accent = ST["accent_rgb"]
     print(f"[{vid}] format: {fmt}, style: {ST['name']}")
     OUT.mkdir(parents=True, exist_ok=True)
@@ -543,47 +556,63 @@ def render(script_path, channel_name):
     rate = av.get("rate") or ch.get("rate", "+0%")
     tkw = {"pitch": av["pitch"], "volume": av["volume"], "gap": av["gap"]} if asmr else {}
     voice = av.get("voice") or ch["voice"]
-    words = tts.synthesize(sc["script"], voice, rate, work, **tkw)
-    dur = min(tts.duration(work) + 0.4, words[-1]["e"] + 0.25) if words else tts.duration(work) + 0.4
+    # fast pace (Kieron 2026-11-27): a quicker voice with the dead air between sentences cut out
+    pace = not asmr and sc.get("pace", ch.get("pace", True)) is not False
+    if pace and not av:
+        rate = ch.get("pace_rate", "+14%")
+
+    def speak(r):
+        ws = tts.synthesize(sc["script"], voice, r, work, **tkw)
+        if pace and ws and not os.environ.get("FINSHORTS_FAKE_TTS"):
+            ws = tts.tighten(ws, work)
+        # retention: the voice starts on frame one, no lead-in silence (trimmed here, before the length check,
+        # so a video can't slip under 61s after it passed: that left ae5493d15244 failing at 61.0s on 27 Nov)
+        if ws and not asmr and ws[0]["s"] > 0.05 and not os.environ.get("FINSHORTS_FAKE_TTS"):
+            lead = round(ws[0]["s"] - 0.02, 3)
+            tmp = work.with_name(work.stem + "_trim.mp3")
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{lead}", "-i", str(work), "-c:a", "libmp3lame",
+                            "-q:a", "2", str(tmp)], check=True)
+            tmp.replace(work)
+            for w in ws:
+                w["s"] = max(0.0, w["s"] - lead)
+                w["e"] = max(0.0, w["e"] - lead)
+            print(f"  trimmed {lead:.2f}s of silence before the first word")
+        d = min(tts.duration(work) + 0.4, ws[-1]["e"] + 0.25) if ws else tts.duration(work) + 0.4
+        return ws, d
+
+    words, dur = speak(rate)
     short = int(sc.get("length") or 0) and int(sc.get("length")) < 60
     lo, hi = SHORT_DUR if short else (MIN_DUR, None)
-    if dur < lo or (hi and dur > hi):
-        # re-voice just enough to land in the window: slow down (at most -12%) or, for a 40s cut, speed up (at most +20%)
+    # fast pace: a long script is sped up (to about 66s) rather than left dragging past 70s
+    soft_hi = None if (short or not pace) else 70.0
+    for _ in range(2):
+        if not (dur < lo or (hi and dur > hi) or (soft_hi and dur > soft_hi)):
+            break
+        # re-voice just enough to land in the window: slow down (at most -12%) or speed up (at most +20%)
         cur = int(rate.rstrip("%"))
-        goal = lo + 0.8 if dur < lo else hi - 1.0
+        goal = lo + 0.8 if dur < lo else (hi - 1.0 if hi else 66.0)
         need = (1 + cur / 100) * dur / goal - 1
         new = int(need * 100) + (1 if dur > goal else -1)
         new = max(-12, min(cur - 1, new)) if dur < lo else min(20, max(cur + 1, new))
+        if new == cur:
+            break
         rate = f"{new:+d}%"
-        print(f"  audio {dur:.1f}s is outside {lo:.0f}-{hi or 'any'}s, re-voicing at rate {rate}")
-        words = tts.synthesize(sc["script"], voice, rate, work, **tkw)
-        dur = tts.duration(work) + 0.4
-    # retention: the voice starts on frame one, no lead-in silence
-    if words and not asmr and words[0]["s"] > 0.05 and not os.environ.get("FINSHORTS_FAKE_TTS"):
-        lead = round(words[0]["s"] - 0.02, 3)
-        tmp = work.with_name(work.stem + "_trim.mp3")
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{lead}", "-i", str(work), "-c:a", "libmp3lame",
-                        "-q:a", "2", str(tmp)], check=True)
-        tmp.replace(work)
-        for w in words:
-            w["s"] = max(0.0, w["s"] - lead)
-            w["e"] = max(0.0, w["e"] - lead)
-        dur -= lead
-        print(f"  trimmed {lead:.2f}s of silence before the first word")
+        print(f"  audio {dur:.1f}s is outside {lo:.0f}-{hi or soft_hi or 'any'}s, re-voicing at rate {rate}")
+        words, dur = speak(rate)
     # cut right after the last word so the loop back to the hook is tight
     if words:
         dur = min(dur, words[-1]["e"] + 0.25)
     if dur < lo:
         raise RuntimeError(f"video would be {dur:.1f}s, under the {lo:.0f}s minimum; script too short")
     if hi and dur > hi + 2:
-        raise RuntimeError(f"40s cut would be {dur:.1f}s, over {hi:.0f}s; script too long (aim for 110-125 words)")
+        raise RuntimeError(f"40s cut would be {dur:.1f}s, over {hi:.0f}s; script too long (aim for 115-135 words)")
     if asmr and not os.environ.get("FINSHORTS_FAKE_TTS"):
         tts.soften(work)
     if fmt == "whiteboard":
         return render_whiteboard(sc, ch, channel_name, words, dur, work)
 
     # backgrounds: cut on phrase boundaries in the narration; each visual appears when it is mentioned
-    seg_min, seg_max = ST.get("seg", (SEG_MIN, SEG_MAX))
+    seg_min, seg_max = ST.get("seg", PACE_SEG if pace else (SEG_MIN, SEG_MAX))
     xfade = ST.get("xfade", XFADE)
     starts = plan_segments(words, dur, seg_min, seg_max)
     nseg = len(starts)
@@ -607,7 +636,7 @@ def render(script_path, channel_name):
             # hold it past 1s (TikTok's cover frame) instead of the usual fast opening cut
             starts = [0.0] + [s for s in starts[1:] if s >= 1.8]
             nseg = len(starts)
-    groups, vis, used_urls, credits = visuals.fetch_groups(queries, nseg, seen + lineup_urls)
+    groups, vis, used_urls, credits = visuals.fetch_groups(queries, nseg, seen + lineup_urls, per_max=6 if pace else 4)
     credits = list(dict.fromkeys(lineup_credits + credits))
     write_json(sd / "images_used.json", (seen + lineup_urls + used_urls)[-3000:])
     prepped = {}
@@ -712,6 +741,28 @@ def render(script_path, channel_name):
         if lineup is not None:
             bgs[0] = prep(lineup)
         print("  cuts at: " + ", ".join(f"{x:.1f}" for x in starts))
+
+    # fast pace: a held picture jump-zooms in on a word start near its middle, so the frame changes every ~1s
+    reframes = {}
+    if pace:
+        wstarts = [w["s"] for w in words]
+        for i, st in enumerate(starts):
+            en = starts[i + 1] if i + 1 < len(starts) else dur
+            if en - st < PACE_REFRAME:
+                continue
+            if bgs[i].info.get("logo") or bgs[i].info.get("video") or (i == 0 and lineup is not None):
+                continue
+            # one punch-in per ~1.4s held (at most 2), each on a word start, so a scarce-picture video still moves
+            n = min(2, round((en - st) / 1.4) - 1)
+            n = max(n, 1)
+            picks = []
+            for k in range(1, n + 1):
+                aim = st + (en - st) * k / (n + 1)
+                opts = [x for x in wstarts if st + 0.7 <= x <= en - 0.6 and all(abs(x - p) >= 0.8 for p in picks)]
+                if opts:
+                    picks.append(min(opts, key=lambda x: abs(x - aim)))
+            if picks:
+                reframes[i] = sorted(picks)
 
     # layers
     vig = vignette()
@@ -844,7 +895,13 @@ def render(script_path, channel_name):
         seg = max(0, bisect.bisect_right(starts, t + xfade / 2) - 1)
         since = t - starts[seg]
         # frame one moves: a fast zoom that settles in the first 0.4s, so the opening never looks like a still
-        punch = 2.0 * max(0.0, 1 - t / 0.4) ** 2 if framed and seg == 0 and lineup is None else 0.0
+        punch = 2.0 * max(0.0, 1 - t / 0.4) ** 2 if (framed or pace) and seg == 0 and lineup is None else 0.0
+        zoom_extra = 0.0
+        if pace and seg > 0 and not bgs[seg].info.get("logo"):
+            punch = max(punch, 1.2 * max(0.0, 1 - since / 0.22) ** 2)   # every cut lands with a quick zoom settle
+        hit_ = [x for x in reframes.get(seg, ()) if t >= x]
+        if hit_:   # jump-zoom: 1.14x, then 1.26x, each snapping in with a tiny overshoot
+            zoom_extra = 0.14 * len(hit_) + 0.07 * max(0.0, 1 - (t - hit_[-1]) / 0.16) ** 2
         frame = None
         if bgs[seg].info.get("video"):
             if seg not in players:
@@ -854,7 +911,8 @@ def render(script_path, channel_name):
             frame = players[seg].next()
         if frame is None:
             frame = kb_frame(bgs[seg], seg_progress(starts, seg, t, dur), 0 if starts[seg] < 5.0 else seg, punch,
-                             0.10 if starts[seg] < 5.0 else 0.06)
+                             (0.10 if starts[seg] < 5.0 else 0.06) * (1.5 if pace else 1.0), zoom_extra,
+                             SPLIT_CROP + SPLIT_TOP * 0.3 if (game is not None and pace) else None)
         if xfade > 0 and seg > 0 and t < starts[seg] + xfade / 2:  # eased crossfade centred on the cut word
             a = (t - (starts[seg] - xfade / 2)) / xfade
             a = a * a * (3 - 2 * a)
@@ -900,10 +958,13 @@ def render(script_path, channel_name):
             top = max(170, min(300, ST.get("cap_y", CAP_Y) - 130 - lay.height))
             frame.alpha_composite(lay, ((W - lay.width) // 2, top))
         if t < 3.4 and not card_on:
-            pop = 1.0
-            lay = title if pop >= 1 else title.resize((max(1, int(title.width * (0.85 + 0.15 * pop))),
-                                                       max(1, int(title.height * (0.85 + 0.15 * pop)))))
-            frame.alpha_composite(lay, ((W - lay.width) // 2, 230 - (lay.height - title.height) // 2))
+            # fast pace: the question slams in (starts 25% big and snaps down in 0.15s) instead of just sitting there
+            k = 1.0 + 0.25 * max(0.0, 1 - t / 0.15) ** 2 if pace else 1.0
+            lay = title if k <= 1.0 else title.resize((int(title.width * k), int(title.height * k)))
+            # split screen + fast pace: the question sits low in the photo band, just above the captions, so it no
+            # longer covers the famous face's eyes in the hook (it used to sit at y=230, right across them)
+            ty = SPLIT_TOP - 120 - title.height if (pace and game is not None) else 230
+            frame.alpha_composite(lay, ((W - lay.width) // 2, ty - (lay.height - title.height) // 2))
         for s, e, lay in ([] if card_on else callouts):
             if s <= t < e:
                 q = 1.0 if s == 0 else min(1, (t - s) / 0.15)
@@ -929,7 +990,15 @@ def render(script_path, channel_name):
                 cap_cache.clear() if len(cap_cache) > 8 else None
                 cap_cache[key] = caption_layer(c, active, accent)
             lay = cap_cache[key]
-            frame.alpha_composite(lay, (0, ST.get("cap_y", CAP_Y) - lay.height // 2))
+            age = t - c[0]["s"]
+            if pace and age < 0.12:
+                # fast pace: each caption chunk pops in (small -> slight overshoot -> settle) instead of appearing flat
+                q = age / 0.12
+                k = 0.72 + 0.28 * (1 + 2.2 * (q - 1) ** 3 + 1.2 * (q - 1) ** 2)
+                lay = lay.resize((max(1, int(lay.width * k)), max(1, int(lay.height * k))))
+                frame.alpha_composite(lay, ((W - lay.width) // 2, ST.get("cap_y", CAP_Y) - lay.height // 2))
+            else:
+                frame.alpha_composite(lay, (0, ST.get("cap_y", CAP_Y) - lay.height // 2))
 
         proc.stdin.write(frame.convert("RGB").tobytes())
     proc.stdin.close()

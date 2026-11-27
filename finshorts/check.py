@@ -143,7 +143,7 @@ def check(path, ch="finance"):
     low = script.lower().replace("’", "'")
     n = len(script.split())
     length = sc.get("length")
-    lo, hi = (110, 125) if length == 40 else (185, 210)
+    lo, hi = (110, 135) if length == 40 else (195, 230)   # fast pace (27 Nov): quicker voice, so aim 200-230 words
     if not lo <= n <= hi:
         errors.append(f"script is {n} words; needs {lo}-{hi}" + (" (length 40)" if length == 40 else ""))
     if SIGN_OFF in low or "follow for tomorrow" in low:

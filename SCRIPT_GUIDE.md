@@ -28,8 +28,8 @@ and losers), never about whether he is right.
 - **Never invent a link.** They must be named in the headline or summary of this candidate. No made-up quotes, no
   "Trump will be furious", no dragging them into a story they aren't in. The market angle rule still applies.
 
-## Structure (185–210 words, must run past 61 seconds)
-The renderer refuses to post anything under 61s (it slows the voice slightly first), so never go under 185 words.
+## Structure (200–230 words, must run past 61 seconds)
+The renderer refuses to post anything under 61s (it slows the voice slightly first), so never go under 200 words.
 1. **Hook (≤8 words, first 2 seconds). Make it super catchy.** The single most surprising number, name or claim in
    the story, not the headline. Lead with a famous name when there is one ("Jensen Huang just did it again.").
    Tension, stakes, curiosity; never clickbait that the facts don't back up.
@@ -100,10 +100,20 @@ the photo for the first 3 seconds except the title-card question.
 - No warm-up of any kind: never start with "So", "Today", "Let's talk about", "In this video", "Here's the thing",
   "Okay", "Breaking". The first word is the name.
 - Tight all the way through: max 14 words a sentence, a new beat every ~5 seconds, and cut any sentence that
-  doesn't add a fact, a reason, a consequence or the take. Word count still 185–210 (the video must pass 61s),
+  doesn't add a fact, a reason, a consequence or the take. Word count still 200–230 (the video must pass 61s),
   so spend the words on substance, not padding.
 - The renderer handles the rest: the voice starts on frame one, the question title is on screen from frame one,
   and the opening 5 seconds cut roughly every 1.2s with a slightly stronger push-in.
+
+## Fast pace (Kieron 2026-11-27: "more entertaining, faster pace")
+The renderer now speaks faster (+14%) and cuts the dead air between sentences, changes the picture every ~1.3-2.4s
+(a held picture jump-zooms in mid-shot), lands every cut with a quick zoom, slams the title in and pops each caption
+in, with number words in the accent colour. Because the voice is quicker, scripts are **200–230 words** so videos
+still pass 61s. Write for that speed:
+- Short, spoken sentences: 6-12 words is the sweet spot, never over 14. One idea each.
+- No filler or throat-clearing anywhere ("Now,", "So here's", "Let's", "It's worth noting", "Interestingly").
+- A new beat every ~4 seconds: a number, a twist, a "but", a question, a take. If a sentence only restates, cut it.
+- Name visuals generously (6-10, each with its own `at` word), because more cuts need more different pictures.
 
 ## Face-first opening (TEST from 2026-11-16, judge after 3-4 TikToks)
 TikTok data: a bare-number opener ("One hundred and sixty five thousand people...") lost 52% of viewers by second 2
@@ -253,9 +263,9 @@ plus 07:00 from 30 Nov). TikTok loses about half its viewers by second 2 with th
 `python run.py plan` prints `length=40` or `length=60` on TikTok-only slots while Kieron's one-month length test runs
 (see `state/finance/experiments.json` → `length_test`). Always copy it into the script as `"length": 40` or `"length": 60`,
 because that tag is how the report compares the two. No `length=` printed (a slot shared with YouTube, or after
-the test ends) means a normal 185–210 word video with no `length` field.
-- `length=60`: a normal video, exactly as above (185–210 words, past 61s).
-- `length=40`: **110–125 words** (the renderer aims for 34–46 seconds and refuses anything far outside it). Same rules
+the test ends) means a normal 200–230 word video with no `length` field.
+- `length=60`: a normal video, exactly as above (200–230 words, past 61s).
+- `length=40`: **115–135 words** (the renderer aims for 34–46 seconds and refuses anything far outside it). Same rules
   as every video: famous name in the first words, `title_card` = payoff question, curiosity gap by second 4, facts
   only, all four analysis ingredients, hook and analysis-angle rotation, loop ending. Compress, don't skip: hook + gap
   (2 sentences), the fact (1–2), then at least half the words on the analysis (money-for-you line, one piece of
@@ -273,7 +283,7 @@ slow dissolves and soft lowercase captions. Write it so it sounds natural in a w
   company results, deals and IPOs, rates, inflation, prices, jobs, debt, crypto, a CEO's decision moving a company.
   No art, culture, sport or world stories even if they have a money angle. If no strong finance candidate is
   available, write a standard video instead and let the next slot pick up the ASMR one.
-- **140–165 words** (not 185–210). The voice is slower and pauses after every sentence, so this still runs ~65–75s.
+- **140–165 words** (not 200–230). The voice is slower and pauses after every sentence, so this still runs ~65–75s.
 - **Calm, close, unhurried.** Like telling one friend something interesting late at night. Short sentences, one idea
   each, because every full stop becomes a pause. No exclamation marks, no shouty words ("SHOCKING", "insane").
 - **Hook still lands in the first sentence**: famous name first, then the stakes, said quietly

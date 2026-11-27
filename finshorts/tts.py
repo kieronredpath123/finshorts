@@ -159,3 +159,50 @@ def duration(path):
     out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                           "-of", "csv=p=0", str(path)], capture_output=True, text=True, check=True)
     return float(out.stdout.strip())
+
+
+def tighten(words, mp3_path, sentence_gap=0.16, comma_gap=0.08, word_gap=0.05):
+    """Fast pace (Kieron 2026-11-27, "faster pace"): cut the dead air edge-tts leaves between sentences and words,
+    so the delivery runs on like a real creator's edit. Only silence is removed: a gap is shortened only where the
+    audio in it is actually quiet, and a little air is kept on both sides so no word is clipped."""
+    import numpy as np
+    sr = 24000
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(mp3_path), "-f", "s16le", "-ac", "1", "-ar", str(sr), "-"],
+                         capture_output=True, check=True).stdout
+    pcm = np.frombuffer(raw, np.int16)
+    keep_after, keep_before = 0.06, 0.03   # air kept after a word ends / before the next starts
+    cuts = []   # (start_sample, end_sample) to remove
+    for i in range(len(words) - 1):
+        gs, ge = words[i]["e"], words[i + 1]["s"]
+        w = words[i]["w"]
+        want = sentence_gap if re.search(r"[.!?]$", w) else comma_gap if re.search(r"[,;:]$", w) else word_gap
+        gap = ge - gs
+        if gap <= want + 0.04:
+            continue
+        a = int((gs + keep_after) * sr)
+        b = int((ge - keep_before) * sr)
+        remove = gap - want
+        b = min(b, a + int(remove * sr))
+        if b - a < int(0.03 * sr) or b > pcm.size:
+            continue
+        seg = pcm[a:b].astype(np.float32)
+        if seg.size and np.sqrt(np.mean(seg ** 2)) > 600:   # not silence (word tail/breath): leave it alone
+            continue
+        cuts.append((a, b))
+    if not cuts:
+        return words
+    pieces, prev = [], 0
+    for a, b in cuts:
+        pieces.append(pcm[prev:a])
+        prev = b
+    pieces.append(pcm[prev:])
+    out, ci, shift = [], 0, 0.0
+    for w in words:
+        while ci < len(cuts) and cuts[ci][1] <= int(w["s"] * sr) + 1:
+            shift += (cuts[ci][1] - cuts[ci][0]) / sr
+            ci += 1
+        out.append({**w, "s": max(0.0, w["s"] - shift), "e": max(0.0, w["e"] - shift)})
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ac", "1", "-ar", str(sr), "-i", "-",
+                    "-c:a", "libmp3lame", "-q:a", "2", str(mp3_path)], input=np.concatenate(pieces).tobytes(), check=True)
+    print(f"  fast pace: cut {sum(b - a for a, b in cuts) / sr:.1f}s of dead air from {len(cuts)} pauses")
+    return out

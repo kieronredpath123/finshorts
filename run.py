@@ -57,10 +57,10 @@ def main():
                 print(f"SPLIT TEST: add \"split\": \"{pl['split']}\" to the script (story on top, game below). "
                       "Nothing else changes: write the script exactly as usual.")
             if pl.get("length") and pl["length"] < 60 and pl["platforms"] and not pl["filled_by"]:
-                print(f"LENGTH TEST: this video is a {pl['length']}-second TikTok cut. Write 110-125 words and add "
-                      f"\"length\": {pl['length']} to the script. This overrides any 185-210 word count in your instructions.")
+                print(f"LENGTH TEST: this video is a {pl['length']}-second TikTok cut. Write 115-135 words and add "
+                      f"\"length\": {pl['length']} to the script. This overrides any 200-230 word count in your instructions.")
             elif pl.get("length") and pl["platforms"] and not pl["filled_by"]:
-                print(f"LENGTH TEST: this video is the 60s+ arm. Write the usual 185-210 words and add \"length\": 60 to the script.")
+                print(f"LENGTH TEST: this video is the 60s+ arm. Write the usual 200-230 words and add \"length\": 60 to the script.")
             if not pl["platforms"]:
                 print("No platform posts in this slot today. Stop: don't write or push a script.")
             elif pl["filled_by"]:

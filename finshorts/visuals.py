@@ -305,7 +305,7 @@ def _generic_pool(n, seen):
     return imgs
 
 
-def fetch_groups(visuals, count, seen=None):
+def fetch_groups(visuals, count, seen=None, per_max=4):
     """Return (groups, visuals, used_urls, credits): a list of images per visual, in script order.
     A visual with no usable match borrows its nearest neighbour's pictures rather than unrelated ones."""
     seen = set(seen or [])
@@ -313,7 +313,7 @@ def fetch_groups(visuals, count, seen=None):
     if not vis:
         return [], [], [], []
     share = max(1, math.ceil(count / len(vis)))
-    want = min(share + 1, 4)  # extra candidates so every cut can get a different picture
+    want = min(share + 1, per_max)  # extra candidates so every cut can get a different picture
     groups, used, credits = [], [], []
     for v in vis:
         q, typ = v["q"], v["type"]
