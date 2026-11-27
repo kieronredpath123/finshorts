@@ -62,19 +62,7 @@
     "platform": "all",
     "start": "2026-11-25",
     "end": "2099-12-31",
-    "games": [
-      "sort",
-      "gumball",
-      "stack",
-      "jelly",
-      "flood",
-      "drop",
-      "maze",
-      "moon",
-      "snake",
-      "piggy"
-    ],
     "all": true,
-    "_games_note": "Kieron 2026-11-26: dominoes removed for good (the SoftBank -15% video looked below standard); four playful cartoon games added: moon, piggy, gumball, jelly."
+    "_games_note": "Game list and order live in finshorts/gamelist.py (ROTATION). Kieron 2026-11-26: at least 50 games, none repeated within 4 videos across both platforms (least recently used goes next); dominoes banned for good."
   }
 }

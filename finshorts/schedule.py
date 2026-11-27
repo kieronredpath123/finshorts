@@ -151,7 +151,7 @@ def split_for(channel_name, now=None):
     today = now.date()
     if not (date.fromisoformat(t["start"]) <= today < date.fromisoformat(t["end"])):
         return None
-    games = t.get("games") or ["snake"]
+    games = t.get("games")       # None: every game in gamelist.ROTATION
     if t.get("all"):   # Kieron 2026-11-25 13:17: every video, both platforms, gets the split screen
         return next_game(channel_name, games)
     only, slot = _tiktok_only_index(ch, now, t.get("platform", "tiktok"))
@@ -161,10 +161,49 @@ def split_for(channel_name, now=None):
     return next_game(channel_name, games)
 
 
-def next_game(channel_name, games):
-    """Rotate through the games, counted from the split scripts already made, so no two videos in a row match."""
-    done = sum(1 for p in scripts_dir(channel_name).glob("*.json") if read_json(p, {}).get("split"))
-    return games[done % len(games)]
+def recent_games(channel_name, exclude=None):
+    """Split games of the scripts made so far, oldest first (both platforms). Posted scripts are ordered by when they
+    were posted; scripts not posted yet (just written, still rendering) count as the newest, ordered by commit time."""
+    import subprocess
+    sd = scripts_dir(channel_name)
+    posted = read_json(state_dir(channel_name) / "posted.json", {})
+    committed = {}
+    try:   # first commit time of each script (shallow clones only know the last commit: then file times decide)
+        out = subprocess.run(["git", "log", "--format=@%ct", "--name-only", "--", str(sd)], capture_output=True,
+                             text=True, timeout=20, cwd=str(sd)).stdout
+        ts = 0
+        for line in out.splitlines():
+            if line.startswith("@"):
+                ts = int(line[1:])
+            elif line.endswith(".json"):
+                committed[line.rsplit("/", 1)[-1][:-5]] = ts    # git log is newest first: keep the oldest
+    except Exception:
+        pass
+    rows = []
+    for p in sd.glob("*.json"):
+        if p.stem == exclude:
+            continue
+        g = read_json(p, {}).get("split")
+        if not g:
+            continue
+        at = (posted.get(p.stem) or {}).get("at")
+        when = committed.get(p.stem) or p.stat().st_mtime
+        rows.append((0 if at else 1, at or "", when, p.stem, g))
+    return [r[4] for r in sorted(rows)]
+
+
+def next_game(channel_name, games=None, exclude=None):
+    """Least recently used game across both platforms (Kieron 2026-11-26: no game again within 3-4 videos; with 50
+    games each one comes round about every 50 videos). Games never used yet go first, in rotation order."""
+    from .gamelist import BANNED, NO_REPEAT, ROTATION, next_kind, pool
+    recent = recent_games(channel_name, exclude)
+    # strict cycle (Kieron 2026-11-27): game, brainrot animation, stick figure animation, repeat
+    due = set(pool(next_kind(recent)))
+    games = [g for g in (games or ROTATION) if g not in BANNED and g in due] or [g for g in ROTATION if g in due]
+    last = {g: i for i, g in enumerate(recent)}
+    pick = min(games, key=lambda g: (last.get(g, -1), games.index(g)))
+    assert pick not in recent[-NO_REPEAT:] or len(games) <= NO_REPEAT, "rotation too small for the no-repeat window"
+    return pick
 
 
 def split_default(channel_name, now=None):
@@ -173,7 +212,7 @@ def split_default(channel_name, now=None):
     t = read_json(state_dir(channel_name) / "experiments.json", {}).get("split_test") or {}
     if not (t.get("all") and t.get("active", True) and date.fromisoformat(t["start"]) <= now.date()):
         return None
-    return next_game(channel_name, t.get("games") or ["snake"])
+    return next_game(channel_name, t.get("games"))
 
 
 def filled_by(channel_name, now=None):

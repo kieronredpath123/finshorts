@@ -208,14 +208,22 @@ def check(path, ch="finance"):
     if len(sc.get("title_card", "")) > 70:
         errors.append("title_card over 70 chars")
     if sc.get("split"):
-        exp = Path(__file__).resolve().parent.parent / "state" / ch / "experiments.json"
-        games = (json.loads(exp.read_text()).get("split_test") or {}).get("games", []) if exp.exists() else []
-        from .game import BANNED
+        from .gamelist import BANNED, NO_REPEAT, ROTATION, kind, next_kind
+        from .schedule import recent_games
+        everything = recent_games(ch, exclude=sc.get("id") or Path(path).stem)
+        recent = everything[-NO_REPEAT:]
+        due = next_kind(everything)
         if sc["split"] in BANNED:
             errors.append(f"split \"{sc['split']}\" is banned (Kieron found it below standard); use the game plan prints")
-        elif sc["split"] not in games:
-            errors.append(f"split \"{sc['split']}\" isn't one of the test's games ({', '.join(games)}); "
-                          "only set split when `python run.py plan` prints it")
+        elif sc["split"] not in ROTATION:
+            errors.append(f"split \"{sc['split']}\" isn't a split-screen game; "
+                          "only set split to what `python run.py plan` prints")
+        elif sc["split"] in recent:
+            errors.append(f"split \"{sc['split']}\" was used in the last {NO_REPEAT} videos ({', '.join(recent)}); "
+                          "use the game `python run.py plan` prints")
+        elif kind(sc["split"]) != due:
+            errors.append(f"split \"{sc['split']}\" is a {kind(sc['split'])}, but this video is due a {due} "
+                          "(cycle: game, brainrot, stick figure); use the one `python run.py plan` prints")
     if sc.get("opener") == "statement":
         if "?" in sc.get("title_card", ""):
             errors.append("opener is statement: title_card must be a bold statement, not a question")

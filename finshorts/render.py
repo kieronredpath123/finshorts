@@ -624,8 +624,7 @@ def render(script_path, channel_name):
         from .game import BANNED, GAMES
         if split in BANNED:   # e.g. dominoes (Kieron 2026-11-26): never render it, swap in the rotation's next game
             from .schedule import next_game
-            exp = read_json(state_dir(channel_name) / "experiments.json", {}).get("split_test") or {}
-            split = next_game(channel_name, [g for g in exp.get("games", ["moon"]) if g not in BANNED])
+            split = next_game(channel_name, exclude=vid)
             sc["split"] = split
             print(f"  that split game is banned; using '{split}' instead")
         if split not in GAMES:

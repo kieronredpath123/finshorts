@@ -7,7 +7,10 @@ planned backwards from the video's length so its goal is reached on the last wor
 - drop:  balls bounce down a peg board into bins and build a perfect bell curve; the last ball fills it
 - maze:  a maze carves itself out, then a gold line races from the entrance to the exit
 (sort and flood were added later; the cartoon games moon, piggy, gumball and jelly live in playful.py. The
-dominoes game was removed for good on 2026-11-26: Kieron found it below standard.)
+dominoes game was removed for good on 2026-11-26: Kieron found it below standard. The same day 41 more cartoon games
+were added in arcade1.py, arcade2.py and arcade3.py, sharing the kit in toons.py; gamelist.py holds the names, the order
+and the no-repeat-within-4-videos rule. On 2026-11-27 ten animations joined the rotation: stick figure films in
+stickmen.py and absurd 'brainrot' cartoon loops in brainrot.py.)
 
 Every game exposes .t_end (goal moment), .events (times of small hits, for the sound track) and frame(t).
 
@@ -515,7 +518,7 @@ class Stack(Panel):
             xc, w, _ = self.blocks[self.n]
             y = ys(self.n)
             age = t - self.t_end
-            r = 26 * _ease(age / 0.3)
+            r = max(0.5, 26 * _ease(age / 0.3))
             d.regular_polygon((xc, y - 34, r), 5, rotation=-90 + age * 40, fill=(255, 210, 60, 255))
         self.finish(d, t, "TOP!", y=self.BOARD[1] + 200)
         return im
@@ -970,13 +973,28 @@ class Flood(Panel):
 
 from .playful import Gumball, Jelly, Piggy, Rocket  # noqa: E402  (they build on Panel above)
 
+from . import arcade1, arcade2, arcade3, brainrot, stickmen  # noqa: E402
+
 GAMES = {"snake": FillSnake, "stack": Stack, "drop": BallDrop, "maze": Maze, "sort": Sort, "flood": Flood,
-         "moon": Rocket, "piggy": Piggy, "gumball": Gumball, "jelly": Jelly}
-# new playful games are spread through the rotation so one comes round every other video. The order is
-# offset so the count of split scripts made so far lands on "moon" next (state/<ch>/experiments.json is what plan reads)
-ROTATION = ["sort", "gumball", "stack", "jelly", "flood", "drop", "maze", "moon", "snake", "piggy"]
-# Kieron 2026-11-26: the dominoes game (SoftBank -15% video) was below standard. Never use it again.
-BANNED = {"dominoes"}
+         "moon": Rocket, "piggy": Piggy, "gumball": Gumball, "jelly": Jelly,
+         # set 1 (Kieron 2026-11-26: at least 50 games)
+         "bubblewrap": arcade1.BubbleWrap, "pancakes": arcade1.Pancakes, "sprout": arcade1.Sprout,
+         "cake": arcade1.Cake, "icecream": arcade1.IceCream, "popcorn": arcade1.Popcorn, "sheep": arcade1.Sheep,
+         "hive": arcade1.Hive, "skyline": arcade1.Skyline, "fishing": arcade1.Fishing, "ufo": arcade1.Ufo,
+         "hoops": arcade1.Hoops, "snowman": arcade1.Snowman, "blender": arcade1.Blender,
+         "chicks": arcade2.Chicks, "claw": arcade2.Claw, "mole": arcade2.Mole, "pixel": arcade2.Pixel,
+         "puzzle": arcade2.Puzzle, "train": arcade2.Train, "aquarium": arcade2.Aquarium, "bridge": arcade2.Bridge,
+         "hamster": arcade2.Hamster, "gems": arcade2.Gems, "cauldron": arcade2.Cauldron,
+         "fireworks": arcade2.Fireworks, "frog": arcade2.Frog, "penguin": arcade2.Penguin,
+         "pizza": arcade3.Pizza, "sushi": arcade3.Sushi, "kite": arcade3.Kite, "sandcastle": arcade3.Sandcastle,
+         "marble": arcade3.Marble, "archery": arcade3.Archery, "lemonade": arcade3.Lemonade, "gears": arcade3.Gears,
+         "balloons": arcade3.Balloons, "puppy": arcade3.Puppy, "robot": arcade3.Robot, "pusher": arcade3.Pusher,
+         "volcano": arcade3.Volcano,
+         # 2026-11-27: stick figure films and absurd cartoon loops (Kieron: "stick figure animations ... brainrot")
+         "parkour": stickmen.Parkour, "pencil": stickmen.Pencil, "juggle": stickmen.Juggle, "pyramid": stickmen.Pyramid,
+         "lavatoast": brainrot.LavaToast, "barista": brainrot.Barista, "pigeon": brainrot.Pigeon,
+         "catdough": brainrot.CatDough, "goldfish": brainrot.Goldfish, "bananasurf": brainrot.BananaSurf}
+from .gamelist import BANNED, ROTATION  # noqa: E402,F401  (names live in gamelist.py so plan/check stay stdlib-only)
 
 
 def make(name, dur, seed, size=(1080, 880), font_path=None):
