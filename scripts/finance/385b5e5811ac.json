@@ -1,0 +1,146 @@
+{
+  "id": "385b5e5811ac",
+  "source": "CNBC",
+  "headline": "How Trump’s latest tariff moves hand India an edge over rival Asian exporters",
+  "url": "https://www.cnbc.com/2026/11/26/trump-us-tariff-india-trade.html",
+  "title_card": "Why do Trump's new tariffs make India a winner?",
+  "hook_type": "question",
+  "analysis_type": "follow_money",
+  "split": "flood",
+  "script": "Why is Donald Trump handing India a gift? It's buried in the fine print. And the real loser might be hanging in your wardrobe. Trump has proposed fresh tariffs on Asia's factory floor. Eighteen percent on Bangladesh, Cambodia and Thailand. Twenty percent on China and Vietnam. All subject to their trade deals. India isn't in that line-up, and that's the edge. Here's the mechanism. An American importer buying T-shirts or phone parts compares the landed cost. Two points of tariff sounds tiny. On a thin-margin order, it decides who wins the contract. So follow the money. First winner: Indian exporters, who can undercut their rivals. Second: anyone holding an emerging markets fund, which carries big Indian names. Losers? Factories in Bangladesh and Cambodia, where clothing is a huge slice of exports. We've seen this film. During the first trade war, orders fled China for Vietnam. Now Vietnam pays twenty percent too. Honestly? I think India is the quiet winner of this whole round. If India's own trade talks go sideways, I'm wrong. And your wardrobe? When cheap Asian factories get taxed, your next jacket probably costs more, wherever it's sewn. Would you pay up, or just buy less? So who wins a tariff war? Whoever isn't on the list.",
+  "callouts": [
+    {
+      "at": "Eighteen",
+      "big": "18%",
+      "small": "Bangladesh, Cambodia"
+    },
+    {
+      "at": "edge",
+      "big": "INDIA",
+      "small": "not in the line-up"
+    },
+    {
+      "at": "Factories",
+      "big": "LOSERS",
+      "small": "Bangladesh and Cambodia"
+    }
+  ],
+  "data": [
+    {
+      "at": "Twenty",
+      "kind": "compare",
+      "title": "Proposed US tariffs",
+      "items": [
+        {
+          "label": "Bangladesh",
+          "value": 18,
+          "display": "18%"
+        },
+        {
+          "label": "Thailand",
+          "value": 18,
+          "display": "18%"
+        },
+        {
+          "label": "China",
+          "value": 20,
+          "display": "20%"
+        },
+        {
+          "label": "Vietnam",
+          "value": 20,
+          "display": "20%"
+        }
+      ]
+    },
+    {
+      "at": "tiny",
+      "kind": "big",
+      "title": "Gap between rivals' tariffs",
+      "items": [
+        {
+          "label": "percentage points",
+          "display": "2"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "winner",
+      "text": "INDIA WINS"
+    },
+    {
+      "at": "Losers",
+      "text": "LOSERS?"
+    },
+    {
+      "at": "list",
+      "text": "NOT ON THE LIST"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Donald Trump official portrait",
+      "type": "person",
+      "at": "Donald"
+    },
+    {
+      "q": "Mumbai skyline",
+      "type": "place",
+      "at": "India"
+    },
+    {
+      "q": "container ship port cranes",
+      "type": "thing",
+      "at": "factory"
+    },
+    {
+      "q": "Bangladesh garment factory",
+      "type": "place",
+      "at": "Bangladesh"
+    },
+    {
+      "q": "Shanghai port containers",
+      "type": "place",
+      "at": "China"
+    },
+    {
+      "q": "stack of t-shirts",
+      "type": "thing",
+      "at": "T-shirts"
+    },
+    {
+      "q": "Mumbai port containers",
+      "type": "place",
+      "at": "Indian"
+    },
+    {
+      "q": "stock market trading screen",
+      "type": "thing",
+      "at": "fund"
+    },
+    {
+      "q": "Ho Chi Minh City skyline",
+      "type": "place",
+      "at": "Vietnam"
+    },
+    {
+      "q": "clothes rack store jackets",
+      "type": "thing",
+      "at": "jacket"
+    }
+  ],
+  "yt_title": "Trump's new tariffs just handed India a quiet win",
+  "caption": "Trump taxed India's rivals harder and nobody's talking about who actually gets the orders now.",
+  "description": "Trump's proposed 18% and 20% tariffs hit Bangladesh, Cambodia, Thailand, China and Vietnam. India isn't on that list.\nA couple of points decides where the factory orders go, and your clothes bill follows. Is India the real winner here or am I overreading it?",
+  "hashtags": [
+    "trump",
+    "tariffs",
+    "india",
+    "tradewar",
+    "business",
+    "stocks",
+    "worldnews"
+  ]
+}
