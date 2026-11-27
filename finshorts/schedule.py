@@ -165,6 +165,7 @@ def recent_games(channel_name, exclude=None):
     """Split games of the scripts made so far, oldest first (both platforms). Posted scripts are ordered by when they
     were posted; scripts not posted yet (just written, still rendering) count as the newest, ordered by commit time."""
     import subprocess
+    import time
     sd = scripts_dir(channel_name)
     posted = read_json(state_dir(channel_name) / "posted.json", {})
     committed = {}
@@ -188,6 +189,8 @@ def recent_games(channel_name, exclude=None):
             continue
         at = (posted.get(p.stem) or {}).get("at")
         when = committed.get(p.stem) or p.stat().st_mtime
+        if not at and time.time() - when > 6 * 3600:
+            continue   # never posted and >6h old (e.g. a render that keeps failing): it isn't "the latest video"
         rows.append((0 if at else 1, at or "", when, p.stem, g))
     return [r[4] for r in sorted(rows)]
 
