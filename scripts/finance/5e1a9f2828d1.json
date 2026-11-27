@@ -1,0 +1,109 @@
+{
+ "id": "5e1a9f2828d1",
+ "source": "CNBC",
+ "headline": "German software firm SAP is reportedly cutting at least 10,000 jobs in AI push",
+ "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+ "split": "catdough",
+ "length": 40,
+ "opener": "statement",
+ "face_first": false,
+ "title_card": "SAP is cutting 10,000 jobs to win at AI",
+ "hook_type": "you",
+ "analysis_type": "scale",
+ "script": "SAP is reportedly cutting ten thousand jobs, and it's doing it to win at AI, not to survive. That's the twist most people miss. Europe's biggest software company is reshaping its whole business around artificial intelligence, and staff are the price. Ten thousand is roughly one in ten of its workforce. Think about that scale. This isn't a struggling firm trimming fat. It's a profitable giant betting that software agents will do work people used to do. Honestly, I think this becomes the template for next year. If SAP shares get a bump from this, every big boss in Europe copies it. For your money, that's good news for shareholders and bad news for office jobs. So which matters more to you, the stock or the job?",
+ "callouts": [
+  {
+   "at": "Europe's",
+   "big": "EUROPE'S #1",
+   "small": "biggest software company"
+  },
+  {
+   "at": "agents",
+   "big": "AI AGENTS",
+   "small": "doing office work"
+  }
+ ],
+ "data": [
+  {
+   "at": "ten",
+   "kind": "big",
+   "title": "SAP's reported job cuts",
+   "items": [
+    {
+     "label": "jobs at risk in the AI push",
+     "display": "10,000+"
+    }
+   ]
+  },
+  {
+   "at": "workforce.",
+   "kind": "big",
+   "title": "Share of SAP's staff",
+   "items": [
+    {
+     "label": "roughly one in ten",
+     "display": "1 IN 10"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "twist",
+   "text": "THE TWIST"
+  },
+  {
+   "at": "template",
+   "text": "THE TEMPLATE"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "SAP",
+   "type": "entity",
+   "at": "SAP"
+  },
+  {
+   "q": "SAP headquarters Walldorf",
+   "type": "entity",
+   "at": "software"
+  },
+  {
+   "q": "artificial intelligence chip circuit",
+   "type": "thing",
+   "at": "artificial"
+  },
+  {
+   "q": "empty office desks",
+   "type": "thing",
+   "at": "staff"
+  },
+  {
+   "q": "robot hand keyboard",
+   "type": "thing",
+   "at": "agents"
+  },
+  {
+   "q": "Frankfurt stock exchange",
+   "type": "place",
+   "at": "shares"
+  },
+  {
+   "q": "office workers commuting",
+   "type": "thing",
+   "at": "office"
+  }
+ ],
+ "yt_title": "SAP is cutting 10,000 jobs to win at AI",
+ "caption": "SAP isn't struggling. It's cutting ten thousand jobs anyway because it thinks AI can do the work",
+ "description": "SAP is reportedly cutting at least 10,000 jobs as it rebuilds its software business around AI. That's roughly one in ten of its staff, at a company that's doing fine.\nIf the market rewards it, expect the rest of Europe to follow. Stock or the job, which matters more to you?",
+ "hashtags": [
+  "sap",
+  "ai",
+  "layoffs",
+  "jobs",
+  "stocks",
+  "europe",
+  "tech"
+ ]
+}
