@@ -1,0 +1,146 @@
+{
+  "id": "e11042f0ea81",
+  "source": "FT",
+  "headline": "Trump’s Nvidia intervention has a cost for US stocks",
+  "url": "https://www.ft.com/content/3318a827-bf20-4826-947d-9327381c3c10?syn-25a6b1a6=1",
+  "split": "pyramid",
+  "title_card": "Why is Trump's Nvidia move costing US stocks?",
+  "hook_type": "question",
+  "analysis_type": "follow_money",
+  "script": "Why is Donald Trump's Nvidia move costing everyone? Because markets hate one thing more than bad news. And it isn't what you'd guess. Trump stepped into the Nvidia saga. Now that political meddling is hitting American shares. It already rubbed some gloss off the dollar. Then off US Treasuries, the bonds Washington borrows with. Stocks are the third stop. So follow the money. Investors pay extra for American assets because the rules feel predictable. When a president leans on one company, that promise wobbles. And a wobbling promise needs a discount. First to lose? Foreign holders of dollars. Next, bond investors, who demand more interest for the risk. Then shareholders, as global funds trim their American bets. And last in line is you. Nvidia is one of the biggest weights in the index your pension tracker follows. History has a warning. In the early nineteen seventies, Richard Nixon leaned hard on the Federal Reserve. A decade of painful inflation followed. I don't think this is the seventies. But the pattern rhymes. You won't feel a crash. You'll feel slightly smaller returns, year after year. Call me cynical, but that slow leak worries me more than a sell-off. What would prove me wrong? Foreign money flooding back into US shares by the new year. So here's the answer. Markets don't hate bad news. They hate not knowing the rules.",
+  "callouts": [
+    {
+      "at": "dollar.",
+      "big": "DOLLAR",
+      "small": "lost some gloss"
+    },
+    {
+      "at": "Treasuries,",
+      "big": "BONDS",
+      "small": "hit next"
+    },
+    {
+      "at": "Nixon",
+      "big": "1970s",
+      "small": "Nixon leaned on the Fed"
+    },
+    {
+      "at": "pension",
+      "big": "YOUR PENSION",
+      "small": "last in line"
+    }
+  ],
+  "data": [
+    {
+      "at": "hitting",
+      "kind": "stock",
+      "title": "US shares",
+      "items": [
+        {
+          "value": -5,
+          "display": "HIT"
+        }
+      ]
+    },
+    {
+      "at": "third",
+      "kind": "compare",
+      "title": "Where the meddling hit",
+      "items": [
+        {
+          "label": "Dollar",
+          "value": 1,
+          "display": "1st"
+        },
+        {
+          "label": "Treasuries",
+          "value": 2,
+          "display": "2nd"
+        },
+        {
+          "label": "Stocks",
+          "value": 3,
+          "display": "3rd"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "discount.",
+      "text": "DISCOUNT"
+    },
+    {
+      "at": "rhymes.",
+      "text": "IT RHYMES"
+    },
+    {
+      "at": "leak",
+      "text": "SLOW LEAK"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Donald Trump official portrait",
+      "type": "person",
+      "at": "Donald"
+    },
+    {
+      "q": "Nvidia headquarters",
+      "type": "entity",
+      "at": "Nvidia"
+    },
+    {
+      "q": "New York Stock Exchange trading floor",
+      "type": "place",
+      "at": "American"
+    },
+    {
+      "q": "dollar bills stack",
+      "type": "thing",
+      "at": "dollar."
+    },
+    {
+      "q": "United States Department of the Treasury building",
+      "type": "gov",
+      "at": "Treasuries,"
+    },
+    {
+      "q": "Trump speaking at White House event",
+      "type": "gov",
+      "at": "president"
+    },
+    {
+      "q": "Wall Street sign New York",
+      "type": "place",
+      "at": "shareholders,"
+    },
+    {
+      "q": "Richard Nixon official portrait",
+      "type": "person",
+      "at": "Richard"
+    },
+    {
+      "q": "Federal Reserve Eccles Building",
+      "type": "gov",
+      "at": "Federal"
+    },
+    {
+      "q": "stock market chart red",
+      "type": "thing",
+      "at": "returns,"
+    }
+  ],
+  "yt_title": "Trump's Nvidia move is now costing US stocks",
+  "caption": "The dollar took the first hit, then Treasuries. Now Trump's Nvidia meddling is reaching shares, and probably your pension.",
+  "description": "First the dollar lost some shine, then Treasuries, and now the political meddling around Nvidia is hitting US stocks.\nGuess who's last in line when that money leaves. Is a slow drag on returns worse than a crash?",
+  "hashtags": [
+    "trump",
+    "nvidia",
+    "stocks",
+    "uspolitics",
+    "wallstreet",
+    "business",
+    "breakingnews"
+  ]
+}
