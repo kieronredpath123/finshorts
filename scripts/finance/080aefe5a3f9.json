@@ -1,0 +1,119 @@
+{
+  "id": "080aefe5a3f9",
+  "source": "BBC",
+  "headline": "Asia made a big AI bet on Nvidia. What happens now?",
+  "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
+  "title_card": "Why is Asia so jumpy about Jensen Huang's return?",
+  "hook_type": "question",
+  "analysis_type": "ripple",
+  "split": "pencil",
+  "script": "Jensen Huang is back running Nvidia. So why is Asia so jumpy? And the people feeling it most aren't in Silicon Valley. Huang's shock return as Nvidia's chief sent Asian stocks on a rollercoaster ride. One boss just moved a whole continent. That's because Asia made a giant bet on Nvidia. Taiwan's TSMC builds its most advanced chips. South Korea's Samsung and SK Hynix supply the memory. So trace the ripple. Step one: investors wonder if Nvidia keeps spending at full speed. Step two: every Asian supplier's orders wobble with that doubt. Step three: those suppliers are huge weights in Asian share indexes. Step four: it lands in your pension. Own an emerging markets or global tracker? Taiwan and Korea's chip makers sit near the top of it. Honestly? I think these swings say more about Asia than about Nvidia. When a whole region leans on one customer, every rumour feels like a crisis. The dot-com bust showed how painful that gets when the spending stops. My bet: Asia's chip stocks stay choppy until Nvidia's next results show orders holding. I'll change my mind if Asian suppliers rise on days Nvidia falls. So is Asia's bet a strength or a trap? Tell me which side you're on. Because right now, a whole continent is riding on one man's comeback.",
+  "callouts": [
+    {
+      "at": "TSMC",
+      "big": "TSMC",
+      "small": "builds Nvidia's chips"
+    },
+    {
+      "at": "memory",
+      "big": "MEMORY",
+      "small": "Samsung and SK Hynix"
+    },
+    {
+      "at": "pension",
+      "big": "YOUR POT",
+      "small": "where the ripple lands"
+    }
+  ],
+  "data": [
+    {
+      "at": "rollercoaster",
+      "kind": "stock",
+      "title": "Asian stocks",
+      "items": [
+        {
+          "value": -5,
+          "display": "ROLLERCOASTER"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "continent",
+      "text": "ONE BOSS"
+    },
+    {
+      "at": "crisis",
+      "text": "CRISIS"
+    },
+    {
+      "at": "comeback",
+      "text": "COMEBACK"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Jensen Huang",
+      "type": "person",
+      "at": "Jensen"
+    },
+    {
+      "q": "Nvidia headquarters",
+      "type": "entity",
+      "at": "Asia"
+    },
+    {
+      "q": "Tokyo Stock Exchange",
+      "type": "place",
+      "at": "stocks"
+    },
+    {
+      "q": "TSMC",
+      "type": "entity",
+      "at": "TSMC"
+    },
+    {
+      "q": "Samsung Electronics",
+      "type": "entity",
+      "at": "Samsung"
+    },
+    {
+      "q": "semiconductor wafer",
+      "type": "thing",
+      "at": "orders"
+    },
+    {
+      "q": "Taipei 101",
+      "type": "place",
+      "at": "weights"
+    },
+    {
+      "q": "pension savings coins jar",
+      "type": "thing",
+      "at": "pension"
+    },
+    {
+      "q": "stock market chart red",
+      "type": "thing",
+      "at": "bust"
+    },
+    {
+      "q": "Jensen Huang keynote",
+      "type": "person",
+      "at": "comeback"
+    }
+  ],
+  "yt_title": "Jensen Huang's comeback has Asia's chip stocks on edge",
+  "caption": "Jensen Huang is back at Nvidia and Asian stocks can't sit still. That's what happens when a whole region bets on one customer.",
+  "description": "Huang's shock return as Nvidia boss has sent Asian stocks up and down all week. TSMC, Samsung and the rest live and die on Nvidia's orders.\nIs Asia's big bet on Nvidia a strength or a trap?",
+  "hashtags": [
+    "jensenhuang",
+    "nvidia",
+    "tsmc",
+    "chips",
+    "ai",
+    "stocks",
+    "tech"
+  ]
+}
