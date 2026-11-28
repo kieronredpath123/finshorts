@@ -1,0 +1,39 @@
+{
+  "id": "cbc33bf5ffa4",
+  "source": "The Guardian",
+  "headline": "OpenAI countersues Apple for allegedly stealing trade secrets",
+  "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets",
+  "title_card": "Why is Sam Altman's OpenAI suing Apple?",
+  "hook_type": "consequence",
+  "analysis_type": "myth",
+  "split": "pizza",
+  "script": "Sam Altman's OpenAI just sued Apple. And it isn't about lawyers. It's about the gadget in your pocket. On Friday, OpenAI filed in a California federal court. It accuses Apple of stealing its trade secrets. It also says Apple pressured hardware suppliers not to work on future OpenAI devices. That's a countersuit. Apple fired first, alleging OpenAI poached its employees. So now there are two lawsuits, one in each direction. Most people will read this as tech billionaires squabbling. A sideshow. I think that's the wrong read. Look at the second claim, the suppliers. Phones are built by a small club of factories. Screens, chips, cameras, batteries. If the biggest customer in that club leans on them, a newcomer can't get parts. OpenAI wants to make its own device. Apple wants your next upgrade to stay an iPhone. That's the real fight. Every allegation here is still unproven, and courts move slowly. But the stakes are concrete. Apple is a huge weight in almost every index tracker. If your pension holds a world fund, you own a slice of this fight. My bet? Neither side wins in court. The winner is whoever ships a device people actually want first. So, is this really about secrets? Or about who owns your pocket?",
+  "callouts": [
+    {"at": "California", "big": "SUED", "small": "California federal court"},
+    {"at": "suppliers", "big": "SUPPLIERS", "small": "alleged pressure"},
+    {"at": "pension", "big": "YOUR FUND", "small": "Apple sits in trackers"}
+  ],
+  "data": [
+    {"at": "direction", "kind": "big", "title": "Lawsuits between them", "items": [{"label": "Apple v OpenAI, OpenAI v Apple", "display": "2"}]}
+  ],
+  "punch": [
+    {"at": "sideshow", "text": "WRONG READ"},
+    {"at": "fight", "text": "THE REAL FIGHT"}
+  ],
+  "visuals": [
+    {"q": "Sam Altman", "type": "person", "at": "Altman's"},
+    {"q": "Apple Park", "type": "entity", "at": "Apple"},
+    {"q": "OpenAI", "type": "entity", "at": "OpenAI"},
+    {"q": "federal courthouse San Francisco", "type": "place", "at": "court"},
+    {"q": "factory electronics assembly line", "type": "thing", "at": "factories"},
+    {"q": "computer chips", "type": "thing", "at": "chips"},
+    {"q": "iPhone", "type": "thing", "at": "iPhone"},
+    {"q": "gavel courtroom", "type": "thing", "at": "allegation"},
+    {"q": "Apple store", "type": "entity", "at": "index"},
+    {"q": "smartphone in hand", "type": "thing", "at": "pocket"}
+  ],
+  "yt_title": "Sam Altman's OpenAI just sued Apple back",
+  "caption": "Two lawsuits, one in each direction. The supplier bit is the part that matters.",
+  "description": "OpenAI has countersued Apple, saying it stole trade secrets and leaned on suppliers to stay away from OpenAI's devices. Apple sued first over poached staff.\nFeels less like a legal spat and more like a fight over the next phone. Who do you think ships the better device?",
+  "hashtags": ["openai", "apple", "samaltman", "lawsuit", "ai", "iphone", "tech"]
+}
