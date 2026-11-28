@@ -17,7 +17,7 @@ NEW = ["sheep", "pizza", "claw", "skyline", "puppy", "bubblewrap", "train", "ice
        "cauldron", "hamster", "archery", "lemonade", "sandcastle", "pixel", "gears"]       # added 2026-11-26
 # Kieron 2026-11-27: "one minute stick figure animations ... something brainrot like lava spread on toast by a penguin".
 # Stick figure films live in stickmen.py, the absurd cartoon loops in brainrot.py.
-BRAINROT = ["lavatoast", "pigeon", "catdough", "barista", "goldfish", "bananasurf"]
+BRAINROT = ["dogpop", "lavatoast", "pigeon", "catdough", "barista", "goldfish", "bananasurf"]
 STICK = ["parkour", "pyramid", "pencil", "juggle"]
 ANIMATIONS = BRAINROT + STICK
 
@@ -28,6 +28,9 @@ ROTATION = GAMES + ANIMATIONS          # every valid split name
 # The bottom half cycles game -> brainrot -> stick figure -> game ... video by video (both platforms count);
 # inside each kind the least recently used one goes next.
 CYCLE = ["game", "brainrot", "stick"]
+# Kieron 2026-11-28: "a dog blowing up a balloon ... do that for the next video". A name here that has never been
+# used jumps the queue once, whatever kind is due; after that it rotates normally.
+PRIORITY = ["dogpop"]
 
 
 def kind(name):

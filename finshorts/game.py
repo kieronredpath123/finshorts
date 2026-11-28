@@ -993,7 +993,8 @@ GAMES = {"snake": FillSnake, "stack": Stack, "drop": BallDrop, "maze": Maze, "so
          # 2026-11-27: stick figure films and absurd cartoon loops (Kieron: "stick figure animations ... brainrot")
          "parkour": stickmen.Parkour, "pencil": stickmen.Pencil, "juggle": stickmen.Juggle, "pyramid": stickmen.Pyramid,
          "lavatoast": brainrot.LavaToast, "barista": brainrot.Barista, "pigeon": brainrot.Pigeon,
-         "catdough": brainrot.CatDough, "goldfish": brainrot.Goldfish, "bananasurf": brainrot.BananaSurf}
+         "catdough": brainrot.CatDough, "goldfish": brainrot.Goldfish, "bananasurf": brainrot.BananaSurf,
+         "dogpop": brainrot.DogPop}
 from .gamelist import BANNED, ROTATION  # noqa: E402,F401  (names live in gamelist.py so plan/check stay stdlib-only)
 
 

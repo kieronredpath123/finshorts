@@ -734,3 +734,203 @@ class BananaSurf(Toon):
             self.float_text(big, self.X + 70, gy - 300, "+1", age, 0.5, 44, (255, 255, 255), (200, 80, 120))
         self.counter(big, f"loops: {k}", 214, 66, bump=max(0.0, 1 - age / 0.2) if k else 0)
         return self.done(big, t, "CEREAL KING!", y=430)
+
+
+# ------------------------------------------------------------------------------------------------ dog balloon chaos
+class DogPop(Toon):
+    """Kieron 2026-11-28: a dog blows up a balloon until it bursts and shreds go everywhere; more dogs run in and blow
+    up balloons, those burst, more dogs come... until the whole field is popping. On the last word every dog blows
+    into one giant balloon and it goes off."""
+
+    WAVES = [1, 2, 4, 7, 11, 16]
+
+    def __init__(self, dur, seed, **kw):
+        super().__init__(dur, seed, **kw)
+        rng = self.rng
+        n = sum(self.WAVES) + 1
+        self.plan(n, 4.0, 0.25)
+        # pop i belongs to dog d in wave w; dogs stay once they arrive and grab a new balloon every wave
+        self.spots = []
+        for _ in range(self.WAVES[-1]):
+            for _try in range(300):
+                x, y = rng.uniform(100, 980), rng.uniform(480, 830)
+                if all((x - a) ** 2 + ((y - b) * 1.6) ** 2 > 135 ** 2 for a, b in self.spots):
+                    break
+            self.spots.append((x, y))
+        self.spots[0] = (540, 760)
+        self.spots.sort(key=lambda p: abs(p[0] - 540) + abs(p[1] - 760) * 0.5)
+        self.pops = []                    # (time, dog, wave)
+        i = 0
+        self.wave_start = []
+        for w, cnt in enumerate(self.WAVES):
+            order = list(range(cnt))
+            rng.shuffle(order)
+            self.wave_start.append(self.times[i - 1] if i else 0.0)
+            for dg in order:
+                self.pops.append((self.times[i], dg, w))
+                i += 1
+        self.final = self.times[-1]
+        self.arrive = {}
+        for w, cnt in enumerate(self.WAVES):
+            for dg in range(self.WAVES[w - 1] if w else 0, cnt):
+                self.arrive[dg] = self.wave_start[w]
+        self.bcol = [_hsv(rng.random(), 0.7, 1.0) for _ in range(n)]
+        self.dcol = [rng.choice([(200, 130, 70), (240, 220, 190), (120, 85, 60), (230, 180, 110), (90, 80, 80)])
+                     for _ in range(self.WAVES[-1])]
+        self.face_dir = [1 if x < 540 else -1 for x, _ in self.spots]
+        self.shreds = []                  # (pop time, x, y, vx, vy, col, rot)
+        for pi, (tp, dg, w) in enumerate(self.pops):
+            bx, by = self.balloon_xy(dg, 70)
+            for _ in range(9):
+                ang = rng.uniform(0, 2 * math.pi)
+                sp = rng.uniform(200, 520)
+                self.shreds.append((tp, bx, by, math.cos(ang) * sp, math.sin(ang) * sp - 250, self.bcol[pi],
+                                    rng.uniform(0, 6), rng.uniform(self.spots[dg][1] - 20, min(860, self.spots[dg][1] + 60))))
+        self._bg = gradient(self.w, self.h, [(0, (150, 210, 255)), (0.45, (200, 235, 255)), (0.46, (140, 210, 110)),
+                                             (1, (100, 180, 90))])
+        bd = ImageDraw.Draw(self._bg, "RGBA")
+        for _ in range(120):
+            x, y = rng.uniform(0, 1080), rng.uniform(420, 880)
+            L(bd, [(x, y), (x + 3, y - 9)], (70, 140, 60, 150), 3)
+        self.clouds = [(rng.uniform(0, 1080), rng.uniform(250, 330), rng.uniform(0.5, 0.8)) for _ in range(4)]
+
+    def scale(self, dg):
+        return 0.8 + 0.65 * (self.spots[dg][1] - 480) / 350
+
+    def balloon_xy(self, dg, r):
+        x, y = self.spots[dg]
+        s = self.scale(dg)
+        f = self.face_dir[dg]
+        return x + 62 * s * f, y - 70 * s - r * 0.9
+
+    def current(self, dg, t):
+        """(pop time, pop index, inflate start) of the balloon dog dg is blowing at time t, or None."""
+        best = None
+        for pi, (tp, d_, w) in enumerate(self.pops):
+            if d_ != dg or tp <= t - 0.0:
+                continue
+            start = max(self.wave_start[w], self.arrive.get(dg, 0) + 0.6)
+            if t >= start - 0.01:
+                best = (tp, pi, start)
+            break
+        return best
+
+    def last_pop(self, dg, t):
+        lp = None
+        for tp, d_, w in self.pops:
+            if d_ == dg and tp <= t:
+                lp = tp
+        return lp
+
+    def frame(self, t):
+        big, d = self.canvas()
+        k = self.k(t)
+        age = self.age(t)
+        done = self.ended(t)
+        for cx, cy, cs in self.clouds:
+            cloud(d, (cx + t * 8) % 1300 - 100, cy, cs, 230)
+        # shreds already on the ground, and ones still flying
+        for tp, x0, y0, vx, vy, col, rot, ground in self.shreds:
+            a = t - tp
+            if a < 0:
+                continue
+            x, y = x0 + vx * a, y0 + vy * a + 900 * a * a
+            if y >= ground:
+                # where it landed (solve for the landing time once)
+                ta = (-vy + math.sqrt(max(0.0, vy * vy + 3600 * (ground - y0)))) / 1800
+                x, y, spin = x0 + vx * ta, ground, rot
+            else:
+                spin = rot + a * 12
+            c, s_ = math.cos(spin), math.sin(spin)
+            L(d, [(x - 12 * c, y - 12 * s_), (x, y + 4), (x + 12 * c, y + 12 * s_)], col + (255,), 7)
+        # the giant final balloon: every dog blows into it during the last stretch
+        if t >= self.wave_start[-1]:
+            t0 = self.wave_start[-1]
+            u = min(1.0, (t - t0) / max(0.3, self.final - t0))
+            if not done:
+                r = 40 + 230 * u ** 1.6 + 6 * math.sin(t * 20) * u
+                E(d, 540, 520 - r * 0.5, r, r * 1.1, fill=(255, 60, 90, 255))
+                E(d, 540 - r * 0.35, 520 - r * 0.95, r * 0.18, r * 0.28, fill=(255, 255, 255, 140))
+                face(d, 540, 520 - r * 0.45, 0.4 + 2.2 * u, (0, 0), False, "wow" if u > 0.7 else "o")
+            else:
+                a = t - self.t_end
+                for j in range(60):
+                    ang = j * 0.37
+                    sp = 300 + (j * 53) % 500
+                    x, y = 540 + math.cos(ang) * sp * a, 420 + math.sin(ang) * sp * a + 600 * a * a
+                    L(d, [(x - 14, y), (x, y + 6), (x + 14, y)], _hsv(j * 0.13, 0.7, 1.0) + (255,), 8)
+        # dogs (back to front)
+        here = [dg for dg in range(self.WAVES[-1]) if t >= self.arrive.get(dg, 99)]
+        for dg in sorted(here, key=lambda q: self.spots[q][1]):
+            x, y = self.spots[dg]
+            s = self.scale(dg)
+            f = self.face_dir[dg]
+            arr = t - self.arrive[dg]
+            if arr < 0.6 and dg:                                   # runs in from the side
+                u = _smooth(arr / 0.6)
+                x = _lerp(-80 if x < 540 else 1160, x, u)
+                y -= abs(math.sin(arr * 14)) * 20
+            cur = self.current(dg, t) if not done else None
+            lp = self.last_pop(dg, t)
+            since = t - lp if lp is not None else 99
+            blowing = cur is not None and t >= cur[2]
+            r = 0.0
+            if blowing:
+                tp, pi, start = cur
+                u = min(1.0, (t - start) / max(0.3, tp - start))
+                puff = 0.5 + 0.5 * math.sin(t * 14 + dg)
+                r = (14 + 80 * u ** 0.8 + 4 * puff) * s
+            self.dog(d, x, y, s, f, t, dg, blowing, since)
+            if blowing and r > 0:
+                bx, by = x + 62 * s * f, y - 70 * s - r * 0.9
+                tp, pi, start = cur
+                col = self.bcol[pi]
+                wob = 1 + 0.04 * math.sin(t * 30) * u
+                E(d, bx, by, r * wob, r * 1.12, fill=col + (255,))
+                E(d, bx - r * 0.35, by - r * 0.45, r * 0.2, r * 0.3, fill=(255, 255, 255, 150))
+                P(d, [(bx - 7 * s, by + r * 1.1), (bx + 7 * s, by + r * 1.1), (bx, by + r * 1.1 + 9 * s)], fill=col + (255,))
+            if 0 <= since < 0.35:                                  # the burst
+                bx, by = x + 62 * s * f, y - 70 * s - 70 * s
+                q = since / 0.35
+                for j in range(10):
+                    ang = j * math.pi / 5 + 0.3
+                    r0, r1 = (20 + 90 * q) * s, (40 + 130 * q) * s
+                    L(d, [(bx + math.cos(ang) * r0, by + math.sin(ang) * r0), (bx + math.cos(ang) * r1, by + math.sin(ang) * r1)],
+                      (255, 255, 255, int(255 * (1 - q))), 6 * s)
+                self.text(big, bx, by, "POP!", int(46 * s + 10), (255, 255, 255), int(255 * (1 - q * q)), 4, (220, 40, 80))
+        self.counter(big, f"pops: {k}", 214, 66, bump=max(0.0, 1 - age / 0.2) if k else 0)
+        return self.done(big, t, "KABOOM!", y=430)
+
+    def dog(self, d, x, y, s, f, t, dg, blowing, since):
+        body = self.dcol[dg] + (255,)
+        dark = _mix(self.dcol[dg], (40, 25, 20), 0.45) + (255,)
+        E(d, x, y + 30 * s, 50 * s, 10 * s, fill=(0, 0, 0, 45))
+        jump = -hop(since, 40 * s, 0.4) if since < 0.4 else 0
+        y += jump
+        E(d, x - 10 * s * f, y, 40 * s, 30 * s, fill=body)                  # sitting body
+        for lx in (-26, 6):
+            RR(d, x + (lx - 6) * s * f - 8 * s, y + 6 * s, x + (lx - 6) * s * f + 8 * s, y + 32 * s, 7 * s, fill=dark)
+        tail = math.sin(t * (18 if since < 2 else 8) + dg) * 18 * s
+        L(d, [(x - 46 * s * f, y + 4 * s), (x - 68 * s * f, y - 18 * s + tail)], body, 9 * s)
+        hx, hy = x + 26 * s * f, y - 36 * s
+        E(d, hx, hy, 30 * s, 27 * s, fill=body)
+        E(d, hx - 18 * s * f, hy - 4 * s, 10 * s, 22 * s, fill=dark)           # floppy ear
+        if since < 0.5:                                                        # ears blown back by the bang
+            E(d, hx - 30 * s * f, hy - 16 * s, 18 * s, 8 * s, fill=dark)
+        cheek = 1.0 + (0.25 * (0.5 + 0.5 * math.sin(t * 14 + dg)) if blowing else 0)
+        E(d, hx + 18 * s * f, hy + 8 * s, 15 * s * cheek, 12 * s * cheek, fill=_mix(self.dcol[dg], (255, 255, 255), 0.35) + (255,))
+        E(d, hx + 30 * s * f, hy + 3 * s, 5 * s, fill=(30, 25, 30, 255))     # nose
+        mood = "wow" if since < 0.6 else ("flat" if blowing else "happy")
+        for ex in (-6, 8):
+            px = hx + ex * s * f
+            if mood == "wow":
+                E(d, px, hy - 8 * s, 6 * s, 7 * s, fill=(255, 255, 255, 255), outline=(30, 25, 30, 255), width=2 * s)
+                E(d, px, hy - 8 * s, 2.5 * s, fill=(30, 25, 30, 255))
+            elif mood == "flat":
+                L(d, [(px - 4 * s, hy - 8 * s), (px + 4 * s, hy - 10 * s)], (30, 25, 30, 255), 3 * s)
+            else:
+                A(d, px, hy - 6 * s, 4.5 * s, 4 * s, 200, 340, (30, 25, 30, 255), 3 * s)
+        if since < 1.2:                                                        # dizzy stars after a bang
+            for j in range(3):
+                ang = t * 6 + j * 2.1
+                star(d, hx + math.cos(ang) * 26 * s, hy - 34 * s + math.sin(ang) * 8 * s, 6 * s, (255, 220, 60, 255), t)

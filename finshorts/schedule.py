@@ -198,8 +198,11 @@ def recent_games(channel_name, exclude=None):
 def next_game(channel_name, games=None, exclude=None):
     """Least recently used game across both platforms (Kieron 2026-11-26: no game again within 3-4 videos; with 50
     games each one comes round about every 50 videos). Games never used yet go first, in rotation order."""
-    from .gamelist import BANNED, NO_REPEAT, ROTATION, next_kind, pool
+    from .gamelist import BANNED, NO_REPEAT, PRIORITY, ROTATION, next_kind, pool
     recent = recent_games(channel_name, exclude)
+    for g in PRIORITY:      # a brand-new one Kieron asked to see next
+        if g not in recent and g not in BANNED:
+            return g
     # strict cycle (Kieron 2026-11-27): game, brainrot animation, stick figure animation, repeat
     due = set(pool(next_kind(recent)))
     games = [g for g in (games or ROTATION) if g not in BANNED and g in due] or [g for g in ROTATION if g in due]

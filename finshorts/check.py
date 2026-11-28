@@ -208,7 +208,7 @@ def check(path, ch="finance"):
     if len(sc.get("title_card", "")) > 70:
         errors.append("title_card over 70 chars")
     if sc.get("split"):
-        from .gamelist import BANNED, NO_REPEAT, ROTATION, kind, next_kind
+        from .gamelist import BANNED, NO_REPEAT, PRIORITY, ROTATION, kind, next_kind
         from .schedule import recent_games
         everything = recent_games(ch, exclude=sc.get("id") or Path(path).stem)
         recent = everything[-NO_REPEAT:]
@@ -221,7 +221,7 @@ def check(path, ch="finance"):
         elif sc["split"] in recent:
             errors.append(f"split \"{sc['split']}\" was used in the last {NO_REPEAT} videos ({', '.join(recent)}); "
                           "use the game `python run.py plan` prints")
-        elif kind(sc["split"]) != due:
+        elif kind(sc["split"]) != due and not (sc["split"] in PRIORITY and sc["split"] not in everything):
             errors.append(f"split \"{sc['split']}\" is a {kind(sc['split'])}, but this video is due a {due} "
                           "(cycle: game, brainrot, stick figure); use the one `python run.py plan` prints")
     if sc.get("opener") == "statement":
