@@ -1,0 +1,136 @@
+{
+ "id": "4b8202454566",
+ "source": "CNBC",
+ "headline": "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support",
+ "url": "https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html",
+ "title_card": "Why did China's chip stocks just have their best day ever?",
+ "split": "goldfish",
+ "hook_type": "you",
+ "analysis_type": "myth",
+ "script": "China's chip stocks just had their best day ever. Your tracker fund felt it. But the reason it may not last is eleven years old. Chinese shares rebounded sharply in a single session. Chip makers led it, with their biggest one-day gains on record. The spark was unusual. State media put out a rare readout in the middle of trading. Top policymakers pledged liquidity support for the market. Basically, Beijing hinted it will keep cash flowing into stocks. Traders didn't wait for details. They bought first. Most people will read this as China's chip comeback. I read it as a promise. Back in twenty fifteen, Chinese stocks crashed. Beijing stepped in hard. State funds bought shares and new selling was restricted. There were bounces. But the market kept sliding for months. A promise can stop a panic. It can't invent profits. So who gains here? Fast traders who bought before the readout. If your global tracker fund holds Chinese tech, you got a nice day. One nice day. Honestly? I think this rally is about policy, not chips. Chip makers need orders and earnings to hold these prices. My bet is most of the jump fades unless Beijing puts actual money behind the words. I'll be wrong if the buying is still going strong after a few weeks. Can a government talk its stock market higher? Tell me below.",
+ "callouts": [
+  {
+   "at": "eleven",
+   "big": "2015",
+   "small": "the last big rescue"
+  },
+  {
+   "at": "liquidity",
+   "big": "CASH",
+   "small": "Beijing's promise"
+  },
+  {
+   "at": "tracker",
+   "big": "TRACKER",
+   "small": "holds Chinese tech"
+  }
+ ],
+ "data": [
+  {
+   "at": "record",
+   "kind": "stock",
+   "title": "Chinese chip stocks",
+   "items": [
+    {
+     "value": 5,
+     "display": "RECORD DAY"
+    }
+   ]
+  },
+  {
+   "at": "sliding",
+   "kind": "compare",
+   "title": "China, 2015",
+   "items": [
+    {
+     "label": "Beijing steps in",
+     "value": 100,
+     "display": "RESCUE"
+    },
+    {
+     "label": "Months later",
+     "value": 70,
+     "display": "STILL FALLING"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "bought",
+   "text": "BUY FIRST"
+  },
+  {
+   "at": "profits",
+   "text": "NO PROFITS"
+  },
+  {
+   "at": "policy",
+   "text": "IT'S POLICY"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Shanghai Stock Exchange building",
+   "type": "entity",
+   "at": "China's"
+  },
+  {
+   "q": "semiconductor wafer",
+   "type": "thing",
+   "at": "chip"
+  },
+  {
+   "q": "Lujiazui Shanghai skyline",
+   "type": "place",
+   "at": "Chinese"
+  },
+  {
+   "q": "computer chip circuit board",
+   "type": "thing",
+   "at": "Chip"
+  },
+  {
+   "q": "Xinhua News Agency headquarters",
+   "type": "entity",
+   "at": "State"
+  },
+  {
+   "q": "Great Hall of the People Beijing",
+   "type": "place",
+   "at": "policymakers"
+  },
+  {
+   "q": "Chinese yuan banknotes",
+   "type": "thing",
+   "at": "cash"
+  },
+  {
+   "q": "stock market trading screen",
+   "type": "thing",
+   "at": "Traders"
+  },
+  {
+   "q": "Tiananmen Square Beijing",
+   "type": "place",
+   "at": "Beijing"
+  },
+  {
+   "q": "stock market chart red",
+   "type": "thing",
+   "at": "crashed"
+  }
+ ],
+ "yt_title": "China's chip stocks just had their best day ever. Careful",
+ "caption": "Chinese chip stocks just had their biggest day on record after Beijing promised support. China tried this in 2015 too.",
+ "description": "Chinese chip stocks had their biggest one-day gain ever after a rare state media readout mid-session promised market support.\nBeijing tried talking the market up in 2015 and it didn't hold. Can a government really push stocks higher for long?",
+ "hashtags": [
+  "china",
+  "chipstocks",
+  "semiconductors",
+  "chinesestocks",
+  "beijing",
+  "stocks",
+  "worldnews"
+ ]
+}
