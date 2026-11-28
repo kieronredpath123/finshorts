@@ -1,0 +1,138 @@
+{
+ "id": "f9d823c8a1bb",
+ "source": "FT",
+ "headline": "Japanese carmakers’ sales collapse amid China market plunge",
+ "url": "https://www.ft.com/content/f627ff39-58e4-4def-8e79-794d3dc2996b?syn-25a6b1a6=1",
+ "title_card": "Nissan just lost two thirds of its China sales",
+ "opener": "statement",
+ "length": 60,
+ "split": "juggle",
+ "hook_type": "name_number",
+ "analysis_type": "follow_money",
+ "script": "Nissan just lost two thirds of its China sales. In one month. And the scary part isn't Nissan. Nissan's October sales in China tumbled sixty seven percent. That's its lowest monthly figure since the Covid pandemic. And it isn't alone. Japanese carmakers' sales are collapsing across China, as the whole market there plunges. Here's how I read it. When a car market shrinks, foreign brands usually get squeezed first. Buyers who do spend tend to stick with local names. Now think back to early twenty twenty. Showrooms were shut. Factories stood still. Nobody bought cars because nobody could. This time the showrooms are open. People are choosing not to buy. Honestly? That's worse. A lockdown ends. A change in habits doesn't. So who pays? First Nissan, losing one of its biggest markets. Then the Japanese parts makers who build for those cars. Then Japan's stock market, which leans hard on its car giants. And then you. A global tracker fund almost certainly holds Japanese carmakers. Picture it as cars. Out of every hundred Nissan sold in China last year, sixty seven just vanished. My bet? Japanese brands won't win China back on price. They'll push harder in America and Europe instead. That could mean sharper deals on your next car. Call me cynical, but that's the only winner here. Would you buy a Nissan right now, or not?",
+ "callouts": [
+  {
+   "at": "October",
+   "big": "OCTOBER",
+   "small": "Nissan sales in China"
+  },
+  {
+   "at": "Covid",
+   "big": "COVID LOW",
+   "small": "worst month since"
+  },
+  {
+   "at": "tracker",
+   "big": "TRACKER",
+   "small": "holds Japanese carmakers"
+  }
+ ],
+ "data": [
+  {
+   "at": "tumbled",
+   "kind": "big",
+   "title": "Nissan October sales in China",
+   "items": [
+    {
+     "label": "vs a year earlier",
+     "display": "-67%"
+    }
+   ]
+  },
+  {
+   "at": "hundred",
+   "kind": "compare",
+   "title": "Every 100 Nissan sold in China",
+   "items": [
+    {
+     "label": "Last October",
+     "value": 100,
+     "display": "100"
+    },
+    {
+     "label": "This October",
+     "value": 33,
+     "display": "33"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "worse",
+   "text": "WORSE"
+  },
+  {
+   "at": "vanished",
+   "text": "GONE"
+  },
+  {
+   "at": "cynical",
+   "text": "ONE WINNER"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Nissan",
+   "type": "entity",
+   "at": "Nissan"
+  },
+  {
+   "q": "Nissan car dealership China",
+   "type": "thing",
+   "at": "China"
+  },
+  {
+   "q": "Nissan Global Headquarters Yokohama",
+   "type": "entity",
+   "at": "October"
+  },
+  {
+   "q": "empty car showroom",
+   "type": "thing",
+   "at": "pandemic"
+  },
+  {
+   "q": "Japanese cars export port",
+   "type": "thing",
+   "at": "Japanese"
+  },
+  {
+   "q": "new cars parking lot port",
+   "type": "thing",
+   "at": "market"
+  },
+  {
+   "q": "car factory assembly line",
+   "type": "thing",
+   "at": "Factories"
+  },
+  {
+   "q": "car parts factory Japan",
+   "type": "thing",
+   "at": "parts"
+  },
+  {
+   "q": "Tokyo Stock Exchange",
+   "type": "entity",
+   "at": "stock"
+  },
+  {
+   "q": "car dealership sale sign",
+   "type": "thing",
+   "at": "deals"
+  }
+ ],
+ "yt_title": "Nissan just lost two thirds of its China sales",
+ "caption": "Nissan's China sales fell 67% in October, its worst month since Covid. Showrooms are open this time. People just aren't buying.",
+ "description": "Nissan's October sales in China dropped 67%, the lowest since Covid, and the other Japanese carmakers are struggling there too.\nIn 2020 nobody could buy. This time people just don't want to. Would you buy a Nissan right now?",
+ "hashtags": [
+  "nissan",
+  "china",
+  "cars",
+  "japan",
+  "carmakers",
+  "business",
+  "stocks"
+ ]
+}
