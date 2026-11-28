@@ -1,0 +1,138 @@
+{
+ "id": "bda168cf233b",
+ "source": "BBC",
+ "headline": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
+ "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
+ "title_card": "Why could Trump's Putin friendship hit your energy bill?",
+ "split": "claw",
+ "hook_type": "consequence",
+ "analysis_type": "prediction",
+ "script": "Donald Trump's friendship with Vladimir Putin just got called strange. And it could keep your energy bill high for longer. Volodymyr Zelensky said it in a BBC interview. Ukraine's president sounded frustrated with America. He says the US isn't pushing Russia hard enough in peace talks to end the war. Most people will file that under politics. I'd file it under money. Rewind to twenty twenty-two. Russia's invasion sent European gas prices to record highs. Household energy bills jumped across Europe. Oil swung wildly. Defence stocks rallied. Markets hate a war with no end date. So they add a risk premium, a little extra on every barrel and every unit of gas. Real peace talks take that premium out. Stalled talks keep it in. So when Kyiv says Washington isn't pushing hard enough, traders hear one thing. This could drag on. That lands on your petrol, your heating, and the energy firms inside your pension tracker. Honestly? I think markets are too relaxed about this. Investors have priced a deal as a matter of when, not if. This interview says the key players aren't even on the same page. My bet is energy prices stay jumpy until something is actually signed. I'll be wrong if Washington leans on Moscow in public, and soon. So, does a friendly approach get a deal faster or slower? Pick a side below.",
+ "callouts": [
+  {
+   "at": "twenty",
+   "big": "2022",
+   "small": "gas hit record highs"
+  },
+  {
+   "at": "premium",
+   "big": "RISK",
+   "small": "extra on every barrel"
+  },
+  {
+   "at": "pension",
+   "big": "PENSION",
+   "small": "energy firms inside it"
+  }
+ ],
+ "data": [
+  {
+   "at": "Stalled",
+   "kind": "big",
+   "title": "US pressure on Russia, says Zelensky",
+   "items": [
+    {
+     "label": "in the peace talks",
+     "display": "NOT ENOUGH"
+    }
+   ]
+  },
+  {
+   "at": "jumpy",
+   "kind": "stock",
+   "title": "Energy prices",
+   "items": [
+    {
+     "value": 5,
+     "display": "JUMPY"
+    }
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "at": "interview",
+   "name": "Volodymyr Zelensky",
+   "platform": "statement",
+   "text": "strange"
+  }
+ ],
+ "punch": [
+  {
+   "at": "money",
+   "text": "IT'S MONEY"
+  },
+  {
+   "at": "drag",
+   "text": "NO END DATE"
+  },
+  {
+   "at": "signed",
+   "text": "SIGNED?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "Vladimir Putin",
+   "type": "person",
+   "at": "Vladimir"
+  },
+  {
+   "q": "Volodymyr Zelensky",
+   "type": "person",
+   "at": "Volodymyr"
+  },
+  {
+   "q": "Kremlin Moscow",
+   "type": "place",
+   "at": "Russia"
+  },
+  {
+   "q": "gas pipeline",
+   "type": "thing",
+   "at": "gas"
+  },
+  {
+   "q": "oil barrels stack",
+   "type": "thing",
+   "at": "Oil"
+  },
+  {
+   "q": "Kyiv Maidan Nezalezhnosti",
+   "type": "place",
+   "at": "Kyiv"
+  },
+  {
+   "q": "White House",
+   "type": "gov",
+   "at": "Washington"
+  },
+  {
+   "q": "petrol pump nozzle",
+   "type": "thing",
+   "at": "petrol"
+  },
+  {
+   "q": "home radiator heating",
+   "type": "thing",
+   "at": "heating"
+  }
+ ],
+ "yt_title": "Zelensky calls Trump's Putin friendship strange. Watch gas",
+ "caption": "Zelensky says the US isn't pushing Russia hard enough. Sounds like politics, but it lands on your heating bill.",
+ "description": "Zelensky told the BBC the Trump and Putin friendship is strange and the US isn't pushing Russia hard enough in peace talks.\nStalled talks keep a war premium on oil and gas. Does a friendly approach get a deal faster or slower?",
+ "hashtags": [
+  "trump",
+  "putin",
+  "zelensky",
+  "ukraine",
+  "oilprices",
+  "worldnews",
+  "stocks"
+ ]
+}
