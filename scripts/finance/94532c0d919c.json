@@ -1,0 +1,39 @@
+{
+ "id": "94532c0d919c",
+ "source": "FT",
+ "headline": "Venezuelan oil magnate defends contentious deal with Trump",
+ "url": "https://www.ft.com/content/2586bde3-a1e1-463c-b5fc-0775e8512d28?syn-25a6b1a6=1",
+ "title_card": "Trump's Venezuela oil deal is now under fire",
+ "opener": "statement",
+ "length": 40,
+ "split": "dogpop",
+ "hook_type": "you",
+ "analysis_type": "follow_money",
+ "script": "Donald Trump just changed where your petrol starts its journey. And the man behind the deal says bring on the questions. Alejandro Betancourt is a Venezuelan oil magnate. He's defending his contentious deal with Trump. It hands a huge share of Venezuela's crude supply to America. Venezuela sits on the world's biggest proven oil reserves. So follow the money. First winner: American refiners, who get more heavy crude close to home. Second winner: Trump, with a supply win to point at. The loser? Whoever bought that oil before, now hunting elsewhere. And you? More crude heading to the US tends to calm fuel prices over time. Honestly, I think the scrutiny is the real risk. Deals that need defending often get rewritten. That's why this one matters more than it looks.",
+ "callouts": [
+  {"at": "Betancourt", "big": "THE DEALER", "small": "Venezuelan oil magnate"},
+  {"at": "reserves", "big": "No.1", "small": "proven oil reserves"},
+  {"at": "rewritten", "big": "AT RISK", "small": "contentious deals change"}
+ ],
+ "data": [
+  {"at": "share", "kind": "big", "title": "Venezuela's crude supply", "items": [{"label": "heading to the US", "display": "HUGE SHARE"}]}
+ ],
+ "punch": [
+  {"at": "money", "text": "FOLLOW THE MONEY"},
+  {"at": "loser", "text": "THE LOSER"}
+ ],
+ "visuals": [
+  {"q": "Donald Trump official portrait", "type": "person", "at": "Donald"},
+  {"q": "petrol pump nozzle", "type": "thing", "at": "petrol"},
+  {"q": "Alejandro Betancourt", "type": "person", "at": "Alejandro"},
+  {"q": "Venezuela oil field", "type": "place", "at": "Venezuela's"},
+  {"q": "oil tanker ship", "type": "thing", "at": "crude"},
+  {"q": "oil refinery Texas", "type": "thing", "at": "refiners"},
+  {"q": "oil barrels stack", "type": "thing", "at": "hunting"},
+  {"q": "gas station price sign", "type": "thing", "at": "fuel"}
+ ],
+ "yt_title": "Trump's Venezuela oil deal is getting a lot of questions",
+ "caption": "Trump's deal sends a huge share of Venezuela's crude to the US. The guy behind it says scrutinise away.",
+ "description": "A Venezuelan oil magnate is defending his deal with Trump that sends a big chunk of the country's crude to the US.\nCheaper fuel for Americans or a deal that gets torn up later? Which way do you lean?",
+ "hashtags": ["trump", "venezuela", "oil", "oilprices", "worldnews", "business", "stocks"]
+}
