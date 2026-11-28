@@ -1,5 +1,15 @@
 [
   {
+    "id": "80bfbe6f5c07",
+    "source": "CNBC",
+    "headline": "Africa’s richest man is taking his mega-refinery public in a blockbuster IPO",
+    "summary": "Dangote Refinery’s IPO could value the company at about $47 billion, in what is expected to be Africa’s biggest stock market listing.",
+    "url": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html",
+    "published": "2026-11-28T06:00+00:00",
+    "score": 15,
+    "first_seen": "2026-11-28T10:28+00:00"
+  },
+  {
     "id": "080aefe5a3f9",
     "source": "BBC",
     "headline": "Asia made a big AI bet on Nvidia. What happens now?",
@@ -10,14 +20,14 @@
     "first_seen": "2026-11-27T04:16+00:00"
   },
   {
-    "id": "b934334e836a",
-    "source": "CNBC",
-    "headline": "Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs",
-    "summary": "ETF Action founding partner Mike Akins and GraniteShares CEO Will Rhind react to Nvidia's sharp losses and latest comeback.",
-    "url": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
-    "published": "2026-11-26T16:00+00:00",
-    "score": 15,
-    "first_seen": "2026-11-26T21:33+00:00"
+    "id": "cbc33bf5ffa4",
+    "source": "The Guardian",
+    "headline": "OpenAI countersues Apple for allegedly stealing trade secrets",
+    "summary": "Lawsuit also alleging pressure on hardware suppliers comes after Apple sued OpenAI for allegedly poaching employees OpenAI sued Apple on Friday, accusing the company of ⁠stealing its trade secrets ​and discouraging hardware suppliers from working on future OpenAI devices. The suit, filed in northern California federal court, comes after Apple sued OpenAI for allegedly poaching its employees to gai",
+    "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets",
+    "published": "2026-11-27T23:28+00:00",
+    "score": 14,
+    "first_seen": "2026-11-28T10:28+00:00"
   },
   {
     "id": "dfd720a0c351",
@@ -60,24 +70,14 @@
     "first_seen": "2026-11-27T16:41+00:00"
   },
   {
-    "id": "37c53964f6b5",
-    "source": "CNBC",
-    "headline": "Semiconductor chips are the new oil. Here's why",
-    "summary": "Semiconductor exports overtook oil and gas for the first time in 2026, as the AI boom fueled chip demand.",
-    "url": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
-    "published": "2026-11-26T17:52+00:00",
-    "score": 12,
-    "first_seen": "2026-11-26T21:33+00:00"
-  },
-  {
-    "id": "e11042f0ea81",
-    "source": "FT",
-    "headline": "Trump’s Nvidia intervention has a cost for US stocks",
-    "summary": "Political meddling has already rubbed some of the gloss off the dollar and US Treasuries. Now it is hitting equities",
-    "url": "https://www.ft.com/content/3318a827-bf20-4826-947d-9327381c3c10?syn-25a6b1a6=1",
-    "published": "2026-11-27T18:26+00:00",
+    "id": "557b1ca7fbec",
+    "source": "The Verge",
+    "headline": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
+    "summary": "If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 in June, you’re in luck. The 13-inch M5 MacBook Air is on sale at Amazon and Best Buy with 16GB of RAM and 512GB of storage starting at $999 ($300 off) for Black Friday, which is the lowest […]",
+    "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
+    "published": "2026-11-28T03:30+00:00",
     "score": 11,
-    "first_seen": "2026-11-28T01:27+00:00"
+    "first_seen": "2026-11-28T10:28+00:00"
   },
   {
     "id": "81b97ad62cf0",
@@ -120,26 +120,6 @@
     "first_seen": "2026-11-27T16:41+00:00"
   },
   {
-    "id": "25927c0f40db",
-    "source": "TechCrunch",
-    "headline": "Is Alice Huang a spy or not?",
-    "summary": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy.",
-    "url": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
-    "published": "2026-11-26T20:00+00:00",
-    "score": 11,
-    "first_seen": "2026-11-26T21:33+00:00"
-  },
-  {
-    "id": "c8cf0b07233b",
-    "source": "BBC",
-    "headline": "Norse Atlantic suspends all flights as it faces potential collapse",
-    "summary": "The carrier is looking for urgent funding, but will file for bankruptcy without a financial lifeline.",
-    "url": "https://www.bbc.co.uk/news/articles/c9kgmd0ldy0lo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-26T14:28+00:00",
-    "score": 11,
-    "first_seen": "2026-11-26T21:33+00:00"
-  },
-  {
     "id": "6c48b6b88eca",
     "source": "CNBC",
     "headline": "Jensen Huang's return did little to ease AI jitters. We used the weakness to buy",
@@ -180,22 +160,12 @@
     "first_seen": "2026-11-27T16:41+00:00"
   },
   {
-    "id": "15247d135788",
-    "source": "FT",
-    "headline": "BoE to cut capital requirements for banks as it warns of AI risks",
-    "summary": "Central bank tells lenders they will need to keep pace with the growing scale and sophistication of cyber threats",
-    "url": "https://www.ft.com/content/cf30cef5-0e35-4ebd-a456-797dbd1ad132?syn-25a6b1a6=1",
-    "published": "2026-11-26T15:42+00:00",
-    "score": 10,
-    "first_seen": "2026-11-26T21:33+00:00"
-  },
-  {
     "id": "9fdfb6028ef4",
     "source": "The Verge",
     "headline": "Sony’s 1000XM4C headphones are a Black Friday bargain at $198",
     "summary": "Instead of purely looking forward with its headphone designs, Sony went back to its popular WH-1000XM4 design and made some improvements to make it even better. The 2026 version, called the WH-1000XM4C, sounds nearly as good as the pricier XM6 model (currently $348), but is down to $198 during Black Friday at Amazon, Best Buy, […]",
     "url": "https://www.theverge.com/gadgets/1043976/sony-wh1000xm4c-noise-canceling-headphones-black-friday-2026-deal-sale",
-    "published": "2026-11-28T00:30+00:00",
+    "published": "2026-11-27T23:32+00:00",
     "score": 9,
     "first_seen": "2026-11-28T01:27+00:00"
   },
@@ -220,14 +190,14 @@
     "first_seen": "2026-11-27T16:41+00:00"
   },
   {
-    "id": "6954f4db161d",
-    "source": "CNBC",
-    "headline": "The great aluminum squeeze: London supply crunch deepens as warehouse stocks slide",
-    "summary": "Iran war disruption has driven the historic London Metal Exchange's warehoused stock of aluminum to levels not seen in decades — forcing it to act.",
-    "url": "https://www.cnbc.com/2026/11/26/lme-aluminum-squeeze-supply.html",
-    "published": "2026-11-26T14:09+00:00",
-    "score": 9,
-    "first_seen": "2026-11-27T16:41+00:00"
+    "id": "1b1ad1135220",
+    "source": "The Guardian",
+    "headline": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts warn",
+    "summary": "Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies AI companies are sitting on “bombshell” revelations that could disrupt a cornerstone of security for banks and governments in as soon as a few months, leading experts believe. Scott Aaronson, a pre-eminent theoretical computer scientist, told the Guardian there were “well-attested ru",
+    "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+    "published": "2026-11-28T05:00+00:00",
+    "score": 8,
+    "first_seen": "2026-11-28T10:28+00:00"
   },
   {
     "id": "9ae3fa8ff2a7",
@@ -280,14 +250,14 @@
     "first_seen": "2026-11-27T16:41+00:00"
   },
   {
-    "id": "8541ac43192d",
-    "source": "FT",
-    "headline": "European airlines brace for more bankruptcies after Norse suspends flights",
-    "summary": "Wave of failures has swept through low-margin industry since Middle East conflict drove up fuel prices",
-    "url": "https://www.ft.com/content/c4affa94-263d-4bab-959a-b26fc7cc8077?syn-25a6b1a6=1",
-    "published": "2026-11-26T15:51+00:00",
-    "score": 8,
-    "first_seen": "2026-11-26T21:33+00:00"
+    "id": "256cd61e1a96",
+    "source": "The Guardian",
+    "headline": "Could AI break encryption? What mathematical breakthroughs mean for cybersecurity",
+    "summary": "Experts suggest AI companies may be sitting on ‘bombshell’ that could have severe consequences for secret information Leading experts and the governor of the Bank of England have suggested that top AI companies might have something under their hat – a “bombshell” revelation about encryption. Depending on what it is, it could have major consequences for the world’s secret information, and the banks",
+    "url": "https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity",
+    "published": "2026-11-28T05:00+00:00",
+    "score": 7,
+    "first_seen": "2026-11-28T10:28+00:00"
   },
   {
     "id": "8f30c545bd96",
@@ -410,26 +380,6 @@
     "first_seen": "2026-11-27T16:41+00:00"
   },
   {
-    "id": "84279315ce6b",
-    "source": "CNBC",
-    "headline": "Nvidia chip buyers told to rule out Chinese renters to purchase GPUs, sources say",
-    "summary": "A new BIS rule was intended to close \"loopholes,\" U.S. Trade Representative Jamieson Greer told CNBC's \"Squawk Box\" on Wednesday.",
-    "url": "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html",
-    "published": "2026-11-26T17:04+00:00",
-    "score": 7,
-    "first_seen": "2026-11-26T21:33+00:00"
-  },
-  {
-    "id": "f0f7d8e31212",
-    "source": "FT",
-    "headline": "Global stocks climb after volatile US trading over AI risks",
-    "summary": "Tech shares hit this month by fears over whether boom can be sustained",
-    "url": "https://www.ft.com/content/6e217409-9fbb-456c-b405-2eb15bb69679?syn-25a6b1a6=1",
-    "published": "2026-11-26T16:49+00:00",
-    "score": 7,
-    "first_seen": "2026-11-26T10:55+00:00"
-  },
-  {
     "id": "1ca6e8834054",
     "source": "The Verge",
     "headline": "You can grab a 12-pack of Zepath’s rechargeable AA batteries for just $24",
@@ -480,44 +430,14 @@
     "first_seen": "2026-11-27T04:16+00:00"
   },
   {
-    "id": "1d1656a0aeb8",
-    "source": "FT",
-    "headline": "SAP explores at least 10,000 job cuts",
-    "summary": "European software group is latest to restructure as AI hits software sector",
-    "url": "https://www.ft.com/content/ef05b4ab-7944-44ae-ad00-15475f8c1ec9?syn-25a6b1a6=1",
-    "published": "2026-11-26T18:24+00:00",
-    "score": 6,
-    "first_seen": "2026-11-26T21:33+00:00"
-  },
-  {
-    "id": "4aba70f77827",
-    "source": "FT",
-    "headline": "Altria explores takeover bid for Imperial Brands",
-    "summary": "Deal would remove another of the UK’s large listed companies from the London stock market",
-    "url": "https://www.ft.com/content/696e99b0-f6d1-4a1a-95b0-f68de88520d9?syn-25a6b1a6=1",
-    "published": "2026-11-26T17:46+00:00",
-    "score": 6,
-    "first_seen": "2026-11-26T21:33+00:00"
-  },
-  {
-    "id": "b8b8a9d24770",
-    "source": "The Verge",
-    "headline": "The MacBook Neo is receiving a rare $100 discount for Black Friday",
-    "summary": "If you’re looking for a new laptop or a gift for the student in your life, you can save $100 on the MacBook Neo at several retailers, in both storage sizes and all four colors. The 256GB model is currently discounted to $599.99 at Amazon and Costco, while the 512GB model with Touch ID is […]",
-    "url": "https://www.theverge.com/gadgets/1035932/apple-macbook-neo-black-friday-2026-deal-sale",
-    "published": "2026-11-26T17:07+00:00",
-    "score": 6,
-    "first_seen": "2026-11-26T21:33+00:00"
-  },
-  {
-    "id": "4609220b8d82",
+    "id": "1018590a0f0a",
     "source": "BBC",
-    "headline": "Millions of people to see average monthly mortgage payments rise by £100",
-    "summary": "More people face higher mortgage repayments when they roll off a fixed deal than previously estimated.",
-    "url": "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-26T14:00+00:00",
-    "score": 6,
-    "first_seen": "2026-11-26T21:33+00:00"
+    "headline": "Pensions and benefits services still down after 'cyber incident'",
+    "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
+    "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-28T09:10+00:00",
+    "score": 5,
+    "first_seen": "2026-11-28T10:28+00:00"
   },
   {
     "id": "f3a4333dccd4",
@@ -600,64 +520,34 @@
     "first_seen": "2026-11-27T04:16+00:00"
   },
   {
-    "id": "94305b427e5a",
-    "source": "TechCrunch",
-    "headline": "Nvidia hits pause on chip shipments to Southeast Asia",
-    "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-    "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-    "published": "2026-11-26T20:03+00:00",
-    "score": 5,
-    "first_seen": "2026-11-26T21:33+00:00"
-  },
-  {
-    "id": "a1e1f2b8b606",
-    "source": "BBC",
-    "headline": "Faisal Islam: Why Trump's new tariffs are less of a threat",
-    "summary": "Other countries have rerouted trade in response to his first tariff salvo, now they are looking beyond Trump's tenure.",
-    "url": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-26T19:55+00:00",
-    "score": 5,
-    "first_seen": "2026-11-26T21:33+00:00"
-  },
-  {
-    "id": "9ab1d867793f",
-    "source": "TechCrunch",
-    "headline": "X finally gets parental controls after 20 years",
-    "summary": "Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on the platform.",
-    "url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
-    "published": "2026-11-26T19:31+00:00",
-    "score": 5,
-    "first_seen": "2026-11-26T21:33+00:00"
-  },
-  {
-    "id": "7a8247f8440c",
-    "source": "BBC",
-    "headline": "Nine injured, three critically, after Bangkok oil refinery explosion",
-    "summary": "Black smoke could be seen across Bangkok's skyline after the blast, as officials urged residents to leave the area.",
-    "url": "https://www.bbc.co.uk/news/articles/crx209kwk4kzo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-26T16:21+00:00",
-    "score": 5,
-    "first_seen": "2026-11-26T21:33+00:00"
-  },
-  {
-    "id": "edfe5ac33705",
-    "source": "BBC",
-    "headline": "Simon Jack: Is Poundland's US owner to blame for its collapse?",
-    "summary": "Poundland's management and MPs blame the retailer's owners, Gordon Brothers, but the US firm says without them the chain would have collapsed last year.",
-    "url": "https://www.bbc.co.uk/news/articles/c62klzxvyzyqo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-26T13:40+00:00",
-    "score": 5,
-    "first_seen": "2026-11-26T21:33+00:00"
-  },
-  {
-    "id": "7c1769739d07",
-    "source": "The Verge",
-    "headline": "The absolute best Black Friday deals we’ve found (so far)",
-    "summary": "This year's Black Friday deals have launched in waves over the past several weeks, but now the floodgates have officially opened. You can now take advantage of the lowest prices we've seen in-store and online for video games, wireless earbuds, TVs, e-readers, robot vacuums, and so much more. We can't guarantee a deal you've had […]",
-    "url": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-    "published": "2026-11-28T00:44+00:00",
+    "id": "6c82d0907cc3",
+    "source": "The Guardian",
+    "headline": "‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings",
+    "summary": "Meta claims its Muse assistant will make users’ lives easier, but business owners say AI is driving them to go analogue Restaurant owners are battling a horde of AI bots and returning to using the telephone instead of online booking as new virtual assistants launch in the UK – but sometimes even that isn’t enough to stop them. This week, Mark Zuckerberg’s Meta launched its Muse AI assistant in the",
+    "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+    "published": "2026-11-28T08:00+00:00",
     "score": 4,
-    "first_seen": "2026-11-27T16:41+00:00"
+    "first_seen": "2026-11-28T10:28+00:00"
+  },
+  {
+    "id": "89a758bd0c0f",
+    "source": "CNBC",
+    "headline": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
+    "summary": "The Kingdom is moving from \"spending and delivery at any cost\" to \"spending and delivery at the right cost,\" Economic Minister Faisal Alibrahim told CNBC.",
+    "url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
+    "published": "2026-11-28T06:00+00:00",
+    "score": 4,
+    "first_seen": "2026-11-28T10:28+00:00"
+  },
+  {
+    "id": "0f839049f8dc",
+    "source": "FT",
+    "headline": "Millions of pension scheme members eye growing UK plan surpluses",
+    "summary": "Defined benefit scheme trustees to be given new options",
+    "url": "https://www.ft.com/content/f1249918-b0f0-4db4-96f1-549fe94b51cd?syn-25a6b1a6=1",
+    "published": "2026-11-28T05:00+00:00",
+    "score": 4,
+    "first_seen": "2026-11-28T10:28+00:00"
   },
   {
     "id": "badc48b15acb",
@@ -720,34 +610,44 @@
     "first_seen": "2026-11-27T04:16+00:00"
   },
   {
-    "id": "993efd22d9be",
+    "id": "919879e2979d",
     "source": "FT",
-    "headline": "Israel’s Eisenkot takes steps towards replacing Netanyahu",
-    "summary": "Opposition leader’s deals with two parties advance plans to oust prime minister",
-    "url": "https://www.ft.com/content/a0731abb-c7bf-421b-9486-682114c705ff",
-    "published": "2026-11-26T16:51+00:00",
-    "score": 4,
-    "first_seen": "2026-11-26T21:33+00:00"
+    "headline": "Five US multinationals pay more tax to Ireland than anywhere else",
+    "summary": "New analysis highlights the extent to which Dublin has become ‘the tax office of corporate America’",
+    "url": "https://www.ft.com/content/ec489542-0968-45d7-9dd7-985ad679f9b2?syn-25a6b1a6=1",
+    "published": "2026-11-28T05:00+00:00",
+    "score": 3,
+    "first_seen": "2026-11-28T10:28+00:00"
   },
   {
-    "id": "e5c5d8632474",
-    "source": "TechCrunch",
-    "headline": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-    "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-    "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-    "published": "2026-11-26T16:00+00:00",
-    "score": 4,
-    "first_seen": "2026-11-26T21:33+00:00"
+    "id": "814abac8381f",
+    "source": "FT",
+    "headline": "How to get more UK money into UK equity markets",
+    "summary": "A run of US outperformance hasn’t helped, but over five years, the FTSE 100 is up 80 per cent versus 68 per cent for the S&P 500",
+    "url": "https://www.ft.com/content/71b43a99-b58e-492a-8227-9ea49bec9a5d?syn-25a6b1a6=1",
+    "published": "2026-11-28T05:00+00:00",
+    "score": 3,
+    "first_seen": "2026-11-28T10:28+00:00"
   },
   {
-    "id": "f56b88db33a6",
-    "source": "FT",
-    "headline": "British and European banks have taken on a lot of France risk",
-    "summary": "Toulouse or not Toulouse",
-    "url": "https://www.ft.com/content/022fcf0c-9a7a-4bf0-b853-4de8b2ba88b9",
-    "published": "2026-11-26T13:32+00:00",
-    "score": 4,
-    "first_seen": "2026-11-26T21:33+00:00"
+    "id": "7c1769739d07",
+    "source": "The Verge",
+    "headline": "The absolute best Black Friday deals you can still get",
+    "summary": "Black Friday is nearly over, but many of this year’s best deals are still available. You can still find some of the lowest prices we’ve seen in-store and online for video games, wireless earbuds, TVs, robot vacuums, and so much more. We can’t guarantee a deal you’ve had your eye on will last through Cyber […]",
+    "url": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
+    "published": "2026-11-28T03:28+00:00",
+    "score": 3,
+    "first_seen": "2026-11-27T16:41+00:00"
+  },
+  {
+    "id": "6b0ef3f83195",
+    "source": "The Verge",
+    "headline": "We found 60-odd Black Friday deals we love for $100 or less",
+    "summary": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Black Friday deals we’ve seen. Below, we’ve rounded up a range of great stuff […]",
+    "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
+    "published": "2026-11-28T01:30+00:00",
+    "score": 3,
+    "first_seen": "2026-11-28T10:28+00:00"
   },
   {
     "id": "ffc7af8ca835",
@@ -850,34 +750,14 @@
     "first_seen": "2026-11-27T16:41+00:00"
   },
   {
-    "id": "798dddff646f",
-    "source": "CNBC",
-    "headline": "Trump, NATO chief caution Russia as attacks on Ukraine’s energy infrastructure intensify",
-    "summary": "Trump and NATO chief Mark Rutte urged Russia to avoid actions that could expand the war and called for a rapid peaceful resolution.",
-    "url": "https://www.cnbc.com/2026/11/26/trump-nato-rutte-russia-ukraine-war.html",
-    "published": "2026-11-26T16:12+00:00",
-    "score": 3,
-    "first_seen": "2026-11-26T21:33+00:00"
-  },
-  {
-    "id": "64ca7df9242c",
-    "source": "BBC",
-    "headline": "New UK-EU treaty has 10-year termination clause",
-    "summary": "Text of the treaties was published this afternoon, alongside legislation designed to enact the bulk of the deal.",
-    "url": "https://www.bbc.co.uk/news/articles/c98r7p65edvgo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-26T15:23+00:00",
-    "score": 3,
-    "first_seen": "2026-11-26T10:55+00:00"
-  },
-  {
-    "id": "2c8e23270b54",
-    "source": "The Verge",
-    "headline": "Here’s where you can save (a little) on the Ocarina of Time remake",
-    "summary": "A lot of people have The Legend of Zelda: Ocarina of Time for the Nintendo Switch 2 on their holiday wishlist. In case you haven’t bought it yet, I wanted to share some small but welcome deals happening on the physical and digital versions of the game. Costco members can currently grab the cartridge edition […]",
-    "url": "https://www.theverge.com/gadgets/1040110/zelda-ocarina-of-time-switch-2-black-friday-2026-deal-sale",
-    "published": "2026-11-26T14:00+00:00",
-    "score": 3,
-    "first_seen": "2026-11-26T21:33+00:00"
+    "id": "c99e6c017ec3",
+    "source": "FT",
+    "headline": "Falling student numbers will hit property markets all over the UK",
+    "summary": "The student boom helped transform housing in university towns and cities — now the tide is turning",
+    "url": "https://www.ft.com/content/12760b28-2a70-4671-985b-45e00746cc29",
+    "published": "2026-11-28T05:00+00:00",
+    "score": 2,
+    "first_seen": "2026-11-28T10:28+00:00"
   },
   {
     "id": "121e938fc25f",
@@ -980,24 +860,14 @@
     "first_seen": "2026-11-27T04:16+00:00"
   },
   {
-    "id": "971aeaf326b0",
-    "source": "CNBC",
-    "headline": "Microdrama apps chase profits as Hollywood moves into short-form, vertical video",
-    "summary": "The microdrama category has exploded at a time when traditional forms of media face waning interest and YouTube claims more viewing hours.",
-    "url": "https://www.cnbc.com/2026/11/26/micro-drama-apps-hollywood-vertical-video.html",
-    "published": "2026-11-26T18:27+00:00",
-    "score": 2,
-    "first_seen": "2026-11-26T21:33+00:00"
-  },
-  {
-    "id": "b10ebf43407e",
-    "source": "The Verge",
-    "headline": "The best Black Friday deals we’ve already found",
-    "summary": "The countdown to Black Friday is on, and many discounts have already arrived. Although the shopping holiday isn’t officially until tomorrow, November 27th, retailers are already dropping early deals on some of our favorite tech. Of course, with prices rising across the board, a good discount doesn’t necessarily mean you’re getting a historically low price. […]",
-    "url": "https://www.theverge.com/gadgets/1028991/black-friday-best-early-deals-2026",
-    "published": "2026-11-26T16:55+00:00",
-    "score": 2,
-    "first_seen": "2026-11-26T21:33+00:00"
+    "id": "a874c215f07a",
+    "source": "FT",
+    "headline": "Why Jensen Huang’s daily therapy sets a healthy example",
+    "summary": "Seeking to alleviate mental health problems is one more global challenge tech innovators could take on",
+    "url": "https://www.ft.com/content/cc26cc08-6d49-4e33-933c-6ccd5e8064e4?syn-25a6b1a6=1",
+    "published": "2026-11-28T05:00+00:00",
+    "score": 1,
+    "first_seen": "2026-11-28T10:28+00:00"
   },
   {
     "id": "52fed062ded6",
@@ -1100,24 +970,24 @@
     "first_seen": "2026-11-27T04:16+00:00"
   },
   {
-    "id": "1edb09e0ed2e",
-    "source": "BBC",
-    "headline": "Zelensky questions 'strange' Trump-Putin friendship in BBC interview",
-    "summary": "The Ukrainian president tells the BBC that Russia's Vladimir Putin should not be treated as a friend.",
-    "url": "https://www.bbc.co.uk/news/videos/cm9309nwk7x9o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-26T22:06+00:00",
-    "score": 1,
-    "first_seen": "2026-11-27T04:16+00:00"
+    "id": "117cb7dbd7f4",
+    "source": "FT",
+    "headline": "AI agents are coming for big business",
+    "summary": "The technology could unleash much greater competition. But users are wary of giving away too much",
+    "url": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1",
+    "published": "2026-11-28T05:00+00:00",
+    "score": 0,
+    "first_seen": "2026-11-28T10:28+00:00"
   },
   {
-    "id": "a1c5494641e8",
+    "id": "7b7adb50730a",
     "source": "FT",
-    "headline": "What's a fund manager to do?",
-    "summary": "A guide to navigating tempestuous markets",
-    "url": "https://www.ft.com/content/ff2a3ebf-d9be-45f6-95e0-00cc67e7c49e?syn-25a6b1a6=1",
-    "published": "2026-11-26T21:00+00:00",
-    "score": 1,
-    "first_seen": "2026-11-27T04:16+00:00"
+    "headline": "Copper thieves prey on Japan’s ancient shrines in AI frenzy",
+    "summary": "Priests forced to abandon tradition and favour cheaper steel to repair roofs",
+    "url": "https://www.ft.com/content/98b72508-3d41-4f03-9a9a-bfb345e3a902?syn-25a6b1a6=1",
+    "published": "2026-11-28T01:01+00:00",
+    "score": 0,
+    "first_seen": "2026-11-28T10:28+00:00"
   },
   {
     "id": "bb4364b129b8",
@@ -1128,6 +998,16 @@
     "published": "2026-11-28T00:05+00:00",
     "score": 0,
     "first_seen": "2026-11-28T01:27+00:00"
+  },
+  {
+    "id": "827e09c0f850",
+    "source": "The Guardian",
+    "headline": "DWP ‘cyber incident’ knocks almost all pensions and benefits systems offline",
+    "summary": "Department for Work and Pensions urges people to be alert to scams related to outage and contact helpline with urgent difficulties Tell us: have you been affected by the DWP ‘cyber incident’ Benefits and pensions claimants have faced chaos after the system was hit by a “serious cyber incident”, fuelling concerns about the UK government’s ability to defend itself against malicious attacks. The gove",
+    "url": "https://www.theguardian.com/politics/2026/nov/27/dwp-cyber-incident-pensions-benefits-systems-offline",
+    "published": "2026-11-27T19:45+00:00",
+    "score": 0,
+    "first_seen": "2026-11-28T10:28+00:00"
   },
   {
     "id": "140e6ef0d1f9",
@@ -1198,6 +1078,16 @@
     "published": "2026-11-27T05:01+00:00",
     "score": 0,
     "first_seen": "2026-11-27T16:41+00:00"
+  },
+  {
+    "id": "50f0be167f44",
+    "source": "BBC",
+    "headline": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+    "summary": "With an official PC version potentially still months away, fans are getting impatient.",
+    "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-28T01:30+00:00",
+    "score": -1,
+    "first_seen": "2026-11-28T10:28+00:00"
   },
   {
     "id": "f7299fca6240",
@@ -1290,24 +1180,24 @@
     "first_seen": "2026-11-27T16:41+00:00"
   },
   {
-    "id": "8400b48488a4",
-    "source": "The Verge",
-    "headline": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Black Friday",
-    "summary": "Black Friday isn’t just a good time to save on a new TV but also a chance to spend less on what you watch on it. The shopping holiday often brings steep streaming discounts, and this year is no exception, with some streamers offering more than 50 percent off. HBO Max, Apple TV, and Hulu […]",
-    "url": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026",
-    "published": "2026-11-26T16:00+00:00",
-    "score": -1,
-    "first_seen": "2026-11-26T21:33+00:00"
+    "id": "96006ddfa0ba",
+    "source": "FT",
+    "headline": "Pedro Sánchez: the partisan warrior fighting to the last",
+    "summary": "Spain’s socialist prime minister is a political survivor — but anger over migration and housing could mark the end of his tenure",
+    "url": "https://www.ft.com/content/ad9ff980-d165-42ef-8c74-4ff5acabe09a?syn-25a6b1a6=1",
+    "published": "2026-11-28T05:00+00:00",
+    "score": -2,
+    "first_seen": "2026-11-28T10:28+00:00"
   },
   {
-    "id": "019518586f07",
-    "source": "The Verge",
-    "headline": "Samsung’s R95H TV shows what RGB LED is capable of",
-    "summary": "RGB LED TVs finally became affordable in 2026, and there's always a lot of promise when new TV technologies come out. More color, higher brightness, improved performance - RGB LED TVs have a lot to prove. The Samsung R95H does a lot to deliver some of those promises. It can display more colors than other […]",
-    "url": "https://www.theverge.com/tech/1042613/samsung-r95h-rgb-led-tv-review",
-    "published": "2026-11-26T14:00+00:00",
-    "score": -1,
-    "first_seen": "2026-11-26T21:33+00:00"
+    "id": "03859660a941",
+    "source": "FT",
+    "headline": "Sadiq Khan backs plan to pedestrianise London’s Regent Street",
+    "summary": "The success of the Oxford Street traffic ban has led to calls for the wider transformation of the West End",
+    "url": "https://www.ft.com/content/605c45de-1cdc-43b6-85d1-59fda64f5bf0?syn-25a6b1a6=1",
+    "published": "2026-11-28T05:00+00:00",
+    "score": -2,
+    "first_seen": "2026-11-28T10:28+00:00"
   },
   {
     "id": "f86289b36212",
@@ -1360,34 +1250,34 @@
     "first_seen": "2026-11-27T16:41+00:00"
   },
   {
-    "id": "78edf621e9cf",
-    "source": "The Guardian",
-    "headline": "Slow internet? The best wifi extenders and mesh systems to boost your home network – tested",
-    "summary": "We put 11 range extenders and mesh systems to the test to find the fastest and most reliable for streaming, gaming and working from home • The best office chairs Fast fibre broadband is fantastic – if the wifi signal reaches the part of your home where you need it. Most of us use the router provided by our broadband provider, often tucked away in a hallway or corner of the lounge. Sadly, these oft",
-    "url": "https://www.theguardian.com/thefilter/2026/nov/26/best-wifi-extender-repeater-uk",
-    "published": "2026-11-26T20:00+00:00",
-    "score": -2,
-    "first_seen": "2026-11-26T21:33+00:00"
+    "id": "2a46efb1f91a",
+    "source": "BBC",
+    "headline": "Butcher blames costs for closure after 127 years",
+    "summary": "Bennett Butchers in Spalding says rises in National Insurance and energy have made it \"unviable\".",
+    "url": "https://www.bbc.co.uk/news/articles/cqe9k3m9mvexo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-28T07:18+00:00",
+    "score": -3,
+    "first_seen": "2026-11-28T10:28+00:00"
   },
   {
-    "id": "fc3f6c861a53",
-    "source": "The Verge",
-    "headline": "Android app developers will soon have to share their address publicly",
-    "summary": "Independent Android app developers are worried about their privacy after Google announced that from next year many of them will be required to share a phone number and address publicly. The policy change is intended to meet European Union regulations under the Digital Services Act, but Google says contact details will be made public worldwide. […]",
-    "url": "https://www.theverge.com/tech/1043228/android-play-store-google-developer-address-eu",
-    "published": "2026-11-26T17:06+00:00",
-    "score": -2,
-    "first_seen": "2026-11-26T21:33+00:00"
-  },
-  {
-    "id": "05ba79a18f26",
+    "id": "2258398b88ef",
     "source": "FT",
-    "headline": "Babcock secures record £8.7bn contract to support Royal Navy submarines",
-    "summary": "Five-year deal comes amid concerns over fleet’s readiness and increased Russian activity in north Atlantic",
-    "url": "https://www.ft.com/content/b6db41b9-5af1-4105-a063-7dbf40e7fb2c?syn-25a6b1a6=1",
-    "published": "2026-11-26T14:57+00:00",
-    "score": -2,
-    "first_seen": "2026-11-26T10:55+00:00"
+    "headline": "The mathematicians living through an AI revolution",
+    "summary": "Startling digitally assisted discoveries have raised questions about the future of human experts in the field",
+    "url": "https://www.ft.com/content/f27646d1-d8f2-4592-8d0e-bcce6c6da061?syn-25a6b1a6=1",
+    "published": "2026-11-28T05:00+00:00",
+    "score": -3,
+    "first_seen": "2026-11-28T10:28+00:00"
+  },
+  {
+    "id": "f405d217b9a4",
+    "source": "FT",
+    "headline": "Iran hitting same ships twice to deter traffic from Strait of Hormuz",
+    "summary": "At least six vessels have been victims of ‘double tapping’ in the past two months",
+    "url": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790?syn-25a6b1a6=1",
+    "published": "2026-11-28T05:00+00:00",
+    "score": -3,
+    "first_seen": "2026-11-28T10:28+00:00"
   },
   {
     "id": "0ae057760f19",
@@ -1500,54 +1390,14 @@
     "first_seen": "2026-11-27T04:16+00:00"
   },
   {
-    "id": "0cd196b5fc14",
-    "source": "The Verge",
-    "headline": "Netflix’s coziest show has made a very quiet return",
-    "summary": "The bigger Netflix gets, the easier it is to miss stuff. This is true of all digital platforms, of course, but it's especially true of Netflix of late, as the streaming service's lineup now also includes a growing library of reality shows, live-programming, and even games. It makes it easy for some of the best […]",
-    "url": "https://www.theverge.com/entertainment/1043489/midnight-diner-season3",
-    "published": "2026-11-26T21:00+00:00",
-    "score": -3,
-    "first_seen": "2026-11-27T04:16+00:00"
-  },
-  {
-    "id": "2eaea5a34503",
+    "id": "df246bb16183",
     "source": "FT",
-    "headline": "Andrew Bailey says unreleased AI models have raised encryption concerns",
-    "summary": "Breakthroughs in mathematics have stoked fears that data across financial systems is under threat",
-    "url": "https://www.ft.com/content/450920b9-82b8-4a66-960b-5740aa7f94ae?syn-25a6b1a6=1",
-    "published": "2026-11-26T17:13+00:00",
-    "score": -3,
-    "first_seen": "2026-11-26T21:33+00:00"
-  },
-  {
-    "id": "948f79b6fa50",
-    "source": "TechCrunch",
-    "headline": "A month with the iPhone Duo has changed how I use my phone",
-    "summary": "From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily routines in ways I didn't anticipate.",
-    "url": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/",
-    "published": "2026-11-26T17:00+00:00",
-    "score": -3,
-    "first_seen": "2026-11-26T21:33+00:00"
-  },
-  {
-    "id": "77af3ff41f51",
-    "source": "BBC",
-    "headline": "Gérard Depardieu to stand trial for alleged rape of actress in 2018, court rules",
-    "summary": "A Paris appeals court rules Depardieu will go on trial for the alleged rape of Charlotte Arnould.",
-    "url": "https://www.bbc.co.uk/news/articles/cmlyd76kyx44o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-26T14:44+00:00",
-    "score": -3,
-    "first_seen": "2026-11-26T21:33+00:00"
-  },
-  {
-    "id": "597435a100b8",
-    "source": "The Economist",
-    "headline": "The maker of M&Ms is earning big money keeping pets healthy",
-    "summary": "Mars, the world’s biggest vet operator, is reinventing health care for animals",
-    "url": "https://www.economist.com/business/2026/11/26/the-maker-of-mandms-is-earning-big-money-keeping-pets-healthy",
-    "published": "2026-11-26T13:45+00:00",
-    "score": -3,
-    "first_seen": "2026-11-26T21:33+00:00"
+    "headline": "US military repelled drones at RAF base",
+    "summary": "New details emerge about incident at RAF Lakenheath in Suffolk earlier this month",
+    "url": "https://www.ft.com/content/57795d58-2b9e-45cb-81e3-6c63aee434a4?syn-25a6b1a6=1",
+    "published": "2026-11-28T05:00+00:00",
+    "score": -4,
+    "first_seen": "2026-11-28T10:28+00:00"
   },
   {
     "id": "bf57d9dd4f7b",
@@ -1590,34 +1440,44 @@
     "first_seen": "2026-11-27T04:16+00:00"
   },
   {
-    "id": "cb4c4139de5a",
-    "source": "BBC",
-    "headline": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
-    "summary": "The pair were technicians for German company Rheinmetall, according to Italy's foreign ministry.",
-    "url": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-26T21:17+00:00",
-    "score": -4,
-    "first_seen": "2026-11-26T21:33+00:00"
+    "id": "1da33c186931",
+    "source": "FT",
+    "headline": "‘Only in America’ and other good lies",
+    "summary": "Diverse societies need noble myths to keep them whole",
+    "url": "https://www.ft.com/content/322f3ecd-f513-45aa-9b2f-adf63e104638?syn-25a6b1a6=1",
+    "published": "2026-11-28T05:00+00:00",
+    "score": -5,
+    "first_seen": "2026-11-28T10:28+00:00"
   },
   {
-    "id": "8bcfde33c3dd",
-    "source": "BBC",
-    "headline": "Pregnant US inmate escapes in prison vehicle after medical appointment",
-    "summary": "Rebecca Taylor had been imprisoned in New Mexico for multiple theft and burglary charges.",
-    "url": "https://www.bbc.co.uk/news/articles/c9m2jke85xzxo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-26T14:35+00:00",
-    "score": -4,
-    "first_seen": "2026-11-26T21:33+00:00"
+    "id": "f7f5cec1b261",
+    "source": "FT",
+    "headline": "England’s post-Brexit fishing windfall swept up by Dutch tycoon",
+    "summary": "Smaller operators initially won a quarter of quotas, but their share dwindled to less than 1 per cent in 2025",
+    "url": "https://www.ft.com/content/13566b4a-e996-4029-829b-94fb89a76841?syn-25a6b1a6=1",
+    "published": "2026-11-28T05:00+00:00",
+    "score": -5,
+    "first_seen": "2026-11-28T10:28+00:00"
   },
   {
-    "id": "e6107ce51823",
-    "source": "The Economist",
-    "headline": "How will Anthropic’s cashed-up employees spend their riches?",
-    "summary": "Charities are headed for a windfall",
-    "url": "https://www.economist.com/business/2026/11/26/how-will-anthropics-cashed-up-employees-spend-their-riches",
-    "published": "2026-11-26T13:45+00:00",
-    "score": -4,
-    "first_seen": "2026-11-26T21:33+00:00"
+    "id": "0f7d735aab40",
+    "source": "BBC",
+    "headline": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
+    "summary": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government.",
+    "url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-28T04:13+00:00",
+    "score": -5,
+    "first_seen": "2026-11-28T10:28+00:00"
+  },
+  {
+    "id": "7516c7946620",
+    "source": "BBC",
+    "headline": "Nigeria's acting legend who was loved across Africa and beyond",
+    "summary": "Before becoming a household name in the Nigerian film industry, Edochie built a career in broadcasting.",
+    "url": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-28T01:20+00:00",
+    "score": -5,
+    "first_seen": "2026-11-28T10:28+00:00"
   },
   {
     "id": "38f6415aa1a8",
@@ -1730,74 +1590,14 @@
     "first_seen": "2026-11-27T04:16+00:00"
   },
   {
-    "id": "8cf8fb1747c8",
-    "source": "The Verge",
-    "headline": "The Garmin Forerunner 265S is down to $300, its best price of the year",
-    "summary": "The Forerunner 265S may not be the newest or flashiest Garmin, but it’s one that I’ve always loved most in testing. For runners with smaller wrists, it fits nicely. The battery life is pretty good thanks in part to its OLED touchscreen. When I reviewed it a few years ago, I called it the Goldilocks […]",
-    "url": "https://www.theverge.com/gadgets/1042483/garmin-forerunner-265s-fitness-tracker-wearable-deal-sale-black-friday",
-    "published": "2026-11-26T19:00+00:00",
-    "score": -5,
-    "first_seen": "2026-11-26T21:33+00:00"
-  },
-  {
-    "id": "60c44d3103b6",
+    "id": "7fc66bb817f6",
     "source": "FT",
-    "headline": "Pablo Hernández de Cos wins race for ECB presidency",
-    "summary": "Spanish economist set to succeed Christine Lagarde after Dutch government ends support for rival candidate Klaas Knot",
-    "url": "https://www.ft.com/content/88a0691a-6ce8-4c97-abf4-7aee0351fd51?syn-25a6b1a6=1",
-    "published": "2026-11-26T17:36+00:00",
-    "score": -5,
-    "first_seen": "2026-11-26T21:33+00:00"
-  },
-  {
-    "id": "8018eae6270d",
-    "source": "The Verge",
-    "headline": "GTA VI developers vote against unionization",
-    "summary": "Workers at Grand Theft Auto VI developer Rockstar Games won't unionize, after the vote for a formal recognition agreement failed, with only 25 percent of votes in favor of unionization. The Independent Workers Union of Great Britain (IWGB) said that Rockstar workers in the union will continue organizing even without formal recognition. Voting ran from […]",
-    "url": "https://www.theverge.com/games/1043169/rockstar-games-union-vote-iwgb",
-    "published": "2026-11-26T15:55+00:00",
-    "score": -5,
-    "first_seen": "2026-11-26T21:33+00:00"
-  },
-  {
-    "id": "1bc41531d6b7",
-    "source": "FT",
-    "headline": "Bringing data to the Thanksgiving table",
-    "summary": "Does America really face a food affordability crisis?",
-    "url": "https://www.ft.com/content/1c91974e-8b52-4bd6-a9c3-fb42c1d02cf4?syn-25a6b1a6=1",
-    "published": "2026-11-26T15:26+00:00",
-    "score": -5,
-    "first_seen": "2026-11-26T21:33+00:00"
-  },
-  {
-    "id": "719fecde25d5",
-    "source": "The Verge",
-    "headline": "Why GTA VI’s version of Florida feels so real",
-    "summary": "There are plenty of reasons why Grand Theft Auto VI is so popular: the 13 years of anticipation, the relatable lead characters and romantic storyline, the sheer level of depth. But another major factor is the sense of place. The GTA series is unmatched when it comes to re-creating the feeling of a bustling, real-world […]",
-    "url": "https://www.theverge.com/entertainment/1042629/gta-6-city-design",
-    "published": "2026-11-26T15:00+00:00",
-    "score": -5,
-    "first_seen": "2026-11-26T21:33+00:00"
-  },
-  {
-    "id": "5d2b83fdd268",
-    "source": "The Economist",
-    "headline": "The strange satisfaction of eating on a plane",
-    "summary": "Crackers and vacuum-packed cheese, sir?",
-    "url": "https://www.economist.com/business/2026/11/26/the-strange-satisfaction-of-eating-on-a-plane",
-    "published": "2026-11-26T13:45+00:00",
-    "score": -5,
-    "first_seen": "2026-11-26T21:33+00:00"
-  },
-  {
-    "id": "0999dafed755",
-    "source": "The Economist",
-    "headline": "Chinese cities want to become “token factories” for the world",
-    "summary": "It is not going well",
-    "url": "https://www.economist.com/business/2026/11/26/chinese-cities-want-to-become-token-factories-for-the-world",
-    "published": "2026-11-26T13:45+00:00",
-    "score": -5,
-    "first_seen": "2026-11-26T21:33+00:00"
+    "headline": "‘I learnt more about profit and loss from Championship Manager than my degree’",
+    "summary": "Football shirt retailer Doug Bierton has sold more than 900,000 units in the past year",
+    "url": "https://www.ft.com/content/b9819fb0-b72a-4b03-afd9-138a006f71ec",
+    "published": "2026-11-28T05:00+00:00",
+    "score": -6,
+    "first_seen": "2026-11-28T10:28+00:00"
   },
   {
     "id": "c6edaa4e286d",
@@ -1820,26 +1620,6 @@
     "first_seen": "2026-11-27T04:16+00:00"
   },
   {
-    "id": "0b5ec3a067b6",
-    "source": "BBC",
-    "headline": "When will Poundland shops close? Five key questions answered",
-    "summary": "Why is Poundland closing down, and what will happen to staff and suppliers?",
-    "url": "https://www.bbc.co.uk/news/articles/c6z9d3pv93glo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-26T17:21+00:00",
-    "score": -6,
-    "first_seen": "2026-11-26T21:33+00:00"
-  },
-  {
-    "id": "3c62ef67b306",
-    "source": "CNBC",
-    "headline": "What is ‘texture-maxxing’? The food trend putting crunch on the menu",
-    "summary": "Texture-maxxing is the latest food trend taking social media by storm as consumers, driven by aesthetics and taste, are now looking for a sensory experience too.",
-    "url": "https://www.cnbc.com/2026/11/26/texture-maxxing-food-trends-gen-z.html",
-    "published": "2026-11-26T13:34+00:00",
-    "score": -6,
-    "first_seen": "2026-11-26T21:33+00:00"
-  },
-  {
     "id": "8a9bc80f95ab",
     "source": "FT",
     "headline": "FirstFT: BoE’s Bailey warns of AI threat to encrypted financial data",
@@ -1850,24 +1630,14 @@
     "first_seen": "2026-11-27T16:41+00:00"
   },
   {
-    "id": "d7cc8c1be7f2",
-    "source": "FT",
-    "headline": "Two Italians killed in drone strike on Kuwait",
-    "summary": "Workers are the first reported deaths in the Gulf since the US and Iran restarted exchanging fire this month",
-    "url": "https://www.ft.com/content/e5f3128d-5f8b-416c-90d1-2549175cb091?syn-25a6b1a6=1",
-    "published": "2026-11-26T20:23+00:00",
-    "score": -10,
-    "first_seen": "2026-11-26T21:33+00:00"
-  },
-  {
-    "id": "74ac721ea98f",
-    "source": "FT",
-    "headline": "Britain’s electricity grid operator makes record number of calls for extra power",
-    "summary": "Issue driven by colder weather and constraints in getting electricity from wind farms in Scotland to consumers in England",
-    "url": "https://www.ft.com/content/21a1331c-c201-4333-b312-ab87b7fd994f?syn-25a6b1a6=1",
-    "published": "2026-11-26T18:36+00:00",
-    "score": -10,
-    "first_seen": "2026-11-26T21:33+00:00"
+    "id": "0dde8848a11c",
+    "source": "BBC",
+    "headline": "Eight killed in Peruvian military helicopter crash",
+    "summary": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
+    "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-28T04:19+00:00",
+    "score": -12,
+    "first_seen": "2026-11-28T10:28+00:00"
   },
   {
     "id": "50882da22206",
@@ -1880,14 +1650,34 @@
     "first_seen": "2026-11-27T16:41+00:00"
   },
   {
-    "id": "b00ec16112e2",
-    "source": "The Verge",
-    "headline": "Federal judge blocks the FCC from reviewing ABC’s licenses early",
-    "summary": "US District Judge Loren AliKhan has blocked the Federal Communications Commission from conducting an early review of ABC's broadcast licenses in a preliminary injunction, and rejected its efforts to dismiss ABC's First Amendment lawsuit. ABC has accused the FCC of violating its free speech rights and claims the agency \"waged a retaliatory campaign\" against the […]",
-    "url": "https://www.theverge.com/policy/1043116/fcc-disney-abc-broadcast-licenses-review-early-judge-block",
-    "published": "2026-11-26T16:38+00:00",
-    "score": -12,
-    "first_seen": "2026-11-26T21:33+00:00"
+    "id": "0221fd10982b",
+    "source": "BBC",
+    "headline": "Seven students killed and nearly 100 injured in explosion in Afghanistan, official says",
+    "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
+    "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-28T10:14+00:00",
+    "score": -13,
+    "first_seen": "2026-11-28T10:28+00:00"
+  },
+  {
+    "id": "07282915168c",
+    "source": "BBC",
+    "headline": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+    "summary": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
+    "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-28T07:31+00:00",
+    "score": -13,
+    "first_seen": "2026-11-28T10:28+00:00"
+  },
+  {
+    "id": "5f10fc1549e2",
+    "source": "BBC",
+    "headline": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+    "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+    "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-28T06:52+00:00",
+    "score": -13,
+    "first_seen": "2026-11-28T10:28+00:00"
   },
   {
     "id": "1f64c712b7c0",
@@ -1908,16 +1698,6 @@
     "published": "2026-11-27T11:22+00:00",
     "score": -13,
     "first_seen": "2026-11-27T16:41+00:00"
-  },
-  {
-    "id": "52b7a9a7304a",
-    "source": "BBC",
-    "headline": "Diesel tanker carrying up to 7,000 tonnes capsizes near Ibiza, killing one",
-    "summary": "The possible environmental damage is still being assessed by Spain's sea rescue service.",
-    "url": "https://www.bbc.co.uk/news/articles/c9gklryvj24do?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-26T22:01+00:00",
-    "score": -13,
-    "first_seen": "2026-11-26T21:33+00:00"
   },
   {
     "id": "ce45c37be9fb",
@@ -1950,16 +1730,6 @@
     "first_seen": "2026-11-27T16:41+00:00"
   },
   {
-    "id": "007f18c1f480",
-    "source": "BBC",
-    "headline": "Watch: Roofs torn off and streets under water as severe weather hits US",
-    "summary": "Hundreds of thousands have been affected by storms in the country as the Thanksgiving holiday weekend begins.",
-    "url": "https://www.bbc.co.uk/news/videos/cq808d704m22o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-26T19:26+00:00",
-    "score": -14,
-    "first_seen": "2026-11-26T21:33+00:00"
-  },
-  {
     "id": "3c96658edef6",
     "source": "BBC",
     "headline": "Severe Thanksgiving storms leave roads flooded and trees fallen",
@@ -1978,15 +1748,5 @@
     "published": "2026-11-26T23:03+00:00",
     "score": -15,
     "first_seen": "2026-11-27T04:16+00:00"
-  },
-  {
-    "id": "ea80d5036aa8",
-    "source": "FT",
-    "headline": "Pablo Hernández de Cos: the ‘consensus-builder’ taking over the ECB",
-    "summary": "Spanish economist is seen as a skilled diplomat with a ‘unique blend of diplomatic finesse and academic rigour’",
-    "url": "https://www.ft.com/content/1fda901a-222a-4b3e-8e20-ea80c3fbf1d2?syn-25a6b1a6=1",
-    "published": "2026-11-26T16:02+00:00",
-    "score": -15,
-    "first_seen": "2026-11-26T21:33+00:00"
   }
 ]
