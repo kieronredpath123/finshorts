@@ -1,0 +1,43 @@
+{
+  "id": "8f30c545bd96",
+  "source": "FT",
+  "headline": "OpenAI countersues Apple for stealing trade secrets",
+  "url": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1",
+  "split": "bananasurf",
+  "title_card": "Why is Sam Altman's OpenAI suing Apple?",
+  "hook_type": "question",
+  "analysis_type": "follow_money",
+  "script": "Why is Sam Altman's OpenAI suing Apple? The answer isn't really about secrets. Apple went to court first. Now the ChatGPT maker has fired back with a countersuit. It claims Apple stole its trade secrets. It also accuses Apple of coercing and threatening suppliers. Those are the firms that work with both companies. These are claims, not verdicts. Nothing is proven yet. So who actually gains from a fight this size? First, the lawyers. Two giants, two lawsuits, and a battle that keeps escalating. Second, the suppliers themselves. Both sides need them, so their bargaining power just went up. The loser, I think, is anyone hoping AI and big tech stay friendly. And this one touches your money. Apple sits inside almost every big tracker fund. If your pension follows the S and P five hundred, you own a slice of this fight. OpenAI is private, so you can't hold it directly. You're backing one side whether you meant to or not. Honestly, I doubt this ever reaches a full trial. Feuds between giants usually settle quietly once the headlines fade. But the supplier claim is the one I'd watch. If factories get pushed to pick a side, product launches could slip. And delayed launches are what really move share prices. That's why the secrets are just the opening move. The suppliers are the prize.",
+  "callouts": [
+    {"at": "court", "big": "Round 1", "small": "Apple sues first"},
+    {"at": "countersuit", "big": "Round 2", "small": "OpenAI hits back"},
+    {"at": "pension", "big": "S&P 500", "small": "Apple is in your tracker"}
+  ],
+  "data": [
+    {"at": "lawsuits", "kind": "big", "title": "Apple vs OpenAI", "items": [{"label": "lawsuits, one fight", "display": "2"}]}
+  ],
+  "quotes": [
+    {"at": "accuses", "name": "OpenAI", "platform": "statement", "text": "coercing and threatening"}
+  ],
+  "punch": [
+    {"at": "verdicts", "text": "NOT PROVEN"},
+    {"at": "trial", "text": "SETTLE?"},
+    {"at": "prize", "text": "THE PRIZE"}
+  ],
+  "visuals": [
+    {"q": "Sam Altman", "type": "person", "at": "Sam"},
+    {"q": "Apple Park", "type": "entity", "at": "Apple"},
+    {"q": "courtroom gavel", "type": "thing", "at": "court"},
+    {"q": "OpenAI", "type": "entity", "at": "ChatGPT"},
+    {"q": "locked filing cabinet", "type": "thing", "at": "secrets"},
+    {"q": "electronics factory assembly line", "type": "thing", "at": "suppliers"},
+    {"q": "law books shelf", "type": "thing", "at": "lawyers"},
+    {"q": "circuit board components", "type": "thing", "at": "bargaining"},
+    {"q": "Wall Street sign New York", "type": "place", "at": "tracker"},
+    {"q": "smartphone production line", "type": "thing", "at": "factories"}
+  ],
+  "yt_title": "Sam Altman's OpenAI just countersued Apple",
+  "caption": "OpenAI says Apple stole its secrets and leaned on suppliers. The lawsuit isn't the real story, the suppliers are.",
+  "description": "OpenAI has countersued Apple, claiming stolen trade secrets and pressure on suppliers both companies rely on.\nIf your pension tracks the S&P you've got skin in this whether you like it or not. Settle quietly or full trial, which way do you think it goes?",
+  "hashtags": ["openai", "apple", "samaltman", "lawsuit", "ai", "tech", "business"]
+}
