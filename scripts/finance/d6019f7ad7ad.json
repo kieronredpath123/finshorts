@@ -1,0 +1,46 @@
+{
+ "id": "d6019f7ad7ad",
+ "source": "FT",
+ "headline": "Democrats to target tax loophole beloved by US tech billionaires",
+ "url": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1",
+ "title_card": "Why could Elon Musk's favourite tax trick disappear?",
+ "split": "bubblewrap",
+ "hook_type": "consequence",
+ "analysis_type": "bull_bear",
+ "script": "Elon Musk could be about to lose a tax trick. And he's not the only billionaire sweating. The loser here might surprise you. Democrats want to shut a loophole beloved by US tech billionaires. Musk has reportedly used it. So have Jensen Huang, Satya Nadella and Lisa Su. That's Tesla, Nvidia, Microsoft and AMD. Four of the biggest fortunes in tech. The trick has a dull name. A grantor retained annuity trust. Here's the idea in plain English. You park shares in a trust for a few years. You take back roughly what you put in. Any growth on top slides to your family. When the shares soar, that growth can dodge most estate tax. And tech shares have soared. So who loses if it closes? Start with the bull case for the billionaires. Rich families always find the next structure. Lawyers adapt, nothing really changes. Now the bear case. Lose this tool and some founders may sell shares instead. Big sales by bosses spook investors. Your tracker fund owns every one of those four companies. My bet? This doesn't pass quickly. Washington has talked about closing it for years. But even the threat matters. Founders tend to move early, before the rules land. Which is the real surprise. The loser could be your pension, not Musk. So do you think the loophole survives?",
+ "callouts": [
+  {"at": "Democrats", "big": "DEMOCRATS", "small": "want the loophole shut"},
+  {"at": "annuity", "big": "GRAT", "small": "the trust's nickname"},
+  {"at": "estate", "big": "ESTATE TAX", "small": "what the growth can dodge"},
+  {"at": "pension", "big": "YOUR PENSION", "small": "the surprise loser"}
+ ],
+ "data": [
+  {"at": "fortunes", "kind": "big", "title": "Tech bosses named", "items": [{"label": "billionaires who used it", "display": "4"}]},
+  {"at": "tracker", "kind": "compare", "title": "Their companies in your tracker", "items": [
+   {"label": "Tesla", "value": 100, "display": "IN"},
+   {"label": "Nvidia", "value": 100, "display": "IN"},
+   {"label": "Microsoft", "value": 100, "display": "IN"},
+   {"label": "AMD", "value": 100, "display": "IN"}]}
+ ],
+ "punch": [
+  {"at": "dull", "text": "BORING NAME."},
+  {"at": "soared.", "text": "SOARED."},
+  {"at": "spook", "text": "SPOOKED."}
+ ],
+ "visuals": [
+  {"q": "Elon Musk", "type": "person", "at": "Elon"},
+  {"q": "United States Capitol", "type": "gov", "at": "Democrats"},
+  {"q": "Jensen Huang", "type": "person", "at": "Jensen"},
+  {"q": "Satya Nadella", "type": "person", "at": "Satya"},
+  {"q": "Lisa Su", "type": "person", "at": "Lisa"},
+  {"q": "Tesla", "type": "entity", "at": "Tesla"},
+  {"q": "tax form documents", "type": "thing", "at": "annuity"},
+  {"q": "stock certificates", "type": "thing", "at": "shares"},
+  {"q": "stock market screen", "type": "thing", "at": "sell"},
+  {"q": "Microsoft", "type": "entity", "at": "tracker"}
+ ],
+ "yt_title": "Elon Musk's billionaire tax trick is in Democrats' sights",
+ "caption": "Musk, Huang, Nadella and Lisa Su have all used this trust. Democrats want it gone.",
+ "description": "Democrats want to close a trust that Musk, Jensen Huang, Satya Nadella and Lisa Su have all used to pass on shares.\nI don't think it passes fast, but the threat alone could get founders selling. Does this loophole survive?",
+ "hashtags": ["elonmusk", "tax", "billionaires", "jensenhuang", "tesla", "nvidia", "stocks", "business"]
+}
