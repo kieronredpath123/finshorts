@@ -1,0 +1,136 @@
+{
+ "id": "7bceaa832e2d",
+ "source": "TechCrunch",
+ "headline": "Iran reportedly used Starlink in military operations against U.S.",
+ "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+ "title_card": "Why did Iran's military reportedly use Elon Musk's Starlink?",
+ "split": "skyline",
+ "hook_type": "consequence",
+ "analysis_type": "prediction",
+ "script": "Elon Musk's Starlink reportedly helped Iran fight America. And the bill for that won't land on Iran. Iran's military reportedly used Starlink in operations against the United States. Musk was said to be not happy when he found out. So how does the West's satellite network end up on the other side? Simple. A dish on a roof doesn't check passports. Whoever holds the terminal gets the signal. And we've seen this before. In twenty twenty two, Starlink kept Ukraine online after the invasion. Then Musk reportedly refused to extend coverage for one Ukrainian attack near Crimea. Washington realised one private citizen controlled a piece of a war. Now picture the Pentagon reading this headline. SpaceX earns billions from American defence work. Rockets, spy satellites, military Starlink. That trust is the real product. Here's my prediction. This hurts SpaceX at the next contract fight in Congress. Rivals will wave this story around. Amazon will pitch its own satellite network as the safer pair of hands. And your money? A tech-heavy fund almost certainly holds Tesla. Tesla trades on Musk's reputation as much as its cars. Doubt in one Musk company tends to leak into the others. What would prove me wrong? The Pentagon buying even more Starlink, with tighter controls. Honestly, that's possible. Washington has no real alternative yet. So who really decides where Starlink works, Musk or the Pentagon?",
+ "callouts": [
+  {
+   "at": "terminal",
+   "big": "ANY DISH",
+   "small": "gets the signal"
+  },
+  {
+   "at": "Crimea",
+   "big": "CRIMEA",
+   "small": "coverage reportedly refused"
+  },
+  {
+   "at": "Congress",
+   "big": "CONGRESS",
+   "small": "next contract fight"
+  }
+ ],
+ "data": [
+  {
+   "at": "Ukraine",
+   "kind": "big",
+   "title": "Starlink switched on in Ukraine",
+   "items": [
+    {
+     "label": "after the invasion",
+     "display": "2022"
+    }
+   ]
+  },
+  {
+   "at": "Pentagon",
+   "kind": "compare",
+   "title": "Who controls the satellites?",
+   "items": [
+    {
+     "label": "Pentagon",
+     "value": 50,
+     "display": "BUYER"
+    },
+    {
+     "label": "Elon Musk",
+     "value": 100,
+     "display": "OWNER"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "passports",
+   "text": "NO PASSPORT"
+  },
+  {
+   "at": "product",
+   "text": "TRUST"
+  },
+  {
+   "at": "leak",
+   "text": "CONTAGION"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Elon Musk",
+   "type": "person",
+   "at": "Elon"
+  },
+  {
+   "q": "Starlink satellite dish",
+   "type": "thing",
+   "at": "Starlink"
+  },
+  {
+   "q": "Tehran Azadi Tower",
+   "type": "place",
+   "at": "Iran's"
+  },
+  {
+   "q": "Starlink satellites night sky",
+   "type": "thing",
+   "at": "satellite"
+  },
+  {
+   "q": "Starlink terminal roof",
+   "type": "thing",
+   "at": "roof"
+  },
+  {
+   "q": "Kyiv Independence Square",
+   "type": "place",
+   "at": "Ukraine"
+  },
+  {
+   "q": "The Pentagon",
+   "type": "gov",
+   "at": "Pentagon"
+  },
+  {
+   "q": "SpaceX Falcon 9 launch",
+   "type": "entity",
+   "at": "Rockets"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Congress"
+  },
+  {
+   "q": "Tesla",
+   "type": "entity",
+   "at": "Tesla"
+  }
+ ],
+ "yt_title": "Elon Musk's Starlink reportedly ended up helping Iran",
+ "caption": "Iran's military reportedly used Starlink against the US. Musk wasn't happy. The Pentagon will be even less happy.",
+ "description": "Reports say Iran's military used Starlink in operations against the US, and Musk wasn't thrilled when he found out.\nSpaceX's real product is the Pentagon's trust, and Ukraine already showed how messy that gets. So who should decide where Starlink works, Musk or Washington?",
+ "hashtags": [
+  "elonmusk",
+  "starlink",
+  "spacex",
+  "iran",
+  "tesla",
+  "tech",
+  "worldnews"
+ ]
+}
