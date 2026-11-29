@@ -1,0 +1,137 @@
+{
+  "id": "ea9e26ff630f",
+  "source": "CNBC",
+  "headline": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+  "url": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+  "split": "parkour",
+  "title_card": "Why did the Trump family's crypto token just halve?",
+  "hook_type": "name_number",
+  "analysis_type": "myth",
+  "script": "Donald Trump's family crypto just lost half its value. And blaming Binance misses the real lesson. A token tied to World Liberty Financial crashed over a single day. That's the crypto venture backed by the Trump family. It fell more than fifty percent in twenty four hours. World Liberty is pointing the finger at Binance, the giant crypto exchange. That's their claim, not a proven cause. Here's the myth most people will believe. A famous backer makes a coin safer. Big names mean it can't collapse overnight. The numbers say otherwise. If you put a thousand dollars of your savings in yesterday, your stake is worth under five hundred today. One day. No earnings miss. No factory fire. Just sellers outnumbering buyers. Famous names don't stop that. They often make it worse. Hype pulls people in fast, and fear pushes them out faster. We saw it with FTX in twenty twenty two. Celebrity adverts, huge valuations, then a collapse that wiped out ordinary savers. Trust was the product, and trust vanished first. Honestly, I think the blame game is the tell here. When a token needs a villain to explain a halving, the buyers are already nervous. My bet is volatility stays brutal for weeks. If your money sits in hyped tokens, that swing lands on you. So is a famous name a safety net, or a megaphone?",
+  "callouts": [
+    {
+      "at": "twenty",
+      "big": "24 hours",
+      "small": "one trading day"
+    },
+    {
+      "at": "Binance",
+      "big": "Binance",
+      "small": "World Liberty's blame"
+    },
+    {
+      "at": "FTX",
+      "big": "2022",
+      "small": "the FTX collapse"
+    }
+  ],
+  "data": [
+    {
+      "at": "fifty",
+      "kind": "stock",
+      "title": "World Liberty-linked token",
+      "items": [
+        {
+          "value": -50,
+          "display": "-50%+"
+        }
+      ]
+    },
+    {
+      "at": "thousand",
+      "kind": "compare",
+      "title": "$1,000 in the token",
+      "items": [
+        {
+          "label": "Yesterday",
+          "value": 1000,
+          "display": "$1,000"
+        },
+        {
+          "label": "Today",
+          "value": 500,
+          "display": "<$500"
+        }
+      ]
+    }
+  ],
+  "quotes": [],
+  "punch": [
+    {
+      "at": "myth",
+      "text": "THE MYTH"
+    },
+    {
+      "at": "worse",
+      "text": "WORSE."
+    },
+    {
+      "at": "tell",
+      "text": "THE TELL"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Donald Trump official portrait",
+      "type": "person",
+      "at": "Donald"
+    },
+    {
+      "q": "cryptocurrency coins",
+      "type": "thing",
+      "at": "token"
+    },
+    {
+      "q": "Trump Tower New York",
+      "type": "place",
+      "at": "family"
+    },
+    {
+      "q": "red crypto price chart screen",
+      "type": "thing",
+      "at": "crashed"
+    },
+    {
+      "q": "Binance",
+      "type": "entity",
+      "at": "Binance"
+    },
+    {
+      "q": "bitcoin coin",
+      "type": "thing",
+      "at": "coin"
+    },
+    {
+      "q": "dollar bills stack",
+      "type": "thing",
+      "at": "dollars"
+    },
+    {
+      "q": "trading screens",
+      "type": "thing",
+      "at": "sellers"
+    },
+    {
+      "q": "FTX",
+      "type": "entity",
+      "at": "FTX"
+    },
+    {
+      "q": "megaphone",
+      "type": "thing",
+      "at": "megaphone"
+    }
+  ],
+  "yt_title": "Trump family's crypto token just halved in a day",
+  "caption": "A token tied to the Trump family's World Liberty Financial halved in a day and they're blaming Binance. The bigger lesson is about hype.",
+  "description": "The token linked to Trump family-backed World Liberty Financial dropped more than 50% in a day, and World Liberty says Binance is to blame.\nBig names pull money in fast and it leaves even faster. Does a famous backer make a coin safer, or just louder?",
+  "hashtags": [
+    "trump",
+    "worldlibertyfinancial",
+    "crypto",
+    "binance",
+    "bitcoin",
+    "business",
+    "breakingnews"
+  ]
+}
