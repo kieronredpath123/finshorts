@@ -1,0 +1,132 @@
+{
+ "id": "a5ee494f9f7e",
+ "source": "The Guardian",
+ "headline": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
+ "url": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
+ "title_card": "Bernard Arnault's kids are said to be fighting over LVMH",
+ "opener": "statement",
+ "length": 60,
+ "split": "puppy",
+ "hook_type": "consequence",
+ "analysis_type": "prediction",
+ "script": "Bernard Arnault's empire has a problem money can't fix. Who gets it next. And the bill could land closer to you than you'd think. Arnault is seventy seven. His family is the richest in France. They run LVMH, the world's biggest luxury goods empire. Now his children are reportedly battling over who takes over. Rumours, for now. Markets trade on rumours. Here's the mechanism. Investors don't just buy a company. They buy the person steering it. With Arnault, the founder is the strategy. Take him out, and nobody knows the plan. This has happened before. Rupert Murdoch's children fought for years over his media empire. It ended up in court. Family fights at the top distract the whole business. Deals stall. Rivals move in. Is this time different? Partly. The Arnault children are all inside the family firm already. They turn up in matching Dior suits, like modern day French royals. So nobody is an outsider. Honestly? That makes it messier, not calmer. Several heirs, one throne. Where's your money in this? LVMH is one of Europe's biggest companies. A European tracker or a global fund almost certainly owns a slice. A messy handover could drag on that slice for years. My bet? Arnault names one heir within a year, to kill the rumours. Still rumours next winter? Then I'm wrong, and I'd be nervous. Who should run LVMH next?",
+ "callouts": [
+  {
+   "at": "richest",
+   "big": "No.1",
+   "small": "richest family in France"
+  },
+  {
+   "at": "Rumours",
+   "big": "RUMOURS",
+   "small": "who takes over LVMH?"
+  },
+  {
+   "at": "tracker",
+   "big": "TRACKER",
+   "small": "likely owns LVMH"
+  }
+ ],
+ "data": [
+  {
+   "at": "seventy",
+   "kind": "big",
+   "title": "Bernard Arnault's age",
+   "items": [
+    {
+     "label": "and no heir named",
+     "display": "77"
+    }
+   ]
+  },
+  {
+   "at": "luxury",
+   "kind": "big",
+   "title": "LVMH's rank in luxury goods",
+   "items": [
+    {
+     "label": "biggest in the world",
+     "display": "#1"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "court",
+   "text": "COURT"
+  },
+  {
+   "at": "messier",
+   "text": "MESSIER"
+  },
+  {
+   "at": "throne",
+   "text": "ONE THRONE"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Bernard Arnault",
+   "type": "person",
+   "at": "Arnault's"
+  },
+  {
+   "q": "LVMH",
+   "type": "entity",
+   "at": "LVMH"
+  },
+  {
+   "q": "Louis Vuitton store Paris",
+   "type": "thing",
+   "at": "luxury"
+  },
+  {
+   "q": "Avenue Montaigne Paris",
+   "type": "place",
+   "at": "children"
+  },
+  {
+   "q": "Euronext Paris stock exchange",
+   "type": "entity",
+   "at": "markets"
+  },
+  {
+   "q": "Rupert Murdoch",
+   "type": "person",
+   "at": "Murdoch's"
+  },
+  {
+   "q": "courthouse",
+   "type": "thing",
+   "at": "court"
+  },
+  {
+   "q": "Dior store",
+   "type": "entity",
+   "at": "Dior"
+  },
+  {
+   "q": "luxury handbag",
+   "type": "thing",
+   "at": "Europe's"
+  },
+  {
+   "q": "chess king piece",
+   "type": "thing",
+   "at": "heir"
+  }
+ ],
+ "yt_title": "Bernard Arnault's kids are said to be fighting over LVMH",
+ "caption": "Bernard Arnault is 77 and his children are reportedly fighting over who gets LVMH. Family fights at the top rarely stay private.",
+ "description": "Bernard Arnault is 77 and the rumours say his kids are battling over who runs LVMH after him.\nMurdoch's family went to court over theirs. Who would you put in charge of LVMH next?",
+ "hashtags": [
+  "bernardarnault",
+  "lvmh",
+  "luxury",
+  "succession",
+  "dior",
+  "business",
+  "stocks"
+ ]
+}
