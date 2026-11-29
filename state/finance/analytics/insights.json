@@ -1,38 +1,38 @@
 {
-  "updated": "2026-11-28T22:43:18+00:00",
+  "updated": "2026-11-29T13:50:20+00:00",
   "monetisation": {
     "youtube": {
       "label": "YouTube Partner Program (Shorts route)",
       "followers": 26.0,
       "followers_goal": 1000,
       "followers_word": "subscribers",
-      "views": 14846.0,
+      "views": 15381.0,
       "views_goal": 10000000,
       "window_days": 90,
-      "views_source": "channel daily views (42 of 90 days recorded)",
-      "views_per_day_7d": 1815.5714285714287,
-      "followers_per_day_7d": 0.7142857142857143,
+      "views_source": "channel daily views (43 of 90 days recorded)",
+      "views_per_day_7d": 1221.7142857142858,
+      "followers_per_day_7d": 0.42857142857142855,
       "met": false
     },
     "tiktok": {
       "label": "TikTok Creator Rewards",
-      "followers": 5.0,
+      "followers": 6.0,
       "followers_goal": 10000,
       "followers_word": "followers",
-      "views": 8367.0,
+      "views": 8690.0,
       "views_goal": 100000,
       "window_days": 30,
-      "views_source": "channel daily views (30 of 30 days recorded)",
-      "views_per_day_7d": 460.57142857142856,
-      "followers_per_day_7d": 0.0,
+      "views_source": "sum of our videos' views; channel totals lag a few days",
+      "views_per_day_7d": 428.0,
+      "followers_per_day_7d": 0.14285714285714285,
       "met": false
     }
   },
   "platforms": {
     "tiktok": {
-      "videos": 45,
-      "mature_videos": 41,
-      "avg_views_48h": 179.8780487804878,
+      "videos": 47,
+      "mature_videos": 43,
+      "avg_views_48h": 183.25581395348837,
       "format": [
         {
           "value": "asmr",
@@ -41,8 +41,8 @@
         },
         {
           "value": "standard",
-          "avg_views": 182,
-          "n": 36
+          "avg_views": 185,
+          "n": 38
         },
         {
           "value": "whiteboard",
@@ -53,13 +53,13 @@
       "opener": [
         {
           "value": "question",
-          "avg_views": 209,
-          "n": 28
+          "avg_views": 211,
+          "n": 29
         },
         {
           "value": "statement",
-          "avg_views": 118,
-          "n": 13
+          "avg_views": 126,
+          "n": 14
         }
       ],
       "hook_type": [
@@ -75,23 +75,23 @@
         },
         {
           "value": "consequence",
-          "avg_views": 162,
-          "n": 12
+          "avg_views": 170,
+          "n": 13
+        },
+        {
+          "value": "you",
+          "avg_views": 158,
+          "n": 5
         },
         {
           "value": "name_number",
-          "avg_views": 156,
+          "avg_views": 157,
           "n": 12
         },
         {
           "value": "question",
           "avg_views": 151,
           "n": 7
-        },
-        {
-          "value": "you",
-          "avg_views": 140,
-          "n": 4
         }
       ],
       "analysis_type": [
@@ -102,13 +102,18 @@
         },
         {
           "value": "scale",
-          "avg_views": 171,
-          "n": 3
+          "avg_views": 186,
+          "n": 4
         },
         {
           "value": "history",
           "avg_views": 164,
           "n": 4
+        },
+        {
+          "value": "myth",
+          "avg_views": 141,
+          "n": 6
         },
         {
           "value": "prediction",
@@ -126,11 +131,6 @@
           "n": 4
         },
         {
-          "value": "myth",
-          "avg_views": 115,
-          "n": 5
-        },
-        {
           "value": "bull_bear",
           "avg_views": 81,
           "n": 4
@@ -139,17 +139,17 @@
       "source": [
         {
           "value": "The Guardian",
-          "avg_views": 258,
-          "n": 5
+          "avg_views": 260,
+          "n": 6
         },
         {
           "value": "CNBC",
-          "avg_views": 193,
-          "n": 10
+          "avg_views": 197,
+          "n": 11
         },
         {
           "value": "BBC",
-          "avg_views": 189,
+          "avg_views": 190,
           "n": 3
         },
         {
@@ -181,7 +181,7 @@
         },
         {
           "value": "musk",
-          "avg_views": 359,
+          "avg_views": 360,
           "n": 3
         },
         {
@@ -193,6 +193,16 @@
           "value": "ban",
           "avg_views": 277,
           "n": 4
+        },
+        {
+          "value": "openai",
+          "avg_views": 271,
+          "n": 1
+        },
+        {
+          "value": "apple",
+          "avg_views": 271,
+          "n": 1
         },
         {
           "value": "bank of england",
@@ -221,7 +231,7 @@
         },
         {
           "value": "spacex",
-          "avg_views": 260,
+          "avg_views": 262,
           "n": 2
         },
         {
@@ -240,14 +250,24 @@
           "n": 4
         },
         {
-          "value": "jensen",
-          "avg_views": 220,
-          "n": 5
+          "value": "jobs",
+          "avg_views": 231,
+          "n": 1
+        },
+        {
+          "value": "cut",
+          "avg_views": 231,
+          "n": 1
         },
         {
           "value": "war",
-          "avg_views": 215,
-          "n": 2
+          "avg_views": 220,
+          "n": 3
+        },
+        {
+          "value": "jensen",
+          "avg_views": 220,
+          "n": 5
         },
         {
           "value": "huang",
@@ -305,6 +325,11 @@
           "n": 8
         },
         {
+          "value": "ai",
+          "avg_views": 146,
+          "n": 10
+        },
+        {
           "value": "surge",
           "avg_views": 140,
           "n": 2
@@ -333,11 +358,6 @@
           "value": "investor",
           "avg_views": 120,
           "n": 2
-        },
-        {
-          "value": "ai",
-          "avg_views": 120,
-          "n": 8
         },
         {
           "value": "tariff",
@@ -407,19 +427,19 @@
           "n": 7
         },
         {
+          "value": "mint",
+          "avg_views": 177,
+          "n": 11
+        },
+        {
           "value": "ice",
           "avg_views": 176,
           "n": 4
         },
         {
-          "value": "mint",
-          "avg_views": 167,
-          "n": 10
-        },
-        {
           "value": "lilac",
-          "avg_views": 150,
-          "n": 9
+          "avg_views": 158,
+          "n": 10
         },
         {
           "value": "whiteboard",
@@ -435,13 +455,13 @@
         },
         {
           "value": "17:00",
-          "avg_views": 222,
+          "avg_views": 223,
           "n": 7
         },
         {
           "value": "12:00",
-          "avg_views": 212,
-          "n": 12
+          "avg_views": 216,
+          "n": 13
         },
         {
           "value": "20:00",
@@ -455,8 +475,8 @@
         },
         {
           "value": "23:00",
-          "avg_views": 135,
-          "n": 10
+          "avg_views": 144,
+          "n": 11
         },
         {
           "value": "08:30",
@@ -528,50 +548,50 @@
             "median_avg_watch_s": 7.8,
             "kept_2s": 0.49,
             "for_you": 0.939,
-            "followers_per_1k": 0.9225092250922509
+            "followers_per_1k": 0.9222256378727328
           }
         }
       },
       "length_test": {
         "40s": {
           "n": 10,
-          "settled": 8,
-          "views": 1419.0,
+          "settled": 9,
+          "views": 1423.0,
           "followers": 0,
-          "median_views_48h": 78.0,
-          "avg_views_48h": 125.75,
-          "avg_watch_pct": 0.1428669335385565,
-          "median_avg_watch_s": 5.955,
-          "full_watch": 0.02495,
+          "median_views_48h": 83.0,
+          "avg_views_48h": 137.44444444444446,
+          "avg_watch_pct": 0.14613837150012124,
+          "median_avg_watch_s": 5.945,
+          "full_watch": 0.024800000000000003,
           "kept_2s": 0.48,
-          "for_you": 0.9085,
+          "for_you": 0.905,
           "followers_per_1k": 0.0
         },
         "60s+": {
-          "n": 7,
+          "n": 8,
           "settled": 7,
-          "views": 1065.0,
+          "views": 1249.0,
           "followers": 0,
           "median_views_48h": 123.0,
-          "avg_views_48h": 151.28571428571428,
-          "avg_watch_pct": 0.12075224554152955,
-          "median_avg_watch_s": 8.71,
-          "full_watch": 0.0256,
-          "kept_2s": 0.5,
-          "for_you": 0.903,
+          "avg_views_48h": 151.71428571428572,
+          "avg_watch_pct": 0.12203471685814883,
+          "median_avg_watch_s": 8.655000000000001,
+          "full_watch": 0.0316,
+          "kept_2s": 0.51,
+          "for_you": 0.913,
           "followers_per_1k": 0.0
         }
       }
     },
     "youtube": {
-      "videos": 77,
-      "mature_videos": 71,
-      "avg_views_48h": 193.7887323943662,
+      "videos": 79,
+      "mature_videos": 73,
+      "avg_views_48h": 190.95890410958904,
       "format": [
         {
           "value": "standard",
-          "avg_views": 209,
-          "n": 65
+          "avg_views": 206,
+          "n": 67
         },
         {
           "value": "asmr",
@@ -587,8 +607,8 @@
       "opener": [
         {
           "value": "question",
-          "avg_views": 194,
-          "n": 71
+          "avg_views": 191,
+          "n": 73
         }
       ],
       "hook_type": [
@@ -599,8 +619,8 @@
         },
         {
           "value": "question",
-          "avg_views": 241,
-          "n": 19
+          "avg_views": 235,
+          "n": 20
         },
         {
           "value": "you",
@@ -609,12 +629,12 @@
         },
         {
           "value": "consequence",
-          "avg_views": 152,
-          "n": 15
+          "avg_views": 145,
+          "n": 16
         },
         {
           "value": "name_number",
-          "avg_views": 94,
+          "avg_views": 96,
           "n": 13
         }
       ],
@@ -625,19 +645,19 @@
           "n": 8
         },
         {
-          "value": "follow_money",
-          "avg_views": 240,
-          "n": 10
-        },
-        {
           "value": "prediction",
           "avg_views": 240,
           "n": 3
         },
         {
+          "value": "follow_money",
+          "avg_views": 230,
+          "n": 11
+        },
+        {
           "value": "myth",
-          "avg_views": 204,
-          "n": 13
+          "avg_views": 192,
+          "n": 14
         },
         {
           "value": "none",
@@ -656,7 +676,7 @@
         },
         {
           "value": "bull_bear",
-          "avg_views": 66,
+          "avg_views": 69,
           "n": 6
         }
       ],
@@ -687,14 +707,14 @@
           "n": 4
         },
         {
-          "value": "The Guardian",
-          "avg_views": 132,
-          "n": 10
+          "value": "FT",
+          "avg_views": 127,
+          "n": 22
         },
         {
-          "value": "FT",
-          "avg_views": 129,
-          "n": 21
+          "value": "The Guardian",
+          "avg_views": 127,
+          "n": 11
         }
       ],
       "topics": [
@@ -744,13 +764,8 @@
           "n": 1
         },
         {
-          "value": "us",
-          "avg_views": 484,
-          "n": 3
-        },
-        {
           "value": "musk",
-          "avg_views": 448,
+          "avg_views": 454,
           "n": 3
         },
         {
@@ -759,19 +774,14 @@
           "n": 3
         },
         {
-          "value": "stock",
-          "avg_views": 384,
-          "n": 4
-        },
-        {
           "value": "spacex",
-          "avg_views": 383,
+          "avg_views": 385,
           "n": 7
         },
         {
-          "value": "nvidia",
-          "avg_views": 340,
-          "n": 12
+          "value": "us",
+          "avg_views": 384,
+          "n": 4
         },
         {
           "value": "jensen",
@@ -779,8 +789,18 @@
           "n": 8
         },
         {
+          "value": "stock",
+          "avg_views": 325,
+          "n": 5
+        },
+        {
+          "value": "nvidia",
+          "avg_views": 323,
+          "n": 13
+        },
+        {
           "value": "record",
-          "avg_views": 288,
+          "avg_views": 289,
           "n": 5
         },
         {
@@ -790,7 +810,7 @@
         },
         {
           "value": "huang",
-          "avg_views": 273,
+          "avg_views": 276,
           "n": 11
         },
         {
@@ -805,8 +825,8 @@
         },
         {
           "value": "trump",
-          "avg_views": 228,
-          "n": 17
+          "avg_views": 221,
+          "n": 18
         },
         {
           "value": "hack",
@@ -840,8 +860,8 @@
         },
         {
           "value": "ai",
-          "avg_views": 130,
-          "n": 12
+          "avg_views": 123,
+          "n": 13
         },
         {
           "value": "fed",
@@ -854,14 +874,14 @@
           "n": 1
         },
         {
-          "value": "openai",
-          "avg_views": 89,
-          "n": 3
-        },
-        {
           "value": "oil",
           "avg_views": 77,
           "n": 3
+        },
+        {
+          "value": "openai",
+          "avg_views": 75,
+          "n": 4
         },
         {
           "value": "buffett",
@@ -874,23 +894,18 @@
           "n": 3
         },
         {
+          "value": "shares",
+          "avg_views": 57,
+          "n": 6
+        },
+        {
           "value": "tariff",
           "avg_views": 55,
           "n": 3
         },
         {
-          "value": "shares",
-          "avg_views": 53,
-          "n": 6
-        },
-        {
           "value": "uk",
           "avg_views": 50,
-          "n": 1
-        },
-        {
-          "value": "apple",
-          "avg_views": 49,
           "n": 1
         },
         {
@@ -917,6 +932,11 @@
           "value": "debt",
           "avg_views": 42,
           "n": 3
+        },
+        {
+          "value": "apple",
+          "avg_views": 42,
+          "n": 2
         },
         {
           "value": "strike",
@@ -997,22 +1017,22 @@
       "style": [
         {
           "value": "lilac",
-          "avg_views": 292,
+          "avg_views": 293,
           "n": 15
         },
         {
           "value": "mint",
-          "avg_views": 263,
-          "n": 12
+          "avg_views": 249,
+          "n": 13
         },
         {
           "value": "gold",
-          "avg_views": 245,
-          "n": 12
+          "avg_views": 233,
+          "n": 13
         },
         {
           "value": "ice",
-          "avg_views": 163,
+          "avg_views": 165,
           "n": 12
         },
         {
@@ -1043,19 +1063,19 @@
           "n": 9
         },
         {
-          "value": "12:00",
-          "avg_views": 209,
+          "value": "18:00",
+          "avg_views": 198,
           "n": 12
         },
         {
           "value": "08:30",
-          "avg_views": 207,
-          "n": 10
+          "avg_views": 196,
+          "n": 11
         },
         {
-          "value": "18:00",
+          "value": "12:00",
           "avg_views": 195,
-          "n": 12
+          "n": 13
         },
         {
           "value": "20:00",
@@ -1064,7 +1084,7 @@
         },
         {
           "value": "23:00",
-          "avg_views": 122,
+          "avg_views": 127,
           "n": 4
         },
         {
