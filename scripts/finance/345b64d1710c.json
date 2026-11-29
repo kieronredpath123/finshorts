@@ -1,0 +1,38 @@
+{
+ "id": "345b64d1710c",
+ "source": "FT",
+ "headline": "Eli Lilly spends obesity windfall on $34bn dealmaking spree",
+ "url": "https://www.ft.com/content/a03029d1-93ae-4dd7-b2e5-9078f130ef91?syn-25a6b1a6=1",
+ "title_card": "Eli Lilly just went on a $34bn shopping spree",
+ "opener": "statement",
+ "length": 40,
+ "split": "pigeon",
+ "hook_type": "name_number",
+ "analysis_type": "follow_money",
+ "script": "Eli Lilly just spent thirty four billion dollars. And the reason is fear, not victory. Lilly makes Mounjaro, the weight-loss jab. That obesity windfall is now funding a buying spree. A diverse mix of assets, all bought for one goal. A future beyond weight-loss drugs. Follow the money. First winners: the smaller drug firms being bought, and their shareholders. Then the bankers collecting the fees. Drug giants have hit this wall before. One blockbuster carries the whole company, then patents run out and sales slide fast. Now you. Lilly is one of America's biggest companies. An S&P tracker in your pension almost certainly holds it. So its next decade is partly your retirement. Honestly? I like this move. Betting everything on one jab is the real gamble. Spending now is insurance against that fear.",
+ "callouts": [
+  {"at": "Mounjaro", "big": "MOUNJARO", "small": "Lilly's weight-loss jab"},
+  {"at": "tracker", "big": "S&P 500", "small": "trackers hold Lilly"}
+ ],
+ "data": [
+  {"at": "billion", "kind": "big", "title": "Eli Lilly's dealmaking spree", "items": [{"label": "spent on deals", "display": "$34bn"}]}
+ ],
+ "punch": [
+  {"at": "wall", "text": "THE WALL"},
+  {"at": "gamble", "text": "THE GAMBLE"}
+ ],
+ "visuals": [
+  {"q": "Eli Lilly", "type": "entity", "at": "Lilly"},
+  {"q": "Mounjaro injection pen", "type": "thing", "at": "Mounjaro"},
+  {"q": "pharmaceutical laboratory", "type": "thing", "at": "assets"},
+  {"q": "dollar bills stack", "type": "thing", "at": "money"},
+  {"q": "New York Stock Exchange", "type": "place", "at": "shareholders"},
+  {"q": "pill bottles pharmacy", "type": "thing", "at": "blockbuster"},
+  {"q": "Eli Lilly headquarters Indianapolis", "type": "entity", "at": "America's"},
+  {"q": "pension savings jar", "type": "thing", "at": "pension"}
+ ],
+ "yt_title": "Eli Lilly is spending its Mounjaro money, $34bn of it",
+ "caption": "Eli Lilly just put $34bn of weight-loss money into deals. Looks like a company that knows one jab can't last forever.",
+ "description": "Eli Lilly has spent $34bn on deals off the back of its obesity drug boom.\nOne-hit drug companies have been here before. Smart insurance or panic buying?",
+ "hashtags": ["elililly", "mounjaro", "weightloss", "pharma", "stocks", "business"]
+}
