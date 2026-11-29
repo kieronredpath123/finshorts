@@ -1,0 +1,152 @@
+{
+ "id": "c9111fc0a90f",
+ "source": "CNBC",
+ "headline": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
+ "url": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
+ "title_card": "Why could Warren Buffett's wildfire fight hit power bills?",
+ "split": "lavatoast",
+ "hook_type": "question",
+ "analysis_type": "follow_money",
+ "script": "Warren Buffett's Berkshire Hathaway has a wildfire problem. And the people who could end up paying aren't in court at all. Berkshire owns a power company called PacifiCorp. In twenty twenty, four wildfires tore through Oregon. Thousands of people sued PacifiCorp over them. In twenty twenty three, a jury awarded more than one billion dollars in damages. Now Oregon's Supreme Court is widening its review of that trial. Oddly, both sides say they welcome it. That tells you each one thinks it can win. And billions are on the line. So follow the money. First, the plaintiffs. Thousands of people, still waiting, years on. Second, PacifiCorp. A win shrinks the bill. A loss could make one billion look small. Third, Berkshire shareholders. For a giant like Berkshire, this is a dent, not a disaster. And if you own an S and P tracker, you own a slice of Berkshire. We've seen this movie. California's P G and E went bankrupt in twenty nineteen over wildfire claims. Berkshire won't go that way. But utilities rarely eat big costs quietly. My bet? If PacifiCorp ends up paying billions, its customers' power bills feel it eventually. That's the hidden payer. People who never went near a courtroom. Honestly, wildfire risk is becoming a quiet cost on electricity across the West. So who should pay for wildfire damage, the utility or its customers?",
+ "callouts": [
+  {
+   "at": "PacifiCorp",
+   "big": "PACIFICORP",
+   "small": "owned by Berkshire"
+  },
+  {
+   "at": "Thousands",
+   "big": "1,000s",
+   "small": "people suing"
+  },
+  {
+   "at": "Supreme",
+   "big": "REVIEW",
+   "small": "Oregon Supreme Court"
+  },
+  {
+   "at": "bankrupt",
+   "big": "BANKRUPT",
+   "small": "PG&E, 2019"
+  }
+ ],
+ "data": [
+  {
+   "at": "jury",
+   "kind": "big",
+   "title": "Wildfire damages awarded in 2023",
+   "items": [
+    {
+     "label": "jury award to plaintiffs",
+     "display": "$1bn+"
+    }
+   ]
+  },
+  {
+   "at": "plaintiffs",
+   "kind": "compare",
+   "title": "Who's exposed",
+   "items": [
+    {
+     "label": "Damages so far",
+     "value": 1,
+     "display": "$1bn+"
+    },
+    {
+     "label": "On the line now",
+     "value": 2,
+     "display": "BILLIONS"
+    }
+   ]
+  },
+  {
+   "at": "wildfires",
+   "kind": "big",
+   "title": "Oregon wildfires in 2020",
+   "items": [
+    {
+     "label": "blamed in the lawsuits",
+     "display": "4"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "Oddly",
+   "text": "BOTH SIDES?"
+  },
+  {
+   "at": "dent",
+   "text": "A DENT"
+  },
+  {
+   "at": "hidden",
+   "text": "HIDDEN PAYER"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Warren Buffett",
+   "type": "person",
+   "at": "Warren"
+  },
+  {
+   "q": "Berkshire Hathaway",
+   "type": "entity",
+   "at": "Hathaway"
+  },
+  {
+   "q": "PacifiCorp",
+   "type": "entity",
+   "at": "power"
+  },
+  {
+   "q": "wildfire forest Oregon",
+   "type": "thing",
+   "at": "Oregon"
+  },
+  {
+   "q": "courtroom",
+   "type": "thing",
+   "at": "sued"
+  },
+  {
+   "q": "Oregon Supreme Court building Salem",
+   "type": "place",
+   "at": "Supreme"
+  },
+  {
+   "q": "power lines transmission tower",
+   "type": "thing",
+   "at": "PacifiCorp."
+  },
+  {
+   "q": "Berkshire Hathaway annual meeting",
+   "type": "entity",
+   "at": "shareholders"
+  },
+  {
+   "q": "PG&E",
+   "type": "entity",
+   "at": "California's"
+  },
+  {
+   "q": "electricity meter",
+   "type": "thing",
+   "at": "bills"
+  }
+ ],
+ "yt_title": "Warren Buffett's Berkshire faces a $1bn wildfire fight",
+ "caption": "Berkshire's power company is fighting wildfire claims in Oregon's top court. If it loses big, guess whose power bill notices.",
+ "description": "Oregon's Supreme Court is taking a wider look at the wildfire trial that cost Berkshire's PacifiCorp over a billion dollars.\nBerkshire can absorb it, but utilities usually pass costs on. Should the power company pay or its customers?",
+ "hashtags": [
+  "warrenbuffett",
+  "berkshirehathaway",
+  "wildfire",
+  "oregon",
+  "utilities",
+  "stocks",
+  "business"
+ ]
+}
