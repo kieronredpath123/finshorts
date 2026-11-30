@@ -14,7 +14,7 @@ from .config import QUOTE_PLATFORMS, read_json, scripts_dir, state_dir
 HOOK_TYPES = {"name_number", "question", "contrarian", "you", "consequence"}
 ANALYSIS_TYPES = {"history", "follow_money", "bull_bear", "prediction", "myth", "scale", "ripple"}
 REQUIRED = ["id", "source", "headline", "url", "title_card", "hook_type", "analysis_type", "script",
-            "callouts", "visuals", "yt_title", "caption", "description", "hashtags"]
+            "visuals", "yt_title", "caption", "description", "hashtags"]
 SIGN_OFF = "follow for tomorrow's market story in sixty seconds"
 
 # Phrases the first ~30 scripts leaned on so often that they became a template. Retired 19 Nov 2026.
@@ -115,6 +115,125 @@ def check_quotes(sc, ch, low):
     return errors, warns
 
 
+# Animated explainer scenes (explainer.py). Required fields per scene type; the renderer lays everything out itself.
+SCENE_FIELDS = {
+    "portrait": ["name"], "versus": ["left", "right"], "logo": ["company"], "number": ["value", "label"],
+    "chart": ["label", "move"], "bars": ["before", "after"], "icons": ["items"], "list": ["items"],
+    "flow": ["from", "to"], "quote": ["name", "platform", "text"], "timeline": ["years", "label"],
+    "key": ["label"], "ripple": ["ring", "center", "labels"], "wobble": ["label"], "coins": ["label"],
+    "view": ["cards"], "fork": ["left", "right"], "question": ["lines"], "house": ["label"],
+    "seats": ["mode"], "map": [],
+}
+FACE = ("portrait", "versus")
+
+
+def _spoken_order(words, at, after):
+    """Mirror of explainer._find: index of the first spoken word at/after `after` that matches `at`."""
+    t = re.sub(r"[^a-z0-9]", "", (at or "").lower().split()[0]) if (at or "").split() else ""
+    if not t:
+        return None
+    for j in range(after, len(words)):
+        w = re.sub(r"[^a-z0-9]", "", words[j])
+        if w and (w.startswith(t) or t.startswith(w) and len(w) >= 3):
+            return j
+    return None
+
+
+def _figures(text):
+    return {n.replace(",", "") for n in re.findall(r"\d[\d,]*\.?\d*", str(text))}
+
+
+def check_scenes(sc, ch, low):
+    errors, warns = [], []
+    scenes = sc.get("scenes")
+    if sc.get("format") != "explainer":
+        return errors, warns
+    if not isinstance(scenes, list) or not scenes:
+        return ["format explainer needs a \"scenes\" list"], warns
+    from .icons import ICONS
+    words = low.replace("’", "'").split()
+    n = len(scenes)
+    lo = 7 if sc.get("length") == 40 else 11
+    if n < lo:
+        errors.append(f"{n} scenes; use at least {lo} so the picture changes every few seconds (aim 12-18)")
+    if n > 26:
+        errors.append(f"{n} scenes; keep it to 26 or fewer")
+    s0 = scenes[0] if isinstance(scenes[0], dict) else {}
+    if s0.get("type") not in FACE or not (s0.get("person") or s0.get("photo") or (isinstance(s0.get("left"), dict) and s0["left"].get("person"))):
+        errors.append("scenes[0] must be the famous face: a portrait (or versus) with \"person\": \"<full name>\" "
+                      "(face-first opening)")
+    last = scenes[-1] if isinstance(scenes[-1], dict) else {}
+    if last.get("type") not in ("question", "fork"):
+        warns.append("end on a \"question\" scene showing the pick-a-side comment question")
+    cand = next((c for c in read_json(state_dir(ch) / "candidates.json", []) if c.get("id") == sc.get("id")), None)
+    source = f"{sc.get('headline', '')} {sc.get('summary', '')} " + \
+        (f"{cand.get('headline', '')} {cand.get('summary', '')}" if cand else "")
+    src_figs = _figures(source)
+    pos = 0
+    types = []
+    for k, x in enumerate(scenes):
+        tag = f"scene {k + 1}"
+        if not isinstance(x, dict):
+            errors.append(f"{tag} must be an object")
+            continue
+        typ = x.get("type")
+        types.append(typ)
+        tag += f" ({typ})"
+        if typ not in SCENE_FIELDS:
+            errors.append(f"{tag}: unknown type; use one of {sorted(SCENE_FIELDS)}")
+            continue
+        for f in SCENE_FIELDS[typ]:
+            if x.get(f) in (None, "", []):
+                errors.append(f"{tag}: missing `{f}`")
+        if typ == "map" and "spain" not in low:
+            errors.append(f"{tag}: the map only draws Spain; use an icons scene with the globe icon instead")
+        if typ == "seats" and not sc.get("figures_source"):
+            warns.append(f"{tag}: the parliament chart is 350 seats (Spain); only for elections with those seats")
+        if k:
+            j = _spoken_order(words, x.get("at"), pos)
+            if not x.get("at"):
+                errors.append(f"{tag}: missing `at` (the spoken word where it cuts in)")
+            elif j is None:
+                errors.append(f"{tag}: `at` word \"{x['at']}\" isn't spoken after the previous scene's word")
+            else:
+                pos = j + 1
+        ev_pos = pos
+        for e in x.get("events") or []:
+            if isinstance(e, dict) and e.get("at"):
+                j = _spoken_order(words, e["at"], max(0, ev_pos - 1))
+                if j is None:
+                    warns.append(f"{tag}: event word \"{e['at']}\" not found after the scene starts; it won't fire")
+                else:
+                    ev_pos = j + 1
+        if typ in ("icons", "list"):
+            items = x.get("items") or []
+            if not 1 <= len(items) <= (3 if typ == "icons" else 4):
+                errors.append(f"{tag}: {len(items)} items; icons take 1-3, list 2-4")
+            for it in items:
+                icon = it[0] if isinstance(it, (list, tuple)) else (it.get("icon") if isinstance(it, dict) else None)
+                if typ == "icons" and icon not in ICONS:
+                    errors.append(f"{tag}: icon `{icon}` isn't one of: {', '.join(sorted(ICONS))}")
+        if typ == "flow":
+            for f in ("from_icon", "to_icon"):
+                if x.get(f) and x[f] not in ICONS:
+                    errors.append(f"{tag}: {f} `{x[f]}` isn't a known icon")
+        # numbers on screen come only from the story (or a figures_source the author listed for hand-made scripts)
+        shown = [x.get("value"), x.get("move"), x.get("amount"), x.get("delta")]
+        if typ == "bars":
+            shown += [x[b][2] for b in ("before", "after") if isinstance(x.get(b), list) and len(x[b]) > 2]
+        for v in shown:
+            if v and not sc.get("figures_source"):
+                miss = _figures(v) - src_figs
+                if miss:
+                    errors.append(f"{tag}: figure \"{v}\" isn't in the headline/summary. Only show numbers the "
+                                  "story gives (a word like \"SINKING\" is fine)")
+    for a, b, c in zip(types, types[1:], types[2:]):
+        if a == b == c and a not in ("ripple",):
+            warns.append(f"three {a} scenes in a row; vary the animation")
+            break
+    return errors, warns
+
+
 def check(path, ch="finance"):
     errors, warns = [], []
     try:
@@ -130,11 +249,13 @@ def check(path, ch="finance"):
 
     if sc.get("format") == "whiteboard":
         errors.append("whiteboard style is stopped (no views): remove \"format\": \"whiteboard\"")
-    if sc.get("format") == "explainer" and not (sc.get("slot_date") and sc.get("slot")):
-        # one-off animated explainer (Kieron 2026-11-30, Spain 15:00 only): never the scheduled runs' default
-        errors.append("explainer animation is a one-off for slots Kieron asks for by hand: remove \"format\": \"explainer\"")
-    elif sc.get("format") == "explainer" and not sc.get("scenes"):
-        errors.append("format explainer needs a \"scenes\" list")
+    # Kieron 2026-11-30 (after the Spain video): "Keep the video style like this from now on". Every new video is an
+    # animated explainer; the photo style and the split-screen game are retired.
+    if sc.get("format") != "explainer":
+        errors.append("every video is an animated explainer now: add \"format\": \"explainer\" and a \"scenes\" list "
+                      "(SCRIPT_GUIDE.md \"Animated explainer\")")
+    if sc.get("split"):
+        errors.append("the split-screen game is retired (Kieron 30 Nov): remove \"split\"")
     # whiteboard board scenes (SCRIPT_GUIDE "Whiteboard style")
     from .icons import ICONS
     for v in sc.get("visuals") or []:
@@ -181,9 +302,12 @@ def check(path, ch="finance"):
     for p in RETIRED:
         if p in low:
             errors.append(f"retired stock phrase \"{p}\": say it a fresh way")
-    if not sc.get("data"):
-        warns.append("no data cards: most videos should show at least one number from the story")
-    e2, w2 = check_quotes(sc, ch, low)
+    e2, w2 = check_scenes(sc, ch, low)
+    errors += e2
+    warns += w2
+    e2, w2 = check_quotes(dict(sc, quotes=(sc.get("quotes") or []) + [x for x in sc.get("scenes") or []
+                                                                      if isinstance(x, dict) and x.get("type") == "quote"]),
+                          ch, low)
     errors += e2
     warns += w2
 
@@ -212,7 +336,7 @@ def check(path, ch="finance"):
         errors.append("caption over 150 chars")
     if len(sc.get("title_card", "")) > 70:
         errors.append("title_card over 70 chars")
-    if sc.get("split"):
+    if sc.get("split") and False:   # split screen retired 30 Nov (error above); kept for old scripts' history
         from .gamelist import BANNED, NO_REPEAT, PRIORITY, ROTATION, kind, next_kind
         from .schedule import recent_games
         everything = recent_games(ch, exclude=sc.get("id") or Path(path).stem)

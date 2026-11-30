@@ -53,6 +53,10 @@ def main():
             if pl.get("opener") == "statement" and pl["platforms"] and not pl["filled_by"]:
                 print("OPENER: TikTok-only video. Add \"opener\": \"statement\": title_card is a bold statement (no question "
                       "mark), the first sentence is a statement, and hook_type is not \"question\" (SCRIPT_GUIDE.md \"Statement opener\").")
+            if pl.get("format") == "explainer" and pl["platforms"] and not pl["filled_by"]:
+                print("FORMAT: animated explainer (every video since 30 Nov). Add \"format\": \"explainer\" and a \"scenes\" "
+                      "list that animates what happened and why it matters (SCRIPT_GUIDE.md \"Animated explainer\"). "
+                      "No split screen: never add \"split\".")
             if pl.get("split") and pl["platforms"] and not pl["filled_by"]:
                 print(f"SPLIT TEST: add \"split\": \"{pl['split']}\" to the script (story on top, game below). "
                       "Nothing else changes: write the script exactly as usual.")

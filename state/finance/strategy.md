@@ -34,4 +34,4 @@ watch is still ~7s and followers ~1 a week. YouTube: no breakouts this week (bes
 - TikTok first-5-seconds push: judge on TikTok average watch (~7s now) and new followers (1 this week).
 - Quote cards: still too early (YouTube 86 avg n=4, TikTok 134 n=2). Use when the summary quotes a post.
 - Fast-pace edit live since 27 Nov night: judge next Monday.
-- Split screen on every video stays (Kieron's rule). Whiteboard and ASMR are STOPPED. Photo style only.
+- Every video is a full-screen animated explainer since 30 Nov (Kieron). Split screen, whiteboard and ASMR are STOPPED.

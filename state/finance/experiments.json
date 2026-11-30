@@ -58,11 +58,13 @@
   },
   "split_test": {
     "_note": "Kieron 2026-11-25 13:17: the split-screen A/B test is replaced by split screen on EVERY video, YouTube and TikTok, from the 17:00 video on 25 Nov (story on top, an original generated game below that reaches its goal on the last word). The game changes every video: `python run.py plan` prints split=<game> and the render picks the next game itself if a script forgets. Started as a TikTok-only test earlier the same day.",
-    "active": true,
+    "active": false,
     "platform": "all",
     "start": "2026-11-25",
     "end": "2099-12-31",
     "all": true,
-    "_games_note": "Game list and order live in finshorts/gamelist.py (ROTATION). Kieron 2026-11-26: at least 50 games, none repeated within 4 videos across both platforms (least recently used goes next); dominoes banned for good."
+    "_games_note": "Game list and order live in finshorts/gamelist.py (ROTATION). Kieron 2026-11-26: at least 50 games, none repeated within 4 videos across both platforms (least recently used goes next); dominoes banned for good.",
+    "stopped": "2026-11-30",
+    "_stopped_note": "Kieron 2026-11-30: every video is now a full-screen animated explainer (\"Keep the video style like this from now on\", after the Spain election video), and the split-screen game \"can go away\". Don't add split games."
   }
 }

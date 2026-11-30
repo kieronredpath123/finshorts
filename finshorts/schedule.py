@@ -83,8 +83,9 @@ def format_for(channel_name, now=None):
         due = sum(1 for d, h in planned if (d, h) < (now.date(), slot or 0))
         if done < due:  # catch up a missed slot
             return name
-    # whiteboard style stopped (Kieron 23 Nov 2026: no views); every video uses the photo style
-    return "standard"
+    # Kieron 2026-11-30: "Keep the video style like this from now on" (the Spain election animated explainer).
+    # Every video is an animated explainer; the photo style and the split-screen game are retired.
+    return "explainer"
 
 
 def length_for(channel_name, now=None):

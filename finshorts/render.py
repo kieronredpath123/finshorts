@@ -610,7 +610,15 @@ def render(script_path, channel_name):
         tts.soften(work)
     if fmt == "whiteboard":
         return render_whiteboard(sc, ch, channel_name, words, dur, work)
-    if fmt == "explainer":   # one-off animated explainer (Kieron 2026-11-30, Spain election 15:00 video)
+    new_script = vid not in read_json(state_dir(channel_name) / "posted.json", {}) and \
+        not str(script_path).startswith("previews") and not os.environ.get("REPOST_ID")
+    if fmt == "standard" and new_script:
+        fmt = "explainer"   # a new script that forgot the format still gets the default style, never the old photos
+    if fmt == "explainer" or sc.get("scenes"):   # the default style since 2026-11-30 (Kieron: "keep it like this")
+        if not sc.get("scenes"):
+            from .explainer import auto_scenes
+            sc["scenes"] = auto_scenes(sc)
+            print(f"  script has no scenes; built {len(sc['scenes'])} from its visuals/data as a fallback")
         return render_explainer(sc, ch, channel_name, words, dur, work)
 
     # backgrounds: cut on phrase boundaries in the narration; each visual appears when it is mentioned

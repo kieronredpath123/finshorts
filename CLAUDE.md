@@ -9,8 +9,8 @@ Automated finance-news shorts for TikTok and YouTube Shorts.
    time within ±25 min of the next slot in `channels.json`: YouTube gets 08:30, 12, 15, 18, 20, 22 (08:30, not 07, so all six land inside one YouTube upload day, which resets at 08:00 UK); TikTok follows its own
    date ramp in `platform_schedule` (US-aligned 12/17/23 first, growing to 6 a day), so 17 and 23 are TikTok-only videos) picks one candidate and writes `scripts/<channel>/<id>.json`
    following `SCRIPT_GUIDE.md`, then commits and pushes to `main`. This is the only step that needs an LLM.
-3. **GitHub Actions `produce`** fires on that push: edge-tts narration with word timings, background
-   images (Pexels if `PEXELS_API_KEY`, Pixabay if `PIXABAY_API_KEY`, else CC0 via Openverse, else generated charts), ffmpeg render,
+3. **GitHub Actions `produce`** fires on that push: edge-tts narration with word timings, the animated explainer
+   (`finshorts/explainer.py`: motion graphics drawn frame by frame, real Commons photos for named people, logos), ffmpeg render,
    then posts through Upload-Post (`UPLOAD_POST_API_KEY`), visibility from repo variable `POST_VISIBILITY` (default public).
    MP4s are kept as workflow artifacts for 30 days; `out/<id>.json` and `state/` are committed back.
    **GitHub Actions `recheck`** (hourly at :50) asks Upload-Post what actually happened to each recent post
@@ -33,11 +33,10 @@ The cloud session's network can't reach RSS, TTS or image hosts, which is why re
    Run `python run.py plan`: it prints this run's slot, platforms and `format`. If it says no platform posts in this slot, or prints a `filled_by=` line,
    this slot already has a video (e.g. one Kieron asked for by hand): stop without writing or pushing anything. If it prints
    `length=40` or `length=60` (TikTok length test, 19 Nov to 19 Dec 2026), put `"length": 40` / `"length": 60` in the
-   script; `length=40` means a 115–135 word script (SCRIPT_GUIDE.md "40-second TikTok cut"). It prints `split=<game>`: every video is split screen since 25 Nov 2026 (story on top, a different original game
-   below), so add `"split": "<game>"` to the script exactly as printed and change nothing else. If it prints `opener=statement` (a TikTok-only video), add `"opener": "statement"` and open on a bold
-   statement, not a question (SCRIPT_GUIDE.md "Statement opener"). Never set `format`: the ASMR and
-   hand-drawn whiteboard experiments are both stopped (no views), so never write `"format": "asmr"` or
-   `"format": "whiteboard"`; every video uses the photo style.
+   script; `length=40` means a 115–135 word script (SCRIPT_GUIDE.md "40-second TikTok cut"). It prints `format=explainer`: every video is a full-screen animated explainer since 30 Nov 2026 (Kieron), so add
+   `"format": "explainer"` and a `scenes` list (SCRIPT_GUIDE.md "Animated explainer"). The split-screen game is retired: never add `"split"`. If it prints `opener=statement` (a TikTok-only video), add `"opener": "statement"` and open on a bold
+   statement, not a question (SCRIPT_GUIDE.md "Statement opener"). Never write `"format": "asmr"` or
+   `"format": "whiteboard"` (both stopped, no views).
 2. Pick the best unused candidate (high score, catchy story with a clear market angle (finance, tech CEOs, big companies, AI, world events that move markets), varied topic and source
    versus the last few files in `scripts/finance/`). Prefer stories where Trump or another major
    political figure is genuinely named in the candidate, and open on them (SCRIPT_GUIDE.md "Trump and big political names"). Trump is the anchor for
@@ -53,9 +52,9 @@ The cloud session's network can't reach RSS, TTS or image hosts, which is why re
    Each visual has an `at` word (spoken in the script) so the picture appears exactly when it's mentioned.
    Every script is at least half analysis (SCRIPT_GUIDE.md "Analysis"): what it means for the viewer's money, an
    opinion or prediction spoken as yours, historical or scale context, and a number on screen. Set an `analysis_type`
-   and a `hook_type`, each different from the last two scripts, and don't reuse the retired stock phrases. Every script also needs a face-first opening (famous name in the first words, that person as visuals[0], title_card = the payoff question; no bare-number openers), and usually 1–2 `data` cards built only from figures in the headline/summary. When the headline/summary quotes a big name's post or statement, add a `quotes` card with those exact words (SCRIPT_GUIDE.md "Quote cards").
+   and a `hook_type`, each different from the last two scripts, and don't reuse the retired stock phrases. Every script also needs a face-first opening (famous name in the first words, that person as visuals[0], title_card = the payoff question; no bare-number openers), and 12–18 `scenes` animating what happened and why it matters: scene 1 is that person's `portrait`, numbers go in `number`/`chart`/`bars` scenes built only from figures in the headline/summary, the analysis gets its own scenes (ripple, flow, list, view, fork, icons), and the last scene is the pick-a-side `question`. When the headline/summary quotes a big name's post or statement, add a `quote` scene with those exact words (SCRIPT_GUIDE.md "Quote cards").
 4. Validate: `python run.py check scripts/finance/<id>.json` (stdlib only, no install needed). Fix every ERROR line
-   (word count, rotation, retired phrases, missing opinion or money line, metadata limits) and re-run
+   (word count, rotation, retired phrases, missing opinion or money line, scenes, metadata limits) and re-run
    until it prints OK. Reword any phrase a WARN line lists unless it's a name or a number.
 5. Commit "script: <title_card>" and push to `main`. The push starts the `produce` workflow. Done.
 

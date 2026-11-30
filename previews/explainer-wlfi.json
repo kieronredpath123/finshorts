@@ -1,0 +1,253 @@
+{
+ "id": "explainer-wlfi",
+ "source": "FT",
+ "headline": "Trump family’s WLFI token sinks to record low amid scrutiny of financing",
+ "summary": "Cryptocurrency issued by World Liberty Financial has plunged 69% over past week as venture sold other tokens to pay down debt",
+ "url": "https://www.ft.com/",
+ "format": "explainer",
+ "title_card": "Trump's family crypto token just crashed. Is it finished?",
+ "hook_type": "you",
+ "analysis_type": "myth",
+ "script": "Donald Trump's family crypto token just hit a record low. And the reason should worry anyone holding a coin with a famous name on it. The token is called W L F I, from World Liberty Financial, the crypto venture tied to the Trump family. In one week, it plunged sixty nine percent. Sixty nine. So what happened? Reportedly, the venture sold other tokens it held to pay down debt. Think about that. When the people running a project sell assets to cover what they owe, holders start asking one question. Is there anything real behind this token? That's the scrutiny now landing on how the whole thing is financed. Here's how a slide like this feeds itself. Step one, the price drops. Step two, nervous holders sell. Step three, the venture sells more to cover its debt, and the price drops again. It's a loop. So why does this matter for your money? Because a famous name sells the story, not the cash flow. A token has no factory, no profits, no dividend. Its price is pure belief. Honestly? I think politician-branded tokens are the riskiest corner of crypto. When the headlines turn, there's no floor underneath. My bet is this gets worse before it gets better. So is W L F I finished, or does the Trump name drag it back? Pick a side below.",
+ "scenes": [
+  {
+   "type": "portrait",
+   "person": "Donald Trump",
+   "name": "DONALD TRUMP",
+   "sub": "His family's crypto token",
+   "events": [
+    {
+     "at": "record",
+     "stamp": "RECORD LOW"
+    }
+   ]
+  },
+  {
+   "type": "icons",
+   "at": "reason",
+   "heading": "WHY IT MATTERS",
+   "items": [
+    {
+     "icon": "coin",
+     "label": "FAMOUS-NAME COINS"
+    }
+   ],
+   "events": [
+    {
+     "at": "worry",
+     "stamp": "WORRY?",
+     "y": 470,
+     "rot": 6
+    }
+   ]
+  },
+  {
+   "type": "logo",
+   "at": "called",
+   "company": "World Liberty Financial",
+   "name": "WLFI",
+   "sub": "World Liberty Financial",
+   "events": [
+    {
+     "at": "Trump",
+     "badge": "TRUMP FAMILY VENTURE",
+     "color": "red",
+     "dx": 0,
+     "y": 1220,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "type": "chart",
+   "at": "In",
+   "label": "WLFI TOKEN, ONE WEEK",
+   "move": "-69%",
+   "dir": "down"
+  },
+  {
+   "type": "flow",
+   "at": "happened",
+   "heading": "WHAT HAPPENED",
+   "from": "OTHER TOKENS",
+   "to": "PAY DOWN DEBT",
+   "from_icon": "coin",
+   "to_icon": "bank",
+   "events": [
+    {
+     "at": "sold",
+     "label": "THE VENTURE SOLD",
+     "y": 1180
+    }
+   ]
+  },
+  {
+   "type": "icons",
+   "at": "Think",
+   "heading": "THE BIG QUESTION",
+   "items": [
+    {
+     "icon": "magnifier",
+     "label": "ANYTHING REAL BEHIND IT?"
+    }
+   ],
+   "events": []
+  },
+  {
+   "type": "wobble",
+   "at": "scrutiny",
+   "heading": "UNDER SCRUTINY",
+   "label": "HOW IT'S FINANCED",
+   "color": "red"
+  },
+  {
+   "type": "list",
+   "at": "Here's",
+   "heading": "THE DOOM LOOP",
+   "items": [
+    {
+     "text": "PRICE DROPS",
+     "at": "one"
+    },
+    {
+     "text": "HOLDERS PANIC-SELL",
+     "at": "two"
+    },
+    {
+     "text": "VENTURE SELLS TO COVER DEBT",
+     "at": "three"
+    }
+   ],
+   "events": [
+    {
+     "at": "loop",
+     "stamp": "REPEAT",
+     "y": 1240,
+     "rot": -5
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "at": "matter",
+   "heading": "WHY YOUR MONEY CARES",
+   "cards": [
+    "THE CASH FLOW",
+    "THE STORY"
+   ],
+   "events": [
+    {
+     "at": "not"
+    },
+    {
+     "at": "cash"
+    }
+   ]
+  },
+  {
+   "type": "icons",
+   "at": "token",
+   "heading": "WHAT'S INSIDE A TOKEN?",
+   "items": [
+    {
+     "icon": "factory",
+     "label": "NO FACTORY",
+     "at": "factory"
+    },
+    {
+     "icon": "moneybag",
+     "label": "NO PROFITS",
+     "at": "profits"
+    },
+    {
+     "icon": "cash",
+     "label": "NO DIVIDEND",
+     "at": "dividend"
+    }
+   ],
+   "events": [
+    {
+     "at": "belief",
+     "stamp": "PURE BELIEF",
+     "y": 1230
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "at": "Honestly",
+   "heading": "MY VIEW",
+   "cards": [
+    "SAFE BET",
+    "RISKIEST CORNER OF CRYPTO"
+   ],
+   "events": [
+    {
+     "at": "think"
+    },
+    {
+     "at": "riskiest"
+    }
+   ]
+  },
+  {
+   "type": "chart",
+   "at": "headlines",
+   "label": "WHEN HEADLINES TURN",
+   "move": "NO FLOOR",
+   "dir": "down"
+  },
+  {
+   "type": "fork",
+   "at": "bet",
+   "heading": "MY BET",
+   "left": [
+    "WORSE",
+    "FIRST"
+   ],
+   "right": [
+    "BETTER",
+    "LATER"
+   ],
+   "events": [
+    {
+     "at": "worse"
+    },
+    {
+     "at": "better"
+    }
+   ],
+   "left_color": "red",
+   "right_color": "green"
+  },
+  {
+   "type": "question",
+   "at": "finished",
+   "person": "Donald Trump",
+   "heading": "YOUR CALL",
+   "lines": [
+    "WLFI FINISHED?",
+    "OR DOES THE NAME SAVE IT?"
+   ]
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump",
+   "type": "person",
+   "at": "Donald"
+  }
+ ],
+ "yt_title": "Trump's family crypto token just crashed 69%",
+ "caption": "WLFI dropped 69% in a week and hit a record low. Here's what's going on and why I'd be careful with famous-name coins",
+ "description": "World Liberty Financial's WLFI token, tied to the Trump family, fell 69% in a week after the venture sold other tokens to pay down debt.\nI animated what happened, the doom loop behind a slide like this, and why politician-branded tokens worry me.\nIs WLFI finished, or does the Trump name pull it back?",
+ "hashtags": [
+  "crypto",
+  "trump",
+  "wlfi",
+  "bitcoin",
+  "stocks",
+  "investing",
+  "money"
+ ]
+}

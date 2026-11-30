@@ -199,11 +199,82 @@ words appearing one by one, and "Posted on Truth Social" underneath. It is never
 
 ## Whiteboard style: STOPPED (Kieron 23 Nov 2026)
 The hand-drawn whiteboard videos got almost no views (first test 11 YouTube / 70 TikTok views; the 1-in-10 repeats
-did no better), so they are stopped. Every video uses the photo style. Never write `"format": "whiteboard"` and don't
+did no better), so they are stopped. Every video is an animated explainer (below). Never write `"format": "whiteboard"` and don't
 add board `text`/`icon` fields to visuals; `check` refuses a whiteboard script.
 
+## Animated explainer (every video since 30 Nov 2026, Kieron: "Keep the video style like this from now on")
+Every video is a full-screen motion-graphics explainer like the Spain election video: little animations that show
+what happened and why it matters, cut on the narration, with real photos only for the named people. **No split-screen
+game (retired 30 Nov) and no photo backgrounds.** Put `"format": "explainer"` and a `"scenes"` list in every script.
+The renderer only draws `scenes` (plus the title card and captions), so `data`, `callouts`, `punch` and `quotes`
+are not drawn: put those numbers, punch beats and quotes into scenes instead. Keep `visuals` (visuals[0] = the
+famous face) because the Trump cap and checks read it.
+
+**How to plan the scenes**
+- 12-18 scenes for a 60s+ video (7-10 for `length=40`), roughly one per sentence, so the picture changes every
+  3-5 seconds. Sub-`events` add movement inside a scene (a stamp slams on, a badge pops) on their own words.
+- Scene 1 is always the famous face: `portrait` (or `versus` for a fight) with `"person": "<full name>"`.
+- Every scene after the first has `at` = the spoken word where it cuts in, in script order. An event's `at` must
+  come after its scene's word and before the next scene's.
+- Show the story's numbers as `number`, `chart` or `bars` scenes. **Every figure on screen must appear in the
+  headline/summary** (`check` refuses one that doesn't). No figure? Use a word ("SINKING", "NO FLOOR").
+- Show the analysis too: `ripple` for knock-on effects, `flow` for follow-the-money, `list` for a chain or steps,
+  `view` for "it's not X, it's Y", `fork` for bull/bear or two paths, `icons` for what it means for you.
+- End on a `question` scene showing the pick-a-side comment question (with the face via `person`).
+- Text on screen is SHORT AND UPPERCASE: headings 1-4 words, labels 2-5 words.
+- Vary it: don't use the same type three times in a row, and don't copy the last video's scene order.
+
+**Scene types** (every scene may also have `"heading": "2-4 WORDS"` and `"events": [...]`)
+- `portrait`: `{"type": "portrait", "person": "Donald Trump", "name": "DONALD TRUMP", "sub": "short role line"}`.
+- `versus`: `{"type": "versus", "at": "...", "left": {"person": "Elon Musk", "name": "MUSK"}, "right": {"company":
+  "OpenAI", "name": "OPENAI"}}`. A side is a `person` (photo), a `company` (logo) or just a `name`.
+- `logo`: `{"type": "logo", "at": "...", "company": "Nvidia", "name": "NVIDIA", "sub": "World's biggest chipmaker",
+  "ticker": "NVDA"}`. Falls back to the name on a card if Commons has no logo.
+- `number`: `{"type": "number", "at": "...", "value": "$4.2T", "label": "NVIDIA'S VALUE", "sub": "short line"}`.
+  Counts up; a leading "-" goes red, "+" green (or set `"color"`).
+- `chart`: `{"type": "chart", "at": "...", "label": "TESLA SHARES", "move": "-5%", "dir": "down"}`. A price line
+  that draws itself and ends on the move. Shape only, no axes; `move` is the one real figure (or a word).
+- `bars`: `{"type": "bars", "at": "...", "heading": "PROFIT", "before": ["LAST YEAR", 40, "$40bn"], "after":
+  ["THIS YEAR", 61, "$61bn"], "delta": "+52%", "color": "green", "events": [{"at": "<word>"}]}`. Values only set the
+  heights; the third item is the real figure shown. The first event's word grows the second bar.
+- `icons`: 1-3 line icons drawn on: `{"type": "icons", "at": "...", "items": [{"icon": "chip", "label": "CHIPS",
+  "at": "chips"}, {"icon": "ship", "label": "EXPORTS", "at": "exports"}]}`. Icons: bank, barrel, battery, bitcoin,
+  bolt, briefcase, calendar, car, cart, cash, chart_down, chart_up, chip, clock, coin, crown, down, factory, fire,
+  flag, gavel, globe, gold, handshake, house, lock, magnifier, moneybag, oilrig, people, percent, person, phone,
+  piggy, pill, plane, robot, rocket, scales, server, ship, skyline, tariff, up, warning (check lists them too).
+- `list`: 2-4 numbered points, each on its word: `{"type": "list", "at": "...", "items": [{"text": "PRICE DROPS",
+  "at": "one"}, {"text": "HOLDERS SELL", "at": "two"}]}`.
+- `flow`: money moving: `{"type": "flow", "at": "...", "from": "US TAXPAYERS", "to": "INTEL", "amount": "$8.9bn",
+  "from_icon": "people", "to_icon": "chip"}` (`amount` only if the story gives it).
+- `quote`: a real post, exact words from the headline/summary (same rules as "Quote cards"): `{"type": "quote",
+  "at": "posted", "person": "Donald Trump", "name": "Donald Trump", "handle": "@realDonaldTrump", "platform":
+  "truth_social", "text": "..."}`.
+- `ripple`: knock-on rings, one scene per ring: `{"type": "ripple", "at": "...", "ring": 1, "center": "OIL SHOCK",
+  "labels": ["AIRLINES", "PRICES", "YOU"]}` (ring 0 = just the splash).
+- `view`: `{"type": "view", "at": "Honestly", "cards": ["WHO WON", "HOW LONG IT TAKES"], "events": [{"at": "<word
+  that crosses out card 1>"}, {"at": "<word that lights card 2>"}]}`.
+- `fork`: `{"type": "fork", "at": "...", "left": ["QUICK DEAL", "MARKETS SHRUG"], "right": ["LONG FIGHT",
+  "PRICES JUMP"], "left_color": "green", "right_color": "red", "events": [{"at": "<left word>"}, {"at": "<right word>"}]}`.
+- `timeline`: `{"type": "timeline", "at": "...", "years": [2018, 2026], "label": "MUSK AT TWITTER/X", "events":
+  [{"at": "...", "stamp": "OVER"}]}` (years only from the story or plain history).
+- `wobble`: a nervous line for uncertainty: `{"type": "wobble", "at": "...", "label": "BORROWING COSTS"}`.
+- `coins`: a fund as coins, one lifts out: `{"type": "coins", "at": "...", "label": "YOUR INDEX FUND", "color": "blue"}`.
+- `key`: `{"type": "key", "at": "...", "label": "VOX HOLDS THE KEYS"}`. `house`: `{"type": "house", "label": "..."}`.
+- `question`: `{"type": "question", "at": "...", "person": "Donald Trump", "lines": ["SIGN FAST?", "OR DRAG IT OUT?"]}`.
+- Election only: `seats` (350-seat parliament) and `map` (draws Spain only).
+
+**Events** (inside any scene): `{"at": "word", "stamp": "DEFEATED"}` slams a stamp on (with a shake);
+`{"at": "word", "badge": "1ST PLACE", "color": "blue"}` pops a tilted badge; `{"at": "word", "label": "WHY IT
+MATTERS"}` pops a line of text; `{"at": "word", "chips": ["SANTANDER", "BBVA"]}` pops name chips. Optional `y`
+(410 top of the art, 1250 bottom), `dx`, `rot`. Colours are names (red, green, blue, gold, grey, white, purple,
+orange, teal) or [r, g, b].
+
+Full worked example: `previews/explainer-wlfi.json` (and `scripts/finance/b9a47d5a05b8.json`, the Spain video).
+
 ## JSON fields
-Required: `id, source, headline, url, title_card, hook_type, analysis_type, script, callouts, visuals, yt_title, caption, description, hashtags`.
+Required: `id, source, headline, url, format ("explainer"), scenes, title_card, hook_type, analysis_type, script, visuals, yt_title, caption, description, hashtags`.
+(Since 30 Nov the explainer draws only `scenes`; the photo-style fields below still describe `visuals`, and
+`data`/`callouts`/`punch`/`quotes` are optional and not drawn.)
 Optional but expected in most videos: `data`, `punch`. Add `quotes` whenever the source reports a big name's own words. Visual style (colours, caption look, layout) rotates automatically.
 - `title_card` ≤70 chars: the payoff question the video answers, naming the person, shown from the first frame for 3 seconds.
 - `callouts` 2–4 items: `at` = a word that is actually spoken (first occurrence after the previous callout),
