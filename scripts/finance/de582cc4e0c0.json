@@ -1,0 +1,41 @@
+{
+ "id": "de582cc4e0c0",
+ "source": "CNBC",
+ "headline": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+ "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+ "split": "train",
+ "title_card": "Why is Elon Musk so desperate to kill this story?",
+ "hook_type": "question",
+ "analysis_type": "myth",
+ "script": "Why does Elon Musk want the Washington Post to take it back? The real fight isn't about Iran at all. The Post reported that Iran's military allegedly used Starlink against US forces. SpaceX flatly denies it. And it's demanding a full retraction. That's rare. Most companies shrug off a story like this and move on. So why the fury? Most people will read this as Musk versus the press. Again. I think that misses the point. This is about money. SpaceX earns serious cash from American government work. And scrutiny of those contracts was already mounting before this report landed. Now picture a hearing in Washington. Someone asks why American troops faced American satellites. That one question can freeze a contract for months. Starlink has been to war before. Ukraine has leaned on it since twenty twenty two. That made SpaceX look indispensable to the Pentagon. This story flips the picture. Indispensable suddenly sounds risky. Your wallet is in this too. Those contracts are paid with your taxes. If they get paused, the military either waits or pays a rival more. Either way, the bill lands on you. Honestly? My bet is SpaceX keeps every contract, because nobody else launches at that scale yet. But the price of keeping them just went up. So is Musk right to fight this, or should he stay quiet?",
+ "callouts": [
+  {"at": "retraction.", "big": "RETRACT IT", "small": "SpaceX to the Post"},
+  {"at": "contracts", "big": "SCRUTINY", "small": "on SpaceX's US contracts"},
+  {"at": "taxes.", "big": "YOUR TAXES", "small": "fund those contracts"}
+ ],
+ "data": [
+  {"at": "denies", "kind": "big", "title": "SpaceX on the Post's Iran report", "items": [{"label": "Starlink used against US forces?", "display": "DENIED"}]},
+  {"at": "twenty", "kind": "big", "title": "Starlink in Ukraine", "items": [{"label": "relied on since", "display": "2022"}]}
+ ],
+ "punch": [
+  {"at": "rare.", "text": "RARE."},
+  {"at": "money.", "text": "IT'S MONEY"},
+  {"at": "risky.", "text": "RISKY."}
+ ],
+ "visuals": [
+  {"q": "Elon Musk", "type": "person", "at": "Elon"},
+  {"q": "The Washington Post", "type": "entity", "at": "Post"},
+  {"q": "Starlink", "type": "entity", "at": "Starlink"},
+  {"q": "SpaceX", "type": "entity", "at": "SpaceX"},
+  {"q": "newspaper printing press", "type": "thing", "at": "press."},
+  {"q": "The Pentagon", "type": "gov", "at": "government"},
+  {"q": "United States Capitol", "type": "gov", "at": "hearing"},
+  {"q": "Starlink satellite dish", "type": "thing", "at": "satellites."},
+  {"q": "Falcon 9 launch", "type": "thing", "at": "launches"},
+  {"q": "dollar bills stack", "type": "thing", "at": "price"}
+ ],
+ "yt_title": "Elon Musk wants the Washington Post to take it back",
+ "caption": "SpaceX says Starlink wasn't used by Iran against US forces. The denial is loud because the contracts are on the line",
+ "description": "The Washington Post says Iran's military used Starlink against US forces. SpaceX denies it and wants a retraction.\nI don't think this is really about the press, it's about government contracts that were already under scrutiny. Should Musk fight it or let it go?",
+ "hashtags": ["elonmusk", "spacex", "starlink", "iran", "tech", "business"]
+}
