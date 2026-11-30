@@ -1,0 +1,116 @@
+{
+ "id": "5e8e56494bfe",
+ "source": "The Verge",
+ "headline": "Jensen Huang scheduled to testify before Congress this week",
+ "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+ "split": "pencil",
+ "length": 40,
+ "opener": "statement",
+ "title_card": "Jensen Huang's week in Congress could rewrite chip rules",
+ "hook_type": "consequence",
+ "analysis_type": "prediction",
+ "script": "Jensen Huang's week in Congress could rewrite the rules for every chip Nvidia sells. Nvidia's on-again, off-again boss faces both houses. On Tuesday, members of three House committees, including intelligence and foreign affairs, sit him down. On Wednesday, his top lawyer, Tim Teter, gets questioned behind closed doors. Hearings rarely sink a stock on the day. Mark Zuckerberg's shares actually rose while he testified in twenty eighteen. But intelligence committees don't ask about earnings. They ask about China. My bet? New chip limits get drafted within months of this week, and that's the real risk, not the hearing itself. Nvidia sits in most US tracker funds, so your pension is in that room too. Does Huang walk out stronger or weaker?",
+ "callouts": [
+  {
+   "at": "Tuesday,",
+   "big": "3 COMMITTEES",
+   "small": "intelligence + foreign affairs"
+  },
+  {
+   "at": "Wednesday,",
+   "big": "CLOSED DOORS",
+   "small": "Nvidia's top lawyer questioned"
+  }
+ ],
+ "data": [
+  {
+   "at": "houses.",
+   "kind": "big",
+   "title": "Jensen Huang's week in Washington",
+   "items": [
+    {
+     "label": "houses of Congress",
+     "display": "BOTH"
+    },
+    {
+     "label": "House committees on Tuesday",
+     "display": "3"
+    }
+   ]
+  },
+  {
+   "at": "pension",
+   "kind": "big",
+   "title": "Who is in the room",
+   "items": [
+    {
+     "label": "most US tracker funds hold Nvidia",
+     "display": "YOUR PENSION"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "rarely",
+   "text": "RARELY."
+  },
+  {
+   "at": "China.",
+   "text": "CHINA."
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Jensen Huang",
+   "type": "person",
+   "at": "Jensen"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Congress"
+  },
+  {
+   "q": "Nvidia",
+   "type": "entity",
+   "at": "Nvidia's"
+  },
+  {
+   "q": "congressional hearing room",
+   "type": "thing",
+   "at": "committees,"
+  },
+  {
+   "q": "closed wooden doors",
+   "type": "thing",
+   "at": "doors."
+  },
+  {
+   "q": "Mark Zuckerberg",
+   "type": "person",
+   "at": "Zuckerberg's"
+  },
+  {
+   "q": "computer chip close up",
+   "type": "thing",
+   "at": "chip"
+  },
+  {
+   "q": "retirement savings jar coins",
+   "type": "thing",
+   "at": "pension"
+  }
+ ],
+ "yt_title": "Jensen Huang's week in Congress could rewrite chip rules",
+ "caption": "Jensen Huang faces both houses of Congress this week. The hearing isn't the risk, what gets written after it is",
+ "description": "Jensen Huang testifies before both houses of Congress this week, and Nvidia's top lawyer Tim Teter gets a closed-door session on Wednesday.\nZuckerberg's shares went up while he testified in 2018, but intelligence committees ask about China, not earnings. Does Huang walk out stronger or weaker?",
+ "hashtags": [
+  "jensenhuang",
+  "nvidia",
+  "congress",
+  "chips",
+  "stocks",
+  "ai"
+ ]
+}
