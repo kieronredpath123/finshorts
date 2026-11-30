@@ -1,0 +1,471 @@
+{
+ "id": "b9a47d5a05b9",
+ "source": "FT",
+ "headline": "Spain’s far right wins chance to govern as Sánchez defeated",
+ "url": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d",
+ "figures_source": "Seat counts (provisional, 30 Nov): PSOE 116, Vox 52 (from 33), PP 132-134, majority 176: https://www.catalannews.com/politics/item/spanish-election-results-november-29-2026 and https://www.poliwave.com/es/live/general-election-2026. Snap vote trigger (housing law): BBC candidate 73984c0fba00.",
+ "format": "explainer",
+ "slot_date": "2026-11-30",
+ "slot": 17,
+ "title_card": "Spain's far right just got the keys. What now?",
+ "hook_type": "consequence",
+ "analysis_type": "ripple",
+ "script": "Pedro Sánchez just lost Spain. And a far-right party could now decide who runs it. Here's what happened, and why your money should notice. Spain's parliament has three hundred and fifty seats. You need one hundred and seventy six to govern. Sánchez called this snap vote after MPs blocked his housing plans. It backfired. Alberto Núñez Feijóo's People's Party came first, with more than one hundred and thirty seats. Not enough on its own. Enter Vox. The far right jumped from thirty three seats to fifty two. Put the two together and the right clears one hundred and seventy six. Eight years of Socialist government, finished. So Vox holds the keys, and that's the part markets will price. Picture a ripple. First ring: Spanish government bonds. Investors hate drawn-out coalition talks, so borrowing costs can wobble until a deal is signed. Second ring: banks. Santander and BBVA hold piles of those bonds, so their shares feel every wobble. Third ring: you. Spain is the eurozone's fourth biggest economy. If you own a European tracker fund, you already hold a slice of this. Honestly? I think the real risk isn't who won. It's how long the haggling takes. A quick deal, and markets probably shrug. A long standoff, and that ripple grows. So will Vox sign fast, or make Feijóo sweat? Tell me below.",
+ "photos": {
+  "sanchez": {
+   "files": [
+    "Pedro Sánchez 2026 Portrait (3x4 cropped).jpg"
+   ],
+   "q": "Pedro Sánchez Prime Minister of Spain"
+  },
+  "feijoo": {
+   "files": [
+    "ALBERTO NÚÑEZ FEIJÓO.jpg"
+   ],
+   "q": "Alberto Núñez Feijóo"
+  }
+ },
+ "scenes": [
+  {
+   "type": "portrait",
+   "photo": "sanchez",
+   "name": "PEDRO SÁNCHEZ",
+   "sub": "Spain's prime minister since 2018",
+   "events": [
+    {
+     "at": "lost",
+     "stamp": "DEFEATED",
+     "y": 1000
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "at": "far",
+   "heading": "SPAIN JUST VOTED",
+   "events": [
+    {
+     "at": "money",
+     "label": "WHY YOUR MONEY CARES",
+     "y": 1230
+    }
+   ]
+  },
+  {
+   "type": "seats",
+   "at": "parliament",
+   "mode": "empty",
+   "heading": "PARLIAMENT",
+   "events": [
+    {
+     "at": "need",
+     "do": "majority"
+    }
+   ]
+  },
+  {
+   "type": "house",
+   "at": "called",
+   "heading": "WHY A SNAP VOTE?",
+   "label": "HOUSING PLANS BLOCKED",
+   "events": [
+    {
+     "at": "backfired",
+     "stamp": "BACKFIRED",
+     "do": "crack",
+     "y": 560
+    }
+   ]
+  },
+  {
+   "type": "portrait",
+   "at": "Alberto",
+   "photo": "feijoo",
+   "name": "ALBERTO NÚÑEZ FEIJÓO",
+   "sub": "People's Party leader",
+   "events": [
+    {
+     "at": "first",
+     "badge": "1ST PLACE",
+     "color": [
+      33,
+      140,
+      232
+     ],
+     "dx": 250,
+     "y": 420,
+     "rot": 6
+    },
+    {
+     "at": "more",
+     "badge": "130+ SEATS",
+     "color": [
+      33,
+      140,
+      232
+     ],
+     "dx": -250,
+     "y": 1010,
+     "rot": -6
+    }
+   ]
+  },
+  {
+   "type": "seats",
+   "at": "Not",
+   "mode": "fill",
+   "parties": [
+    [
+     "Socialists",
+     116,
+     [
+      229,
+      57,
+      53
+     ]
+    ],
+    [
+     "Others",
+     50,
+     [
+      86,
+      100,
+      126
+     ]
+    ],
+    [
+     "People's Party",
+     132,
+     [
+      33,
+      140,
+      232
+     ]
+    ],
+    [
+     "Vox",
+     52,
+     [
+      104,
+      192,
+      52
+     ]
+    ]
+   ],
+   "hold_last": 52,
+   "heading": "NOT ENOUGH ALONE",
+   "events": [
+    {
+     "at": "Not",
+     "label": "SOCIALISTS 116",
+     "x": 290,
+     "y": 1110,
+     "size": 50,
+     "color": [
+      229,
+      57,
+      53
+     ]
+    },
+    {
+     "at": "enough",
+     "label": "PP 130+",
+     "x": 800,
+     "y": 1110,
+     "size": 56,
+     "color": [
+      33,
+      140,
+      232
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "at": "Enter",
+   "heading": "VOX SEATS",
+   "before": [
+    "LAST VOTE",
+    33
+   ],
+   "after": [
+    "NOW",
+    52
+   ],
+   "color": [
+    104,
+    192,
+    52
+   ],
+   "delta": "+19 SEATS",
+   "events": [
+    {
+     "at": "fifty"
+    }
+   ]
+  },
+  {
+   "type": "seats",
+   "at": "Put",
+   "mode": "bloc",
+   "parties": [
+    [
+     "Socialists",
+     116,
+     [
+      229,
+      57,
+      53
+     ]
+    ],
+    [
+     "Others",
+     50,
+     [
+      86,
+      100,
+      126
+     ]
+    ],
+    [
+     "People's Party",
+     132,
+     [
+      33,
+      140,
+      232
+     ]
+    ],
+    [
+     "Vox",
+     52,
+     [
+      104,
+      192,
+      52
+     ]
+    ]
+   ],
+   "bloc_from": 166,
+   "heading": "PP + VOX",
+   "majority_label": "176 NEEDED",
+   "events": [
+    {
+     "at": "clears",
+     "label": "MAJORITY ✓",
+     "y": 1110,
+     "size": 90,
+     "color": [
+      255,
+      196,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "at": "Eight",
+   "label": "SOCIALIST GOVERNMENT",
+   "years": [
+    2018,
+    2026
+   ],
+   "color": [
+    229,
+    57,
+    53
+   ],
+   "events": [
+    {
+     "at": "finished",
+     "stamp": "OVER"
+    }
+   ]
+  },
+  {
+   "type": "key",
+   "at": "holds",
+   "label": "VOX HOLDS THE KEYS",
+   "color": [
+    104,
+    192,
+    52
+   ],
+   "events": [
+    {
+     "at": "markets",
+     "label": "MARKETS WILL PRICE THIS",
+     "y": 1210
+    }
+   ]
+  },
+  {
+   "type": "ripple",
+   "at": "Picture",
+   "ring": 0,
+   "heading": "THE RIPPLE",
+   "center": "COALITION DEAL",
+   "labels": [
+    "SPANISH BONDS",
+    "BANKS",
+    "YOU"
+   ]
+  },
+  {
+   "type": "ripple",
+   "at": "First",
+   "ring": 1,
+   "heading": "RING 1",
+   "center": "COALITION DEAL",
+   "labels": [
+    "SPANISH BONDS",
+    "BANKS",
+    "YOU"
+   ]
+  },
+  {
+   "type": "wobble",
+   "at": "Investors",
+   "label": "BORROWING COSTS",
+   "heading": "MESSY TALKS = JITTERS",
+   "events": [
+    {
+     "at": "signed",
+     "label": "...UNTIL A DEAL IS SIGNED"
+    }
+   ]
+  },
+  {
+   "type": "ripple",
+   "at": "Second",
+   "ring": 2,
+   "heading": "RING 2",
+   "center": "COALITION DEAL",
+   "labels": [
+    "SPANISH BONDS",
+    "BANKS",
+    "YOU"
+   ],
+   "events": [
+    {
+     "at": "Santander",
+     "chips": [
+      "SANTANDER",
+      "BBVA"
+     ],
+     "y": 410
+    }
+   ]
+  },
+  {
+   "type": "ripple",
+   "at": "Third",
+   "ring": 3,
+   "heading": "RING 3",
+   "center": "COALITION DEAL",
+   "labels": [
+    "SPANISH BONDS",
+    "BANKS",
+    "YOU"
+   ]
+  },
+  {
+   "type": "coins",
+   "at": "Spain",
+   "label": "EUROZONE ECONOMY #4",
+   "heading": "WHY IT REACHES YOU",
+   "events": [
+    {
+     "at": "tracker",
+     "label": "YOUR TRACKER FUND",
+     "y": 1250
+    },
+    {
+     "at": "slice",
+     "label": "= A SLICE OF SPAIN",
+     "y": 1340
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "at": "Honestly",
+   "heading": "MY VIEW",
+   "cards": [
+    "WHO WON",
+    "HOW LONG THE HAGGLING TAKES"
+   ],
+   "events": [
+    {
+     "at": "isn't"
+    },
+    {
+     "at": "how"
+    }
+   ]
+  },
+  {
+   "type": "fork",
+   "at": "quick",
+   "heading": "TWO PATHS",
+   "left": [
+    "QUICK DEAL",
+    "MARKETS SHRUG"
+   ],
+   "right": [
+    "LONG STANDOFF",
+    "RIPPLE GROWS"
+   ],
+   "events": [
+    {
+     "at": "quick"
+    },
+    {
+     "at": "long"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "at": "will",
+   "heading": "YOUR CALL",
+   "lines": [
+    "SIGN FAST?",
+    "OR MAKE FEIJÓO SWEAT?"
+   ]
+  }
+ ],
+ "callouts": [
+  {
+   "at": "fifty",
+   "big": "52",
+   "small": "Vox seats, up from 33"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Pedro Sánchez",
+   "type": "person",
+   "at": "Pedro"
+  },
+  {
+   "q": "Alberto Núñez Feijóo",
+   "type": "person",
+   "at": "Alberto"
+  }
+ ],
+ "yt_title": "Spain's far right just got a path to power. Here's why",
+ "caption": "Sánchez is out and Vox now decides whether Spain gets a government. Explained in a minute, plus what it means for your money",
+ "description": "Spain voted on Sunday and Pedro Sánchez lost. Feijóo's People's Party came first but needs Vox to get past 176 seats.\nI tried a quick animated explainer for this one: who won, why it happened, and how it ripples into bonds, banks and your tracker fund.\nDo you think Vox signs a deal fast or drags it out?",
+ "hashtags": [
+  "spain",
+  "election",
+  "vox",
+  "sanchez",
+  "europe",
+  "stocks",
+  "investing"
+ ]
+}
