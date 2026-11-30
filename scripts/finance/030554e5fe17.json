@@ -1,0 +1,276 @@
+{
+ "id": "030554e5fe17",
+ "source": "CNBC",
+ "headline": "Trump allies are battling over an ‘extinction-level event’ for U.S. hemp industry",
+ "url": "https://www.cnbc.com/2026/11/30/trump-hemp-ban-lobbying.html",
+ "format": "explainer",
+ "title_card": "Who wins the $38.7bn hemp war in Trump's Washington?",
+ "hook_type": "name_number",
+ "analysis_type": "follow_money",
+ "script": "Donald Trump's allies are fighting over thirty-eight point seven billion dollars. And the likely winners already sell you something every weekend. That's the size of America's hemp industry. Now it faces what's being called an extinction-level event. On one side, hemp businesses. On the other, marijuana and alcohol giants. Both are battling for influence in Trump's Washington. And Trump allies are right in the middle of it. So follow the money. Thirty-eight point seven billion is more than a hundred dollars for every American. That spending doesn't vanish if hemp dies. It moves. And it moves to whoever is still standing on the shelf. My read? The alcohol giants care most. Hemp sells into the same Friday night wallets as beer and spirits. Kill the rival, and those customers drift back. Licensed marijuana firms win too, because a cheaper competitor disappears. The losers are the small hemp firms, their workers and their farmers. Here's where you sit. The big brewers and drinks makers are listed companies. Plenty of pension funds own them. So a lobbying fight in Washington could quietly nudge your retirement pot. Prohibition taught this a century ago. Banning a product rarely kills demand. It just changes who collects the cash. My bet? The giants win this round. So who deserves the shelf, hemp or the giants? Pick a side in the comments.",
+ "scenes": [
+  {
+   "type": "portrait",
+   "person": "Donald Trump",
+   "name": "DONALD TRUMP",
+   "sub": "His allies are split on hemp",
+   "events": [
+    {
+     "at": "weekend.",
+     "badge": "WHO WINS?",
+     "color": "gold",
+     "y": 1010,
+     "rot": -6
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "at": "size",
+   "value": "$38.7B",
+   "label": "US HEMP INDUSTRY",
+   "sub": "a whole industry at stake",
+   "color": "green"
+  },
+  {
+   "type": "chart",
+   "at": "extinction-level",
+   "label": "HEMP INDUSTRY",
+   "move": "EXTINCTION?",
+   "dir": "down",
+   "events": [
+    {
+     "at": "event.",
+     "stamp": "AT RISK"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "at": "side,",
+   "left": {
+    "name": "HEMP FIRMS"
+   },
+   "right": {
+    "name": "WEED + ALCOHOL GIANTS"
+   }
+  },
+  {
+   "type": "icons",
+   "at": "influence",
+   "heading": "TRUMP'S WASHINGTON",
+   "items": [
+    {
+     "icon": "gavel",
+     "label": "LOBBYING",
+     "at": "influence"
+    },
+    {
+     "icon": "flag",
+     "label": "TRUMP ALLIES",
+     "at": "allies"
+    }
+   ]
+  },
+  {
+   "type": "icons",
+   "at": "follow",
+   "heading": "FOLLOW THE MONEY",
+   "items": [
+    {
+     "icon": "people",
+     "label": "EVERY AMERICAN",
+     "at": "American."
+    },
+    {
+     "icon": "cash",
+     "label": "$100+ EACH",
+     "at": "hundred"
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "at": "moves.",
+   "from": "HEMP SPENDING",
+   "to": "WHOEVER SURVIVES",
+   "amount": "$38.7B",
+   "from_icon": "cart",
+   "to_icon": "crown"
+  },
+  {
+   "type": "view",
+   "at": "read?",
+   "cards": [
+    "HEMP VS WEED",
+    "HEMP VS BEER"
+   ],
+   "events": [
+    {
+     "at": "care"
+    },
+    {
+     "at": "spirits."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "at": "Kill",
+   "heading": "THE PLAY",
+   "items": [
+    {
+     "text": "RIVAL GONE",
+     "at": "rival,"
+    },
+    {
+     "text": "CUSTOMERS DRIFT BACK",
+     "at": "drift"
+    }
+   ]
+  },
+  {
+   "type": "fork",
+   "at": "Licensed",
+   "left": [
+    "WINNERS",
+    "WEED + ALCOHOL"
+   ],
+   "right": [
+    "LOSERS",
+    "HEMP FARMS + JOBS"
+   ],
+   "left_color": "green",
+   "right_color": "red",
+   "events": [
+    {
+     "at": "win"
+    },
+    {
+     "at": "losers"
+    }
+   ]
+  },
+  {
+   "type": "coins",
+   "at": "brewers",
+   "label": "YOUR PENSION FUND",
+   "color": "blue",
+   "events": [
+    {
+     "at": "pension",
+     "chips": [
+      "BREWERS",
+      "DRINKS MAKERS"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "ripple",
+   "at": "lobbying",
+   "ring": 2,
+   "center": "HEMP FIGHT",
+   "labels": [
+    "DRINKS SHARES",
+    "PENSIONS",
+    "YOU"
+   ]
+  },
+  {
+   "type": "timeline",
+   "at": "Prohibition",
+   "years": [
+    1920,
+    1933
+   ],
+   "label": "US PROHIBITION",
+   "events": [
+    {
+     "at": "demand.",
+     "stamp": "DEMAND STAYED"
+    }
+   ]
+  },
+  {
+   "type": "icons",
+   "at": "bet?",
+   "heading": "MY BET",
+   "items": [
+    {
+     "icon": "crown",
+     "label": "GIANTS WIN",
+     "at": "giants"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "at": "deserves",
+   "person": "Donald Trump",
+   "lines": [
+    "HEMP?",
+    "OR THE GIANTS?"
+   ]
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "hemp plants field",
+   "type": "thing",
+   "at": "hemp"
+  },
+  {
+   "q": "hemp farm harvest",
+   "type": "thing",
+   "at": "businesses."
+  },
+  {
+   "q": "cannabis dispensary",
+   "type": "thing",
+   "at": "marijuana"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Washington."
+  },
+  {
+   "q": "dollar bills stack",
+   "type": "thing",
+   "at": "money."
+  },
+  {
+   "q": "store shelf products",
+   "type": "thing",
+   "at": "shelf."
+  },
+  {
+   "q": "beer bottles brewery",
+   "type": "thing",
+   "at": "beer"
+  },
+  {
+   "q": "retirement savings jar coins",
+   "type": "thing",
+   "at": "pension"
+  }
+ ],
+ "yt_title": "Trump allies are fighting over a $38.7bn hemp industry",
+ "caption": "A $38.7bn hemp industry could be wiped out while Trump allies, weed firms and alcohol giants fight over it. Follow the money.",
+ "description": "America's hemp industry is worth $38.7bn and it's facing what people are calling an extinction-level event, with marijuana and alcohol giants lobbying hard in Trump's Washington.\nMy guess is the drinks companies come out ahead, and plenty of pensions own those. Who do you think should win this one?",
+ "hashtags": [
+  "trump",
+  "hemp",
+  "cannabis",
+  "lobbying",
+  "alcohol",
+  "stocks",
+  "business"
+ ]
+}
