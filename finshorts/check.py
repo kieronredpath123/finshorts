@@ -130,6 +130,11 @@ def check(path, ch="finance"):
 
     if sc.get("format") == "whiteboard":
         errors.append("whiteboard style is stopped (no views): remove \"format\": \"whiteboard\"")
+    if sc.get("format") == "explainer" and not (sc.get("slot_date") and sc.get("slot")):
+        # one-off animated explainer (Kieron 2026-11-30, Spain 15:00 only): never the scheduled runs' default
+        errors.append("explainer animation is a one-off for slots Kieron asks for by hand: remove \"format\": \"explainer\"")
+    elif sc.get("format") == "explainer" and not sc.get("scenes"):
+        errors.append("format explainer needs a \"scenes\" list")
     # whiteboard board scenes (SCRIPT_GUIDE "Whiteboard style")
     from .icons import ICONS
     for v in sc.get("visuals") or []:

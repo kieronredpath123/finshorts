@@ -440,7 +440,7 @@ def _face_crop(img, a):
     return img.crop((int(x), int(y), int(x + cw), int(y + ch)))
 
 
-def _commons_file(title):
+def _commons_file(title, allow=()):
     """Exact Commons file (hand-picked portrait): returns (PIL image, url, credit). No size floor."""
     r = _get("https://commons.wikimedia.org/w/api.php", params={
         "action": "query", "format": "json", "titles": "File:" + title.removeprefix("File:"),
@@ -449,7 +449,7 @@ def _commons_file(title):
     ii = p["imageinfo"][0]
     meta = ii.get("extmetadata", {})
     lic = re.sub(r"<[^>]+>", "", meta.get("LicenseShortName", {}).get("value", "")).strip()
-    if not (lic.lower().startswith(OK_LICENSES) or "public domain" in lic.lower()):
+    if not (lic.lower().startswith(OK_LICENSES + tuple(allow)) or "public domain" in lic.lower()):
         raise ValueError(f"licence not free: {lic}")
     artist = re.sub(r"<[^>]+>", "", meta.get("Artist", {}).get("value", "")).strip()[:60]
     url = ii.get("thumburl") or ii["url"]

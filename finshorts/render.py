@@ -610,6 +610,8 @@ def render(script_path, channel_name):
         tts.soften(work)
     if fmt == "whiteboard":
         return render_whiteboard(sc, ch, channel_name, words, dur, work)
+    if fmt == "explainer":   # one-off animated explainer (Kieron 2026-11-30, Spain election 15:00 video)
+        return render_explainer(sc, ch, channel_name, words, dur, work)
 
     # backgrounds: cut on phrase boundaries in the narration; each visual appears when it is mentioned
     seg_min, seg_max = ST.get("seg", PACE_SEG if pace else (SEG_MIN, SEG_MAX))
@@ -1102,5 +1104,46 @@ def render_whiteboard(sc, ch, channel_name, words, dur, work):
     global ST
     ST = {"name": "whiteboard"}
     finish(sc, ch, channel_name, dur, credits, "whiteboard")
+    print(f"[{vid}] done -> {out_mp4}")
+    return out_mp4
+
+
+def render_explainer(sc, ch, channel_name, words, dur, work):
+    """Explainer animation: every frame drawn by explainer.Explainer (motion graphics + real face photos),
+    full screen (no split game), original music bed + sound effects on the scene cuts and stamps."""
+    from . import explainer
+    vid = sc["id"]
+    print(f"[{vid}] explainer: building scenes…")
+    ex, credits = explainer.build(sc, words, dur, fetch=not os.environ.get("FINSHORTS_NO_FETCH"))
+    print(f"[{vid}] {len(ex.scenes)} scenes at: " + ", ".join(f"{s.start:.1f}" for s in ex.scenes))
+    out_mp4 = OUT / f"{vid}.mp4"
+    cuts, pops, hits = ex.events()
+    mpath, spath = sound.build(vid, dur, OUT, callouts=pops, punches=hits)
+    mv = float(ch.get("music_volume", 0.16))
+    cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+           "-r", str(FPS), "-i", "-", "-i", str(work), "-i", str(mpath), "-i", str(spath), "-filter_complex",
+           f"[1:a]aresample={sound.SR},asplit=2[v][sc];[2:a]volume={mv}[m0];"
+           "[m0][sc]sidechaincompress=threshold=0.03:ratio=5:attack=20:release=400[m];"
+           "[3:a]volume=0.8[s];[v][m][s]amix=inputs=3:duration=first:normalize=0,alimiter=limit=0.95[a]",
+           "-map", "0:v", "-map", "[a]",
+           "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-tune", "animation",
+           "-c:a", "aac", "-b:a", "160k", "-t", f"{dur:.2f}", "-movflags", "+faststart", str(out_mp4)]
+    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    nframes = int(dur * FPS)
+    print(f"[{vid}] rendering {nframes} frames ({dur:.1f}s)…")
+    for fi in range(nframes):
+        proc.stdin.write(ex.frame(fi / FPS).tobytes())
+    proc.stdin.close()
+    if proc.wait() != 0:
+        raise RuntimeError("ffmpeg failed")
+    for p in (work, mpath, spath):
+        p.unlink(missing_ok=True)
+    ex.cover().save(OUT / f"{vid}_cover.jpg", quality=92)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(out_mp4), "-vf",
+                    f"fps={8 / dur:.4f},scale=200:-1,tile=8x1", "-frames:v", "1", "-q:v", "4",
+                    str(OUT / f"{vid}_preview.jpg")], check=False)
+    global ST
+    ST = {"name": "explainer"}
+    finish(sc, ch, channel_name, dur, credits, "explainer")
     print(f"[{vid}] done -> {out_mp4}")
     return out_mp4
