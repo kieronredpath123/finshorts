@@ -1,0 +1,131 @@
+{
+ "id": "5061806588bf",
+ "source": "The Verge",
+ "headline": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+ "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+ "split": "juggle",
+ "title_card": "Why is Jensen Huang suddenly hiring an intelligence chief?",
+ "hook_type": "question",
+ "analysis_type": "bull_bear",
+ "script": "Why is Jensen Huang suddenly hiring an intelligence chief? Nvidia's boss says the company will now get tough on AI export controls. And the timing tells you more than the announcement. Nvidia is creating three new top jobs. A Chief Compliance Officer. A Chief Security Officer. And a Vice President of Global Intelligence and National Security. Their job is to stop banned countries getting Nvidia's most advanced AI chips. Huang also promised to enhance compliance, training and operations. That sounds dull. It isn't. Think about what Nvidia actually sells. Its best chips are the engines of the whole AI boom. If they leak to banned countries, Washington can slam the door on entire markets. The bull case is simple. Nvidia polices itself, regulators back off, and the sales keep flowing. The bear case? Three new job titles look like an admission there was a problem to fix. Honestly, I lean bear for now. Companies rarely hire an intelligence chief when everything is fine. And this lands days before Huang faces tough questions in Washington. Nvidia is one of the biggest weights in most US tracker funds. So if Washington tightens chip rules, your pension feels it, even if you've never bought a single share. So is this a smart cleanup, or a quiet confession? Pick a side in the comments.",
+ "callouts": [
+  {
+   "at": "three",
+   "big": "3 NEW JOBS",
+   "small": "all about chip security"
+  },
+  {
+   "at": "banned",
+   "big": "BANNED",
+   "small": "countries Nvidia must block"
+  },
+  {
+   "at": "tracker",
+   "big": "TRACKERS",
+   "small": "Nvidia is a top holding"
+  }
+ ],
+ "data": [
+  {
+   "at": "Compliance",
+   "kind": "big",
+   "title": "Nvidia's new top jobs",
+   "items": [
+    {
+     "label": "new roles to police chip exports",
+     "display": "3"
+    }
+   ]
+  },
+  {
+   "at": "case?",
+   "kind": "compare",
+   "title": "Nvidia's export gamble",
+   "items": [
+    {
+     "label": "Bull: regulators back off",
+     "value": 50,
+     "display": "SALES FLOW"
+    },
+    {
+     "label": "Bear: rules tighten",
+     "value": 100,
+     "display": "DOORS SHUT"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "dull.",
+   "text": "DULL?"
+  },
+  {
+   "at": "admission",
+   "text": "ADMISSION."
+  },
+  {
+   "at": "fine.",
+   "text": "NOT FINE."
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Jensen Huang",
+   "type": "person",
+   "at": "Jensen"
+  },
+  {
+   "q": "Nvidia",
+   "type": "entity",
+   "at": "Nvidia's"
+  },
+  {
+   "q": "Nvidia headquarters Santa Clara",
+   "type": "entity",
+   "at": "jobs."
+  },
+  {
+   "q": "security guard badge",
+   "type": "thing",
+   "at": "Security"
+  },
+  {
+   "q": "computer chip close up",
+   "type": "thing",
+   "at": "chips."
+  },
+  {
+   "q": "data center server racks",
+   "type": "thing",
+   "at": "engines"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Washington"
+  },
+  {
+   "q": "shipping containers port",
+   "type": "thing",
+   "at": "markets."
+  },
+  {
+   "q": "retirement savings jar coins",
+   "type": "thing",
+   "at": "pension"
+  }
+ ],
+ "yt_title": "Jensen Huang just hired three people to police Nvidia",
+ "caption": "Jensen Huang is adding a compliance chief, a security chief and a national security VP. Smart cleanup or a confession?",
+ "description": "Nvidia is creating three new roles, including a VP of Global Intelligence and National Security, to keep its best AI chips out of banned countries.\nThe timing is what got me, days before Huang faces Washington. Smart cleanup or quiet confession, which is it?",
+ "hashtags": [
+  "jensenhuang",
+  "nvidia",
+  "exportcontrols",
+  "chips",
+  "ai",
+  "stocks",
+  "tech"
+ ]
+}
