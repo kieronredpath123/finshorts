@@ -1,0 +1,231 @@
+{
+ "id": "d65e012765b4",
+ "source": "TechCrunch",
+ "headline": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+ "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+ "format": "explainer",
+ "length": 40,
+ "opener": "statement",
+ "title_card": "Amazon just declared war on Microsoft Office",
+ "hook_type": "you",
+ "analysis_type": "myth",
+ "script": "Amazon just declared war on the Word doc on your laptop. And the real winner probably isn't Amazon. On Monday, Amazon Web Services launched Quick Docs, Quick Sheets and Quick Slides. All AI-native, aimed straight at Microsoft and Google. Most people will read this as Office being finished. History says otherwise. Google Docs arrived free to take on Microsoft Office. Office still runs most offices. Why? Habit, and switching hurts. The pitch is different this time. It isn't a cheaper Word. It's an assistant that writes the document for you. Honestly? I think Amazon wins very few users. But three giants fighting over one desk keeps AI office prices in check. That's your work software bill. Microsoft sits in most tracker funds, so your pension is watching too. So who blinks first, Microsoft or Amazon?",
+ "scenes": [
+  {
+   "type": "portrait",
+   "person": "Andy Jassy",
+   "name": "AMAZON'S ANDY JASSY",
+   "sub": "Amazon CEO",
+   "events": [
+    {
+     "at": "laptop.",
+     "stamp": "WAR"
+    }
+   ]
+  },
+  {
+   "type": "logo",
+   "at": "winner",
+   "company": "Amazon",
+   "name": "AMAZON",
+   "sub": "Winner? Probably not",
+   "ticker": "AMZN"
+  },
+  {
+   "type": "icons",
+   "at": "Monday,",
+   "heading": "AWS QUICK",
+   "items": [
+    {
+     "icon": "briefcase",
+     "label": "QUICK DOCS",
+     "at": "Docs,"
+    },
+    {
+     "icon": "chart_up",
+     "label": "QUICK SHEETS",
+     "at": "Sheets"
+    },
+    {
+     "icon": "phone",
+     "label": "QUICK SLIDES",
+     "at": "Slides."
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "at": "aimed",
+   "left": {
+    "company": "Microsoft",
+    "name": "MICROSOFT"
+   },
+   "right": {
+    "company": "Google",
+    "name": "GOOGLE"
+   },
+   "events": [
+    {
+     "at": "Google.",
+     "badge": "NEW RIVAL",
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "at": "Most",
+   "heading": "THE MYTH",
+   "items": [
+    {
+     "text": "OFFICE IS FINISHED",
+     "at": "Office"
+    },
+    {
+     "text": "GOOGLE DOCS TRIED",
+     "at": "Google"
+    },
+    {
+     "text": "OFFICE STILL RULES",
+     "at": "runs"
+    }
+   ],
+   "events": [
+    {
+     "at": "otherwise.",
+     "stamp": "WRONG"
+    }
+   ]
+  },
+  {
+   "type": "icons",
+   "at": "Habit,",
+   "heading": "WHY NOBODY SWITCHES",
+   "items": [
+    {
+     "icon": "clock",
+     "label": "HABIT",
+     "at": "Habit,"
+    },
+    {
+     "icon": "lock",
+     "label": "SWITCHING HURTS",
+     "at": "switching"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "at": "pitch",
+   "cards": [
+    "CHEAPER WORD",
+    "AI WRITES IT"
+   ],
+   "events": [
+    {
+     "at": "cheaper"
+    },
+    {
+     "at": "assistant"
+    }
+   ]
+  },
+  {
+   "type": "fork",
+   "at": "Honestly?",
+   "heading": "MY CALL",
+   "left": [
+    "FEW USERS",
+    "AMAZON"
+   ],
+   "right": [
+    "PRICES IN CHECK",
+    "YOU"
+   ],
+   "left_color": "red",
+   "right_color": "green",
+   "events": [
+    {
+     "at": "few"
+    },
+    {
+     "at": "prices"
+    }
+   ]
+  },
+  {
+   "type": "coins",
+   "at": "tracker",
+   "label": "YOUR PENSION",
+   "color": "blue",
+   "events": [
+    {
+     "at": "pension",
+     "chips": [
+      "MICROSOFT",
+      "AMAZON",
+      "GOOGLE"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "at": "blinks",
+   "person": "Andy Jassy",
+   "lines": [
+    "MICROSOFT BLINKS?",
+    "OR AMAZON?"
+   ]
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Amazon",
+   "type": "entity",
+   "at": "Amazon"
+  },
+  {
+   "q": "laptop keyboard close up",
+   "type": "thing",
+   "at": "laptop."
+  },
+  {
+   "q": "Amazon Web Services",
+   "type": "entity",
+   "at": "Web"
+  },
+  {
+   "q": "Microsoft",
+   "type": "entity",
+   "at": "Microsoft"
+  },
+  {
+   "q": "Google",
+   "type": "entity",
+   "at": "Google."
+  },
+  {
+   "q": "office desk computer",
+   "type": "thing",
+   "at": "offices."
+  },
+  {
+   "q": "retirement savings jar coins",
+   "type": "thing",
+   "at": "pension"
+  }
+ ],
+ "yt_title": "Amazon just declared war on Microsoft Office",
+ "caption": "Amazon's new AI Docs, Sheets and Slides take on Microsoft and Google. Everyone says Office is done. It isn't",
+ "description": "Amazon Web Services just launched Quick Docs, Quick Sheets and Quick Slides, AI-native rivals to Microsoft and Google's office apps.\nGoogle Docs went free years ago and Office still runs most workplaces, so I doubt many people switch. Who blinks first on pricing, Microsoft or Amazon?",
+ "hashtags": [
+  "amazon",
+  "microsoft",
+  "aws",
+  "ai",
+  "google",
+  "tech",
+  "stocks"
+ ]
+}
