@@ -1,0 +1,292 @@
+{
+ "id": "689dc446d7e6",
+ "source": "FT",
+ "headline": "Texas ‘blue wave’ threatens Musk’s SpaceX expansion",
+ "url": "https://www.ft.com/content/268385eb-c630-4a93-a2d5-c91d2f35ad55?syn-25a6b1a6=1",
+ "format": "explainer",
+ "title_card": "Is Elon Musk about to lose his Texas free ride?",
+ "hook_type": "consequence",
+ "analysis_type": "prediction",
+ "script": "Elon Musk's Texas free ride may be ending. And the threat isn't a rival rocket company. It's the voters. Texas just had a Democratic victory, a so-called blue wave. Now the permits and incentives Musk's companies enjoy there are under fresh scrutiny. And SpaceX's expansion is in the firing line. Here's the backstory. Musk didn't just pick Texas. He moved his empire there. SpaceX builds and launches its giant Starship rockets from Starbase on the Gulf coast. Tesla moved its headquarters to Austin. The pitch was simple. Light rules, quick approvals, friendly politicians. Every launch, every new building, every road closure needs a permit. If those slow down, so does SpaceX. For a rocket company, time is money. Delays mean fewer test flights. Fewer flights mean slower progress, and slow progress burns cash. So here's my prediction. I don't think Musk leaves Texas. Starbase is far too big to pack up. But I expect slower permits and tougher terms within a year. What would prove me wrong? A quiet deal, because rocket jobs win elections too. And this reaches your money faster than you'd think. SpaceX is private, but a few big funds hold stakes. Tesla sits in almost every US index tracker. If Musk's Texas machine slows, the Musk premium in those shares gets tested. Fight or deal: which way does Texas go? Tell me below.",
+ "scenes": [
+  {
+   "type": "portrait",
+   "person": "Elon Musk",
+   "name": "ELON MUSK",
+   "sub": "Texas was his safe bet",
+   "events": [
+    {
+     "at": "voters.",
+     "badge": "VOTERS?",
+     "color": "red",
+     "y": 1010,
+     "rot": -6
+    }
+   ]
+  },
+  {
+   "type": "icons",
+   "at": "Democratic",
+   "heading": "TEXAS VOTES",
+   "items": [
+    {
+     "icon": "flag",
+     "label": "BLUE WAVE",
+     "at": "blue"
+    }
+   ],
+   "events": [
+    {
+     "at": "wave.",
+     "stamp": "UPSET"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "at": "permits",
+   "heading": "UNDER SCRUTINY",
+   "items": [
+    {
+     "text": "PERMITS",
+     "at": "permits"
+    },
+    {
+     "text": "INCENTIVES",
+     "at": "incentives"
+    }
+   ]
+  },
+  {
+   "type": "logo",
+   "at": "SpaceX's",
+   "company": "SpaceX",
+   "name": "SPACEX",
+   "sub": "Expansion under threat",
+   "events": [
+    {
+     "at": "firing",
+     "stamp": "THREATENED"
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "at": "backstory.",
+   "years": [
+    2021,
+    2026
+   ],
+   "label": "MUSK GOES ALL IN ON TEXAS",
+   "events": [
+    {
+     "at": "empire",
+     "stamp": "ALL IN"
+    }
+   ]
+  },
+  {
+   "type": "icons",
+   "at": "Starship",
+   "heading": "THE TEXAS EMPIRE",
+   "items": [
+    {
+     "icon": "rocket",
+     "label": "STARBASE",
+     "at": "Starbase"
+    },
+    {
+     "icon": "car",
+     "label": "TESLA HQ AUSTIN",
+     "at": "Austin."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "at": "pitch",
+   "heading": "THE OLD DEAL",
+   "items": [
+    {
+     "text": "LIGHT RULES",
+     "at": "Light"
+    },
+    {
+     "text": "QUICK APPROVALS",
+     "at": "quick"
+    },
+    {
+     "text": "FRIENDLY POLITICIANS",
+     "at": "friendly"
+    }
+   ]
+  },
+  {
+   "type": "icons",
+   "at": "launch,",
+   "heading": "ALL NEED PERMITS",
+   "items": [
+    {
+     "icon": "rocket",
+     "label": "LAUNCHES",
+     "at": "launch,"
+    },
+    {
+     "icon": "factory",
+     "label": "BUILDINGS",
+     "at": "building,"
+    },
+    {
+     "icon": "lock",
+     "label": "ROAD CLOSURES",
+     "at": "road"
+    }
+   ]
+  },
+  {
+   "type": "wobble",
+   "at": "slow",
+   "label": "SPACEX SCHEDULE"
+  },
+  {
+   "type": "ripple",
+   "at": "Delays",
+   "ring": 2,
+   "center": "SLOWER PERMITS",
+   "labels": [
+    "FEWER FLIGHTS",
+    "SLOWER PROGRESS",
+    "CASH BURN"
+   ]
+  },
+  {
+   "type": "view",
+   "at": "prediction.",
+   "heading": "MY CALL",
+   "cards": [
+    "MUSK LEAVES TEXAS",
+    "SLOWER, TOUGHER TERMS"
+   ],
+   "events": [
+    {
+     "at": "pack"
+    },
+    {
+     "at": "tougher"
+    }
+   ]
+  },
+  {
+   "type": "fork",
+   "at": "wrong?",
+   "left": [
+    "QUIET DEAL",
+    "JOBS WIN"
+   ],
+   "right": [
+    "LONG FIGHT",
+    "PERMITS DRAG"
+   ],
+   "left_color": "green",
+   "right_color": "red",
+   "events": [
+    {
+     "at": "deal,"
+    },
+    {
+     "at": "elections"
+    }
+   ]
+  },
+  {
+   "type": "coins",
+   "at": "private,",
+   "label": "YOUR INDEX TRACKER",
+   "color": "blue",
+   "events": [
+    {
+     "at": "Tesla",
+     "chips": [
+      "TESLA",
+      "SPACEX STAKES"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "chart",
+   "at": "premium",
+   "label": "THE MUSK PREMIUM",
+   "move": "TESTED",
+   "dir": "down"
+  },
+  {
+   "type": "question",
+   "at": "Fight",
+   "person": "Elon Musk",
+   "lines": [
+    "FIGHT?",
+    "OR QUIET DEAL?"
+   ]
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Elon Musk",
+   "type": "person",
+   "at": "Elon"
+  },
+  {
+   "q": "Texas State Capitol Austin",
+   "type": "place",
+   "at": "Texas"
+  },
+  {
+   "q": "SpaceX",
+   "type": "entity",
+   "at": "SpaceX's"
+  },
+  {
+   "q": "SpaceX Starbase Boca Chica",
+   "type": "place",
+   "at": "Starbase"
+  },
+  {
+   "q": "Starship rocket launch",
+   "type": "thing",
+   "at": "Starship"
+  },
+  {
+   "q": "Tesla Gigafactory Texas",
+   "type": "entity",
+   "at": "Tesla"
+  },
+  {
+   "q": "rocket launch pad",
+   "type": "thing",
+   "at": "launch,"
+  },
+  {
+   "q": "dollar bills stack",
+   "type": "thing",
+   "at": "cash."
+  },
+  {
+   "q": "stock market screen",
+   "type": "thing",
+   "at": "tracker."
+  }
+ ],
+ "yt_title": "Elon Musk's Texas empire just lost its easy ride",
+ "caption": "Texas went blue and now Musk's permits and perks are under the microscope. My guess: he stays, but it gets slower and pricier.",
+ "description": "Texas had a Democratic win and suddenly the permits and incentives Musk's companies get there are under scrutiny, with SpaceX's expansion first in line.\nI don't see him leaving Starbase, but I think approvals get slower. Does he fight it or cut a deal?",
+ "hashtags": [
+  "elonmusk",
+  "spacex",
+  "texas",
+  "tesla",
+  "starship",
+  "politics",
+  "business"
+ ]
+}
