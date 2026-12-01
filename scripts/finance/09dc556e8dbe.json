@@ -1,0 +1,309 @@
+{
+  "id": "09dc556e8dbe",
+  "source": "FT",
+  "headline": "OpenAI investor doubts grow over valuation and cash needs",
+  "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1",
+  "format": "explainer",
+  "title_card": "Why can't Sam Altman's OpenAI close its funding round?",
+  "hook_type": "you",
+  "analysis_type": "prediction",
+  "script": "Sam Altman's OpenAI is struggling to raise money. And that's your problem too. The ChatGPT maker has had trouble finishing its latest funding round. Even after cutting the price tag. And lowered how much it wanted to raise. Investor doubts are growing on two fronts: the valuation, and how much cash it needs. Why the nerves? Because AI runs on other people's money. Chips, data centres and power bills arrive before profits do. We've seen this movie before. In twenty nineteen, WeWork slashed its valuation, then pulled its stock market debut. Is OpenAI different? Partly. ChatGPT has real users and real revenue. WeWork was a landlord in a tech costume. My call? OpenAI closes this round, but at a lower price than it wanted. And I think that resets AI price tags everywhere by the spring results season. Nvidia, Microsoft, the cloud giants. They all sell into the same dream. That dream sits inside your savings. Most index funds and pensions lean heavily on big tech. If AI valuations cool, your balance feels it before any founder does. I'm wrong if it closes fast at a decent price. Then this was just haggling. So who pays for an AI discount? Not Sam Altman. Anyone holding the giants that bet on him. Does OpenAI still deserve the hype, or is the AI bill finally coming due?",
+  "visuals": [
+    {
+      "q": "Sam Altman",
+      "type": "person",
+      "at": "Sam"
+    },
+    {
+      "q": "OpenAI",
+      "type": "entity",
+      "at": "ChatGPT"
+    },
+    {
+      "q": "dollar bills stack",
+      "type": "thing",
+      "at": "money"
+    },
+    {
+      "q": "computer chip",
+      "type": "thing",
+      "at": "Chips"
+    },
+    {
+      "q": "data center server room",
+      "type": "thing",
+      "at": "data"
+    },
+    {
+      "q": "WeWork",
+      "type": "entity",
+      "at": "WeWork"
+    },
+    {
+      "q": "Nvidia headquarters",
+      "type": "entity",
+      "at": "Nvidia"
+    },
+    {
+      "q": "Microsoft",
+      "type": "entity",
+      "at": "Microsoft"
+    },
+    {
+      "q": "stock market screen",
+      "type": "thing",
+      "at": "index"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "portrait",
+      "person": "Sam Altman",
+      "name": "SAM ALTMAN",
+      "sub": "OPENAI CEO"
+    },
+    {
+      "type": "logo",
+      "at": "ChatGPT",
+      "company": "OpenAI",
+      "name": "OPENAI",
+      "sub": "THE CHATGPT MAKER"
+    },
+    {
+      "type": "icons",
+      "at": "trouble",
+      "heading": "FUNDING ROUND",
+      "items": [
+        {
+          "icon": "moneybag",
+          "label": "NEW MONEY",
+          "at": "funding"
+        }
+      ],
+      "events": [
+        {
+          "at": "round",
+          "stamp": "STALLED"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "at": "cut",
+      "heading": "STILL NOT DONE",
+      "items": [
+        {
+          "text": "PRICE TAG CUT",
+          "at": "price"
+        },
+        {
+          "text": "TARGET LOWERED",
+          "at": "lowered"
+        }
+      ]
+    },
+    {
+      "type": "view",
+      "at": "doubts",
+      "cards": [
+        "THE VALUATION",
+        "THE CASH NEEDS"
+      ],
+      "events": [
+        {
+          "at": "valuation"
+        },
+        {
+          "at": "cash"
+        }
+      ]
+    },
+    {
+      "type": "flow",
+      "at": "runs",
+      "from": "INVESTORS",
+      "to": "OPENAI",
+      "from_icon": "people",
+      "to_icon": "robot"
+    },
+    {
+      "type": "icons",
+      "at": "Chips",
+      "heading": "BILLS FIRST",
+      "items": [
+        {
+          "icon": "chip",
+          "label": "CHIPS",
+          "at": "Chips"
+        },
+        {
+          "icon": "server",
+          "label": "DATA CENTRES",
+          "at": "data"
+        },
+        {
+          "icon": "bolt",
+          "label": "POWER",
+          "at": "power"
+        }
+      ],
+      "events": [
+        {
+          "at": "profits",
+          "badge": "PROFITS LATER",
+          "color": "gold"
+        }
+      ]
+    },
+    {
+      "type": "versus",
+      "at": "movie",
+      "heading": "SEEN THIS BEFORE",
+      "left": {
+        "company": "WeWork",
+        "name": "WEWORK"
+      },
+      "right": {
+        "company": "OpenAI",
+        "name": "OPENAI"
+      },
+      "events": [
+        {
+          "at": "slash",
+          "stamp": "VALUATION CUT"
+        },
+        {
+          "at": "pulled",
+          "stamp": "DEBUT PULLED"
+        }
+      ]
+    },
+    {
+      "type": "fork",
+      "at": "different",
+      "left": [
+        "OPENAI",
+        "REAL USERS"
+      ],
+      "right": [
+        "WEWORK",
+        "LANDLORD IN DISGUISE"
+      ],
+      "left_color": "green",
+      "right_color": "red",
+      "events": [
+        {
+          "at": "users"
+        },
+        {
+          "at": "landlord"
+        }
+      ]
+    },
+    {
+      "type": "number",
+      "at": "call",
+      "value": "LOWER",
+      "label": "MY CALL: THE PRICE",
+      "sub": "ROUND CLOSES, CHEAPER",
+      "color": "red"
+    },
+    {
+      "type": "wobble",
+      "at": "resets",
+      "label": "AI PRICE TAGS RESET",
+      "events": [
+        {
+          "at": "spring",
+          "badge": "BY SPRING",
+          "color": "blue"
+        }
+      ]
+    },
+    {
+      "type": "ripple",
+      "at": "Nvidia",
+      "ring": 1,
+      "center": "OPENAI DISCOUNT",
+      "labels": [
+        "NVIDIA",
+        "MICROSOFT",
+        "CLOUD GIANTS"
+      ]
+    },
+    {
+      "type": "coins",
+      "at": "savings",
+      "label": "YOUR INDEX FUND",
+      "color": "blue",
+      "events": [
+        {
+          "at": "pensions",
+          "badge": "BIG TECH HEAVY",
+          "color": "gold"
+        }
+      ]
+    },
+    {
+      "type": "chart",
+      "at": "cool",
+      "label": "YOUR BALANCE",
+      "move": "FEELS IT",
+      "dir": "down"
+    },
+    {
+      "type": "view",
+      "at": "wrong",
+      "cards": [
+        "QUICK CLOSE",
+        "JUST HAGGLING"
+      ],
+      "events": [
+        {
+          "at": "closes"
+        },
+        {
+          "at": "haggling"
+        }
+      ]
+    },
+    {
+      "type": "icons",
+      "at": "pays",
+      "heading": "WHO PAYS?",
+      "items": [
+        {
+          "icon": "briefcase",
+          "label": "BIG TECH HOLDERS",
+          "at": "holding"
+        }
+      ],
+      "events": [
+        {
+          "at": "giants",
+          "stamp": "NOT ALTMAN"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "at": "deserve",
+      "person": "Sam Altman",
+      "lines": [
+        "STILL WORTH THE HYPE?",
+        "OR AI BILL COMING DUE?"
+      ]
+    }
+  ],
+  "yt_title": "Sam Altman's OpenAI just hit a wall with investors",
+  "caption": "OpenAI cut its price tag and still can't finish the round. If the biggest AI name gets haggled down, your index fund feels it.",
+  "description": "OpenAI has struggled to finish its funding round even after cutting the price and the target.\nWeWork had this exact moment in 2019. My bet is it closes cheaper and every AI price tag resets. Still worth the hype or is the bill coming due?",
+  "hashtags": [
+    "samaltman",
+    "openai",
+    "chatgpt",
+    "ai",
+    "tech",
+    "stocks"
+  ]
+}
