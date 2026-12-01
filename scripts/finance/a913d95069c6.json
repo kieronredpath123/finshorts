@@ -1,0 +1,240 @@
+{
+  "id": "a913d95069c6",
+  "source": "FT",
+  "headline": "Trump media group dumps bitcoin to fund $1bn debt pay-off",
+  "url": "https://www.ft.com/content/c455b305-becb-4974-97cc-362f36b5b5d3?syn-25a6b1a6=1",
+  "format": "explainer",
+  "title_card": "Why is Trump's media company dumping its bitcoin?",
+  "hook_type": "consequence",
+  "analysis_type": "myth",
+  "script": "Donald Trump's media company just dumped its bitcoin. And the debt it's clearing isn't really disappearing. Trump Media and Technology Group, the owner of Truth Social, is selling its crypto. The goal? Paying off one billion dollars of debt. But there's a catch. It's also taking on new obligations to repay that sum. Most people will read that headline one way. Debt gone, company safer. I don't buy it. Selling bitcoin and signing new obligations is swapping one bill for another. The total owed may barely move. Like clearing a credit card with a personal loan. Same money, new lender. Why sell the bitcoin, then? My guess: crypto is a shaky thing to hold against a fixed bill. If bitcoin drops, your cushion shrinks while the debt stays put. Plenty of companies learned that in the twenty twenty two crypto crash. Where do you come in? Trump Media is a listed stock, popular with everyday traders. Selling assets to handle debt can be a sign that cash is tight. Big sellers also add pressure on bitcoin, which matters if you hold any. Honestly? I think the real test is the next set of results. If the new borrowing costs more than the old debt, this was a patch, not a fix. Cheaper? Smart housekeeping. So, is Trump Media cleaning up its balance sheet, or just moving the debt around?",
+  "scenes": [
+    {
+      "type": "portrait",
+      "person": "Donald Trump",
+      "name": "DONALD TRUMP",
+      "sub": "HIS MEDIA COMPANY"
+    },
+    {
+      "type": "logo",
+      "at": "Technology",
+      "company": "Trump Media & Technology Group",
+      "name": "TRUMP MEDIA",
+      "sub": "OWNER OF TRUTH SOCIAL",
+      "ticker": "DJT"
+    },
+    {
+      "type": "icons",
+      "at": "selling",
+      "heading": "SELLING",
+      "items": [
+        {
+          "icon": "bitcoin",
+          "label": "BITCOIN SOLD",
+          "at": "crypto"
+        }
+      ]
+    },
+    {
+      "type": "number",
+      "at": "Paying",
+      "value": "$1BN",
+      "label": "DEBT TO PAY OFF",
+      "sub": "FUNDED BY THE SALE"
+    },
+    {
+      "type": "flow",
+      "at": "catch",
+      "heading": "THE CATCH",
+      "from": "NEW OBLIGATIONS",
+      "to": "OLD DEBT",
+      "amount": "$1BN",
+      "from_icon": "bank",
+      "to_icon": "cash"
+    },
+    {
+      "type": "view",
+      "at": "headline",
+      "cards": [
+        "DEBT GONE",
+        "DEBT MOVED"
+      ],
+      "events": [
+        {
+          "at": "buy"
+        },
+        {
+          "at": "swapping"
+        }
+      ]
+    },
+    {
+      "type": "icons",
+      "at": "credit",
+      "heading": "SAME MONEY",
+      "items": [
+        {
+          "icon": "cash",
+          "label": "OLD BILL",
+          "at": "card"
+        },
+        {
+          "icon": "bank",
+          "label": "NEW LENDER",
+          "at": "lender"
+        }
+      ]
+    },
+    {
+      "type": "wobble",
+      "at": "shaky",
+      "label": "BITCOIN PRICE",
+      "events": [
+        {
+          "at": "shrinks",
+          "stamp": "CUSHION SHRINKS"
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "at": "learned",
+      "years": [
+        2022,
+        2026
+      ],
+      "label": "CRYPTO ON THE BOOKS",
+      "events": [
+        {
+          "at": "crash",
+          "stamp": "CRASH"
+        }
+      ]
+    },
+    {
+      "type": "icons",
+      "at": "listed",
+      "heading": "WHERE YOU COME IN",
+      "items": [
+        {
+          "icon": "chart_down",
+          "label": "LISTED STOCK",
+          "at": "stock"
+        },
+        {
+          "icon": "people",
+          "label": "EVERYDAY TRADERS",
+          "at": "traders"
+        }
+      ]
+    },
+    {
+      "type": "ripple",
+      "at": "assets",
+      "ring": 1,
+      "center": "BITCOIN SALE",
+      "labels": [
+        "CASH TIGHT?",
+        "BITCOIN PRESSURE",
+        "YOU"
+      ]
+    },
+    {
+      "type": "ripple",
+      "at": "pressure",
+      "ring": 2,
+      "center": "BITCOIN SALE",
+      "labels": [
+        "CASH TIGHT?",
+        "BITCOIN PRESSURE",
+        "YOU"
+      ]
+    },
+    {
+      "type": "fork",
+      "at": "test",
+      "heading": "THE REAL TEST",
+      "left": [
+        "PRICIER DEBT",
+        "JUST A PATCH"
+      ],
+      "right": [
+        "CHEAPER DEBT",
+        "SMART MOVE"
+      ],
+      "left_color": "red",
+      "right_color": "green",
+      "events": [
+        {
+          "at": "patch"
+        },
+        {
+          "at": "Cheaper"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "at": "cleaning",
+      "person": "Donald Trump",
+      "lines": [
+        "CLEANING UP?",
+        "OR MOVING DEBT?"
+      ]
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Donald Trump official portrait",
+      "type": "person",
+      "at": "Trump"
+    },
+    {
+      "q": "Trump Media & Technology Group",
+      "type": "entity",
+      "at": "Technology"
+    },
+    {
+      "q": "bitcoin coin",
+      "type": "thing",
+      "at": "crypto"
+    },
+    {
+      "q": "dollar bills stack",
+      "type": "thing",
+      "at": "debt"
+    },
+    {
+      "q": "credit card",
+      "type": "thing",
+      "at": "credit"
+    },
+    {
+      "q": "stock market chart red",
+      "type": "thing",
+      "at": "crash"
+    },
+    {
+      "q": "Nasdaq MarketSite Times Square",
+      "type": "place",
+      "at": "listed"
+    },
+    {
+      "q": "Donald Trump speech",
+      "type": "person",
+      "at": "cleaning"
+    }
+  ],
+  "yt_title": "Trump Media sold its bitcoin to pay $1bn of debt. Why?",
+  "caption": "Trump Media is selling its bitcoin to clear a $1bn debt, then taking on new obligations to do it. Fix or shuffle?",
+  "description": "Trump Media is selling crypto to pay off a $1bn debt, and taking on new obligations to repay it at the same time.\nThat sounds a lot like moving the bill rather than clearing it. Is this a smart clean-up or just kicking the can?",
+  "hashtags": [
+    "trumpmedia",
+    "trump",
+    "bitcoin",
+    "debt",
+    "crypto",
+    "stocks",
+    "business"
+  ]
+}
