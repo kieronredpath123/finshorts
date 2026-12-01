@@ -1,0 +1,285 @@
+{
+  "id": "7407e5910cc4",
+  "source": "The Verge",
+  "headline": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+  "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+  "format": "explainer",
+  "title_card": "Why did Jensen Huang just say sorry to Congress?",
+  "hook_type": "question",
+  "analysis_type": "myth",
+  "script": "Jensen Huang just told Congress he got it wrong. And the part markets care about isn't the scandal. The Nvidia boss opened his testimony with four words. \"I made serious mistakes.\" He says he did not believe Alice Huang was a spy or a Chinese asset. She's the former Megaspeed boss he had a relationship with. Did Nvidia's chips end up in China? That's the national security fear on Capitol Hill. So why does an apology move money? It's the engine of the whole AI trade. When its boss is in trouble, everything tied to AI wobbles. We've seen this before. Mark Zuckerberg sat in that same hot seat in twenty eighteen. Cambridge Analytica. Everyone expected a bloodbath. Instead, Facebook shares rose while he testified. Investors decided a humble CEO beats a defiant one. Honestly? I think Huang just copied that playbook. Admit fault early, deny the worst, take the sting out. Most people assume the affair is the danger. It isn't. It's export rules. If Congress tightens chip sales to China, Nvidia loses customers. And Nvidia sits near the top of most index funds. So your pension owns a slice of this hearing. I'm wrong if lawmakers walk out calmer than they walked in. Why say sorry first? Because a sorry is cheaper than a ban. Is Huang's apology enough, or is a China crackdown coming?",
+  "visuals": [
+    {
+      "q": "Jensen Huang",
+      "type": "person",
+      "at": "Jensen"
+    },
+    {
+      "q": "United States Capitol",
+      "type": "gov",
+      "at": "Congress"
+    },
+    {
+      "q": "Nvidia headquarters",
+      "type": "entity",
+      "at": "Nvidia"
+    },
+    {
+      "q": "computer chip",
+      "type": "thing",
+      "at": "chips"
+    },
+    {
+      "q": "Mark Zuckerberg",
+      "type": "person",
+      "at": "Zuckerberg"
+    },
+    {
+      "q": "Facebook",
+      "type": "entity",
+      "at": "Facebook"
+    },
+    {
+      "q": "cargo ship containers",
+      "type": "thing",
+      "at": "export"
+    },
+    {
+      "q": "stock market screen",
+      "type": "thing",
+      "at": "index"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "portrait",
+      "person": "Jensen Huang",
+      "name": "JENSEN HUANG",
+      "sub": "NVIDIA CEO"
+    },
+    {
+      "type": "icons",
+      "at": "markets",
+      "heading": "NOT THE SCANDAL",
+      "items": [
+        {
+          "icon": "chart_up",
+          "label": "THE MARKETS",
+          "at": "care"
+        }
+      ],
+      "events": [
+        {
+          "at": "scandal",
+          "badge": "THE REAL STORY",
+          "color": "gold"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "at": "words",
+      "person": "Jensen Huang",
+      "name": "Jensen Huang",
+      "platform": "statement",
+      "text": "I made serious mistakes"
+    },
+    {
+      "type": "view",
+      "at": "believe",
+      "cards": [
+        "A SPY?",
+        "A CHINESE ASSET?"
+      ],
+      "events": [
+        {
+          "at": "spy"
+        },
+        {
+          "at": "asset"
+        }
+      ]
+    },
+    {
+      "type": "logo",
+      "at": "Megaspeed",
+      "company": "Megaspeed",
+      "name": "ALICE HUANG",
+      "sub": "FORMER MEGASPEED BOSS"
+    },
+    {
+      "type": "flow",
+      "at": "Did",
+      "from": "NVIDIA CHIPS",
+      "to": "CHINA?",
+      "from_icon": "chip",
+      "to_icon": "flag",
+      "events": [
+        {
+          "at": "China",
+          "stamp": "THE QUESTION"
+        }
+      ]
+    },
+    {
+      "type": "icons",
+      "at": "security",
+      "heading": "CAPITOL HILL",
+      "items": [
+        {
+          "icon": "lock",
+          "label": "NATIONAL SECURITY",
+          "at": "security"
+        },
+        {
+          "icon": "gavel",
+          "label": "LAWMAKERS",
+          "at": "Capitol"
+        }
+      ]
+    },
+    {
+      "type": "logo",
+      "at": "engine",
+      "company": "Nvidia",
+      "name": "NVIDIA",
+      "sub": "ENGINE OF THE AI TRADE",
+      "ticker": "NVDA"
+    },
+    {
+      "type": "wobble",
+      "at": "wobbles",
+      "label": "EVERYTHING TIED TO AI"
+    },
+    {
+      "type": "timeline",
+      "at": "Zuckerberg",
+      "years": [
+        2018,
+        2026
+      ],
+      "label": "CEOS IN THE HOT SEAT",
+      "events": [
+        {
+          "at": "Cambridge",
+          "stamp": "CAMBRIDGE ANALYTICA"
+        }
+      ]
+    },
+    {
+      "type": "chart",
+      "at": "Instead",
+      "label": "FACEBOOK SHARES",
+      "move": "ROSE",
+      "dir": "up"
+    },
+    {
+      "type": "fork",
+      "at": "Honestly",
+      "left": [
+        "HUMBLE CEO",
+        "STING GONE"
+      ],
+      "right": [
+        "DEFIANT CEO",
+        "MORE HEAT"
+      ],
+      "left_color": "green",
+      "right_color": "red",
+      "events": [
+        {
+          "at": "fault"
+        },
+        {
+          "at": "sting"
+        }
+      ]
+    },
+    {
+      "type": "ripple",
+      "at": "danger",
+      "ring": 1,
+      "center": "CHINA CHIP RULES",
+      "labels": [
+        "FEWER CUSTOMERS",
+        "NVIDIA",
+        "YOUR FUND"
+      ],
+      "events": [
+        {
+          "at": "rules",
+          "badge": "THE REAL RISK",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "coins",
+      "at": "index",
+      "label": "YOUR INDEX FUND",
+      "color": "blue",
+      "events": [
+        {
+          "at": "pension",
+          "badge": "NVIDIA INSIDE",
+          "color": "gold"
+        }
+      ]
+    },
+    {
+      "type": "view",
+      "at": "wrong",
+      "cards": [
+        "CALMER LAWMAKERS",
+        "I WAS WRONG"
+      ],
+      "events": [
+        {
+          "at": "calmer"
+        },
+        {
+          "at": "walked"
+        }
+      ]
+    },
+    {
+      "type": "icons",
+      "at": "cheaper",
+      "heading": "WHY SORRY FIRST",
+      "items": [
+        {
+          "icon": "scales",
+          "label": "SORRY BEATS A BAN",
+          "at": "ban"
+        }
+      ],
+      "events": [
+        {
+          "at": "ban",
+          "stamp": "CHEAPER"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "at": "enough",
+      "person": "Jensen Huang",
+      "lines": [
+        "APOLOGY ENOUGH?",
+        "OR CHINA CRACKDOWN?"
+      ]
+    }
+  ],
+  "yt_title": "Jensen Huang just told Congress he made serious mistakes",
+  "caption": "Jensen Huang opened his Congress testimony with an apology. The affair is the headline, the China chip rules are the money.",
+  "description": "Jensen Huang started his testimony on Capitol Hill by admitting he made serious mistakes.\nZuckerberg had his hot seat moment in 2018 and Facebook shares went up. I think the real risk here is China export rules, not the scandal. Is the apology enough?",
+  "hashtags": [
+    "jensenhuang",
+    "nvidia",
+    "congress",
+    "chips",
+    "ai",
+    "stocks",
+    "tech"
+  ]
+}
