@@ -1,0 +1,264 @@
+{
+  "id": "06079e6bbc89",
+  "source": "FT",
+  "headline": "ECB warns Giorgia Meloni’s government over bank tax plans",
+  "url": "https://www.ft.com/content/b2a3df64-4d18-4838-b6c2-ab3b36787892?syn-25a6b1a6=1",
+  "format": "explainer",
+  "title_card": "Why is Europe's central bank warning Giorgia Meloni?",
+  "hook_type": "consequence",
+  "analysis_type": "ripple",
+  "script": "Giorgia Meloni just got a warning from Europe's central bank. And the bill might not land on the banks. Italy's prime minister wants banks to pay more. Her ruling coalition plans to raise the corporation tax rate for financial institutions, in its final budget before next year's general election. The European Central Bank has now warned her government over those plans. Why would a central bank care about a tax? Because banks are its business. Weaker profits mean thinner safety cushions, and less room to lend when things go wrong. Here's how I see the ripple. First, bank shares. Italy tried a surprise bank tax in twenty twenty three, and billions were wiped off Italian lenders in a single day before Rome softened it. Second, customers. Banks rarely just swallow a new tax. They pass it on through pricier loans and stingier savings rates. Third, you. If you own a European fund, Italian banks are probably in it. If you borrow in Italy, your mortgage could feel it. Honestly? Timing matters here. Bank taxes poll well before elections, so I doubt this one simply disappears. My bet is a watered down version survives, just like last time. Markets hate surprises more than taxes. So, should Meloni make the banks pay, or will savers end up footing the bill?",
+  "scenes": [
+    {
+      "type": "portrait",
+      "person": "Giorgia Meloni",
+      "name": "GIORGIA MELONI",
+      "sub": "ITALY'S PRIME MINISTER"
+    },
+    {
+      "type": "logo",
+      "at": "central",
+      "company": "European Central Bank",
+      "name": "ECB",
+      "sub": "EUROPE'S CENTRAL BANK",
+      "events": [
+        {
+          "at": "bill",
+          "badge": "WHO PAYS?",
+          "color": "gold"
+        }
+      ]
+    },
+    {
+      "type": "icons",
+      "at": "pay",
+      "heading": "THE PLAN",
+      "items": [
+        {
+          "icon": "bank",
+          "label": "ITALIAN BANKS",
+          "at": "coalition"
+        },
+        {
+          "icon": "percent",
+          "label": "HIGHER TAX RATE",
+          "at": "corporation"
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "at": "final",
+      "years": [
+        2026,
+        2027
+      ],
+      "label": "BUDGET, THEN ELECTION",
+      "events": [
+        {
+          "at": "election",
+          "stamp": "ELECTION"
+        }
+      ]
+    },
+    {
+      "type": "icons",
+      "at": "warned",
+      "heading": "THE WARNING",
+      "items": [
+        {
+          "icon": "warning",
+          "label": "ECB WARNING",
+          "at": "warned"
+        },
+        {
+          "icon": "magnifier",
+          "label": "BANKS ARE ITS JOB",
+          "at": "business"
+        }
+      ]
+    },
+    {
+      "type": "flow",
+      "at": "Weaker",
+      "heading": "WHY IT CARES",
+      "from": "BANK PROFITS",
+      "to": "SAFETY CUSHION",
+      "from_icon": "moneybag",
+      "to_icon": "lock",
+      "events": [
+        {
+          "at": "lend",
+          "label": "LESS ROOM TO LEND"
+        }
+      ]
+    },
+    {
+      "type": "ripple",
+      "at": "ripple",
+      "ring": 1,
+      "center": "BANK TAX",
+      "labels": [
+        "BANK SHARES",
+        "LOANS & SAVINGS",
+        "YOU"
+      ]
+    },
+    {
+      "type": "chart",
+      "at": "surprise",
+      "label": "ITALIAN BANK SHARES",
+      "move": "WIPED OUT",
+      "dir": "down",
+      "events": [
+        {
+          "at": "softened",
+          "stamp": "SOFTENED"
+        }
+      ]
+    },
+    {
+      "type": "ripple",
+      "at": "customers",
+      "ring": 2,
+      "center": "BANK TAX",
+      "labels": [
+        "BANK SHARES",
+        "LOANS & SAVINGS",
+        "YOU"
+      ]
+    },
+    {
+      "type": "list",
+      "at": "swallow",
+      "heading": "WHO REALLY PAYS",
+      "items": [
+        {
+          "text": "TAX GOES UP",
+          "at": "swallow"
+        },
+        {
+          "text": "LOANS COST MORE",
+          "at": "pricier"
+        },
+        {
+          "text": "SAVINGS PAY LESS",
+          "at": "stingier"
+        }
+      ]
+    },
+    {
+      "type": "ripple",
+      "at": "Third",
+      "ring": 3,
+      "center": "BANK TAX",
+      "labels": [
+        "BANK SHARES",
+        "LOANS & SAVINGS",
+        "YOU"
+      ]
+    },
+    {
+      "type": "icons",
+      "at": "fund",
+      "heading": "WHERE YOU COME IN",
+      "items": [
+        {
+          "icon": "coin",
+          "label": "YOUR EUROPEAN FUND",
+          "at": "fund"
+        },
+        {
+          "icon": "house",
+          "label": "YOUR MORTGAGE",
+          "at": "mortgage"
+        }
+      ]
+    },
+    {
+      "type": "view",
+      "at": "Honestly",
+      "cards": [
+        "TAX SCRAPPED",
+        "WATERED DOWN"
+      ],
+      "events": [
+        {
+          "at": "disappears"
+        },
+        {
+          "at": "watered"
+        }
+      ]
+    },
+    {
+      "type": "key",
+      "at": "Markets",
+      "label": "SURPRISES HURT MORE"
+    },
+    {
+      "type": "question",
+      "at": "Meloni",
+      "person": "Giorgia Meloni",
+      "lines": [
+        "MAKE BANKS PAY?",
+        "OR SAVERS PAY?"
+      ]
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Giorgia Meloni official portrait",
+      "type": "person",
+      "at": "Meloni"
+    },
+    {
+      "q": "European Central Bank headquarters Frankfurt",
+      "type": "entity",
+      "at": "central"
+    },
+    {
+      "q": "Palazzo Chigi Rome",
+      "type": "place",
+      "at": "Italy's"
+    },
+    {
+      "q": "euro banknotes",
+      "type": "thing",
+      "at": "profits"
+    },
+    {
+      "q": "Borsa Italiana Palazzo Mezzanotte Milan",
+      "type": "place",
+      "at": "shares"
+    },
+    {
+      "q": "bank loan documents",
+      "type": "thing",
+      "at": "loans"
+    },
+    {
+      "q": "house keys",
+      "type": "thing",
+      "at": "mortgage"
+    },
+    {
+      "q": "Giorgia Meloni speech",
+      "type": "person",
+      "at": "savers"
+    }
+  ],
+  "yt_title": "The ECB just warned Meloni over her bank tax plan",
+  "caption": "Meloni wants Italy's banks to pay more tax before the election and the ECB isn't happy. My guess is savers feel it first.",
+  "description": "Meloni's coalition wants a higher tax rate on banks in its last budget before the election, and the ECB has warned Rome about it.\nLast time Italy tried this, bank shares got hammered and the plan got softened. Do the banks eat this one or do customers?",
+  "hashtags": [
+    "meloni",
+    "ecb",
+    "italy",
+    "banktax",
+    "banks",
+    "europe",
+    "worldnews",
+    "stocks"
+  ]
+}
