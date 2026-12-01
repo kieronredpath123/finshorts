@@ -1,0 +1,302 @@
+{
+  "id": "8df76f958c23",
+  "source": "CNBC",
+  "headline": "'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year",
+  "url": "https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html",
+  "format": "explainer",
+  "title_card": "Why is Trump suddenly a big Modi fan?",
+  "hook_type": "name_number",
+  "analysis_type": "follow_money",
+  "script": "Donald Trump just became a big Modi fan. But one number hasn't moved, and it's the one that matters. Trump is praising India's prime minister for his economy. In July last year, he called India's economy dead, in a post on Truth Social. Then he lifted tariffs on Indian goods to fifty percent. Fifty. So who gains from warm words, and who's still paying? Follow the money. First, Indian exporters. Textiles, jewellery, medicines. A fifty percent tariff makes their goods far pricier in American shops. Praise doesn't change their invoices. Second, American importers. They pay that tariff at the border, then pass it on. Third, the tech supply chain. Plenty of iPhones are now assembled in India. Companies moved there to escape China, then got hit anyway. And then there's you. Shop in America? Indian-made clothes and generic medicines carry that cost. If your pension holds an emerging markets fund, India is a big slice of it. Honestly? I think compliments are the cheapest thing in trade. Trump flipped from dead to fan in under a year and a half. Markets will want a signed deal, not a mood. My bet is praise comes first, and a tariff cut follows as a bargaining chip. If that fifty percent is still there next summer, I'm wrong. So is Trump's praise the start of a deal, or just talk?",
+  "scenes": [
+    {
+      "type": "portrait",
+      "person": "Donald Trump",
+      "name": "DONALD TRUMP",
+      "sub": "SUDDENLY PRAISING INDIA",
+      "events": [
+        {
+          "at": "number",
+          "badge": "ONE NUMBER",
+          "color": "gold"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "at": "praising",
+      "person": "Donald Trump",
+      "name": "Donald Trump",
+      "platform": "statement",
+      "text": "Big Modi fan"
+    },
+    {
+      "type": "timeline",
+      "at": "July",
+      "years": [
+        2025,
+        2026
+      ],
+      "label": "FROM DEAD TO FAN",
+      "events": [
+        {
+          "at": "dead",
+          "stamp": "\"DEAD\""
+        }
+      ]
+    },
+    {
+      "type": "number",
+      "at": "lifted",
+      "value": "50%",
+      "label": "TARIFF ON INDIAN GOODS",
+      "sub": "SET LAST YEAR",
+      "color": "red"
+    },
+    {
+      "type": "versus",
+      "at": "warm",
+      "left": {
+        "person": "Narendra Modi",
+        "name": "MODI"
+      },
+      "right": {
+        "name": "WHO PAYS?"
+      }
+    },
+    {
+      "type": "icons",
+      "at": "exporters",
+      "heading": "INDIAN EXPORTERS",
+      "items": [
+        {
+          "icon": "ship",
+          "label": "TEXTILES",
+          "at": "textiles"
+        },
+        {
+          "icon": "gold",
+          "label": "JEWELLERY",
+          "at": "jewellery"
+        },
+        {
+          "icon": "pill",
+          "label": "MEDICINES",
+          "at": "medicines"
+        }
+      ]
+    },
+    {
+      "type": "view",
+      "at": "Praise",
+      "cards": [
+        "NICE WORDS",
+        "SAME INVOICE"
+      ],
+      "events": [
+        {
+          "at": "change"
+        },
+        {
+          "at": "invoices"
+        }
+      ]
+    },
+    {
+      "type": "flow",
+      "at": "importers",
+      "heading": "WHO PAYS FIRST",
+      "from": "US IMPORTERS",
+      "to": "BORDER TARIFF",
+      "from_icon": "briefcase",
+      "to_icon": "tariff",
+      "events": [
+        {
+          "at": "pass",
+          "label": "PASSED ON TO SHOPPERS"
+        }
+      ]
+    },
+    {
+      "type": "logo",
+      "at": "iPhones",
+      "company": "Apple",
+      "name": "APPLE",
+      "sub": "IPHONES BUILT IN INDIA",
+      "ticker": "AAPL",
+      "events": [
+        {
+          "at": "anyway",
+          "stamp": "HIT ANYWAY"
+        }
+      ]
+    },
+    {
+      "type": "icons",
+      "at": "you",
+      "heading": "WHERE YOU COME IN",
+      "items": [
+        {
+          "icon": "cart",
+          "label": "YOUR SHOPPING",
+          "at": "shop"
+        },
+        {
+          "icon": "pill",
+          "label": "GENERIC MEDICINES",
+          "at": "generic"
+        }
+      ]
+    },
+    {
+      "type": "coins",
+      "at": "pension",
+      "label": "YOUR EMERGING MARKETS FUND",
+      "color": "blue",
+      "events": [
+        {
+          "at": "slice",
+          "label": "INDIA: A BIG SLICE"
+        }
+      ]
+    },
+    {
+      "type": "view",
+      "at": "Honestly",
+      "heading": "MY VIEW",
+      "cards": [
+        "REAL CHANGE",
+        "CHEAP TALK"
+      ],
+      "events": [
+        {
+          "at": "think"
+        },
+        {
+          "at": "cheapest"
+        }
+      ]
+    },
+    {
+      "type": "versus",
+      "at": "flipped",
+      "left": {
+        "name": "\"DEAD\""
+      },
+      "right": {
+        "name": "\"FAN\""
+      }
+    },
+    {
+      "type": "key",
+      "at": "Markets",
+      "label": "MARKETS WANT A SIGNED DEAL"
+    },
+    {
+      "type": "fork",
+      "at": "bet",
+      "heading": "MY BET",
+      "left": [
+        "PRAISE",
+        "NOW"
+      ],
+      "right": [
+        "TARIFF CUT",
+        "LATER"
+      ],
+      "left_color": "gold",
+      "right_color": "green",
+      "events": [
+        {
+          "at": "praise"
+        },
+        {
+          "at": "cut"
+        }
+      ]
+    },
+    {
+      "type": "number",
+      "at": "still",
+      "value": "50%",
+      "label": "STILL THERE NEXT SUMMER?",
+      "sub": "THEN I'M WRONG",
+      "color": "red"
+    },
+    {
+      "type": "question",
+      "at": "start",
+      "person": "Donald Trump",
+      "heading": "YOUR CALL",
+      "lines": [
+        "START OF A DEAL?",
+        "OR JUST TALK?"
+      ]
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Donald Trump official portrait",
+      "type": "person",
+      "at": "Donald"
+    },
+    {
+      "q": "Narendra Modi official portrait",
+      "type": "person",
+      "at": "Modi"
+    },
+    {
+      "q": "Truth Social logo",
+      "type": "thing",
+      "at": "Truth"
+    },
+    {
+      "q": "shipping containers port India",
+      "type": "place",
+      "at": "goods"
+    },
+    {
+      "q": "jewellery shop",
+      "type": "thing",
+      "at": "jewellery"
+    },
+    {
+      "q": "US customs border inspection",
+      "type": "gov",
+      "at": "border"
+    },
+    {
+      "q": "Apple Park",
+      "type": "entity",
+      "at": "iPhones"
+    },
+    {
+      "q": "medicine tablets",
+      "type": "thing",
+      "at": "generic"
+    },
+    {
+      "q": "Bombay Stock Exchange building",
+      "type": "place",
+      "at": "pension"
+    },
+    {
+      "q": "Donald Trump Narendra Modi meeting",
+      "type": "gov",
+      "at": "start"
+    }
+  ],
+  "yt_title": "Trump called India's economy dead. Now he's a Modi fan",
+  "caption": "Last year he called India's economy dead and slapped 50% tariffs on it. Now it's praise. I'll believe it when that 50% moves.",
+  "description": "Trump's now calling himself a big Modi fan, after calling India's economy dead last year and lifting tariffs on Indian goods to 50%.\nNice words don't change a customs bill though. Is this the start of a trade deal or just talk?",
+  "hashtags": [
+    "trump",
+    "modi",
+    "india",
+    "tariffs",
+    "trade",
+    "worldnews",
+    "stocks",
+    "business"
+  ]
+}
