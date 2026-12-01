@@ -1,0 +1,211 @@
+{
+ "id": "c4b2cdefe169",
+ "source": "CNBC",
+ "headline": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+ "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+ "format": "explainer",
+ "length": 40,
+ "opener": "statement",
+ "title_card": "Dario Amodei wants AI rules, and his stock loves it",
+ "hook_type": "name_number",
+ "analysis_type": "follow_money",
+ "script": "Dario Amodei asked Washington to curb AI, and Anthropic just broke one hundred dollars. Sounds like a sacrifice. I think it's the smartest money move of the year. Anthropic's boss published five principles for AI laws. As he did, the shares climbed above that mark. First time since they listed. Follow the money. Rules cost lawyers, audits and time. A giant like Anthropic can pay that. A small rival in a garage can't. The winners are whoever already sits at the top. We've seen this film. Banks got stricter rules after two thousand eight, and the biggest ones got bigger. The loser is competition, and that's you. Fewer rivals means pricier AI tools. If your pension holds big tech, that moat is your money too. So is a rule a cage, or a moat?",
+ "scenes": [
+  {
+   "type": "portrait",
+   "person": "Dario Amodei",
+   "name": "DARIO AMODEI",
+   "sub": "Anthropic CEO",
+   "events": [
+    {
+     "at": "AI,",
+     "stamp": "CURB AI"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "at": "Sounds",
+   "cards": [
+    "A SACRIFICE",
+    "A MONEY MOVE"
+   ],
+   "events": [
+    {
+     "at": "sacrifice."
+    },
+    {
+     "at": "smartest"
+    }
+   ]
+  },
+  {
+   "type": "icons",
+   "at": "published",
+   "heading": "5 PRINCIPLES",
+   "items": [
+    {
+     "icon": "gavel",
+     "label": "AI LAWS",
+     "at": "principles"
+    },
+    {
+     "icon": "scales",
+     "label": "CURBS ON AI",
+     "at": "laws."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "at": "climbed",
+   "value": "$100",
+   "label": "ANTHROPIC SHARES",
+   "sub": "ABOVE IT FOR THE FIRST TIME",
+   "events": [
+    {
+     "at": "First",
+     "badge": "SINCE LISTING",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "at": "Rules",
+   "heading": "WHAT RULES COST",
+   "items": [
+    {
+     "text": "LAWYERS",
+     "at": "lawyers,"
+    },
+    {
+     "text": "AUDITS",
+     "at": "audits"
+    },
+    {
+     "text": "TIME",
+     "at": "time."
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "at": "giant",
+   "left": {
+    "company": "Anthropic",
+    "name": "ANTHROPIC"
+   },
+   "right": {
+    "name": "GARAGE STARTUP"
+   },
+   "events": [
+    {
+     "at": "pay",
+     "badge": "CAN PAY",
+     "color": "green"
+    },
+    {
+     "at": "can't.",
+     "stamp": "CAN'T"
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "at": "film.",
+   "years": [
+    2008,
+    2026
+   ],
+   "label": "TOUGHER BANK RULES",
+   "events": [
+    {
+     "at": "bigger.",
+     "stamp": "BIGGEST GOT BIGGER"
+    }
+   ]
+  },
+  {
+   "type": "ripple",
+   "at": "loser",
+   "ring": 2,
+   "center": "AI RULES",
+   "labels": [
+    "FEWER RIVALS",
+    "PRICIER TOOLS",
+    "YOU"
+   ]
+  },
+  {
+   "type": "coins",
+   "at": "pension",
+   "label": "YOUR PENSION",
+   "color": "blue",
+   "events": [
+    {
+     "at": "moat",
+     "label": "THE MOAT IS YOUR MONEY"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "at": "cage,",
+   "person": "Dario Amodei",
+   "lines": [
+    "A CAGE?",
+    "OR A MOAT?"
+   ]
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Dario Amodei",
+   "type": "person",
+   "at": "Dario"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Washington"
+  },
+  {
+   "q": "Anthropic",
+   "type": "entity",
+   "at": "Anthropic's"
+  },
+  {
+   "q": "stock market chart green",
+   "type": "thing",
+   "at": "shares"
+  },
+  {
+   "q": "law books gavel",
+   "type": "thing",
+   "at": "lawyers,"
+  },
+  {
+   "q": "garage workshop",
+   "type": "thing",
+   "at": "garage"
+  },
+  {
+   "q": "retirement savings jar coins",
+   "type": "thing",
+   "at": "pension"
+  }
+ ],
+ "yt_title": "Dario Amodei wants AI rules and Anthropic stock loves it",
+ "caption": "Amodei asks Washington to curb AI and Anthropic shares pass $100. A CEO asking for rules is rarely a sacrifice",
+ "description": "Dario Amodei put out five principles for AI laws and Anthropic shares went above $100 for the first time since listing.\nRules are expensive, and only the big players can afford them. Is that a cage for Anthropic or a moat around it?",
+ "hashtags": [
+  "anthropic",
+  "darioamodei",
+  "ai",
+  "airegulation",
+  "tech",
+  "stocks",
+  "business"
+ ]
+}
