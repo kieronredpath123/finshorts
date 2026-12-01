@@ -1,0 +1,276 @@
+{
+  "id": "834245360ce3",
+  "source": "TechCrunch",
+  "headline": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
+  "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+  "format": "explainer",
+  "title_card": "Why is Jensen Huang's Nvidia shaking up its board?",
+  "hook_type": "question",
+  "analysis_type": "bull_bear",
+  "script": "Jensen Huang survived. So why is his board in trouble? And the people who should worry most aren't in that boardroom. Nvidia is reportedly considering sweeping changes to its board. It follows the crisis around its boss. That crisis involves Alice Huang, a woman accused of being a Chinese spy. Why the board, not the boss? Because boards exist to catch exactly this. If directors missed a risk this big, investors ask what else they missed. Here's the split. Bull case: fresh directors, tighter oversight, and the scandal becomes a footnote. Bear case: a shake-up is an admission. It tells Washington something really went wrong. That invites more scrutiny of chips heading to China. Honestly? I lean bull, but only just. Markets forgive messy people. They rarely forgive missing controls. A new board is Nvidia buying back trust in public. Now your side of it. Nvidia is a giant weight in most index funds. Own a world tracker or an American pension fund? Then you own a slice of this drama. A wobble here moves your balance more than a thousand small companies could. I'd be wrong if the changes turn out cosmetic, a couple of polite new names. So who should worry most? Not Jensen. The directors who were watching while it happened. Is a fresh board enough to win back trust, or just a new coat of paint?",
+  "visuals": [
+    {
+      "q": "Jensen Huang",
+      "type": "person",
+      "at": "Jensen"
+    },
+    {
+      "q": "boardroom table",
+      "type": "thing",
+      "at": "boardroom"
+    },
+    {
+      "q": "Nvidia headquarters",
+      "type": "entity",
+      "at": "Nvidia"
+    },
+    {
+      "q": "United States Capitol",
+      "type": "gov",
+      "at": "Washington"
+    },
+    {
+      "q": "computer chip",
+      "type": "thing",
+      "at": "chips"
+    },
+    {
+      "q": "Wall Street sign New York",
+      "type": "place",
+      "at": "Markets"
+    },
+    {
+      "q": "stock market screen",
+      "type": "thing",
+      "at": "index"
+    },
+    {
+      "q": "dollar bills stack",
+      "type": "thing",
+      "at": "balance"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "portrait",
+      "person": "Jensen Huang",
+      "name": "JENSEN HUANG",
+      "sub": "NVIDIA CEO"
+    },
+    {
+      "type": "logo",
+      "at": "Nvidia",
+      "company": "Nvidia",
+      "name": "NVIDIA",
+      "sub": "WORLD'S BIGGEST CHIPMAKER",
+      "ticker": "NVDA"
+    },
+    {
+      "type": "icons",
+      "at": "sweeping",
+      "heading": "BOARD SHAKE-UP",
+      "items": [
+        {
+          "icon": "people",
+          "label": "THE DIRECTORS",
+          "at": "board"
+        }
+      ],
+      "events": [
+        {
+          "at": "follows",
+          "badge": "SWEEPING",
+          "color": "gold"
+        }
+      ]
+    },
+    {
+      "type": "versus",
+      "at": "crisis",
+      "heading": "THE CRISIS",
+      "left": {
+        "person": "Jensen Huang",
+        "name": "JENSEN HUANG"
+      },
+      "right": {
+        "name": "ALICE HUANG"
+      },
+      "events": [
+        {
+          "at": "spy",
+          "stamp": "ACCUSED SPY"
+        }
+      ]
+    },
+    {
+      "type": "view",
+      "at": "Why",
+      "cards": [
+        "FIX THE BOSS",
+        "FIX THE BOARD"
+      ],
+      "events": [
+        {
+          "at": "Because"
+        },
+        {
+          "at": "catch"
+        }
+      ]
+    },
+    {
+      "type": "icons",
+      "at": "directors",
+      "heading": "WHAT ELSE?",
+      "items": [
+        {
+          "icon": "magnifier",
+          "label": "MISSED RISKS",
+          "at": "missed"
+        }
+      ]
+    },
+    {
+      "type": "fork",
+      "at": "split",
+      "left": [
+        "BULL CASE",
+        "CLEAN-UP STORY"
+      ],
+      "right": [
+        "BEAR CASE",
+        "AN ADMISSION"
+      ],
+      "left_color": "green",
+      "right_color": "red",
+      "events": [
+        {
+          "at": "Bull"
+        },
+        {
+          "at": "Bear"
+        }
+      ]
+    },
+    {
+      "type": "icons",
+      "at": "Washington",
+      "heading": "MORE SCRUTINY",
+      "items": [
+        {
+          "icon": "chip",
+          "label": "AI CHIPS",
+          "at": "chips"
+        },
+        {
+          "icon": "flag",
+          "label": "CHINA",
+          "at": "China"
+        }
+      ]
+    },
+    {
+      "type": "wobble",
+      "at": "Honestly",
+      "label": "I LEAN BULL. JUST.",
+      "events": [
+        {
+          "at": "lean",
+          "badge": "OPINION",
+          "color": "blue"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "at": "Markets",
+      "items": [
+        {
+          "text": "MESSY PEOPLE: FORGIVEN",
+          "at": "messy"
+        },
+        {
+          "text": "MISSING CONTROLS: NOT",
+          "at": "controls"
+        }
+      ]
+    },
+    {
+      "type": "key",
+      "at": "buying",
+      "label": "BUYING BACK TRUST"
+    },
+    {
+      "type": "coins",
+      "at": "weights",
+      "label": "YOUR INDEX FUND",
+      "color": "green",
+      "events": [
+        {
+          "at": "slice",
+          "badge": "NVIDIA SLICE",
+          "color": "gold"
+        }
+      ]
+    },
+    {
+      "type": "ripple",
+      "at": "wobble",
+      "ring": 1,
+      "center": "NVIDIA WOBBLE",
+      "labels": [
+        "INDEX FUNDS",
+        "PENSIONS",
+        "YOU"
+      ]
+    },
+    {
+      "type": "view",
+      "at": "wrong",
+      "cards": [
+        "REAL CHANGE",
+        "COSMETIC"
+      ],
+      "events": [
+        {
+          "at": "cosmetic"
+        },
+        {
+          "at": "polite"
+        }
+      ]
+    },
+    {
+      "type": "icons",
+      "at": "Not",
+      "heading": "WHO SHOULD WORRY",
+      "items": [
+        {
+          "icon": "people",
+          "label": "THE DIRECTORS",
+          "at": "watching"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "at": "enough",
+      "person": "Jensen Huang",
+      "lines": [
+        "FRESH BOARD FIXES IT?",
+        "OR NEW COAT OF PAINT?"
+      ]
+    }
+  ],
+  "yt_title": "Jensen Huang survived. Nvidia's board might not",
+  "caption": "Jensen Huang kept his job. Now Nvidia's board might be the one paying for the Alice Huang mess.",
+  "description": "Nvidia is reportedly weighing big changes to its board after the Jensen Huang crisis.\nIf you own a tracker fund you own a bit of this too. Real clean-up or just a new coat of paint?",
+  "hashtags": [
+    "jensenhuang",
+    "nvidia",
+    "boardroom",
+    "chips",
+    "tech",
+    "stocks"
+  ]
+}
