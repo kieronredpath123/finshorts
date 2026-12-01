@@ -1,0 +1,325 @@
+{
+  "id": "5e3fdfe32e56",
+  "source": "BBC",
+  "headline": "US issues rare warning over risks of doing business in China",
+  "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+  "format": "explainer",
+  "opener": "statement",
+  "length": 60,
+  "title_card": "Trump's government just issued a rare China warning",
+  "hook_type": "consequence",
+  "analysis_type": "ripple",
+  "script": "Donald Trump's own government just put China on notice. And the bill could land close to home. Washington has issued a rare warning about the risks of doing business in China. Rare is the key word. Warnings like this usually target small, shaky markets, not the world's second biggest economy. All while Trump keeps touting his strong ties with Xi Jinping. So which signal do companies believe? Honestly, I think boardrooms will believe the warning. A friendship can change with one post. An official warning sits in legal files for years. Follow the chain. First, companies with factories in China ask how exposed they are. Think Apple, which still builds most iPhones there, or Tesla's Shanghai plant. Second, some start shifting production to India, Vietnam or Mexico. That takes years, and it isn't cheap. Third, those costs creep into prices. Your next phone, your laptop, your kid's toys. Fourth, investors price in the risk. Apple and Tesla are big chunks of most index funds, so your pension feels it too. We've seen a version of this before. The twenty eighteen trade war pushed firms to diversify, and Covid shutdowns finished the job for many. My bet is this quietly speeds up the exit. What proves me wrong? A big Trump and Xi deal that makes the warning look stale. So who do you trust: the handshake, or the paperwork?",
+  "scenes": [
+    {
+      "type": "versus",
+      "left": {
+        "person": "Donald Trump",
+        "name": "TRUMP"
+      },
+      "right": {
+        "person": "Xi Jinping",
+        "name": "XI"
+      },
+      "heading": "STRONG TIES"
+    },
+    {
+      "type": "icons",
+      "at": "notice",
+      "heading": "ON NOTICE",
+      "items": [
+        {
+          "icon": "warning",
+          "label": "CHINA ON NOTICE",
+          "at": "notice"
+        },
+        {
+          "icon": "cash",
+          "label": "THE BILL",
+          "at": "bill"
+        }
+      ]
+    },
+    {
+      "type": "number",
+      "at": "rare",
+      "value": "RARE",
+      "label": "US WARNING ON CHINA",
+      "sub": "DOING BUSINESS THERE",
+      "color": "red"
+    },
+    {
+      "type": "view",
+      "at": "Warnings",
+      "cards": [
+        "SMALL SHAKY MARKETS",
+        "WORLD'S NO.2 ECONOMY"
+      ],
+      "events": [
+        {
+          "at": "not"
+        },
+        {
+          "at": "economy"
+        }
+      ]
+    },
+    {
+      "type": "portrait",
+      "at": "touting",
+      "person": "Donald Trump",
+      "name": "DONALD TRUMP",
+      "sub": "TOUTING TIES WITH XI"
+    },
+    {
+      "type": "fork",
+      "at": "signal",
+      "heading": "WHICH SIGNAL?",
+      "left": [
+        "THE FRIENDSHIP",
+        "TRUMP AND XI"
+      ],
+      "right": [
+        "THE WARNING",
+        "ON PAPER"
+      ],
+      "left_color": "green",
+      "right_color": "red",
+      "events": [
+        {
+          "at": "companies"
+        },
+        {
+          "at": "believe"
+        }
+      ]
+    },
+    {
+      "type": "view",
+      "at": "Honestly",
+      "cards": [
+        "ONE POST",
+        "LEGAL FILES"
+      ],
+      "events": [
+        {
+          "at": "post"
+        },
+        {
+          "at": "files"
+        }
+      ]
+    },
+    {
+      "type": "ripple",
+      "at": "chain",
+      "ring": 0,
+      "center": "CHINA WARNING",
+      "labels": [
+        "FACTORIES",
+        "PRICES",
+        "YOU"
+      ]
+    },
+    {
+      "type": "ripple",
+      "at": "First",
+      "ring": 1,
+      "center": "CHINA WARNING",
+      "labels": [
+        "FACTORIES",
+        "PRICES",
+        "YOU"
+      ]
+    },
+    {
+      "type": "logo",
+      "at": "Apple",
+      "company": "Apple",
+      "name": "APPLE",
+      "sub": "MOST IPHONES MADE IN CHINA",
+      "ticker": "AAPL"
+    },
+    {
+      "type": "logo",
+      "at": "Tesla's",
+      "company": "Tesla",
+      "name": "TESLA",
+      "sub": "SHANGHAI PLANT",
+      "ticker": "TSLA"
+    },
+    {
+      "type": "icons",
+      "at": "Second",
+      "heading": "MOVING OUT",
+      "items": [
+        {
+          "icon": "factory",
+          "label": "INDIA",
+          "at": "India"
+        },
+        {
+          "icon": "ship",
+          "label": "VIETNAM",
+          "at": "Vietnam"
+        },
+        {
+          "icon": "flag",
+          "label": "MEXICO",
+          "at": "Mexico"
+        }
+      ],
+      "events": [
+        {
+          "at": "cheap",
+          "stamp": "NOT CHEAP"
+        }
+      ]
+    },
+    {
+      "type": "ripple",
+      "at": "Third",
+      "ring": 2,
+      "center": "CHINA WARNING",
+      "labels": [
+        "FACTORIES",
+        "PRICES",
+        "YOU"
+      ]
+    },
+    {
+      "type": "icons",
+      "at": "phone",
+      "heading": "YOUR SHOPPING",
+      "items": [
+        {
+          "icon": "phone",
+          "label": "YOUR PHONE",
+          "at": "phone"
+        },
+        {
+          "icon": "cart",
+          "label": "YOUR KID'S TOYS",
+          "at": "toys"
+        }
+      ]
+    },
+    {
+      "type": "coins",
+      "at": "Fourth",
+      "label": "YOUR INDEX FUND",
+      "color": "blue",
+      "events": [
+        {
+          "at": "pension",
+          "stamp": "PRICED IN"
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "at": "version",
+      "years": [
+        2018,
+        2020
+      ],
+      "label": "TRADE WAR TO COVID",
+      "events": [
+        {
+          "at": "Covid",
+          "stamp": "SHUTDOWNS"
+        }
+      ]
+    },
+    {
+      "type": "fork",
+      "at": "bet",
+      "left": [
+        "QUIET EXIT",
+        "PRICES CREEP UP"
+      ],
+      "right": [
+        "BIG TRUMP-XI DEAL",
+        "WARNING GOES STALE"
+      ],
+      "left_color": "red",
+      "right_color": "green",
+      "events": [
+        {
+          "at": "exit"
+        },
+        {
+          "at": "deal"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "at": "trust",
+      "person": "Donald Trump",
+      "lines": [
+        "THE HANDSHAKE?",
+        "OR THE PAPERWORK?"
+      ]
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Donald Trump official portrait",
+      "type": "person",
+      "at": "Trump"
+    },
+    {
+      "q": "White House",
+      "type": "gov",
+      "at": "Washington"
+    },
+    {
+      "q": "Beijing skyline",
+      "type": "place",
+      "at": "China"
+    },
+    {
+      "q": "Xi Jinping",
+      "type": "person",
+      "at": "Xi"
+    },
+    {
+      "q": "Apple Park",
+      "type": "entity",
+      "at": "Apple"
+    },
+    {
+      "q": "Tesla Gigafactory Shanghai",
+      "type": "entity",
+      "at": "Tesla's"
+    },
+    {
+      "q": "container ship port",
+      "type": "thing",
+      "at": "Vietnam"
+    },
+    {
+      "q": "smartphone",
+      "type": "thing",
+      "at": "phone"
+    },
+    {
+      "q": "Wall Street sign New York",
+      "type": "place",
+      "at": "investors"
+    }
+  ],
+  "yt_title": "Trump's government just issued a rare China warning",
+  "caption": "Trump talks up Xi while Washington warns businesses about China. Guess which one boardrooms actually listen to.",
+  "description": "Washington just put out a rare warning about doing business in China, while Trump keeps talking up his ties with Xi.\nIf companies take the warning seriously, factories move and the cost ends up in what you buy. Handshake or paperwork, which one do you trust?",
+  "hashtags": [
+    "trump",
+    "xijinping",
+    "china",
+    "tradewar",
+    "apple",
+    "stocks",
+    "business"
+  ]
+}
