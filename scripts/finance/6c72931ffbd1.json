@@ -1,0 +1,293 @@
+{
+  "id": "6c72931ffbd1",
+  "source": "The Guardian",
+  "headline": "UK's Burnham confirms AI enabled hack on government - video",
+  "url": "https://www.theguardian.com/politics/video/2026/nov/30/uks-burnham-confirms-ai-enabled-hack-on-government-video",
+  "format": "explainer",
+  "opener": "statement",
+  "length": 60,
+  "title_card": "Andy Burnham says AI helped hack the UK government",
+  "hook_type": "you",
+  "analysis_type": "myth",
+  "script": "Andy Burnham just admitted AI helped hack Britain. And the real bill hasn't arrived. The UK prime minister confirmed it to MPs. A hack on the Department for Work and Pensions was enabled by AI. Online benefits systems have been partly down for a fourth day. Millions of claimants are now on alert for fraudsters. Burnham says it's time to draw a line in the sand, so humans stay in control. Most people will assume a computer broke, someone gets blamed, everyone moves on. I don't buy that. The hack is day one. The fraud is month one. Stolen details turn into fake texts, fake calls and fake payment links. They hit the tightest budgets first. Every bank, insurer and energy company is watching. If AI makes attacking cheap, defending gets expensive. That cost doesn't vanish. It lands in your bank fees, insurance and bills. Honestly? I think this kicks off a huge wave of cyber spending. Governments and companies will pay for security they put off for years. I'd be wrong if the systems come back fast with no fraud spike. For you, one habit matters most. If a message says your payment is on hold, don't click the link. Ring the number you already trust. So who wins, hackers using AI or the people defending against it? That's the question keeping Burnham up at night.",
+  "scenes": [
+    {
+      "type": "portrait",
+      "person": "Andy Burnham",
+      "name": "ANDY BURNHAM",
+      "sub": "UK PRIME MINISTER",
+      "events": [
+        {
+          "at": "bill",
+          "badge": "AI-ENABLED HACK",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "icons",
+      "at": "confirmed",
+      "heading": "CONFIRMED",
+      "items": [
+        {
+          "icon": "gavel",
+          "label": "TOLD MPS",
+          "at": "MPs"
+        },
+        {
+          "icon": "robot",
+          "label": "AI-ENABLED",
+          "at": "enabled"
+        }
+      ]
+    },
+    {
+      "type": "logo",
+      "at": "Department",
+      "company": "Department for Work and Pensions",
+      "name": "DWP",
+      "sub": "UK BENEFITS DEPARTMENT",
+      "events": [
+        {
+          "at": "enabled",
+          "stamp": "HACKED"
+        }
+      ]
+    },
+    {
+      "type": "number",
+      "at": "Online",
+      "value": "OFFLINE",
+      "label": "BENEFITS SYSTEMS", "sub": "PARTLY DOWN FOR DAYS",
+      "color": "red"
+    },
+    {
+      "type": "icons",
+      "at": "Millions",
+      "heading": "FRAUD ALERT",
+      "items": [
+        {
+          "icon": "people",
+          "label": "MILLIONS OF CLAIMANTS",
+          "at": "claimants"
+        },
+        {
+          "icon": "warning",
+          "label": "WATCH FOR FRAUD",
+          "at": "fraudsters"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "at": "line",
+      "person": "Andy Burnham",
+      "name": "Andy Burnham",
+      "platform": "statement",
+      "text": "line in the sand"
+    },
+    {
+      "type": "view",
+      "at": "assume",
+      "cards": [
+        "ONE-OFF IT GLITCH",
+        "FRAUD WAVE NEXT"
+      ],
+      "events": [
+        {
+          "at": "buy"
+        },
+        {
+          "at": "fraud"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "at": "Stolen",
+      "heading": "HOW IT SPREADS",
+      "items": [
+        {
+          "text": "FAKE TEXTS",
+          "at": "texts"
+        },
+        {
+          "text": "FAKE CALLS",
+          "at": "calls"
+        },
+        {
+          "text": "FAKE PAYMENT LINKS",
+          "at": "links"
+        }
+      ]
+    },
+    {
+      "type": "icons",
+      "at": "tightest",
+      "heading": "WHO GETS HIT",
+      "items": [
+        {
+          "icon": "piggy",
+          "label": "TIGHT BUDGETS",
+          "at": "budgets"
+        }
+      ]
+    },
+    {
+      "type": "icons",
+      "at": "insurer",
+      "heading": "EVERYONE'S WATCHING",
+      "items": [
+        {
+          "icon": "bank",
+          "label": "BANKS",
+          "at": "insurer"
+        },
+        {
+          "icon": "bolt",
+          "label": "ENERGY FIRMS",
+          "at": "energy"
+        }
+      ]
+    },
+    {
+      "type": "fork",
+      "at": "attacking",
+      "left": [
+        "ATTACKING",
+        "CHEAPER"
+      ],
+      "right": [
+        "DEFENDING",
+        "PRICIER"
+      ],
+      "left_color": "red",
+      "right_color": "gold",
+      "events": [
+        {
+          "at": "cheap"
+        },
+        {
+          "at": "expensive"
+        }
+      ]
+    },
+    {
+      "type": "ripple",
+      "at": "vanish",
+      "ring": 1,
+      "center": "CYBER COSTS",
+      "labels": [
+        "BANK FEES",
+        "INSURANCE",
+        "YOUR BILLS"
+      ]
+    },
+    {
+      "type": "chart",
+      "at": "Honestly",
+      "label": "CYBER SPENDING",
+      "move": "SOARING",
+      "dir": "up",
+      "events": [
+        {
+          "at": "years",
+          "badge": "MY BET",
+          "color": "gold"
+        }
+      ]
+    },
+    {
+      "type": "wobble",
+      "at": "wrong",
+      "label": "PROVE ME WRONG",
+      "events": [
+        {
+          "at": "spike",
+          "label": "NO FRAUD SPIKE"
+        }
+      ]
+    },
+    {
+      "type": "icons",
+      "at": "habit",
+      "heading": "YOUR MOVE",
+      "items": [
+        {
+          "icon": "phone",
+          "label": "DON'T CLICK",
+          "at": "click"
+        },
+        {
+          "icon": "lock",
+          "label": "CALL WHO YOU TRUST",
+          "at": "trust"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "at": "wins",
+      "person": "Andy Burnham",
+      "lines": [
+        "HACKERS WITH AI?",
+        "OR THE DEFENDERS?"
+      ]
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Andy Burnham",
+      "type": "person",
+      "at": "Burnham"
+    },
+    {
+      "q": "Houses of Parliament London",
+      "type": "place",
+      "at": "MPs"
+    },
+    {
+      "q": "Caxton House Department for Work and Pensions",
+      "type": "entity",
+      "at": "Department"
+    },
+    {
+      "q": "laptop code screen",
+      "type": "thing",
+      "at": "Online"
+    },
+    {
+      "q": "smartphone text message",
+      "type": "thing",
+      "at": "texts"
+    },
+    {
+      "q": "bank card",
+      "type": "thing",
+      "at": "bank"
+    },
+    {
+      "q": "server room",
+      "type": "thing",
+      "at": "security"
+    },
+    {
+      "q": "telephone handset",
+      "type": "thing",
+      "at": "Ring"
+    }
+  ],
+  "yt_title": "Burnham says AI helped hack the benefits system",
+  "caption": "AI helped hack the UK's benefits system and Burnham confirmed it. The fraud that follows worries me more than the hack.",
+  "description": "Andy Burnham told MPs the DWP hack was enabled by AI, and online benefits have been partly down for days.\nThe hack is the easy bit to fix. The scam texts afterwards are what hurt people. Who wins long term, hackers with AI or the defenders?",
+  "hashtags": [
+    "andyburnham",
+    "dwp",
+    "cybersecurity",
+    "ai",
+    "uknews",
+    "hack",
+    "worldnews",
+    "business"
+  ]
+}
