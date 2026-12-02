@@ -1,0 +1,184 @@
+{
+ "id": "4bf7fccf283b",
+ "source": "TechCrunch",
+ "headline": "SpaceX is planning to launch $19 billion of chips into space every year",
+ "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+ "format": "explainer",
+ "length": 40,
+ "opener": "statement",
+ "title_card": "Elon Musk wants to fire $19 billion of chips into space",
+ "hook_type": "consequence",
+ "analysis_type": "scale",
+ "script": "Elon Musk is about to launch nineteen billion dollars of chips into space. Every year. And the part that touches your money isn't the rockets. SpaceX and Nvidia just revealed the chips for Musk's future Starmind constellation. Nineteen billion a year is roughly fifty two million dollars a day, leaving the planet. Honestly? I think this is the boldest bet on AI demand anyone has made. In orbit, sunlight is free and nobody fights you over the power grid. But it only pays if AI keeps growing for years. If demand cools, that's a lot of very expensive space junk. Nvidia makes those chips. If your index fund holds Nvidia, Musk's space plan is partly riding on your savings. So is orbit the future of AI, or the priciest gamble ever?",
+ "scenes": [
+  {
+   "type": "portrait",
+   "person": "Elon Musk",
+   "name": "ELON MUSK",
+   "sub": "SpaceX boss",
+   "events": [
+    {
+     "at": "space.",
+     "stamp": "CHIPS IN ORBIT"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "at": "Every",
+   "value": "$19B",
+   "label": "CHIPS INTO SPACE",
+   "sub": "EVERY SINGLE YEAR",
+   "color": "gold"
+  },
+  {
+   "type": "versus",
+   "at": "SpaceX",
+   "left": {
+    "company": "SpaceX",
+    "name": "SPACEX"
+   },
+   "right": {
+    "company": "Nvidia",
+    "name": "NVIDIA"
+   },
+   "events": [
+    {
+     "at": "Starmind",
+     "badge": "STARMIND",
+     "color": "blue"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "at": "fifty",
+   "value": "DAILY",
+   "label": "A FORTUNE LEAVES EARTH",
+   "sub": "$19B A YEAR ADDS UP FAST",
+   "events": [
+    {
+     "at": "planet.",
+     "label": "GONE TO ORBIT"
+    }
+   ]
+  },
+  {
+   "type": "icons",
+   "at": "orbit,",
+   "heading": "WHY SPACE",
+   "items": [
+    {
+     "icon": "bolt",
+     "label": "FREE SUNLIGHT",
+     "at": "sunlight"
+    },
+    {
+     "icon": "rocket",
+     "label": "NO GRID FIGHTS",
+     "at": "grid."
+    }
+   ]
+  },
+  {
+   "type": "fork",
+   "at": "only",
+   "left": [
+    "AI KEEPS GROWING",
+    "BET PAYS"
+   ],
+   "right": [
+    "DEMAND COOLS",
+    "SPACE JUNK"
+   ],
+   "left_color": "green",
+   "right_color": "red",
+   "events": [
+    {
+     "at": "growing"
+    },
+    {
+     "at": "junk."
+    }
+   ]
+  },
+  {
+   "type": "logo",
+   "at": "Nvidia",
+   "company": "Nvidia",
+   "name": "NVIDIA",
+   "sub": "MAKES THE CHIPS",
+   "ticker": "NVDA"
+  },
+  {
+   "type": "coins",
+   "at": "index",
+   "label": "YOUR INDEX FUND",
+   "color": "blue",
+   "events": [
+    {
+     "at": "savings.",
+     "label": "MUSK'S BET RIDES ON IT"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "at": "orbit",
+   "person": "Elon Musk",
+   "lines": [
+    "FUTURE OF AI?",
+    "OR PRICIEST GAMBLE?"
+   ]
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Elon Musk",
+   "type": "person",
+   "at": "Elon"
+  },
+  {
+   "q": "SpaceX Falcon 9 launch",
+   "type": "entity",
+   "at": "SpaceX"
+  },
+  {
+   "q": "Nvidia headquarters",
+   "type": "entity",
+   "at": "Nvidia"
+  },
+  {
+   "q": "Starlink satellites orbit",
+   "type": "thing",
+   "at": "constellation."
+  },
+  {
+   "q": "computer chip",
+   "type": "thing",
+   "at": "chips"
+  },
+  {
+   "q": "solar panel satellite",
+   "type": "thing",
+   "at": "sunlight"
+  },
+  {
+   "q": "retirement savings jar coins",
+   "type": "thing",
+   "at": "savings."
+  }
+ ],
+ "yt_title": "Elon Musk wants $19bn of chips in space every year",
+ "caption": "Musk and Nvidia want $19bn of chips in orbit every year. That's about $52m a day leaving the planet",
+ "description": "SpaceX and Nvidia showed the chips going into Musk's Starmind constellation, and the plan is $19bn worth a year.\nThat's roughly $52m a day sent to orbit. Genius bet on AI or the most expensive gamble going?",
+ "hashtags": [
+  "elonmusk",
+  "spacex",
+  "nvidia",
+  "ai",
+  "chips",
+  "tech",
+  "stocks"
+ ]
+}
