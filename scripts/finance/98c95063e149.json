@@ -1,0 +1,392 @@
+{
+ "id": "98c95063e149",
+ "source": "FT",
+ "headline": "Putin’s war with Ukraine pushes Russia into expensive borrowing",
+ "url": "https://www.ft.com/content/dfc62b1e-32d7-4cfe-83b4-f69f9ecf1c25?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "title_card": "Is Vladimir Putin running out of cheap money?",
+ "yt_title": "Putin's war now costs Russia more than its hospitals",
+ "hook_type": "question",
+ "analysis_type": "prediction",
+ "caption": "Vladimir Putin's Russia will pay more in debt interest next year than on healthcare and education. Last time this got ugly was 1998.",
+ "description": "Russia's interest bill next year is bigger than what it spends on hospitals and schools combined. Last time Moscow's money got this tight it ended in a default.\nEurope's energy shock comes from the same war, so this lands on bills over here too. Does Putin cut a deal or can he outlast everyone?",
+ "hashtags": [
+  "putin",
+  "russia",
+  "ukraine",
+  "debt",
+  "inflation",
+  "worldnews",
+  "economy"
+ ],
+ "script": "Why should Vladimir Putin fear his interest bill? Because it quietly hints at how this war might end. Putin's war with Ukraine is pushing Russia into expensive borrowing. Next year, Moscow will spend more servicing debt than on healthcare and education combined. Read that again. Interest now beats hospitals and schools. The mechanism is simple. Sanctions locked Russia out of cheap Western money. So it borrows at home, from its own banks, at painful rates. Every rouble sent to lenders is a rouble not spent elsewhere. This has happened before. In nineteen ninety eight, Russia defaulted on its own debt. The rouble collapsed within weeks. Is this time different? Partly. The lenders are mostly Russian now. But the squeeze looks familiar. Meanwhile Marco Rubio warns the war risks spreading into other countries. And money is expensive everywhere. In Washington, the ten year Treasury yield is holding above five percent. So where do you come in? Europe's energy shock is tied to this war. It helped push euro zone inflation to a three year high. A rate hike still looms. Your mortgage and your heating bill both sit downstream of Moscow. My bet? A squeezed budget makes Putin more open to a deal by spring. I'm wrong if his borrowing gets cheaper. So is Putin running out of money, or can he outlast everyone?",
+ "intro": {
+  "top": "Vladimir Putin",
+  "big": [
+   [
+    "DEBT",
+    "red"
+   ],
+   [
+    "> HOSPITALS",
+    "white"
+   ]
+  ],
+  "sub": "Russia's war bill comes due",
+  "face": "Vladimir Putin",
+  "face_label": "Expensive borrowing"
+ },
+ "beats": [
+  {
+   "cam": [
+    37.6,
+    55.75,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "pushing",
+   "cam": [
+    45,
+    52,
+    2.4
+   ],
+   "face": "Vladimir Putin",
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "2 Dec 2026",
+    "headline": "Putin’s war with Ukraine pushes Russia into expensive borrowing",
+    "photo": "Vladimir Putin",
+    "label": "Vladimir Putin, Russian president"
+   }
+  },
+  {
+   "at": "healthcare",
+   "cam": [
+    37.62,
+    55.75,
+    6
+   ],
+   "flags": [
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Kremlin",
+     "sub": "Moscow"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "2 Dec 2026",
+    "headline": "Putin’s war with Ukraine pushes Russia into expensive borrowing",
+    "label": "Debt interest tops health + education"
+   }
+  },
+  {
+   "at": "hospitals",
+   "cam": [
+    37.62,
+    55.75,
+    6
+   ],
+   "view": "Interest now beats hospitals and schools."
+  },
+  {
+   "at": "Sanctions",
+   "cam": [
+    18,
+    53,
+    2.3
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      4.35,
+      50.85
+     ],
+     "label": "Western money",
+     "sub": "locked out",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      4.35,
+      50.85
+     ],
+     "to": [
+      37.62,
+      55.75
+     ]
+    }
+   ],
+   "view": "Locked out of cheap Western money, Russia borrows at home."
+  },
+  {
+   "at": "rouble",
+   "cam": [
+    37.62,
+    55.75,
+    4
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Russian banks",
+     "sub": "painful rates"
+    }
+   ],
+   "view": "Every rouble to lenders is a rouble not spent elsewhere."
+  },
+  {
+   "at": "ninety",
+   "cam": [
+    37.62,
+    55.75,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "gold"
+    }
+   ],
+   "view": "1998: Russia defaulted. The rouble collapsed within weeks."
+  },
+  {
+   "at": "different?",
+   "cam": [
+    50,
+    55,
+    1.7
+   ],
+   "view": "Different lenders. A familiar squeeze."
+  },
+  {
+   "at": "Rubio",
+   "cam": [
+    4.35,
+    50.85,
+    5
+   ],
+   "face": "Marco Rubio",
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      4.35,
+      50.85
+     ],
+     "label": "Nato foreign ministers",
+     "sub": "Brussels"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      4.35,
+      50.85
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "2 Dec 2026",
+    "headline": "Ukraine war risks ‘metastasising’ into other countries, warns Rubio",
+    "photo": "Marco Rubio",
+    "label": "Marco Rubio, US Secretary of State"
+   }
+  },
+  {
+   "at": "Washington",
+   "cam": [
+    -77.04,
+    38.9,
+    6
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.03,
+      38.9
+     ],
+     "label": "US Treasury",
+     "sub": "Washington, D.C."
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "2 Dec 2026",
+    "headline": "10-year Treasury yield holds above 5% as traders look ahead to jobs data",
+    "number": "5%",
+    "number_sub": "10-year US yield",
+    "label": "Money is expensive everywhere"
+   }
+  },
+  {
+   "at": "Europe's",
+   "cam": [
+    10,
+    49,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "gold"
+    },
+    {
+     "name": "France",
+     "fill": "gold"
+    },
+    {
+     "name": "Italy",
+     "fill": "gold"
+    },
+    {
+     "name": "Spain",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      8.68,
+      50.11
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      8.68,
+      50.11
+     ],
+     "label": "Euro zone",
+     "sub": "rate hike looms",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "1 Dec 2026",
+    "headline": "Euro zone inflation eases from three-year high — but rate hike still looms",
+    "label": "Energy shock tied to the war"
+   }
+  },
+  {
+   "at": "mortgage",
+   "cam": [
+    -2,
+    54,
+    4
+   ],
+   "flags": [
+    "uk"
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      -0.13,
+      51.51
+     ]
+    }
+   ],
+   "view": "Your mortgage and heating bill sit downstream of Moscow."
+  },
+  {
+   "at": "bet?",
+   "cam": [
+    37.62,
+    55.75,
+    3
+   ],
+   "face": "Vladimir Putin",
+   "flags": [
+    "ru"
+   ],
+   "view": "My bet: a squeezed budget pushes Putin toward a deal by spring."
+  },
+  {
+   "at": "wrong",
+   "cam": [
+    37.62,
+    55.75,
+    3
+   ],
+   "view": "I'm wrong if his borrowing gets cheaper."
+  },
+  {
+   "at": "running",
+   "cam": [
+    30,
+    50,
+    1.3
+   ],
+   "face": "Vladimir Putin",
+   "question": "Is Putin running out of money, or can he outlast everyone?"
+  }
+ ]
+}
