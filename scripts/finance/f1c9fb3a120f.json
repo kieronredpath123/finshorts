@@ -1,0 +1,266 @@
+{
+ "id": "f1c9fb3a120f",
+ "source": "CNBC",
+ "headline": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
+ "url": "https://www.cnbc.com/2026/12/02/warren-buffett-berkshire-japan-trading-houses-.html",
+ "format": "explainer",
+ "title_card": "How did Warren Buffett turn Japan into $20 billion?",
+ "hook_type": "name_number",
+ "analysis_type": "myth",
+ "script": "Warren Buffett just turned Japan into twenty billion dollars. He bought in when everyone else ran away. And the real lesson isn't about Japan at all. Berkshire Hathaway built stakes in five Japanese trading houses. Giant old conglomerates that trade everything from oil to food to metals. The paper gain now? Nearly one hundred and thirty percent, before dividends. So every dollar Berkshire put in has more than doubled. Here's why almost nobody else did it. Japan's stock market peaked in nineteen eighty nine. Then it spent more than three decades below that high. A whole generation of investors learned one rule. Don't bother with Japan. That's exactly the kind of crowd Buffett loved to bet against. Cheap, boring, unloved companies paying steady dividends. Most people will read this as luck, or a hot Japan tip. I think it's neither. It's the most Buffett trade ever made. No AI hype, no story stock, just patience. Compare that with today. Money is piling into a handful of AI giants. Everyone seems to own the same few names. Call me cynical, but that feels more like Japan in nineteen eighty nine than the bargain Buffett found. And your money? A global tracker fund already holds some Japan. Just a small slice, because the market forgot about it. So was Buffett a genius, or just the only one patient enough to wait?",
+ "scenes": [
+  {
+   "type": "portrait",
+   "person": "Warren Buffett",
+   "name": "WARREN BUFFETT",
+   "sub": "Berkshire Hathaway",
+   "events": [
+    {
+     "at": "ran",
+     "stamp": "WENT AGAINST THE CROWD"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "at": "twenty",
+   "value": "$20B",
+   "label": "JAPAN TRIUMPH",
+   "sub": "THE BET NOBODY WANTED",
+   "color": "green"
+  },
+  {
+   "type": "view",
+   "at": "real",
+   "cards": [
+    "IT'S JAPAN",
+    "IT'S SOMETHING ELSE"
+   ],
+   "events": [
+    {
+     "at": "isn't"
+    },
+    {
+     "at": "all."
+    }
+   ]
+  },
+  {
+   "type": "logo",
+   "at": "Berkshire",
+   "company": "Berkshire Hathaway",
+   "name": "BERKSHIRE",
+   "sub": "Buffett's company",
+   "ticker": "BRK",
+   "events": [
+    {
+     "at": "five",
+     "badge": "5 TRADING HOUSES",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "type": "icons",
+   "at": "conglomerates",
+   "heading": "THEY TRADE",
+   "items": [
+    {
+     "icon": "barrel",
+     "label": "OIL",
+     "at": "oil"
+    },
+    {
+     "icon": "cart",
+     "label": "FOOD",
+     "at": "food"
+    },
+    {
+     "icon": "factory",
+     "label": "METALS",
+     "at": "metals."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "at": "paper",
+   "value": "+130%",
+   "label": "PAPER GAIN",
+   "sub": "BEFORE DIVIDENDS"
+  },
+  {
+   "type": "chart",
+   "at": "every",
+   "label": "EACH DOLLAR PUT IN",
+   "move": "+130%",
+   "dir": "up",
+   "events": [
+    {
+     "at": "doubled.",
+     "label": "MORE THAN DOUBLED"
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "at": "peaked",
+   "years": [
+    1989,
+    2024
+   ],
+   "label": "JAPAN'S LOST DECADES",
+   "events": [
+    {
+     "at": "decades",
+     "stamp": "STUCK"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "at": "generation",
+   "heading": "THE RULE",
+   "items": [
+    {
+     "text": "DON'T BOTHER",
+     "at": "Don't"
+    },
+    {
+     "text": "WITH JAPAN",
+     "at": "Japan."
+    }
+   ]
+  },
+  {
+   "type": "icons",
+   "at": "Cheap,",
+   "heading": "BUFFETT'S RECIPE",
+   "items": [
+    {
+     "icon": "coin",
+     "label": "CHEAP",
+     "at": "Cheap,"
+    },
+    {
+     "icon": "clock",
+     "label": "BORING",
+     "at": "boring,"
+    },
+    {
+     "icon": "cash",
+     "label": "DIVIDENDS",
+     "at": "dividends."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "at": "luck,",
+   "cards": [
+    "LUCK OR A HOT TIP",
+    "PATIENCE"
+   ],
+   "events": [
+    {
+     "at": "neither."
+    },
+    {
+     "at": "patience."
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "at": "piling",
+   "from": "EVERYONE'S MONEY",
+   "to": "AI GIANTS",
+   "from_icon": "people",
+   "to_icon": "robot"
+  },
+  {
+   "type": "wobble",
+   "at": "cynical,",
+   "label": "AI CROWD = JAPAN 1989?"
+  },
+  {
+   "type": "coins",
+   "at": "tracker",
+   "label": "YOUR GLOBAL TRACKER",
+   "color": "blue",
+   "events": [
+    {
+     "at": "slice,",
+     "label": "A SMALL SLICE OF JAPAN"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "at": "genius,",
+   "person": "Warren Buffett",
+   "lines": [
+    "GENIUS?",
+    "OR JUST PATIENT?"
+   ]
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Warren Buffett",
+   "type": "person",
+   "at": "Warren"
+  },
+  {
+   "q": "Tokyo Stock Exchange",
+   "type": "place",
+   "at": "Japan"
+  },
+  {
+   "q": "Berkshire Hathaway",
+   "type": "entity",
+   "at": "Berkshire"
+  },
+  {
+   "q": "Mitsubishi Corporation headquarters Tokyo",
+   "type": "entity",
+   "at": "trading"
+  },
+  {
+   "q": "oil tanker",
+   "type": "thing",
+   "at": "oil"
+  },
+  {
+   "q": "Nikkei stock board",
+   "type": "thing",
+   "at": "market"
+  },
+  {
+   "q": "dollar bills stack",
+   "type": "thing",
+   "at": "dividends."
+  },
+  {
+   "q": "computer chip",
+   "type": "thing",
+   "at": "AI"
+  },
+  {
+   "q": "piggy bank coins",
+   "type": "thing",
+   "at": "tracker"
+  }
+ ],
+ "yt_title": "Warren Buffett's Japan bet nobody wanted made $20bn",
+ "caption": "Buffett bought five Japanese trading houses when nobody cared about Japan. Now it's a $20bn win",
+ "description": "Berkshire's stakes in five Japanese trading houses are up nearly 130% on paper, before dividends.\nEveryone gave up on Japan after 1989 and that was the whole point. Genius or just patient enough to wait?",
+ "hashtags": [
+  "warrenbuffett",
+  "berkshirehathaway",
+  "japan",
+  "investing",
+  "stocks",
+  "business"
+ ]
+}
