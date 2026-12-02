@@ -51,7 +51,9 @@ def post(vid, channel_name, visibility=None, platforms=None):
         ("youtube_title", meta["youtube_title"][:100]),
         ("youtube_description", f"{meta.get('description') or meta['caption']}\n\n"
                                 f"Story via {meta.get('source')}. Not financial advice.\n"
-                                + (("Photos: " + "; ".join(meta["credits"]) + ", via Wikimedia Commons.\n") if meta.get("credits") else "")
+                                + (("Photos: " + "; ".join(c for c in meta["credits"] if "Solar System Scope" not in c)
+                                    + ", via Wikimedia Commons.\n") if any("Solar System Scope" not in c for c in meta.get("credits") or []) else "")
+                                + "".join(c + ".\n" for c in meta.get("credits") or [] if "Solar System Scope" in c)
                                 + "\n"
                                 + " ".join("#" + h for h in meta.get("hashtags", []))),
         ("privacyStatus", "public" if public else "private"),

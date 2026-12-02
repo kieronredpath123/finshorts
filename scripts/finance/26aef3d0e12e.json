@@ -1,0 +1,401 @@
+{
+ "id": "26aef3d0e12e",
+ "source": "The Guardian",
+ "headline": "Warren Buffett, famed investor and philanthropist, dies aged 96",
+ "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
+ "format": "newsglobe",
+ "title_card": "Warren Buffett is gone. What happens to Berkshire now?",
+ "yt_title": "Warren Buffett has died at 96. What happens to Berkshire now?",
+ "caption": "The Oracle of Omaha is gone. Will Berkshire ever be the same?",
+ "description": "Warren Buffett has died at 96, Berkshire Hathaway said. From Omaha to Japan and BYD, the trades and the trust that made him, and what happens to Berkshire now that Greg Abel and Howard Buffett are in charge. Will it ever be the same without him? Tell me below.\n\nSources: The Guardian, FT, BBC, CNBC, Bloomberg (via Fortune), AP.",
+ "hashtags": [
+  "warrenbuffett",
+  "berkshirehathaway",
+  "investing",
+  "stocks",
+  "omaha"
+ ],
+ "script": "Warren Buffett has died at ninety six. Berkshire Hathaway says he died peacefully on Tuesday. And his whole story starts right here, in Omaha, Nebraska. The Oracle of Omaha never moved to Wall Street. He ran Berkshire from this one city for more than fifty years, and built it into one of the biggest companies in America. Bloomberg puts his fortune at about one hundred and sixty billion dollars. And he pledged to give ninety nine percent of it away. Days before he died, his Thanksgiving letter gave away another five and a half billion. His last great trade was on the other side of the world. In Japan, he bought into five old trading houses when nobody wanted them. The paper gain? Nearly one hundred and thirty percent. In China, an early bet on the carmaker BYD paid off too. From Seattle, Bill Gates paid tribute to his friend. From New York, Jamie Dimon did the same. So what happens to your money now? Berkshire is already run by Greg Abel, and his son Howard took over as chairman in September. Here's my view. The company won't wobble because he's gone. The plan has been in place for years. But nobody else on Earth gets the trust Buffett had, and that trust was worth billions. So will Berkshire ever be the same without him?",
+ "intro": {
+  "top": "Warren Buffett",
+  "big": [
+   [
+    "1930",
+    "red"
+   ],
+   [
+    "– 2026",
+    "white"
+   ]
+  ],
+  "sub": "The Oracle of Omaha",
+  "face": "Warren Buffett",
+  "face_label": "Dies at 96"
+ },
+ "beats": [
+  {
+   "cam": [
+    -98,
+    28,
+    1.8
+   ]
+  },
+  {
+   "at": "Berkshire",
+   "cam": [
+    -96,
+    39,
+    2.2
+   ],
+   "face": "Warren Buffett",
+   "flags": [
+    "us"
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "1 Dec 2026",
+    "headline": "Warren Buffett, famed investor and philanthropist, dies aged 96",
+    "photo": "Warren Buffett",
+    "label": "Warren Buffett, Berkshire Hathaway"
+   }
+  },
+  {
+   "at": "here,",
+   "cam": [
+    -96.5,
+    41.5,
+    9.0
+   ],
+   "face": "Warren Buffett",
+   "borders": "states",
+   "areas": [
+    {
+     "name": "Nebraska",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "at": "Omaha,",
+     "ll": [
+      -95.94,
+      41.26
+     ],
+     "label": "Berkshire HQ",
+     "sub": "Omaha, Nebraska"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "2 Dec 2026",
+    "headline": "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
+    "number": "50+ YEARS",
+    "number_sub": "running Berkshire from Omaha",
+    "label": "Omaha, Nebraska"
+   }
+  },
+  {
+   "at": "Bloomberg",
+   "cam": [
+    -96,
+    40,
+    4.0
+   ],
+   "face": "Warren Buffett",
+   "borders": "states",
+   "pins": [
+    {
+     "ll": [
+      -95.94,
+      41.26
+     ],
+     "label": "Omaha"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "2 Dec 2026",
+    "headline": "Warren Buffett, America’s legendary investor, dies at 96",
+    "number": "$160B",
+    "number_sub": "fortune, per Bloomberg",
+    "label": "Bloomberg Billionaires Index"
+   }
+  },
+  {
+   "at": "pledged",
+   "cam": [
+    -96,
+    40,
+    4.0
+   ],
+   "face": "Warren Buffett",
+   "borders": "states",
+   "pins": [
+    {
+     "ll": [
+      -95.94,
+      41.26
+     ],
+     "label": "Omaha"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "2 Dec 2026",
+    "headline": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+    "number": "99%",
+    "number_sub": "pledged to charity",
+    "label": "The Giving Pledge"
+   }
+  },
+  {
+   "at": "Thanksgiving",
+   "cam": [
+    -96,
+    40,
+    4.0
+   ],
+   "face": "Warren Buffett",
+   "borders": "states",
+   "pins": [
+    {
+     "ll": [
+      -95.94,
+      41.26
+     ],
+     "label": "Omaha"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "Nov 2026",
+    "headline": "Warren Buffett donates $5.5 billion, says kindness 'compounds' in Thanksgiving letter",
+    "number": "$5.5B",
+    "number_sub": "given away days before",
+    "label": "Thanksgiving letter"
+   }
+  },
+  {
+   "at": "Japan,",
+   "cam": [
+    139,
+    36,
+    3.6
+   ],
+   "flags": [
+    "jp"
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      139.69,
+      35.69
+     ],
+     "label": "Tokyo",
+     "sub": "5 trading houses"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "2 Dec 2026",
+    "headline": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
+    "number": "+130%",
+    "number_sub": "paper gain, before dividends",
+    "label": "Berkshire's Japan bet"
+   }
+  },
+  {
+   "at": "China,",
+   "cam": [
+    110,
+    31,
+    2.4
+   ],
+   "flags": [
+    "cn"
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      114.06,
+      22.54
+     ],
+     "label": "BYD",
+     "sub": "Shenzhen"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "2 Dec 2026",
+    "headline": "How Buffett called Japan’s rally and BYD’s rise",
+    "logo": "BYD Auto",
+    "label": "BYD"
+   }
+  },
+  {
+   "at": "Seattle,",
+   "cam": [
+    -100,
+    42,
+    2.2
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.33,
+      47.61
+     ],
+     "label": "Seattle"
+    },
+    {
+     "ll": [
+      -95.94,
+      41.26
+     ],
+     "label": "Omaha"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.33,
+      47.61
+     ],
+     "to": [
+      -95.94,
+      41.26
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "2 Dec 2026",
+    "headline": "Industry titans from Jamie Dimon to Bill Gates remember Buffett",
+    "photo": "Bill Gates",
+    "label": "Bill Gates"
+   }
+  },
+  {
+   "at": "York,",
+   "cam": [
+    -88,
+    41,
+    2.6
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "New York",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -95.94,
+      41.26
+     ],
+     "label": "Omaha",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -74.01,
+      40.71
+     ],
+     "to": [
+      -95.94,
+      41.26
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "2 Dec 2026",
+    "headline": "Industry titans from Jamie Dimon to Bill Gates remember Buffett",
+    "photo": "Jamie Dimon",
+    "label": "Jamie Dimon, JPMorgan"
+   }
+  },
+  {
+   "at": "Abel,",
+   "cam": [
+    -96,
+    40,
+    4.0
+   ],
+   "face": "Warren Buffett",
+   "borders": "states",
+   "pins": [
+    {
+     "ll": [
+      -95.94,
+      41.26
+     ],
+     "label": "Berkshire HQ",
+     "sub": "Omaha"
+    }
+   ],
+   "card": {
+    "source": "AP",
+    "date": "18 Sep 2026",
+    "headline": "Warren Buffett steps down as Berkshire Hathaway chairman, a post he has held since 1970",
+    "photo": "Greg Abel",
+    "label": "Greg Abel, Berkshire CEO"
+   }
+  },
+  {
+   "at": "view.",
+   "cam": [
+    -96,
+    40,
+    1.6
+   ],
+   "view": "The company won't wobble. The plan has been in place for years."
+  },
+  {
+   "at": "nobody",
+   "cam": [
+    -96,
+    40,
+    1.2
+   ],
+   "face": "Warren Buffett",
+   "view": "But nobody else gets the trust Buffett had."
+  },
+  {
+   "at": "will",
+   "cam": [
+    -60,
+    30,
+    1.0
+   ],
+   "question": "Will Berkshire ever be the same without him?"
+  }
+ ],
+ "slot_date": "2026-12-02",
+ "slot": 15,
+ "hook_type": "name_number",
+ "analysis_type": "prediction"
+}
