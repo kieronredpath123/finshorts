@@ -614,6 +614,8 @@ def render(script_path, channel_name):
         not str(script_path).startswith("previews") and not os.environ.get("REPOST_ID")
     if fmt == "standard" and new_script:
         fmt = "explainer"   # a new script that forgot the format still gets the default style, never the old photos
+    if fmt == "newsglobe":   # trial (2 Dec 2026): satellite globe + headline cards, from Kieron's reel
+        return render_explainer(sc, ch, channel_name, words, dur, work, style="newsglobe")
     if fmt == "explainer" or sc.get("scenes"):   # the default style since 2026-11-30 (Kieron: "keep it like this")
         if not sc.get("scenes"):
             from .explainer import auto_scenes
@@ -1116,14 +1118,16 @@ def render_whiteboard(sc, ch, channel_name, words, dur, work):
     return out_mp4
 
 
-def render_explainer(sc, ch, channel_name, words, dur, work):
+def render_explainer(sc, ch, channel_name, words, dur, work, style="explainer"):
     """Explainer animation: every frame drawn by explainer.Explainer (motion graphics + real face photos),
     full screen (no split game), original music bed + sound effects on the scene cuts and stamps."""
-    from . import explainer
+    import importlib
+    mod = importlib.import_module(f".{style}", __package__)
     vid = sc["id"]
-    print(f"[{vid}] explainer: building scenes…")
-    ex, credits = explainer.build(sc, words, dur, fetch=not os.environ.get("FINSHORTS_NO_FETCH"))
-    print(f"[{vid}] {len(ex.scenes)} scenes at: " + ", ".join(f"{s.start:.1f}" for s in ex.scenes))
+    print(f"[{vid}] {style}: building scenes…")
+    ex, credits = mod.build(sc, words, dur, fetch=not os.environ.get("FINSHORTS_NO_FETCH"))
+    parts = getattr(ex, "scenes", None) or getattr(ex, "beats", [])
+    print(f"[{vid}] {len(parts)} scenes at: " + ", ".join(f"{s.start:.1f}" for s in parts))
     out_mp4 = OUT / f"{vid}.mp4"
     cuts, pops, hits = ex.events()
     mpath, spath = sound.build(vid, dur, OUT, callouts=pops, punches=hits)
@@ -1151,7 +1155,7 @@ def render_explainer(sc, ch, channel_name, words, dur, work):
                     f"fps={8 / dur:.4f},scale=200:-1,tile=8x1", "-frames:v", "1", "-q:v", "4",
                     str(OUT / f"{vid}_preview.jpg")], check=False)
     global ST
-    ST = {"name": "explainer"}
-    finish(sc, ch, channel_name, dur, credits, "explainer")
+    ST = {"name": style}
+    finish(sc, ch, channel_name, dur, credits, style)
     print(f"[{vid}] done -> {out_mp4}")
     return out_mp4
