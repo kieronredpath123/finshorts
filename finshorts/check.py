@@ -55,6 +55,7 @@ def trump_led(sc):
     """A video whose main face is Trump: visuals[0] is Trump or the title card leads with him."""
     v0 = (sc.get("visuals") or [{}])[0]
     q = (v0.get("q", "") if isinstance(v0, dict) else str(v0)).lower()
+    q += " " + str((sc.get("intro") or {}).get("face", "")).lower()     # news-globe style: the intro face
     return "trump" in q or "trump" in " ".join(_words(sc.get("title_card", ""))[:4])
 
 
@@ -234,6 +235,95 @@ def check_scenes(sc, ch, low):
     return errors, warns
 
 
+def check_beats(sc, ch, low):
+    """News-globe style (default since 2 Dec 2026, Kieron: "Try make the videos like this. It looks much better")."""
+    errors, warns = [], []
+    if sc.get("format") != "newsglobe":
+        return errors, warns
+    beats = sc.get("beats")
+    if not isinstance(beats, list) or not beats:
+        return ["format newsglobe needs an \"intro\" and a \"beats\" list (SCRIPT_GUIDE.md \"News globe\")"], warns
+    from .newsglobe import FLAG_NAMES, shape
+    words = low.replace("’", "'").split()
+    n = len(beats)
+    lo = 7 if sc.get("length") == 40 else 10
+    if n < lo:
+        errors.append(f"{n} beats; use at least {lo} so the globe moves every few seconds (aim 11-16)")
+    if n > 22:
+        errors.append(f"{n} beats; keep it to 22 or fewer")
+    intro = sc.get("intro") or {}
+    if not intro.get("face"):
+        errors.append("intro needs \"face\": \"<full name>\" (face-first opening: the famous person's photo on frame one)")
+    if not intro.get("big"):
+        errors.append("intro needs a \"big\" title line, e.g. [[\"1930\", \"red\"], [\"- 2026\", \"white\"]]")
+    if not (beats[-1] or {}).get("question"):
+        warns.append("end on a beat with \"question\": the pick-a-side comment question")
+    # every headline card must be a real headline as published (from the feed), never written by us
+    known = {sc.get("headline", "")}
+    for f in ("candidates.json", "used.json"):
+        for c in read_json(state_dir(ch) / f, []):
+            if isinstance(c, dict) and c.get("headline"):
+                known.add(c["headline"])
+    known |= set(sc.get("extra_headlines") or [])
+    canon = lambda h: re.sub(r"[^a-z0-9]", "", str(h).lower().replace("’", "'"))
+    known_c = {canon(h) for h in known if h}
+    cand = next((c for c in read_json(state_dir(ch) / "candidates.json", []) if c.get("id") == sc.get("id")), None)
+    src = f"{sc.get('headline', '')} {sc.get('summary', '')} " + (f"{cand.get('headline', '')} {cand.get('summary', '')}" if cand else "")
+    pos, cams = 0, set()
+    for k, b in enumerate(beats):
+        tag = f"beat {k + 1}"
+        if not isinstance(b, dict):
+            errors.append(f"{tag} must be an object")
+            continue
+        if k:
+            j = _spoken_order(words, b.get("at"), pos)
+            if not b.get("at"):
+                errors.append(f"{tag}: missing `at` (the spoken word where it starts)")
+            elif j is None:
+                errors.append(f"{tag}: `at` word \"{b['at']}\" isn't spoken after the previous beat's word")
+            else:
+                pos = j + 1
+        cam = b.get("cam")
+        if cam is not None:
+            ok = isinstance(cam, list) and len(cam) == 3 and all(isinstance(v, (int, float)) for v in cam)
+            if not ok or not (-180 <= cam[0] <= 180 and -80 <= cam[1] <= 80 and 0.8 <= cam[2] <= 12):
+                errors.append(f"{tag}: cam must be [lon, lat, zoom] with zoom 0.8-12 (1 globe, 2 continent, 4 country, 7-9 a US state)")
+            else:
+                cams.add(tuple(cam))
+        elif not b.get("areas") and k:
+            warns.append(f"{tag}: no cam and no areas; the camera stays where it was")
+        for a in b.get("areas") or []:
+            if not isinstance(a, dict) or not shape(a.get("name", "")):
+                errors.append(f"{tag}: area `{a.get('name') if isinstance(a, dict) else a}` isn't a country/US state name the map knows "
+                              "(Natural Earth names, e.g. \"United States of America\", \"Libya\", \"Nebraska\")")
+            elif str(a.get("fill", "red")).startswith("flag:") and a["fill"][5:] not in FLAG_NAMES:
+                errors.append(f"{tag}: flag fill `{a['fill']}` unknown; use one of {sorted('flag:' + c for c in FLAG_NAMES)} or red/blue/gold")
+        for p in b.get("pins") or []:
+            ll = p.get("ll") if isinstance(p, dict) else None
+            if not (isinstance(ll, list) and len(ll) == 2 and -180 <= ll[0] <= 180 and -90 <= ll[1] <= 90):
+                errors.append(f"{tag}: pin needs \"ll\": [lon, lat] (longitude first)")
+        for a in b.get("arcs") or []:
+            if not (isinstance(a, dict) and isinstance(a.get("from"), list) and isinstance(a.get("to"), list)):
+                errors.append(f"{tag}: arc needs \"from\" and \"to\" as [lon, lat]")
+        for f in b.get("flags") or []:
+            if f not in FLAG_NAMES:
+                errors.append(f"{tag}: flag `{f}` unknown; drawn flags: {sorted(FLAG_NAMES)}")
+        card = b.get("card")
+        if card:
+            if not card.get("source") or not card.get("headline"):
+                errors.append(f"{tag}: card needs `source` and `headline`")
+            elif canon(card["headline"]) not in known_c:
+                errors.append(f"{tag}: card headline isn't a real headline from candidates.json/used.json. Copy one word "
+                              "for word (any outlet covering this story), or drop the card")
+            if card.get("number") and not sc.get("figures_source"):
+                miss = _figures(card["number"]) - _figures(src + " " + card.get("headline", ""))
+                if miss:
+                    errors.append(f"{tag}: number \"{card['number']}\" isn't in the story's headline/summary or the card's headline")
+    if len(cams) < 3:
+        warns.append(f"only {len(cams)} different camera positions; fly to each place the narration names")
+    return errors, warns
+
+
 def check(path, ch="finance"):
     errors, warns = [], []
     try:
@@ -242,6 +332,8 @@ def check(path, ch="finance"):
         return [f"not valid JSON: {e}"], []
 
     for f in REQUIRED:
+        if f == "visuals" and sc.get("format") == "newsglobe":
+            continue   # the globe style draws its own pictures from "beats"
         if not sc.get(f):
             errors.append(f"missing field `{f}`")
     if sc.get("format") == "asmr":
@@ -249,11 +341,11 @@ def check(path, ch="finance"):
 
     if sc.get("format") == "whiteboard":
         errors.append("whiteboard style is stopped (no views): remove \"format\": \"whiteboard\"")
-    # Kieron 2026-11-30 (after the Spain video): "Keep the video style like this from now on". Every new video is an
-    # animated explainer; the photo style and the split-screen game are retired.
-    if sc.get("format") != "explainer":
-        errors.append("every video is an animated explainer now: add \"format\": \"explainer\" and a \"scenes\" list "
-                      "(SCRIPT_GUIDE.md \"Animated explainer\")")
+    # Kieron 2026-12-02 (after the Buffett globe sample): "Try make the videos like this. It looks much better".
+    # Every new video is a news-globe video; the animated explainer, photo style and split-screen game are retired.
+    if sc.get("format") != "newsglobe":
+        errors.append("every video is a news-globe video now: add \"format\": \"newsglobe\", an \"intro\" and a "
+                      "\"beats\" list (SCRIPT_GUIDE.md \"News globe\")")
     if sc.get("split"):
         errors.append("the split-screen game is retired (Kieron 30 Nov): remove \"split\"")
     # whiteboard board scenes (SCRIPT_GUIDE "Whiteboard style")
@@ -303,6 +395,9 @@ def check(path, ch="finance"):
         if p in low:
             errors.append(f"retired stock phrase \"{p}\": say it a fresh way")
     e2, w2 = check_scenes(sc, ch, low)
+    errors += e2
+    warns += w2
+    e2, w2 = check_beats(sc, ch, low)
     errors += e2
     warns += w2
     e2, w2 = check_quotes(dict(sc, quotes=(sc.get("quotes") or []) + [x for x in sc.get("scenes") or []

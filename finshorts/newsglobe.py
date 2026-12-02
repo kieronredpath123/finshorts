@@ -38,6 +38,8 @@ INK = (14, 16, 22)
 FILLS = {"red": RED, "blue": BLUE, "gold": GOLD, "white": WHITE}
 
 FOCUS_X, FOCUS_Y = 540, 560        # the camera target sits here (upper half; cards live below)
+TALK_Y, TALK_R = 1060, 820          # intro / view / question beats: globe lower and bigger (Kieron 2 Dec: no black
+                                    # void at the bottom during the talking parts)
 CAP_Y = 300                        # one-line caption (clear of the TikTok/YouTube top bar)
 CARD_W = 720
 CARD_Y = 820                       # headline card top
@@ -166,6 +168,24 @@ def flag_img(code, w=150, h=96):
         star(W2 * 0.17, H2 * 0.27, H2 * 0.16)
         for (x, y) in ((0.33, 0.1), (0.4, 0.2), (0.4, 0.35), (0.33, 0.45)):
             star(W2 * x, H2 * y, H2 * 0.05, 20)
+    elif code in ("ru", "ua"):
+        bands = [WHITE, (0, 57, 166), (213, 43, 30)] if code == "ru" else [(0, 87, 183), (255, 215, 0)]
+        for i, c in enumerate(bands):
+            d.rectangle((0, i * H2 / len(bands), W2, (i + 1) * H2 / len(bands)), fill=c)
+    elif code == "ly":
+        d.rectangle((0, 0, W2, H2 / 4), fill=(231, 0, 19))
+        d.rectangle((0, H2 / 4, W2, H2 * 3 / 4), fill=(0, 0, 0))
+        d.rectangle((0, H2 * 3 / 4, W2, H2), fill=(35, 158, 70))
+        r = H2 * 0.17
+        d.ellipse((W2 / 2 - r * 1.1, H2 / 2 - r, W2 / 2 + r * 0.9, H2 / 2 + r), fill=WHITE)
+        d.ellipse((W2 / 2 - r * 0.75, H2 / 2 - r * 0.8, W2 / 2 + r * 1.05, H2 / 2 + r * 0.8), fill=(0, 0, 0))
+        cx, cy, R = W2 / 2 + r * 0.75, H2 / 2, r * 0.5
+        pts = []
+        for k in range(10):
+            a = math.radians(-90 + k * 36)
+            rr = R if k % 2 == 0 else R * 0.4
+            pts.append((cx + rr * math.cos(a), cy + rr * math.sin(a)))
+        d.polygon(pts, fill=WHITE)
     elif code == "uk":
         d.rectangle((0, 0, W2, H2), fill=(1, 33, 105))
         for wdt, colr in ((H2 * 0.2, WHITE), (H2 * 0.07, (200, 16, 46))):
@@ -182,7 +202,8 @@ def flag_img(code, w=150, h=96):
     return out
 
 
-FLAG_NAMES = {"us": "UNITED STATES", "jp": "JAPAN", "cn": "CHINA", "uk": "UNITED KINGDOM"}
+FLAG_NAMES = {"us": "UNITED STATES", "jp": "JAPAN", "cn": "CHINA", "uk": "UNITED KINGDOM", "ru": "RUSSIA",
+              "ua": "UKRAINE", "ly": "LIBYA"}
 
 
 # ---------- geography ----------
@@ -239,19 +260,20 @@ def earth():
 
 def project(lon, lat, cam):
     """Orthographic projection -> (x, y, visible) arrays in screen px."""
-    lon0, lat0, R = cam
+    lon0, lat0, R = cam[:3]
+    fy = cam[3] if len(cam) > 3 else FOCUS_Y
     lon, lat = np.radians(lon), np.radians(lat)
     l0, p0 = math.radians(lon0), math.radians(lat0)
     cosc = math.sin(p0) * np.sin(lat) + math.cos(p0) * np.cos(lat) * np.cos(lon - l0)
     x = FOCUS_X + R * np.cos(lat) * np.sin(lon - l0)
-    y = FOCUS_Y - R * (math.cos(p0) * np.sin(lat) - math.sin(p0) * np.cos(lat) * np.cos(lon - l0))
+    y = fy - R * (math.cos(p0) * np.sin(lat) - math.sin(p0) * np.cos(lat) * np.cos(lon - l0))
     return x, y, cosc > 0
 
 
-@lru_cache(maxsize=1)
-def _grid():
+@lru_cache(maxsize=4)
+def _grid(fy=FOCUS_Y):
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
-    return xx - FOCUS_X, FOCUS_Y - yy
+    return xx - FOCUS_X, fy - yy
 
 
 @lru_cache(maxsize=1)
@@ -267,8 +289,9 @@ def space():
 
 def render_globe(cam):
     """The satellite globe for one camera (lon, lat, radius px) as an RGB uint8 array (bilinear sampling)."""
-    lon0, lat0, R = cam
-    gx, gy = _grid()
+    lon0, lat0, R = cam[:3]
+    fy = cam[3] if len(cam) > 3 else FOCUS_Y
+    gx, gy = _grid(int(round(fy)))
     u, v = gx / R, gy / R
     rho2 = u * u + v * v
     inside = rho2 < 1.0
@@ -311,9 +334,11 @@ def shade_layer():
     return Image.fromarray(im, "RGBA")
 
 
-def cam_px(c):
-    lon, lat, z = c
-    return (float(lon), float(lat), BASE_R * float(z))
+def cam_px(c, talk=False):
+    lon, lat, z = c[:3]
+    if talk:
+        return (float(lon), float(lat), max(BASE_R * float(z), TALK_R), float(TALK_Y))
+    return (float(lon), float(lat), BASE_R * float(z), float(FOCUS_Y))
 
 
 def fly(a, b, k):
@@ -325,7 +350,7 @@ def fly(a, b, k):
     la, lb = math.log(a[2]), math.log(b[2])
     dist = math.hypot(dl, b[1] - a[1])
     pull = min(1.6, dist / 45.0) * math.sin(math.pi * k)
-    return (lon, lat, math.exp(la + (lb - la) * k - pull))
+    return (lon, lat, math.exp(la + (lb - la) * k - pull), a[3] + (b[3] - a[3]) * k)
 
 
 # ---------- map overlays ----------
@@ -527,7 +552,7 @@ def headline_card(source, date, headline, prog):
     return im
 
 
-def media_card(kind, key, label, photo=None, sub=""):
+def media_card(kind, key, label, photo=None, sub="", focus=None):
     """Dark card under the headline: a real photo, a logo or a big number, with a small red-dot label."""
     pad = 22
     body_h = 400
@@ -546,8 +571,10 @@ def media_card(kind, key, label, photo=None, sub=""):
             cw, chh = int(ih * a), ih
         else:
             cw, chh = iw, int(iw / a)
-        x0 = (iw - cw) // 2
-        y0 = max(0, min(int(ih * 0.08), ih - chh))
+        z = float(focus[2]) if focus and len(focus) > 2 else 1.0     # optional [fx, fy, zoom] to frame one person
+        cw, chh = int(cw / z), int(chh / z)
+        x0 = int(focus[0] * (iw - cw)) if focus else (iw - cw) // 2
+        y0 = int(focus[1] * (ih - chh)) if focus else max(0, min(int(ih * 0.08), ih - chh))
         ph = photo.convert("RGB").crop((x0, y0, x0 + cw, y0 + chh)).resize((bw, bh), Image.LANCZOS)
         m = Image.new("L", (bw, bh), 0)
         ImageDraw.Draw(m).rounded_rectangle((0, 0, bw - 1, bh - 1), 10, fill=255)
@@ -661,7 +688,7 @@ class NewsGlobe:
             self.beats.append(b)
         self.starts = [b.start for b in self.beats]
         # seconds until the camera has landed (0 when a beat keeps the previous beat's camera)
-        self.settle = [0.0] + [FLY if self.beats[i].s.get("cam") != self.beats[i - 1].s.get("cam") else 0.0
+        self.settle = [0.0] + [FLY if self.target(i) != self.target(i - 1) else 0.0
                                for i in range(1, len(self.beats))]
         self.groups = caption_groups(words)
         self.gstart = np.array([words[g[0]]["s"] for g in self.groups])
@@ -679,14 +706,20 @@ class NewsGlobe:
 
     def cam_at(self, n, lt):
         b = self.beats[n]
-        target = cam_px(b.s.get("cam", [0, 20, 1]))
+        target = self.target(n)
         if n == 0:
             # intro: slow spin toward the first place
-            return (target[0] - 25 * (1 - ease(lt / max(0.5, b.end - b.start))), target[1], target[2])
+            return (target[0] - 25 * (1 - ease(lt / max(0.5, b.end - b.start))),) + target[1:]
         prev = self.cam_at(n - 1, self.beats[n - 1].end - self.beats[n - 1].start)
         if lt < FLY and prev != target:
             return fly(prev, target, lt / FLY)
         return target
+
+    def target(self, n):
+        s = self.beats[n].s
+        # pure talking beats only: a beat with pins/arcs/areas keeps its places up top, clear of the text
+        talk = n == 0 or (bool(s.get("view") or s.get("question")) and not (s.get("pins") or s.get("arcs") or s.get("areas")))
+        return cam_px(s.get("cam", [0, 20, 1]), talk=talk)
 
     def globe(self, cam):
         key = tuple(round(c, 3) for c in cam)
@@ -720,7 +753,7 @@ class NewsGlobe:
         z = 1.0 + 0.012 * hold
         if z > 1.0005:
             zw, zh = int(W * z), int(H * z)
-            ox, oy = int(FOCUS_X * (z - 1)), int(FOCUS_Y * (z - 1))
+            ox, oy = int(FOCUS_X * (z - 1)), int(cam[3] * (z - 1))
             geo = geo.resize((zw, zh), Image.BILINEAR).crop((ox, oy, ox + W, oy + H))
         geo.alpha_composite(shade_layer())
         base = geo
@@ -739,8 +772,13 @@ class NewsGlobe:
             paste(base, text_img(it["top"].upper(), 64, "Black", WHITE, 4, (0, 0, 0)), W / 2, y, 1.0, a)
         big = it.get("big") or []
         if big:
-            parts = [text_img(txt.upper(), 168, "Black", RED if c == "red" else WHITE, 6, (0, 0, 0)) for txt, c in big]
-            tw = sum(p.width for p in parts) + 18 * (len(parts) - 1)
+            size = 168
+            while True:     # shrink until the title fits the frame
+                parts = [text_img(txt.upper(), size, "Black", RED if c == "red" else WHITE, 6, (0, 0, 0)) for txt, c in big]
+                tw = sum(p.width for p in parts) + 18 * (len(parts) - 1)
+                if tw <= W - 80 or size <= 80:
+                    break
+                size -= 8
             x = W / 2 - tw / 2
             sc = 0.9 + 0.1 * ease_out(t / 0.4)
             for p in parts:
@@ -816,7 +854,7 @@ class NewsGlobe:
             ph = self.photos.get("p:" + card["photo"])
             if ph is None:
                 return None
-            return media_card("photo", card["photo"], label, ph)
+            return media_card("photo", card["photo"], label, ph, focus=card.get("focus"))
         if card.get("logo"):
             lg = self.photos.get("l:" + card["logo"])
             if lg is None:

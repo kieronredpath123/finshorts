@@ -1,0 +1,392 @@
+{
+ "id": "newsglobe-med",
+ "source": "FT",
+ "headline": "Russia and Ukraine’s shadow war in the Mediterranean",
+ "url": "https://www.ft.com/content/e1856f52-c546-4e3a-b7d9-59169351ee94",
+ "format": "newsglobe",
+ "opener": "statement",
+ "length": 60,
+ "figures_source": [
+  "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo",
+  "https://www.cbc.ca/news/world/ukraine-attack-russian-warship-libya-merkury-9.7432215",
+  "https://www.npr.org/2026/11/23/g-s1-155017/ukraine-attack-russian-warship-libya",
+  "https://www.nbcnews.com/world/russia/ukraine-strikes-russian-shadow-fleet-tanker-mediterranean-rcna250101",
+  "https://www.aljazeera.com/news/2026/3/4/russia-accuses-ukraine-of-drone-attack-as-gas-tanker-sinks-in-mediterranean",
+  "https://wtop.com/russia-ukraine-war-news/2026/04/ukrainian-forces-operating-in-libya-have-attacked-a-russian-tanker-officials-say/"
+ ],
+ "extra_headlines": [
+  "Ukraine blows up Russian warship in Libya's Benghazi naval base",
+  "Zelenskyy confirms Ukraine was behind attack on Russian warship off Libya",
+  "Ukraine strikes Russian 'shadow fleet' tanker in Mediterranean",
+  "Russia accuses Ukraine of drone attack as gas tanker sinks in Mediterranean",
+  "Ukrainian forces operating in Libya have attacked a Russian tanker, officials say",
+  "Russia and Ukraine’s shadow war in the Mediterranean"
+ ],
+ "title_card": "Ukraine just hit a Russian warship in Libya",
+ "yt_title": "Ukraine hit a Russian warship in Libya. Here's why",
+ "hook_type": "consequence",
+ "analysis_type": "ripple",
+ "caption": "The Russia-Ukraine war just showed up in Libya. Here's why your fuel bill should care.",
+ "description": "Ukraine hit a Russian warship inside Benghazi's naval base, and it's not the first Russian ship hit in the Mediterranean. Why Libya, and will this sea war end up on your fuel bill? Tell me below.\n\nSources: FT, BBC, CBC, NPR, NBC, Al Jazeera, AP.",
+ "hashtags": [
+  "ukraine",
+  "russia",
+  "libya",
+  "oil",
+  "shipping",
+  "mediterranean",
+  "news"
+ ],
+ "script": "Ukraine just hit a Russian warship more than a thousand miles from home. Not in the Black Sea. In Libya. The ship was inside the naval base at Benghazi, and President Zelenskyy has confirmed Ukraine was behind it. Libya's eastern government says the ship had stopped for fuel and supplies on its way home to Russia. And this isn't the first time. Last December, Ukraine struck a Russian shadow fleet tanker in the Mediterranean. In March, Russia accused Ukraine of a drone attack as a gas tanker sank. In April, officials said Ukrainian forces operating in Libya attacked another Russian tanker. So why Libya? Russia has backed the eastern commander Khalifa Haftar for years, and its ships use his ports. And that shadow fleet is how Russian oil keeps moving despite sanctions. Every tanker hit is a hit on the money paying for the war. Here's what it means for you. The Mediterranean carries a huge share of Europe's fuel. If insurers start pricing it like a war zone, shipping gets dearer, and that ends up in what you pay at the pump. Honestly? One strike won't move oil much. But a sea war creeping closer to Europe's coast is a risk I think markets are underpricing. So will this sea war end up on your fuel bill?",
+ "intro": {
+  "top": "Russia vs Ukraine",
+  "big": [
+   [
+    "SHADOW",
+    "red"
+   ],
+   [
+    "WAR",
+    "white"
+   ]
+  ],
+  "sub": "in the Mediterranean",
+  "face": "Volodymyr Zelenskyy",
+  "face_label": "Hit a Russian warship in Libya"
+ },
+ "beats": [
+  {
+   "cam": [
+    22,
+    40,
+    1.7
+   ]
+  },
+  {
+   "at": "Libya.",
+   "cam": [
+    18,
+    29,
+    3.4
+   ],
+   "flags": [
+    "ly"
+   ],
+   "areas": [
+    {
+     "name": "Libya",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      20.07,
+      32.12
+     ],
+     "label": "Benghazi",
+     "sub": "naval base"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "Nov 2026",
+    "headline": "Ukraine blows up Russian warship in Libya's Benghazi naval base"
+   }
+  },
+  {
+   "at": "Zelenskyy",
+   "cam": [
+    18,
+    29,
+    3.4
+   ],
+   "face": "Volodymyr Zelenskyy",
+   "flags": [
+    "ua"
+   ],
+   "areas": [
+    {
+     "name": "Libya",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      20.07,
+      32.12
+     ],
+     "label": "Benghazi"
+    }
+   ],
+   "card": {
+    "source": "CBC",
+    "date": "Nov 2026",
+    "headline": "Zelenskyy confirms Ukraine was behind attack on Russian warship off Libya",
+    "photo": "Volodymyr Zelenskyy",
+    "label": "President Zelenskyy"
+   }
+  },
+  {
+   "at": "eastern",
+   "cam": [
+    29,
+    39,
+    2.4
+   ],
+   "flags": [
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      20.07,
+      32.12
+     ],
+     "label": "Stopped for fuel",
+     "sub": "Benghazi"
+    },
+    {
+     "ll": [
+      38.5,
+      45.0
+     ],
+     "label": "Russia",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      20.07,
+      32.12
+     ],
+     "to": [
+      38.5,
+      45.0
+     ]
+    }
+   ]
+  },
+  {
+   "at": "December,",
+   "cam": [
+    20,
+    35,
+    3.0
+   ],
+   "pins": [
+    {
+     "ll": [
+      21.5,
+      34.0
+     ],
+     "label": "Dec 2025",
+     "sub": "shadow fleet tanker hit"
+    }
+   ],
+   "card": {
+    "source": "NBC News",
+    "date": "Dec 2025",
+    "headline": "Ukraine strikes Russian 'shadow fleet' tanker in Mediterranean"
+   }
+  },
+  {
+   "at": "March,",
+   "cam": [
+    20,
+    35,
+    3.0
+   ],
+   "pins": [
+    {
+     "ll": [
+      21.5,
+      34.0
+     ],
+     "label": "Dec 2025"
+    },
+    {
+     "ll": [
+      15.5,
+      34.3
+     ],
+     "label": "Mar 2026",
+     "sub": "gas tanker sinks",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "Al Jazeera",
+    "date": "4 Mar 2026",
+    "headline": "Russia accuses Ukraine of drone attack as gas tanker sinks in Mediterranean"
+   }
+  },
+  {
+   "at": "April,",
+   "cam": [
+    17,
+    31,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Libya",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      21.5,
+      34.0
+     ],
+     "label": "Dec 2025"
+    },
+    {
+     "ll": [
+      15.5,
+      34.3
+     ],
+     "label": "Mar 2026",
+     "side": "left"
+    },
+    {
+     "ll": [
+      13.2,
+      32.9
+     ],
+     "label": "Apr 2026",
+     "sub": "tanker attacked",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "AP",
+    "date": "Apr 2026",
+    "headline": "Ukrainian forces operating in Libya have attacked a Russian tanker, officials say"
+   }
+  },
+  {
+   "at": "Haftar",
+   "cam": [
+    19,
+    30,
+    3.4
+   ],
+   "flags": [
+    "ru",
+    "ly"
+   ],
+   "areas": [
+    {
+     "name": "Libya",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      20.07,
+      32.12
+     ],
+     "label": "Haftar's east",
+     "sub": "Benghazi"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "Dec 2026",
+    "headline": "Russia and Ukraine’s shadow war in the Mediterranean",
+    "photo": "Khalifa Haftar",
+    "label": "Khalifa Haftar, eastern Libya",
+    "focus": [
+     0.72,
+     0.0,
+     2.3
+    ]
+   }
+  },
+  {
+   "at": "shadow",
+   "cam": [
+    15,
+    40,
+    1.9
+   ],
+   "face": "Vladimir Putin",
+   "flags": [
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      36.0,
+      43.5
+     ],
+     "label": "Black Sea"
+    },
+    {
+     "ll": [
+      -5.6,
+      36.0
+     ],
+     "label": "Gibraltar",
+     "side": "right"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      36.0,
+      43.5
+     ],
+     "to": [
+      -5.6,
+      36.0
+     ]
+    }
+   ],
+   "view": "Every tanker hit is a hit on the money paying for the war."
+  },
+  {
+   "at": "you.",
+   "cam": [
+    12,
+    42,
+    2.2
+   ],
+   "view": "War-zone insurance means dearer shipping, and dearer fuel at the pump."
+  },
+  {
+   "at": "Honestly?",
+   "cam": [
+    15,
+    38,
+    1.6
+   ],
+   "view": "One strike won't move oil much. A creeping sea war is underpriced."
+  },
+  {
+   "at": "will",
+   "cam": [
+    20,
+    35,
+    1.3
+   ],
+   "question": "Will this sea war end up on your fuel bill?"
+  }
+ ],
+ "photos": {
+  "Volodymyr Zelenskyy": [
+   "Volodymyr Zelensky Official portrait.jpg",
+   "Volodymyr Zelenskyy Official portrait.jpg",
+   "Volodymyr Zelensky 2022 (cropped).jpg"
+  ],
+  "Vladimir Putin": [
+   "Vladimir Putin 17-11-2021 (cropped).jpg",
+   "Vladimir Putin (2020-02-20).jpg"
+  ]
+ }
+}

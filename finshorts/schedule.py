@@ -83,9 +83,9 @@ def format_for(channel_name, now=None):
         due = sum(1 for d, h in planned if (d, h) < (now.date(), slot or 0))
         if done < due:  # catch up a missed slot
             return name
-    # Kieron 2026-11-30: "Keep the video style like this from now on" (the Spain election animated explainer).
-    # Every video is an animated explainer; the photo style and the split-screen game are retired.
-    return "explainer"
+    # Kieron 2026-12-02 (Buffett globe sample): "Try make the videos like this. It looks much better". Every video
+    # is a news-globe video (satellite globe + headline cards); the animated explainer (30 Nov) is retired.
+    return "newsglobe"
 
 
 def length_for(channel_name, now=None):

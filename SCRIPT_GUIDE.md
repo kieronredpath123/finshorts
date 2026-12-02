@@ -199,10 +199,52 @@ words appearing one by one, and "Posted on Truth Social" underneath. It is never
 
 ## Whiteboard style: STOPPED (Kieron 23 Nov 2026)
 The hand-drawn whiteboard videos got almost no views (first test 11 YouTube / 70 TikTok views; the 1-in-10 repeats
-did no better), so they are stopped. Every video is an animated explainer (below). Never write `"format": "whiteboard"` and don't
+did no better), so they are stopped. Every video is a news-globe video (below). Never write `"format": "whiteboard"` and don't
 add board `text`/`icon` fields to visuals; `check` refuses a whiteboard script.
 
-## Animated explainer (every video since 30 Nov 2026, Kieron: "Keep the video style like this from now on")
+## News globe (every video since 2 Dec 2026, Kieron: "Try make the videos like this. It looks much better")
+Every video is a news-globe video like the Buffett one (`previews/newsglobe-buffett.json`, sample in project files
+finshorts-previews/news-globe/): a satellite globe that flies to each place as the narration names it, countries or
+US states lit up, pins with labels, red arcs between places, the real headline drawn as a card (highlighted as it is
+read) with a real photo / logo / big number under it, flags and a round portrait in the corners, and a one-line
+caption at the top. Put `"format": "newsglobe"`, an `"intro"` and a `"beats"` list in every script. No `scenes`,
+no `split`, no `visuals` needed (the globe draws everything).
+
+**intro** (frame one, doubles as the thumbnail): `{"top": "Warren Buffett", "big": [["1930", "red"], ["- 2026", "white"]],
+"sub": "The Oracle of Omaha", "face": "<full name of the famous person>", "face_label": "Dies at 96"}`. `face` is
+required (face-first opening); `big` is 1-2 short words/numbers, one part red.
+
+**beats**: 10-16 for a 60s+ video (7-10 for `length=40`), one per sentence or place. The first beat has no `at`
+(it is the intro's camera). Every other beat starts on its `at` word (spoken, in order). Fields:
+- `cam`: `[lon, lat, zoom]`, longitude first. Zoom 1 = whole globe, ~2 = continent / whole US, ~3-4 = a country
+  (Japan 3.6, Libya 3.4), 7-9 = a US state. Change it whenever a new place is named, so the camera flies; keep the
+  same `cam` on consecutive beats about the same place (no flight, the card just changes).
+- `areas`: `[{"name": "Libya", "fill": "red"}]`. Natural Earth country names ("United States of America", "United
+  Kingdom", "China") or US state names. `fill`: red, blue, gold, or `flag:us|jp|cn|uk|ru|ua|ly` (the flag drawn inside).
+- `pins`: `[{"ll": [lon, lat], "label": "Berkshire HQ", "sub": "Omaha, Nebraska", "side": "left"}]` (optional `at`
+  word to drop it in later; `side` flips the label when two labels would overlap).
+- `arcs`: `[{"from": [lon, lat], "to": [lon, lat]}]`: a red line drawn between two places (who reacted from where,
+  trade routes, a ship's way home).
+- `flags`: up to 2 of `us, jp, cn, uk, ru, ua, ly` (top-right badges). `face`: a famous person's full name for the
+  round portrait badge (top-left).
+- `card`: `{"source": "BBC", "date": "2 Dec 2026", "headline": "<real headline>", ...}` plus one of
+  `"photo": "<person's full name>"` (real Commons photo), `"logo": "<company>"`, or `"number": "$20B",
+  "number_sub": "paper gain"`, and a small `"label"`. **The headline must be a real headline, word for word**: from
+  candidates.json / used.json (any outlet covering the story). `check` refuses any other headline. A hand-made script
+  may list reported headlines it used in `"extra_headlines"` with their URLs in `"figures_source"`. Card numbers must
+  appear in the story's headline/summary (or `figures_source`). Outlet names are text only (no logos).
+- `view`: your opinion line, drawn big under a red MY VIEW chip (use on the analysis beats, no card).
+- `question`: the last beat: the pick-a-side comment question.
+
+Plan it like the reel: the hook names the famous person, then fly to where it happened, then each consequence or
+reaction gets its own place (arcs from the people reacting, pins for the companies), then 2-3 `view` beats for the
+analysis, then the question. Facts only from the headline/summary (or listed sources): never invent places, dates
+or numbers. Still count words, rotate hook/analysis types and include the money line and opinion like every video.
+
+## Animated explainer: RETIRED (2 Dec 2026, replaced by the news globe above)
+Kept for old scripts and as the renderer's fallback when a script has no `beats`. Don't write new explainer scripts.
+
+### Old explainer notes (30 Nov 2026)
 Every video is a full-screen motion-graphics explainer like the Spain election video: little animations that show
 what happened and why it matters, cut on the narration, with real photos only for the named people. **No split-screen
 game (retired 30 Nov) and no photo backgrounds.** Put `"format": "explainer"` and a `"scenes"` list in every script.
@@ -272,7 +314,7 @@ orange, teal) or [r, g, b].
 Full worked example: `previews/explainer-wlfi.json` (and `scripts/finance/b9a47d5a05b8.json`, the Spain video).
 
 ## JSON fields
-Required: `id, source, headline, url, format ("explainer"), scenes, title_card, hook_type, analysis_type, script, visuals, yt_title, caption, description, hashtags`.
+Required: `id, source, headline, url, format ("newsglobe"), intro, beats, title_card, hook_type, analysis_type, script, visuals, yt_title, caption, description, hashtags`.
 (Since 30 Nov the explainer draws only `scenes`; the photo-style fields below still describe `visuals`, and
 `data`/`callouts`/`punch`/`quotes` are optional and not drawn.)
 Optional but expected in most videos: `data`, `punch`. Add `quotes` whenever the source reports a big name's own words. Visual style (colours, caption look, layout) rotates automatically.

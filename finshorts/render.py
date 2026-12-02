@@ -614,8 +614,10 @@ def render(script_path, channel_name):
         not str(script_path).startswith("previews") and not os.environ.get("REPOST_ID")
     if fmt == "standard" and new_script:
         fmt = "explainer"   # a new script that forgot the format still gets the default style, never the old photos
-    if fmt == "newsglobe":   # trial (2 Dec 2026): satellite globe + headline cards, from Kieron's reel
+    if fmt == "newsglobe" and sc.get("beats"):   # the default since 2 Dec 2026 (Kieron: "It looks much better")
         return render_explainer(sc, ch, channel_name, words, dur, work, style="newsglobe")
+    if fmt == "newsglobe":
+        fmt = "explainer"   # a globe script that forgot its beats still gets a drawn video (auto explainer scenes)
     if fmt == "explainer" or sc.get("scenes"):   # the default style since 2026-11-30 (Kieron: "keep it like this")
         if not sc.get("scenes"):
             from .explainer import auto_scenes
