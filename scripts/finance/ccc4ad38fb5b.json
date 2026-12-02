@@ -1,0 +1,386 @@
+{
+ "id": "ccc4ad38fb5b",
+ "source": "FT",
+ "headline": "Jensen Huang admits Nvidia chips were smuggled into China",
+ "url": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "title_card": "Is Jensen Huang's China chip mess about to hit your pension?",
+ "yt_title": "Jensen Huang admitted it. Now Washington wants more",
+ "hook_type": "you",
+ "analysis_type": "bull_bear",
+ "caption": "Jensen Huang admitted Nvidia chips got smuggled into China. Now Congress wants Lutnick too. Bull or bear?",
+ "description": "Nearly twelve hours of questions, a wilful blindness accusation, and now the Senate wants Howard Lutnick in the chair too.\nNvidia is in almost every tracker fund, so this drags on your pension too. Is Huang off the hook or is this just starting?",
+ "hashtags": [
+  "jensenhuang",
+  "nvidia",
+  "china",
+  "chips",
+  "lutnick",
+  "stocks",
+  "tech"
+ ],
+ "script": "Jensen Huang just put your pension in an awkward spot. And the scary part isn't the smuggling. The Nvidia boss admitted his company's chips were smuggled into China. That came out of closed-door questioning lasting nearly twelve hours. That's longer than a flight from London to Los Angeles. Afterwards, committee chair Brian Mast accused him of wilful blindness. Huang still denies breaking any export laws. And now it's spreading. Democrat Ro Khanna wants to know if the administration turned a blind eye. The Senate banking chair says he's prepared to compel Commerce Secretary Howard Lutnick to testify. Lutnick had backed out. The bull case first. Smugglers moving chips isn't Nvidia selling them. And fines are survivable for a company this rich. The bear case. Washington stops trusting Nvidia to police itself. Then come tighter export rules, more paperwork, fewer buyers in Asia. I lean bear, but not for the reason you'd think. It's not about one fine. It's about time. A scandal that reaches a cabinet secretary doesn't end this week. It drags. That's your problem too. Nvidia is a top holding in most index funds. Every week of headlines is a week your tracker wobbles with it. Honestly? I'd stop asking whether Huang survives. Ask how long Washington keeps him in that chair. So is Huang off the hook, or is Washington just getting started?",
+ "intro": {
+  "top": "Jensen Huang",
+  "big": [
+   [
+    "ADMITS",
+    "red"
+   ],
+   [
+    "IT",
+    "white"
+   ]
+  ],
+  "sub": "Nvidia chips smuggled into China",
+  "face": "Jensen Huang",
+  "face_label": "12 hours before Congress"
+ },
+ "beats": [
+  {
+   "cam": [
+    -100,
+    38,
+    1.5
+   ]
+  },
+  {
+   "at": "admitted",
+   "cam": [
+    105,
+    33,
+    2.4
+   ],
+   "face": "Jensen Huang",
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -121.96,
+      37.37
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "China",
+     "sub": "banned AI chips"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "2 Dec 2026",
+    "headline": "Jensen Huang admits Nvidia chips were smuggled into China",
+    "photo": "Jensen Huang",
+    "label": "Jensen Huang, Nvidia CEO"
+   }
+  },
+  {
+   "at": "closed-door",
+   "cam": [
+    -77,
+    38.9,
+    7.5
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "Capitol Hill",
+     "sub": "Washington, D.C."
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "2 Dec 2026",
+    "headline": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+    "label": "Questioned for about 12 hours",
+    "photo": "Jensen Huang"
+   }
+  },
+  {
+   "at": "London",
+   "cam": [
+    -55,
+    45,
+    1.4
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "London",
+     "side": "right"
+    },
+    {
+     "ll": [
+      -118.24,
+      34.05
+     ],
+     "label": "Los Angeles",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.13,
+      51.51
+     ],
+     "to": [
+      -118.24,
+      34.05
+     ]
+    }
+   ],
+   "view": "Twelve hours in the hot seat. Longer than London to LA."
+  },
+  {
+   "at": "Mast",
+   "cam": [
+    -77,
+    38.9,
+    7.5
+   ],
+   "face": "Brian Mast",
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "House Foreign Affairs",
+     "sub": "Capitol Hill"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "2 Dec 2026",
+    "headline": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
+    "photo": "Brian Mast",
+    "label": "Rep. Brian Mast, committee chair"
+   }
+  },
+  {
+   "at": "denies",
+   "cam": [
+    -121.96,
+    37.37,
+    8
+   ],
+   "face": "Jensen Huang",
+   "areas": [
+    {
+     "name": "California",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -121.96,
+      37.37
+     ],
+     "label": "Nvidia HQ",
+     "sub": "Santa Clara, California"
+    }
+   ],
+   "card": {
+    "source": "TechCrunch",
+    "date": "1 Dec 2026",
+    "headline": "Huang defends China chip strategy, denies national security violations",
+    "logo": "Nvidia",
+    "label": "Denies export violations"
+   }
+  },
+  {
+   "at": "Khanna",
+   "cam": [
+    -77,
+    38.9,
+    7.5
+   ],
+   "face": "Ro Khanna",
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "Capitol Hill"
+    }
+   ],
+   "card": {
+    "source": "The Verge",
+    "date": "1 Dec 2026",
+    "headline": "Jensen Huang’s congressional gauntlet is just getting started",
+    "photo": "Ro Khanna",
+    "label": "Rep. Ro Khanna"
+   }
+  },
+  {
+   "at": "Lutnick",
+   "cam": [
+    -77,
+    38.9,
+    7.5
+   ],
+   "face": "Howard Lutnick",
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "Senate Banking",
+     "sub": "wants Lutnick"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "2 Dec 2026",
+    "headline": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+    "photo": "Howard Lutnick",
+    "label": "Howard Lutnick, Commerce Secretary"
+   }
+  },
+  {
+   "at": "bull",
+   "cam": [
+    110,
+    28,
+    2.2
+   ],
+   "flags": [
+    "cn"
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -121.96,
+      37.37
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "2 Dec 2026",
+    "headline": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips – and why it still needs them",
+    "logo": "Nvidia",
+    "label": "Bull case: smugglers, not sales"
+   }
+  },
+  {
+   "at": "bear",
+   "cam": [
+    -77,
+    38.9,
+    6
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "Tighter export rules?"
+    }
+   ],
+   "view": "Bear case: Washington stops trusting Nvidia to police itself."
+  },
+  {
+   "at": "lean",
+   "cam": [
+    -40,
+    35,
+    1.5
+   ],
+   "view": "It's not one fine. It's how long this drags."
+  },
+  {
+   "at": "index",
+   "cam": [
+    -121.96,
+    37.37,
+    6
+   ],
+   "face": "Jensen Huang",
+   "pins": [
+    {
+     "ll": [
+      -121.96,
+      37.37
+     ],
+     "label": "Nvidia",
+     "sub": "top index fund weight"
+    }
+   ],
+   "view": "Your tracker fund owns a slice of this scandal."
+  },
+  {
+   "at": "Honestly?",
+   "cam": [
+    -90,
+    38,
+    2.0
+   ],
+   "view": "Stop asking if Huang survives. Ask how long Washington keeps him."
+  },
+  {
+   "at": "off",
+   "cam": [
+    -30,
+    38,
+    1.3
+   ],
+   "face": "Jensen Huang",
+   "question": "Is Huang off the hook, or is Washington just getting started?"
+  }
+ ]
+}
