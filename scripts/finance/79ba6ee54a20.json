@@ -1,0 +1,480 @@
+{
+ "id": "79ba6ee54a20",
+ "source": "The Verge",
+ "headline": "Bitcoin prices plunge after warnings of AI cryptography risks",
+ "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+ "format": "newsglobe",
+ "title_card": "Is Michael Saylor's bitcoin bet in real danger now?",
+ "yt_title": "Michael Saylor's bitcoin bet just hit a two-year low",
+ "hook_type": "consequence",
+ "analysis_type": "follow_money",
+ "caption": "Bitcoin just hit a two-year low and the warning came from Apple, Google and Microsoft. The code isn't what worries me.",
+ "description": "Bitcoin slid to about $52k, its lowest since September 2024, after the big tech firms backed a switch to new encryption.\nGold had a good day, Saylor's Strategy really didn't. Broken bet or bargain, what do you reckon?",
+ "hashtags": [
+  "bitcoin",
+  "michaelsaylor",
+  "crypto",
+  "gold",
+  "cybersecurity",
+  "stocks",
+  "tech"
+ ],
+ "script": "Michael Saylor just watched bitcoin crash to a two-year low. And the warning came from the last people you'd expect. Bitcoin fell to around fifty two thousand dollars. That's its lowest since September twenty twenty four. The trigger? Amazon, Apple, Google, Microsoft, OpenAI and Anthropic, plus Cloudflare and Oracle. They all backed government guidance to switch to post-quantum encryption. The reason given? Undisclosed AI security risks. One industry figure said it plainly. Do not ignore this. Here's the logic traders are running. Bitcoin is only as safe as its cryptography. If the firms guarding your logins want new locks urgently, bitcoin's locks look old. Now follow the money. Biggest loser: Saylor's Strategy, built on buying bitcoin. Its shares plummeted, with bitcoin far below what the company paid. Trump Media borrowed four hundred and fifty million dollars to repay debt tied to its own bitcoin bet. And the winner? Gold, up almost three percent in a day. And you? Own crypto, or a tech tracker fund, and you're feeling this. Hold gold in a pension, and it just earned its keep. Honestly? I think the code gets upgraded before anyone cracks it. The real danger is the borrowing, not the maths. Crypto winters always punish borrowers first. So the scariest bitcoin warning came from the people guarding your passwords. Which is it for Michael Saylor: broken bet, or bargain?",
+ "intro": {
+  "top": "Michael Saylor",
+  "big": [
+   [
+    "BITCOIN",
+    "red"
+   ],
+   [
+    "2-YEAR LOW",
+    "white"
+   ]
+  ],
+  "sub": "and Big Tech pulled the trigger",
+  "face": "Michael Saylor",
+  "face_label": "Watching it crash"
+ },
+ "beats": [
+  {
+   "cam": [
+    -40,
+    30,
+    1.2
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Michael Saylor"
+  },
+  {
+   "at": "fifty",
+   "cam": [
+    -40,
+    30,
+    1.3
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "The Verge",
+    "date": "3 Dec 2026",
+    "headline": "Bitcoin prices plunge after warnings of AI cryptography risks",
+    "number": "$52,000",
+    "number_sub": "lowest since Sept 2024",
+    "label": "A two-year low"
+   }
+  },
+  {
+   "at": "Amazon",
+   "cam": [
+    -110,
+    40,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "gold"
+    },
+    {
+     "name": "Washington",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.03,
+      37.33
+     ],
+     "label": "Apple, Google",
+     "sub": "Silicon Valley"
+    },
+    {
+     "ll": [
+      -122.33,
+      47.61
+     ],
+     "label": "Amazon, Microsoft",
+     "sub": "Seattle area",
+     "side": "left"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "3 Dec 2026",
+    "headline": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+    "logo": "Microsoft",
+    "label": "Eight tech giants, one warning"
+   }
+  },
+  {
+   "at": "government",
+   "cam": [
+    -77.04,
+    38.9,
+    6.5
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "US government",
+     "sub": "Washington, D.C."
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.03,
+      37.33
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ]
+    },
+    {
+     "from": [
+      -122.33,
+      47.61
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ]
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "3 Dec 2026",
+    "headline": "FirstFT: Tech firms and US warn of urgent encryption threat",
+    "number": "URGENT",
+    "number_sub": "encryption threat",
+    "label": "Switch to post-quantum locks"
+   }
+  },
+  {
+   "at": "logic",
+   "cam": [
+    -40,
+    30,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "view": "Bitcoin is only as safe as its code."
+  },
+  {
+   "at": "Strategy",
+   "cam": [
+    -77.23,
+    38.92,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Virginia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.23,
+      38.92
+     ],
+     "label": "Strategy HQ",
+     "sub": "Tysons, Virginia"
+    }
+   ],
+   "face": "Michael Saylor",
+   "card": {
+    "source": "CNBC",
+    "date": "3 Dec 2026",
+    "headline": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+    "photo": "Michael Saylor",
+    "label": "Bitcoin below what it paid"
+   }
+  },
+  {
+   "at": "Trump",
+   "cam": [
+    -82.53,
+    27.34,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Florida",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -82.53,
+      27.34
+     ],
+     "label": "Trump Media",
+     "sub": "Sarasota, Florida"
+    }
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "CNBC",
+    "date": "3 Dec 2026",
+    "headline": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+    "number": "$450M",
+    "number_sub": "loan to repay bitcoin-bet debt",
+    "label": "Lent by Coinbase and Blockchain.com"
+   }
+  },
+  {
+   "at": "Gold",
+   "cam": [
+    -74.01,
+    40.71,
+    5
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Wall Street",
+     "sub": "New York"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "3 Dec 2026",
+    "headline": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+    "number": "+3%",
+    "number_sub": "gold, almost, in a day",
+    "label": "The winner"
+   }
+  },
+  {
+   "at": "tracker",
+   "cam": [
+    -30,
+    40,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "view": "Crypto or tech funds? You're in this."
+  },
+  {
+   "at": "Honestly",
+   "cam": [
+    -40,
+    30,
+    1.3
+   ],
+   "face": "Michael Saylor",
+   "view": "My view: upgraded before it's cracked."
+  },
+  {
+   "at": "borrowing",
+   "cam": [
+    -77.23,
+    38.92,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.23,
+      38.92
+     ],
+     "label": "Strategy",
+     "sub": "Bought bitcoin with debt"
+    },
+    {
+     "ll": [
+      -82.53,
+      27.34
+     ],
+     "label": "Trump Media",
+     "sub": "Bitcoin-bet debt",
+     "side": "left"
+    }
+   ],
+   "view": "The danger is the debt, not the maths."
+  },
+  {
+   "at": "passwords",
+   "cam": [
+    -110,
+    40,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "gold"
+    },
+    {
+     "name": "Washington",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.03,
+      37.33
+     ],
+     "label": "Big Tech",
+     "sub": "Guards your passwords"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.03,
+      37.33
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ]
+    }
+   ],
+   "flags": [
+    "us"
+   ]
+  },
+  {
+   "at": "broken",
+   "cam": [
+    -40,
+    30,
+    1.2
+   ],
+   "face": "Michael Saylor",
+   "question": "Saylor: broken bet, or bargain?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Michael Saylor",
+   "type": "person",
+   "at": "Michael"
+  },
+  {
+   "q": "bitcoin coin",
+   "type": "thing",
+   "at": "bitcoin"
+  },
+  {
+   "q": "Apple",
+   "type": "entity",
+   "at": "Apple"
+  },
+  {
+   "q": "Google",
+   "type": "entity",
+   "at": "Google"
+  },
+  {
+   "q": "Microsoft",
+   "type": "entity",
+   "at": "Microsoft"
+  },
+  {
+   "q": "MicroStrategy",
+   "type": "entity",
+   "at": "Strategy"
+  },
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Trump"
+  },
+  {
+   "q": "gold bars",
+   "type": "thing",
+   "at": "Gold"
+  }
+ ],
+ "data": [
+  {
+   "at": "fifty",
+   "kind": "big",
+   "title": "Bitcoin price",
+   "items": [
+    {
+     "label": "lowest since Sept 2024",
+     "display": "$52,000"
+    }
+   ]
+  },
+  {
+   "at": "plummeted",
+   "kind": "stock",
+   "title": "Strategy shares",
+   "items": [
+    {
+     "value": -5,
+     "display": "PLUMMETING"
+    }
+   ]
+  },
+  {
+   "at": "four",
+   "kind": "big",
+   "title": "Trump Media loan",
+   "items": [
+    {
+     "label": "to repay bitcoin-bet debt",
+     "display": "$450M"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "ignore",
+   "text": "DON'T IGNORE"
+  },
+  {
+   "at": "winner",
+   "text": "GOLD WINS"
+  },
+  {
+   "at": "debt",
+   "text": "THE DEBT"
+  }
+ ]
+}
