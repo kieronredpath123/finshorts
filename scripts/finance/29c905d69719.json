@@ -1,0 +1,464 @@
+{
+ "id": "29c905d69719",
+ "source": "FT",
+ "headline": "Nvidia CEO Jensen Huang to publicly testify about spy scandal",
+ "url": "https://www.ft.com/content/ebfa26cc-fae7-4c5e-9068-ae3e974aded4?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "title_card": "Can Jensen Huang's spy hearing sink Nvidia again?",
+ "yt_title": "Jensen Huang's live spy hearing could hit Nvidia again",
+ "hook_type": "question",
+ "analysis_type": "bull_bear",
+ "caption": "Jensen Huang is answering questions in public now. The affair isn't what worries me for Nvidia shares.",
+ "description": "Jensen Huang is in front of the Senate again, this time live, and Howard Lutnick is up on 17 December.\nAffairs don't usually sink chip companies, but losing Washington's trust might. Forgiven by Christmas or a long winter?",
+ "hashtags": [
+  "jensenhuang",
+  "nvidia",
+  "senate",
+  "chips",
+  "stocks",
+  "tech"
+ ],
+ "script": "Jensen Huang is back in the hot seat. Can Nvidia shrug this off? The real danger isn't the affair at all. The Senate is grilling him about his affair with an alleged Chinese spy. Live, in public. That follows about twelve hours behind closed doors. Republicans called it wilful blindness. Huang admitted Nvidia chips were smuggled into China. The shares slid lower. He also testified that JD Vance pressured the board to reinstate him. Then his own lawyer reportedly contradicted him. Lawmakers say a suspected spy asked Huang for a job. Here's the best case. Huang stays calm and nothing new comes out. Officials say Nvidia isn't under investigation for illegal chip sales. Markets move on by Christmas. Now the worst case. A fresh slip on live television. And Howard Lutnick, the commerce secretary, faces the same committee on December seventeenth. That keeps the story alive for two more weeks. So what about your money? Nvidia is one of the biggest weights in most tracker funds. Own a global index fund, and you own a slice of this hearing. Honestly? I lean bear, but only for the next few weeks. Affairs don't sink chip companies. Lost trust in Washington can. Because Washington decides who Nvidia is allowed to sell to. I'm wrong if Lutnick's hearing clears the air. So which is it: forgiven by Christmas, or a long winter?",
+ "intro": {
+  "top": "Jensen Huang",
+  "big": [
+   [
+    "SPY",
+    "red"
+   ],
+   [
+    "HEARING",
+    "white"
+   ]
+  ],
+  "sub": "the Senate goes public",
+  "face": "Jensen Huang",
+  "face_label": "Back in the hot seat"
+ },
+ "beats": [
+  {
+   "cam": [
+    -77.01,
+    38.89,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Jensen Huang"
+  },
+  {
+   "at": "Senate",
+   "cam": [
+    -77.01,
+    38.89,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "US Senate",
+     "sub": "Washington, D.C."
+    }
+   ],
+   "face": "Jensen Huang",
+   "card": {
+    "source": "FT",
+    "date": "3 Dec 2026",
+    "headline": "Nvidia CEO Jensen Huang to publicly testify about spy scandal",
+    "photo": "Jensen Huang",
+    "label": "Live, in public"
+   }
+  },
+  {
+   "at": "twelve",
+   "cam": [
+    -77.01,
+    38.89,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "Capitol Hill",
+     "sub": "Washington, D.C."
+    }
+   ],
+   "face": "Jensen Huang",
+   "card": {
+    "source": "BBC",
+    "date": "2 Dec 2026",
+    "headline": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+    "number": "EVASIVE",
+    "number_sub": "say Republicans",
+    "label": "Wilful blindness, Republicans say"
+   }
+  },
+  {
+   "at": "smuggled",
+   "cam": [
+    105,
+    35,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "China",
+     "sub": "Where the chips ended up"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -121.96,
+      37.37
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "2 Dec 2026",
+    "headline": "US tech stocks fall after Huang’s testimony in Washington",
+    "number": "LOWER",
+    "number_sub": "Nvidia shares after the admission",
+    "label": "Chips smuggled into China"
+   }
+  },
+  {
+   "at": "Vance",
+   "cam": [
+    -77.01,
+    38.89,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "White House",
+     "sub": "Washington, D.C."
+    }
+   ],
+   "face": "JD Vance",
+   "card": {
+    "source": "TechCrunch",
+    "date": "2 Dec 2026",
+    "headline": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+    "photo": "JD Vance",
+    "label": "Pressured the board, Huang says"
+   }
+  },
+  {
+   "at": "lawyer",
+   "cam": [
+    -121.96,
+    37.37,
+    7
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -121.96,
+      37.37
+     ],
+     "label": "Nvidia HQ",
+     "sub": "Santa Clara"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -121.96,
+      37.37
+     ],
+     "to": [
+      -77.01,
+      38.89
+     ]
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "3 Dec 2026",
+    "headline": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+    "logo": "Nvidia",
+    "label": "His own lawyer's account"
+   }
+  },
+  {
+   "at": "best",
+   "cam": [
+    -96,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Best case: calm answers, nothing new."
+  },
+  {
+   "at": "Officials",
+   "cam": [
+    -77.01,
+    38.89,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "Justice Department",
+     "sub": "Washington, D.C."
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "2 Dec 2026",
+    "headline": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
+    "photo": "Todd Blanche",
+    "label": "No probe into chip sales"
+   }
+  },
+  {
+   "at": "worst",
+   "cam": [
+    -96,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Worst case: a fresh slip on live TV."
+  },
+  {
+   "at": "Lutnick",
+   "cam": [
+    -77.01,
+    38.89,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "Senate banking committee",
+     "sub": "Washington, D.C."
+    }
+   ],
+   "face": "Howard Lutnick",
+   "card": {
+    "source": "CNBC",
+    "date": "2 Dec 2026",
+    "headline": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
+    "photo": "Howard Lutnick",
+    "label": "Hearing on 17 December"
+   }
+  },
+  {
+   "at": "money",
+   "cam": [
+    -74.01,
+    40.71,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Wall Street",
+     "sub": "New York"
+    }
+   ],
+   "view": "Own a tracker fund? You own a slice of this."
+  },
+  {
+   "at": "Honestly",
+   "cam": [
+    -77.01,
+    38.89,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "Washington",
+     "sub": "Decides who Nvidia sells to"
+    }
+   ],
+   "face": "Jensen Huang",
+   "view": "My view: bearish, but only for a few weeks."
+  },
+  {
+   "at": "Washington",
+   "cam": [
+    20,
+    30,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    },
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.01,
+      38.89
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "view": "Lost trust in Washington is the real risk."
+  },
+  {
+   "at": "forgiven",
+   "cam": [
+    -77.01,
+    38.89,
+    1.3
+   ],
+   "face": "Jensen Huang",
+   "question": "Huang: forgiven by Christmas, or a long winter?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Jensen Huang",
+   "type": "person",
+   "at": "Jensen"
+  },
+  {
+   "q": "Nvidia",
+   "type": "entity",
+   "at": "Nvidia"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Senate"
+  },
+  {
+   "q": "JD Vance official portrait",
+   "type": "person",
+   "at": "Vance"
+  },
+  {
+   "q": "Howard Lutnick official portrait",
+   "type": "person",
+   "at": "Lutnick"
+  },
+  {
+   "q": "New York Stock Exchange",
+   "type": "place",
+   "at": "fund"
+  }
+ ],
+ "data": [
+  {
+   "at": "slid",
+   "kind": "stock",
+   "title": "Nvidia shares",
+   "items": [
+    {
+     "value": -5,
+     "display": "LOWER"
+    }
+   ]
+  },
+  {
+   "at": "seventeenth",
+   "kind": "big",
+   "title": "Lutnick's Senate hearing",
+   "items": [
+    {
+     "label": "December",
+     "display": "17"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "spy",
+   "text": "SPY?"
+  },
+  {
+   "at": "bear",
+   "text": "BEAR"
+  }
+ ]
+}
