@@ -783,7 +783,7 @@ class NewsGlobe:
                 size -= 8
             x = W / 2 - tw / 2
             # complete on frame one (it's the frame TikTok shows while the swipe lands); it settles from slightly big
-            sc = 1.0 + 0.06 * (1 - ease_out(t / 0.35))
+            sc = 1.0 + 0.03 * (1 - ease_out(t / 0.35))
             for p in parts:
                 paste(base, p, x + p.width / 2, y + 140, sc, a)
                 x += p.width + 18
