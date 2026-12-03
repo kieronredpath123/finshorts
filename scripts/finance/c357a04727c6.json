@@ -1,0 +1,408 @@
+{
+ "id": "c357a04727c6",
+ "source": "CNBC",
+ "headline": "What will happen to Warren Buffett’s $158 billion fortune?",
+ "url": "https://www.cnbc.com/2026/12/03/what-will-happen-to-warren-buffetts-158-billion-fortune.html",
+ "format": "newsglobe",
+ "title_card": "Can anyone give away Warren Buffett's $158 billion fast enough?",
+ "yt_title": "Warren Buffett's $158bn now has to go somewhere, fast",
+ "hook_type": "name_number",
+ "analysis_type": "scale",
+ "caption": "Warren Buffett left $158bn and his foundations now have to hand out $8bn a year. Harder than it sounds.",
+ "description": "Buffett's foundations were left Berkshire shares worth about $163bn and face an $8bn giveaway every single year.\nThat's roughly $22m a day. Could it be given away well, or will a lot of it get wasted?",
+ "hashtags": [
+  "warrenbuffett",
+  "berkshirehathaway",
+  "philanthropy",
+  "billionaire",
+  "investing",
+  "stocks",
+  "business"
+ ],
+ "script": "Warren Buffett just left one hundred and fifty eight billion dollars. And giving it away might be harder than making it. He pledged over ninety nine percent of it to charity. Four charities were left Berkshire Hathaway shares worth one hundred and sixty three billion. And they're on a short timeline. Those family foundations face an eight billion dollar giveaway. Every single year. Let me put that in human terms. Eight billion a year is about twenty two million dollars a day. That's nearly a million dollars an hour, around the clock. It's being called one of the largest philanthropic challenges in history. Giving big isn't new for Buffett, though. He and Bill Gates launched the Giving Pledge back in twenty ten. Now the twist. The foundations hold shares, not cash. To hand out billions, somebody has to sell Berkshire stock. And if you own an S&P five hundred tracker, you already own a slice of Berkshire. So does this hit your pension? Honestly, I doubt it. Eight billion a year is a steady drip, not a fire sale. Berkshire is a giant. My bet is the market barely notices. The real test is the charities. Giving fast is easy. Giving well is slow, and mistakes get expensive. So the world's best investor left one final, awkward deal. Can anyone give money away as well as Buffett made it?",
+ "intro": {
+  "top": "Warren Buffett",
+  "big": [
+   [
+    "$158B",
+    "red"
+   ],
+   [
+    "TO GIVE",
+    "white"
+   ]
+  ],
+  "sub": "and the clock is ticking",
+  "face": "Warren Buffett",
+  "face_label": "His last big deal"
+ },
+ "beats": [
+  {
+   "cam": [
+    -96,
+    39,
+    1.2
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Warren Buffett"
+  },
+  {
+   "at": "fifty",
+   "cam": [
+    -95.94,
+    41.26,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Nebraska",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -95.94,
+      41.26
+     ],
+     "label": "Berkshire HQ",
+     "sub": "Omaha, Nebraska"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "3 Dec 2026",
+    "headline": "What will happen to Warren Buffett’s $158 billion fortune?",
+    "number": "$158B",
+    "number_sub": "to give away",
+    "label": "A record giveaway"
+   }
+  },
+  {
+   "at": "pledged",
+   "cam": [
+    -95.94,
+    41.26,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Nebraska",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Warren Buffett",
+   "card": {
+    "source": "BBC",
+    "date": "2 Dec 2026",
+    "headline": "Where will Warren Buffett's billions go?",
+    "photo": "Warren Buffett",
+    "label": "Over 99% pledged"
+   }
+  },
+  {
+   "at": "Four",
+   "cam": [
+    -95.94,
+    41.26,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      -95.94,
+      41.26
+     ],
+     "label": "Four charities",
+     "sub": "$163bn in Berkshire shares"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "areas": [
+    {
+     "name": "Nebraska",
+     "fill": "gold"
+    }
+   ]
+  },
+  {
+   "at": "giveaway",
+   "cam": [
+    -96,
+    39,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "3 Dec 2026",
+    "headline": "Buffett family foundations face $8bn annual giveaway",
+    "number": "$8bn",
+    "number_sub": "every year",
+    "label": "The yearly target"
+   }
+  },
+  {
+   "at": "human",
+   "cam": [
+    -96,
+    39,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "view": "$22m a day. Every day."
+  },
+  {
+   "at": "Gates",
+   "cam": [
+    -122.33,
+    47.61,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Washington",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.33,
+      47.61
+     ],
+     "label": "Bill Gates",
+     "sub": "Seattle"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -95.94,
+      41.26
+     ],
+     "to": [
+      -122.33,
+      47.61
+     ]
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Bill Gates"
+  },
+  {
+   "at": "twist",
+   "cam": [
+    -95.94,
+    41.26,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -95.94,
+      41.26
+     ],
+     "label": "Foundations",
+     "sub": "Hold shares, not cash"
+    }
+   ],
+   "flags": [
+    "us"
+   ]
+  },
+  {
+   "at": "sell",
+   "cam": [
+    -74.01,
+    40.71,
+    5
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Wall Street",
+     "sub": "Berkshire shares sold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -95.94,
+      41.26
+     ],
+     "to": [
+      -74.01,
+      40.71
+     ]
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "3 Dec 2026",
+    "headline": "Cramer gives his take on Berkshire's 5 biggest stocks — and the conglomerate's own shares",
+    "logo": "Berkshire Hathaway",
+    "label": "Berkshire stock"
+   }
+  },
+  {
+   "at": "tracker",
+   "cam": [
+    -30,
+    40,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "view": "S&P 500 tracker? You own Berkshire."
+  },
+  {
+   "at": "Honestly",
+   "cam": [
+    -96,
+    39,
+    1.3
+   ],
+   "face": "Warren Buffett",
+   "view": "My view: a drip, not a fire sale."
+  },
+  {
+   "at": "charities",
+   "cam": [
+    -95.94,
+    41.26,
+    5
+   ],
+   "pins": [
+    {
+     "ll": [
+      -95.94,
+      41.26
+     ],
+     "label": "The charities",
+     "sub": "$8B a year to spend"
+    }
+   ],
+   "view": "The real test: giving it well."
+  },
+  {
+   "at": "Can",
+   "cam": [
+    -96,
+    39,
+    1.2
+   ],
+   "face": "Warren Buffett",
+   "question": "Given well, or wasted?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Warren Buffett",
+   "type": "person",
+   "at": "Warren"
+  },
+  {
+   "q": "Berkshire Hathaway",
+   "type": "entity",
+   "at": "Berkshire"
+  },
+  {
+   "q": "dollar bills stack",
+   "type": "thing",
+   "at": "eight"
+  },
+  {
+   "q": "Bill Gates",
+   "type": "person",
+   "at": "Gates"
+  },
+  {
+   "q": "Wall Street sign New York",
+   "type": "place",
+   "at": "sell"
+  },
+  {
+   "q": "Omaha Nebraska skyline",
+   "type": "place",
+   "at": "charities"
+  }
+ ],
+ "data": [
+  {
+   "at": "fifty",
+   "kind": "big",
+   "title": "Buffett's fortune",
+   "items": [
+    {
+     "label": "to be given away",
+     "display": "$158B"
+    }
+   ]
+  },
+  {
+   "at": "twenty",
+   "kind": "big",
+   "title": "Giveaway pace",
+   "items": [
+    {
+     "label": "$8bn a year, per day",
+     "display": "$22M"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "twist",
+   "text": "THE TWIST"
+  },
+  {
+   "at": "drip",
+   "text": "A DRIP"
+  }
+ ]
+}
