@@ -1,0 +1,428 @@
+{
+ "id": "4790667f0e75",
+ "source": "BBC",
+ "headline": "North Korea and China pledged closer ties in Kim's first state visit",
+ "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
+ "slot_date": "2026-12-03",
+ "slot": 12,
+ "format": "newsglobe",
+ "title_card": "Is Xi Jinping renting Kim Jong Un back from Putin?",
+ "yt_title": "Xi Jinping gave Kim Jong Un everything except money",
+ "hook_type": "consequence",
+ "analysis_type": "follow_money",
+ "caption": "Xi gave Kim a 21-gun salute, tea and a banquet. Not the sanctions break he actually needs. Meanwhile his deputy flew to Moscow.",
+ "description": "Kim Jong Un's first official state visit to China. Big welcome, almost no sanctions relief, and his first vice premier flew to Russia while he was still in Beijing.\nI think Beijing is paying in ceremony, not cash, to keep Kim from drifting to Moscow. Who's winning him, Xi or Putin?\nSources: FT, NBC News, JoongAng Daily, AFP, BBC.",
+ "hashtags": [
+  "xijinping",
+  "kimjongun",
+  "putin",
+  "northkorea",
+  "china",
+  "worldnews",
+  "stocks",
+  "geopolitics"
+ ],
+ "extra_headlines": [
+  "Why China rolled out the red carpet for North Korea’s Kim Jong Un",
+  "Kim Jong Un enjoys tea and a tour in China as neighbors vow to deepen cooperation",
+  "Kim's Beijing visit was a balancing act between China and Russia, not a strategic pivot",
+  "Where China-North Korea Ties Sit After Kim's Grand Beijing Visit"
+ ],
+ "figures_source": [
+  "FT, Daniel Tudor in Seoul (headline and subhead only, from Kieron's gift link)",
+  "https://www.nbcnews.com/world/asia/kim-jong-un-china-xi-tea-tianjin-cooperation-north-korea-nuclear-trump-rcna612323",
+  "https://www.koreajoongangdaily.com/korea/kims-beijing-visit-was-a-balancing-actnbspbetween-china-and-russia-not-a-strategic-pivot/13003489",
+  "https://chinaglobalsouth.com/analysis/where-china-north-korea-ties-sit-after-kims-grand-beijing-visit/"
+ ],
+ "script": "Xi Jinping gave Kim Jong Un everything a state visit can offer, except the one thing he needs. Money. Kim rode an armoured train for more than twenty hours to Beijing. He got a twenty one gun salute, tea at Zhongnanhai and a banquet in Tianjin. It's his seventh trip to China, but the first called a state visit. So why roll out the red carpet now? One clue sits in Moscow. North Korea has sent troops and missiles for Putin's war in Ukraine, in exchange for aid. And while Kim was still in China, his first vice premier boarded a plane to Russia. Now follow the money. Trade between China and North Korea hit about one point five billion dollars in just the first half of this year. A new bridge over the Yalu River opened in October. Xi wants more goods crossing it. But Beijing offered almost no sanctions relief. So I don't think China is buying Kim. It's renting him back from Russia, cheaply, paying in ceremony instead of cash. My prediction? Kim keeps playing both sides, because each one pays more to keep him. I'd change my mind if China quietly eases sanctions. For your money, a bidding war over Kim keeps Korea risk alive, right next to the factories making your phone's memory chips. So who's really winning Kim, Xi or Putin?",
+ "intro": {
+  "top": "Xi Jinping",
+  "big": [
+   [
+    "EVERYTHING",
+    "white"
+   ],
+   [
+    "BUT MONEY",
+    "red"
+   ]
+  ],
+  "sub": "Kim's first state visit",
+  "face": "Xi Jinping",
+  "face_label": "Hosts Kim Jong Un"
+ },
+ "beats": [
+  {
+   "cam": [
+    116.4,
+    39.9,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "face": "Xi Jinping"
+  },
+  {
+   "at": "train",
+   "cam": [
+    121,
+    39.5,
+    3.6
+   ],
+   "arcs": [
+    {
+     "from": [
+      125.75,
+      39.03
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      125.75,
+      39.03
+     ],
+     "label": "Pyongyang",
+     "sub": "20+ hours by train"
+    }
+   ],
+   "card": {
+    "source": "NBC News",
+    "date": "2 Dec 2026",
+    "headline": "Kim Jong Un enjoys tea and a tour in China as neighbors vow to deepen cooperation",
+    "photo": "Kim Jong Un",
+    "label": "Kim Jong Un, North Korean leader"
+   }
+  },
+  {
+   "at": "salute,",
+   "cam": [
+    116.4,
+    39.9,
+    5
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Beijing",
+     "sub": "21-gun salute"
+    },
+    {
+     "ll": [
+      117.2,
+      39.13
+     ],
+     "label": "Tianjin",
+     "sub": "Banquet",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "Financial Times",
+    "date": "Dec 2026",
+    "headline": "Why China rolled out the red carpet for North Korea’s Kim Jong Un",
+    "photo": "Xi Jinping",
+    "label": "Xi Jinping, Chinese president"
+   }
+  },
+  {
+   "at": "seventh",
+   "cam": [
+    116.4,
+    39.9,
+    4.5
+   ],
+   "view": "7th China trip. 1st official state visit."
+  },
+  {
+   "at": "Moscow.",
+   "cam": [
+    37.62,
+    55.75,
+    3.5
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Moscow",
+     "sub": "Kim's other partner"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      125.75,
+      39.03
+     ],
+     "to": [
+      37.62,
+      55.75
+     ]
+    }
+   ]
+  },
+  {
+   "at": "troops",
+   "cam": [
+    33,
+    50,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "JoongAng Daily",
+    "date": "3 Dec 2026",
+    "headline": "Kim's Beijing visit was a balancing act between China and Russia, not a strategic pivot",
+    "photo": "Vladimir Putin",
+    "label": "Troops and missiles for Russia's war"
+   }
+  },
+  {
+   "at": "plane",
+   "cam": [
+    80,
+    48,
+    1.8
+   ],
+   "arcs": [
+    {
+     "from": [
+      125.75,
+      39.03
+     ],
+     "to": [
+      37.62,
+      55.75
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Moscow",
+     "sub": "Vice premier flies in"
+    }
+   ],
+   "view": "Same week: Kim's No. 2 flew to Russia."
+  },
+  {
+   "at": "Trade",
+   "cam": [
+    121,
+    39.5,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    },
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "AFP",
+    "date": "3 Dec 2026",
+    "headline": "Where China-North Korea Ties Sit After Kim's Grand Beijing Visit",
+    "number": "$1.51bn",
+    "number_sub": "China-North Korea trade, first half 2026",
+    "label": "Trade across the border"
+   }
+  },
+  {
+   "at": "bridge",
+   "cam": [
+    124.39,
+    40.12,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      124.39,
+      40.12
+     ],
+     "label": "Yalu River bridge",
+     "sub": "Opened October"
+    }
+   ],
+   "view": "New Dandong-Sinuiju bridge opened in October."
+  },
+  {
+   "at": "sanctions",
+   "cam": [
+    116.4,
+    39.9,
+    4
+   ],
+   "face": "Xi Jinping",
+   "flags": [
+    "cn"
+   ],
+   "view": "Sanctions relief: almost none."
+  },
+  {
+   "at": "renting",
+   "cam": [
+    80,
+    48,
+    1.6
+   ],
+   "arcs": [
+    {
+     "from": [
+      116.4,
+      39.9
+     ],
+     "to": [
+      125.75,
+      39.03
+     ]
+    },
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      125.75,
+      39.03
+     ]
+    }
+   ],
+   "view": "My read: China pays in ceremony, not cash."
+  },
+  {
+   "at": "prediction?",
+   "cam": [
+    125.75,
+    39.03,
+    5
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "view": "Prediction: Kim keeps playing both sides. I'm wrong if China eases sanctions."
+  },
+  {
+   "at": "factories",
+   "cam": [
+    126.98,
+    37.57,
+    5
+   ],
+   "areas": [
+    {
+     "name": "South Korea",
+     "fill": "blue"
+    },
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      126.98,
+      37.57
+     ],
+     "label": "Seoul",
+     "sub": "Memory chips",
+     "side": "left"
+    }
+   ],
+   "view": "Korea risk sits next to your phone's chips."
+  },
+  {
+   "at": "winning",
+   "cam": [
+    80,
+    48,
+    1.4
+   ],
+   "face": "Xi Jinping",
+   "question": "Who's winning Kim: Xi or Putin?"
+  }
+ ],
+ "visuals": [
+  {
+   "type": "person",
+   "name": "Xi Jinping",
+   "at": "Xi"
+  },
+  {
+   "type": "person",
+   "name": "Kim Jong Un",
+   "at": "Kim"
+  },
+  {
+   "type": "place",
+   "name": "Beijing",
+   "at": "Beijing"
+  },
+  {
+   "type": "place",
+   "name": "Moscow",
+   "at": "Moscow."
+  },
+  {
+   "type": "person",
+   "name": "Vladimir Putin",
+   "at": "Putin's"
+  },
+  {
+   "type": "thing",
+   "name": "Yalu River bridge",
+   "at": "bridge"
+  }
+ ]
+}
