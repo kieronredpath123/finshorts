@@ -1,0 +1,356 @@
+{
+ "id": "3a415a6bb3a9",
+ "source": "BBC",
+ "headline": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+ "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "title_card": "Does Xi Jinping's Kim deal put the AI chip boom at risk?",
+ "yt_title": "Xi Jinping hosts Kim Jong Un next door to the AI chip boom",
+ "hook_type": "question",
+ "analysis_type": "bull_bear",
+ "caption": "Xi Jinping just rolled out the red carpet for Kim Jong Un. Next door, South Korea's chip shipments jumped 265%.",
+ "description": "Kim Jong Un's first state visit to China, and the first by a North Korean leader since 1982. Xi promised firm support.\nThe bit nobody's talking about is South Korea next door, where chip exports just went up 265%. Calm neighbours or a headache for the AI trade?",
+ "hashtags": [
+  "xijinping",
+  "kimjongun",
+  "china",
+  "northkorea",
+  "southkorea",
+  "chips",
+  "worldnews",
+  "stocks"
+ ],
+ "script": "Why is Xi Jinping rolling out the red carpet for Kim Jong Un? It isn't just theatre. The money at stake sits right next door. Kim Jong Un just made his first state visit to China. The last North Korean leader to do that was Kim Il Sung, in nineteen eighty two. Xi vowed firm support. Both sides called for closer ties. North Korea now says China ties are its top foreign policy priority. It's Kim's second meeting with Xi this year. Why does Beijing bother? It wants the reclusive state pulled closer into its orbit. Now look south. South Korea's exports more than doubled in November. Chip shipments surged two hundred and sixty five percent. That's a factory floor of the AI boom, a short drive from Kim's border. So here's the split. Best case, Beijing keeps Pyongyang quiet, and Seoul keeps shipping chips. Worst case, a bolder Kim rattles the one region the AI trade can't easily replace. Honestly? I think the best case wins for now. A calm Korea suits Beijing's own economy too. I'm wrong if Seoul's chip numbers start sliding. For you, this isn't distant politics. Your phone, your laptop and your tech-heavy pension all lean on Korean chips. So when Xi and Kim shake hands, who really holds the cards?",
+ "intro": {
+  "top": "Xi Jinping",
+  "big": [
+   [
+    "KIM",
+    "red"
+   ],
+   [
+    "IN BEIJING",
+    "white"
+   ]
+  ],
+  "sub": "First state visit since 1982",
+  "face": "Xi Jinping",
+  "face_label": "Vows firm support"
+ },
+ "beats": [
+  {
+   "cam": [
+    116.4,
+    39.9,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "face": "Xi Jinping"
+  },
+  {
+   "at": "state",
+   "cam": [
+    116.4,
+    39.9,
+    4.5
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.39,
+      39.9
+     ],
+     "label": "Beijing",
+     "sub": "State visit"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      125.75,
+      39.03
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "1 Dec 2026",
+    "headline": "North Korea’s Kim Jong Un holds talks with China’s Xi in historic state visit",
+    "photo": "Kim Jong Un",
+    "label": "Kim Jong Un, North Korean leader"
+   }
+  },
+  {
+   "at": "nineteen",
+   "cam": [
+    116.4,
+    39.9,
+    4.5
+   ],
+   "view": "First North Korean state visit since Kim Il Sung in 1982."
+  },
+  {
+   "at": "support",
+   "cam": [
+    116.4,
+    39.9,
+    4
+   ],
+   "face": "Xi Jinping",
+   "flags": [
+    "cn"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "1 Dec 2026",
+    "headline": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+    "photo": "Xi Jinping",
+    "label": "Xi Jinping, Chinese president"
+   }
+  },
+  {
+   "at": "priority",
+   "cam": [
+    125.75,
+    39.03,
+    5
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      125.75,
+      39.03
+     ],
+     "label": "Pyongyang",
+     "sub": "North Korea"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "2 Dec 2026",
+    "headline": "North Korea vows to make China ties top foreign policy priority in historic meeting",
+    "photo": "Kim Jong Un",
+    "label": "China ties now priority one"
+   }
+  },
+  {
+   "at": "second",
+   "cam": [
+    121,
+    39.5,
+    3.6
+   ],
+   "arcs": [
+    {
+     "from": [
+      116.4,
+      39.9
+     ],
+     "to": [
+      125.75,
+      39.03
+     ]
+    }
+   ],
+   "view": "Second Xi-Kim meeting this year, after Pyongyang in June."
+  },
+  {
+   "at": "bother?",
+   "cam": [
+    118,
+    38,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    },
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "view": "Beijing wants Pyongyang pulled into its orbit."
+  },
+  {
+   "at": "south.",
+   "cam": [
+    126.98,
+    37.57,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "South Korea",
+     "fill": "blue"
+    },
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      126.98,
+      37.57
+     ],
+     "label": "Seoul",
+     "sub": "South Korea",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "exports",
+   "cam": [
+    126.98,
+    37.57,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "South Korea",
+     "fill": "blue"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "1 Dec 2026",
+    "headline": "South Korea exports more than double in November as chip shipments surge 265%",
+    "number": "+265%",
+    "number_sub": "chip shipments, November",
+    "label": "South Korea's chip boom"
+   }
+  },
+  {
+   "at": "factory",
+   "cam": [
+    126.8,
+    38,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "South Korea",
+     "fill": "blue"
+    },
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "view": "An AI chip hub, a short drive from Kim's border."
+  },
+  {
+   "at": "Best",
+   "cam": [
+    126.98,
+    37.57,
+    5
+   ],
+   "areas": [
+    {
+     "name": "South Korea",
+     "fill": "blue"
+    }
+   ],
+   "view": "Best case: Pyongyang stays quiet, Seoul keeps shipping."
+  },
+  {
+   "at": "Worst",
+   "cam": [
+    125.75,
+    39.03,
+    5
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "view": "Worst case: a bolder Kim rattles the AI supply chain."
+  },
+  {
+   "at": "Honestly?",
+   "cam": [
+    121,
+    38.5,
+    3
+   ],
+   "face": "Xi Jinping",
+   "flags": [
+    "cn"
+   ],
+   "view": "My call: the best case wins for now. I'm wrong if Seoul's chip numbers slide."
+  },
+  {
+   "at": "phone,",
+   "cam": [
+    126.98,
+    37.57,
+    4
+   ],
+   "arcs": [
+    {
+     "from": [
+      126.98,
+      37.57
+     ],
+     "to": [
+      -0.13,
+      51.51
+     ]
+    },
+    {
+     "from": [
+      126.98,
+      37.57
+     ],
+     "to": [
+      -74.0,
+      40.7
+     ]
+    }
+   ],
+   "view": "Your phone, laptop and pension lean on Korean chips."
+  },
+  {
+   "at": "cards?",
+   "cam": [
+    121,
+    38.5,
+    1.4
+   ],
+   "face": "Xi Jinping",
+   "question": "Xi or Kim: who really holds the cards?"
+  }
+ ]
+}
