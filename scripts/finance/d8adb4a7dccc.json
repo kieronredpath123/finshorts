@@ -1,0 +1,538 @@
+{
+ "id": "d8adb4a7dccc",
+ "source": "FT",
+ "headline": "Ukraine war risks ‘metastasising’ into other countries, warns Rubio",
+ "url": "https://www.ft.com/content/4c3ddf51-abd8-440d-b9c8-ca0c83740cd3?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "slot_date": "2026-12-03",
+ "slot": 15,
+ "title_card": "If Putin's war tips into WW3, where would you actually be safe?",
+ "yt_title": "Putin, Iran, Taiwan: where you'd survive World War 3",
+ "hook_type": "you",
+ "analysis_type": "prediction",
+ "caption": "Three flashpoints, one what-if. If it all went nuclear, the research says the safe spots aren't where you'd guess.",
+ "description": "Russia on NATO's doorstep, Iran threatening the Gulf, China rehearsing a Taiwan blockade. This is a what-if, not a forecast.\nThe safe-places bit comes from real research: Xia et al. in Nature Food (2022) and Boyd and Wilson in Risk Analysis (2023). Where would you go?",
+ "hashtags": [
+  "ww3",
+  "putin",
+  "nuclearwinter",
+  "worldnews",
+  "oil",
+  "geopolitics",
+  "stocks"
+ ],
+ "script": "Vladimir Putin's war is creeping toward NATO, and if it ever tipped into World War Three, the safest place on Earth isn't where you'd think. This is a what-if, built on real headlines. Start in Europe. Marco Rubio warned the Ukraine war risks metastasising, as Moscow's attacks get deadlier. Estonia just closed its Russia crossings. Now fly south. Iran threatens to destroy energy sites across the Middle East if its own get hit. Then Asia. Last December, China rehearsed a blockade around Taiwan, home of the world's best chips. Three fuses at once. So imagine the worst, and the nukes fly. A Rutgers-led study found a full US and Russia nuclear war could starve over five billion people, mostly as crops fail under the smoke. Rural Africa sounds remote, but nearly everyone goes hungry, and much of Africa imports grain. So who holds up? Researchers modelled thirty eight island nations. Australia, New Zealand, Iceland, the Solomon Islands and Vanuatu could still feed themselves. Argentina and Uruguay fared well too. Few targets, lots of farmland. Honestly? I don't think it ever gets that far. My bet is the damage stays economic. Petrol is still far pricier than before the Iran war. For your money, war hits the pump and your energy bill long before any bunker. So if it all kicked off tomorrow, where are you going?",
+ "intro": {
+  "top": "Vladimir Putin",
+  "big": [
+   [
+    "WW3",
+    "red"
+   ],
+   [
+    "WHAT IF?",
+    "white"
+   ]
+  ],
+  "sub": "Where would you be safe?",
+  "face": "Vladimir Putin",
+  "face_label": "War creeping toward NATO"
+ },
+ "beats": [
+  {
+   "cam": [
+    34,
+    53,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "what-if,",
+   "cam": [
+    40,
+    35,
+    1.3
+   ],
+   "view": "A what-if. Every flashpoint is a real headline."
+  },
+  {
+   "at": "Europe.",
+   "cam": [
+    25,
+    52,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      4.35,
+      50.85
+     ],
+     "label": "Brussels",
+     "sub": "NATO talks",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "2 Dec 2026",
+    "headline": "Ukraine war risks ‘metastasising’ into other countries, warns Rubio",
+    "label": "Marco Rubio, US secretary of state"
+   }
+  },
+  {
+   "at": "Estonia",
+   "cam": [
+    26,
+    58.6,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Estonia",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      28.19,
+      59.38
+     ],
+     "label": "Narva",
+     "sub": "Russia crossing shut"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "2 Dec 2026",
+    "headline": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
+    "label": "Estonia shuts its Russia crossings"
+   }
+  },
+  {
+   "at": "south.",
+   "cam": [
+    50,
+    30,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      51.39,
+      35.69
+     ],
+     "label": "Tehran",
+     "sub": "Iran"
+    },
+    {
+     "ll": [
+      56.4,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "Oil chokepoint",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      51.39,
+      35.69
+     ]
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "3 Dec 2026",
+    "headline": "Iran threatens to retaliate regionwide if its energy sites are hit",
+    "label": "Energy sites in the crosshairs"
+   }
+  },
+  {
+   "at": "Asia.",
+   "cam": [
+    121,
+    24,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Taiwan",
+     "fill": "blue"
+    },
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      121.56,
+      25.03
+     ],
+     "label": "Taipei",
+     "sub": "Taiwan"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      51.39,
+      35.69
+     ],
+     "to": [
+      121.56,
+      25.03
+     ]
+    }
+   ],
+   "card": {
+    "source": "Al Jazeera",
+    "date": "29 Dec 2025",
+    "headline": "China launches drills around Taiwan in ‘stern warning’ to external forces",
+    "photo": "Xi Jinping",
+    "label": "Blockade rehearsal, Dec 2025"
+   }
+  },
+  {
+   "at": "fuses",
+   "cam": [
+    70,
+    40,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      30.52,
+      50.45
+     ],
+     "to": [
+      51.39,
+      35.69
+     ]
+    },
+    {
+     "from": [
+      51.39,
+      35.69
+     ],
+     "to": [
+      121.56,
+      25.03
+     ]
+    }
+   ],
+   "view": "Three fuses burning at the same time."
+  },
+  {
+   "at": "nukes",
+   "cam": [
+    -40,
+    50,
+    1.1
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      37.62,
+      55.75
+     ]
+    }
+   ],
+   "view": "Hypothetical: a full US-Russia nuclear exchange."
+  },
+  {
+   "at": "Rutgers-led",
+   "cam": [
+    -40,
+    50,
+    1.1
+   ],
+   "card": {
+    "source": "CBS News",
+    "date": "Aug 2022",
+    "headline": "Nuclear war between the U.S. and Russia would kill more than 5 billion people – just from starvation, study finds",
+    "number": "5bn+",
+    "number_sub": "could starve (Nature Food, 2022)",
+    "label": "Famine, not the blasts"
+   }
+  },
+  {
+   "at": "Africa",
+   "cam": [
+    20,
+    5,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Nigeria",
+     "fill": "gold"
+    }
+   ],
+   "view": "Remote isn't safe if your food is imported."
+  },
+  {
+   "at": "modelled",
+   "cam": [
+    150,
+    -25,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "blue"
+    },
+    {
+     "name": "New Zealand",
+     "fill": "blue"
+    }
+   ],
+   "card": {
+    "source": "University of Otago",
+    "date": "9 Feb 2023",
+    "headline": "NZ one of few island nations with potential to produce enough food in a nuclear winter",
+    "number": "38",
+    "number_sub": "island nations modelled",
+    "label": "Boyd & Wilson, Risk Analysis"
+   }
+  },
+  {
+   "at": "Iceland,",
+   "cam": [
+    -19,
+    65,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Iceland",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -21.94,
+      64.15
+     ],
+     "label": "Reykjavik",
+     "sub": "Iceland"
+    }
+   ]
+  },
+  {
+   "at": "Solomon",
+   "cam": [
+    164,
+    -12,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Solomon Is.",
+     "fill": "blue"
+    },
+    {
+     "name": "Vanuatu",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      159.97,
+      -9.43
+     ],
+     "label": "Honiara",
+     "sub": "Solomon Islands"
+    },
+    {
+     "ll": [
+      168.32,
+      -17.73
+     ],
+     "label": "Port Vila",
+     "sub": "Vanuatu",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Argentina",
+   "cam": [
+    -60,
+    -35,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Argentina",
+     "fill": "blue"
+    },
+    {
+     "name": "Uruguay",
+     "fill": "blue"
+    }
+   ],
+   "view": "Southern Hemisphere: few targets, lots of farmland."
+  },
+  {
+   "at": "Honestly?",
+   "cam": [
+    30,
+    30,
+    1.3
+   ],
+   "face": "Vladimir Putin",
+   "view": "My bet: it never gets that far. The damage stays economic."
+  },
+  {
+   "at": "Petrol",
+   "cam": [
+    -2,
+    54,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "3 Dec 2026",
+    "headline": "Petrol prices fall 16p in November in biggest monthly drop on record",
+    "number": "-16p",
+    "number_sub": "still above pre-Iran-war prices",
+    "label": "War shows up at the pump first"
+   }
+  },
+  {
+   "at": "tomorrow,",
+   "cam": [
+    60,
+    0,
+    1.0
+   ],
+   "face": "Vladimir Putin",
+   "question": "WW3 starts tomorrow: where are you going?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Vladimir Putin official portrait",
+   "type": "person",
+   "at": "Putin's"
+  },
+  {
+   "q": "Marco Rubio official portrait",
+   "type": "person",
+   "at": "Rubio"
+  },
+  {
+   "q": "Xi Jinping official portrait",
+   "type": "person",
+   "at": "China"
+  }
+ ],
+ "extra_headlines": [
+  "China launches drills around Taiwan in ‘stern warning’ to external forces",
+  "Nuclear war between the U.S. and Russia would kill more than 5 billion people – just from starvation, study finds",
+  "NZ one of few island nations with potential to produce enough food in a nuclear winter"
+ ],
+ "figures_source": [
+  "https://aljazeera.com/news/2025/12/29/china-to-stage-drills-around-taiwan-in-stern-warning-to-external-forces",
+  "https://www.cbsnews.com/news/nuclear-war-5-billion-people-starvation-deaths-study",
+  "https://www.colorado.edu/today/2022/08/15/nuclear-war-would-cause-global-famine-and-kill-billions-study-finds",
+  "https://www.otago.ac.nz/news/newsroom/nz-one-of-few-island-nations-with-potential-to-produce-enough-food-in-a-nuclear-winter",
+  "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo"
+ ]
+}
