@@ -1,0 +1,334 @@
+{
+ "id": "ad2987c92430",
+ "source": "CNBC",
+ "headline": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
+ "url": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
+ "format": "newsglobe",
+ "opener": "statement",
+ "length": 40,
+ "title_card": "Microsoft just offered 60,000 workers a way out",
+ "yt_title": "Microsoft is paying 60,000 people to leave",
+ "hook_type": "you",
+ "analysis_type": "ripple",
+ "caption": "Microsoft's buyout offer to 60,000 workers is about to close and every big employer is taking notes. Would you take it?",
+ "description": "Microsoft's buyout offer for 60,000 workers is close to its deadline and the rest of corporate America is watching.\nMy guess is buyouts quietly replace layoffs. Would you take the cash or stay put?",
+ "hashtags": [
+  "microsoft",
+  "jobs",
+  "ai",
+  "buyout",
+  "tech",
+  "business"
+ ],
+ "script": "Microsoft just offered sixty thousand workers a way out. And the real target isn't Microsoft's staff at all. The deadline on that buyout offer is almost here. Corporate America is watching closely. Here's the chain reaction. AI is changing how many people a company needs. First, Microsoft pays people to leave quietly. Next, rivals copy it, because shareholders love a smaller wage bill. Then buyouts reach ordinary offices, maybe yours. Sixty thousand people is a sold-out Emirates Stadium. I think buyouts become the new layoffs. They sound kinder and make fewer headlines. My bet is more giants try this by the summer. I'm wrong if most staff say no. If one reaches you, it's cash now versus salary later. So the real target is every desk job watching this. Would you take the money?",
+ "intro": {
+  "top": "Microsoft",
+  "big": [
+   [
+    "60,000",
+    "red"
+   ],
+   [
+    "BUYOUTS",
+    "white"
+   ]
+  ],
+  "sub": "workers offered a way out",
+  "face": "Satya Nadella",
+  "face_label": "Microsoft"
+ },
+ "beats": [
+  {
+   "cam": [
+    -122.13,
+    47.64,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Washington",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.13,
+      47.64
+     ],
+     "label": "Microsoft HQ",
+     "sub": "Redmond, Washington"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Satya Nadella"
+  },
+  {
+   "at": "target",
+   "cam": [
+    -96,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "This isn't really about Microsoft's staff."
+  },
+  {
+   "at": "deadline",
+   "cam": [
+    -122.13,
+    47.64,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Washington",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.13,
+      47.64
+     ],
+     "label": "Microsoft HQ",
+     "sub": "Redmond, Washington"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "3 Dec 2026",
+    "headline": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
+    "number": "60,000",
+    "number_sub": "workers offered a buyout",
+    "label": "Deadline is near"
+   }
+  },
+  {
+   "at": "AI",
+   "cam": [
+    -96,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.13,
+      47.64
+     ],
+     "to": [
+      -74.0,
+      40.71
+     ]
+    },
+    {
+     "from": [
+      -122.13,
+      47.64
+     ],
+     "to": [
+      -87.63,
+      41.88
+     ]
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "3 Dec 2026",
+    "headline": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
+    "logo": "Microsoft",
+    "label": "Expect more buyout offers as AI reshapes jobs"
+   }
+  },
+  {
+   "at": "rivals",
+   "cam": [
+    -96,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.0,
+      40.71
+     ],
+     "label": "Wall Street",
+     "sub": "New York"
+    }
+   ],
+   "view": "Shareholders love a smaller wage bill."
+  },
+  {
+   "at": "ordinary",
+   "cam": [
+    -40,
+    45,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -74.0,
+      40.71
+     ],
+     "to": [
+      -0.13,
+      51.51
+     ]
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "view": "Next stop: ordinary offices. Maybe yours."
+  },
+  {
+   "at": "Emirates",
+   "cam": [
+    -0.11,
+    51.55,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.108,
+      51.555
+     ],
+     "label": "Emirates Stadium",
+     "sub": "London"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "60,000 people = a sold-out Emirates Stadium."
+  },
+  {
+   "at": "think",
+   "cam": [
+    -122.13,
+    47.64,
+    3
+   ],
+   "face": "Satya Nadella",
+   "view": "My view: buyouts become the new layoffs."
+  },
+  {
+   "at": "bet",
+   "cam": [
+    -96,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "gold"
+    }
+   ],
+   "view": "More giants try this by summer. Wrong if staff say no."
+  },
+  {
+   "at": "desk",
+   "cam": [
+    -60,
+    45,
+    1.3
+   ],
+   "face": "Satya Nadella",
+   "question": "A buyout lands on your desk. Take the money or stay?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Satya Nadella",
+   "type": "person",
+   "at": "Microsoft"
+  },
+  {
+   "q": "Microsoft",
+   "type": "entity",
+   "at": "deadline"
+  },
+  {
+   "q": "Microsoft Redmond campus",
+   "type": "entity",
+   "at": "Corporate"
+  },
+  {
+   "q": "office desks",
+   "type": "thing",
+   "at": "ordinary"
+  },
+  {
+   "q": "Emirates Stadium",
+   "type": "place",
+   "at": "Emirates"
+  },
+  {
+   "q": "dollar bills stack",
+   "type": "thing",
+   "at": "cash"
+  }
+ ],
+ "data": [
+  {
+   "at": "deadline",
+   "kind": "big",
+   "title": "Microsoft buyout offer",
+   "items": [
+    {
+     "label": "workers offered",
+     "display": "60,000"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "layoffs",
+   "text": "NEW LAYOFFS"
+  },
+  {
+   "at": "money",
+   "text": "TAKE IT?"
+  }
+ ]
+}
