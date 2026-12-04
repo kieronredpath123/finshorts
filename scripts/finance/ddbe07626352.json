@@ -1,0 +1,470 @@
+{
+ "id": "ddbe07626352",
+ "source": "The Verge",
+ "headline": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+ "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+ "format": "newsglobe",
+ "title_card": "Why did Elon Musk's shareholders dodge the SpaceX question?",
+ "yt_title": "Elon Musk's fans ignored the $3.7tn SpaceX question",
+ "hook_type": "question",
+ "analysis_type": "myth",
+ "caption": "90 minutes of robot hype at Tesla's meeting and not one word on SpaceX. That silence is the story.",
+ "description": "Tesla's shareholder meeting in Austin was all robotaxis and robots, and nobody went near a possible SpaceX merger.\nMusk also admitted Cybercab isn't ready for the masses yet. Does the silence mean it's off, or that it's coming?",
+ "hashtags": [
+  "elonmusk",
+  "tesla",
+  "spacex",
+  "robotaxi",
+  "cybercab",
+  "stocks",
+  "tech"
+ ],
+ "script": "Why did Elon Musk's shareholders dodge the biggest question in the room? Their silence says more than the cheering. At Tesla's annual meeting in Austin, they spent ninety minutes praising his robot roadmap. Robotaxis. Humanoid armies. An abundant future. But nobody touched the potential merger with SpaceX. It's been called a three point seven trillion dollar elephant in the room. Then Musk did something rare. He sounded careful. He said Tesla isn't quite ready to sell its Cybercab driverless cars to the masses. His words? Taxi life is a hard life. Here's what most people will take from that meeting. Silence means the merger is off the table. I think it means the opposite. Nobody dodges a topic that doesn't matter. Call me cynical, but companies go quiet when lawyers are busy. And this has happened before. In twenty sixteen, Tesla bought SolarCity, another Musk company. Shareholders fought that deal in court for years. Now the money part. If you own an S&P five hundred tracker, you own Tesla. A SpaceX deal would change what that slice really is. Less car maker. More rockets and satellites. Honestly, the Cybercab warning worries me more. Tesla's price leans on robotaxis arriving soon. If Musk himself says not yet, that story just got longer. So that's what the cheering drowned out. Would you want your Tesla shares mixed with SpaceX?",
+ "intro": {
+  "top": "Elon Musk",
+  "big": [
+   [
+    "$3.7T",
+    "red"
+   ],
+   [
+    "SILENCE",
+    "white"
+   ]
+  ],
+  "sub": "the question Tesla dodged",
+  "face": "Elon Musk",
+  "face_label": "90 minutes, no SpaceX"
+ },
+ "beats": [
+  {
+   "cam": [
+    -97,
+    33,
+    1.3
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Elon Musk"
+  },
+  {
+   "at": "Austin",
+   "cam": [
+    -97.74,
+    30.27,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.74,
+      30.27
+     ],
+     "label": "Tesla meeting",
+     "sub": "Austin, Texas"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "The Verge",
+    "date": "4 Dec 2026",
+    "headline": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+    "photo": "Elon Musk",
+    "label": "90 minutes of praise"
+   }
+  },
+  {
+   "at": "Robotaxis",
+   "cam": [
+    -97.74,
+    30.27,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.74,
+      30.27
+     ],
+     "label": "The roadmap",
+     "sub": "Robotaxis, robots"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Elon Musk"
+  },
+  {
+   "at": "SpaceX",
+   "cam": [
+    -97.4,
+    28.1,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.16,
+      25.99
+     ],
+     "label": "SpaceX",
+     "sub": "Starbase, Texas",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -97.74,
+      30.27
+     ],
+     "to": [
+      -97.16,
+      25.99
+     ]
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "The Verge",
+    "date": "4 Dec 2026",
+    "headline": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+    "logo": "SpaceX",
+    "label": "The merger nobody raised"
+   }
+  },
+  {
+   "at": "elephant",
+   "cam": [
+    -97.4,
+    28.1,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "The Verge",
+    "date": "4 Dec 2026",
+    "headline": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+    "number": "$3.7T",
+    "number_sub": "elephant in the room",
+    "label": "Tesla + SpaceX"
+   }
+  },
+  {
+   "at": "Cybercab",
+   "cam": [
+    -97.74,
+    30.27,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.74,
+      30.27
+     ],
+     "label": "Cybercab",
+     "sub": "Not ready for the masses"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "4 Dec 2026",
+    "headline": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
+    "logo": "Tesla",
+    "label": "Musk sounds careful"
+   }
+  },
+  {
+   "at": "opposite",
+   "cam": [
+    -97,
+    33,
+    1.4
+   ],
+   "face": "Elon Musk",
+   "view": "Silence isn't 'no'. It's lawyers."
+  },
+  {
+   "at": "SolarCity",
+   "cam": [
+    -122.31,
+    37.56,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.31,
+      37.56
+     ],
+     "label": "SolarCity",
+     "sub": "Bought by Tesla, 2016"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.31,
+      37.56
+     ],
+     "to": [
+      -97.74,
+      30.27
+     ]
+    }
+   ],
+   "flags": [
+    "us"
+   ]
+  },
+  {
+   "at": "court",
+   "cam": [
+    -122.31,
+    37.56,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.31,
+      37.56
+     ],
+     "label": "Years in court",
+     "sub": "Shareholders sued"
+    }
+   ],
+   "flags": [
+    "us"
+   ]
+  },
+  {
+   "at": "tracker",
+   "cam": [
+    -74.01,
+    40.71,
+    5
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "S&P 500",
+     "sub": "Tesla is in your tracker"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -97.74,
+      30.27
+     ],
+     "to": [
+      -74.01,
+      40.71
+     ]
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "S&P tracker? You own Tesla."
+  },
+  {
+   "at": "rockets",
+   "cam": [
+    -97.4,
+    28.1,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.16,
+      25.99
+     ],
+     "label": "Rockets",
+     "sub": "and satellites",
+     "side": "left"
+    }
+   ],
+   "flags": [
+    "us"
+   ]
+  },
+  {
+   "at": "Honestly",
+   "cam": [
+    -97,
+    33,
+    1.3
+   ],
+   "face": "Elon Musk",
+   "view": "My view: Cybercab is the real worry."
+  },
+  {
+   "at": "longer",
+   "cam": [
+    -97.74,
+    30.27,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.74,
+      30.27
+     ],
+     "label": "Robotaxi story",
+     "sub": "just got longer"
+    }
+   ],
+   "flags": [
+    "us"
+   ]
+  },
+  {
+   "at": "Would",
+   "cam": [
+    -97,
+    33,
+    1.2
+   ],
+   "face": "Elon Musk",
+   "question": "Tesla + SpaceX: yes or no?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Elon Musk",
+   "type": "person",
+   "at": "Elon"
+  },
+  {
+   "q": "Tesla",
+   "type": "entity",
+   "at": "Tesla's"
+  },
+  {
+   "q": "Austin Texas skyline",
+   "type": "place",
+   "at": "Austin"
+  },
+  {
+   "q": "SpaceX",
+   "type": "entity",
+   "at": "SpaceX"
+  },
+  {
+   "q": "Tesla Cybercab",
+   "type": "thing",
+   "at": "Cybercab"
+  },
+  {
+   "q": "SolarCity",
+   "type": "entity",
+   "at": "SolarCity"
+  },
+  {
+   "q": "Wall Street sign New York",
+   "type": "place",
+   "at": "tracker"
+  },
+  {
+   "q": "Falcon 9 rocket launch",
+   "type": "thing",
+   "at": "rockets"
+  }
+ ],
+ "data": [
+  {
+   "at": "elephant",
+   "kind": "big",
+   "title": "The question nobody asked",
+   "items": [
+    {
+     "label": "Tesla + SpaceX elephant",
+     "display": "$3.7T"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "opposite",
+   "text": "THE OPPOSITE"
+  },
+  {
+   "at": "longer",
+   "text": "NOT YET"
+  }
+ ]
+}
