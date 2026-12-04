@@ -1,0 +1,442 @@
+{
+ "id": "19a73cd60c57",
+ "source": "CNBC",
+ "headline": "Trump says he received phone call from Warsh ahead of Fed meeting",
+ "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+ "format": "newsglobe",
+ "title_card": "Why is Trump's call with his Fed chair a big deal?",
+ "yt_title": "Trump's private call with his Fed chair has a 1970s echo",
+ "hook_type": "consequence",
+ "analysis_type": "prediction",
+ "caption": "The Fed chair rang Trump right before a rate decision. The 1970s are why markets watch calls like this so closely.",
+ "description": "Trump says Fed chair Kevin Warsh called him ahead of the Fed meeting and they talked economy and jobs.\nNixon and Arthur Burns are the reason markets get twitchy about this stuff. Is Warsh his own man or not?",
+ "hashtags": [
+  "trump",
+  "kevinwarsh",
+  "federalreserve",
+  "interestrates",
+  "mortgage",
+  "economy",
+  "stocks"
+ ],
+ "script": "Donald Trump just took a call from his Fed chair. And the timing is what should worry you. Trump says Kevin Warsh phoned him ahead of the Fed's next meeting. They talked about the economy and the labor market. That's all we've been told. So why are traders paying attention? Fed officials have been signalling more rate hikes. Trump has spent years demanding lower rates. And Warsh is the man Trump picked for the job. So a private chat before a rate decision gets noticed. Markets have seen this film. In the early seventies, Richard Nixon leaned on his Fed chair, Arthur Burns, for cheap money before an election. Burns delivered. Inflation then raged for most of the decade. It took Paul Volcker's brutal rate hikes to finally crush it. That's why markets guard the Fed's independence so fiercely. A central bank that looks like it takes orders can't calm inflation, because nobody believes it. And you? Your mortgage, your savings rate and your car loan all feel this decision. Honestly? One phone call proves nothing. Presidents and Fed chairs do talk. My bet: Warsh holds firm at this meeting and doesn't hand Trump a cut. The whole market is watching. I'm wrong if he suddenly blinks. Then I'd expect bond markets to push your long-term borrowing costs up anyway. So, is Kevin Warsh his own man?",
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "FED",
+    "red"
+   ],
+   [
+    "CALL",
+    "white"
+   ]
+  ],
+  "sub": "right before a rate decision",
+  "face": "Donald Trump",
+  "face_label": "Got a call from Warsh"
+ },
+ "beats": [
+  {
+   "cam": [
+    -77.04,
+    38.9,
+    1.3
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "Warsh",
+   "cam": [
+    -77.04,
+    38.9,
+    7.5
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "White House",
+     "sub": "Washington, D.C."
+    },
+    {
+     "ll": [
+      -77.046,
+      38.893
+     ],
+     "label": "Federal Reserve",
+     "sub": "Eccles Building",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.046,
+      38.893
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ]
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "3 Dec 2026",
+    "headline": "Trump says he received phone call from Warsh ahead of Fed meeting",
+    "photo": "Kevin Warsh",
+    "label": "Called before the Fed meets"
+   }
+  },
+  {
+   "at": "economy",
+   "cam": [
+    -77.04,
+    38.9,
+    7.5
+   ],
+   "face": "Kevin Warsh",
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "The call",
+     "sub": "Economy and jobs"
+    }
+   ],
+   "flags": [
+    "us"
+   ]
+  },
+  {
+   "at": "signalling",
+   "cam": [
+    -77.046,
+    38.893,
+    8.5
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.046,
+      38.893
+     ],
+     "label": "Federal Reserve",
+     "sub": "Rate-setters"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "18 Nov 2026",
+    "headline": "Fed officials expect more rate hikes, worry about AI impact on inflation, minutes show",
+    "number": "HIKES",
+    "number_sub": "what Fed officials expect",
+    "label": "From the Fed's own minutes"
+   }
+  },
+  {
+   "at": "demanding",
+   "cam": [
+    -98,
+    39,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "face": "Donald Trump",
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Trump",
+     "sub": "Wants lower rates"
+    }
+   ],
+   "flags": [
+    "us"
+   ]
+  },
+  {
+   "at": "picked",
+   "cam": [
+    -77.046,
+    38.893,
+    7
+   ],
+   "face": "Kevin Warsh",
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "16 Nov 2026",
+    "headline": "Analysis: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
+    "photo": "Kevin Warsh",
+    "label": "Trump's pick, now Fed chair"
+   }
+  },
+  {
+   "at": "film",
+   "cam": [
+    -77.04,
+    38.9,
+    5
+   ],
+   "face": "Richard Nixon",
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Nixon and Burns",
+     "sub": "Early 1970s"
+    }
+   ],
+   "flags": [
+    "us"
+   ]
+  },
+  {
+   "at": "Inflation",
+   "cam": [
+    -98,
+    39,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "face": "Arthur Burns",
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "1970s",
+     "sub": "A decade of inflation"
+    }
+   ]
+  },
+  {
+   "at": "Volcker",
+   "cam": [
+    -77.046,
+    38.893,
+    7
+   ],
+   "face": "Paul Volcker",
+   "pins": [
+    {
+     "ll": [
+      -77.046,
+      38.893
+     ],
+     "label": "Volcker's Fed",
+     "sub": "Brutal rate hikes"
+    }
+   ],
+   "flags": [
+    "us"
+   ]
+  },
+  {
+   "at": "independence",
+   "cam": [
+    -40,
+    35,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "view": "A Fed that takes orders can't fight inflation."
+  },
+  {
+   "at": "mortgage",
+   "cam": [
+    -38,
+    45,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "view": "Your mortgage rides on this decision."
+  },
+  {
+   "at": "Honestly",
+   "cam": [
+    -77.04,
+    38.9,
+    6
+   ],
+   "face": "Kevin Warsh",
+   "view": "My bet: Warsh holds firm, no cut."
+  },
+  {
+   "at": "firm",
+   "cam": [
+    -74.01,
+    40.71,
+    6.5
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "New York Fed",
+     "sub": "John Williams"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -74.01,
+      40.71
+     ],
+     "to": [
+      -77.046,
+      38.893
+     ]
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "23 Nov 2026",
+    "headline": "Fed's John Williams indicates higher interest rates likely 'over time' to address inflation",
+    "number": "HIGHER",
+    "number_sub": "rates 'over time'",
+    "label": "Hawks at the Fed"
+   }
+  },
+  {
+   "at": "blinks",
+   "cam": [
+    -74.01,
+    40.71,
+    5
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Bond market",
+     "sub": "Wall Street"
+    }
+   ],
+   "view": "If Warsh blinks, bonds push rates up."
+  },
+  {
+   "at": "own",
+   "cam": [
+    -77.04,
+    38.9,
+    1.2
+   ],
+   "face": "Kevin Warsh",
+   "question": "Is Warsh his own man? Yes or no?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "Kevin Warsh",
+   "type": "person",
+   "at": "Warsh"
+  },
+  {
+   "q": "Federal Reserve Eccles Building",
+   "type": "gov",
+   "at": "Fed's"
+  },
+  {
+   "q": "Richard Nixon official portrait",
+   "type": "person",
+   "at": "Nixon"
+  },
+  {
+   "q": "Arthur Burns",
+   "type": "person",
+   "at": "Burns"
+  },
+  {
+   "q": "Paul Volcker",
+   "type": "person",
+   "at": "Volcker"
+  },
+  {
+   "q": "house keys sold sign",
+   "type": "thing",
+   "at": "mortgage"
+  },
+  {
+   "q": "Wall Street sign New York",
+   "type": "place",
+   "at": "bond"
+  }
+ ],
+ "punch": [
+  {
+   "at": "delivered",
+   "text": "HE DELIVERED"
+  },
+  {
+   "at": "nothing",
+   "text": "PROVES NOTHING?"
+  },
+  {
+   "at": "blinks",
+   "text": "BLINK"
+  }
+ ]
+}
