@@ -1,0 +1,467 @@
+{
+ "id": "92acf9a9df5a",
+ "source": "CNBC",
+ "headline": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+ "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+ "format": "newsglobe",
+ "title_card": "Why is Donald Trump shielding Nvidia's Jensen Huang?",
+ "yt_title": "Trump just shielded Jensen Huang and Nvidia",
+ "hook_type": "question",
+ "analysis_type": "follow_money",
+ "caption": "Trump says he saw nothing criminal in Huang's testimony. Nvidia holders relax, but this fight just got longer.",
+ "description": "A day after the Senate went after Jensen Huang, Trump said he saw nothing criminal and wants the hearings wrapped up. Warren still wants a DOJ referral.\nIf you own a tracker fund you own a chunk of Nvidia, so this is your fight too. Is Huang safe now or did this just get bigger?",
+ "hashtags": [
+  "donaldtrump",
+  "jensenhuang",
+  "nvidia",
+  "chips",
+  "stocks",
+  "tech",
+  "business"
+ ],
+ "script": "Why is Donald Trump shielding Jensen Huang? The answer is sitting in your pension. One day after a brutal Senate grilling, Trump said he saw nothing criminal. He wants Congress to wrap up the hearings. Senators had pressed Huang about his affair with a suspected Chinese spy. That person's company is under investigation for possible chip diversion. Huang himself admitted Nvidia chips were smuggled into China. He called chips the most powerful weapon in the world. And he said Huang must be protected. Democrats aren't backing off. Elizabeth Warren says Huang lied to Congress and should be prosecuted. She's floating a Justice Department referral. Follow the money. First winner: Nvidia shareholders. The White House just took the worst outcome away. One of those shareholders, a newspaper notes, is Trump himself. The loser is Washington's leverage. A chipmaker the president protects is hard to punish over China. Then there's you. Nvidia is one of the biggest weights in most tracker funds. Your pension just got a political bodyguard. My worry? A shield turns a scandal into a party fight. And party fights last. Oil was the weapon of the seventies. Chips are this decade's. Weapons get regulated. Commerce Secretary Howard Lutnick testifies under oath on December seventeenth. If Democrats drop the referral after that, I'm wrong. So is Huang safe now, or did Trump just make this bigger?",
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "SHIELDS",
+    "red"
+   ],
+   [
+    "HUANG",
+    "white"
+   ]
+  ],
+  "sub": "'Saw nothing criminal'",
+  "face": "Donald Trump",
+  "face_label": "Steps in for Nvidia's boss"
+ },
+ "beats": [
+  {
+   "cam": [
+    -77.04,
+    38.9,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "criminal",
+   "cam": [
+    -77.04,
+    38.9,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "White House",
+     "sub": "Washington, D.C."
+    }
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "CNBC",
+    "date": "4 Dec 2026",
+    "headline": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+    "photo": "Donald Trump",
+    "label": "Wrap up the hearings"
+   }
+  },
+  {
+   "at": "affair",
+   "cam": [
+    -77.01,
+    38.89,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "US Senate",
+     "sub": "Capitol Hill"
+    }
+   ],
+   "face": "Jensen Huang",
+   "card": {
+    "source": "The Guardian",
+    "date": "3 Dec 2026",
+    "headline": "Top Democrats promise tense hearing with Jensen Huang is ‘just the start’",
+    "photo": "Jensen Huang",
+    "label": "Grilled over a suspected spy"
+   }
+  },
+  {
+   "at": "smuggled",
+   "cam": [
+    105,
+    35,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "China",
+     "sub": "Where the chips ended up"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -121.96,
+      37.37
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "4 Dec 2026",
+    "headline": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "logo": "Nvidia",
+    "label": "Chips smuggled into China"
+   }
+  },
+  {
+   "at": "weapon",
+   "cam": [
+    -77.04,
+    38.9,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "White House",
+     "sub": "Washington, D.C."
+    }
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "BBC",
+    "date": "4 Dec 2026",
+    "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+    "number": "WEAPON",
+    "number_sub": "what Trump calls chips",
+    "label": "Huang must be protected"
+   }
+  },
+  {
+   "at": "Warren",
+   "cam": [
+    -77.01,
+    38.89,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Massachusetts",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "Senate Banking Committee",
+     "sub": "Washington, D.C."
+    }
+   ],
+   "face": "Elizabeth Warren",
+   "card": {
+    "source": "TechCrunch",
+    "date": "4 Dec 2026",
+    "headline": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+    "photo": "Elizabeth Warren",
+    "label": "Wants a DOJ referral"
+   }
+  },
+  {
+   "at": "winner",
+   "cam": [
+    -121.96,
+    37.37,
+    7
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -121.96,
+      37.37
+     ],
+     "label": "Nvidia HQ",
+     "sub": "Santa Clara"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -121.96,
+      37.37
+     ]
+    }
+   ],
+   "view": "Winner one: Nvidia shareholders."
+  },
+  {
+   "at": "newspaper",
+   "cam": [
+    -77.04,
+    38.9,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "White House",
+     "sub": "Washington, D.C."
+    }
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "The Guardian",
+    "date": "4 Dec 2026",
+    "headline": "Trump seems more than willing to hand control to the Huang gang",
+    "logo": "Nvidia",
+    "label": "Trump owns Nvidia stock"
+   }
+  },
+  {
+   "at": "leverage",
+   "cam": [
+    20,
+    30,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    },
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.01,
+      38.89
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "view": "Loser: Washington's leverage over China sales."
+  },
+  {
+   "at": "tracker",
+   "cam": [
+    -74.01,
+    40.71,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Wall Street",
+     "sub": "New York"
+    }
+   ],
+   "view": "Your tracker fund just got a bodyguard."
+  },
+  {
+   "at": "worry",
+   "cam": [
+    -96,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Jensen Huang",
+   "view": "My view: a shield makes this last longer."
+  },
+  {
+   "at": "Oil",
+   "cam": [
+    20,
+    30,
+    1.2
+   ],
+   "view": "Oil was the 70s weapon. Chips are this one."
+  },
+  {
+   "at": "Lutnick",
+   "cam": [
+    -77.01,
+    38.89,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "Senate Banking Committee",
+     "sub": "Under oath"
+    }
+   ],
+   "face": "Howard Lutnick",
+   "card": {
+    "source": "CNBC",
+    "date": "4 Dec 2026",
+    "headline": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+    "number": "UNDER OATH",
+    "number_sub": "Lutnick, 17 December",
+    "label": "Next up: Lutnick"
+   }
+  },
+  {
+   "at": "safe",
+   "cam": [
+    -77.01,
+    38.89,
+    1.3
+   ],
+   "face": "Jensen Huang",
+   "question": "Huang safe now, or did Trump make it bigger?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "Jensen Huang",
+   "type": "person",
+   "at": "Jensen"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Senate"
+  },
+  {
+   "q": "Nvidia",
+   "type": "entity",
+   "at": "Nvidia"
+  },
+  {
+   "q": "Elizabeth Warren official portrait",
+   "type": "person",
+   "at": "Warren"
+  },
+  {
+   "q": "New York Stock Exchange",
+   "type": "place",
+   "at": "tracker"
+  },
+  {
+   "q": "Howard Lutnick official portrait",
+   "type": "person",
+   "at": "Lutnick"
+  }
+ ],
+ "quotes": [
+  {
+   "at": "criminal",
+   "name": "Donald Trump",
+   "handle": "@realDonaldTrump",
+   "platform": "statement",
+   "text": "saw nothing criminal"
+  }
+ ],
+ "data": [
+  {
+   "at": "seventeenth",
+   "kind": "big",
+   "title": "Lutnick testifies under oath",
+   "items": [
+    {
+     "label": "December",
+     "display": "17"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "protected",
+   "text": "PROTECTED."
+  },
+  {
+   "at": "bodyguard",
+   "text": "BODYGUARD"
+  }
+ ]
+}
