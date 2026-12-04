@@ -1,1 +1,440 @@
-{"slot_date": "2026-12-04", "slot": 15, "title_card": "placeholder: Sarov video being written"}
+{
+ "source": "FT",
+ "headline": "Explosion at Russia’s secretive nuclear weapons centre kills five",
+ "url": "https://www.ft.com/russia",
+ "format": "newsglobe",
+ "slot_date": "2026-12-04",
+ "extra_headlines": [
+  "Five dead in emergency incident at Russian nuclear research centre, authorities say",
+  "The Russian Villagers Living In The Shadow Of A Nuclear Tragedy",
+  "U.K. lifts Chernobyl restrictions on sheep"
+ ],
+ "figures_source": [
+  "https://www.abc.net.au/news/2026-12-04/emergency-incident-at-russian-nuclear-research-centre-in-sarov/107464422",
+  "https://www.rferl.org/a/russia-mayak-villagers-living-in-shadow-nuclear-tragedy/28921944.html",
+  "https://www.upi.com/Science_News/2012/03/23/UK-lifts-Chernobyl-restrictions-on-sheep/40981332528132/",
+  "https://gov.wales/node/8703",
+  "https://en.wikipedia.org/wiki/Volga"
+ ],
+ "visuals": [
+  {
+   "q": "Vladimir Putin official portrait",
+   "type": "person",
+   "at": "Putin's"
+  }
+ ],
+ "id": "4f919dd799c0",
+ "slot": 15,
+ "title_card": "What if Putin's secret nuclear city had really blown?",
+ "yt_title": "Putin's secret nuclear city blew up. What if it was nuclear?",
+ "hook_type": "you",
+ "analysis_type": "ripple",
+ "caption": "Five dead at Russia's nuclear weapons centre. Officials say it wasn't nuclear. So what if it had been?",
+ "description": "An explosion at Russia's nuclear weapons centre in Sarov killed five. Officials say a propellant charge went off and no fissile material was affected, so this video is a what-if, not a claim about what happened.\nRivers, fallout and prices: the history is real (Mayak and the Techa river, Chernobyl and the UK sheep checks that ran until 2012). Would you trust Moscow to tell you if it had been nuclear?",
+ "hashtags": [
+  "russia",
+  "nuclear",
+  "putin",
+  "worldnews",
+  "chernobyl",
+  "geopolitics"
+ ],
+ "script": "Vladimir Putin's secret nuclear weapons city just had a deadly blast, so what would happen to you if it had actually gone nuclear? First, the facts. An explosion at the Russian Federal Nuclear Center in Sarov killed five people. Officials blame a propellant charge, and say no fissile material was affected. So this is a what-if, not what happened. But Sarov isn't any old factory. It's where the Soviets designed their first atomic bomb. Now imagine the worst. The scariest part isn't the flash, it's the water. Sarov sits on the Satis river, which drains into the Oka, then the Volga. Eleven of Russia's twenty biggest cities, Moscow included, sit in the Volga basin. Russia has history here. Near the Mayak plant, nuclear waste poured into the Techa river, and villagers drank from it for decades. Then the wind. After Chernobyl in 1986, almost ten thousand British farms had sheep restrictions, and the last ones in Wales were only freed in 2012. That's about fifteen hundred miles away. For your money, this is where I think it would bite. Russia is the world's biggest wheat exporter and a giant in nuclear fuel. A real accident there would send bread, energy bills and uranium prices jumping within days. Honestly, the blast worries me less than the secrecy. So if this had been nuclear, would you trust Moscow to tell you?",
+ "intro": {
+  "top": "Vladimir Putin",
+  "big": [
+   [
+    "NUCLEAR",
+    "red"
+   ],
+   [
+    "WHAT IF?",
+    "white"
+   ]
+  ],
+  "sub": "Blast at Russia's secret bomb city",
+  "face": "Vladimir Putin",
+  "face_label": "Russia's nuclear weapons city"
+ },
+ "beats": [
+  {
+   "cam": [
+    40,
+    55,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "explosion",
+   "cam": [
+    43.3,
+    54.9,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      43.32,
+      54.93
+     ],
+     "label": "Sarov",
+     "sub": "Russian Federal Nuclear Center"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "4 Dec 2026",
+    "headline": "Explosion at Russia’s secretive nuclear weapons centre kills five",
+    "number": "5",
+    "number_sub": "killed",
+    "label": "Russian Federal Nuclear Center, Sarov"
+   }
+  },
+  {
+   "at": "Officials",
+   "cam": [
+    43.3,
+    54.9,
+    8
+   ],
+   "pins": [
+    {
+     "ll": [
+      43.32,
+      54.93
+     ],
+     "label": "Sarov",
+     "sub": "Russian Federal Nuclear Center"
+    }
+   ],
+   "card": {
+    "source": "ABC News",
+    "date": "4 Dec 2026",
+    "headline": "Five dead in emergency incident at Russian nuclear research centre, authorities say",
+    "label": "Officials: propellant charge, no fissile material"
+   }
+  },
+  {
+   "at": "what-if,",
+   "cam": [
+    40,
+    52,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "view": "A what-if. It was NOT a nuclear explosion."
+  },
+  {
+   "at": "Soviets",
+   "cam": [
+    43.3,
+    54.9,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      43.32,
+      54.93
+     ],
+     "label": "Arzamas-16",
+     "sub": "Secret city, now Sarov"
+    }
+   ],
+   "view": "Where the first Soviet atomic bomb was designed."
+  },
+  {
+   "at": "worst.",
+   "cam": [
+    40,
+    52,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "view": "Now imagine the worst."
+  },
+  {
+   "at": "Satis",
+   "cam": [
+    44,
+    55.6,
+    5.5
+   ],
+   "pins": [
+    {
+     "ll": [
+      43.32,
+      54.93
+     ],
+     "label": "Sarov",
+     "sub": "Russian Federal Nuclear Center"
+    },
+    {
+     "ll": [
+      44.0,
+      56.33
+     ],
+     "label": "Nizhny Novgorod",
+     "sub": "Oka meets the Volga",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      43.32,
+      54.93
+     ],
+     "to": [
+      44.0,
+      56.33
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Eleven",
+   "cam": [
+    42,
+    52,
+    3
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Moscow",
+     "sub": "Volga basin",
+     "side": "left"
+    },
+    {
+     "ll": [
+      48.03,
+      46.35
+     ],
+     "label": "Astrakhan",
+     "sub": "Volga delta"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      44.0,
+      56.33
+     ],
+     "to": [
+      48.03,
+      46.35
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Mayak",
+   "cam": [
+    60.8,
+    55.7,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      60.8,
+      55.7
+     ],
+     "label": "Mayak",
+     "sub": "Techa river"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      43.32,
+      54.93
+     ],
+     "to": [
+      60.8,
+      55.7
+     ]
+    }
+   ],
+   "card": {
+    "source": "RFE/RL",
+    "date": "16 Dec 2017",
+    "headline": "The Russian Villagers Living In The Shadow Of A Nuclear Tragedy",
+    "number": "1957",
+    "number_sub": "Mayak waste tank blast",
+    "label": "Villagers drank from the Techa river"
+   }
+  },
+  {
+   "at": "Chernobyl",
+   "cam": [
+    30.1,
+    51.4,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.1,
+      51.39
+     ],
+     "label": "Chernobyl",
+     "sub": "1986"
+    }
+   ],
+   "flags": [
+    "ua"
+   ]
+  },
+  {
+   "at": "ten",
+   "cam": [
+    10,
+    52,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "arcs": [
+    {
+     "from": [
+      30.1,
+      51.39
+     ],
+     "to": [
+      -3.8,
+      53.0
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -3.8,
+      53.0
+     ],
+     "label": "North Wales",
+     "sub": "Last farms freed 2012",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "UPI",
+    "date": "23 Mar 2012",
+    "headline": "U.K. lifts Chernobyl restrictions on sheep",
+    "number": "9,800",
+    "number_sub": "UK farms restricted",
+    "label": "26 years of sheep checks"
+   }
+  },
+  {
+   "at": "money,",
+   "cam": [
+    45,
+    50,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "gold"
+    }
+   ],
+   "view": "Wheat. Nuclear fuel. Your bills."
+  },
+  {
+   "at": "uranium",
+   "cam": [
+    10,
+    45,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "view": "Bread, energy and uranium would jump within days."
+  },
+  {
+   "at": "secrecy.",
+   "cam": [
+    37.6,
+    55.75,
+    4
+   ],
+   "face": "Vladimir Putin",
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Kremlin",
+     "sub": "Moscow"
+    }
+   ],
+   "view": "The bigger risk: what Moscow wouldn't tell you."
+  },
+  {
+   "at": "trust",
+   "cam": [
+    40,
+    45,
+    1.0
+   ],
+   "face": "Vladimir Putin",
+   "question": "If it HAD been nuclear, would you trust Moscow to tell you?"
+  }
+ ]
+}
