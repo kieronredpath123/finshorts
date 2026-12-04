@@ -1,0 +1,390 @@
+{
+ "id": "c68a62385f3f",
+ "source": "CNBC",
+ "headline": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
+ "url": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
+ "figures_source": "Other figures from same-day candidates: cd71ad316d70 (Guardian, bitcoin slumped nearly 14%, crypto market below $2tn), f72950c6793c (CNBC, $50,000 mark, Glassnode $4 billion realised losses), 23a16f175a52 (CNBC, Coinbase and Blockchain.com lent $450 million), a614f5746f2e (CNBC, gold almost 3%), 150f6f9db0e7 (Guardian, tech firms call for urgent switch to advanced encryption)",
+ "format": "newsglobe",
+ "title_card": "Could Donald Trump's company be forced to sell its bitcoin?",
+ "yt_title": "Trump Media's $200m bitcoin loan just got scary",
+ "hook_type": "consequence",
+ "analysis_type": "bull_bear",
+ "caption": "Trump Media borrowed $200m against bitcoin right before bitcoin fell off a cliff. One lender can sell the coins if it keeps going.",
+ "description": "Trump Media's new $200 million loan is backed by bitcoin, and bitcoin just had its worst day of capitulation on record.\nIf it keeps sliding a lender could sell the coins, which is the part that worries me. Would you hold through this or get out?",
+ "hashtags": [
+  "trumpmedia",
+  "bitcoin",
+  "donaldtrump",
+  "crypto",
+  "coinbase",
+  "stocks",
+  "breakingnews"
+ ],
+ "script": "Donald Trump's company just got a bitcoin problem. And the spark wasn't a crypto scandal. It was a warning about code. Trump Media just refinanced its debt. One new loan is two hundred million dollars, backed by bitcoin. If prices keep falling, one lender could sell that bitcoin. On Thursday, bitcoin slumped nearly fourteen percent. Tech giants and US intelligence agencies urged a switch to stronger encryption. That stoked fear about bitcoin's own security. Now it's flirting with fifty thousand dollars. Holders booked four billion in losses in one day. Glassnode calls it the largest capitulation ever. Here's the twist. Coinbase and Blockchain dot com lent Trump Media four hundred and fifty million. Both are major crypto political donors. Best case? Bitcoin bounces, the lender sits tight, and this is one ugly week. Worst case? The coins get sold into a falling market, and that selling drags prices lower. Honestly? I lean bearish. Loans backed by a crashing coin are exactly what sank crypto lenders in twenty twenty-two. Meanwhile gold jumped almost three percent. Money is running to the oldest safe haven there is. Where's your money in this? Coinbase sits in the S and P five hundred. So your tracker fund owns a slice of one of these lenders. The real risk isn't politics. It's a loan with a trapdoor. Would you hold bitcoin through this, or get out?",
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "$200M",
+    "red"
+   ],
+   [
+    "LOAN",
+    "white"
+   ]
+  ],
+  "sub": "Backed by bitcoin",
+  "face": "Donald Trump",
+  "face_label": "Trump Media's bitcoin bet"
+ },
+ "beats": [
+  {
+   "cam": [
+    -96,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "refinanced",
+   "cam": [
+    -82.53,
+    27.34,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Florida",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -82.53,
+      27.34
+     ],
+     "label": "Trump Media",
+     "sub": "Sarasota, Florida"
+    }
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "CNBC",
+    "date": "4 Dec 2026",
+    "headline": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
+    "number": "$200M",
+    "number_sub": "loan backed by bitcoin",
+    "label": "A lender could sell the coins"
+   }
+  },
+  {
+   "at": "slumped",
+   "cam": [
+    -96,
+    38,
+    1.6
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "3 Dec 2026",
+    "headline": "Bitcoin dips to lowest level in two years after encryption warnings stoke fear",
+    "number": "-14%",
+    "number_sub": "bitcoin on Thursday",
+    "label": "Crypto market below $2tn"
+   }
+  },
+  {
+   "at": "encryption",
+   "cam": [
+    -77.04,
+    38.9,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "US intelligence agencies",
+     "sub": "Washington, D.C."
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.08,
+      37.39
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ]
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "3 Dec 2026",
+    "headline": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+    "logo": "Microsoft",
+    "label": "Urgent switch to stronger encryption"
+   }
+  },
+  {
+   "at": "flirting",
+   "cam": [
+    -74.01,
+    40.71,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Wall Street",
+     "sub": "New York"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "4 Dec 2026",
+    "headline": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+    "number": "$4B",
+    "number_sub": "losses realised in one day",
+    "label": "Glassnode data"
+   }
+  },
+  {
+   "at": "twist",
+   "cam": [
+    -82.53,
+    27.34,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      -82.53,
+      27.34
+     ],
+     "label": "Trump Media",
+     "sub": "Sarasota, Florida"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -74.01,
+      40.71
+     ],
+     "to": [
+      -82.53,
+      27.34
+     ]
+    }
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "CNBC",
+    "date": "3 Dec 2026",
+    "headline": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+    "logo": "Coinbase",
+    "label": "Coinbase + Blockchain.com: $450M"
+   }
+  },
+  {
+   "at": "Best",
+   "cam": [
+    -96,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "view": "Best case: bitcoin bounces, lender sits tight."
+  },
+  {
+   "at": "Worst",
+   "cam": [
+    -96,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "view": "Worst case: forced selling drags prices lower."
+  },
+  {
+   "at": "bearish",
+   "cam": [
+    -96,
+    38,
+    1.4
+   ],
+   "face": "Donald Trump",
+   "view": "My view: bearish. 2022 all over again."
+  },
+  {
+   "at": "gold",
+   "cam": [
+    -74.01,
+    40.71,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Gold",
+     "sub": "Up almost 3%"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "3 Dec 2026",
+    "headline": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+    "number": "+3%",
+    "number_sub": "gold, same day",
+    "label": "Running to safety"
+   }
+  },
+  {
+   "at": "tracker",
+   "cam": [
+    -74.01,
+    40.71,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "S&P 500",
+     "sub": "Coinbase is in it"
+    }
+   ],
+   "view": "Your tracker fund owns a slice of a lender."
+  },
+  {
+   "at": "trapdoor",
+   "cam": [
+    -82.53,
+    27.34,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      -82.53,
+      27.34
+     ],
+     "label": "Trump Media",
+     "sub": "Sarasota, Florida"
+    }
+   ],
+   "face": "Donald Trump",
+   "view": "Not politics. A loan with a trapdoor."
+  },
+  {
+   "at": "hold",
+   "cam": [
+    -96,
+    38,
+    1.3
+   ],
+   "face": "Donald Trump",
+   "question": "Hold bitcoin through this, or get out?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "Trump Media & Technology Group",
+   "type": "entity",
+   "at": "Media"
+  },
+  {
+   "q": "bitcoin coin",
+   "type": "thing",
+   "at": "bitcoin"
+  },
+  {
+   "q": "Coinbase",
+   "type": "entity",
+   "at": "Coinbase"
+  },
+  {
+   "q": "gold bars",
+   "type": "thing",
+   "at": "gold"
+  },
+  {
+   "q": "New York Stock Exchange",
+   "type": "place",
+   "at": "tracker"
+  }
+ ],
+ "data": [
+  {
+   "at": "slumped",
+   "kind": "stock",
+   "title": "Bitcoin, Thursday",
+   "items": [
+    {
+     "value": -14,
+     "display": "-14%"
+    }
+   ]
+  },
+  {
+   "at": "losses",
+   "kind": "big",
+   "title": "Bitcoin losses realised in one day",
+   "items": [
+    {
+     "label": "Glassnode",
+     "display": "$4B"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "bearish",
+   "text": "BEARISH"
+  },
+  {
+   "at": "trapdoor",
+   "text": "TRAPDOOR"
+  }
+ ]
+}
