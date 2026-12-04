@@ -1,0 +1,368 @@
+{
+ "id": "1a088fc369b8",
+ "source": "CNBC",
+ "headline": "Apple was one of Warren Buffett's best investments. Here's what made it special",
+ "url": "https://www.cnbc.com/2026/12/03/warren-buffett-apple-investment.html",
+ "figures_source": "Other facts from same-day candidates: 1eef23195d95 (CNBC, died \"peacefully\" aged 96), 8d669c7480d3 (CNBC, Buffett's advice to stick with index funds and avoid high fees)",
+ "format": "newsglobe",
+ "opener": "statement",
+ "length": 60,
+ "title_card": "Warren Buffett's Apple bet made him $150 billion",
+ "yt_title": "Warren Buffett's $150bn Apple bet, and the real lesson",
+ "hook_type": "you",
+ "analysis_type": "myth",
+ "caption": "Everyone's retelling Buffett's $150bn Apple win this week. I think they're taking the wrong lesson from it.",
+ "description": "Buffett's Apple bet made him around $150 billion, and it's the story everyone is telling since he died this week.\nThe funny part is his actual advice for normal people was index funds and low fees. One big bet or the boring tracker, which camp are you in?",
+ "hashtags": [
+  "warrenbuffett",
+  "apple",
+  "berkshirehathaway",
+  "indexfunds",
+  "investing",
+  "stocks",
+  "business"
+ ],
+ "script": "Warren Buffett's best bet broke his own rule. And you've probably learned the wrong lesson from it. Buffett spent decades refusing to touch tech. Then he bought Apple. That unlikely bet made him one hundred and fifty billion dollars. He died peacefully this week, aged ninety-six. So everyone is retelling the Apple story. Here's what most people will hear. Find the next Apple. Go big on one stock. Get rich. The numbers say otherwise. Buffett didn't buy Apple as a hot tech pick. He bought it like a consumer brand. People who own iPhones rarely switch. That loyalty was the real asset. And he waited years for it to pay. Most of us can't do either. We don't have his decades of homework. And we panic when a stock dips. His advice for most investors was boring. Stick with index funds. Avoid high fees. He even bet a hedge fund that an index fund would beat it over ten years. He won. Honestly? I think Apple is the exception that proves his rule. One genius pick, against a lifetime of keep it cheap. If you own a broad tracker fund, you already own Apple. So you've had a slice of his best bet all along. The real lesson wasn't the stock. It was the patience. So which Buffett are you? One big bet, or the boring index fund?",
+ "intro": {
+  "top": "Warren Buffett",
+  "big": [
+   [
+    "$150B",
+    "red"
+   ],
+   [
+    "APPLE",
+    "white"
+   ]
+  ],
+  "sub": "His best bet broke his own rule",
+  "face": "Warren Buffett",
+  "face_label": "Dies at 96"
+ },
+ "beats": [
+  {
+   "cam": [
+    -96,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Warren Buffett"
+  },
+  {
+   "at": "decades",
+   "cam": [
+    -95.94,
+    41.26,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Nebraska",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -95.94,
+      41.26
+     ],
+     "label": "Berkshire Hathaway",
+     "sub": "Omaha, Nebraska"
+    }
+   ],
+   "face": "Warren Buffett",
+   "card": {
+    "source": "FT",
+    "date": "3 Dec 2026",
+    "headline": "The Buffett exception",
+    "photo": "Warren Buffett",
+    "label": "Decades without tech"
+   }
+  },
+  {
+   "at": "Apple",
+   "cam": [
+    -122.009,
+    37.335,
+    7
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.009,
+      37.335
+     ],
+     "label": "Apple Park",
+     "sub": "Cupertino, California",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -95.94,
+      41.26
+     ],
+     "to": [
+      -122.009,
+      37.335
+     ]
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "3 Dec 2026",
+    "headline": "Apple was one of Warren Buffett's best investments. Here's what made it special",
+    "number": "$150B",
+    "number_sub": "made on Apple",
+    "label": "An unlikely bet"
+   }
+  },
+  {
+   "at": "peacefully",
+   "cam": [
+    -95.94,
+    41.26,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      -95.94,
+      41.26
+     ],
+     "label": "Berkshire Hathaway",
+     "sub": "Omaha, Nebraska"
+    }
+   ],
+   "face": "Warren Buffett",
+   "card": {
+    "source": "CNBC",
+    "date": "3 Dec 2026",
+    "headline": "Warren Buffett mourned as far more than a great investor",
+    "photo": "Warren Buffett",
+    "label": "Died aged 96"
+   }
+  },
+  {
+   "at": "hear",
+   "cam": [
+    -96,
+    38,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "view": "The myth: just find the next Apple."
+  },
+  {
+   "at": "consumer",
+   "cam": [
+    -122.009,
+    37.335,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.009,
+      37.335
+     ],
+     "label": "Apple Park",
+     "sub": "Cupertino, California",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "3 Dec 2026",
+    "headline": "Apple was one of Warren Buffett's best investments. Here's what made it special",
+    "logo": "Apple",
+    "label": "Bought like a brand, not a tech stock"
+   }
+  },
+  {
+   "at": "waited",
+   "cam": [
+    -96,
+    38,
+    1.4
+   ],
+   "face": "Warren Buffett",
+   "view": "The real asset was loyalty. And time."
+  },
+  {
+   "at": "boring",
+   "cam": [
+    -95.94,
+    41.26,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      -95.94,
+      41.26
+     ],
+     "label": "Berkshire Hathaway",
+     "sub": "Omaha, Nebraska"
+    }
+   ],
+   "face": "Warren Buffett",
+   "card": {
+    "source": "CNBC",
+    "date": "3 Dec 2026",
+    "headline": "Buffett's best advice for most individual investors",
+    "photo": "Warren Buffett",
+    "label": "Index funds, low fees"
+   }
+  },
+  {
+   "at": "hedge",
+   "cam": [
+    -74.01,
+    40.71,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Hedge funds",
+     "sub": "New York"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -95.94,
+      41.26
+     ],
+     "to": [
+      -74.01,
+      40.71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Honestly",
+   "cam": [
+    -96,
+    38,
+    1.4
+   ],
+   "face": "Warren Buffett",
+   "view": "My view: Apple was the exception, not the rule."
+  },
+  {
+   "at": "tracker",
+   "cam": [
+    -74.01,
+    40.71,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Tracker funds",
+     "sub": "Apple is inside"
+    }
+   ],
+   "view": "Own a tracker? You own Apple."
+  },
+  {
+   "at": "patience",
+   "cam": [
+    -95.94,
+    41.26,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      -95.94,
+      41.26
+     ],
+     "label": "Berkshire Hathaway",
+     "sub": "Omaha, Nebraska"
+    }
+   ],
+   "face": "Warren Buffett",
+   "view": "The lesson was patience."
+  },
+  {
+   "at": "which",
+   "cam": [
+    -96,
+    38,
+    1.3
+   ],
+   "face": "Warren Buffett",
+   "question": "One big bet, or the boring index fund?"
+  }
+ ],
+ "data": [
+  {
+   "at": "billion",
+   "kind": "big",
+   "title": "Buffett's gain on Apple",
+   "items": [
+    {
+     "label": "an unlikely bet",
+     "display": "$150B"
+    }
+   ]
+  },
+  {
+   "at": "ninety-six",
+   "kind": "big",
+   "title": "Warren Buffett",
+   "items": [
+    {
+     "label": "died this week, aged",
+     "display": "96"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "otherwise",
+   "text": "WRONG."
+  },
+  {
+   "at": "won",
+   "text": "HE WON."
+  },
+  {
+   "at": "simple",
+   "text": "KEEP IT CHEAP"
+  }
+ ]
+}
