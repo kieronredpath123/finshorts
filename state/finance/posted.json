@@ -3312,5 +3312,23 @@
     "request_id": "9b42028eebe245679687489f6f75a468",
     "status": "scheduled",
     "results": []
+  },
+  "c68a62385f3f": {
+    "at": "2026-12-04T21:35:24+00:00",
+    "visibility": "public",
+    "platforms": [
+      "youtube"
+    ],
+    "request_id": "288c41b391f84066876126046719301d",
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "Lr31-NyWXlA",
+        "post_url": "https://www.youtube.com/watch?v=Lr31-NyWXlA",
+        "error_message": null
+      }
+    ]
   }
 }
