@@ -1,0 +1,476 @@
+{
+ "id": "6d7ea69ff398",
+ "source": "The Guardian",
+ "headline": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
+ "url": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
+ "format": "newsglobe",
+ "title_card": "Why can't Jensen Huang's Nvidia file its report on time?",
+ "yt_title": "Jensen Huang's Nvidia just missed a filing deadline",
+ "hook_type": "question",
+ "analysis_type": "prediction",
+ "caption": "Nvidia can't file its quarterly report on time because its board is investigating Huang. The last time an AI darling did this, it got ugly.",
+ "description": "Nvidia says it'll miss the deadline for its quarterly report while the board investigates Jensen Huang. Shares down 8% on Friday and another 2% after hours.\nSuper Micro went through something like this in 2024 and it wasn't pretty. Late homework or something worse?",
+ "hashtags": [
+  "nvidia",
+  "jensenhuang",
+  "stocks",
+  "chips",
+  "ai",
+  "tech"
+ ],
+ "script": "Why can't Jensen Huang's Nvidia hand in its homework? The last AI darling that tried this got crushed. Nvidia just said it will miss the deadline for its quarterly report. That's the Form ten-Q, the filing every listed company owes the regulator. The reason? Its own board is investigating Huang. Potential export-control violations too. The shares fell eight percent during Friday's session. Then two percent more after hours. Chip stocks were already sliding on reports of weak OpenAI revenue. And on December tenth, Huang testifies behind closed doors to House Intelligence. There's a warning from history. In twenty twenty-four, Super Micro, another AI server favourite, delayed its annual report. Then its auditor quit. The shares collapsed, and it took months to file again. Here's the difference. Super Micro's questions were about its accounts. Nvidia's are about its boss. That sounds better, and mostly it is. Nvidia hasn't said its numbers are wrong. But a late filing is a fund manager's scariest sentence. Markets hate uncertainty more than bad news. So where does your money sit? Most tracker funds hold a big chunk of Nvidia. If your pension follows the US market, this delay lands on your statement. My bet? Nvidia files by mid-January, and this stays a Huang problem, not a numbers problem. If the auditor walks, I'm wrong. So, homework late, or something worse inside?",
+ "intro": {
+  "top": "Jensen Huang",
+  "big": [
+   [
+    "LATE",
+    "red"
+   ],
+   [
+    "FILING",
+    "white"
+   ]
+  ],
+  "sub": "Nvidia misses its deadline",
+  "face": "Jensen Huang",
+  "face_label": "Under board investigation"
+ },
+ "beats": [
+  {
+   "cam": [
+    -96,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Jensen Huang"
+  },
+  {
+   "at": "deadline",
+   "cam": [
+    -121.96,
+    37.37,
+    7
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -121.96,
+      37.37
+     ],
+     "label": "Nvidia HQ",
+     "sub": "Santa Clara"
+    }
+   ],
+   "face": "Jensen Huang",
+   "card": {
+    "source": "The Guardian",
+    "date": "4 Dec 2026",
+    "headline": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
+    "logo": "Nvidia",
+    "label": "Quarterly report delayed"
+   }
+  },
+  {
+   "at": "regulator",
+   "cam": [
+    -77.01,
+    38.89,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "SEC",
+     "sub": "Washington, D.C."
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -121.96,
+      37.37
+     ],
+     "to": [
+      -77.01,
+      38.89
+     ]
+    }
+   ],
+   "view": "Form 10-Q: the filing every listed company owes."
+  },
+  {
+   "at": "board",
+   "cam": [
+    -121.96,
+    37.37,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -121.96,
+      37.37
+     ],
+     "label": "Nvidia board",
+     "sub": "Santa Clara"
+    }
+   ],
+   "face": "Jensen Huang",
+   "card": {
+    "source": "The Guardian",
+    "date": "4 Dec 2026",
+    "headline": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
+    "photo": "Jensen Huang",
+    "label": "Board investigating its CEO"
+   }
+  },
+  {
+   "at": "export-control",
+   "cam": [
+    20,
+    30,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    },
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -121.96,
+      37.37
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "4 Dec 2026",
+    "headline": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
+    "number": "EXPORTS",
+    "number_sub": "potential control violations",
+    "label": "Also under review"
+   }
+  },
+  {
+   "at": "eight",
+   "cam": [
+    -74.01,
+    40.71,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Nasdaq",
+     "sub": "New York"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "4 Dec 2026",
+    "headline": "Nvidia stock tumbles as new AI concerns spook investors",
+    "number": "-8%",
+    "number_sub": "Friday's session",
+    "label": "Shares tumble"
+   }
+  },
+  {
+   "at": "after",
+   "cam": [
+    -74.01,
+    40.71,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "After hours",
+     "sub": "New York"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "4 Dec 2026",
+    "headline": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
+    "number": "-2%",
+    "number_sub": "extended trading",
+    "label": "And then some more"
+   }
+  },
+  {
+   "at": "OpenAI",
+   "cam": [
+    -122.42,
+    37.77,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.42,
+      37.77
+     ],
+     "label": "OpenAI",
+     "sub": "San Francisco"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.42,
+      37.77
+     ],
+     "to": [
+      -74.01,
+      40.71
+     ]
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "4 Dec 2026",
+    "headline": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+    "logo": "OpenAI",
+    "label": "Chip stocks already sliding"
+   }
+  },
+  {
+   "at": "tenth",
+   "cam": [
+    -77.01,
+    38.89,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "House Intelligence",
+     "sub": "Washington, D.C."
+    }
+   ],
+   "face": "Jensen Huang",
+   "card": {
+    "source": "CNBC",
+    "date": "4 Dec 2026",
+    "headline": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+    "number": "DEC 10",
+    "number_sub": "closed-door hearing",
+    "label": "Next stop: Congress"
+   }
+  },
+  {
+   "at": "Super",
+   "cam": [
+    -121.89,
+    37.34,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -121.89,
+      37.34
+     ],
+     "label": "Super Micro",
+     "sub": "San Jose, 2024"
+    }
+   ],
+   "view": "2024: Super Micro filed late. Then its auditor quit."
+  },
+  {
+   "at": "difference",
+   "cam": [
+    -121.96,
+    37.37,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      -121.96,
+      37.37
+     ],
+     "label": "Nvidia",
+     "sub": "Santa Clara"
+    }
+   ],
+   "face": "Jensen Huang",
+   "view": "Theirs was the accounts. Nvidia's is the boss."
+  },
+  {
+   "at": "scariest",
+   "cam": [
+    -74.01,
+    40.71,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Wall Street",
+     "sub": "New York"
+    }
+   ],
+   "view": "A late filing is a fund manager's scariest sentence."
+  },
+  {
+   "at": "tracker",
+   "cam": [
+    -96,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Own a US tracker fund? This is on your statement."
+  },
+  {
+   "at": "bet",
+   "cam": [
+    -121.96,
+    37.37,
+    6
+   ],
+   "face": "Jensen Huang",
+   "pins": [
+    {
+     "ll": [
+      -121.96,
+      37.37
+     ],
+     "label": "Nvidia HQ",
+     "sub": "Santa Clara"
+    }
+   ],
+   "view": "My view: files by mid-January. A Huang problem, not a numbers one."
+  },
+  {
+   "at": "homework",
+   "cam": [
+    -96,
+    38,
+    1.3
+   ],
+   "face": "Jensen Huang",
+   "question": "Nvidia: homework late, or something worse inside?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Jensen Huang",
+   "type": "person",
+   "at": "Jensen"
+  },
+  {
+   "q": "Nvidia",
+   "type": "entity",
+   "at": "Nvidia"
+  },
+  {
+   "q": "New York Stock Exchange",
+   "type": "place",
+   "at": "shares"
+  },
+  {
+   "q": "OpenAI",
+   "type": "entity",
+   "at": "OpenAI"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "House"
+  },
+  {
+   "q": "Super Micro Computer",
+   "type": "entity",
+   "at": "Super"
+  }
+ ],
+ "data": [
+  {
+   "at": "eight",
+   "kind": "stock",
+   "title": "Nvidia shares",
+   "items": [
+    {
+     "value": -8,
+     "display": "-8%"
+    }
+   ]
+  },
+  {
+   "at": "after",
+   "kind": "big",
+   "title": "After hours",
+   "items": [
+    {
+     "label": "extended trading",
+     "display": "-2%"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "quit",
+   "text": "QUIT."
+  },
+  {
+   "at": "boss",
+   "text": "THE BOSS"
+  }
+ ]
+}
