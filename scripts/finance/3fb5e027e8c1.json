@@ -1,0 +1,518 @@
+{
+ "id": "3fb5e027e8c1",
+ "source": "CNBC",
+ "headline": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+ "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+ "format": "newsglobe",
+ "title_card": "Why did Trump's Arizona get another $100 billion from TSMC?",
+ "yt_title": "Trump watches TSMC pour $265 billion into Arizona",
+ "hook_type": "you",
+ "analysis_type": "scale",
+ "caption": "TSMC just put another $100 billion into Arizona. Pretty sure this one's about insurance more than chips.",
+ "description": "TSMC's Arizona plans are now $265 billion after another $100 billion, and Trump was at the Phoenix groundbreaking with Tim Cook and Lisa Su.\nThat's roughly $780 for every American. Do you think it buys more chips or just a safety net?",
+ "hashtags": [
+  "tsmc",
+  "trump",
+  "chips",
+  "arizona",
+  "apple",
+  "semiconductors",
+  "tech"
+ ],
+ "script": "Donald Trump just watched a hundred billion dollars land in Arizona. And the real reason has little to do with chips. Taiwan's TSMC just added a hundred billion dollars to its Arizona buildout. That takes its total promise to two hundred and sixty five billion. On Friday it broke ground on its fifth chip plant there, in Phoenix. Trump and Commerce Secretary Howard Lutnick spoke at the ceremony. Tim Cook and Lisa Su came too, with the bosses of Broadcom and Qualcomm. Why the crowd? They're all TSMC customers. Your iPhone chip, your laptop chip, the AI chips behind every chatbot. Most of them start life on one island. Picture the size. Two hundred and sixty five billion dollars is roughly seven hundred and eighty dollars for every American. That's not a factory. That's a small city of clean rooms. Here's how I read it. This is insurance, not expansion. TSMC buys goodwill in Washington by building where politicians can see it. America buys a backup supply, in case anything goes wrong near Taiwan. And your money? Chips made in Arizona will likely cost more to make than chips made in Taiwan. I'd bet a slice of that lands on the price of your next phone. But a real supply shock would cost you far more. So is this money buying more chips, or just buying safety?",
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "$100B",
+    "red"
+   ],
+   [
+    "MORE",
+    "white"
+   ]
+  ],
+  "sub": "TSMC doubles down on Arizona",
+  "face": "Donald Trump",
+  "face_label": "At the groundbreaking"
+ },
+ "beats": [
+  {
+   "cam": [
+    -112.07,
+    33.45,
+    1.3
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "Taiwan's",
+   "cam": [
+    121,
+    23.7,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Taiwan",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      120.97,
+      24.8
+     ],
+     "label": "TSMC",
+     "sub": "Hsinchu, Taiwan"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "4 Dec 2026",
+    "headline": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+    "logo": "TSMC",
+    "label": "Another $100B for Arizona"
+   }
+  },
+  {
+   "at": "total",
+   "cam": [
+    -20,
+    30,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "Taiwan",
+     "fill": "red"
+    },
+    {
+     "name": "Arizona",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      120.97,
+      24.8
+     ],
+     "to": [
+      -112.07,
+      33.45
+     ]
+    }
+   ],
+   "card": {
+    "source": "TechCrunch",
+    "date": "4 Dec 2026",
+    "headline": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "number": "$265B",
+    "number_sub": "total Arizona promise",
+    "label": "Total Arizona promise"
+   }
+  },
+  {
+   "at": "Friday",
+   "cam": [
+    -112.07,
+    33.45,
+    8
+   ],
+   "areas": [
+    {
+     "name": "Arizona",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -112.07,
+      33.45
+     ],
+     "label": "Plant number five",
+     "sub": "Phoenix, Arizona"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "The Verge",
+    "date": "4 Dec 2026",
+    "headline": "TSMC breaks ground on fifth Arizona chipmaking plant",
+    "logo": "TSMC",
+    "label": "Ground broken on Friday"
+   }
+  },
+  {
+   "at": "Lutnick",
+   "cam": [
+    -112.07,
+    33.45,
+    8
+   ],
+   "face": "Donald Trump",
+   "pins": [
+    {
+     "ll": [
+      -112.07,
+      33.45
+     ],
+     "label": "Trump and Lutnick",
+     "sub": "Speaking at the ceremony"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "4 Dec 2026",
+    "headline": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+    "photo": "Howard Lutnick",
+    "label": "Commerce Secretary"
+   }
+  },
+  {
+   "at": "Cook",
+   "cam": [
+    -118,
+    35.5,
+    5.5
+   ],
+   "face": "Tim Cook",
+   "pins": [
+    {
+     "ll": [
+      -122.03,
+      37.33
+     ],
+     "label": "Apple",
+     "sub": "Cupertino"
+    },
+    {
+     "ll": [
+      -121.97,
+      37.38
+     ],
+     "label": "AMD",
+     "sub": "Santa Clara",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -112.07,
+      33.45
+     ],
+     "label": "TSMC Arizona",
+     "sub": "Phoenix"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.03,
+      37.33
+     ],
+     "to": [
+      -112.07,
+      33.45
+     ]
+    },
+    {
+     "from": [
+      -121.97,
+      37.38
+     ],
+     "to": [
+      -112.07,
+      33.45
+     ]
+    }
+   ],
+   "flags": [
+    "us"
+   ]
+  },
+  {
+   "at": "customers",
+   "cam": [
+    -118,
+    35.5,
+    5.5
+   ],
+   "face": "Lisa Su",
+   "card": {
+    "source": "The Verge",
+    "date": "4 Dec 2026",
+    "headline": "TSMC breaks ground on fifth Arizona chipmaking plant",
+    "photo": "Lisa Su",
+    "label": "AMD's boss in Phoenix"
+   }
+  },
+  {
+   "at": "island",
+   "cam": [
+    121,
+    23.7,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Taiwan",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      120.97,
+      24.8
+     ],
+     "label": "Most top chips",
+     "sub": "Made here"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      120.97,
+      24.8
+     ],
+     "to": [
+      -112.07,
+      33.45
+     ]
+    }
+   ]
+  },
+  {
+   "at": "American",
+   "cam": [
+    -98,
+    39,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "4 Dec 2026",
+    "headline": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+    "number": "$265B",
+    "number_sub": "about $780 per American",
+    "label": "The scale"
+   }
+  },
+  {
+   "at": "insurance",
+   "cam": [
+    -20,
+    30,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "Taiwan",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "view": "This is insurance, not expansion."
+  },
+  {
+   "at": "Washington",
+   "cam": [
+    -77.04,
+    38.9,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "Where the goodwill goes"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -112.07,
+      33.45
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ]
+    }
+   ],
+   "flags": [
+    "us"
+   ]
+  },
+  {
+   "at": "backup",
+   "cam": [
+    150,
+    30,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Taiwan",
+     "fill": "red"
+    },
+    {
+     "name": "Arizona",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      120.97,
+      24.8
+     ],
+     "to": [
+      -112.07,
+      33.45
+     ]
+    }
+   ],
+   "view": "America is buying a backup supply."
+  },
+  {
+   "at": "cost",
+   "cam": [
+    -112.07,
+    33.45,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -112.07,
+      33.45
+     ],
+     "label": "Made in Arizona",
+     "sub": "Dearer to build"
+    }
+   ],
+   "view": "Your next phone pays a slice of this."
+  },
+  {
+   "at": "shock",
+   "cam": [
+    121,
+    23.7,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Taiwan",
+     "fill": "red"
+    }
+   ],
+   "view": "A supply shock would cost far more."
+  },
+  {
+   "at": "safety",
+   "cam": [
+    -20,
+    30,
+    1.2
+   ],
+   "face": "Donald Trump",
+   "question": "More chips or just safety? Pick one."
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "TSMC",
+   "type": "entity",
+   "at": "TSMC"
+  },
+  {
+   "q": "Phoenix Arizona skyline",
+   "type": "place",
+   "at": "Phoenix"
+  },
+  {
+   "q": "Howard Lutnick",
+   "type": "person",
+   "at": "Lutnick"
+  },
+  {
+   "q": "Tim Cook",
+   "type": "person",
+   "at": "Cook"
+  },
+  {
+   "q": "Lisa Su",
+   "type": "person",
+   "at": "Su"
+  },
+  {
+   "q": "silicon wafer",
+   "type": "thing",
+   "at": "iPhone"
+  },
+  {
+   "q": "Taiwan",
+   "type": "place",
+   "at": "island"
+  }
+ ],
+ "data": [
+  {
+   "at": "total",
+   "kind": "big",
+   "title": "TSMC in Arizona",
+   "items": [
+    {
+     "label": "total investment",
+     "display": "$265B"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "crowd",
+   "text": "WHY?"
+  },
+  {
+   "at": "expansion",
+   "text": "INSURANCE"
+  },
+  {
+   "at": "safety",
+   "text": "SAFETY?"
+  }
+ ]
+}
