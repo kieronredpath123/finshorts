@@ -3453,8 +3453,19 @@
       "youtube"
     ],
     "request_id": "b7738d3d7bbb4d49b1d7ab1e8b04e6c8",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "AcNrQOihnlQ",
+        "post_url": "https://www.youtube.com/watch?v=AcNrQOihnlQ",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-05T15:15:06.108Z"
+      }
+    ],
+    "checked_at": "2026-12-05T22:02:12+00:00"
   },
   "d80ecd9e9a3f": {
     "at": "2026-12-05T15:29:48+00:00",
@@ -3463,8 +3474,19 @@
       "tiktok"
     ],
     "request_id": "75761fd0f0a54ebb959cda8745e30962",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7715869494622702881",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7715869494622702881",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-05T17:15:56.463Z"
+      }
+    ],
+    "checked_at": "2026-12-05T22:02:12+00:00"
   },
   "d80ecd9e9a3d": {
     "at": "2026-12-05T15:45:19+00:00",
@@ -3473,8 +3495,19 @@
       "youtube"
     ],
     "request_id": "44c6c63b6e794b05997f4314c2a3edc7",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "dPl0bagsfKs",
+        "post_url": "https://www.youtube.com/watch?v=dPl0bagsfKs",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-05T18:07:05.844Z"
+      }
+    ],
+    "checked_at": "2026-12-05T22:02:12+00:00"
   },
   "e6928d919a04": {
     "at": "2026-12-05T19:36:35+00:00",
@@ -3509,7 +3542,18 @@
       "youtube"
     ],
     "request_id": "97384540cf284e238a4036956a4d747e",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "qH4wfY7TaxI",
+        "post_url": "https://www.youtube.com/watch?v=qH4wfY7TaxI",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-05T21:55:04.841Z"
+      }
+    ],
+    "checked_at": "2026-12-05T22:02:12+00:00"
   }
 }
