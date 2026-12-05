@@ -1,0 +1,462 @@
+{
+  "id": "e6928d919a04",
+  "source": "CNBC",
+  "headline": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+  "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+  "format": "newsglobe",
+  "intro": {
+    "top": "Sam Altman's OpenAI",
+    "big": [
+      [
+        "MISSED",
+        "red"
+      ],
+      [
+        "TARGETS",
+        "white"
+      ]
+    ],
+    "sub": "Chip stocks plunge",
+    "face": "Sam Altman",
+    "face_label": "OpenAI boss"
+  },
+  "beats": [
+    {
+      "cam": [
+        -122.42,
+        37.77,
+        7.5
+      ],
+      "areas": [
+        {
+          "name": "California",
+          "fill": "flag:us"
+        }
+      ],
+      "face": "Sam Altman",
+      "flags": [
+        "us"
+      ]
+    },
+    {
+      "at": "pension.",
+      "cam": [
+        -30,
+        45,
+        1.3
+      ],
+      "areas": [
+        {
+          "name": "United Kingdom",
+          "fill": "flag:uk"
+        },
+        {
+          "name": "United States of America",
+          "fill": "blue"
+        }
+      ],
+      "flags": [
+        "uk",
+        "us"
+      ]
+    },
+    {
+      "at": "reportedly",
+      "cam": [
+        -122.42,
+        37.77,
+        7.5
+      ],
+      "face": "Sam Altman",
+      "pins": [
+        {
+          "ll": [
+            -122.42,
+            37.77
+          ],
+          "label": "OpenAI",
+          "sub": "San Francisco"
+        }
+      ],
+      "card": {
+        "source": "CNBC",
+        "date": "4 Dec 2026",
+        "headline": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+        "logo": "OpenAI",
+        "label": "Behind its own targets"
+      }
+    },
+    {
+      "at": "September.",
+      "cam": [
+        -122.42,
+        37.77,
+        7.5
+      ],
+      "card": {
+        "source": "The Guardian",
+        "date": "4 Dec 2026",
+        "headline": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+        "photo": "Sam Altman",
+        "label": "Sales flat since September"
+      }
+    },
+    {
+      "at": "neoclouds",
+      "cam": [
+        -74.01,
+        40.71,
+        7
+      ],
+      "areas": [
+        {
+          "name": "New York",
+          "fill": "red"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            -74.01,
+            40.71
+          ],
+          "label": "Wall Street",
+          "sub": "New York"
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            -122.42,
+            37.77
+          ],
+          "to": [
+            -74.01,
+            40.71
+          ]
+        }
+      ],
+      "card": {
+        "source": "CNBC",
+        "date": "4 Dec 2026",
+        "headline": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+        "number": "PLUNGE",
+        "number_sub": "neoclouds and chip stocks",
+        "label": "Same afternoon"
+      }
+    },
+    {
+      "at": "Nvidia",
+      "cam": [
+        -121.96,
+        37.37,
+        7.5
+      ],
+      "areas": [
+        {
+          "name": "California",
+          "fill": "red"
+        }
+      ],
+      "face": "Jensen Huang",
+      "pins": [
+        {
+          "ll": [
+            -121.96,
+            37.37
+          ],
+          "label": "Nvidia HQ",
+          "sub": "Santa Clara"
+        }
+      ],
+      "card": {
+        "source": "BBC",
+        "date": "4 Dec 2026",
+        "headline": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+        "logo": "Nvidia",
+        "label": "Shares tumble"
+      }
+    },
+    {
+      "at": "chain.",
+      "cam": [
+        -98,
+        39,
+        2
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "blue"
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            -122.42,
+            37.77
+          ],
+          "to": [
+            -121.96,
+            37.37
+          ]
+        },
+        {
+          "from": [
+            -121.96,
+            37.37
+          ],
+          "to": [
+            -74.01,
+            40.71
+          ]
+        }
+      ],
+      "view": "OpenAI is the top customer in the whole AI chain."
+    },
+    {
+      "at": "neoclouds.",
+      "cam": [
+        -98,
+        39,
+        2
+      ],
+      "pins": [
+        {
+          "ll": [
+            -122.42,
+            37.77
+          ],
+          "label": "OpenAI",
+          "sub": "Rents computing"
+        },
+        {
+          "ll": [
+            -121.96,
+            37.37
+          ],
+          "label": "Nvidia",
+          "sub": "Sells the chips",
+          "side": "left",
+          "at": "Nvidia"
+        }
+      ]
+    },
+    {
+      "at": "heaviest",
+      "cam": [
+        -74.01,
+        40.71,
+        7
+      ],
+      "pins": [
+        {
+          "ll": [
+            -74.01,
+            40.71
+          ],
+          "label": "US stock market",
+          "sub": "Nvidia is a top weight"
+        }
+      ],
+      "card": {
+        "source": "FT",
+        "date": "4 Dec 2026",
+        "headline": "Nvidia stock tumbles as new AI concerns spook investors",
+        "logo": "Nvidia",
+        "label": "A heavyweight falls"
+      }
+    },
+    {
+      "at": "index",
+      "cam": [
+        -30,
+        45,
+        1.3
+      ],
+      "areas": [
+        {
+          "name": "United Kingdom",
+          "fill": "flag:uk"
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            -74.01,
+            40.71
+          ],
+          "to": [
+            -0.13,
+            51.51
+          ]
+        }
+      ],
+      "flags": [
+        "uk"
+      ],
+      "view": "Your tracker fund and pension hold that index."
+    },
+    {
+      "at": "Paris,",
+      "cam": [
+        2.35,
+        48.86,
+        6
+      ],
+      "areas": [
+        {
+          "name": "France",
+          "fill": "blue"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            2.35,
+            48.86
+          ],
+          "label": "OECD",
+          "sub": "Paris"
+        }
+      ],
+      "card": {
+        "source": "The Guardian",
+        "date": "4 Dec 2026",
+        "headline": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
+        "number": "CRASH RISK",
+        "number_sub": "OECD warning",
+        "label": "Paris"
+      }
+    },
+    {
+      "at": "Honestly,",
+      "cam": [
+        -60,
+        40,
+        1.2
+      ],
+      "face": "Sam Altman",
+      "view": "Not the crash. One bad quarter is a wobble."
+    },
+    {
+      "at": "listing",
+      "cam": [
+        -122.42,
+        37.77,
+        7.5
+      ],
+      "pins": [
+        {
+          "ll": [
+            -122.42,
+            37.77
+          ],
+          "label": "OpenAI",
+          "sub": "Potential 2027 IPO"
+        }
+      ],
+      "card": {
+        "source": "CNBC",
+        "date": "4 Dec 2026",
+        "headline": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+        "number": "2027",
+        "number_sub": "potential IPO",
+        "label": "The real tell"
+      }
+    },
+    {
+      "at": "spring,",
+      "cam": [
+        -122.42,
+        37.77,
+        7.5
+      ],
+      "face": "Sam Altman",
+      "view": "Flat sales by spring and that IPO date slips."
+    },
+    {
+      "at": "dot-com",
+      "cam": [
+        -98,
+        39,
+        1.8
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "red"
+        }
+      ],
+      "view": "Dot-com: cable laid for customers who never came."
+    },
+    {
+      "at": "pick",
+      "cam": [
+        -60,
+        35,
+        1.0
+      ],
+      "face": "Sam Altman",
+      "question": "Blip, or the first crack in the AI boom?"
+    }
+  ],
+  "title_card": "Why is Sam Altman's OpenAI suddenly scaring Wall Street?",
+  "hook_type": "consequence",
+  "analysis_type": "ripple",
+  "script": "Sam Altman's OpenAI just dragged chip stocks down. And the real damage might land in your pension. OpenAI is reportedly falling behind its own revenue targets. That's for the final three months of the year. Sales have struggled to grow since September. Within hours, neoclouds and chip stocks plunged. Nvidia shares tumbled and US markets slid. Why does one private company's sales miss move everything? Because OpenAI sits at the top of the chain. It rents computing power from the neoclouds. The neoclouds borrow to buy Nvidia chips. And Nvidia is one of the heaviest weights in the American stock market. Less OpenAI revenue means less computing. Then fewer chips. Then smaller Nvidia profits. Then the index falls. That index sits inside most tracker funds and workplace pensions. That's your pension link. In Paris, the OECD just warned of an AI-driven market crash. Honestly, I don't think this is the crash. One quarter behind target is a wobble, not a collapse. But I think the listing is the real tell. A potential twenty twenty-seven float needs a growth story. If sales are still flat by spring, I'd expect that date to slip. Remember the dot-com bust? Telecom firms laid cable for customers who never showed up. I'd be wrong if next quarter snaps back. So pick a side. Is this a blip, or the first crack in the AI boom?",
+  "visuals": [
+    {
+      "q": "Sam Altman",
+      "type": "person",
+      "at": "Sam"
+    },
+    {
+      "q": "OpenAI",
+      "type": "entity",
+      "at": "OpenAI"
+    },
+    {
+      "q": "Nvidia headquarters",
+      "type": "entity",
+      "at": "Nvidia"
+    },
+    {
+      "q": "Wall Street sign New York",
+      "type": "place",
+      "at": "American"
+    },
+    {
+      "q": "computer server racks",
+      "type": "thing",
+      "at": "computing"
+    },
+    {
+      "q": "OECD Paris",
+      "type": "entity",
+      "at": "OECD"
+    }
+  ],
+  "punch": [
+    {
+      "at": "wobble,",
+      "text": "WOBBLE."
+    },
+    {
+      "at": "crack",
+      "text": "FIRST CRACK?"
+    }
+  ],
+  "yt_title": "Sam Altman's OpenAI missed its targets and chips sank",
+  "caption": "OpenAI is reportedly behind on sales and chip stocks took the hit. I don't think it's the crash, but watch the IPO date.",
+  "description": "OpenAI is reportedly falling behind its own revenue targets for the last quarter, and neoclouds and chip stocks dropped hard on the news.\nIf you've got a tracker fund or a pension, you own a lot of Nvidia, so this matters more than it looks. Blip or first crack?",
+  "hashtags": [
+    "openai",
+    "samaltman",
+    "nvidia",
+    "ai",
+    "stocks",
+    "tech",
+    "business"
+  ]
+}
