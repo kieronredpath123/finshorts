@@ -1,0 +1,264 @@
+{
+ "id": "f72950c6793c",
+ "source": "CNBC",
+ "headline": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+ "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+ "format": "newsglobe",
+ "opener": "statement",
+ "length": 40,
+ "title_card": "Bitcoin crashed on an AI fear OpenAI says isn't here yet",
+ "hook_type": "name_number",
+ "analysis_type": "bull_bear",
+ "script": "Sam Altman's OpenAI says the encryption scare isn't an immediate threat. Bitcoin holders didn't wait to hear it. On Thursday bitcoin fell below fifty thousand dollars, a two year low, on fears AI will crack its encryption. Holders locked in four billion dollars of losses in one day. Glassnode called it the largest capitulation day ever. Then OpenAI and Anthropic said the weaknesses aren't an immediate threat. The bull case? Bitcoin has crashed on scary headlines before, and panic sellers usually looked silly later. The bear case is the calendar. Both firms want new encryption by the first half of twenty twenty-seven. Honestly, I lean bear. Nobody rushes a fix for a distant problem. If your savings hold a crypto fund, that deadline matters more than today's price. Overreaction or early warning?",
+ "intro": {
+  "top": "Bitcoin vs AI",
+  "big": [
+   [
+    "$50K",
+    "red"
+   ],
+   [
+    "BROKEN",
+    "white"
+   ]
+  ],
+  "sub": "First time in 2 years",
+  "face": "Sam Altman",
+  "face_label": "OpenAI boss"
+ },
+ "beats": [
+  {
+   "cam": [
+    -122.42,
+    37.77,
+    7
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.42,
+      37.77
+     ],
+     "label": "OpenAI",
+     "sub": "San Francisco"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Sam Altman"
+  },
+  {
+   "at": "Thursday",
+   "cam": [
+    -40,
+    30,
+    1.2
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "4 Dec 2026",
+    "headline": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+    "number": "<$50,000",
+    "number_sub": "bitcoin, first time in 2 years",
+    "label": "Bitcoin breaks down"
+   }
+  },
+  {
+   "at": "four",
+   "cam": [
+    -40,
+    30,
+    1.2
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "4 Dec 2026",
+    "headline": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+    "number": "$4B",
+    "number_sub": "losses locked in, one day",
+    "label": "Largest capitulation day ever"
+   }
+  },
+  {
+   "at": "Anthropic",
+   "cam": [
+    -122.42,
+    37.77,
+    7
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.42,
+      37.78
+     ],
+     "label": "OpenAI",
+     "sub": "San Francisco",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -122.4,
+      37.79
+     ],
+     "label": "Anthropic",
+     "sub": "San Francisco"
+    }
+   ],
+   "card": {
+    "source": "TechCrunch",
+    "date": "5 Dec 2026",
+    "headline": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "logo": "OpenAI",
+    "label": "Joint statement"
+   }
+  },
+  {
+   "at": "bull",
+   "cam": [
+    -60,
+    35,
+    1.4
+   ],
+   "view": "Panic sellers usually look silly later."
+  },
+  {
+   "at": "bear",
+   "cam": [
+    -122.42,
+    37.77,
+    7
+   ],
+   "card": {
+    "source": "FT",
+    "date": "5 Dec 2026",
+    "headline": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
+    "label": "Overhaul by mid 2027",
+    "logo": "Anthropic"
+   }
+  },
+  {
+   "at": "Honestly",
+   "cam": [
+    -100,
+    38,
+    2
+   ],
+   "view": "I lean bear. Rushed fixes mean real risk."
+  },
+  {
+   "at": "savings",
+   "cam": [
+    -98,
+    39,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Watch 2027, not today's price."
+  },
+  {
+   "at": "overreaction",
+   "cam": [
+    -122.42,
+    37.77,
+    5
+   ],
+   "face": "Sam Altman",
+   "question": "Overreaction or early warning?"
+  }
+ ],
+ "data": [
+  {
+   "at": "fell",
+   "kind": "stock",
+   "title": "Bitcoin",
+   "items": [
+    {
+     "value": -5,
+     "display": "<$50K"
+    }
+   ]
+  },
+  {
+   "at": "four",
+   "kind": "big",
+   "title": "Losses locked in",
+   "items": [
+    {
+     "label": "in a single day",
+     "display": "$4B"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "capitulation",
+   "text": "CAPITULATION"
+  },
+  {
+   "at": "calendar",
+   "text": "THE CALENDAR"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Sam Altman",
+   "type": "person",
+   "at": "Sam"
+  },
+  {
+   "q": "bitcoin coin",
+   "type": "thing",
+   "at": "Bitcoin"
+  },
+  {
+   "q": "OpenAI",
+   "type": "entity",
+   "at": "OpenAI"
+  },
+  {
+   "q": "Anthropic",
+   "type": "entity",
+   "at": "Anthropic"
+  },
+  {
+   "q": "padlock computer code",
+   "type": "thing",
+   "at": "encryption"
+  }
+ ],
+ "yt_title": "Bitcoin crashed on an AI fear OpenAI says isn't here yet",
+ "caption": "Bitcoin dumped under 50k on fears AI cracks its encryption. OpenAI says relax, but it's racing to fix it by 2027",
+ "description": "Bitcoin slipped under $50,000 for the first time in two years on fears AI could crack its encryption, with $4bn of losses locked in in a day.\nOpenAI and Anthropic say it's not an immediate threat, yet they're switching encryption by mid 2027. Overreaction or early warning?",
+ "hashtags": [
+  "bitcoin",
+  "openai",
+  "crypto",
+  "ai",
+  "anthropic",
+  "stocks",
+  "tech"
+ ]
+}
