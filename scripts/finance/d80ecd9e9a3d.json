@@ -1,1 +1,431 @@
-{"slot_date": "2026-12-05", "slot": 18, "title_card": "placeholder: F-16 Hormuz video being written"}
+{
+ "source": "FT",
+ "headline": "US pilot rescued after F-16 fighter jet downed near Iran",
+ "url": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148",
+ "format": "newsglobe",
+ "slot_date": "2026-12-05",
+ "extra_headlines": [
+  "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+  "Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption"
+ ],
+ "figures_source": [
+  "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape",
+  "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/",
+  "https://www.bbc.co.uk/news/articles/ck868y92xjy6o"
+ ],
+ "hashtags": [
+  "iran",
+  "trump",
+  "oil",
+  "hormuz",
+  "f16",
+  "worldnews",
+  "breakingnews"
+ ],
+ "punch": [
+  {
+   "at": "friendly",
+   "text": "FRIENDLY FIRE?"
+  },
+  {
+   "at": "half",
+   "text": "HALF"
+  }
+ ],
+ "id": "d80ecd9e9a3d",
+ "slot": 18,
+ "title_card": "Did a US jet just shoot down another US jet near Iran?",
+ "yt_title": "An F-16 went down near Iran and oil traders shrugged",
+ "hook_type": "question",
+ "analysis_type": "prediction",
+ "caption": "An F-16 went down near Hormuz and nobody agrees why. Oil barely moved, which worries me more than the crash.",
+ "description": "An American F-16 crashed near the Strait of Hormuz on Friday. Pilot rescued by a drone boat, Trump says nobody knows exactly what happened, Iran says it was friendly fire.\nBrent still fell to about $92. Do you think it was shot down or just a fault?",
+ "script": "Did an American jet just shoot down another American jet near Iran? Donald Trump says nobody knows exactly what happened to the plane. On Friday a US F-16 went down near the Strait of Hormuz. The pilot ejected near the coast of Oman. A drone boat reached him first, and he spent less than an hour in the water. Trump, speaking in California, says the pilot is in great shape. Iran's military blames friendly fire. The Pentagon is checking for enemy fire or a fault. Now the part that hits your wallet. Before the war, this strait moved about seventeen million barrels of oil a day. Right now it's moving about nine million. That's barely half. And yet on Friday Brent oil fell, to around ninety two dollars, because American supply keeps rising. Honestly, I think traders are far too relaxed. Iran's foreign minister, Abbas Araghchi, says things can go out of control at any moment. A fighter jet falling into that water is exactly that kind of moment. If the cause turns out to be Iranian fire, I'd expect oil to jump fast. That lands on your petrol, your flights and your heating bill. If it was a fault, the market shrugs again. So what really brought this jet down, Iran or a mistake?",
+ "intro": {
+  "top": "Near the Strait of Hormuz",
+  "big": [
+   [
+    "F-16",
+    "red"
+   ],
+   [
+    "DOWN",
+    "white"
+   ]
+  ],
+  "sub": "Shot down, or a fault?",
+  "face": "Abbas Araghchi",
+  "face_label": "Iran's foreign minister"
+ },
+ "beats": [
+  {
+   "cam": [
+    56.3,
+    26.6,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Abbas Araghchi"
+  },
+  {
+   "at": "Trump",
+   "cam": [
+    -118.78,
+    34.27,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Donald Trump",
+   "pins": [
+    {
+     "ll": [
+      -118.78,
+      34.27
+     ],
+     "label": "Reagan Library",
+     "sub": "Simi Valley, California"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "5 Dec 2026",
+    "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "photo": "Donald Trump",
+    "label": "Trump on the plane"
+   }
+  },
+  {
+   "at": "Friday",
+   "cam": [
+    56.3,
+    26.6,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Oman",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.3,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "F-16 down"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "5 Dec 2026",
+    "headline": "US pilot rescued after F-16 fighter jet downed near Iran",
+    "number": "F-16",
+    "number_sub": "US fighter jet lost",
+    "label": "Downed near Iran"
+   }
+  },
+  {
+   "at": "ejected",
+   "cam": [
+    57.5,
+    24.0,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Oman",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      57.0,
+      24.6
+     ],
+     "label": "Pilot ejects",
+     "sub": "Off the coast of Oman"
+    }
+   ]
+  },
+  {
+   "at": "drone",
+   "cam": [
+    57.5,
+    24.0,
+    5
+   ],
+   "arcs": [
+    {
+     "from": [
+      57.8,
+      23.8
+     ],
+     "to": [
+      57.0,
+      24.6
+     ]
+    }
+   ],
+   "card": {
+    "source": "Al Jazeera",
+    "date": "5 Dec 2026",
+    "headline": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+    "number": "<1 hr",
+    "number_sub": "in the water",
+    "label": "Picked up by a drone boat"
+   }
+  },
+  {
+   "at": "California",
+   "cam": [
+    -118.78,
+    34.27,
+    6.5
+   ],
+   "face": "Donald Trump",
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "Al Jazeera",
+    "date": "5 Dec 2026",
+    "headline": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+    "photo": "Donald Trump",
+    "label": "\"Great shape, actually\""
+   }
+  },
+  {
+   "at": "friendly",
+   "cam": [
+    53,
+    32,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "face": "Abbas Araghchi",
+   "pins": [
+    {
+     "ll": [
+      51.39,
+      35.69
+     ],
+     "label": "Tehran",
+     "sub": "Claims friendly fire"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      51.39,
+      35.69
+     ],
+     "to": [
+      56.3,
+      26.6
+     ]
+    }
+   ]
+  },
+  {
+   "at": "wallet",
+   "cam": [
+    56.3,
+    26.6,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Oman",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.3,
+      26.6
+     ],
+     "label": "Oil chokepoint",
+     "sub": "Strait of Hormuz"
+    }
+   ],
+   "card": {
+    "source": "The National",
+    "date": "4 Dec 2026",
+    "headline": "Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption",
+    "number": "17.1M",
+    "number_sub": "barrels a day before the war",
+    "label": "Pre-war flow"
+   }
+  },
+  {
+   "at": "nine",
+   "cam": [
+    56.3,
+    26.6,
+    4.2
+   ],
+   "card": {
+    "source": "The National",
+    "date": "4 Dec 2026",
+    "headline": "Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption",
+    "number": "53%",
+    "number_sub": "of pre-war oil flow",
+    "label": "Hormuz right now"
+   }
+  },
+  {
+   "at": "Brent",
+   "cam": [
+    -60,
+    38,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -95.4,
+      29.8
+     ],
+     "to": [
+      -1,
+      51
+     ]
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "The National",
+    "date": "4 Dec 2026",
+    "headline": "Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption",
+    "number": "$92.07",
+    "number_sub": "Brent, a barrel, Friday",
+    "label": "Oil fell"
+   }
+  },
+  {
+   "at": "relaxed",
+   "cam": [
+    45,
+    28,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "view": "Oil traders are far too relaxed."
+  },
+  {
+   "at": "Araghchi",
+   "cam": [
+    51.53,
+    25.29,
+    5
+   ],
+   "face": "Abbas Araghchi",
+   "pins": [
+    {
+     "ll": [
+      51.53,
+      25.29
+     ],
+     "label": "Doha Forum",
+     "sub": "Iran's foreign minister"
+    }
+   ],
+   "areas": [
+    {
+     "name": "Qatar",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "Al Jazeera",
+    "date": "5 Dec 2026",
+    "headline": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+    "photo": "Abbas Araghchi",
+    "label": "\"Things can go out of control\""
+   }
+  },
+  {
+   "at": "Iranian",
+   "cam": [
+    56.3,
+    26.6,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "view": "Iranian fire = oil jumps fast."
+  },
+  {
+   "at": "petrol",
+   "cam": [
+    -30,
+    40,
+    1.2
+   ],
+   "view": "Your petrol, flights and heating pay first."
+  },
+  {
+   "at": "shrugs",
+   "cam": [
+    56.3,
+    26.6,
+    3.2
+   ],
+   "face": "Donald Trump",
+   "question": "Shot down or a fault? Pick one."
+  }
+ ]
+}
