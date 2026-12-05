@@ -1,5 +1,476 @@
 {
  "id": "0d0decb6c268",
+ "source": "FT",
+ "headline": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
+ "url": "https://www.ft.com/world/uk",
+ "format": "newsglobe",
  "slot_date": "2026-12-05",
- "slot": 12
+ "slot": 12,
+ "extra_headlines": [
+  "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
+  "Phony AP Tweet Says President Hurt In White House Explosions; Stocks Bounce"
+ ],
+ "figures_source": [
+  "https://ca.news.yahoo.com/uk-mi6-spy-chief-warns-085146317.html",
+  "https://www.cbsnews.com/sanfrancisco/news/phony-tweet-from-hacked-ap-twitter-account-says-white-house-attacked/",
+  "https://www.bbc.co.uk/news/articles/ck987p066nllo"
+ ],
+ "visuals": [
+  {
+   "q": "Emmanuel Macron official portrait",
+   "type": "person",
+   "at": "Macron"
+  },
+  {
+   "q": "Andy Burnham",
+   "type": "person",
+   "at": "Burnham."
+  }
+ ],
+ "title_card": "Why is Macron's fake phone call a threat to your money?",
+ "yt_title": "Macron never made this call. MI6 says expect more",
+ "hook_type": "consequence",
+ "analysis_type": "ripple",
+ "caption": "A fake Macron call, a spy chief's warning and a 2013 tweet that knocked the Dow. Fakes move money.",
+ "description": "Britain's MI6 chief Blaise Metreweli told the Doha Forum to expect more Russian 'cognitive warfare', with AI making the lies personal. It comes days after London and Paris called a Burnham-Macron call transcript completely fake.\nIn 2013 one hacked AP tweet knocked 143 points off the Dow in minutes. Would you spot a fake before the market reacts?",
+ "hashtags": [
+  "mi6",
+  "russia",
+  "macron",
+  "ai",
+  "worldnews",
+  "stocks",
+  "geopolitics"
+ ],
+ "script": "Emmanuel Macron never made this phone call. Moscow acted like he did. And the real target isn't Paris. It's your savings. This week Russia made a big deal of a transcript of a call between Macron and British Prime Minister Andy Burnham. London and Paris called it completely fake. Now Britain's top spy says this is only the warm-up. Blaise Metreweli, the head of MI6, told the Doha Forum to expect more cognitive warfare. She says Russia is dramatically increasing its misinformation budget. And AI lets it personalise the lies, one person at a time. Here's the bit that hits your money. Markets react to headlines faster than humans can check them. In 2013, hackers took over the Associated Press Twitter account. One fake tweet said there were explosions at the White House. The Dow dropped a hundred and forty three points before anyone could check, then bounced back. That was one crude tweet. Now picture thousands of AI fakes, written for traders, aimed at oil, the pound or a bank. She also warned Iran is holding the Strait of Hormuz hostage. That's oil, and oil is your petrol price. Honestly, I think the next flash crash starts with a fake, not a fact. And the people left holding the loss are ordinary savers. So would you spot a fake phone call before your pension fund did?",
+ "intro": {
+  "top": "Emmanuel Macron",
+  "big": [
+   [
+    "FAKE",
+    "red"
+   ],
+   [
+    "CALL",
+    "white"
+   ]
+  ],
+  "sub": "MI6 warns Russia's AI is coming",
+  "face": "Emmanuel Macron",
+  "face_label": "Never made this call"
+ },
+ "punch": [
+  {
+   "at": "warm-up.",
+   "text": "WARM-UP"
+  },
+  {
+   "at": "crude",
+   "text": "ONE TWEET"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    0.5,
+    50.5,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "face": "Emmanuel Macron"
+  },
+  {
+   "at": "Moscow",
+   "cam": [
+    25,
+    53,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      2.35,
+      48.86
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Moscow",
+     "sub": "The Kremlin"
+    }
+   ]
+  },
+  {
+   "at": "transcript",
+   "cam": [
+    1,
+    50,
+    4.5
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "London",
+     "sub": "PM Andy Burnham",
+     "side": "left"
+    },
+    {
+     "ll": [
+      2.35,
+      48.86
+     ],
+     "label": "Paris",
+     "sub": "President Macron"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.13,
+      51.51
+     ],
+     "to": [
+      2.35,
+      48.86
+     ]
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "3 Dec 2026",
+    "headline": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+    "photo": "Andy Burnham",
+    "label": "UK Prime Minister Andy Burnham"
+   }
+  },
+  {
+   "at": "completely",
+   "cam": [
+    1,
+    50,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "4 Dec 2026",
+    "headline": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+    "photo": "Emmanuel Macron",
+    "label": "Both governments: completely fake"
+   }
+  },
+  {
+   "at": "spy",
+   "cam": [
+    -0.124,
+    51.49,
+    8
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.124,
+      51.487
+     ],
+     "label": "MI6",
+     "sub": "Vauxhall Cross, London"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "5 Dec 2026",
+    "headline": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
+    "number": "MI6",
+    "number_sub": "Blaise Metreweli, chief",
+    "label": "Head of Britain's foreign spy service"
+   }
+  },
+  {
+   "at": "Doha",
+   "cam": [
+    30,
+    38,
+    2.4
+   ],
+   "pins": [
+    {
+     "ll": [
+      51.53,
+      25.29
+     ],
+     "label": "Doha Forum",
+     "sub": "Qatar"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.13,
+      51.51
+     ],
+     "to": [
+      51.53,
+      25.29
+     ]
+    }
+   ],
+   "card": {
+    "source": "Reuters",
+    "date": "5 Dec 2026",
+    "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
+    "label": "\"Some difficult times ahead\""
+   }
+  },
+  {
+   "at": "dramatically",
+   "cam": [
+    60,
+    57,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Moscow",
+     "sub": "Misinformation budget rising"
+    }
+   ]
+  },
+  {
+   "at": "personalise",
+   "cam": [
+    15,
+    50,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "red"
+    },
+    {
+     "name": "France",
+     "fill": "red"
+    },
+    {
+     "name": "Germany",
+     "fill": "red"
+    },
+    {
+     "name": "Poland",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      -0.13,
+      51.51
+     ]
+    },
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      2.35,
+      48.86
+     ]
+    }
+   ]
+  },
+  {
+   "at": "money.",
+   "cam": [
+    -30,
+    45,
+    1.2
+   ],
+   "view": "Markets move faster than anyone can fact-check."
+  },
+  {
+   "at": "2013,",
+   "cam": [
+    -77.04,
+    38.9,
+    7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "White House",
+     "sub": "Fake 'explosions' tweet"
+    }
+   ],
+   "card": {
+    "source": "CBS News",
+    "date": "23 Apr 2013",
+    "headline": "Phony AP Tweet Says President Hurt In White House Explosions; Stocks Bounce",
+    "number": "-143",
+    "number_sub": "Dow points, then bounced back",
+    "label": "One hacked AP tweet"
+   }
+  },
+  {
+   "at": "thousands",
+   "cam": [
+    0,
+    35,
+    1.1
+   ],
+   "view": "Now imagine thousands of AI fakes aimed at oil, the pound and banks."
+  },
+  {
+   "at": "Hormuz",
+   "cam": [
+    56.4,
+    26.6,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.4,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "Oil route"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.13,
+      51.51
+     ],
+     "to": [
+      56.4,
+      26.6
+     ]
+    }
+   ],
+   "card": {
+    "source": "Reuters",
+    "date": "5 Dec 2026",
+    "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
+    "number": "OIL",
+    "number_sub": "your petrol price",
+    "label": "MI6: Iran holding Hormuz \"hostage\""
+   }
+  },
+  {
+   "at": "Honestly,",
+   "cam": [
+    -20,
+    45,
+    1.3
+   ],
+   "view": "The next flash crash starts with a fake, not a fact."
+  },
+  {
+   "at": "ordinary",
+   "cam": [
+    -0.1,
+    51.5,
+    5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "gold"
+    }
+   ],
+   "view": "Robots sell first. Savers pay the bill."
+  },
+  {
+   "at": "spot",
+   "cam": [
+    10,
+    45,
+    1.0
+   ],
+   "face": "Emmanuel Macron",
+   "question": "Would you spot a fake call before your pension fund did?"
+  }
+ ]
 }
