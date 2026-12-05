@@ -1,0 +1,470 @@
+{
+  "id": "9f10db30cbb5",
+  "source": "FT",
+  "headline": "Global pension plans shift away from US assets",
+  "url": "https://www.ft.com/content/82d522b8-979d-40cb-b563-714e69a2e72a?syn-25a6b1a6=1",
+  "format": "newsglobe",
+  "intro": {
+    "top": "Donald Trump's America",
+    "big": [
+      [
+        "MONEY",
+        "red"
+      ],
+      [
+        "LEAVING",
+        "white"
+      ]
+    ],
+    "sub": "Pension funds look elsewhere",
+    "face": "Donald Trump",
+    "face_label": "US President"
+  },
+  "beats": [
+    {
+      "cam": [
+        -77.04,
+        38.9,
+        6
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "flag:us"
+        }
+      ],
+      "face": "Donald Trump",
+      "flags": [
+        "us"
+      ]
+    },
+    {
+      "at": "shifting",
+      "cam": [
+        -74.01,
+        40.71,
+        6.5
+      ],
+      "pins": [
+        {
+          "ll": [
+            -74.01,
+            40.71
+          ],
+          "label": "Wall Street",
+          "sub": "US assets"
+        }
+      ],
+      "card": {
+        "source": "FT",
+        "date": "5 Dec 2026",
+        "headline": "Global pension plans shift away from US assets",
+        "number": "AWAY",
+        "number_sub": "from US assets",
+        "label": "Pension plans move"
+      }
+    },
+    {
+      "at": "policies.",
+      "cam": [
+        -77.04,
+        38.9,
+        7
+      ],
+      "face": "Donald Trump",
+      "pins": [
+        {
+          "ll": [
+            -77.04,
+            38.9
+          ],
+          "label": "White House",
+          "sub": "Washington"
+        }
+      ],
+      "card": {
+        "source": "FT",
+        "date": "5 Dec 2026",
+        "headline": "Global pension plans shift away from US assets",
+        "photo": "Donald Trump",
+        "label": "Push one: policy"
+      }
+    },
+    {
+      "at": "concentration",
+      "cam": [
+        -121.96,
+        37.37,
+        7
+      ],
+      "areas": [
+        {
+          "name": "California",
+          "fill": "red"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            -121.96,
+            37.37
+          ],
+          "label": "Big Tech",
+          "sub": "Silicon Valley"
+        }
+      ],
+      "view": "Push two: too much riding on a few giants."
+    },
+    {
+      "at": "Europe",
+      "cam": [
+        8,
+        48,
+        3
+      ],
+      "areas": [
+        {
+          "name": "Germany",
+          "fill": "blue"
+        },
+        {
+          "name": "France",
+          "fill": "blue"
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            -74.01,
+            40.71
+          ],
+          "to": [
+            8.68,
+            50.11
+          ]
+        },
+        {
+          "from": [
+            -74.01,
+            40.71
+          ],
+          "to": [
+            2.35,
+            48.86
+          ]
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            8.68,
+            50.11
+          ],
+          "label": "Europe",
+          "sub": "Money arriving"
+        }
+      ]
+    },
+    {
+      "at": "emerging",
+      "cam": [
+        10,
+        10,
+        1.3
+      ],
+      "areas": [
+        {
+          "name": "India",
+          "fill": "gold"
+        },
+        {
+          "name": "Brazil",
+          "fill": "gold"
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            -74.01,
+            40.71
+          ],
+          "to": [
+            72.88,
+            19.08
+          ]
+        },
+        {
+          "from": [
+            -74.01,
+            40.71
+          ],
+          "to": [
+            -46.63,
+            -23.55
+          ]
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            72.88,
+            19.08
+          ],
+          "label": "Emerging markets",
+          "sub": "India, Brazil and more",
+          "side": "left"
+        }
+      ]
+    },
+    {
+      "at": "jobs",
+      "cam": [
+        -98,
+        39,
+        2
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "red"
+        }
+      ],
+      "flags": [
+        "us"
+      ],
+      "card": {
+        "source": "The Guardian",
+        "date": "4 Dec 2026",
+        "headline": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
+        "number": "-6,000",
+        "number_sub": "US jobs in November",
+        "label": "Same week"
+      }
+    },
+    {
+      "at": "Paris,",
+      "cam": [
+        2.35,
+        48.86,
+        6
+      ],
+      "areas": [
+        {
+          "name": "France",
+          "fill": "blue"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            2.35,
+            48.86
+          ],
+          "label": "OECD",
+          "sub": "Paris"
+        }
+      ],
+      "card": {
+        "source": "The Guardian",
+        "date": "4 Dec 2026",
+        "headline": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
+        "number": "CRASH RISK",
+        "number_sub": "OECD warning",
+        "label": "Paris"
+      }
+    },
+    {
+      "at": "handful",
+      "cam": [
+        -121.96,
+        37.37,
+        7
+      ],
+      "areas": [
+        {
+          "name": "California",
+          "fill": "red"
+        }
+      ],
+      "view": "A few tech giants carry the whole index."
+    },
+    {
+      "at": "Nvidia",
+      "cam": [
+        -121.96,
+        37.37,
+        7
+      ],
+      "face": "Jensen Huang",
+      "pins": [
+        {
+          "ll": [
+            -121.96,
+            37.37
+          ],
+          "label": "Nvidia HQ",
+          "sub": "Santa Clara"
+        }
+      ],
+      "card": {
+        "source": "BBC",
+        "date": "4 Dec 2026",
+        "headline": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+        "logo": "Nvidia",
+        "label": "One stock, whole index"
+      }
+    },
+    {
+      "at": "tracker",
+      "cam": [
+        -30,
+        45,
+        1.3
+      ],
+      "areas": [
+        {
+          "name": "United Kingdom",
+          "fill": "flag:uk"
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            -74.01,
+            40.71
+          ],
+          "to": [
+            -0.13,
+            51.51
+          ]
+        }
+      ],
+      "flags": [
+        "uk",
+        "us"
+      ],
+      "view": "Your global tracker is mostly America."
+    },
+    {
+      "at": "nineteen",
+      "cam": [
+        139.69,
+        35.69,
+        4.5
+      ],
+      "areas": [
+        {
+          "name": "Japan",
+          "fill": "flag:jp"
+        }
+      ],
+      "flags": [
+        "jp"
+      ],
+      "pins": [
+        {
+          "ll": [
+            139.69,
+            35.69
+          ],
+          "label": "Nikkei peak",
+          "sub": "Tokyo, 1989"
+        }
+      ],
+      "view": "1989: Japan was the biggest market on Earth."
+    },
+    {
+      "at": "drift,",
+      "cam": [
+        -40,
+        40,
+        1.2
+      ],
+      "face": "Donald Trump",
+      "view": "A slow drift, not a stampede."
+    },
+    {
+      "at": "politics.",
+      "cam": [
+        -98,
+        39,
+        2
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "blue"
+        }
+      ],
+      "view": "Not politics. Too many eggs in one basket."
+    },
+    {
+      "at": "think?",
+      "cam": [
+        -40,
+        35,
+        1.0
+      ],
+      "face": "Donald Trump",
+      "question": "Smart move, or selling America too early?"
+    }
+  ],
+  "title_card": "Why are pension funds pulling money out of Trump's America?",
+  "hook_type": "you",
+  "analysis_type": "myth",
+  "script": "Donald Trump's America was your pension's safe bet. The world's pension funds aren't so sure anymore. And the reason isn't the one you'd guess. Global pension plans are shifting money away from US assets. Two things are pushing them. Trump administration policies. And market concentration risk. The cash is heading to Europe and emerging markets. Meanwhile, America just lost six thousand jobs in November. And in Paris, the OECD warned of an AI-driven market crash. Back to concentration. A handful of giant tech firms make up a huge slice of the American market. When Nvidia tumbles, the whole index feels it. That's the risk pension managers are pricing. This is where it gets personal. Most global tracker funds are mostly American shares. If your workplace pension uses one, your retirement leans hard on a few US tech names. This has happened before. In nineteen eighty-nine, Japan had the world's biggest stock market. Then the Nikkei took over thirty years to get back to its peak. I'm not saying America is Japan. I think this is a slow drift, not a stampede. Pensions turn like oil tankers, not speedboats. But here's the part most people miss. This isn't really about politics. It's about too many eggs in one basket. So what do you think? Smart move, or are they selling America too early?",
+  "visuals": [
+    {
+      "q": "Donald Trump",
+      "type": "person",
+      "at": "Donald"
+    },
+    {
+      "q": "Wall Street sign New York",
+      "type": "place",
+      "at": "US"
+    },
+    {
+      "q": "OECD Paris",
+      "type": "entity",
+      "at": "OECD"
+    },
+    {
+      "q": "Nvidia headquarters",
+      "type": "entity",
+      "at": "Nvidia"
+    },
+    {
+      "q": "piggy bank",
+      "type": "thing",
+      "at": "retirement"
+    },
+    {
+      "q": "Tokyo Stock Exchange",
+      "type": "place",
+      "at": "Nikkei"
+    }
+  ],
+  "punch": [
+    {
+      "at": "stampede.",
+      "text": "NO STAMPEDE."
+    },
+    {
+      "at": "basket.",
+      "text": "ONE BASKET"
+    }
+  ],
+  "yt_title": "Pension funds are moving money out of Trump's America",
+  "caption": "The world's pension funds are quietly moving money out of America. I think it's a slow drift, not a stampede. Smart or too early?",
+  "description": "Global pension plans are shifting away from US assets, pushed by Trump administration policies and worries that a few tech giants carry the whole market.\nIf your pension sits in a global tracker, most of it is American shares. Smart move, or selling America too early?",
+  "hashtags": [
+    "donaldtrump",
+    "pensions",
+    "usstocks",
+    "nvidia",
+    "investing",
+    "stocks",
+    "worldnews"
+  ]
+}
