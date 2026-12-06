@@ -1,37 +1,42 @@
-# Strategy notes (rewritten 30 Nov 2026 from the 29 Nov 22:59 UTC report; next rewrite Monday 7 Dec)
+# Strategy notes (rewritten 6 Dec 2026 from the 6 Dec 13:53 UTC data, Kieron OK'd; next rewrite Monday 7 Dec)
 
-TikTok: split screen brought reach back (66 avg views without it -> 194 with it, n=8 vs 11) but average
-watch is still ~7s and followers ~1 a week. YouTube: no breakouts this week (best 442 vs four 1,000+ last week).
+Week 30 Nov-6 Dec: YouTube +63% (avg 182 vs 101 per video), globe 241 avg (n=24) vs 76 for old styles.
+TikTok views +62% but median still ~200, average watch 8.7s, 0 new followers.
 
-## Lean into
-- YouTube = top-tier face in a real fight or giant move: Putin warship 442, Musk Grok lawsuit 375,
-  Musk million satellites 350, Trump/Huang back 346, Huang vs Apple/Google/Meta 296.
-- When two candidates are close, the bigger name wins, even over a higher score. Top tier: Musk, Trump,
-  Putin, Xi, Huang (under the cap), Buffett, Bezos, Dimon.
-- yt_title = mega name first + what they did + a sharp consequence (every YouTube video over 290 this week).
-- Trump anchor: about 1 in 3 when a story genuinely names him; never two in a row, max 3 in any 8.
-  Neutral, about money. Trump + real stakes did 346; Trump memecoin gala did 37 (YouTube) and 25 (TikTok).
-- TikTok first 5 seconds: most dramatic fact or image in sentence one, a number on screen by second 3.
-  Best TikTok holds this week: OpenAI countersues Apple 11.7s, Huang won't plan exit 10.1s.
+## YouTube slots: lean into
+- Geopolitical "what if" angle when a real story carries the stakes (nuclear, war, World War 3, Taiwan, where
+  you'd be safe): Sarov nuclear what-if 1,004 and WW3 where you'd survive 683, the week's #1 and #3. Facts
+  from the headline/summary only; the what-if lives in the view beats, framed as analysis, never as news.
+- Putin, war and energy: Putin videos average ~400 (n=4); tie the war to oil, gas or diesel prices.
+- Trump plus a big name in a fight: Trump shields Huang 755, Trump/Xi/Putin 1,172. Trump anchor rules unchanged
+  (about 1 in 3, never two in a row, max 3 in any 8, neutral, about money).
+- Musk and Buffett on giant money moves or fights (Buffett $158bn 415), not product news.
+- yt_title = mega name first + what happened + a sharp consequence.
 
-## Avoid
-- Second-tier names in YouTube slots: Ellison 18 and 17, Dangote 28, Altman 16/35/16, Zuckerberg 14 and 2.
-  (Same Altman story did 271 on TikTok: these are fine for TikTok-only slots.)
-- A second script on a story already posted this week: CrowdStrike 5 then 1, Ellison 18 then 17,
-  OpenAI vs Apple 35 then 16 (YouTube).
-- Repeating a subject: max 2 of any 8 scripts per company/person (Trump under his own cap).
-  Nvidia/Huang still in 8 of 41 YouTube videos this week; rest it unless something huge happens.
-- No-face macro stories on YouTube: China tariff number 0, Fed into sell-off 26, Iran tankers 24, Dell 16.
-- Joke-story Trump angles (memecoin, gala): 25 on TikTok, 37 on YouTube.
+## YouTube slots: avoid
+- Second-tier names: Altman 16/37, Saylor 150, Zuckerberg, Ellison, Dangote. Send them to TikTok-only slots.
+- Dry policy with no mega face: ECB/Meloni 16, hemp 21, power-bill law 25, Trump/Modi 35.
+- Crypto prices and Trump meme coin stories.
+- Nvidia/Huang daily: 8+ Huang videos again this week, later ones 46-134. Max 2 of any 8 (check.py enforces).
+- A second video on a story already posted: Xi/Kim second YouTube version got 0.
 
-## TikTok
-- Statement vs question openers are level with split screen (~197 vs ~196). Keep following `run.py plan`.
-- Views now land 126-271 per video with no flops; the limit is watch time (~7s) and followers (1 this week).
+## TikTok-only slots: lean into (judge on average watch, it's what TikTok pushes on)
+- Drama you can picture: spies, leaks, hacks, attacks. Macron fake call/MI6 18s, Deutsche Bank leak 13s
+  (615 views), Ukraine hits warship 14s.
+- Your job, your shopping: Microsoft pays 60,000 to leave 606, Trump diesel deal and groceries 12s.
+- Giant company vs giant company: Amazon vs Microsoft Office 18s (44% watched, best ever), OpenAI vs Apple 12s.
+- Musk and Buffett: Musk wants Huang back 700 (top TikTok), Buffett 11s holds and 2 of our few followers.
+
+## TikTok-only slots: avoid
+- Abstract market mechanics: rates, IPOs, funding rounds, share structures. Fed rates 3s, Hassabis 3s,
+  Anthropic ownership 2s, SoftBank 2s.
+- Crypto/meme coin price stories (meme coin gala 25 views, 2s).
+
+## Both
+- First sentence = the most dramatic fact or image; a number on screen by second 3.
 
 ## Experiments this week
-- TikTok 40s vs 60s+ length test until 19 Dec (follow `python run.py plan`); 10 vs 7 settled, near level.
-- Top-tier-only YouTube picks: judge next Monday on YouTube avg views ~48h (109 this week, 259 last week).
-- TikTok first-5-seconds push: judge on TikTok average watch (~7s now) and new followers (1 this week).
-- Quote cards: still too early (YouTube 86 avg n=4, TikTok 134 n=2). Use when the summary quotes a post.
-- Fast-pace edit live since 27 Nov night: judge next Monday.
-- Every video is a full-screen animated explainer since 30 Nov (Kieron). Split screen, whiteboard and ASMR are STOPPED.
+- TikTok 40s vs 60s+ test until 19 Dec (follow `run.py plan`): 40s avg watch 18% vs 13%, views level.
+- What-if YouTube steer: judge Monday 14 Dec on what-if vs other globe videos (now ~840 vs ~140, n=2).
+- TikTok topic steer: judge on average watch (8.7s now) and new followers (0 this week).
+- Every video is newsglobe (Kieron). Split screen, explainer, whiteboard and ASMR are STOPPED.
