@@ -1,0 +1,293 @@
+{
+ "source": "FT",
+ "headline": "At least 5 killed in separatist attack on Pakistan copper mine",
+ "url": "https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98",
+ "format": "newsglobe",
+ "slot_date": "2026-12-06",
+ "extra_headlines": [
+  "At least 8 hostages killed in attack on Pakistan copper mine",
+  "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages",
+  "Eight killed including three foreigners: Can Pakistan protect its mines?"
+ ],
+ "figures_source": [
+  "https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98",
+  "https://abcnews.com/International/wireStory/canadian-company-suspends-operations-pakistan-mining-project-after-138700000",
+  "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet",
+  "https://www.bbc.co.uk/news/articles/cm782xw1dw56o"
+ ],
+ "photos": {
+  "Shehbaz Sharif": [
+   "Economic_Cooperation_Organization_July_2025_-_1751655083_(cropped).jpg"
+  ]
+ },
+ "id": "9b1b8c27483c",
+ "slot": 17,
+ "opener": "statement",
+ "length": 40,
+ "title_card": "Shehbaz Sharif's biggest mining bet just turned deadly",
+ "yt_title": "Eight hostages killed at Pakistan's biggest copper mine",
+ "hook_type": "name_number",
+ "analysis_type": "bull_bear",
+ "script": "Shehbaz Sharif's biggest mining bet just turned deadly. Eight hostages are dead, and the people paying next live nowhere near Pakistan. On Friday night, separatist gunmen stormed Reko Diq, a copper and gold project in Balochistan. The dead include an Australian and two South Africans. Canada's Barrick owns half, and it has stopped all work. Best case, security returns and this nine billion dollar project restarts within a year. Worst case, lenders walk away and the mine sits empty for years. I think the worst case is closer. Barrick's own report already rated the terror risk high. Copper wires every electric car and data centre on earth. Fewer new mines means pricier copper, and that ends up in your bills. So does Reko Diq restart, or stay dark?",
+ "caption": "Eight hostages killed at Reko Diq and Barrick has stopped work. Best case a restart, worst case years of nothing. I lean worst.",
+ "description": "Separatist gunmen stormed Barrick's Reko Diq copper and gold project in Pakistan on Friday night. Eight hostages died, and all work is suspended.\nRestart within a year, or empty for years? Sources: FT, BBC, AP, Al Jazeera.",
+ "hashtags": [
+  "pakistan",
+  "copper",
+  "mining",
+  "worldnews",
+  "stocks",
+  "geopolitics"
+ ],
+ "visuals": [
+  {
+   "q": "Shehbaz Sharif",
+   "type": "person",
+   "at": "Sharif's"
+  },
+  {
+   "q": "Barrick Gold",
+   "type": "entity",
+   "at": "Barrick"
+  }
+ ],
+ "intro": {
+  "top": "Reko Diq, Pakistan",
+  "big": [
+   [
+    "8",
+    "red"
+   ],
+   [
+    "HOSTAGES KILLED",
+    "white"
+   ]
+  ],
+  "sub": "$9bn copper mine shut",
+  "face": "Shehbaz Sharif",
+  "face_label": "Pakistan's prime minister"
+ },
+ "punch": [
+  {
+   "at": "stopped",
+   "text": "STOPPED"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    62.05,
+    29.13,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Pakistan",
+     "fill": "red"
+    }
+   ],
+   "face": "Shehbaz Sharif"
+  },
+  {
+   "at": "Friday",
+   "cam": [
+    62.05,
+    29.13,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Pakistan",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      62.05,
+      29.13
+     ],
+     "label": "Reko Diq",
+     "sub": "Chagai, Balochistan"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "6 Dec 2026",
+    "headline": "At least 8 hostages killed in attack on Pakistan copper mine",
+    "number": "8",
+    "number_sub": "hostages killed",
+    "label": "Copper and gold mine"
+   }
+  },
+  {
+   "at": "Australian",
+   "cam": [
+    95,
+    -10,
+    0.9
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "gold"
+    },
+    {
+     "name": "South Africa",
+     "fill": "gold"
+    },
+    {
+     "name": "Pakistan",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      62.05,
+      29.13
+     ],
+     "to": [
+      149.13,
+      -35.28
+     ]
+    },
+    {
+     "from": [
+      62.05,
+      29.13
+     ],
+     "to": [
+      28.19,
+      -25.75
+     ]
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "5 Dec 2026",
+    "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
+    "photo": "Shehbaz Sharif",
+    "label": "Three foreigners"
+   }
+  },
+  {
+   "at": "Canada's",
+   "cam": [
+    -30,
+    38,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "blue"
+    },
+    {
+     "name": "Pakistan",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -79.38,
+      43.65
+     ],
+     "to": [
+      62.05,
+      29.13
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -79.38,
+      43.65
+     ],
+     "label": "Barrick",
+     "sub": "Toronto"
+    }
+   ],
+   "card": {
+    "source": "ABC News",
+    "date": "6 Dec 2026",
+    "headline": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages",
+    "logo": "Barrick Gold",
+    "number": "50%",
+    "number_sub": "Barrick's share",
+    "label": "All work suspended"
+   }
+  },
+  {
+   "at": "Best",
+   "cam": [
+    62.05,
+    29.13,
+    4.0
+   ],
+   "pins": [
+    {
+     "ll": [
+      62.05,
+      29.13
+     ],
+     "label": "Reko Diq",
+     "sub": "About $9bn"
+    }
+   ],
+   "card": {
+    "source": "Al Jazeera",
+    "date": "5 Dec 2026",
+    "headline": "Eight killed including three foreigners: Can Pakistan protect its mines?",
+    "number": "$9bn",
+    "number_sub": "estimated project cost",
+    "label": "Best case: restart"
+   }
+  },
+  {
+   "at": "Worst",
+   "cam": [
+    62.05,
+    29.13,
+    2.6
+   ],
+   "view": "Worst case: empty for years."
+  },
+  {
+   "at": "closer.",
+   "cam": [
+    62.05,
+    29.13,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Pakistan",
+     "fill": "red"
+    }
+   ],
+   "view": "I lean worst case."
+  },
+  {
+   "at": "Copper",
+   "cam": [
+    -10,
+    30,
+    0.9
+   ],
+   "view": "Fewer mines, dearer copper, bigger bills."
+  },
+  {
+   "at": "So",
+   "cam": [
+    62.05,
+    29.13,
+    3.0
+   ],
+   "face": "Shehbaz Sharif",
+   "question": "Restart or stay dark? Pick one."
+  }
+ ]
+}
