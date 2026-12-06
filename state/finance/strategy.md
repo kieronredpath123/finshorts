@@ -20,7 +20,7 @@ TikTok views +62% but median still ~200, average watch 8.7s, 0 new followers.
 - Nvidia/Huang daily: 8+ Huang videos again this week, later ones 46-134. Max 2 of any 8 (check.py enforces).
 - A second video on a story already posted: Xi/Kim second YouTube version got 0.
 
-## TikTok-only slots: lean into (judge on average watch, it's what TikTok pushes on)
+## TikTok-only slots: lean into (judge on average watch). All videos: most dramatic fact first, a number by second 3
 - Drama you can picture: spies, leaks, hacks, attacks. Macron fake call/MI6 18s, Deutsche Bank leak 13s
   (615 views), Ukraine hits warship 14s.
 - Your job, your shopping: Microsoft pays 60,000 to leave 606, Trump diesel deal and groceries 12s.
@@ -31,9 +31,6 @@ TikTok views +62% but median still ~200, average watch 8.7s, 0 new followers.
 - Abstract market mechanics: rates, IPOs, funding rounds, share structures. Fed rates 3s, Hassabis 3s,
   Anthropic ownership 2s, SoftBank 2s.
 - Crypto/meme coin price stories (meme coin gala 25 views, 2s).
-
-## Both
-- First sentence = the most dramatic fact or image; a number on screen by second 3.
 
 ## Experiments this week
 - TikTok 40s vs 60s+ test until 19 Dec (follow `run.py plan`): 40s avg watch 18% vs 13%, views level.
