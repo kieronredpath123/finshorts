@@ -1,0 +1,436 @@
+{
+ "id": "b050c5f06b1e",
+ "source": "FT",
+ "headline": "The improbable maths of Elon Musk’s mega-merger",
+ "url": "https://www.ft.com/content/10685c0e-7a31-4c75-a3a0-cc34aaad4751?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "title_card": "Who really pays for Elon Musk's Tesla-SpaceX merger?",
+ "yt_title": "Elon Musk's Tesla-SpaceX merger has a loser",
+ "hook_type": "consequence",
+ "analysis_type": "bull_bear",
+ "caption": "Same man on both sides of the table. Someone's getting the worse swap rate and I don't think it's SpaceX.",
+ "description": "Tesla and SpaceX directors are working out a merger deal and they have to keep two sets of shareholders happy at once, with Musk running both.\nBettors put the odds above 60% by April 2027. Tesla owners or SpaceX owners, who comes out ahead?",
+ "hashtags": [
+  "elonmusk",
+  "tesla",
+  "spacex",
+  "merger",
+  "stocks",
+  "tech",
+  "business"
+ ],
+ "script": "Elon Musk wants to fuse his two giants. And one group of shareholders will quietly pay for it. Directors are now hammering out a deal between Tesla and SpaceX. Their problem is awkward maths. They have to please two sets of shareholders at once. Tesla owners want the best swap rate. SpaceX owners want the same. Only one side can win it. And the same man sits on both sides of the table. Bettors think it happens anyway. Odds of a merger by April twenty twenty-seven topped sixty percent. Yet at Tesla's own meeting, shareholders praised the robots and dodged the merger completely. That silence says a lot. Here's the bull case. One giant owning cars, rockets, satellites and AI chips. A story no big fund manager could ignore. Here's the bear case. Tesla holders hand over value for a rocket bet they never picked. And every vote carries Musk's fingerprints twice. Honestly? I think Tesla owners lose this one. When one person controls both sides, the smaller voices usually pay. Remember Tesla buying SolarCity, where Musk was chairman? Shareholders fought that in court for years. Now the bit that touches you. Tesla sits inside almost every big American tracker fund. So if Tesla gives too much away, your pension helps cover it. That's who pays. So who gets the better deal, Tesla owners or SpaceX owners?",
+ "intro": {
+  "top": "Elon Musk",
+  "big": [
+   [
+    "TESLA",
+    "red"
+   ],
+   [
+    "+ SPACEX",
+    "white"
+   ]
+  ],
+  "sub": "Who pays for the mega-merger?",
+  "face": "Elon Musk",
+  "face_label": "CEO of both"
+ },
+ "beats": [
+  {
+   "cam": [
+    -96,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Elon Musk"
+  },
+  {
+   "at": "Directors",
+   "cam": [
+    -97.4,
+    28.3,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.62,
+      30.22
+     ],
+     "label": "Tesla HQ",
+     "sub": "Austin, Texas",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -97.16,
+      25.99
+     ],
+     "label": "SpaceX Starbase",
+     "sub": "South Texas"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "5 Dec 2026",
+    "headline": "The improbable maths of Elon Musk’s mega-merger",
+    "logo": "Tesla",
+    "label": "Tesla + SpaceX"
+   }
+  },
+  {
+   "at": "awkward",
+   "cam": [
+    -97.4,
+    28.3,
+    6.5
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.62,
+      30.22
+     ],
+     "label": "Tesla HQ",
+     "sub": "Austin, Texas",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -97.16,
+      25.99
+     ],
+     "label": "SpaceX Starbase",
+     "sub": "South Texas"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "5 Dec 2026",
+    "headline": "The improbable maths of Elon Musk’s mega-merger",
+    "logo": "SpaceX",
+    "label": "Two sets of shareholders"
+   }
+  },
+  {
+   "at": "same",
+   "cam": [
+    -97.4,
+    28.3,
+    6.5
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.62,
+      30.22
+     ],
+     "label": "Tesla",
+     "sub": "buyer or seller?",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -97.16,
+      25.99
+     ],
+     "label": "SpaceX",
+     "sub": "buyer or seller?"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -97.62,
+      30.22
+     ],
+     "to": [
+      -97.16,
+      25.99
+     ]
+    }
+   ],
+   "face": "Elon Musk",
+   "card": {
+    "source": "FT",
+    "date": "5 Dec 2026",
+    "headline": "The improbable maths of Elon Musk’s mega-merger",
+    "photo": "Elon Musk",
+    "label": "Runs both companies"
+   }
+  },
+  {
+   "at": "Bettors",
+   "cam": [
+    -74.01,
+    40.71,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Prediction markets",
+     "sub": "New York"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "16 Nov 2026",
+    "headline": "Prediction market odds for Tesla-SpaceX merger by April 2027 top 60%",
+    "number": "60%",
+    "number_sub": "odds of a merger by April 2027",
+    "label": "Bettors say yes"
+   }
+  },
+  {
+   "at": "meeting",
+   "cam": [
+    -97.62,
+    30.22,
+    8
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.62,
+      30.22
+     ],
+     "label": "Tesla shareholder meeting",
+     "sub": "Austin, Texas"
+    }
+   ],
+   "card": {
+    "source": "The Verge",
+    "date": "4 Dec 2026",
+    "headline": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+    "logo": "Tesla",
+    "label": "Not one word"
+   }
+  },
+  {
+   "at": "bull",
+   "cam": [
+    -97,
+    30,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "face": "Elon Musk",
+   "view": "Bull case: cars, rockets, satellites and AI chips. One giant."
+  },
+  {
+   "at": "bear",
+   "cam": [
+    -97.62,
+    30.22,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.62,
+      30.22
+     ],
+     "label": "Tesla HQ",
+     "sub": "Austin, Texas"
+    }
+   ],
+   "view": "Bear case: Tesla holders pay for a rocket bet they never picked."
+  },
+  {
+   "at": "Honestly",
+   "cam": [
+    -97.4,
+    28.3,
+    6.5
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.62,
+      30.22
+     ],
+     "label": "Tesla",
+     "sub": "",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -97.16,
+      25.99
+     ],
+     "label": "SpaceX",
+     "sub": ""
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -97.62,
+      30.22
+     ],
+     "to": [
+      -97.16,
+      25.99
+     ]
+    }
+   ],
+   "face": "Elon Musk",
+   "view": "My view: Tesla owners come off worse."
+  },
+  {
+   "at": "SolarCity",
+   "cam": [
+    -122.31,
+    37.56,
+    7
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.31,
+      37.56
+     ],
+     "label": "SolarCity",
+     "sub": "San Mateo, California"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.31,
+      37.56
+     ],
+     "to": [
+      -97.62,
+      30.22
+     ]
+    }
+   ],
+   "view": "Last time Musk sat on both sides: years in court."
+  },
+  {
+   "at": "tracker",
+   "cam": [
+    -96,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Wall Street",
+     "sub": "Your tracker fund"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Own a tracker fund? You own a slice of Tesla."
+  },
+  {
+   "at": "better",
+   "cam": [
+    -96,
+    38,
+    1.3
+   ],
+   "face": "Elon Musk",
+   "question": "Who wins the Musk merger: Tesla owners or SpaceX owners?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Elon Musk",
+   "type": "person",
+   "at": "Elon"
+  },
+  {
+   "q": "Tesla",
+   "type": "entity",
+   "at": "Tesla"
+  },
+  {
+   "q": "SpaceX",
+   "type": "entity",
+   "at": "SpaceX"
+  },
+  {
+   "q": "New York Stock Exchange",
+   "type": "place",
+   "at": "Bettors"
+  },
+  {
+   "q": "Gigafactory Texas",
+   "type": "place",
+   "at": "meeting"
+  },
+  {
+   "q": "SolarCity",
+   "type": "entity",
+   "at": "SolarCity"
+  }
+ ],
+ "data": [
+  {
+   "at": "sixty",
+   "kind": "big",
+   "title": "Merger odds by April 2027",
+   "items": [
+    {
+     "label": "prediction markets",
+     "display": "60%"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "silence",
+   "text": "SILENCE."
+  },
+  {
+   "at": "twice",
+   "text": "BOTH SIDES"
+  }
+ ]
+}
