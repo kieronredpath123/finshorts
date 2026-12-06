@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-06T14:04:22+00:00",
+  "updated": "2026-12-06T14:49:23+00:00",
   "monetisation": {
     "youtube": {
       "label": "YouTube Partner Program (Shorts route)",
       "followers": 30.0,
       "followers_goal": 1000,
       "followers_word": "subscribers",
-      "views": 22010.0,
+      "views": 22033.0,
       "views_goal": 10000000,
       "window_days": 90,
       "views_source": "sum of our videos' views; channel totals lag a few days",
@@ -16,7 +16,7 @@
     },
     "tiktok": {
       "label": "TikTok Creator Rewards",
-      "followers": 6.0,
+      "followers": 7.0,
       "followers_goal": 10000,
       "followers_word": "followers",
       "views": 16724.0,
@@ -24,7 +24,7 @@
       "window_days": 30,
       "views_source": "channel daily views (30 of 30 days recorded)",
       "views_per_day_7d": 935.2857142857143,
-      "followers_per_day_7d": 0.0,
+      "followers_per_day_7d": 0.14285714285714285,
       "met": false
     }
   },
@@ -32,7 +32,7 @@
     "tiktok": {
       "videos": 79,
       "mature_videos": 75,
-      "avg_views_48h": 207.66666666666666,
+      "avg_views_48h": 207.68,
       "format": [
         {
           "value": "newsglobe",
@@ -321,7 +321,7 @@
         },
         {
           "value": "election",
-          "avg_views": 209,
+          "avg_views": 210,
           "n": 2
         },
         {
@@ -545,7 +545,7 @@
         },
         {
           "value": "20:00",
-          "avg_views": 214,
+          "avg_views": 215,
           "n": 13
         },
         {
@@ -655,7 +655,7 @@
         "60s+": {
           "n": 16,
           "settled": 15,
-          "views": 3007.0,
+          "views": 3008.0,
           "followers": 0,
           "median_views_48h": 198.0,
           "avg_views_48h": 185.46666666666667,
@@ -669,7 +669,7 @@
       }
     },
     "youtube": {
-      "videos": 121,
+      "videos": 122,
       "mature_videos": 115,
       "avg_views_48h": 180.26956521739132,
       "format": [
