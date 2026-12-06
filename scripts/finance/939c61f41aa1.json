@@ -1,0 +1,433 @@
+{
+ "source": "FT",
+ "headline": "Trump is running out of time in Iran as Democrats vow to defund his war",
+ "url": "https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6",
+ "format": "newsglobe",
+ "slot_date": "2026-12-06",
+ "figures_source": [
+  "https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6"
+ ],
+ "id": "939c61f41aa1",
+ "slot": 23,
+ "opener": "statement",
+ "length": 60,
+ "title_card": "Pete Hegseth's Navy spends $1bn a month on Iran",
+ "yt_title": "Hegseth's Iran blockade costs $1bn a month",
+ "hook_type": "name_number",
+ "analysis_type": "prediction",
+ "caption": "$1bn a month to blockade Iran, and Democrats want to switch the money off in January. Last time Congress did this was 1973.",
+ "description": "The Navy says the Iran blockade costs about $1bn a month. Democrats take Congress in January and want to bar new blockade spending without a vote. In 1973 Congress cut off funding for Vietnam and operations ended. Should Congress keep paying, yes or no?",
+ "hashtags": [
+  "iran",
+  "oil",
+  "hormuz",
+  "worldnews",
+  "congress",
+  "geopolitics"
+ ],
+ "visuals": [
+  {
+   "q": "Pete Hegseth",
+   "type": "person",
+   "at": "Hegseth's"
+  },
+  {
+   "q": "Tammy Duckworth",
+   "type": "person",
+   "at": "Duckworth"
+  }
+ ],
+ "punch": [
+  {
+   "at": "billion",
+   "text": "$1 BILLION"
+  },
+  {
+   "at": "immediately.",
+   "text": "ENDED"
+  },
+  {
+   "at": "sixty",
+   "text": "$64 MILLION"
+  }
+ ],
+ "script": "Pete Hegseth's Navy spends a billion dollars a month blockading Iran. And Democrats want to switch that money off. On Saturday the defence secretary warned that critical weapons will not reach our warfighters or allies if this budget is not passed. Here's the fight. Donald Trump's blockade stops Iran selling its oil, and Iranian inflation hit ninety percent this year. But Democrats take Congress in January. Senators Tammy Duckworth and Tim Kaine want to bar new spending on the blockade unless Congress approves it. Patty Murray says Democrats are not here to cut cheques for defence contractors. Now the history. In nineteen seventy three Congress stopped paying for the Vietnam war, and US military operations ended immediately. Saigon fell less than two years later. Tehran knows that story. Iran's parliament speaker vowed to make the blockade so costly that it's no longer affordable. And it's already pricey. Insurance for a ship crossing the Strait of Hormuz jumped from fifty four thousand dollars a year ago to sixty four million. I reckon Iran simply waits for January rather than picking a bigger fight, and oil stays expensive until Washington settles it. That means your petrol and your energy bills keep paying for a standoff thousands of miles away. So should Congress keep paying for the blockade, yes or no?",
+ "intro": {
+  "top": "US blockade of Iran",
+  "big": [
+   [
+    "$1BN",
+    "red"
+   ],
+   [
+    "A MONTH",
+    "white"
+   ]
+  ],
+  "sub": "Democrats want it gone",
+  "face": "Pete Hegseth",
+  "face_label": "US defence secretary"
+ },
+ "beats": [
+  {
+   "cam": [
+    56.3,
+    26.6,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Pete Hegseth"
+  },
+  {
+   "at": "billion",
+   "cam": [
+    56.3,
+    26.6,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Oman",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.3,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "US blockade"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "6 Dec 2026",
+    "headline": "Trump is running out of time in Iran as Democrats vow to defund his war",
+    "label": "Navy testimony",
+    "number": "$1bn",
+    "number_sub": "a month, blockade alone"
+   }
+  },
+  {
+   "at": "Saturday",
+   "cam": [
+    -118.78,
+    34.27,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Pete Hegseth",
+   "pins": [
+    {
+     "ll": [
+      -118.78,
+      34.27
+     ],
+     "label": "Reagan Defense Forum",
+     "sub": "Simi Valley, California"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "6 Dec 2026",
+    "headline": "Trump is running out of time in Iran as Democrats vow to defund his war",
+    "label": "Hegseth: pass the budget",
+    "photo": "Pete Hegseth"
+   }
+  },
+  {
+   "at": "Trump's",
+   "cam": [
+    51.39,
+    35.69,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "FT",
+    "date": "6 Dec 2026",
+    "headline": "Trump is running out of time in Iran as Democrats vow to defund his war",
+    "label": "Naval blockade",
+    "number": "OIL CUT OFF",
+    "number_sub": "Iran's main source of cash"
+   }
+  },
+  {
+   "at": "ninety",
+   "cam": [
+    51.39,
+    35.69,
+    5
+   ],
+   "pins": [
+    {
+     "ll": [
+      51.39,
+      35.69
+     ],
+     "label": "Tehran",
+     "sub": "Prices out of control"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "6 Dec 2026",
+    "headline": "Trump is running out of time in Iran as Democrats vow to defund his war",
+    "label": "Runaway prices",
+    "number": "90%",
+    "number_sub": "Iranian inflation this year"
+   }
+  },
+  {
+   "at": "January.",
+   "cam": [
+    -77.01,
+    38.89,
+    6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "US Capitol",
+     "sub": "New Congress"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "6 Dec 2026",
+    "headline": "Trump is running out of time in Iran as Democrats vow to defund his war",
+    "label": "Democrats take over",
+    "photo": "United States Capitol"
+   }
+  },
+  {
+   "at": "Duckworth",
+   "cam": [
+    -77.01,
+    38.89,
+    6
+   ],
+   "face": "Tammy Duckworth",
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "US Senate",
+     "sub": "Defund push"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "6 Dec 2026",
+    "headline": "Trump is running out of time in Iran as Democrats vow to defund his war",
+    "label": "Duckworth and Kaine push",
+    "photo": "Tammy Duckworth"
+   }
+  },
+  {
+   "at": "Murray",
+   "cam": [
+    -77.01,
+    38.89,
+    6
+   ],
+   "face": "Patty Murray",
+   "card": {
+    "source": "FT",
+    "date": "6 Dec 2026",
+    "headline": "Trump is running out of time in Iran as Democrats vow to defund his war",
+    "label": "\"Not here to cut cheques\"",
+    "photo": "Patty Murray"
+   }
+  },
+  {
+   "at": "seventy",
+   "cam": [
+    106.7,
+    10.78,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Vietnam",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      106.7,
+      10.78
+     ],
+     "label": "Saigon",
+     "sub": "1973: funding cut"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "6 Dec 2026",
+    "headline": "Trump is running out of time in Iran as Democrats vow to defund his war",
+    "label": "The precedent",
+    "number": "1973",
+    "number_sub": "Congress cut Vietnam war funding"
+   }
+  },
+  {
+   "at": "Saigon",
+   "cam": [
+    106.7,
+    10.78,
+    5.5
+   ],
+   "pins": [
+    {
+     "ll": [
+      106.7,
+      10.78
+     ],
+     "label": "Saigon",
+     "sub": "Fell two years later"
+    }
+   ],
+   "view": "No money, no war."
+  },
+  {
+   "at": "speaker",
+   "cam": [
+    51.39,
+    35.69,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      51.39,
+      35.69
+     ],
+     "label": "Tehran",
+     "sub": "Parliament speaker"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "6 Dec 2026",
+    "headline": "Trump is running out of time in Iran as Democrats vow to defund his war",
+    "label": "Tehran's plan",
+    "number": "TOO COSTLY",
+    "number_sub": "Iran's aim: \"no longer affordable\""
+   }
+  },
+  {
+   "at": "sixty",
+   "cam": [
+    56.3,
+    26.6,
+    4.8
+   ],
+   "areas": [
+    {
+     "name": "Oman",
+     "fill": "gold"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.3,
+      26.6
+     ],
+     "label": "One crossing",
+     "sub": "Ship insurance"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "6 Dec 2026",
+    "headline": "Trump is running out of time in Iran as Democrats vow to defund his war",
+    "label": "Insurance to cross",
+    "number": "$64mn",
+    "number_sub": "was $54,000 a year ago"
+   }
+  },
+  {
+   "at": "waits",
+   "cam": [
+    51.39,
+    35.69,
+    3.4
+   ],
+   "view": "Iran waits for January."
+  },
+  {
+   "at": "petrol",
+   "cam": [
+    -20,
+    45,
+    1.2
+   ],
+   "view": "Your energy bills pay for the standoff."
+  },
+  {
+   "at": "yes",
+   "cam": [
+    20,
+    35,
+    1.6
+   ],
+   "face": "Pete Hegseth",
+   "question": "Keep paying for the blockade? Yes or no."
+  }
+ ]
+}

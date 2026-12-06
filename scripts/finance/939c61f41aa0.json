@@ -1,0 +1,440 @@
+{
+ "source": "FT",
+ "headline": "Trump is running out of time in Iran as Democrats vow to defund his war",
+ "url": "https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6",
+ "format": "newsglobe",
+ "slot_date": "2026-12-06",
+ "figures_source": [
+  "https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6"
+ ],
+ "id": "939c61f41aa0",
+ "slot": 18,
+ "title_card": "Can Trump starve Iran before Congress cuts the money?",
+ "yt_title": "The Iran blockade costs $1bn a month. Congress wants out",
+ "hook_type": "question",
+ "analysis_type": "follow_money",
+ "caption": "Iran's oil is cut off, inflation's at 90%, and the blockade costs $1bn a month. I think Tehran just waits for January.",
+ "description": "The US naval blockade has cut off Iran's oil exports and Iranian inflation hit 90% this year. Democrats take Congress in January and senators led by Tammy Duckworth and Tim Kaine want to stop new blockade spending without a vote.\nThe Navy says the blockade costs about $1bn a month, and Hormuz ship insurance went from $54,000 to $64mn a crossing. Who blinks first, Trump or Tehran?",
+ "hashtags": [
+  "iran",
+  "trump",
+  "oil",
+  "hormuz",
+  "congress",
+  "worldnews",
+  "geopolitics"
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump",
+   "type": "person",
+   "at": "Trump"
+  },
+  {
+   "q": "Tammy Duckworth",
+   "type": "person",
+   "at": "Duckworth"
+  }
+ ],
+ "punch": [
+  {
+   "at": "ninety",
+   "text": "90% INFLATION"
+  },
+  {
+   "at": "sixty",
+   "text": "$64 MILLION"
+  },
+  {
+   "at": "wait.",
+   "text": "WAIT"
+  }
+ ],
+ "script": "Can Donald Trump starve Iran before Congress takes away the money? His naval blockade has cut off Iran's oil exports, its main source of cash, and Iranian inflation hit ninety percent this year. A top Iranian official called the blockade more hostile, more vicious and more ugly than military war. But the clock is ticking in Washington. Democrats take control of Congress in January, and senators led by Tammy Duckworth and Tim Kaine want to bar the Pentagon from paying for the blockade unless Congress signs off. Now follow the money. The Navy says the blockade alone costs about one billion dollars a month. The war so far has cost the military around forty eight billion. And insurance for a ship crossing the Strait of Hormuz went from fifty four thousand dollars a year ago to sixty four million. That cost doesn't vanish. It gets baked into every barrel of oil, so it lands in your petrol, your flights and your heating bill. There is a precedent. In nineteen seventy three Congress stopped paying for the Vietnam war, and US operations ended immediately. Honestly, I think Tehran's plan is simply to wait. Iran expert Trita Parsi asks why it would start a bigger fight if the Democrats might just defund the war. If that's right, oil stays expensive well into the spring. So who blinks first, Trump or Tehran?",
+ "intro": {
+  "top": "US naval blockade on Iran",
+  "big": [
+   [
+    "90%",
+    "red"
+   ],
+   [
+    "INFLATION",
+    "white"
+   ]
+  ],
+  "sub": "Who runs out first?",
+  "face": "Donald Trump",
+  "face_label": "US president"
+ },
+ "beats": [
+  {
+   "cam": [
+    53,
+    32,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "blockade",
+   "cam": [
+    56.3,
+    26.6,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Oman",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.3,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "US blockade"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "6 Dec 2026",
+    "headline": "Trump is running out of time in Iran as Democrats vow to defund his war",
+    "label": "Naval blockade",
+    "number": "OIL CUT OFF",
+    "number_sub": "Iran's main source of cash"
+   }
+  },
+  {
+   "at": "ninety",
+   "cam": [
+    51.39,
+    35.69,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      51.39,
+      35.69
+     ],
+     "label": "Tehran",
+     "sub": "Prices out of control"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "6 Dec 2026",
+    "headline": "Trump is running out of time in Iran as Democrats vow to defund his war",
+    "label": "Runaway prices",
+    "number": "90%",
+    "number_sub": "Iranian inflation this year"
+   }
+  },
+  {
+   "at": "hostile,",
+   "cam": [
+    51.39,
+    35.69,
+    5
+   ],
+   "pins": [
+    {
+     "ll": [
+      51.39,
+      35.69
+     ],
+     "label": "Tehran",
+     "sub": "Top official speaks"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "6 Dec 2026",
+    "headline": "Trump is running out of time in Iran as Democrats vow to defund his war",
+    "label": "Iran on the blockade",
+    "number": "VICIOUS",
+    "number_sub": "worse than war, says Iran"
+   }
+  },
+  {
+   "at": "Washington.",
+   "cam": [
+    -77.01,
+    38.89,
+    6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "US Capitol",
+     "sub": "Washington"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "6 Dec 2026",
+    "headline": "Trump is running out of time in Iran as Democrats vow to defund his war",
+    "label": "New Congress in January",
+    "photo": "United States Capitol"
+   }
+  },
+  {
+   "at": "Duckworth",
+   "cam": [
+    -77.01,
+    38.89,
+    6
+   ],
+   "face": "Tammy Duckworth",
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "US Senate",
+     "sub": "Defund push"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "6 Dec 2026",
+    "headline": "Trump is running out of time in Iran as Democrats vow to defund his war",
+    "label": "Duckworth and Kaine push",
+    "photo": "Tammy Duckworth"
+   }
+  },
+  {
+   "at": "billion",
+   "cam": [
+    56.3,
+    26.6,
+    4.2
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.3,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "Escorts and blockade"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "6 Dec 2026",
+    "headline": "Trump is running out of time in Iran as Democrats vow to defund his war",
+    "label": "Navy testimony",
+    "number": "$1bn",
+    "number_sub": "a month, blockade alone"
+   }
+  },
+  {
+   "at": "eight",
+   "cam": [
+    -30,
+    35,
+    1.3
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.01,
+      38.89
+     ],
+     "to": [
+      56.3,
+      26.6
+     ]
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "6 Dec 2026",
+    "headline": "Trump is running out of time in Iran as Democrats vow to defund his war",
+    "label": "Pentagon estimate",
+    "number": "$48.3bn",
+    "number_sub": "war cost so far"
+   }
+  },
+  {
+   "at": "sixty",
+   "cam": [
+    56.3,
+    26.6,
+    4.8
+   ],
+   "areas": [
+    {
+     "name": "Oman",
+     "fill": "gold"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.3,
+      26.6
+     ],
+     "label": "One crossing",
+     "sub": "Ship insurance"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "6 Dec 2026",
+    "headline": "Trump is running out of time in Iran as Democrats vow to defund his war",
+    "label": "Insurance to cross",
+    "number": "$64mn",
+    "number_sub": "was $54,000 a year ago"
+   }
+  },
+  {
+   "at": "petrol,",
+   "cam": [
+    -20,
+    45,
+    1.2
+   ],
+   "view": "Your petrol, flights and heating pay for it."
+  },
+  {
+   "at": "seventy",
+   "cam": [
+    106.7,
+    10.78,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Vietnam",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      106.7,
+      10.78
+     ],
+     "label": "Saigon",
+     "sub": "1973: funding cut"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "6 Dec 2026",
+    "headline": "Trump is running out of time in Iran as Democrats vow to defund his war",
+    "label": "The precedent",
+    "number": "1973",
+    "number_sub": "Congress cut Vietnam war funding"
+   }
+  },
+  {
+   "at": "wait.",
+   "cam": [
+    51.39,
+    35.69,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "view": "Tehran's plan: wait for January."
+  },
+  {
+   "at": "Parsi",
+   "cam": [
+    -77.01,
+    38.89,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "Quincy Institute",
+     "sub": "Trita Parsi"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "6 Dec 2026",
+    "headline": "Trump is running out of time in Iran as Democrats vow to defund his war",
+    "label": "Why Iran waits",
+    "number": "JANUARY",
+    "number_sub": "Democrats take Congress"
+   }
+  },
+  {
+   "at": "spring.",
+   "cam": [
+    56.3,
+    26.6,
+    3.6
+   ],
+   "view": "Oil stays expensive into spring."
+  },
+  {
+   "at": "blinks",
+   "cam": [
+    20,
+    35,
+    1.6
+   ],
+   "face": "Donald Trump",
+   "question": "Trump or Tehran: who blinks first?"
+  }
+ ]
+}
