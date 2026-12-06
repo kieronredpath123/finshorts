@@ -1,0 +1,534 @@
+{
+ "id": "649c86a4c4c8",
+ "source": "BBC",
+ "headline": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+ "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "title_card": "Did 'I don't recall' just make Jensen Huang's problem worse?",
+ "yt_title": "Jensen Huang said 'I don't recall' 138 times",
+ "hook_type": "question",
+ "analysis_type": "scale",
+ "caption": "138 times \"I don't recall\" and 122 times \"I do not know\". Great for lawyers, rough for anyone holding Nvidia.",
+ "description": "The House transcripts are out and Jensen Huang said \"I don't recall\" 138 times and \"I do not know\" 122 times in nearly 12 hours behind closed doors. Nvidia still can't file its quarterly report, and he's back in front of House Intelligence on 10 December.\nMy guess is he steps back within a year. Smart lawyering or a red flag? Tell me below.",
+ "hashtags": [
+  "nvidia",
+  "jensenhuang",
+  "stocks",
+  "ai",
+  "investing",
+  "tech"
+ ],
+ "script": "Why did Jensen Huang's memory just get so expensive? The bill ends up somewhere you wouldn't expect. Newly released transcripts show the Nvidia boss said I don't recall one hundred thirty-eight times. And I do not know another one hundred twenty-two. Across nearly twelve hours behind closed doors. The topic: his affair with a suspected Chinese spy. Alice Huang, a former executive at Megaspeed, an Nvidia customer. He also admitted his devices were left accessible to her. Put that count in human terms. Two hundred sixty blanks in roughly seven hundred minutes. That's one about every three minutes. Lawyers love that answer. Markets hate it. Nvidia already can't file its quarterly report on time. Its own filing blamed the tone at the top. Investors want to know if his testimony matches the accounts. Every blank is one more question the board has to close. And on December tenth, he faces House Intelligence behind closed doors. Donald Trump says he saw nothing criminal. That helps the politics. It doesn't fix the books. Honestly? I think Huang steps back from the top job within a year. If the board clears him before Christmas, I'm wrong. Your pension almost certainly holds Nvidia. So when its boss can't recall, the bill lands on you. Smart lawyering, or a red flag for your money?",
+ "intro": {
+  "top": "Jensen Huang",
+  "big": [
+   [
+    "138",
+    "red"
+   ],
+   [
+    "BLANKS",
+    "white"
+   ]
+  ],
+  "sub": "\"I don't recall\"",
+  "face": "Jensen Huang",
+  "face_label": "Nvidia CEO"
+ },
+ "beats": [
+  {
+   "cam": [
+    -96,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Jensen Huang"
+  },
+  {
+   "at": "transcripts",
+   "cam": [
+    -77.01,
+    38.89,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "US Congress",
+     "sub": "Washington, D.C."
+    }
+   ],
+   "face": "Jensen Huang",
+   "card": {
+    "source": "BBC",
+    "date": "5 Dec 2026",
+    "headline": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+    "photo": "Jensen Huang",
+    "label": "Transcripts released"
+   }
+  },
+  {
+   "at": "thirty-eight",
+   "cam": [
+    -77.01,
+    38.89,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "Closed-door hearing",
+     "sub": "Washington, D.C."
+    }
+   ],
+   "card": {
+    "source": "TechCrunch",
+    "date": "5 Dec 2026",
+    "headline": "Jensen Huang does not recall",
+    "number": "138",
+    "number_sub": "times \"I do not recall\"",
+    "label": "The count"
+   }
+  },
+  {
+   "at": "twenty-two",
+   "cam": [
+    -77.01,
+    38.89,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "Closed-door hearing",
+     "sub": "Washington, D.C."
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "5 Dec 2026",
+    "headline": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+    "number": "122",
+    "number_sub": "times \"I do not know\"",
+    "label": "And again"
+   }
+  },
+  {
+   "at": "twelve",
+   "cam": [
+    -77.01,
+    38.89,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "House committees",
+     "sub": "Washington, D.C."
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "5 Dec 2026",
+    "headline": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+    "number": "12 hrs",
+    "number_sub": "nearly, behind closed doors",
+    "label": "One long day"
+   }
+  },
+  {
+   "at": "spy",
+   "cam": [
+    20,
+    30,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    },
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      116.4,
+      39.9
+     ],
+     "to": [
+      -77.01,
+      38.89
+     ]
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "face": "Jensen Huang",
+   "card": {
+    "source": "The Guardian",
+    "date": "5 Dec 2026",
+    "headline": "Jensen Huang said ‘I don’t recall’ 138 times during closed-door testimony, transcript shows",
+    "photo": "Jensen Huang",
+    "label": "Suspected Chinese spy"
+   }
+  },
+  {
+   "at": "Megaspeed",
+   "cam": [
+    -121.96,
+    37.37,
+    7
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -121.96,
+      37.37
+     ],
+     "label": "Nvidia HQ",
+     "sub": "Santa Clara"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "5 Dec 2026",
+    "headline": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+    "logo": "Nvidia",
+    "label": "Megaspeed: an Nvidia customer"
+   }
+  },
+  {
+   "at": "devices",
+   "cam": [
+    -121.96,
+    37.37,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -121.96,
+      37.37
+     ],
+     "label": "Nvidia",
+     "sub": "Santa Clara"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "5 Dec 2026",
+    "headline": "Jensen Huang’s closed-door House testimony: five takeaways",
+    "number": "DEVICES",
+    "number_sub": "left accessible to her",
+    "label": "His own admission"
+   }
+  },
+  {
+   "at": "human",
+   "cam": [
+    -77.01,
+    38.89,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "Capitol Hill",
+     "sub": "Washington, D.C."
+    }
+   ],
+   "view": "260 blanks. Roughly one every three minutes."
+  },
+  {
+   "at": "Lawyers",
+   "cam": [
+    -74.01,
+    40.71,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Wall Street",
+     "sub": "New York"
+    }
+   ],
+   "view": "Lawyers love \"I don't recall\". Markets hate it."
+  },
+  {
+   "at": "quarterly",
+   "cam": [
+    -121.96,
+    37.37,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -121.96,
+      37.37
+     ],
+     "label": "Nvidia HQ",
+     "sub": "Santa Clara"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -121.96,
+      37.37
+     ],
+     "to": [
+      -77.01,
+      38.89
+     ]
+    }
+   ],
+   "card": {
+    "source": "TechCrunch",
+    "date": "5 Dec 2026",
+    "headline": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "logo": "Nvidia",
+    "label": "\"Tone at the top\""
+   }
+  },
+  {
+   "at": "Investors",
+   "cam": [
+    -74.01,
+    40.71,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Nasdaq",
+     "sub": "New York"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.01,
+      38.89
+     ],
+     "to": [
+      -74.01,
+      40.71
+     ]
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "5 Dec 2026",
+    "headline": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+    "logo": "Nvidia",
+    "label": "Does it match the books?"
+   }
+  },
+  {
+   "at": "tenth",
+   "cam": [
+    -77.01,
+    38.89,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "House Intelligence",
+     "sub": "Washington, D.C."
+    }
+   ],
+   "face": "Jensen Huang",
+   "card": {
+    "source": "CNBC",
+    "date": "4 Dec 2026",
+    "headline": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+    "number": "DEC 10",
+    "number_sub": "closed-door hearing",
+    "label": "Round three"
+   }
+  },
+  {
+   "at": "Trump",
+   "cam": [
+    -77.01,
+    38.89,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "White House",
+     "sub": "Washington, D.C."
+    }
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "FT",
+    "date": "4 Dec 2026",
+    "headline": "Trump says he ‘saw nothing criminal’ in Huang testimony",
+    "photo": "Donald Trump",
+    "label": "The president steps in"
+   }
+  },
+  {
+   "at": "Honestly",
+   "cam": [
+    -121.96,
+    37.37,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      -121.96,
+      37.37
+     ],
+     "label": "Nvidia HQ",
+     "sub": "Santa Clara"
+    }
+   ],
+   "face": "Jensen Huang",
+   "view": "My view: Huang steps back within a year. Board clears him by Christmas? I'm wrong."
+  },
+  {
+   "at": "pension",
+   "cam": [
+    -96,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Own a tracker fund? You own a slice of this."
+  },
+  {
+   "at": "lawyering",
+   "cam": [
+    -96,
+    38,
+    1.3
+   ],
+   "face": "Jensen Huang",
+   "question": "Huang's \"I don't recall\": smart lawyering or a red flag?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Jensen Huang",
+   "type": "person",
+   "at": "Jensen"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "transcripts"
+  },
+  {
+   "q": "Nvidia",
+   "type": "entity",
+   "at": "Nvidia"
+  },
+  {
+   "q": "New York Stock Exchange",
+   "type": "place",
+   "at": "Markets"
+  },
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Trump"
+  }
+ ],
+ "data": [
+  {
+   "at": "thirty-eight",
+   "kind": "big",
+   "title": "\"I don't recall\"",
+   "items": [
+    {
+     "label": "times",
+     "display": "138"
+    }
+   ]
+  },
+  {
+   "at": "twenty-two",
+   "kind": "big",
+   "title": "\"I do not know\"",
+   "items": [
+    {
+     "label": "times",
+     "display": "122"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "hate",
+   "text": "MARKETS HATE IT"
+  },
+  {
+   "at": "books",
+   "text": "THE BOOKS"
+  }
+ ]
+}
