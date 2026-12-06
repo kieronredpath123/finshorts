@@ -1,0 +1,489 @@
+{
+ "id": "wk49geo26a1",
+ "series": "week_in_review",
+ "source": "FT",
+ "headline": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
+ "url": "https://www.ft.com/content/",
+ "format": "newsglobe",
+ "slot_date": "2026-12-06",
+ "slot": 12,
+ "title_card": "Putin, Kim, Iran: what did this week's chaos cost you?",
+ "yt_title": "Putin's week in 60 seconds, and the bill you pay",
+ "hook_type": "you",
+ "analysis_type": "myth",
+ "caption": "Six flashpoints this week. Everyone treats them as separate stories. They're not, and the bill ends up at the pump.",
+ "description": "Everything that happened in geopolitics this week, from Estonia to Hormuz, on one map.\nI think they're all the same story and markets are way too relaxed about it. Which one hits your bills first?",
+ "hashtags": [
+  "putin",
+  "geopolitics",
+  "worldnews",
+  "oil",
+  "kimjongun",
+  "trump",
+  "news"
+ ],
+ "script": "Vladimir Putin's week is about to land on your bills. Most people saw six separate crises. I see one story. Here's the week in geopolitics. Start in Europe. Marco Rubio warned the Ukraine war risks spreading, and Estonia shut its Russia crossings. In Washington, Donald Trump's diesel deal with Putin died as the last tanker changed course. In Beijing, Xi Jinping gave Kim Jong Un his first state visit, with almost no sanctions relief. In Sarov, a blast at Russia's secret nuclear weapons centre killed five. Officials say no fissile material was affected. Moscow summoned British and French envoys over a Macron call both governments say is fake. MI6 says expect more. Then an American F-16 crashed near Iran. The pilot was rescued. Now join the dots. Next year Russia will spend more on interest than on healthcare and education combined. A squeezed Kremlin fights with cheap tools. Borders, tankers, fake stories. And look where the sparks land. Roughly nine million barrels a day now squeeze through Hormuz, against seventeen million before the war. That's your petrol, your heating, and how long your mortgage rate stays high. Honestly? I think markets are too calm. My bet is one of these sparks catches before spring, and energy bills feel it first. I'm wrong if Hormuz traffic recovers. So which of this week's flashpoints hits your wallet first?",
+ "intro": {
+  "top": "Vladimir Putin",
+  "big": [
+   [
+    "WEEK",
+    "red"
+   ],
+   [
+    "IN REVIEW",
+    "white"
+   ]
+  ],
+  "sub": "Geopolitics, 30 Nov - 5 Dec",
+  "face": "Vladimir Putin",
+  "face_label": "Six flashpoints, one story"
+ },
+ "beats": [
+  {
+   "cam": [
+    50,
+    55,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "geopolitics.",
+   "cam": [
+    50,
+    42,
+    1.05
+   ],
+   "pins": [
+    {
+     "ll": [
+      28.19,
+      59.38
+     ],
+     "label": "Estonia"
+    },
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington"
+    },
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Beijing"
+    },
+    {
+     "ll": [
+      43.33,
+      54.93
+     ],
+     "label": "Sarov",
+     "side": "left"
+    },
+    {
+     "ll": [
+      56.25,
+      26.57
+     ],
+     "label": "Hormuz"
+    }
+   ]
+  },
+  {
+   "at": "Europe.",
+   "cam": [
+    27,
+    58.6,
+    4.6
+   ],
+   "areas": [
+    {
+     "name": "Estonia",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      28.19,
+      59.38
+     ],
+     "label": "Narva",
+     "sub": "Russia crossing shut"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "2 Dec 2026",
+    "headline": "Ukraine war risks ‘metastasising’ into other countries, warns Rubio",
+    "photo": "Marco Rubio",
+    "label": "Marco Rubio, US secretary of state"
+   }
+  },
+  {
+   "at": "Washington,",
+   "cam": [
+    -30,
+    50,
+    1.35
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us",
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ]
+    }
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "FT",
+    "date": "2 Dec 2026",
+    "headline": "Trump’s diesel deal with Putin ‘dead in the water’ as last tanker changes course",
+    "photo": "Donald Trump",
+    "label": "Last tanker turned away"
+   }
+  },
+  {
+   "at": "Beijing,",
+   "cam": [
+    120,
+    40,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "arcs": [
+    {
+     "from": [
+      125.75,
+      39.03
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Beijing",
+     "sub": "State visit",
+     "side": "left"
+    },
+    {
+     "ll": [
+      125.75,
+      39.03
+     ],
+     "label": "Pyongyang"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "2 Dec 2026",
+    "headline": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+    "photo": "Xi Jinping",
+    "label": "Xi hosts Kim, no sanctions relief"
+   }
+  },
+  {
+   "at": "Sarov,",
+   "cam": [
+    43.3,
+    54.9,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      43.33,
+      54.93
+     ],
+     "label": "Sarov",
+     "sub": "Nuclear weapons centre"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "4 Dec 2026",
+    "headline": "Explosion at Russia’s secretive nuclear weapons centre kills five",
+    "number": "5",
+    "number_sub": "killed, no fissile material hit",
+    "label": "Sarov blast"
+   }
+  },
+  {
+   "at": "Moscow",
+   "cam": [
+    18,
+    53,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "uk",
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    },
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      2.35,
+      48.86
+     ]
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "4 Dec 2026",
+    "headline": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+    "photo": "Emmanuel Macron",
+    "label": "The call that never happened"
+   }
+  },
+  {
+   "at": "American",
+   "cam": [
+    56.3,
+    26.4,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Oman",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.25,
+      26.57
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "F-16 down, pilot rescued"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "5 Dec 2026",
+    "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "number": "F-16",
+    "number_sub": "down near Iran",
+    "label": "Pilot safe"
+   }
+  },
+  {
+   "at": "dots.",
+   "cam": [
+    60,
+    56,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "2 Dec 2026",
+    "headline": "Putin’s war with Ukraine pushes Russia into expensive borrowing",
+    "number": "Interest",
+    "number_sub": "now beats health + education",
+    "label": "Russia's 2027 budget"
+   }
+  },
+  {
+   "at": "squeezed",
+   "cam": [
+    40,
+    48,
+    1.3
+   ],
+   "view": "A squeezed Kremlin fights with cheap tools."
+  },
+  {
+   "at": "sparks",
+   "cam": [
+    56.3,
+    26.4,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "Qatar",
+     "fill": "gold"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.25,
+      26.57
+     ],
+     "label": "Hormuz"
+    }
+   ],
+   "card": {
+    "source": "The National",
+    "date": "4 Dec 2026",
+    "headline": "Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption",
+    "number": "9m vs 17m",
+    "number_sub": "barrels a day, now vs pre-war",
+    "label": "Oil through Hormuz"
+   }
+  },
+  {
+   "at": "Honestly?",
+   "cam": [
+    30,
+    35,
+    1.1
+   ],
+   "view": "Markets are too calm. Energy bills feel it first."
+  },
+  {
+   "at": "which",
+   "cam": [
+    50,
+    42,
+    1.05
+   ],
+   "question": "Which flashpoint hits your wallet first?"
+  }
+ ],
+ "extra_headlines": [
+  "Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption"
+ ],
+ "figures_source": [
+  "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/",
+  "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape",
+  "https://www.bbc.co.uk/news/articles/ck868y92xjy6o"
+ ],
+ "photos": {
+  "Emmanuel Macron": [
+   "Emmanuel_Macron_2025_(cropped).jpg"
+  ],
+  "Marco Rubio": [
+   "Official_portrait_of_Secretary_Marco_Rubio_(cropped)(2).jpg"
+  ],
+  "Donald Trump": [
+   "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
+  ],
+  "Xi Jinping": [
+   "Prime_Minister_Keir_Starmer_visits_China_(55066713683)_(cropped+angle).jpg"
+  ]
+ },
+ "visuals": []
+}
