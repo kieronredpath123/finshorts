@@ -3626,8 +3626,19 @@
       "tiktok"
     ],
     "request_id": "c7f18c45be84470a8755eac89383d062",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7716240062832233761",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7716240062832233761",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-06T17:13:27.163Z"
+      }
+    ],
+    "checked_at": "2026-12-06T22:06:03+00:00"
   },
   "wk49geo26a1": {
     "at": "2026-12-06T10:33:07+00:00",
@@ -3667,8 +3678,19 @@
       "youtube"
     ],
     "request_id": "1f55e6511c6f411784df37fefb1737d1",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "mCEj2Onr1FQ",
+        "post_url": "https://www.youtube.com/watch?v=mCEj2Onr1FQ",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-06T17:46:04.997Z"
+      }
+    ],
+    "checked_at": "2026-12-06T22:06:03+00:00"
   },
   "939c61f41aa1": {
     "at": "2026-12-06T15:18:32+00:00",
@@ -3688,8 +3710,28 @@
       "tiktok"
     ],
     "request_id": "a403acdb40164a5da5cab59b42ddc825",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "_3QKINxntB8",
+        "post_url": "https://www.youtube.com/watch?v=_3QKINxntB8",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-06T19:40:04.933Z"
+      },
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7716278194348756263",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7716278194348756263",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-06T19:41:26.239Z"
+      }
+    ],
+    "checked_at": "2026-12-06T22:06:03+00:00"
   },
   "7c6e299596d4": {
     "at": "2026-12-06T21:35:01+00:00",
