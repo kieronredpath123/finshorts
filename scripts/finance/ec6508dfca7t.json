@@ -9,6 +9,12 @@
   "Britain to send more Storm Shadow missiles to Ukraine - as Zelenskyy warns Putin 'hates' Britain and will target UK financial centres",
   "Burnham says UK to send more Storm Shadow missiles to Ukraine"
  ],
+ "photos": {
+  "Volodymyr Zelenskyy": [
+   "Volodymyr Zelensky Official portrait (cropped).jpg",
+   "Volodymyr Zelensky Official portrait.jpg"
+  ]
+ },
  "figures_source": [
   "FT, 7 Dec 2026: Burnham pledges new missiles for Ukraine during Zelenskyy visit (Kieron's screenshot; standfirst: Patriot supplies dwindle, Russia intensifies bombardment of Kyiv; caption: Storm Shadows last used in October on a microelectronics plant and thermal battery facility inside Russia)",
   "https://kyivindependent.com/uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/",
@@ -119,9 +125,47 @@
     "source": "FT",
     "headline": "Burnham pledges new missiles for Ukraine during Zelenskyy visit",
     "date": "7 Dec 2026",
-    "photo": "Andy Burnham",
-    "label": "New Storm Shadows"
+    "number": "NEW MISSILES",
+    "number_sub": "pledged by Burnham",
+    "label": "From January"
    }
+  },
+  {
+   "at": "Storm",
+   "cam": [
+    35.6,
+    51.6,
+    9.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "ranges": [
+    {
+     "ll": [
+      34.8,
+      50.9
+     ],
+     "km": 250,
+     "label": "Storm Shadow: 250km+"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      34.8,
+      50.9
+     ],
+     "to": [
+      36.9,
+      52.6
+     ],
+     "missile": true
+    }
+   ]
   },
   {
    "at": "Patriot",
@@ -166,28 +210,55 @@
    }
   },
   {
-   "at": "Kyiv.",
+   "at": "Russia",
    "cam": [
-    30.52,
-    50.45,
-    4.5
+    33.5,
+    50.6,
+    6.0
    ],
    "areas": [
     {
      "name": "Ukraine",
      "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
     }
    ],
    "arcs": [
     {
      "from": [
-      37.62,
-      55.76
+      36.6,
+      50.6
      ],
      "to": [
       30.52,
       50.45
-     ]
+     ],
+     "missile": true
+    },
+    {
+     "from": [
+      39.2,
+      51.7
+     ],
+     "to": [
+      30.6,
+      50.5
+     ],
+     "missile": true
+    },
+    {
+     "from": [
+      36.2,
+      51.7
+     ],
+     "to": [
+      30.4,
+      50.4
+     ],
+     "missile": true
     }
    ],
    "pins": [
@@ -197,7 +268,8 @@
       50.45
      ],
      "label": "Kyiv",
-     "sub": "Bombing stepped up"
+     "sub": "Under fire",
+     "side": "left"
     }
    ],
    "flags": [
@@ -239,8 +311,9 @@
     "source": "LBC",
     "headline": "Britain to send more Storm Shadow missiles to Ukraine - as Zelenskyy warns Putin 'hates' Britain and will target UK financial centres",
     "date": "7 Dec 2026",
-    "photo": "Volodymyr Zelenskyy",
-    "label": "Hybrid attacks"
+    "number": "HYBRID",
+    "number_sub": "attacks on markets",
+    "label": "Zelenskyy's warning"
    }
   },
   {
