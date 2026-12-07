@@ -1,0 +1,449 @@
+{
+ "id": "4804d9bbb0c3",
+ "source": "FT",
+ "headline": "Chipmakers seek to reduce dependence on Nvidia",
+ "url": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "title_card": "Why do Nvidia's own suppliers want to escape Jensen Huang?",
+ "yt_title": "Jensen Huang's biggest suppliers want a way out",
+ "hook_type": "consequence",
+ "analysis_type": "follow_money",
+ "caption": "TSMC and SK Hynix get nearly a fifth of their sales from one customer. That's not strength, that's exposure.",
+ "description": "TSMC and SK Hynix get close to a fifth of their revenue from Nvidia, and now they want to rely on it less.\nIf your pension tracker owns all three, that's really one AI bet. Who blinks first, Nvidia or the suppliers?",
+ "hashtags": [
+  "nvidia",
+  "jensenhuang",
+  "tsmc",
+  "skhynix",
+  "chips",
+  "ai",
+  "stocks",
+  "tech"
+ ],
+ "script": "Jensen Huang's own suppliers want to break up with him. And it isn't because Nvidia is failing. Two of Asia's biggest chipmakers, TSMC and SK Hynix, want to lean on Nvidia less. Right now, Nvidia brings in nearly a fifth of their revenue. One customer. Almost twenty percent. For Taiwan and South Korea, that's a lot of eggs in one American basket. And it lands in a rough week. Huang's Senate grilling rattled investors. Then Nvidia delayed its quarterly filing, and the nerves got worse. So follow the money. First winner: rival chip designers. Suppliers hunting new customers open the door for them. Second winner: the suppliers, if they spread the risk before anything breaks. The loser is Nvidia's pricing power. When your factories have options, your bargaining chips shrink. Now look at your pension. A typical global tracker owns Nvidia, TSMC and often SK Hynix. That's one AI bet, counted three times. If Nvidia sneezes, all three catch the cold together. We've seen this film before. In the dot-com bust, the firms selling the shovels crashed alongside the stars. I think this escape plan is smart, boring and overdue. My bet is it takes years, not months. Nobody else buys AI chips at Nvidia's scale. So it's not weakness. One customer this big is a risk all by itself. Who blinks first, Nvidia or its suppliers?",
+ "intro": {
+  "top": "Jensen Huang",
+  "big": [
+   [
+    "NVIDIA'S",
+    "white"
+   ],
+   [
+    "BREAK-UP",
+    "red"
+   ]
+  ],
+  "sub": "His suppliers want out",
+  "face": "Jensen Huang",
+  "face_label": "Nvidia CEO"
+ },
+ "beats": [
+  {
+   "cam": [
+    -121.96,
+    37.37,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -121.96,
+      37.37
+     ],
+     "label": "Nvidia HQ",
+     "sub": "Santa Clara, California"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Jensen Huang"
+  },
+  {
+   "at": "Asia's",
+   "cam": [
+    124,
+    31,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Taiwan",
+     "fill": "red"
+    },
+    {
+     "name": "South Korea",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      120.99,
+      24.78
+     ],
+     "label": "TSMC",
+     "sub": "Hsinchu, Taiwan",
+     "side": "left"
+    },
+    {
+     "ll": [
+      127.44,
+      37.27
+     ],
+     "label": "SK Hynix",
+     "sub": "Icheon, South Korea"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "6 Dec 2026",
+    "headline": "Chipmakers seek to reduce dependence on Nvidia",
+    "logo": "TSMC",
+    "label": "Suppliers want out"
+   }
+  },
+  {
+   "at": "fifth",
+   "cam": [
+    124,
+    31,
+    3.0
+   ],
+   "pins": [
+    {
+     "ll": [
+      120.99,
+      24.78
+     ],
+     "label": "TSMC",
+     "sub": "Hsinchu, Taiwan",
+     "side": "left"
+    },
+    {
+     "ll": [
+      127.44,
+      37.27
+     ],
+     "label": "SK Hynix",
+     "sub": "Icheon, South Korea"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "6 Dec 2026",
+    "headline": "Chipmakers seek to reduce dependence on Nvidia",
+    "number": "A FIFTH",
+    "number_sub": "of their revenue comes from Nvidia",
+    "label": "One customer"
+   }
+  },
+  {
+   "at": "eggs",
+   "cam": [
+    -170,
+    33,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Taiwan",
+     "fill": "red"
+    },
+    {
+     "name": "South Korea",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      120.99,
+      24.78
+     ],
+     "to": [
+      -121.96,
+      37.37
+     ]
+    },
+    {
+     "from": [
+      127.44,
+      37.27
+     ],
+     "to": [
+      -121.96,
+      37.37
+     ]
+    }
+   ],
+   "view": "Two countries' chip giants, one American customer."
+  },
+  {
+   "at": "Senate",
+   "cam": [
+    -77.01,
+    38.89,
+    7.5
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "US Senate",
+     "sub": "Washington, DC"
+    }
+   ],
+   "face": "Jensen Huang",
+   "card": {
+    "source": "BBC",
+    "date": "6 Dec 2026",
+    "headline": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+    "photo": "Jensen Huang",
+    "label": "Rattled investors"
+   }
+  },
+  {
+   "at": "delayed",
+   "cam": [
+    -121.96,
+    37.37,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -121.96,
+      37.37
+     ],
+     "label": "Nvidia HQ",
+     "sub": "Santa Clara, California"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "5 Dec 2026",
+    "headline": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+    "logo": "Nvidia",
+    "label": "Filing delayed"
+   }
+  },
+  {
+   "at": "rival",
+   "cam": [
+    -121.96,
+    37.37,
+    6
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -121.96,
+      37.37
+     ],
+     "label": "Rival chip designers",
+     "sub": "a door opens"
+    }
+   ],
+   "view": "Winner one: Nvidia's rivals."
+  },
+  {
+   "at": "loser",
+   "cam": [
+    -121.96,
+    37.37,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -121.96,
+      37.37
+     ],
+     "label": "Nvidia",
+     "sub": "pricing power"
+    }
+   ],
+   "face": "Jensen Huang",
+   "card": {
+    "source": "FT",
+    "date": "6 Dec 2026",
+    "headline": "Chipmakers seek to reduce dependence on Nvidia",
+    "logo": "SK Hynix",
+    "label": "Less leverage"
+   }
+  },
+  {
+   "at": "pension",
+   "cam": [
+    -74.01,
+    40.71,
+    6.5
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Your tracker fund",
+     "sub": "Nvidia + TSMC + SK Hynix"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -121.96,
+      37.37
+     ],
+     "to": [
+      -74.01,
+      40.71
+     ]
+    }
+   ],
+   "view": "One AI bet, counted three times."
+  },
+  {
+   "at": "dot-com",
+   "cam": [
+    -100,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "view": "Dot-com bust: the shovel sellers crashed too."
+  },
+  {
+   "at": "smart",
+   "cam": [
+    160,
+    30,
+    1.3
+   ],
+   "arcs": [
+    {
+     "from": [
+      120.99,
+      24.78
+     ],
+     "to": [
+      -121.96,
+      37.37
+     ]
+    },
+    {
+     "from": [
+      127.44,
+      37.27
+     ],
+     "to": [
+      -121.96,
+      37.37
+     ]
+    }
+   ],
+   "face": "Jensen Huang",
+   "view": "My view: smart, boring, overdue. It takes years."
+  },
+  {
+   "at": "weakness",
+   "cam": [
+    124,
+    31,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Taiwan",
+     "fill": "gold"
+    },
+    {
+     "name": "South Korea",
+     "fill": "gold"
+    }
+   ],
+   "view": "Not weakness. Size is the risk."
+  },
+  {
+   "at": "blinks",
+   "cam": [
+    160,
+    30,
+    1.3
+   ],
+   "face": "Jensen Huang",
+   "question": "Who blinks first: Nvidia or its suppliers?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Jensen Huang",
+   "type": "person",
+   "at": "Jensen"
+  },
+  {
+   "q": "Nvidia",
+   "type": "entity",
+   "at": "Nvidia"
+  },
+  {
+   "q": "TSMC",
+   "type": "entity",
+   "at": "TSMC"
+  },
+  {
+   "q": "SK Hynix",
+   "type": "entity",
+   "at": "Hynix"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Senate"
+  },
+  {
+   "q": "semiconductor wafer",
+   "type": "thing",
+   "at": "factories"
+  },
+  {
+   "q": "Wall Street sign New York",
+   "type": "place",
+   "at": "pension"
+  }
+ ],
+ "punch": [
+  {
+   "at": "loser",
+   "text": "THE LOSER"
+  },
+  {
+   "at": "three",
+   "text": "ONE BET, 3 TIMES"
+  }
+ ]
+}
