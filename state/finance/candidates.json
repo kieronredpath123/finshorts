@@ -1,15 +1,5 @@
 [
   {
-    "id": "3b4ec1a6be97",
-    "source": "The Guardian",
-    "headline": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
-    "summary": "Men have long exploited women in Silicon Valley – but under Trump, they appear increasingly confident they can do so with no repercussions He had lost his black leather jacket but none of his swagger. When the artificial intelligence (AI) billionaire Jensen Huang made a surprise appearance this week at an Nvidia conference in Washington, he was sporting blue cotton Christian Dior and an air of inv",
-    "url": "https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences",
-    "published": "2026-12-05T10:00+00:00",
-    "score": 21,
-    "first_seen": "2026-12-05T10:54+00:00"
-  },
-  {
     "id": "745d0538185c",
     "source": "CNBC",
     "headline": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
@@ -20,6 +10,16 @@
     "first_seen": "2026-12-06T21:53+00:00"
   },
   {
+    "id": "b94ab2131fb4",
+    "source": "CNBC",
+    "headline": "Musk says SpaceX shares could reach Trump Accounts within a week",
+    "summary": "SpaceX could begin distributing shares to Trump Accounts within a week, CEO Elon Musk said Sunday.",
+    "url": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
+    "published": "2026-12-07T02:20+00:00",
+    "score": 14,
+    "first_seen": "2026-12-07T03:30+00:00"
+  },
+  {
     "id": "29200d88ff03",
     "source": "CNBC",
     "headline": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
@@ -28,16 +28,6 @@
     "published": "2026-12-05T21:18+00:00",
     "score": 14,
     "first_seen": "2026-12-06T03:15+00:00"
-  },
-  {
-    "id": "5be331ecdca1",
-    "source": "BBC",
-    "headline": "Keep AI under human control or risk extinction, Anthropic investor warns",
-    "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-    "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-05T10:59+00:00",
-    "score": 14,
-    "first_seen": "2026-12-05T10:54+00:00"
   },
   {
     "id": "4804d9bbb0c3",
@@ -90,6 +80,16 @@
     "first_seen": "2026-12-05T20:30+00:00"
   },
   {
+    "id": "2496486b0a10",
+    "source": "CNBC",
+    "headline": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
+    "summary": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
+    "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+    "published": "2026-12-07T03:22+00:00",
+    "score": 9,
+    "first_seen": "2026-12-07T03:30+00:00"
+  },
+  {
     "id": "346ad1bacab2",
     "source": "The Guardian",
     "headline": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
@@ -120,14 +120,14 @@
     "first_seen": "2026-12-05T20:30+00:00"
   },
   {
-    "id": "b1116d0f833c",
-    "source": "FT",
-    "headline": "Bitcoin plunges below $42,000 on fears AI could crack its security",
-    "summary": "World’s largest crypto token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
-    "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
-    "published": "2026-12-05T13:51+00:00",
-    "score": 9,
-    "first_seen": "2026-12-04T06:50+00:00"
+    "id": "fc095821d4b2",
+    "source": "BBC",
+    "headline": "Will more budget airlines go bankrupt and ticket prices go up?",
+    "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+    "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-07T00:05+00:00",
+    "score": 8,
+    "first_seen": "2026-12-07T03:30+00:00"
   },
   {
     "id": "5683151c8f76",
@@ -148,26 +148,6 @@
     "published": "2026-12-06T12:00+00:00",
     "score": 8,
     "first_seen": "2026-12-06T13:31+00:00"
-  },
-  {
-    "id": "8b4d2f15222e",
-    "source": "CNBC",
-    "headline": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
-    "summary": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
-    "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
-    "published": "2026-12-05T12:00+00:00",
-    "score": 8,
-    "first_seen": "2026-12-05T20:30+00:00"
-  },
-  {
-    "id": "93c4d0221bef",
-    "source": "The Guardian",
-    "headline": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
-    "summary": "Store owners reliant on imported goods say slew of levies means they have been forced to pass cost rises to shoppers As the holiday season gets into full swing, US small business retailers reliant on holiday shopping sales are reeling from wide-ranging tariffs imposed by the Trump administration on imports. Lynn Potyen, owner of The GameBoard, a specialty tabletop game store in Sheboygan, Wisconsi",
-    "url": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
-    "published": "2026-12-05T12:00+00:00",
-    "score": 8,
-    "first_seen": "2026-12-06T21:53+00:00"
   },
   {
     "id": "5762ec6f2b30",
@@ -210,14 +190,24 @@
     "first_seen": "2026-12-05T20:30+00:00"
   },
   {
-    "id": "1011bb35b005",
+    "id": "1a67b2031c0a",
+    "source": "BBC",
+    "headline": "New 23-hour-a-day Wall Street share trading kicks off in Asia",
+    "summary": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
+    "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-07T03:29+00:00",
+    "score": 6,
+    "first_seen": "2026-12-07T03:30+00:00"
+  },
+  {
+    "id": "1e6468f138e9",
     "source": "CNBC",
-    "headline": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
-    "summary": "During his testimony, Huang told House lawmakers \"I do not recall\" nearly 140 times, and \"I don't know,\" more than 120 times, according to the transcript.",
-    "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
-    "published": "2026-12-05T13:52+00:00",
-    "score": 7,
-    "first_seen": "2026-12-05T20:30+00:00"
+    "headline": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+    "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
+    "url": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+    "published": "2026-12-07T00:52+00:00",
+    "score": 6,
+    "first_seen": "2026-12-07T03:30+00:00"
   },
   {
     "id": "5a7ec89fd1a8",
@@ -248,6 +238,16 @@
     "published": "2026-12-06T05:00+00:00",
     "score": 6,
     "first_seen": "2026-12-06T13:31+00:00"
+  },
+  {
+    "id": "fa3e7eebc564",
+    "source": "FT",
+    "headline": "Wall Street begins 23-hour trading",
+    "summary": "Start of US stock exchange activity moves up to Asia morning",
+    "url": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
+    "published": "2026-12-07T03:09+00:00",
+    "score": 5,
+    "first_seen": "2026-12-07T03:30+00:00"
   },
   {
     "id": "4f11c378e50f",
@@ -310,24 +310,14 @@
     "first_seen": "2026-12-05T20:30+00:00"
   },
   {
-    "id": "3e786faff5df",
-    "source": "The Guardian",
-    "headline": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
-    "summary": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency Why has MI6 chief issued warnings about Russian AI cyber-attacks? The head of Britain’s foreign intelligence agency has warned of the “potentially catastrophic risks” of AI, including greater Russian use of cognitive warfare. Blaise Metreweli said war was “spreadin",
-    "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
-    "published": "2026-12-05T13:49+00:00",
-    "score": 5,
-    "first_seen": "2026-12-05T20:30+00:00"
-  },
-  {
-    "id": "563797207b2c",
-    "source": "CNBC",
-    "headline": "I bought an abandoned house for $12,000 in rural Japan: I ‘found a place and a feeling I didn’t want to leave’",
-    "summary": "After graduating from college, Kira Bella set off to travel the world. She's since settled in Japan, started a business and bought a house.",
-    "url": "https://www.cnbc.com/make-it/2026/12/05/rural-japan-akiya-house-kira-bella.html",
-    "published": "2026-12-05T13:06+00:00",
-    "score": 5,
-    "first_seen": "2026-12-05T20:30+00:00"
+    "id": "86c09723bdea",
+    "source": "The Verge",
+    "headline": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+    "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups […]",
+    "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+    "published": "2026-12-07T01:05+00:00",
+    "score": 4,
+    "first_seen": "2026-12-07T03:30+00:00"
   },
   {
     "id": "f336363ab7e2",
@@ -416,36 +406,6 @@
     "summary": "American Ventures Global X hopes to eventually manage $1bn across its various strategies",
     "url": "https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e?syn-25a6b1a6=1",
     "published": "2026-12-05T15:37+00:00",
-    "score": 4,
-    "first_seen": "2026-12-05T20:30+00:00"
-  },
-  {
-    "id": "84099a80f39a",
-    "source": "The Verge",
-    "headline": "How to train your robot, with Odyssey CEO Oliver Cameron",
-    "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
-    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-    "published": "2026-12-05T15:00+00:00",
-    "score": 4,
-    "first_seen": "2026-12-05T20:30+00:00"
-  },
-  {
-    "id": "50b731346d2a",
-    "source": "CNBC",
-    "headline": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
-    "summary": "The Energy Minister, who is also CEO of QatarEnergy, said key expansions are being delayed because equipment cannot be shipped through the Strait of Hormuz.",
-    "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
-    "published": "2026-12-05T12:15+00:00",
-    "score": 4,
-    "first_seen": "2026-12-05T20:30+00:00"
-  },
-  {
-    "id": "816db9387a39",
-    "source": "FT",
-    "headline": "How Buffett’s outperformance peaked and faded",
-    "summary": "Even history’s greatest investor had lean years",
-    "url": "https://www.ft.com/content/69f9f605-0ec0-43fd-826a-afd0f077c5dd?syn-25a6b1a6=1",
-    "published": "2026-12-05T10:30+00:00",
     "score": 4,
     "first_seen": "2026-12-05T20:30+00:00"
   },
@@ -540,34 +500,14 @@
     "first_seen": "2026-12-05T20:30+00:00"
   },
   {
-    "id": "c24dd9d0be33",
-    "source": "The Guardian",
-    "headline": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
-    "summary": "Campaign group Pull the Plug calls for ‘people-led’ legislation as others seek moratorium on new datacentres A rave in London or a packed-out working men’s club in Manchester may seem like an unusual setting to strategise around the existential threat of artificial intelligence, but for thousands of people across the country, unassuming local gatherings are where disparate groups are coming togeth",
-    "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
-    "published": "2026-12-05T15:20+00:00",
-    "score": 2,
-    "first_seen": "2026-12-05T20:30+00:00"
-  },
-  {
-    "id": "35280d98549f",
-    "source": "CNBC",
-    "headline": "I told my cousin he had 'over $250' in unclaimed funds—it was nearly $30,000. Now my passion is reuniting people with their missing money",
-    "summary": "My cousin recovered nearly $30,000 in unclaimed funds, which kick-started my new passion for helping people find missing money.",
-    "url": "https://www.cnbc.com/2026/12/05/unclaimed-money-state-databases.html",
-    "published": "2026-12-05T15:00+00:00",
-    "score": 2,
-    "first_seen": "2026-12-05T20:30+00:00"
-  },
-  {
-    "id": "73aa74933cf8",
+    "id": "fec1f6fedcc0",
     "source": "FT",
-    "headline": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
-    "summary": "The identity of the Midwestern city has for years been tightly bound with its most famous resident",
-    "url": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1",
-    "published": "2026-12-05T12:00+00:00",
-    "score": 2,
-    "first_seen": "2026-12-05T20:30+00:00"
+    "headline": "Crashed US F-16 was mistakenly shot down by American aircraft",
+    "summary": "Military says pilot is in good condition after friendly fire incident over Strait of Hormuz",
+    "url": "https://www.ft.com/content/f5070568-0569-49c6-b226-f4d19dd751e6?syn-25a6b1a6=1",
+    "published": "2026-12-06T21:28+00:00",
+    "score": 1,
+    "first_seen": "2026-12-07T03:30+00:00"
   },
   {
     "id": "1280a6591c24",
@@ -606,16 +546,6 @@
     "summary": "Warren Buffett was buried Thursday in a \"small ceremony,\" his son Howard told the Associated Press.",
     "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
     "published": "2026-12-05T17:47+00:00",
-    "score": 1,
-    "first_seen": "2026-12-05T20:30+00:00"
-  },
-  {
-    "id": "bc4948da7c35",
-    "source": "The Verge",
-    "headline": "A great new app for saving almost anything",
-    "summary": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Warren Buffett and Sarah Guo and Aaron Rodgers and Blade […]",
-    "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
-    "published": "2026-12-05T13:00+00:00",
     "score": 1,
     "first_seen": "2026-12-05T20:30+00:00"
   },
@@ -690,34 +620,14 @@
     "first_seen": "2026-12-05T20:30+00:00"
   },
   {
-    "id": "6837082ad86e",
-    "source": "TechCrunch",
-    "headline": "8 more iPhone Duo apps that put its foldable screen to good use",
-    "summary": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
-    "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
-    "published": "2026-12-05T15:18+00:00",
-    "score": 0,
-    "first_seen": "2026-12-05T20:30+00:00"
-  },
-  {
-    "id": "9fabec21cd35",
-    "source": "CNBC",
-    "headline": "Trump names Michael Waltz as White House press secretary",
-    "summary": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
-    "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
-    "published": "2026-12-05T15:01+00:00",
-    "score": 0,
-    "first_seen": "2026-12-05T10:54+00:00"
-  },
-  {
-    "id": "d04f09d3b911",
-    "source": "CNBC",
-    "headline": "AI notetakers are spreading at work. The legal risks are growing",
-    "summary": "AI from Otter, Zoom and Granola make it easy to record and transcribe work meetings. Consent, privacy, biometric and employment-law risk may be underestimated.",
-    "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
-    "published": "2026-12-05T14:00+00:00",
-    "score": 0,
-    "first_seen": "2026-12-05T20:30+00:00"
+    "id": "63b1537719c7",
+    "source": "BBC",
+    "headline": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+    "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+    "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-07T00:28+00:00",
+    "score": -1,
+    "first_seen": "2026-12-07T03:30+00:00"
   },
   {
     "id": "730b76ab7696",
@@ -780,14 +690,14 @@
     "first_seen": "2026-12-05T20:30+00:00"
   },
   {
-    "id": "1b32be3b0097",
-    "source": "The Guardian",
-    "headline": "Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need",
-    "summary": "That attractive and relatable nurse telling you about a must-have vitamin pill? She’s AI and I made her 20 minutes ago ‘I often recommend this to my patients,” says Dr Emma, offering me a jar of expensive-looking dietary supplements and smiling. “If you’re struggling, this could help.” Dr Emma looks great – middle-aged, like me, but, even wearing scrubs and on a hospital ward, she’s glowing and tr",
-    "url": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need",
-    "published": "2026-12-05T12:00+00:00",
-    "score": -1,
-    "first_seen": "2026-12-05T20:30+00:00"
+    "id": "7017be941e0b",
+    "source": "FT",
+    "headline": "‘Salute and move out’: Mike Waltz steps into the fray as Trump’s flak catcher",
+    "summary": "Outgoing UN ambassador will need all his diplomatic skills as press secretary in the final fraught years of the administration",
+    "url": "https://www.ft.com/content/c84a5ee8-6498-4ff3-a26e-ea8bad804928?syn-25a6b1a6=1",
+    "published": "2026-12-07T01:40+00:00",
+    "score": -2,
+    "first_seen": "2026-12-07T03:30+00:00"
   },
   {
     "id": "ab3860f6a0d5",
@@ -813,7 +723,7 @@
     "id": "ad4938a126d6",
     "source": "BBC",
     "headline": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-    "summary": "Le Pen, a one-time ally of Meloni met privately with the Italian prime minister ahead of the event.",
+    "summary": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
     "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
     "published": "2026-12-06T17:18+00:00",
     "score": -2,
@@ -890,24 +800,24 @@
     "first_seen": "2026-12-05T20:30+00:00"
   },
   {
-    "id": "b61a4d35d9dd",
+    "id": "82f24df9f2a0",
     "source": "CNBC",
-    "headline": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-    "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
-    "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-    "published": "2026-12-05T15:23+00:00",
-    "score": -2,
-    "first_seen": "2026-12-05T20:30+00:00"
+    "headline": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+    "summary": "The U.S. disabled a commercial tanker for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks.",
+    "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+    "published": "2026-12-07T02:47+00:00",
+    "score": -3,
+    "first_seen": "2026-12-07T03:30+00:00"
   },
   {
-    "id": "605f7074d12f",
-    "source": "FT",
-    "headline": "Eisenkot says he has succeeded in forming an Israeli government to topple Netanyahu",
-    "summary": "Former military chief’s plan to be put to a Knesset vote in move that could herald end of current prime minister’s long tenure as leader",
-    "url": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6",
-    "published": "2026-12-06T21:30+00:00",
+    "id": "2cdd52301680",
+    "source": "BBC",
+    "headline": "Dodging rounds and ditching impulse buys – three ways to save in December",
+    "summary": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+    "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-07T00:05+00:00",
     "score": -3,
-    "first_seen": "2026-12-06T21:53+00:00"
+    "first_seen": "2026-12-07T03:30+00:00"
   },
   {
     "id": "1e6e20b83471",
@@ -928,6 +838,16 @@
     "published": "2026-12-06T18:53+00:00",
     "score": -3,
     "first_seen": "2026-12-06T21:53+00:00"
+  },
+  {
+    "id": "f90480edd919",
+    "source": "BBC",
+    "headline": "The powerful figures and detail behind Man City deception - over 958 pages",
+    "summary": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-06T18:46+00:00",
+    "score": -3,
+    "first_seen": "2026-12-07T03:30+00:00"
   },
   {
     "id": "d0b1b6091329",
@@ -1000,14 +920,24 @@
     "first_seen": "2026-12-06T13:31+00:00"
   },
   {
-    "id": "bd3c5f85ec68",
+    "id": "46100c617e46",
     "source": "BBC",
-    "headline": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-    "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-    "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-05T10:04+00:00",
+    "headline": "I let an AI agent organise my life and it became weirdly protective of me",
+    "summary": "Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen.",
+    "url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-06T00:28+00:00",
     "score": -3,
-    "first_seen": "2026-12-05T20:30+00:00"
+    "first_seen": "2026-12-07T03:30+00:00"
+  },
+  {
+    "id": "e61bfa96787f",
+    "source": "BBC",
+    "headline": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+    "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+    "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-07T00:45+00:00",
+    "score": -4,
+    "first_seen": "2026-12-07T03:30+00:00"
   },
   {
     "id": "f45fbc5a08e5",
@@ -1058,6 +988,26 @@
     "published": "2026-12-06T01:04+00:00",
     "score": -4,
     "first_seen": "2026-12-06T13:31+00:00"
+  },
+  {
+    "id": "c59296b5e11a",
+    "source": "BBC",
+    "headline": "Eisenkot says he's ready to form Israeli government",
+    "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+    "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-07T01:32+00:00",
+    "score": -5,
+    "first_seen": "2026-12-07T03:30+00:00"
+  },
+  {
+    "id": "605f7074d12f",
+    "source": "FT",
+    "headline": "Israel’s Eisenkot says he can form government",
+    "summary": "Former military chief’s plan to be put to Knesset vote in a move that could herald end of Benjamin Netanyahu’s long tenure",
+    "url": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6",
+    "published": "2026-12-06T21:30+00:00",
+    "score": -5,
+    "first_seen": "2026-12-06T21:53+00:00"
   },
   {
     "id": "0751495b12c9",
@@ -1140,44 +1090,14 @@
     "first_seen": "2026-12-05T00:59+00:00"
   },
   {
-    "id": "edfafeeac600",
-    "source": "CNBC",
-    "headline": "How new student loan limits could upend a growing healthcare profession",
-    "summary": "A provision in the One Big Beautiful Bill Act limits graduate student borrowing, a policy some say will deter students from pursuing careers in healthcare.",
-    "url": "https://www.cnbc.com/2026/12/05/student-loan-limits-physician-assistants.html",
-    "published": "2026-12-05T14:30+00:00",
-    "score": -5,
-    "first_seen": "2026-12-05T20:30+00:00"
-  },
-  {
-    "id": "291d4dc2418b",
-    "source": "CNBC",
-    "headline": "State Department's new passport agencies — its first in over a decade — may save money for last-minute travelers",
-    "summary": "The State Department is opening a passport agency in Kansas City on Dec. 14, the first of six new ones planned through 2028.",
-    "url": "https://www.cnbc.com/2026/12/05/state-department-new-passport-agencies.html",
-    "published": "2026-12-05T13:35+00:00",
-    "score": -5,
-    "first_seen": "2026-12-05T20:30+00:00"
-  },
-  {
-    "id": "70c809c48ec1",
-    "source": "The Verge",
-    "headline": "Solitaire is having a moment",
-    "summary": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any form but also prime for reinvention. Over the last few weeks there […]",
-    "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
-    "published": "2026-12-05T13:00+00:00",
-    "score": -5,
-    "first_seen": "2026-12-05T20:30+00:00"
-  },
-  {
-    "id": "788649a7557a",
+    "id": "7245b3b71540",
     "source": "BBC",
-    "headline": "Community cafe tackles food poverty and isolation",
-    "summary": "New community kitchen will help those struggling with the cost of living and loneliness.",
-    "url": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-05T12:20+00:00",
-    "score": -5,
-    "first_seen": "2026-12-05T20:30+00:00"
+    "headline": "What hurdles remain for Eisenkot to become Israel's next PM?",
+    "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
+    "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-06T22:51+00:00",
+    "score": -6,
+    "first_seen": "2026-12-07T03:30+00:00"
   },
   {
     "id": "59c6f2f7c7df",
@@ -1270,6 +1190,16 @@
     "first_seen": "2026-12-06T13:31+00:00"
   },
   {
+    "id": "322ab8ed043f",
+    "source": "BBC",
+    "headline": "Hamas military chief killed in overnight Gaza strike, says IDF",
+    "summary": "Israeli Prime Minister Benjamin Netanyahu said the leader of Hamas's military wing, Nafez Sabih, was targeted in a joint operation by the IDF and Shin Bet.",
+    "url": "https://www.bbc.co.uk/news/videos/c9143m34epz2o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-06T12:09+00:00",
+    "score": -13,
+    "first_seen": "2026-12-07T03:30+00:00"
+  },
+  {
     "id": "522bd8ee1c33",
     "source": "The Verge",
     "headline": "Fortnite launches its ‘next era’ with a new way to play",
@@ -1287,16 +1217,6 @@
     "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
     "published": "2026-12-05T17:00+00:00",
     "score": -13,
-    "first_seen": "2026-12-05T20:30+00:00"
-  },
-  {
-    "id": "ebc46a8ee9c0",
-    "source": "The Guardian",
-    "headline": "Storage Hunter Simulator review – what gaming riches might be hidden among the trash?",
-    "summary": "PC, Playstation 5, Xbox; Raccoons Studio/Astragon Entertainment The latest in the job simulator cottage industry lets you live out your 2010s reality TV fantasy as you buy, sort, sell and expand in a surreally shabby open world The reality TV show Storage Hunters was my guilty pleasure during the early 2010s: a ridiculous carnival attraction, based around the practice of auctioning abndoned storag",
-    "url": "https://www.theguardian.com/games/2026/dec/05/storage-hunter-simulator-review",
-    "published": "2026-12-05T14:00+00:00",
-    "score": -14,
     "first_seen": "2026-12-05T20:30+00:00"
   },
   {
@@ -1333,7 +1253,7 @@
     "id": "2693352422b0",
     "source": "BBC",
     "headline": "Surfer dies in shark attack in eastern Australia",
-    "summary": "Police identified the surfer as 22-year-old Phillip Davies, local media report.",
+    "summary": "Police identified the surfer as 22-year-old Phillip Davies.",
     "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
     "published": "2026-12-06T13:24+00:00",
     "score": -15,
