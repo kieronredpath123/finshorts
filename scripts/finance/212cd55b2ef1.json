@@ -1,0 +1,476 @@
+{
+ "id": "212cd55b2ef1",
+ "source": "FT",
+ "headline": "Nvidia shares fall 4% in pre-market trading after delay to quarterly report",
+ "summary": "Chipmaker's decline puts pressure on tech stocks in first extended pre-market session for Wall Street exchanges",
+ "url": "https://www.ft.com/search?q=Nvidia+shares+fall+4%25+in+pre-market+trading",
+ "format": "newsglobe",
+ "slot_date": "2026-12-07",
+ "slot": 20,
+ "repeat_ok": true,
+ "title_card": "Can anyone still trust Jensen Huang's Nvidia numbers?",
+ "yt_title": "Nvidia's own auditor sign-off just got pulled",
+ "hook_type": "question",
+ "analysis_type": "prediction",
+ "caption": "Nvidia told investors not to lean on its auditor's sign-off. Super Micro did this dance in 2024 and the shares halved.",
+ "description": "Nvidia slid 4% before the bell, still no quarterly report, and investors were told not to rely on PwC's sign-off on its controls.\nIt's in nearly every US tracker fund, so this one's yours too. Would you hold through Huang's hearing on Thursday or get out?",
+ "hashtags": [
+  "nvidia",
+  "jensenhuang",
+  "stocks",
+  "ai",
+  "chips",
+  "wallstreet",
+  "tech"
+ ],
+ "extra_headlines": [
+  "Nvidia shares fall 4% in pre-market trading after delay to quarterly report",
+  "Why Chip Stocks Nvidia, Micron, SanDisk, and AMD Are Falling in Pre-Market Today, December 7"
+ ],
+ "figures_source": [
+  "https://www.tipranks.com/news/why-chip-stocks-nvidia-micron-sandisk-and-amd-are-falling-in-pre-market-today-december-7",
+  "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
+ ],
+ "script": "Can anyone trust Jensen Huang's Nvidia numbers right now? Wall Street opened early this morning, its first extended pre-market session. And Nvidia led the fall, down four percent, dragging tech stocks with it. Nvidia still hasn't filed its quarterly report. Worse, a board probe found weaknesses in how it checks its own accounts. So Nvidia told investors not to rely on auditor PwC's sign-off on those controls. The filing deadline is Wednesday. On Thursday, Huang faces House lawmakers behind closed doors. The Attorney General says there's no evidence of a crime, but the investigation continues. Citi rates it a buy, but cut its target from two hundred and forty dollars to one ninety. This has happened before. In twenty twenty-four, Super Micro, a server maker built on Nvidia chips, delayed its annual report. Its auditor quit. The shares more than halved. Then it filed, and survived. Here's the difference. Nvidia is one of the biggest holdings in almost every US tracker fund. If your pension follows the S and P five hundred, you own a slice of this mess. Honestly? I think Nvidia files late, but it files, and the business is fine. Demand for its chips hasn't changed. What's broken is trust, and trust rebuilds slower than revenue. If Wednesday passes with no filing, I'm wrong, and it gets ugly. Would you hold Nvidia through Thursday, or sell?",
+ "intro": {
+  "top": "Jensen Huang",
+  "big": [
+   [
+    "NVIDIA",
+    "white"
+   ],
+   [
+    "-4%",
+    "red"
+   ]
+  ],
+  "sub": "Before Wall Street even opened",
+  "face": "Jensen Huang",
+  "face_label": "Nvidia CEO"
+ },
+ "beats": [
+  {
+   "cam": [
+    -121.96,
+    37.37,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -121.96,
+      37.37
+     ],
+     "label": "Nvidia HQ",
+     "sub": "Santa Clara, California"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Jensen Huang"
+  },
+  {
+   "at": "Wall",
+   "cam": [
+    -74.01,
+    40.71,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Wall Street",
+     "sub": "first extended pre-market session"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "7 Dec 2026",
+    "headline": "Nvidia shares fall 4% in pre-market trading after delay to quarterly report",
+    "number": "-4%",
+    "number_sub": "before the opening bell",
+    "label": "Pre-market"
+   }
+  },
+  {
+   "at": "dragging",
+   "cam": [
+    -98,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -121.96,
+      37.37
+     ],
+     "to": [
+      -74.01,
+      40.71
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Tech stocks",
+     "sub": "under pressure"
+    }
+   ]
+  },
+  {
+   "at": "filed",
+   "cam": [
+    -121.96,
+    37.37,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -121.96,
+      37.37
+     ],
+     "label": "Nvidia HQ",
+     "sub": "Santa Clara, California"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "5 Dec 2026",
+    "headline": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+    "logo": "Nvidia",
+    "label": "Still not filed"
+   }
+  },
+  {
+   "at": "probe",
+   "cam": [
+    -121.96,
+    37.37,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -121.96,
+      37.37
+     ],
+     "label": "Nvidia board",
+     "sub": "internal probe"
+    }
+   ],
+   "face": "Jensen Huang",
+   "card": {
+    "source": "Reuters",
+    "date": "5 Dec 2026",
+    "headline": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
+    "photo": "Jensen Huang",
+    "label": "Board probe"
+   }
+  },
+  {
+   "at": "PwC's",
+   "cam": [
+    -74.01,
+    40.71,
+    7.5
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "PwC",
+     "sub": "Nvidia's auditor"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -121.96,
+      37.37
+     ],
+     "to": [
+      -74.01,
+      40.71
+     ]
+    }
+   ],
+   "card": {
+    "source": "TipRanks",
+    "date": "7 Dec 2026",
+    "headline": "Why Chip Stocks Nvidia, Micron, SanDisk, and AMD Are Falling in Pre-Market Today, December 7",
+    "logo": "PwC",
+    "label": "Don't rely on it"
+   }
+  },
+  {
+   "at": "deadline",
+   "cam": [
+    -77.005,
+    38.898,
+    8
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.005,
+      38.898
+     ],
+     "label": "SEC",
+     "sub": "Washington, DC"
+    }
+   ],
+   "card": {
+    "source": "TipRanks",
+    "date": "7 Dec 2026",
+    "headline": "Why Chip Stocks Nvidia, Micron, SanDisk, and AMD Are Falling in Pre-Market Today, December 7",
+    "number": "DEC 9",
+    "number_sub": "filing deadline",
+    "label": "Wednesday"
+   }
+  },
+  {
+   "at": "Thursday",
+   "cam": [
+    -77.01,
+    38.89,
+    7.5
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "House Intelligence Committee",
+     "sub": "closed-door hearing"
+    }
+   ],
+   "face": "Jensen Huang",
+   "flags": [
+    "us"
+   ]
+  },
+  {
+   "at": "Attorney",
+   "cam": [
+    -77.01,
+    38.89,
+    7.5
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "Justice Department",
+     "sub": "investigation continues"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "6 Dec 2026",
+    "headline": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+    "photo": "Todd Blanche",
+    "label": "No evidence yet"
+   }
+  },
+  {
+   "at": "Citi",
+   "cam": [
+    -74.01,
+    40.71,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Citi",
+     "sub": "New York"
+    }
+   ],
+   "card": {
+    "source": "TipRanks",
+    "date": "7 Dec 2026",
+    "headline": "Why Chip Stocks Nvidia, Micron, SanDisk, and AMD Are Falling in Pre-Market Today, December 7",
+    "number": "$190",
+    "number_sub": "Citi target, down from $240",
+    "label": "Still a buy"
+   }
+  },
+  {
+   "at": "before",
+   "cam": [
+    -121.95,
+    37.42,
+    6
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -121.95,
+      37.42
+     ],
+     "label": "Super Micro",
+     "sub": "San Jose, 2024"
+    }
+   ],
+   "view": "2024: Super Micro's auditor quit. Shares more than halved."
+  },
+  {
+   "at": "tracker",
+   "cam": [
+    -74.01,
+    40.71,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Your tracker fund",
+     "sub": "S&P 500"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -121.96,
+      37.37
+     ],
+     "to": [
+      -74.01,
+      40.71
+     ]
+    }
+   ],
+   "view": "Own an S&P 500 tracker? You own this."
+  },
+  {
+   "at": "Honestly",
+   "cam": [
+    -100,
+    38,
+    1.4
+   ],
+   "face": "Jensen Huang",
+   "view": "My view: late, but it files. The damage is trust."
+  },
+  {
+   "at": "passes",
+   "cam": [
+    -77.005,
+    38.898,
+    8
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.005,
+      38.898
+     ],
+     "label": "SEC",
+     "sub": "Wednesday deadline"
+    }
+   ],
+   "view": "No filing by Wednesday? Then I'm wrong."
+  },
+  {
+   "at": "hold",
+   "cam": [
+    -100,
+    38,
+    1.4
+   ],
+   "face": "Jensen Huang",
+   "question": "Hold Nvidia through Thursday, or sell?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Jensen Huang",
+   "type": "person",
+   "at": "Jensen"
+  },
+  {
+   "q": "Nvidia",
+   "type": "entity",
+   "at": "Nvidia"
+  },
+  {
+   "q": "Wall Street sign New York",
+   "type": "place",
+   "at": "Wall"
+  },
+  {
+   "q": "PwC",
+   "type": "entity",
+   "at": "PwC's"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "House"
+  },
+  {
+   "q": "Citigroup",
+   "type": "entity",
+   "at": "Citi"
+  },
+  {
+   "q": "Super Micro Computer",
+   "type": "entity",
+   "at": "Super"
+  },
+  {
+   "q": "server rack",
+   "type": "thing",
+   "at": "server"
+  }
+ ],
+ "punch": [
+  {
+   "at": "Worse",
+   "text": "WORSE"
+  },
+  {
+   "at": "halved",
+   "text": "HALVED"
+  }
+ ]
+}
