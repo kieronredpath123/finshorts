@@ -1,0 +1,444 @@
+{
+ "source": "FT",
+ "headline": "Burnham pledges new missiles for Ukraine during Zelenskyy visit",
+ "url": "https://www.ft.com/war-in-ukraine",
+ "format": "newsglobe",
+ "slot_date": "2026-12-07",
+ "extra_headlines": [
+  "UK to supply Ukraine with new Storm Shadow missiles from January, Burnham says",
+  "Britain to send more Storm Shadow missiles to Ukraine - as Zelenskyy warns Putin 'hates' Britain and will target UK financial centres",
+  "Burnham says UK to send more Storm Shadow missiles to Ukraine"
+ ],
+ "figures_source": [
+  "FT, 7 Dec 2026: Burnham pledges new missiles for Ukraine during Zelenskyy visit (Kieron's screenshot; standfirst: Patriot supplies dwindle, Russia intensifies bombardment of Kyiv; caption: Storm Shadows last used in October on a microelectronics plant and thermal battery facility inside Russia)",
+  "https://kyivindependent.com/uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/",
+  "https://www.lbc.co.uk/article/britain-to-deliver-significant-package-of-new-storm-shadow-missiles-to-ukraine-5Hjdp7N_2/",
+  "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html"
+ ],
+ "id": "ec6508dfca7b",
+ "slot": 22,
+ "title_card": "Why did Zelenskyy warn Britain about its money?",
+ "yt_title": "Zelenskyy's warning to London is about your money",
+ "hook_type": "you",
+ "analysis_type": "ripple",
+ "script": "Zelenskyy warns Putin will target London's money. Not with missiles, and that's the part that should worry you. Zelenskyy flew into Britain unannounced. Prime Minister Andy Burnham met him at Downing Street. The pledge: a significant package of Storm Shadow missiles, arriving from January. Each one flies over two hundred and fifty kilometres, at more than six hundred miles an hour. In October, Storm Shadows hit a microelectronics plant inside Russia. Why now? Ukraine is running short of American Patriot interceptors. And Russia is pounding Kyiv harder as winter bites. America's own spy chief expects little change on the front line by spring. Then came Zelenskyy's warning. He says Russia hates Britain, and wants to destroy financial markets with hybrid attacks. Follow that chain. London is the world's biggest currency trading hub. Your pension, your bank and your card payments all run through it. A cyber attack there isn't a foreign headline. It's your money stuck for a day. Now the other side. MBDA builds Storm Shadow, and it's part-owned by BAE Systems and Airbus. Britain has already promised over ten billion pounds for Ukraine next year. Some of that becomes orders, and BAE sits in most UK tracker funds. Honestly, I think the missiles are the smaller story. The real front line might be your banking app. So what worries you more, Russian missiles or Russian hackers?",
+ "caption": "Everyone's talking about the missiles. I'd be more worried about what Zelenskyy said Russia wants to do to London's markets.",
+ "description": "Burnham pledged a new batch of Storm Shadow missiles for Ukraine from January while Zelenskyy was in London.\nZelenskyy also said Russia wants to hit financial markets with hybrid attacks, and London is where your pension trades. Missiles or hackers, which worries you more?",
+ "hashtags": [
+  "zelenskyy",
+  "ukraine",
+  "stormshadow",
+  "putin",
+  "andyburnham",
+  "defence",
+  "worldnews",
+  "geopolitics"
+ ],
+ "intro": {
+  "top": "Downing Street, London",
+  "big": [
+   [
+    "TARGET:",
+    "red"
+   ],
+   [
+    "LONDON",
+    "white"
+   ]
+  ],
+  "sub": "Zelenskyy's warning",
+  "face": "Volodymyr Zelenskyy",
+  "face_label": "Ukraine's president"
+ },
+ "punch": [
+  {
+   "at": "hates",
+   "text": "RUSSIA HATES YOU"
+  },
+  {
+   "at": "stuck",
+   "text": "STUCK"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    10,
+    50,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "uk",
+    "ua"
+   ],
+   "face": "Volodymyr Zelenskyy"
+  },
+  {
+   "at": "unannounced.",
+   "cam": [
+    -0.13,
+    51.51,
+    7.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      30.52,
+      50.45
+     ],
+     "to": [
+      -0.13,
+      51.51
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "Downing Street",
+     "sub": "London"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "headline": "Burnham pledges new missiles for Ukraine during Zelenskyy visit",
+    "date": "7 Dec 2026",
+    "photo": "Andy Burnham",
+    "label": "Zelenskyy in London"
+   }
+  },
+  {
+   "at": "pledge:",
+   "cam": [
+    -0.13,
+    51.51,
+    7.0
+   ],
+   "card": {
+    "source": "Kyiv Independent",
+    "headline": "UK to supply Ukraine with new Storm Shadow missiles from January, Burnham says",
+    "date": "7 Dec 2026",
+    "number": "JANUARY",
+    "number_sub": "deliveries start",
+    "label": "Significant package"
+   }
+  },
+  {
+   "at": "two",
+   "cam": [
+    -0.13,
+    51.51,
+    7.0
+   ],
+   "card": {
+    "source": "LBC",
+    "headline": "Britain to send more Storm Shadow missiles to Ukraine - as Zelenskyy warns Putin 'hates' Britain and will target UK financial centres",
+    "date": "7 Dec 2026",
+    "number": "250km+",
+    "number_sub": "range, 600mph+",
+    "label": "Storm Shadow"
+   }
+  },
+  {
+   "at": "October,",
+   "cam": [
+    37.62,
+    55.76,
+    3.5
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "card": {
+    "source": "FT",
+    "headline": "Burnham pledges new missiles for Ukraine during Zelenskyy visit",
+    "date": "7 Dec 2026",
+    "number": "OCTOBER",
+    "number_sub": "last known use",
+    "label": "Microelectronics plant hit"
+   }
+  },
+  {
+   "at": "Patriot",
+   "cam": [
+    -30,
+    45,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "flags": [
+    "us",
+    "ua"
+   ],
+   "card": {
+    "source": "FT",
+    "headline": "Burnham pledges new missiles for Ukraine during Zelenskyy visit",
+    "date": "7 Dec 2026",
+    "number": "PATRIOT",
+    "number_sub": "supplies dwindling",
+    "label": "US interceptors"
+   }
+  },
+  {
+   "at": "Kyiv",
+   "cam": [
+    30.52,
+    50.45,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.76
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "Bombardment stepped up"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ]
+  },
+  {
+   "at": "spy",
+   "cam": [
+    -77.04,
+    38.9,
+    4.0
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.15,
+      38.95
+     ],
+     "label": "CIA",
+     "sub": "Langley, Virginia"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "headline": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
+    "date": "7 Dec 2026",
+    "number": "SPRING",
+    "number_sub": "little change by then",
+    "label": "CIA view"
+   }
+  },
+  {
+   "at": "warning.",
+   "cam": [
+    18,
+    53,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.76
+     ],
+     "to": [
+      -0.13,
+      51.51
+     ]
+    }
+   ],
+   "face": "Volodymyr Zelenskyy",
+   "card": {
+    "source": "LBC",
+    "headline": "Britain to send more Storm Shadow missiles to Ukraine - as Zelenskyy warns Putin 'hates' Britain and will target UK financial centres",
+    "date": "7 Dec 2026",
+    "photo": "Volodymyr Zelenskyy",
+    "label": "Hybrid attacks"
+   }
+  },
+  {
+   "at": "chain.",
+   "cam": [
+    -0.09,
+    51.515,
+    8.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.09,
+      51.515
+     ],
+     "label": "The City",
+     "sub": "Biggest FX hub"
+    }
+   ],
+   "view": "Hit the City, hit your pension."
+  },
+  {
+   "at": "MBDA",
+   "cam": [
+    -0.2,
+    51.9,
+    7.0
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.2,
+      51.9
+     ],
+     "label": "MBDA",
+     "sub": "Stevenage"
+    }
+   ],
+   "card": {
+    "source": "Alliance News",
+    "headline": "Burnham says UK to send more Storm Shadow missiles to Ukraine",
+    "date": "7 Dec 2026",
+    "logo": "BAE Systems",
+    "label": "MBDA makes Storm Shadow"
+   }
+  },
+  {
+   "at": "ten",
+   "cam": [
+    -0.13,
+    51.51,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk",
+    "ua"
+   ],
+   "card": {
+    "source": "Kyiv Independent",
+    "headline": "UK to supply Ukraine with new Storm Shadow missiles from January, Burnham says",
+    "date": "7 Dec 2026",
+    "number": "£10bn+",
+    "number_sub": "UK support in 2027",
+    "label": "Already promised"
+   }
+  },
+  {
+   "at": "Honestly,",
+   "cam": [
+    -0.13,
+    51.51,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "view": "My view: the hackers are the bigger threat."
+  },
+  {
+   "at": "So",
+   "cam": [
+    20,
+    52,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "face": "Volodymyr Zelenskyy",
+   "question": "Missiles or hackers? Pick one."
+  }
+ ]
+}

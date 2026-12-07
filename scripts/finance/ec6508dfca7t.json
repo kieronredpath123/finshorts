@@ -1,0 +1,326 @@
+{
+ "source": "FT",
+ "headline": "Burnham pledges new missiles for Ukraine during Zelenskyy visit",
+ "url": "https://www.ft.com/war-in-ukraine",
+ "format": "newsglobe",
+ "slot_date": "2026-12-07",
+ "extra_headlines": [
+  "UK to supply Ukraine with new Storm Shadow missiles from January, Burnham says",
+  "Britain to send more Storm Shadow missiles to Ukraine - as Zelenskyy warns Putin 'hates' Britain and will target UK financial centres",
+  "Burnham says UK to send more Storm Shadow missiles to Ukraine"
+ ],
+ "figures_source": [
+  "FT, 7 Dec 2026: Burnham pledges new missiles for Ukraine during Zelenskyy visit (Kieron's screenshot; standfirst: Patriot supplies dwindle, Russia intensifies bombardment of Kyiv; caption: Storm Shadows last used in October on a microelectronics plant and thermal battery facility inside Russia)",
+  "https://kyivindependent.com/uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/",
+  "https://www.lbc.co.uk/article/britain-to-deliver-significant-package-of-new-storm-shadow-missiles-to-ukraine-5Hjdp7N_2/",
+  "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html"
+ ],
+ "id": "ec6508dfca7t",
+ "slot": 23,
+ "length": 40,
+ "opener": "statement",
+ "title_card": "Zelenskyy says Putin wants to break Britain's markets",
+ "yt_title": "Zelenskyy's warning to London is about markets",
+ "hook_type": "consequence",
+ "analysis_type": "follow_money",
+ "script": "Zelenskyy just warned Britain its markets are a target. And the missiles are only half the story. He landed in London unannounced. Prime Minister Andy Burnham pledged a big new batch of Storm Shadow missiles from January. Ukraine is running low on American Patriot interceptors. Russia is stepping up its bombing of Kyiv. Then the warning. Zelenskyy says Russia hates Britain and wants to destroy financial markets. Follow the money. London is the world's biggest currency trading hub. Your wages, your pension and your card payments run through it. A missile at London means war with NATO. Hackers are cheaper and deniable. I think that's the threat British savers should watch. Missiles get the headlines. A frozen banking app hits everyone. Who wins this one, missiles or hackers?",
+ "caption": "Burnham's sending more Storm Shadows. Zelenskyy's warning about London's markets is the bit I can't stop thinking about.",
+ "description": "Burnham pledged new Storm Shadow missiles for Ukraine as Zelenskyy visited London.\nZelenskyy says Russia wants to destroy financial markets. Missiles or hackers?",
+ "hashtags": [
+  "zelenskyy",
+  "ukraine",
+  "stormshadow",
+  "london",
+  "putin",
+  "worldnews",
+  "geopolitics"
+ ],
+ "intro": {
+  "top": "Zelenskyy in London",
+  "big": [
+   [
+    "TARGET:",
+    "red"
+   ],
+   [
+    "THE CITY",
+    "white"
+   ]
+  ],
+  "sub": "Not the front line",
+  "face": "Volodymyr Zelenskyy",
+  "face_label": "Ukraine's president"
+ },
+ "punch": [
+  {
+   "at": "deniable.",
+   "text": "DENIABLE"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    10,
+    50,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "uk",
+    "ua"
+   ],
+   "face": "Volodymyr Zelenskyy"
+  },
+  {
+   "at": "unannounced.",
+   "cam": [
+    -0.13,
+    51.51,
+    7.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      30.52,
+      50.45
+     ],
+     "to": [
+      -0.13,
+      51.51
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "Downing Street",
+     "sub": "London"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "headline": "Burnham pledges new missiles for Ukraine during Zelenskyy visit",
+    "date": "7 Dec 2026",
+    "photo": "Andy Burnham",
+    "label": "New Storm Shadows"
+   }
+  },
+  {
+   "at": "Patriot",
+   "cam": [
+    -30,
+    45,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "flags": [
+    "us",
+    "ua"
+   ],
+   "card": {
+    "source": "FT",
+    "headline": "Burnham pledges new missiles for Ukraine during Zelenskyy visit",
+    "date": "7 Dec 2026",
+    "number": "PATRIOT",
+    "number_sub": "supplies dwindling",
+    "label": "US interceptors"
+   }
+  },
+  {
+   "at": "Kyiv.",
+   "cam": [
+    30.52,
+    50.45,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.76
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "Bombing stepped up"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ]
+  },
+  {
+   "at": "warning.",
+   "cam": [
+    18,
+    53,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.76
+     ],
+     "to": [
+      -0.13,
+      51.51
+     ]
+    }
+   ],
+   "face": "Volodymyr Zelenskyy",
+   "card": {
+    "source": "LBC",
+    "headline": "Britain to send more Storm Shadow missiles to Ukraine - as Zelenskyy warns Putin 'hates' Britain and will target UK financial centres",
+    "date": "7 Dec 2026",
+    "photo": "Volodymyr Zelenskyy",
+    "label": "Hybrid attacks"
+   }
+  },
+  {
+   "at": "money.",
+   "cam": [
+    -0.09,
+    51.515,
+    8.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.09,
+      51.515
+     ],
+     "label": "The City",
+     "sub": "Biggest FX hub"
+    }
+   ],
+   "view": "Hit the City, hit your pension."
+  },
+  {
+   "at": "NATO.",
+   "cam": [
+    10,
+    52,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "view": "Hackers are cheaper than missiles."
+  },
+  {
+   "at": "I",
+   "cam": [
+    -0.13,
+    51.51,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "view": "My view: watch the banking apps."
+  },
+  {
+   "at": "Who",
+   "cam": [
+    20,
+    52,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "face": "Volodymyr Zelenskyy",
+   "question": "Missiles or hackers? Pick one."
+  }
+ ]
+}
