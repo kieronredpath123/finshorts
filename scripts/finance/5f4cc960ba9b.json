@@ -1,1 +1,466 @@
-{"slot_date": "2026-12-07", "slot": 18}
+{
+ "source": "FT",
+ "headline": "China touts stealth fighters and humanoid robots at Zhuhai air show",
+ "url": "https://www.ft.com/chinese-military",
+ "format": "newsglobe",
+ "slot_date": "2026-12-07",
+ "extra_headlines": [
+  "China to showcase stealth jets, robot soldiers at its biggest air show",
+  "What to see at China's biggest air show"
+ ],
+ "figures_source": [
+  "FT, 7 Dec 2026: China touts stealth fighters and humanoid robots at Zhuhai air show (Kieron's screenshot)",
+  "https://www.dailymaverick.co.za/article/2026-12-04-china-to-showcase-stealth-jets-robot-soldiers-at-its-biggest-air-show/",
+  "https://www.yahoo.com/news/world/articles/see-chinas-biggest-air-show-104448184.html"
+ ],
+ "photos": {
+  "Xi Jinping": [
+   "Xi Jinping - 2026 (55063342986) (cropped).jpg"
+  ]
+ },
+ "id": "5f4cc960ba9b",
+ "slot": 18,
+ "title_card": "Why does Xi Jinping's robot soldier matter more than his jets?",
+ "yt_title": "Xi Jinping's new robot soldier is the real story",
+ "hook_type": "consequence",
+ "analysis_type": "myth",
+ "script": "Xi Jinping's robot soldier could reshape the whole robot race. Everyone's watching the jets, but the robot is the real tell. Today, China's biggest air show opened in Zhuhai. The J-20A, a long-range version of China's top stealth fighter, made its public debut. The smaller J-35A is on the ground for the first time. Then came the robot. State weapons maker Norinco has unveiled a humanoid robot soldier. It can crawl, place demolition charges and copy its operator's moves through a wearable device. And Beijing has just restricted exports of legged robots. Most people will assume: China is selling jets. Analysts say it's mostly a warning to rivals. China claims Taiwan and has vowed to take it by force if necessary. Its defence budget is two hundred and ninety billion dollars this year, up six point nine percent. And China's own airliner, the C919, keeps waiting on American approval for Western engines. Its home-made engine has slipped from twenty twenty to twenty twenty-eight at the earliest. That keeps Boeing and Airbus safe longer, and both likely sit in your pension tracker. Honestly, I think the robot export ban matters more than any jet here. China is treating robots like chips: too important to sell. Tesla is in that same race with its Optimus robot. So who wins the robot race, China or America?",
+ "caption": "Everyone's looking at the stealth jets. I think the robot soldier and the export ban are the bigger story.",
+ "description": "China's biggest air show opened in Zhuhai today with the J-20A's public debut and Norinco's humanoid robot soldier.\nThe jets get the headlines but Beijing just stopped exporting legged robots, which tells you more. Who wins the robot race, China or the US?",
+ "hashtags": [
+  "xijinping",
+  "china",
+  "robots",
+  "stealthfighter",
+  "taiwan",
+  "defence",
+  "worldnews",
+  "geopolitics"
+ ],
+ "intro": {
+  "top": "Zhuhai air show, China",
+  "big": [
+   [
+    "ROBOT",
+    "red"
+   ],
+   [
+    "SOLDIER",
+    "white"
+   ]
+  ],
+  "sub": "Forget the jets",
+  "face": "Xi Jinping",
+  "face_label": "China's leader"
+ },
+ "punch": [
+  {
+   "at": "robot.",
+   "text": "THE ROBOT"
+  },
+  {
+   "at": "chips:",
+   "text": "LIKE CHIPS"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    110,
+    32,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "face": "Xi Jinping"
+  },
+  {
+   "at": "Zhuhai.",
+   "cam": [
+    113.58,
+    22.27,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      113.58,
+      22.27
+     ],
+     "label": "Zhuhai",
+     "sub": "Airshow China"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "headline": "China touts stealth fighters and humanoid robots at Zhuhai air show",
+    "date": "7 Dec 2026",
+    "photo": "Xi Jinping",
+    "label": "Opening day"
+   }
+  },
+  {
+   "at": "J-20A,",
+   "cam": [
+    113.58,
+    22.27,
+    6.0
+   ],
+   "pins": [
+    {
+     "ll": [
+      113.58,
+      22.27
+     ],
+     "label": "Zhuhai",
+     "sub": "Runs to 13 December"
+    }
+   ],
+   "card": {
+    "source": "AFP",
+    "headline": "What to see at China's biggest air show",
+    "date": "7 Dec 2026",
+    "number": "J-20A",
+    "number_sub": "long-range stealth jet",
+    "label": "Public debut"
+   }
+  },
+  {
+   "at": "J-35A",
+   "cam": [
+    113.58,
+    22.27,
+    6.0
+   ],
+   "card": {
+    "source": "Reuters",
+    "headline": "China to showcase stealth jets, robot soldiers at its biggest air show",
+    "date": "4 Dec 2026",
+    "number": "J-35A",
+    "number_sub": "on the ground, first time",
+    "label": "Multi-role fighter"
+   }
+  },
+  {
+   "at": "Norinco",
+   "cam": [
+    116.4,
+    39.9,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Norinco",
+     "sub": "State weapons maker"
+    }
+   ],
+   "card": {
+    "source": "Reuters",
+    "headline": "China to showcase stealth jets, robot soldiers at its biggest air show",
+    "date": "4 Dec 2026",
+    "number": "ROBOT",
+    "number_sub": "humanoid soldier",
+    "label": "Unveiled"
+   }
+  },
+  {
+   "at": "crawl,",
+   "cam": [
+    116.4,
+    39.9,
+    4.5
+   ],
+   "card": {
+    "source": "AFP",
+    "headline": "What to see at China's biggest air show",
+    "date": "7 Dec 2026",
+    "number": "WEARABLE",
+    "number_sub": "copies its operator",
+    "label": "Crawls, plants charges"
+   }
+  },
+  {
+   "at": "restricted",
+   "cam": [
+    105,
+    35,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "card": {
+    "source": "Reuters",
+    "headline": "China to showcase stealth jets, robot soldiers at its biggest air show",
+    "date": "4 Dec 2026",
+    "number": "EXPORT CURBS",
+    "number_sub": "on legged robots",
+    "label": "Kept at home"
+   }
+  },
+  {
+   "at": "assume:",
+   "cam": [
+    105,
+    30,
+    1.4
+   ],
+   "view": "Myth: this is a sales fair."
+  },
+  {
+   "at": "Taiwan",
+   "cam": [
+    118.5,
+    24.5,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "Taiwan",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      113.58,
+      22.27
+     ],
+     "to": [
+      121.56,
+      25.03
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      121.56,
+      25.03
+     ],
+     "label": "Taiwan",
+     "sub": "Claimed by Beijing"
+    }
+   ],
+   "card": {
+    "source": "AFP",
+    "headline": "What to see at China's biggest air show",
+    "date": "7 Dec 2026",
+    "number": "TAIWAN",
+    "number_sub": "by force if necessary",
+    "label": "The real audience"
+   }
+  },
+  {
+   "at": "budget",
+   "cam": [
+    105,
+    35,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "card": {
+    "source": "AFP",
+    "headline": "What to see at China's biggest air show",
+    "date": "7 Dec 2026",
+    "number": "$290bn",
+    "number_sub": "up 6.9% on 2025",
+    "label": "Defence budget"
+   }
+  },
+  {
+   "at": "C919,",
+   "cam": [
+    -30,
+    40,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      121.47,
+      31.23
+     ]
+    }
+   ],
+   "flags": [
+    "cn",
+    "us"
+   ],
+   "card": {
+    "source": "Reuters",
+    "headline": "China to showcase stealth jets, robot soldiers at its biggest air show",
+    "date": "4 Dec 2026",
+    "number": "C919",
+    "number_sub": "waits on US engine OK",
+    "label": "China's own airliner"
+   }
+  },
+  {
+   "at": "home-made",
+   "cam": [
+    121.47,
+    31.23,
+    4.0
+   ],
+   "pins": [
+    {
+     "ll": [
+      121.47,
+      31.23
+     ],
+     "label": "COMAC",
+     "sub": "Shanghai"
+    }
+   ],
+   "card": {
+    "source": "Reuters",
+    "headline": "China to showcase stealth jets, robot soldiers at its biggest air show",
+    "date": "4 Dec 2026",
+    "number": "2028",
+    "number_sub": "earliest for its engine",
+    "label": "Target was 2020"
+   }
+  },
+  {
+   "at": "Boeing",
+   "cam": [
+    -40,
+    45,
+    1.3
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.33,
+      47.61
+     ],
+     "label": "Boeing",
+     "sub": "Seattle"
+    },
+    {
+     "ll": [
+      1.44,
+      43.6
+     ],
+     "label": "Airbus",
+     "sub": "Toulouse",
+     "side": "left"
+    }
+   ],
+   "view": "Boeing and Airbus: safe for longer."
+  },
+  {
+   "at": "Honestly,",
+   "cam": [
+    105,
+    35,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "view": "My view: the robot ban beats the jets."
+  },
+  {
+   "at": "Tesla",
+   "cam": [
+    -97,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.74,
+      30.27
+     ],
+     "label": "Tesla",
+     "sub": "Optimus robot"
+    }
+   ],
+   "view": "Same race, other side."
+  },
+  {
+   "at": "So",
+   "cam": [
+    160,
+    35,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Xi Jinping",
+   "question": "China or America? Pick one."
+  }
+ ]
+}

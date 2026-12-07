@@ -1,1 +1,386 @@
-{"slot_date": "2026-12-07", "slot": 17}
+{
+ "source": "FT",
+ "headline": "China touts stealth fighters and humanoid robots at Zhuhai air show",
+ "url": "https://www.ft.com/chinese-military",
+ "format": "newsglobe",
+ "slot_date": "2026-12-07",
+ "extra_headlines": [
+  "China to showcase stealth jets, robot soldiers at its biggest air show",
+  "What to see at China's biggest air show"
+ ],
+ "figures_source": [
+  "FT, 7 Dec 2026: China touts stealth fighters and humanoid robots at Zhuhai air show (Kieron's screenshot)",
+  "https://www.dailymaverick.co.za/article/2026-12-04-china-to-showcase-stealth-jets-robot-soldiers-at-its-biggest-air-show/",
+  "https://www.yahoo.com/news/world/articles/see-chinas-biggest-air-show-104448184.html"
+ ],
+ "photos": {
+  "Xi Jinping": [
+   "Xi Jinping - 2026 (55063342986) (cropped).jpg"
+  ]
+ },
+ "id": "5f4cc960ba9t",
+ "slot": 17,
+ "length": 60,
+ "opener": "statement",
+ "title_card": "Xi Jinping's $290bn military just showed a robot soldier",
+ "yt_title": "Xi Jinping's robot soldier, and the budget behind it",
+ "hook_type": "name_number",
+ "analysis_type": "scale",
+ "script": "Xi Jinping's army just showed off a robot soldier. And the budget behind it is bigger than you'd think. China's biggest air show opened today in Zhuhai, next to Macau. The star is the J-20A, a long-range version of its top stealth fighter, in public for the first time. Beside it, the smaller J-35A, on the ground for the first time. Then the robot. State weapons maker Norinco has unveiled a humanoid soldier. It crawls, places demolition charges and works next to four-legged robot dogs. An operator steers it by moving in a wearable device. Now the budget. China's defence spending is two hundred and ninety billion dollars this year. Divide by the days in a year: nearly eight hundred million dollars a day. It's up six point nine percent on last year, and it's still far below what America spends. That gap is the point. Analysts say this show is about warning rivals, not selling jets. China claims Taiwan and has vowed to take it by force if necessary. I think every jump in Beijing's budget pushes America and its allies to spend more too. That's your taxes paying for an arms race. And my bet is the robot is the real headline. China just restricted exports of legged robots, so it's keeping them for itself. Would you trust a robot soldier, yes or no?",
+ "caption": "Robot soldiers, stealth jets and nearly $800m a day on defence. Would you trust a robot soldier?",
+ "description": "China's biggest air show opened in Zhuhai with a humanoid robot soldier and the J-20A stealth fighter.\nThe defence budget is $290bn this year, nearly $800m a day. Would you trust a robot soldier?",
+ "hashtags": [
+  "xijinping",
+  "china",
+  "robots",
+  "military",
+  "taiwan",
+  "worldnews",
+  "geopolitics"
+ ],
+ "intro": {
+  "top": "Zhuhai air show, China",
+  "big": [
+   [
+    "$290BN",
+    "red"
+   ],
+   [
+    "ARMY",
+    "white"
+   ]
+  ],
+  "sub": "Now with robot soldiers",
+  "face": "Xi Jinping",
+  "face_label": "China's leader"
+ },
+ "punch": [
+  {
+   "at": "robot.",
+   "text": "THE ROBOT"
+  },
+  {
+   "at": "gap",
+   "text": "THE GAP"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    110,
+    32,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "face": "Xi Jinping"
+  },
+  {
+   "at": "Zhuhai,",
+   "cam": [
+    113.58,
+    22.27,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      113.58,
+      22.27
+     ],
+     "label": "Zhuhai",
+     "sub": "Next to Macau"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "headline": "China touts stealth fighters and humanoid robots at Zhuhai air show",
+    "date": "7 Dec 2026",
+    "photo": "Xi Jinping",
+    "label": "Opening day"
+   }
+  },
+  {
+   "at": "J-20A,",
+   "cam": [
+    113.58,
+    22.27,
+    6.0
+   ],
+   "card": {
+    "source": "AFP",
+    "headline": "What to see at China's biggest air show",
+    "date": "7 Dec 2026",
+    "number": "J-20A",
+    "number_sub": "long-range stealth jet",
+    "label": "Public debut"
+   }
+  },
+  {
+   "at": "J-35A,",
+   "cam": [
+    113.58,
+    22.27,
+    6.0
+   ],
+   "card": {
+    "source": "Reuters",
+    "headline": "China to showcase stealth jets, robot soldiers at its biggest air show",
+    "date": "4 Dec 2026",
+    "number": "J-35A",
+    "number_sub": "on the ground, first time",
+    "label": "Multi-role fighter"
+   }
+  },
+  {
+   "at": "Norinco",
+   "cam": [
+    116.4,
+    39.9,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Norinco",
+     "sub": "State weapons maker"
+    }
+   ],
+   "card": {
+    "source": "Reuters",
+    "headline": "China to showcase stealth jets, robot soldiers at its biggest air show",
+    "date": "4 Dec 2026",
+    "number": "ROBOT",
+    "number_sub": "humanoid soldier",
+    "label": "Unveiled"
+   }
+  },
+  {
+   "at": "crawls,",
+   "cam": [
+    116.4,
+    39.9,
+    4.5
+   ],
+   "card": {
+    "source": "AFP",
+    "headline": "What to see at China's biggest air show",
+    "date": "7 Dec 2026",
+    "number": "WEARABLE",
+    "number_sub": "copies its operator",
+    "label": "Works with robot dogs"
+   }
+  },
+  {
+   "at": "budget.",
+   "cam": [
+    105,
+    35,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "card": {
+    "source": "AFP",
+    "headline": "What to see at China's biggest air show",
+    "date": "7 Dec 2026",
+    "number": "$290bn",
+    "number_sub": "defence budget, 2026",
+    "label": "Up 6.9%"
+   }
+  },
+  {
+   "at": "nearly",
+   "cam": [
+    105,
+    35,
+    2.2
+   ],
+   "view": "$290bn / 365 = ~$800m a day."
+  },
+  {
+   "at": "America",
+   "cam": [
+    -150,
+    35,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "cn",
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    }
+   ],
+   "view": "Still far below the US."
+  },
+  {
+   "at": "warning",
+   "cam": [
+    118.5,
+    24.5,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "Taiwan",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      113.58,
+      22.27
+     ],
+     "to": [
+      121.56,
+      25.03
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      121.56,
+      25.03
+     ],
+     "label": "Taiwan",
+     "sub": "Claimed by Beijing"
+    }
+   ],
+   "card": {
+    "source": "Reuters",
+    "headline": "China to showcase stealth jets, robot soldiers at its biggest air show",
+    "date": "4 Dec 2026",
+    "number": "SIGNAL",
+    "number_sub": "not a sales fair",
+    "label": "Deter rivals"
+   }
+  },
+  {
+   "at": "jump",
+   "cam": [
+    -30,
+    40,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "view": "Their budget rises, yours follows."
+  },
+  {
+   "at": "robot",
+   "cam": [
+    105,
+    35,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "view": "My bet: the robot is the headline."
+  },
+  {
+   "at": "restricted",
+   "cam": [
+    105,
+    35,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "card": {
+    "source": "Reuters",
+    "headline": "China to showcase stealth jets, robot soldiers at its biggest air show",
+    "date": "4 Dec 2026",
+    "number": "EXPORT CURBS",
+    "number_sub": "on legged robots",
+    "label": "Kept at home"
+   }
+  },
+  {
+   "at": "Would",
+   "cam": [
+    110,
+    32,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "face": "Xi Jinping",
+   "question": "Trust a robot soldier? Yes or no."
+  }
+ ]
+}
