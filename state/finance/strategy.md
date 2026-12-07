@@ -1,5 +1,5 @@
 # Strategy notes (rewritten 7 Dec 2026 from the 6 Dec 23:08 UTC data; next rewrite Monday 14 Dec)
-Week 30 Nov-6 Dec: YouTube +71% (avg 172 vs 103 per video), globe 249 avg (n=22) vs 189 for old styles.
+Week 30 Nov-6 Dec: YouTube +71% (avg 172 vs 103 per video), globe 249 avg (n=22) vs 189 standard all-time, 56 explainer.
 TikTok views +75% but median still ~200, average watch ~9s, 1 new follower all week.
 
 ## YouTube slots: lean into
