@@ -1,0 +1,406 @@
+{
+ "id": "86c09723bdea",
+ "source": "The Verge",
+ "headline": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+ "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+ "format": "newsglobe",
+ "title_card": "Why does Trump's $300m TikTok money matter to you?",
+ "hook_type": "name_number",
+ "analysis_type": "scale",
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "$300M",
+    "red"
+   ],
+   [
+    "TIKTOK",
+    "white"
+   ]
+  ],
+  "sub": "Where did it go?",
+  "face": "Donald Trump",
+  "face_label": "Reportedly spent on DC"
+ },
+ "beats": [
+  {
+   "cam": [
+    -96,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "TikTok",
+   "cam": [
+    -96,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "The Verge",
+    "date": "7 Dec 2026",
+    "headline": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+    "logo": "TikTok",
+    "label": "The TikTok settlement"
+   }
+  },
+  {
+   "at": "Times",
+   "cam": [
+    -77.04,
+    38.9,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "D.C."
+    }
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "The Verge",
+    "date": "7 Dec 2026",
+    "headline": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+    "number": "$300M",
+    "number_sub": "from the TikTok settlement",
+    "label": "Reported by the New York Times"
+   }
+  },
+  {
+   "at": "Washington",
+   "cam": [
+    -77.04,
+    38.9,
+    8
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "remade"
+    }
+   ],
+   "card": {
+    "source": "The Verge",
+    "date": "7 Dec 2026",
+    "headline": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+    "photo": "Donald Trump",
+    "label": "Remaking DC"
+   }
+  },
+  {
+   "at": "ballroom",
+   "cam": [
+    -77.0365,
+    38.8977,
+    9
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.0365,
+      38.8977
+     ],
+     "label": "White House",
+     "sub": "new ballroom"
+    }
+   ],
+   "card": {
+    "source": "The Verge",
+    "date": "7 Dec 2026",
+    "headline": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+    "number": "BALLROOM",
+    "number_sub": "at the White House",
+    "label": "Project one"
+   }
+  },
+  {
+   "at": "arch",
+   "cam": [
+    -77.0365,
+    38.8977,
+    9
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.0365,
+      38.8977
+     ],
+     "label": "White House",
+     "sub": "Washington, D.C."
+    }
+   ],
+   "card": {
+    "source": "The Verge",
+    "date": "7 Dec 2026",
+    "headline": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+    "number": "ARCH",
+    "number_sub": "stalled project",
+    "label": "Project two"
+   }
+  },
+  {
+   "at": "Treasury",
+   "cam": [
+    -77.0342,
+    38.8987,
+    9
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.0342,
+      38.8987
+     ],
+     "label": "US Treasury",
+     "sub": "where settlements normally go",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -96,
+      38
+     ],
+     "to": [
+      -77.0342,
+      38.8987
+     ]
+    }
+   ],
+   "card": {
+    "source": "The Verge",
+    "date": "7 Dec 2026",
+    "headline": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+    "number": "TREASURY",
+    "number_sub": "the normal destination",
+    "label": "Normally"
+   }
+  },
+  {
+   "at": "neither",
+   "cam": [
+    -77.0342,
+    38.8987,
+    9
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.0342,
+      38.8987
+     ],
+     "label": "US Treasury",
+     "sub": "skipped, reportedly",
+     "side": "left"
+    }
+   ],
+   "view": "Not the Treasury. Not the groups. Reportedly neither."
+  },
+  {
+   "at": "human",
+   "cam": [
+    -96,
+    38,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "gold"
+    }
+   ],
+   "view": "$300 million across every American: under $1 each."
+  },
+  {
+   "at": "precedent",
+   "cam": [
+    -77.04,
+    38.9,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "D.C."
+    }
+   ],
+   "view": "The precedent matters more than the price tag."
+  },
+  {
+   "at": "Investors",
+   "cam": [
+    -74.01,
+    40.71,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Wall Street",
+     "sub": "New York"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -74.01,
+      40.71
+     ]
+    }
+   ],
+   "view": "Harder budget to read = lenders ask for more."
+  },
+  {
+   "at": "Honestly",
+   "cam": [
+    -77.04,
+    38.9,
+    6
+   ],
+   "face": "Donald Trump",
+   "view": "My view: the habit matters, not the $300m. Next settlements go to the Treasury? I'm wrong."
+  },
+  {
+   "at": "borrowing",
+   "cam": [
+    -96,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Money skips the Treasury, borrowing fills the gap, your loan rates feel it."
+  },
+  {
+   "at": "one-off",
+   "cam": [
+    -96,
+    38,
+    1.3
+   ],
+   "face": "Donald Trump",
+   "question": "Trump's $300m TikTok money: one-off or the new normal?"
+  }
+ ],
+ "script": "Donald Trump just found three hundred million dollars. It came from TikTok. And where it reportedly didn't go matters more than where it did. The New York Times reports the money came from the TikTok settlement. The administration reportedly spent it remaking Washington. That includes the White House ballroom. And a stalled arch project. Settlements like this normally go to the US Treasury. Or straight to groups named in the deal. This one reportedly did neither. Put that number in human terms. Three hundred million dollars, split across every American, is under a dollar each. Tiny for a government that spends trillions. Huge for a building project. So why would markets notice a ballroom? Because of the precedent, not the price tag. Companies settle with Washington all the time. If that cash can skip the Treasury, the budget gets harder to read. Investors price government debt on what they can see. Less visibility usually means lenders ask for a little more. Honestly? I don't think three hundred million moves your mortgage rate. I think the habit could. If the next big settlements land in the Treasury, I'm wrong. For you, the link is simple. Money that skips the Treasury has to be found elsewhere, usually by borrowing. And government borrowing costs feed into your loan rates. So is this a one-off, or the new normal?",
+ "visuals": [
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "TikTok",
+   "type": "entity",
+   "at": "TikTok"
+  },
+  {
+   "q": "White House",
+   "type": "gov",
+   "at": "ballroom"
+  },
+  {
+   "q": "United States Department of the Treasury building",
+   "type": "gov",
+   "at": "Treasury"
+  },
+  {
+   "q": "New York Stock Exchange",
+   "type": "place",
+   "at": "Investors"
+  }
+ ],
+ "data": [
+  {
+   "at": "three",
+   "kind": "big",
+   "title": "TikTok settlement money",
+   "items": [
+    {
+     "label": "reportedly spent on DC",
+     "display": "$300m"
+    }
+   ]
+  },
+  {
+   "at": "dollar",
+   "kind": "big",
+   "title": "Per American",
+   "items": [
+    {
+     "label": "roughly",
+     "display": "<$1"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "neither",
+   "text": "NEITHER."
+  },
+  {
+   "at": "habit",
+   "text": "THE HABIT"
+  }
+ ],
+ "yt_title": "Trump's $300m TikTok money reportedly skipped the Treasury",
+ "caption": "Trump reportedly spent $300m of TikTok settlement money on the ballroom and the arch. The amount is small. The habit isn't.",
+ "description": "The New York Times says $300 million from the TikTok settlement paid for the DC makeover, ballroom and arch included, when settlement cash usually goes to the Treasury.\nUnder a dollar per American, so not a budget breaker. Question is whether it becomes the norm. One-off or new normal?",
+ "hashtags": [
+  "trump",
+  "tiktok",
+  "whitehouse",
+  "treasury",
+  "politics",
+  "business",
+  "worldnews"
+ ]
+}
