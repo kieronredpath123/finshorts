@@ -1,0 +1,407 @@
+{
+  "id": "5762ec6f2b30",
+  "source": "FT",
+  "headline": "US gas giant says reforms could spark pipeline blitz to meet rising demand",
+  "url": "https://www.ft.com/content/88880f3c-bff9-4041-a023-b68a0431502b?syn-25a6b1a6=1",
+  "format": "newsglobe",
+  "title_card": "Why did Trump blocking wind farms start a pipeline rush?",
+  "hook_type": "you",
+  "analysis_type": "ripple",
+  "intro": {
+    "top": "Donald Trump",
+    "big": [
+      [
+        "PIPELINE",
+        "red"
+      ],
+      [
+        "BLITZ",
+        "white"
+      ]
+    ],
+    "sub": "Your energy bill is next",
+    "face": "Donald Trump",
+    "face_label": "Signed the energy law"
+  },
+  "beats": [
+    {
+      "cam": [
+        -96,
+        38,
+        2.0
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "flag:us"
+        }
+      ],
+      "flags": [
+        "us"
+      ],
+      "face": "Donald Trump"
+    },
+    {
+      "at": "signed",
+      "cam": [
+        -77.04,
+        38.9,
+        7
+      ],
+      "pins": [
+        {
+          "ll": [
+            -77.04,
+            38.9
+          ],
+          "label": "Washington",
+          "sub": "law signed"
+        }
+      ],
+      "face": "Donald Trump",
+      "card": {
+        "source": "CNBC",
+        "date": "5 Dec 2026",
+        "headline": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+        "photo": "Donald Trump",
+        "label": "The new law"
+      }
+    },
+    {
+      "at": "permitting",
+      "cam": [
+        -96,
+        38,
+        2.0
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "red"
+        }
+      ],
+      "card": {
+        "source": "CNBC",
+        "date": "5 Dec 2026",
+        "headline": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+        "number": "FASTER",
+        "number_sub": "federal permits",
+        "label": "What changes"
+      }
+    },
+    {
+      "at": "EQT",
+      "cam": [
+        -80.0,
+        40.44,
+        7
+      ],
+      "pins": [
+        {
+          "ll": [
+            -80.0,
+            40.44
+          ],
+          "label": "EQT",
+          "sub": "Pittsburgh, Pennsylvania"
+        }
+      ],
+      "card": {
+        "source": "FT",
+        "date": "6 Dec 2026",
+        "headline": "US gas giant says reforms could spark pipeline blitz to meet rising demand",
+        "logo": "EQT",
+        "label": "America's gas giant"
+      }
+    },
+    {
+      "at": "Demand",
+      "cam": [
+        -80.0,
+        40.44,
+        6
+      ],
+      "areas": [
+        {
+          "name": "Pennsylvania",
+          "fill": "red"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            -80.0,
+            40.44
+          ],
+          "label": "EQT",
+          "sub": "Pittsburgh"
+        }
+      ],
+      "card": {
+        "source": "FT",
+        "date": "6 Dec 2026",
+        "headline": "US gas giant says reforms could spark pipeline blitz to meet rising demand",
+        "number": "BLITZ",
+        "number_sub": "of new pipelines",
+        "label": "Rising demand"
+      }
+    },
+    {
+      "at": "twist",
+      "cam": [
+        -71.0,
+        40.6,
+        5
+      ],
+      "pins": [
+        {
+          "ll": [
+            -71.0,
+            40.6
+          ],
+          "label": "Offshore wind",
+          "sub": "blocked by Trump",
+          "side": "left"
+        }
+      ],
+      "face": "Donald Trump",
+      "card": {
+        "source": "FT",
+        "date": "6 Dec 2026",
+        "headline": "US gas giant says reforms could spark pipeline blitz to meet rising demand",
+        "photo": "Donald Trump",
+        "label": "The catalyst"
+      }
+    },
+    {
+      "at": "Kill",
+      "cam": [
+        -75.5,
+        41,
+        5
+      ],
+      "pins": [
+        {
+          "ll": [
+            -71.0,
+            40.6
+          ],
+          "label": "Wind",
+          "sub": "blocked",
+          "side": "left"
+        },
+        {
+          "ll": [
+            -80.0,
+            40.44
+          ],
+          "label": "Gas",
+          "sub": "EQT"
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            -71.0,
+            40.6
+          ],
+          "to": [
+            -80.0,
+            40.44
+          ]
+        }
+      ],
+      "view": "Kill the wind. Clear the road for gas."
+    },
+    {
+      "at": "chain",
+      "cam": [
+        -77.5,
+        41,
+        6
+      ],
+      "areas": [
+        {
+          "name": "Pennsylvania",
+          "fill": "gold"
+        }
+      ],
+      "view": "Faster permits. Pipes built sooner."
+    },
+    {
+      "at": "cities",
+      "cam": [
+        -75,
+        41.5,
+        5
+      ],
+      "pins": [
+        {
+          "ll": [
+            -74.01,
+            40.71
+          ],
+          "label": "New York",
+          "sub": "short of gas"
+        },
+        {
+          "ll": [
+            -71.06,
+            42.36
+          ],
+          "label": "Boston",
+          "sub": "short of gas",
+          "side": "left"
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            -80.0,
+            40.44
+          ],
+          "to": [
+            -74.01,
+            40.71
+          ]
+        },
+        {
+          "from": [
+            -80.0,
+            40.44
+          ],
+          "to": [
+            -71.06,
+            42.36
+          ]
+        }
+      ],
+      "view": "More gas reaches the cities that need it."
+    },
+    {
+      "at": "bill",
+      "cam": [
+        -75,
+        41.5,
+        5
+      ],
+      "pins": [
+        {
+          "ll": [
+            -74.01,
+            40.71
+          ],
+          "label": "Your bill",
+          "sub": "cheaper delivery?"
+        }
+      ],
+      "view": "Less crowded pipes. A smaller bill."
+    },
+    {
+      "at": "Keystone",
+      "cam": [
+        -104,
+        47,
+        3
+      ],
+      "pins": [
+        {
+          "ll": [
+            -104,
+            47
+          ],
+          "label": "Keystone XL",
+          "sub": "10+ years of permit fights"
+        }
+      ],
+      "areas": [
+        {
+          "name": "Montana",
+          "fill": "red"
+        }
+      ],
+      "view": "Keystone XL: a decade of permits, then cancelled."
+    },
+    {
+      "at": "Honestly",
+      "cam": [
+        -80.0,
+        40.44,
+        6
+      ],
+      "face": "Donald Trump",
+      "view": "My view: gas producers win this decade. Wind loses years."
+    },
+    {
+      "at": "bet",
+      "cam": [
+        -96,
+        38,
+        2.0
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "blue"
+        }
+      ],
+      "view": "Bills feel cheaper delivery first. Lawsuits freeze the pipes? I'm wrong."
+    },
+    {
+      "at": "rather",
+      "cam": [
+        -96,
+        38,
+        1.3
+      ],
+      "face": "Donald Trump",
+      "question": "Quicker gas pipes or cleaner power: which would you pay for?"
+    }
+  ],
+  "script": "Donald Trump just rewired your energy bill. And the trigger was a project he blocked. Trump signed a law to speed up energy projects. It shortens the federal permitting timeline. Consumers and businesses are both meant to feel it. America's gas giant EQT now sees a pipeline blitz coming. Why? Demand for energy keeps rising. Here's the twist. EQT's chief executive says Trump blocking offshore wind farms was a catalyst. Kill the wind. Clear the road for gas. Follow the chain down to your wallet. Step one, permits arrive sooner, so pipelines get built sooner. Step two, more gas reaches the cities that are short of it. Step three, utilities spend less squeezing gas through crowded pipes. Step four, some of that saving should land on your bill. Context matters here. Keystone XL fought for permits for over a decade, then died anyway. Time is the biggest cost in any pipeline. Honestly? I think gas producers are the clear winners of this decade. Wind developers lose years they can't buy back. My bet is your bill feels cheaper delivery before it feels any new power plant. What would prove me wrong? Lawsuits that freeze the new pipes regardless. So, quicker gas pipes or cleaner power: which would you rather pay for?",
+  "visuals": [
+    {
+      "q": "Donald Trump official portrait",
+      "type": "person",
+      "at": "Donald"
+    },
+    {
+      "q": "EQT Corporation",
+      "type": "entity",
+      "at": "EQT"
+    },
+    {
+      "q": "offshore wind farm",
+      "type": "thing",
+      "at": "offshore"
+    },
+    {
+      "q": "natural gas pipeline",
+      "type": "thing",
+      "at": "pipelines"
+    }
+  ],
+  "punch": [
+    {
+      "at": "Kill",
+      "text": "KILL THE WIND"
+    },
+    {
+      "at": "winners",
+      "text": "WINNERS"
+    }
+  ],
+  "yt_title": "Trump blocked wind farms. Now gas pipelines are coming",
+  "caption": "Trump's new permitting law plus his offshore wind block could mean a gas pipeline rush. Here's how that reaches your bill.",
+  "description": "EQT, America's big gas producer, says Trump's new permitting law could set off a pipeline blitz, and its boss credits the offshore wind block for getting the deal done.\nFaster pipes could help bills, but wind developers lose years. Quicker gas or cleaner power, which would you pick?",
+  "hashtags": [
+    "trump",
+    "eqt",
+    "naturalgas",
+    "pipelines",
+    "energy",
+    "offshorewind",
+    "business",
+    "stocks"
+  ]
+}
