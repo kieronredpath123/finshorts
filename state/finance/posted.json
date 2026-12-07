@@ -3772,8 +3772,19 @@
       "youtube"
     ],
     "request_id": "1ee30b9cbcbf41da937ff579f5506e39",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "EL1O-r-PtQk",
+        "post_url": "https://www.youtube.com/watch?v=EL1O-r-PtQk",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-07T08:29:04.167Z"
+      }
+    ],
+    "checked_at": "2026-12-07T17:37:05+00:00"
   },
   "4804d9bbb0c3": {
     "at": "2026-12-07T11:36:32+00:00",
@@ -3783,8 +3794,28 @@
       "tiktok"
     ],
     "request_id": "af6b464766864673a68ef27b449ef04c",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "fTfW6x2-Yr0",
+        "post_url": "https://www.youtube.com/watch?v=fTfW6x2-Yr0",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-07T12:08:06.860Z"
+      },
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7716532788480003367",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7716532788480003367",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-07T12:09:25.682Z"
+      }
+    ],
+    "checked_at": "2026-12-07T17:37:05+00:00"
   },
   "212cd55b2ef1": {
     "at": "2026-12-07T12:27:47+00:00",
@@ -3804,8 +3835,19 @@
       "youtube"
     ],
     "request_id": "a06ea7aa5a5a425bb480d7af8e731096",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "Xwy4mvBEZSo",
+        "post_url": "https://www.youtube.com/watch?v=Xwy4mvBEZSo",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-07T15:00:15.080Z"
+      }
+    ],
+    "checked_at": "2026-12-07T17:37:05+00:00"
   },
   "5f4cc960ba9t": {
     "at": "2026-12-07T14:53:51+00:00",
@@ -3814,8 +3856,19 @@
       "tiktok"
     ],
     "request_id": "690d88c3e87744b8b98f2af2a974c376",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7716612441446026529",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7716612441446026529",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-07T17:18:57.208Z"
+      }
+    ],
+    "checked_at": "2026-12-07T17:37:05+00:00"
   },
   "5f4cc960ba9b": {
     "at": "2026-12-07T15:15:31+00:00",
