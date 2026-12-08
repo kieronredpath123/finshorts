@@ -1,0 +1,409 @@
+{
+ "id": "d5bffe40d042",
+ "source": "CNBC",
+ "headline": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+ "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
+ "format": "newsglobe",
+ "title_card": "Vance rules out big war with Iran. So why did traders bank $8bn?",
+ "yt_title": "JD Vance plays down Iran war as traders bank $8bn",
+ "hook_type": "question",
+ "analysis_type": "ripple",
+ "script": "Why is JD Vance playing down a war with Iran? Because the real fight is over your fuel bill. An LNG tanker was just attacked in the Strait of Hormuz. Vance says America isn't eyeing major combat operations against Iran. Markets want to believe him. Traders are cashing in. Swiss commodities trader Trafigura is handing out eight billion dollars. Most of it goes to fourteen hundred traders and executives. It's an Iran war windfall. Qatar's energy minister says Hormuz has cost his country billions and billions of dollars. Equipment for new gas projects can't get through. Airlines are next. Their fuel bills are forecast to hit a record four hundred and forty billion dollars in twenty twenty-seven. Industry profits could fall by more than a third, to fourteen billion. Now picture the what-if. Hormuz escalates instead of calming down. Oil flows drop. Ship insurance jumps. Gas for Europe's winter gets dearer. Then it ripples. Jet fuel rises, so your flights cost more. Energy rises, so inflation sticks, so your mortgage rate stays high. Honestly? I think Vance's calm words move oil more than any missile right now. One more tanker hit and that calm gets tested fast. If ships keep sailing through January, I'm wrong. And that eight billion? It's what traders earn when everyone else is scared. So is Vance right, or is Hormuz about to blow up?",
+ "caption": "A tanker gets hit in Hormuz, Vance says no big war, and a Swiss trader pays out eight billion. Somebody's betting on fear.",
+ "description": "An LNG tanker was attacked in the Strait of Hormuz and JD Vance says the US isn't eyeing major combat operations against Iran. Meanwhile Trafigura is paying out $8bn and airline fuel bills are heading for a record.\nIf Hormuz escalates, it lands on your flights and your mortgage. Is Vance right or is this about to get worse?",
+ "hashtags": [
+  "jdvance",
+  "iran",
+  "hormuz",
+  "oil",
+  "lng",
+  "trafigura",
+  "worldnews",
+  "geopolitics"
+ ],
+ "intro": {
+  "top": "Strait of Hormuz",
+  "big": [
+   [
+    "TANKER",
+    "white"
+   ],
+   [
+    "HIT",
+    "red"
+   ]
+  ],
+  "sub": "Vance: no major combat",
+  "face": "JD Vance",
+  "face_label": "US vice president"
+ },
+ "punch": [
+  {
+   "at": "windfall.",
+   "text": "WAR WINDFALL"
+  },
+  {
+   "at": "scared.",
+   "text": "FEAR PAYS"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "JD Vance",
+   "type": "person",
+   "at": "Vance"
+  },
+  {
+   "q": "LNG tanker",
+   "type": "thing",
+   "at": "tanker"
+  },
+  {
+   "q": "Strait of Hormuz",
+   "type": "place",
+   "at": "Hormuz."
+  },
+  {
+   "q": "Trafigura",
+   "type": "entity",
+   "at": "Trafigura"
+  },
+  {
+   "q": "Doha skyline",
+   "type": "place",
+   "at": "Qatar's"
+  },
+  {
+   "q": "jet airliner",
+   "type": "thing",
+   "at": "Airlines"
+  }
+ ],
+ "figures_source": [
+  "FT: Airline fuel bills to hit record $440bn in 2027. Combined profits for industry expected to fall by more than a third next year to $14bn because of Iran crisis https://www.ft.com/content/d4712f1f-dcd4-4ccc-b743-28a111f50c59?syn-25a6b1a6=1",
+  "CNBC: Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall. The Swiss commodities trader declared $8.05 billion in dividends, with most of the payout expected to go to top traders and senior executives. https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
+  "FT: Trafigura to hand $8bn to traders as profits hit record. Earnings at Swiss trading company soar after Middle East conflict raises volatility in energy and metals markets https://www.ft.com/content/5dc73712-926c-4341-819f-7ddb9e545711?syn-25a6b1a6=1",
+  "CNBC: Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC. The Energy Minister, who is also CEO of QatarEnergy, said key expansions are being delayed because equipment cannot be shipped through the Strait of Hormuz. https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html"
+ ],
+ "beats": [
+  {
+   "cam": [
+    -77.04,
+    38.9,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "JD Vance"
+  },
+  {
+   "at": "LNG",
+   "cam": [
+    56.3,
+    26.6,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.3,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "LNG tanker attacked"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "8 Dec 2026",
+    "headline": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+    "number": "TANKER HIT",
+    "number_sub": "in the Strait of Hormuz",
+    "label": "Iran war"
+   }
+  },
+  {
+   "at": "Vance",
+   "cam": [
+    -20,
+    33,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      56.3,
+      26.6
+     ]
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "JD Vance",
+   "card": {
+    "source": "CNBC",
+    "date": "8 Dec 2026",
+    "headline": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+    "photo": "JD Vance",
+    "label": "No major combat"
+   }
+  },
+  {
+   "at": "Trafigura",
+   "cam": [
+    8.2,
+    46.8,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Switzerland",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      8.2,
+      46.8
+     ],
+     "label": "Trafigura",
+     "sub": "Swiss commodities trader"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "8 Dec 2026",
+    "headline": "Trafigura to hand $8bn to traders as profits hit record",
+    "number": "$8bn",
+    "number_sub": "handed to traders",
+    "label": "Profits hit record"
+   }
+  },
+  {
+   "at": "fourteen",
+   "cam": [
+    8.2,
+    46.8,
+    4.5
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "8 Dec 2026",
+    "headline": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
+    "number": "1,400",
+    "number_sub": "traders and executives",
+    "label": "Iran war windfall"
+   }
+  },
+  {
+   "at": "Qatar's",
+   "cam": [
+    51.53,
+    25.29,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "Qatar",
+     "fill": "gold"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      51.53,
+      25.29
+     ],
+     "label": "Doha",
+     "sub": "QatarEnergy",
+     "side": "left"
+    },
+    {
+     "ll": [
+      56.3,
+      26.6
+     ],
+     "label": "Hormuz",
+     "sub": "Shipping choke point"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "7 Dec 2026",
+    "headline": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
+    "number": "BILLIONS",
+    "number_sub": "cost to Qatar",
+    "label": "Energy minister"
+   }
+  },
+  {
+   "at": "Equipment",
+   "cam": [
+    51.53,
+    25.29,
+    5.0
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "7 Dec 2026",
+    "headline": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
+    "number": "DELAYED",
+    "number_sub": "gas expansions",
+    "label": "Can't ship through Hormuz"
+   }
+  },
+  {
+   "at": "Airlines",
+   "cam": [
+    40,
+    30,
+    1.3
+   ],
+   "arcs": [
+    {
+     "from": [
+      56.3,
+      26.6
+     ],
+     "to": [
+      4.5,
+      51.9
+     ]
+    },
+    {
+     "from": [
+      56.3,
+      26.6
+     ],
+     "to": [
+      77.1,
+      28.6
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "8 Dec 2026",
+    "headline": "Airline fuel bills to hit record $440bn in 2027",
+    "number": "$440bn",
+    "number_sub": "airline fuel bill, 2027",
+    "label": "Record"
+   }
+  },
+  {
+   "at": "profits",
+   "cam": [
+    40,
+    30,
+    1.3
+   ],
+   "card": {
+    "source": "FT",
+    "date": "8 Dec 2026",
+    "headline": "Airline fuel bills to hit record $440bn in 2027",
+    "number": "$14bn",
+    "number_sub": "profits, down over a third",
+    "label": "Because of Iran"
+   }
+  },
+  {
+   "at": "picture",
+   "cam": [
+    56.3,
+    26.6,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      56.3,
+      26.6
+     ],
+     "to": [
+      4.5,
+      51.9
+     ]
+    }
+   ],
+   "view": "What if Hormuz blows up?"
+  },
+  {
+   "at": "ripples.",
+   "cam": [
+    10,
+    48,
+    2.2
+   ],
+   "view": "Fuel, flights, your mortgage."
+  },
+  {
+   "at": "Honestly?",
+   "cam": [
+    -20,
+    33,
+    1.6
+   ],
+   "face": "JD Vance",
+   "view": "My view: words move oil more than missiles."
+  },
+  {
+   "at": "So",
+   "cam": [
+    56.3,
+    26.6,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "face": "JD Vance",
+   "question": "Vance right, or Hormuz blows up?"
+  }
+ ]
+}
