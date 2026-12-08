@@ -26,7 +26,7 @@
  "yt_title": "Xi Jinping's China: AI chip smugglers move to Europe",
  "hook_type": "question",
  "analysis_type": "myth",
- "script": "Xi Jinping wants China to win the AI race, so why are its smuggled chips now coming from Europe? The Financial Times reports Chinese smugglers are rerouting Nvidia AI chips through buyers in Britain, France, Germany and Denmark. From Europe the chips go to Hong Kong, then into mainland China. It started late last year. Why Europe? America cracked down on the old route through south-east Asia, where whole AI servers arrived ready to plug in. Orders from Europe reportedly face less scrutiny. But this route carries single chips that must be rebuilt by hand, so it's smaller and slower. The squeeze is already showing. Prices of some high-end chips in China have doubled in six months. And here's the twist: Beijing itself has restricted imports of Nvidia's H200, pushing its firms toward Huawei instead. Centuries ago, the Silk Road carried China's silk west, overland, through Central Asia to Europe. Today the most wanted cargo flows the other way. Most people assume a chip ban works like a wall. I think that's a myth. Bans rarely stop determined buyers. They make every chip slower and dearer, so it's a tax on China's AI race, not a wall. If you hold an S&P 500 tracker, Nvidia is one of its biggest weights, so every new crackdown on these leaks touches your pension. So do chip bans actually work, yes or no?",
+ "script": "Xi Jinping wants China to win the AI race, so why are its smuggled chips now coming from Europe? The Financial Times reports Chinese smugglers are rerouting Nvidia AI chips through buyers in Britain, France, Germany and Denmark. From there, the chips travel thousands of miles east to Hong Kong, then into mainland China. It started late last year. Why Europe? America cracked down on the old route through south-east Asia, where whole AI servers arrived ready to plug in. Orders from Europe reportedly face less scrutiny. But this route carries single chips that must be rebuilt by hand, so it's slower. The squeeze is showing. Prices of some high-end chips in China have doubled in six months. And here's the twist: Beijing itself has restricted imports of Nvidia's H200, pushing firms toward Huawei. Centuries ago, the Silk Road carried China's silk west, overland, through Central Asia to Europe. Today the most wanted cargo flows the other way, from Europe to China. People assume chip bans work like walls. I think that's a myth. Bans rarely stop determined buyers. They make every chip slower and dearer, so it's a tax on China's AI race, not a wall. If you hold an S&P 500 tracker, Nvidia is one of its biggest weights, so every new crackdown on these leaks touches your pension. So do chip bans actually work, yes or no?",
  "caption": "The smuggling route moved from south-east Asia to Europe. I think chip bans work more like a tax than a wall.",
  "description": "The FT reports Chinese smugglers now buy Nvidia AI chips through the UK, France, Germany and Denmark, then move them via Hong Kong into mainland China, after the US cracked down on routes through south-east Asia.\nThe exact path from Europe to Hong Kong isn't reported, so the route on the map is illustrative. The Silk Road part is history, not the smuggling route.\nDo chip bans actually work? Yes or no?\nSources: Financial Times, Seeking Alpha, SBS. Globe imagery: Solar System Scope (CC BY 4.0).",
  "hashtags": [
@@ -155,7 +155,7 @@
    }
   },
   {
-   "at": "Hong",
+   "at": "travel",
    "cam": [
     60,
     42,
@@ -626,7 +626,7 @@
    "view": "Now chips flow east."
   },
   {
-   "at": "Most",
+   "at": "assume",
    "cam": [
     105,
     35,
