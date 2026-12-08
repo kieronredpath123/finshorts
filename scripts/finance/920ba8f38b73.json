@@ -1,0 +1,521 @@
+{
+  "id": "920ba8f38b73",
+  "source": "FT",
+  "headline": "Trump threatens to cut military aid to Ukraine",
+  "url": "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a?syn-25a6b1a6=1",
+  "format": "newsglobe",
+  "title_card": "Is Trump really ending Ukraine's aid, or bargaining?",
+  "hook_type": "consequence",
+  "analysis_type": "bull_bear",
+  "intro": {
+    "top": "Donald Trump",
+    "big": [
+      [
+        "AID",
+        "red"
+      ],
+      [
+        "CUT?",
+        "white"
+      ]
+    ],
+    "sub": "Ukraine's weapons on the line",
+    "face": "Donald Trump",
+    "face_label": "Threatens Ukraine aid"
+  },
+  "beats": [
+    {
+      "cam": [
+        -77.04,
+        38.9,
+        6
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "flag:us"
+        }
+      ],
+      "flags": [
+        "us",
+        "ua"
+      ],
+      "face": "Donald Trump"
+    },
+    {
+      "at": "Kyiv",
+      "cam": [
+        31,
+        49,
+        3.4
+      ],
+      "areas": [
+        {
+          "name": "Ukraine",
+          "fill": "flag:ua"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            30.52,
+            50.45
+          ],
+          "label": "Kyiv",
+          "sub": "Ukraine"
+        }
+      ],
+      "flags": [
+        "ua"
+      ]
+    },
+    {
+      "at": "Washington",
+      "cam": [
+        -77.04,
+        38.9,
+        7
+      ],
+      "pins": [
+        {
+          "ll": [
+            -77.04,
+            38.9
+          ],
+          "label": "Washington",
+          "sub": "White House + Congress"
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            -77.04,
+            38.9
+          ],
+          "to": [
+            30.52,
+            50.45
+          ]
+        }
+      ],
+      "face": "Donald Trump"
+    },
+    {
+      "at": "threatened",
+      "cam": [
+        -77.04,
+        38.9,
+        7
+      ],
+      "pins": [
+        {
+          "ll": [
+            -77.04,
+            38.9
+          ],
+          "label": "White House",
+          "sub": "Washington"
+        }
+      ],
+      "card": {
+        "source": "FT",
+        "date": "8 Dec 2026",
+        "headline": "Trump threatens to cut military aid to Ukraine",
+        "photo": "Donald Trump",
+        "label": "The threat"
+      }
+    },
+    {
+      "at": "Republican-led",
+      "cam": [
+        -77.01,
+        38.89,
+        8
+      ],
+      "pins": [
+        {
+          "ll": [
+            -77.01,
+            38.89
+          ],
+          "label": "US Capitol",
+          "sub": "funding bills due"
+        }
+      ],
+      "card": {
+        "source": "FT",
+        "date": "8 Dec 2026",
+        "headline": "Trump threatens to cut military aid to Ukraine",
+        "number": "END OF WEEK",
+        "number_sub": "funding deadline",
+        "label": "The real clock"
+      }
+    },
+    {
+      "at": "leverage",
+      "cam": [
+        -77.04,
+        38.9,
+        6
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "gold"
+        }
+      ],
+      "view": "The threat lands while the budget is still open."
+    },
+    {
+      "at": "east",
+      "cam": [
+        20,
+        50,
+        2.4
+      ],
+      "arcs": [
+        {
+          "from": [
+            -77.04,
+            38.9
+          ],
+          "to": [
+            30.52,
+            50.45
+          ]
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            30.52,
+            50.45
+          ],
+          "label": "Kyiv",
+          "sub": "Ukraine"
+        }
+      ],
+      "areas": [
+        {
+          "name": "Ukraine",
+          "fill": "flag:ua"
+        }
+      ]
+    },
+    {
+      "at": "CIA",
+      "cam": [
+        -77.15,
+        38.95,
+        8
+      ],
+      "pins": [
+        {
+          "ll": [
+            -77.15,
+            38.95
+          ],
+          "label": "CIA",
+          "sub": "Langley, Virginia"
+        }
+      ],
+      "face": "Vladimir Putin",
+      "card": {
+        "source": "CNBC",
+        "date": "7 Dec 2026",
+        "headline": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
+        "photo": "Vladimir Putin",
+        "label": "No end this winter"
+      }
+    },
+    {
+      "at": "frontline",
+      "cam": [
+        35,
+        49,
+        4
+      ],
+      "areas": [
+        {
+          "name": "Ukraine",
+          "fill": "flag:ua"
+        },
+        {
+          "name": "Russia",
+          "fill": "red"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            37.62,
+            55.75
+          ],
+          "label": "Moscow",
+          "sub": "Russia"
+        },
+        {
+          "ll": [
+            30.52,
+            50.45
+          ],
+          "label": "Kyiv",
+          "sub": "Ukraine",
+          "side": "left"
+        }
+      ],
+      "flags": [
+        "ua",
+        "ru"
+      ]
+    },
+    {
+      "at": "rethink",
+      "cam": [
+        30.52,
+        50.45,
+        5
+      ],
+      "pins": [
+        {
+          "ll": [
+            30.52,
+            50.45
+          ],
+          "label": "Kyiv",
+          "sub": "asks the US to rethink"
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            30.52,
+            50.45
+          ],
+          "to": [
+            -77.04,
+            38.9
+          ]
+        }
+      ],
+      "card": {
+        "source": "CNBC",
+        "date": "7 Dec 2026",
+        "headline": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
+        "photo": "Volodymyr Zelenskyy",
+        "label": "Kyiv's ask"
+      }
+    },
+    {
+      "at": "calm",
+      "cam": [
+        -77.04,
+        38.9,
+        6
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "blue"
+        }
+      ],
+      "view": "Calm road: bills pass, aid flows, markets shrug."
+    },
+    {
+      "at": "ugly",
+      "cam": [
+        10,
+        50,
+        2.6
+      ],
+      "areas": [
+        {
+          "name": "Ukraine",
+          "fill": "red"
+        },
+        {
+          "name": "Germany",
+          "fill": "gold"
+        },
+        {
+          "name": "France",
+          "fill": "gold"
+        },
+        {
+          "name": "United Kingdom",
+          "fill": "gold"
+        },
+        {
+          "name": "Poland",
+          "fill": "gold"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            4.35,
+            50.85
+          ],
+          "label": "Europe",
+          "sub": "pays to fill the gap"
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            4.35,
+            50.85
+          ],
+          "to": [
+            30.52,
+            50.45
+          ]
+        }
+      ],
+      "view": "Ugly road: Europe pays, and borrows to do it."
+    },
+    {
+      "at": "diesel",
+      "cam": [
+        45,
+        40,
+        2.2
+      ],
+      "areas": [
+        {
+          "name": "Qatar",
+          "fill": "red"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            51.53,
+            25.29
+          ],
+          "label": "Qatar",
+          "sub": "gas exporter"
+        }
+      ],
+      "card": {
+        "source": "CNBC",
+        "date": "7 Dec 2026",
+        "headline": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
+        "number": "billions and billions",
+        "number_sub": "cost to Qatar",
+        "label": "Energy already squeezed"
+      }
+    },
+    {
+      "at": "bet",
+      "cam": [
+        -77.04,
+        38.9,
+        6
+      ],
+      "face": "Donald Trump",
+      "view": "My view: a late deal this week, aid keeps flowing."
+    },
+    {
+      "at": "wrong",
+      "cam": [
+        -77.01,
+        38.89,
+        8
+      ],
+      "pins": [
+        {
+          "ll": [
+            -77.01,
+            38.89
+          ],
+          "label": "US Capitol",
+          "sub": "read the final bills"
+        }
+      ],
+      "view": "Wrong if the final bills leave Ukraine out."
+    },
+    {
+      "at": "chip",
+      "cam": [
+        -30,
+        45,
+        1.3
+      ],
+      "face": "Donald Trump",
+      "arcs": [
+        {
+          "from": [
+            -77.04,
+            38.9
+          ],
+          "to": [
+            30.52,
+            50.45
+          ]
+        }
+      ],
+      "question": "Bargaining chip, or the end of Ukraine's aid?"
+    }
+  ],
+  "script": "Donald Trump is threatening to cut off Ukraine's weapons. But the clock he's racing isn't in Kyiv. It's in Washington, and it ends at your energy bill. Trump threatened to cut military aid to Ukraine. Same week, the Republican-led Congress must pass bills funding the government. The deadline is the end of the week. That timing is the tell. A threat is leverage while the budget is open. Now look east. The CIA chief says Putin is unlikely to end the war this winter. American intelligence sees little change on the frontline by spring. Zelenskyy is urging the US to rethink. Two roads from here. The calm road: the threat is a bargaining chip. The bills pass, aid keeps flowing, and markets shrug by Friday. The ugly road: the aid really stops. Ukraine fights a longer war with fewer weapons. Europe pays more to fill the gap, and borrows to do it. Defence shares climb while government bonds wobble. And a longer war keeps gas and diesel prices jumpy. That lands on your heating, your petrol and your weekly shop. My bet: the calm road wins this week. Budget standoffs usually end in a late deal. I'd be wrong if the final bills quietly leave Ukraine out. Then it's no longer a threat, it's a policy. So which is it? A bargaining chip, or the end of the aid?",
+  "visuals": [
+    {
+      "q": "Donald Trump",
+      "type": "person",
+      "at": "Donald"
+    },
+    {
+      "q": "Kyiv",
+      "type": "place",
+      "at": "Kyiv"
+    },
+    {
+      "q": "United States Capitol",
+      "type": "gov",
+      "at": "Congress"
+    },
+    {
+      "q": "CIA headquarters Langley",
+      "type": "gov",
+      "at": "CIA"
+    },
+    {
+      "q": "Vladimir Putin",
+      "type": "person",
+      "at": "Putin"
+    },
+    {
+      "q": "Volodymyr Zelenskyy",
+      "type": "person",
+      "at": "Zelenskyy"
+    },
+    {
+      "q": "diesel fuel pump",
+      "type": "thing",
+      "at": "diesel"
+    }
+  ],
+  "punch": [
+    {
+      "at": "tell",
+      "text": "THE TELL"
+    },
+    {
+      "at": "policy",
+      "text": "POLICY"
+    }
+  ],
+  "yt_title": "Trump just put Ukraine's weapons on the budget table",
+  "caption": "Trump's Ukraine aid threat landed the same week Congress has to fund the government. Bargaining chip or real cut?",
+  "description": "Trump's threatening to cut military aid to Ukraine, right as Congress has to pass the funding bills by Friday. The CIA reckons Putin isn't ending the war this winter either.\nIf the aid really stops, Europe pays and energy stays jumpy. Is this a bargaining chip or the real thing?",
+  "hashtags": [
+    "donaldtrump",
+    "ukraine",
+    "putin",
+    "congress",
+    "energy",
+    "worldnews",
+    "stocks"
+  ]
+}
