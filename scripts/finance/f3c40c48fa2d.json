@@ -1,0 +1,486 @@
+{
+  "id": "f3c40c48fa2d",
+  "source": "TechCrunch",
+  "headline": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+  "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+  "format": "newsglobe",
+  "title_card": "Why did Wall Street just bet $10B on Jeff Bezos's rockets?",
+  "hook_type": "name_number",
+  "analysis_type": "scale",
+  "intro": {
+    "top": "Jeff Bezos",
+    "big": [
+      [
+        "$140BN",
+        "red"
+      ],
+      [
+        "ROCKETS",
+        "white"
+      ]
+    ],
+    "sub": "Wall Street just bought in",
+    "face": "Jeff Bezos",
+    "face_label": "Blue Origin founder"
+  },
+  "beats": [
+    {
+      "cam": [
+        -98,
+        39,
+        2.0
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "flag:us"
+        }
+      ],
+      "flags": [
+        "us"
+      ],
+      "face": "Jeff Bezos"
+    },
+    {
+      "at": "Wall",
+      "cam": [
+        -74.01,
+        40.71,
+        6
+      ],
+      "pins": [
+        {
+          "ll": [
+            -74.01,
+            40.71
+          ],
+          "label": "Wall Street",
+          "sub": "New York"
+        }
+      ],
+      "face": "Jeff Bezos"
+    },
+    {
+      "at": "founded",
+      "cam": [
+        -122.23,
+        47.39,
+        7
+      ],
+      "areas": [
+        {
+          "name": "Washington",
+          "fill": "red"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            -122.23,
+            47.39
+          ],
+          "label": "Blue Origin",
+          "sub": "Kent, Washington"
+        }
+      ],
+      "card": {
+        "source": "CNBC",
+        "date": "7 Dec 2026",
+        "headline": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+        "photo": "Jeff Bezos",
+        "label": "The founder"
+      }
+    },
+    {
+      "at": "selling",
+      "cam": [
+        -122.34,
+        47.62,
+        7
+      ],
+      "pins": [
+        {
+          "ll": [
+            -122.34,
+            47.62
+          ],
+          "label": "Amazon",
+          "sub": "Seattle"
+        },
+        {
+          "ll": [
+            -122.23,
+            47.39
+          ],
+          "label": "Blue Origin",
+          "sub": "Kent",
+          "side": "left"
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            -122.34,
+            47.62
+          ],
+          "to": [
+            -122.23,
+            47.39
+          ]
+        }
+      ],
+      "card": {
+        "source": "CNBC",
+        "date": "7 Dec 2026",
+        "headline": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+        "logo": "Amazon",
+        "label": "Paid for with Amazon stock"
+      }
+    },
+    {
+      "at": "outside",
+      "cam": [
+        -122.23,
+        47.39,
+        5
+      ],
+      "pins": [
+        {
+          "ll": [
+            -122.23,
+            47.39
+          ],
+          "label": "Blue Origin",
+          "sub": "first outside round"
+        }
+      ],
+      "card": {
+        "source": "TechCrunch",
+        "date": "7 Dec 2026",
+        "headline": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+        "number": "$10B",
+        "number_sub": "raised",
+        "label": "New money"
+      }
+    },
+    {
+      "at": "values",
+      "cam": [
+        -122.23,
+        47.39,
+        5
+      ],
+      "card": {
+        "source": "FT",
+        "date": "7 Dec 2026",
+        "headline": "Amazon backs founder Bezos’s Blue Origin at $140bn valuation",
+        "number": "$140bn",
+        "number_sub": "valuation",
+        "label": "What it's worth now"
+      }
+    },
+    {
+      "at": "Nvidia",
+      "cam": [
+        -121,
+        42,
+        4
+      ],
+      "pins": [
+        {
+          "ll": [
+            -121.96,
+            37.37
+          ],
+          "label": "Nvidia",
+          "sub": "Santa Clara"
+        },
+        {
+          "ll": [
+            -122.42,
+            37.77
+          ],
+          "label": "OpenAI",
+          "sub": "San Francisco",
+          "side": "left"
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            -121.96,
+            37.37
+          ],
+          "to": [
+            -122.23,
+            47.39
+          ]
+        },
+        {
+          "from": [
+            -122.42,
+            37.77
+          ],
+          "to": [
+            -122.23,
+            47.39
+          ]
+        }
+      ],
+      "card": {
+        "source": "TechCrunch",
+        "date": "7 Dec 2026",
+        "headline": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+        "logo": "Nvidia",
+        "label": "Who piled in"
+      }
+    },
+    {
+      "at": "backed",
+      "cam": [
+        -122.34,
+        47.62,
+        6
+      ],
+      "pins": [
+        {
+          "ll": [
+            -122.34,
+            47.62
+          ],
+          "label": "Amazon",
+          "sub": "backer"
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            -122.34,
+            47.62
+          ],
+          "to": [
+            -122.23,
+            47.39
+          ]
+        }
+      ],
+      "card": {
+        "source": "FT",
+        "date": "7 Dec 2026",
+        "headline": "Amazon backs founder Bezos’s Blue Origin at $140bn valuation",
+        "logo": "Amazon",
+        "label": "Amazon is in too"
+      }
+    },
+    {
+      "at": "dominance",
+      "cam": [
+        -110,
+        36,
+        2.6
+      ],
+      "pins": [
+        {
+          "ll": [
+            -97.16,
+            25.99
+          ],
+          "label": "SpaceX",
+          "sub": "Starbase, Texas"
+        },
+        {
+          "ll": [
+            -122.23,
+            47.39
+          ],
+          "label": "Blue Origin",
+          "sub": "Kent",
+          "side": "left"
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            -122.23,
+            47.39
+          ],
+          "to": [
+            -97.16,
+            25.99
+          ]
+        }
+      ],
+      "face": "Elon Musk",
+      "card": {
+        "source": "FT",
+        "date": "7 Dec 2026",
+        "headline": "Amazon backs founder Bezos’s Blue Origin at $140bn valuation",
+        "photo": "Elon Musk",
+        "label": "The rival"
+      }
+    },
+    {
+      "at": "picture",
+      "cam": [
+        -98,
+        39,
+        2.0
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "gold"
+        }
+      ],
+      "view": "$140bn: about $400 for every American."
+    },
+    {
+      "at": "merger",
+      "cam": [
+        -97.62,
+        30.22,
+        6
+      ],
+      "areas": [
+        {
+          "name": "Texas",
+          "fill": "red"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            -97.62,
+            30.22
+          ],
+          "label": "Tesla",
+          "sub": "Austin, Texas"
+        }
+      ],
+      "card": {
+        "source": "FT",
+        "date": "7 Dec 2026",
+        "headline": "Tesla and SpaceX end talks over blockbuster merger",
+        "logo": "Tesla",
+        "label": "Same day"
+      }
+    },
+    {
+      "at": "tracker",
+      "cam": [
+        -98,
+        39,
+        2.0
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "blue"
+        }
+      ],
+      "view": "Your tracker owns Amazon and Nvidia. They own Blue Origin."
+    },
+    {
+      "at": "cynical",
+      "cam": [
+        -122.23,
+        47.39,
+        6
+      ],
+      "face": "Jeff Bezos",
+      "view": "My view: even Bezos can't fund rockets alone."
+    },
+    {
+      "at": "bet",
+      "cam": [
+        -110,
+        36,
+        2.6
+      ],
+      "arcs": [
+        {
+          "from": [
+            -122.23,
+            47.39
+          ],
+          "to": [
+            -97.16,
+            25.99
+          ]
+        }
+      ],
+      "view": "This price becomes SpaceX's yardstick within a year."
+    },
+    {
+      "at": "owns",
+      "cam": [
+        -98,
+        39,
+        1.3
+      ],
+      "face": "Jeff Bezos",
+      "question": "Bezos or Musk: who owns the next decade of space?"
+    }
+  ],
+  "script": "Jeff Bezos just raised ten billion dollars for his rockets. Everyone said he'd lost the space race to Elon Musk. Wall Street disagrees. And your pension might already own a slice. Bezos founded Blue Origin back in two thousand. For twenty-six years he mostly paid for it by selling his Amazon shares. Not anymore. This is Blue Origin's first ever outside funding round. That values the rocket maker at roughly one hundred and forty billion dollars. Bezos and Coatue led it. Nvidia, OpenAI and big investment banks piled in. Amazon backed it too. The goal is blunt: challenge SpaceX's dominance of the launch market. Now picture the size. One hundred and forty billion is about four hundred dollars for every American. The new cash alone is about thirty dollars each. And it landed the same day Tesla and SpaceX ended their merger talks. Got a US index tracker in your pension? Then you own Amazon and Nvidia. Both now hold a piece of Blue Origin. So you're a tiny space investor, like it or not. Call me cynical, but the real story is Bezos finally sharing the bill. Even he can't fund rockets alone forever. My bet? Within a year, this price becomes the yardstick every SpaceX valuation gets measured against. I'm wrong if Blue Origin's launches keep slipping. Bezos or Musk: who owns the next decade of space?",
+  "visuals": [
+    {
+      "q": "Jeff Bezos",
+      "type": "person",
+      "at": "Jeff"
+    },
+    {
+      "q": "Elon Musk",
+      "type": "person",
+      "at": "Elon"
+    },
+    {
+      "q": "Blue Origin",
+      "type": "entity",
+      "at": "Blue"
+    },
+    {
+      "q": "Amazon",
+      "type": "entity",
+      "at": "Amazon"
+    },
+    {
+      "q": "Nvidia",
+      "type": "entity",
+      "at": "Nvidia"
+    },
+    {
+      "q": "SpaceX",
+      "type": "entity",
+      "at": "SpaceX's"
+    },
+    {
+      "q": "New Shepard rocket launch",
+      "type": "thing",
+      "at": "rockets"
+    }
+  ],
+  "punch": [
+    {
+      "at": "anymore",
+      "text": "NOT ANYMORE"
+    },
+    {
+      "at": "yardstick",
+      "text": "THE YARDSTICK"
+    }
+  ],
+  "yt_title": "Jeff Bezos just got Wall Street to pay for his rockets",
+  "caption": "Bezos stopped paying for Blue Origin alone. $10bn in, $140bn valuation, and your index fund is probably along for the ride.",
+  "description": "Blue Origin just took its first outside money, ten billion at around a $140bn valuation, with Amazon, Nvidia and OpenAI in on it.\nIf you hold a US tracker you're a tiny space investor now. Bezos or Musk, who wins the next decade?",
+  "hashtags": [
+    "jeffbezos",
+    "blueorigin",
+    "spacex",
+    "elonmusk",
+    "amazon",
+    "nvidia",
+    "space",
+    "business"
+  ]
+}
