@@ -1,0 +1,326 @@
+{
+ "id": "2b670a08f7cc",
+ "source": "The Guardian",
+ "headline": "Elon Musk’s Tesla and SpaceX end merger talks",
+ "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+ "format": "newsglobe",
+ "opener": "statement",
+ "length": 40,
+ "title_card": "Elon Musk's mega merger is dead, for now",
+ "hook_type": "contrarian",
+ "analysis_type": "myth",
+ "script": "Elon Musk's mega merger just died. And almost everyone is reading it wrong. Tesla and SpaceX told the stock exchange they were unable to reach agreement. Valuation was the sticking point. It was a three point five trillion dollar merger. Musk admitted shareholder approval was a high hurdle. Here's the myth. People think Tesla just lost its rockets. It didn't. Both companies are still listed, and Musk still runs both. The price died, not the plan. If you own a global tracker fund, you probably hold Tesla. Now Tesla must find growth alone, and your pension feels that. Honestly? I think this deal comes back once the price works for both sides. I'd be wrong if Musk starts selling one to fund the other. So, dead deal, or just a pause?",
+ "intro": {
+  "top": "Tesla + SpaceX",
+  "big": [
+   [
+    "MERGER",
+    "white"
+   ],
+   [
+    "OFF",
+    "red"
+   ]
+  ],
+  "sub": "Musk's two giants stay apart",
+  "face": "Elon Musk",
+  "face_label": "Runs both companies"
+ },
+ "punch": [
+  {
+   "at": "didn't.",
+   "text": "WRONG"
+  },
+  {
+   "at": "pause?",
+   "text": "OR A PAUSE?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Elon Musk",
+   "type": "person",
+   "at": "Elon"
+  },
+  {
+   "q": "Tesla",
+   "type": "entity",
+   "at": "Tesla"
+  },
+  {
+   "q": "SpaceX",
+   "type": "entity",
+   "at": "SpaceX"
+  },
+  {
+   "q": "New York Stock Exchange",
+   "type": "place",
+   "at": "exchange"
+  },
+  {
+   "q": "SpaceX Starship",
+   "type": "thing",
+   "at": "rockets."
+  },
+  {
+   "q": "Tesla Gigafactory Texas",
+   "type": "entity",
+   "at": "growth"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    -97.5,
+    31.0,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Elon Musk"
+  },
+  {
+   "at": "Tesla",
+   "cam": [
+    -97.4,
+    28.2,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.62,
+      30.22
+     ],
+     "label": "Tesla HQ",
+     "sub": "Austin, Texas"
+    },
+    {
+     "ll": [
+      -97.16,
+      25.99
+     ],
+     "label": "SpaceX Starbase",
+     "sub": "South Texas",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -97.62,
+      30.22
+     ],
+     "to": [
+      -97.16,
+      25.99
+     ]
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "7 Dec 2026",
+    "headline": "Elon Musk’s Tesla and SpaceX end merger talks",
+    "logo": "Tesla",
+    "label": "Talks ended"
+   }
+  },
+  {
+   "at": "Valuation",
+   "cam": [
+    -97.4,
+    28.2,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "7 Dec 2026",
+    "headline": "Tesla and SpaceX end talks over blockbuster merger",
+    "logo": "SpaceX",
+    "label": "Sticking point: valuation"
+   }
+  },
+  {
+   "at": "three",
+   "cam": [
+    -96.0,
+    38.5,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Wall Street",
+     "sub": "New York"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "7 Dec 2026",
+    "headline": "SpaceX-Tesla mega-merger is still more ‘when’ than ‘if’",
+    "number": "DIDN'T ADD UP",
+    "number_sub": "the merger maths",
+    "label": "The maths"
+   }
+  },
+  {
+   "at": "Musk",
+   "cam": [
+    -96.0,
+    38.5,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Elon Musk",
+   "card": {
+    "source": "The Verge",
+    "date": "7 Dec 2026",
+    "headline": "Tesla and SpaceX give up on their mega merger",
+    "photo": "Elon Musk",
+    "label": "'A high hurdle'"
+   }
+  },
+  {
+   "at": "myth.",
+   "cam": [
+    -97.16,
+    25.99,
+    8.0
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.16,
+      25.99
+     ],
+     "label": "Starbase",
+     "sub": "Still SpaceX's"
+    }
+   ],
+   "view": "Tesla didn't lose its rockets."
+  },
+  {
+   "at": "tracker",
+   "cam": [
+    -40.0,
+    45.0,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -74.01,
+      40.71
+     ],
+     "to": [
+      -0.13,
+      51.51
+     ]
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "7 Dec 2026",
+    "headline": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
+    "logo": "Tesla",
+    "label": "Your tracker holds it"
+   }
+  },
+  {
+   "at": "Honestly?",
+   "cam": [
+    -97.5,
+    31.0,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "red"
+    }
+   ],
+   "view": "My bet: this deal comes back."
+  },
+  {
+   "at": "dead",
+   "cam": [
+    -60.0,
+    40.0,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Elon Musk",
+   "question": "Dead deal, or just a pause?"
+  }
+ ],
+ "yt_title": "Elon Musk's Tesla and SpaceX merger is off, for now",
+ "caption": "Elon Musk's Tesla SpaceX merger is off. Everyone's calling it a loss for Tesla, I'm not so sure.",
+ "description": "Tesla and SpaceX have ended merger talks, with valuation the sticking point.\nBoth stay listed and Musk still runs both, so I reckon it's a pause. Dead deal or coming back?",
+ "hashtags": [
+  "elonmusk",
+  "tesla",
+  "spacex",
+  "merger",
+  "stocks",
+  "business",
+  "tech"
+ ]
+}
