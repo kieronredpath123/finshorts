@@ -1,0 +1,465 @@
+{
+ "id": "fc62cb2742f4",
+ "source": "The Guardian",
+ "headline": "New York Times sues Elon Musk’s AI company for copyright infringement",
+ "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+ "format": "newsglobe",
+ "title_card": "Why is the New York Times suing Elon Musk for billions?",
+ "hook_type": "name_number",
+ "analysis_type": "myth",
+ "script": "Elon Musk just got sued for billions. And the real target isn't really Musk. The New York Times is suing his AI company, now part of SpaceX. It says millions of its articles trained Grok without permission. Worse, it claims Grok recites Times content verbatim. The suit landed in a San Francisco federal court on Monday. It asks for billions of dollars in damages. Why would a chatbot copy a newspaper? Because AI learns by reading, and good journalism costs a lot to make. Most people assume this kills Grok. History says otherwise. Around two thousand, record labels went after Napster for free music. Napster lost and shut down. But the music didn't vanish. Apple and Spotify ended up paying for licences instead. The Times already sued OpenAI and Microsoft the same way. So this isn't a one-off. It's a pattern. SpaceX shares trade on the market now. A bill in the billions lands on its shareholders. If you hold a global tracker fund, that could quietly include you. Honestly? I don't think Grok gets switched off. My bet is a licence deal, like music got. The bigger cost is every AI company paying for words it used to take for free. That's the real target. Not Musk. Free training data. So, should AI pay for the news it reads, or not?",
+ "intro": {
+  "top": "Elon Musk vs NYT",
+  "big": [
+   [
+    "SUED",
+    "red"
+   ],
+   [
+    "FOR BILLIONS",
+    "white"
+   ]
+  ],
+  "sub": "Over Grok's training data",
+  "face": "Elon Musk",
+  "face_label": "Grok's owner"
+ },
+ "beats": [
+  {
+   "cam": [
+    -98,
+    38,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Elon Musk"
+  },
+  {
+   "at": "Times",
+   "cam": [
+    -74.0,
+    40.7,
+    8.0
+   ],
+   "areas": [
+    {
+     "name": "New York",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -73.99,
+      40.756
+     ],
+     "label": "New York Times",
+     "sub": "Manhattan"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "8 Dec 2026",
+    "headline": "New York Times sues Elon Musk’s AI company for copyright infringement",
+    "logo": "The New York Times",
+    "label": "The Times sues"
+   }
+  },
+  {
+   "at": "millions",
+   "cam": [
+    -74.0,
+    40.7,
+    8.0
+   ],
+   "areas": [
+    {
+     "name": "New York",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "8 Dec 2026",
+    "headline": "New York Times sues SpaceX over alleged Grok copyright breaches",
+    "logo": "xAI",
+    "label": "Trained Grok, it says"
+   }
+  },
+  {
+   "at": "recites",
+   "cam": [
+    -74.0,
+    40.7,
+    8.0
+   ],
+   "areas": [
+    {
+     "name": "New York",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "8 Dec 2026",
+    "headline": "New York Times sues Elon Musk’s AI company for copyright infringement",
+    "number": "VERBATIM",
+    "number_sub": "what the Times alleges",
+    "label": "The claim"
+   }
+  },
+  {
+   "at": "San",
+   "cam": [
+    -120.5,
+    37.5,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.417,
+      37.781
+     ],
+     "label": "Federal court",
+     "sub": "San Francisco"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -73.99,
+      40.756
+     ],
+     "to": [
+      -122.417,
+      37.781
+     ]
+    }
+   ]
+  },
+  {
+   "at": "billions",
+   "cam": [
+    -120.5,
+    37.5,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "8 Dec 2026",
+    "headline": "New York Times sues SpaceX over alleged Grok copyright breaches",
+    "number": "BILLIONS",
+    "number_sub": "in damages sought",
+    "label": "The ask"
+   }
+  },
+  {
+   "at": "chatbot",
+   "cam": [
+    -98,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "view": "AI reads. Writing costs money."
+  },
+  {
+   "at": "Napster",
+   "cam": [
+    -98,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "view": "Napster lost. Music got licensed."
+  },
+  {
+   "at": "OpenAI",
+   "cam": [
+    -110,
+    42,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    },
+    {
+     "name": "Washington",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.39,
+      37.76
+     ],
+     "label": "OpenAI",
+     "sub": "San Francisco"
+    },
+    {
+     "ll": [
+      -122.13,
+      47.64
+     ],
+     "label": "Microsoft",
+     "sub": "Redmond",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -73.99,
+      40.756
+     ],
+     "to": [
+      -122.39,
+      37.76
+     ]
+    },
+    {
+     "from": [
+      -73.99,
+      40.756
+     ],
+     "to": [
+      -122.13,
+      47.64
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "8 Dec 2026",
+    "headline": "New York Times sues SpaceX over alleged Grok copyright breaches",
+    "logo": "Microsoft",
+    "label": "Sued the same way"
+   }
+  },
+  {
+   "at": "SpaceX",
+   "cam": [
+    -97.3,
+    27.5,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.16,
+      25.99
+     ],
+     "label": "SpaceX Starbase",
+     "sub": "South Texas"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "8 Dec 2026",
+    "headline": "SpaceX shares jump 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
+    "logo": "SpaceX",
+    "label": "Shareholders pay"
+   }
+  },
+  {
+   "at": "tracker",
+   "cam": [
+    -40,
+    45,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -74.01,
+      40.71
+     ],
+     "to": [
+      -0.13,
+      51.51
+     ]
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "view": "Your tracker may own a slice."
+  },
+  {
+   "at": "Honestly?",
+   "cam": [
+    -98,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Elon Musk",
+   "view": "My bet: a licence deal, not a ban."
+  },
+  {
+   "at": "bigger",
+   "cam": [
+    -98,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "view": "Free training data is ending."
+  },
+  {
+   "at": "should",
+   "cam": [
+    -60,
+    40,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Elon Musk",
+   "question": "Should AI pay for the news it reads?"
+  }
+ ],
+ "punch": [
+  {
+   "at": "pattern.",
+   "text": "A PATTERN"
+  },
+  {
+   "at": "free.",
+   "text": "NOT FREE"
+  }
+ ],
+ "data": [
+  {
+   "at": "damages.",
+   "kind": "big",
+   "title": "Damages sought",
+   "items": [
+    {
+     "label": "New York Times",
+     "display": "BILLIONS"
+    }
+   ]
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Elon Musk",
+   "type": "person",
+   "at": "Elon"
+  },
+  {
+   "q": "The New York Times building",
+   "type": "entity",
+   "at": "Times"
+  },
+  {
+   "q": "SpaceX",
+   "type": "entity",
+   "at": "SpaceX."
+  },
+  {
+   "q": "Grok",
+   "type": "thing",
+   "at": "Grok"
+  },
+  {
+   "q": "San Francisco federal courthouse",
+   "type": "place",
+   "at": "San"
+  },
+  {
+   "q": "Napster logo",
+   "type": "thing",
+   "at": "Napster"
+  },
+  {
+   "q": "OpenAI",
+   "type": "entity",
+   "at": "OpenAI"
+  },
+  {
+   "q": "Microsoft",
+   "type": "entity",
+   "at": "Microsoft"
+  }
+ ],
+ "yt_title": "Elon Musk's Grok just got sued for billions by the NYT",
+ "caption": "The New York Times wants billions from Musk's AI company. Napster's been here before and it didn't end how you'd think.",
+ "description": "The New York Times is suing Musk's AI company, saying Grok was trained on millions of its articles and recites them word for word.\nMy guess is this ends in a licence deal, like music did after Napster. Should AI pay for the news it reads?",
+ "hashtags": [
+  "elonmusk",
+  "grok",
+  "newyorktimes",
+  "spacex",
+  "ai",
+  "copyright",
+  "tech",
+  "business"
+ ]
+}
