@@ -3960,8 +3960,19 @@
       "youtube"
     ],
     "request_id": "9352b7a3361b4bebbf982d268d2c0fe6",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "Gr9huCnTv_U",
+        "post_url": "https://www.youtube.com/watch?v=Gr9huCnTv_U",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-08T08:15:04.087Z"
+      }
+    ],
+    "checked_at": "2026-12-08T17:20:31+00:00"
   },
   "59d81ff55114": {
     "at": "2026-12-08T09:41:47+00:00",
@@ -3971,8 +3982,28 @@
       "tiktok"
     ],
     "request_id": "4e1e42818ce041ca9130566186e5c4c0",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "StQTEClNCEo",
+        "post_url": "https://www.youtube.com/watch?v=StQTEClNCEo",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-08T12:17:04.141Z"
+      },
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7716906175014505761",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7716906175014505761",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-08T12:18:25.222Z"
+      }
+    ],
+    "checked_at": "2026-12-08T17:20:31+00:00"
   },
   "920ba8f38b73": {
     "at": "2026-12-08T14:55:20+00:00",
@@ -3981,8 +4012,19 @@
       "youtube"
     ],
     "request_id": "c1a5b7eb33564221b355203f16fde72e",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "rz-lNs11Fm0",
+        "post_url": "https://www.youtube.com/watch?v=rz-lNs11Fm0",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-08T15:10:06.282Z"
+      }
+    ],
+    "checked_at": "2026-12-08T17:20:31+00:00"
   },
   "2b670a08f7cc": {
     "at": "2026-12-08T17:03:14+00:00",
