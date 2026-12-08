@@ -1,0 +1,719 @@
+{
+ "id": "59d81ff55114",
+ "source": "FT",
+ "headline": "Chinese smugglers reroute AI chips through Europe",
+ "summary": "US crackdown on illegal trading through south-east Asia has left Beijing's technology sector racing to shore up AI computing power",
+ "url": "https://www.ft.com/semiconductors",
+ "format": "newsglobe",
+ "slot_date": "2026-12-08",
+ "slot": 12,
+ "extra_headlines": [
+  "Chinese smugglers said to reroute Nvidia chips through Europe",
+  "China Bypasses Southeast Asia Crackdown, Smuggling Nvidia Chips Through Europe"
+ ],
+ "figures_source": [
+  "FT, 8 Dec 2026: Chinese smugglers reroute AI chips through Europe (Kieron's screenshot)",
+  "https://www.tradingview.com/news/seekingalpha:663e68b88094b:0-chinese-smugglers-said-to-reroute-nvidia-chips-through-europe/",
+  "https://news.sbs.co.kr/english/article.do?news_id=N1008883250",
+  "https://chipdispatch.com/articles/nvidia-ai-chip-smuggling-routes-shift-from-asia-to-europe"
+ ],
+ "photos": {
+  "Xi Jinping": [
+   "Xi Jinping - 2026 (55063342986) (cropped).jpg"
+  ]
+ },
+ "title_card": "Why are China's smuggled AI chips now coming through Europe?",
+ "yt_title": "Xi Jinping's China: AI chip smugglers move to Europe",
+ "hook_type": "question",
+ "analysis_type": "myth",
+ "script": "Xi Jinping wants China to win the AI race, so why are its smuggled chips now coming from Europe? The Financial Times reports Chinese smugglers are rerouting Nvidia AI chips through buyers in Britain, France, Germany and Denmark. From Europe the chips go to Hong Kong, then into mainland China. It started late last year. Why Europe? America cracked down on the old route through south-east Asia, where whole AI servers arrived ready to plug in. Orders from Europe reportedly face less scrutiny. But this route carries single chips that must be rebuilt by hand, so it's smaller and slower. The squeeze is already showing. Prices of some high-end chips in China have doubled in six months. And here's the twist: Beijing itself has restricted imports of Nvidia's H200, pushing its firms toward Huawei instead. Centuries ago, the Silk Road carried China's silk west, overland, through Central Asia to Europe. Today the most wanted cargo flows the other way. Most people assume a chip ban works like a wall. I think that's a myth. Bans rarely stop determined buyers. They make every chip slower and dearer, so it's a tax on China's AI race, not a wall. If you hold an S&P 500 tracker, Nvidia is one of its biggest weights, so every new crackdown on these leaks touches your pension. So do chip bans actually work, yes or no?",
+ "caption": "The smuggling route moved from south-east Asia to Europe. I think chip bans work more like a tax than a wall.",
+ "description": "The FT reports Chinese smugglers now buy Nvidia AI chips through the UK, France, Germany and Denmark, then move them via Hong Kong into mainland China, after the US cracked down on routes through south-east Asia.\nThe exact path from Europe to Hong Kong isn't reported, so the route on the map is illustrative. The Silk Road part is history, not the smuggling route.\nDo chip bans actually work? Yes or no?\nSources: Financial Times, Seeking Alpha, SBS. Globe imagery: Solar System Scope (CC BY 4.0).",
+ "hashtags": [
+  "xijinping",
+  "china",
+  "nvidia",
+  "aichips",
+  "silkroad",
+  "geopolitics",
+  "stocks",
+  "worldnews"
+ ],
+ "intro": {
+  "top": "Chinese smugglers, Europe",
+  "big": [
+   [
+    "AI CHIP",
+    "red"
+   ],
+   [
+    "ROUTE",
+    "white"
+   ]
+  ],
+  "sub": "Europe to China",
+  "face": "Xi Jinping",
+  "face_label": "China's leader"
+ },
+ "punch": [
+  {
+   "at": "twist:",
+   "text": "THE TWIST"
+  },
+  {
+   "at": "wall.",
+   "text": "NOT A WALL"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    105,
+    35,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "face": "Xi Jinping"
+  },
+  {
+   "at": "Financial",
+   "cam": [
+    8,
+    51,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "gold"
+    },
+    {
+     "name": "Denmark",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "Britain",
+     "side": "left"
+    },
+    {
+     "ll": [
+      2.35,
+      48.86
+     ],
+     "label": "France",
+     "side": "left",
+     "at": "France,"
+    },
+    {
+     "ll": [
+      13.4,
+      52.52
+     ],
+     "label": "Germany",
+     "at": "Germany"
+    },
+    {
+     "ll": [
+      12.57,
+      55.68
+     ],
+     "label": "Denmark",
+     "at": "Denmark."
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "headline": "Chinese smugglers reroute AI chips through Europe",
+    "date": "8 Dec 2026",
+    "logo": "Nvidia",
+    "label": "Bought in Europe"
+   }
+  },
+  {
+   "at": "Hong",
+   "cam": [
+    60,
+    42,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "gold"
+    },
+    {
+     "name": "Denmark",
+     "fill": "red"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "Hong Kong",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "uk",
+    "cn"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.13,
+      51.51
+     ],
+     "to": [
+      114.17,
+      22.32
+     ]
+    },
+    {
+     "from": [
+      2.35,
+      48.86
+     ],
+     "to": [
+      114.17,
+      22.32
+     ]
+    },
+    {
+     "from": [
+      13.4,
+      52.52
+     ],
+     "to": [
+      114.17,
+      22.32
+     ]
+    },
+    {
+     "from": [
+      12.57,
+      55.68
+     ],
+     "to": [
+      114.17,
+      22.32
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      114.17,
+      22.32
+     ],
+     "label": "Hong Kong",
+     "sub": "Route shown is illustrative"
+    }
+   ]
+  },
+  {
+   "at": "mainland",
+   "cam": [
+    114.1,
+    22.6,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "Hong Kong",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      114.17,
+      22.32
+     ],
+     "to": [
+      113.3,
+      23.13
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      114.17,
+      22.32
+     ],
+     "label": "Hong Kong",
+     "sub": "Warehouses"
+    },
+    {
+     "ll": [
+      113.3,
+      23.13
+     ],
+     "label": "Mainland China",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "Seeking Alpha",
+    "headline": "Chinese smugglers said to reroute Nvidia chips through Europe",
+    "date": "8 Dec 2026",
+    "number": "LATE 2025",
+    "number_sub": "and growing since",
+    "label": "When it started"
+   }
+  },
+  {
+   "at": "America",
+   "cam": [
+    -77.04,
+    38.9,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "Export controls"
+    }
+   ]
+  },
+  {
+   "at": "south-east",
+   "cam": [
+    106,
+    2,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Singapore",
+     "fill": "red"
+    },
+    {
+     "name": "Malaysia",
+     "fill": "red"
+    },
+    {
+     "name": "Indonesia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      103.82,
+      1.35
+     ],
+     "label": "South-east Asia",
+     "sub": "Old route, now watched"
+    }
+   ],
+   "card": {
+    "source": "SBS",
+    "headline": "China Bypasses Southeast Asia Crackdown, Smuggling Nvidia Chips Through Europe",
+    "date": "8 Dec 2026",
+    "number": "SERVERS",
+    "number_sub": "came in ready to plug in",
+    "label": "The old route"
+   }
+  },
+  {
+   "at": "scrutiny.",
+   "cam": [
+    8,
+    51,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "gold"
+    },
+    {
+     "name": "Denmark",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "headline": "Chinese smugglers reroute AI chips through Europe",
+    "date": "8 Dec 2026",
+    "number": "LESS CHECKS",
+    "number_sub": "on European orders",
+    "label": "Why Europe"
+   }
+  },
+  {
+   "at": "single",
+   "cam": [
+    8,
+    51,
+    3.2
+   ],
+   "card": {
+    "source": "SBS",
+    "headline": "China Bypasses Southeast Asia Crackdown, Smuggling Nvidia Chips Through Europe",
+    "date": "8 Dec 2026",
+    "number": "1 CHIP",
+    "number_sub": "at a time, rebuilt by hand",
+    "label": "Smaller, slower"
+   }
+  },
+  {
+   "at": "Prices",
+   "cam": [
+    110,
+    32,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "card": {
+    "source": "Seeking Alpha",
+    "headline": "Chinese smugglers said to reroute Nvidia chips through Europe",
+    "date": "8 Dec 2026",
+    "number": "2x",
+    "number_sub": "some chip prices, 6 months",
+    "label": "Inside China"
+   }
+  },
+  {
+   "at": "Beijing",
+   "cam": [
+    116.4,
+    39.9,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Beijing",
+     "sub": "Curbs H200 imports"
+    },
+    {
+     "ll": [
+      114.06,
+      22.54
+     ],
+     "label": "Huawei",
+     "sub": "Shenzhen",
+     "at": "Huawei"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "headline": "Chinese smugglers reroute AI chips through Europe",
+    "date": "8 Dec 2026",
+    "photo": "Xi Jinping",
+    "label": "Buy Chinese chips"
+   }
+  },
+  {
+   "at": "Silk",
+   "cam": [
+    60,
+    40,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "Kazakhstan",
+     "fill": "gold"
+    },
+    {
+     "name": "Uzbekistan",
+     "fill": "gold"
+    },
+    {
+     "name": "Turkey",
+     "fill": "gold"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      108.94,
+      34.34
+     ],
+     "to": [
+      66.97,
+      39.65
+     ]
+    },
+    {
+     "from": [
+      66.97,
+      39.65
+     ],
+     "to": [
+      28.98,
+      41.01
+     ]
+    },
+    {
+     "from": [
+      28.98,
+      41.01
+     ],
+     "to": [
+      12.33,
+      45.44
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      108.94,
+      34.34
+     ],
+     "label": "Xi'an",
+     "sub": "Silk Road start"
+    },
+    {
+     "ll": [
+      66.97,
+      39.65
+     ],
+     "label": "Samarkand",
+     "at": "Central"
+    },
+    {
+     "ll": [
+      12.33,
+      45.44
+     ],
+     "label": "Venice",
+     "side": "left",
+     "at": "Europe."
+    }
+   ],
+   "view": "The old Silk Road ran west."
+  },
+  {
+   "at": "Today",
+   "cam": [
+    60,
+    42,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "gold"
+    },
+    {
+     "name": "Denmark",
+     "fill": "red"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.13,
+      51.51
+     ],
+     "to": [
+      114.17,
+      22.32
+     ]
+    },
+    {
+     "from": [
+      13.4,
+      52.52
+     ],
+     "to": [
+      114.17,
+      22.32
+     ]
+    }
+   ],
+   "view": "Now chips flow east."
+  },
+  {
+   "at": "Most",
+   "cam": [
+    105,
+    35,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "face": "Xi Jinping",
+   "view": "Myth: a chip ban is a wall."
+  },
+  {
+   "at": "dearer,",
+   "cam": [
+    105,
+    35,
+    2.0
+   ],
+   "view": "My view: a tax, not a wall."
+  },
+  {
+   "at": "S&P",
+   "cam": [
+    -97,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -121.96,
+      37.35
+     ],
+     "label": "Nvidia",
+     "sub": "Santa Clara"
+    }
+   ],
+   "view": "Your pension owns this fight."
+  },
+  {
+   "at": "So",
+   "cam": [
+    60,
+    40,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "gold"
+    },
+    {
+     "name": "Denmark",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "face": "Xi Jinping",
+   "question": "Do chip bans work? Yes or no."
+  }
+ ]
+}
