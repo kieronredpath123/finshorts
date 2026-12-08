@@ -1,1 +1,401 @@
-{"slot_date": "2026-12-08", "slot": 23}
+{
+ "source": "FT",
+ "headline": "Nato countries can withstand Russian air strikes for just a week, Estonia warns",
+ "url": "https://www.ft.com/nato",
+ "format": "newsglobe",
+ "slot_date": "2026-12-08",
+ "extra_headlines": [
+  "Estonia weighs buying light jet aircraft to shoot down Russian jet-powered drones"
+ ],
+ "figures_source": [
+  "FT, 8 Dec 2026, Charles Clover: Nato countries can withstand Russian air strikes for just a week, Estonia warns (Kieron's screenshot; standfirst: Defence minister Martin Herem says shooting drones with anti-aircraft missiles is not economical; caption: Estonia's defence minister said there was an urgent need to develop cheaper alternatives to conventional air-defence systems currently being deployed to take down drones)",
+  "https://www.defensenews.com/global/europe/2026/10/14/estonia-weighs-buying-light-jet-aircraft-to-shoot-down-russian-jet-powered-drones/ (Herem floated light jets after meeting Zelenskyy in Kyiv; also computer-controlled cannons, heavy machine guns, jet-powered interceptor drones; Ukraine intercepted about 40% of jet-powered drones in July and 60% in August; jet drones fired at Ukraine rose from a few hundred to several thousands a month; speed more than 400 km/h; no Baltic state has its own fighter fleet; allied jets shot down drones over Latvia in June and Lithuania on Sept. 15; Latvia plans a wall of drones on its eastern border; NATO planners say heavy fighters against small drones are disproportionately expensive)"
+ ],
+ "id": "e5t0n1a8airt",
+ "slot": 23,
+ "length": 60,
+ "opener": "statement",
+ "title_card": "Estonia says Nato can only hold off Putin for a week",
+ "yt_title": "Nato has a week of air defence, says Estonia",
+ "hook_type": "consequence",
+ "analysis_type": "follow_money",
+ "script": "Nato can only hold off Putin's air strikes for a week. That's Estonia's warning, and fixing it will cost someone a fortune. Martin Herem, Estonia's defence minister, says firing anti-aircraft missiles at drones isn't economical. Russia now fires several thousand jet-powered drones at Ukraine a month. Up from a few hundred. They fly at over four hundred kilometres an hour. And no Baltic state even has its own fighter jets. Allied jets downed drones over Latvia in June and Lithuania in September. So follow the money. First loser: whoever pays for the missiles. A missile that can cost millions, fired at a drone worth a fraction of that. That's Nato's taxpayers. That's you. Second loser: anyone who only sells premium missiles. Estonia says there's an urgent need for cheaper alternatives. The winners? Whoever builds cheap drone killers. Herem is looking at light jets, computer-controlled cannons, heavy machine guns and interceptor drones. Latvia wants a wall of drones along its eastern border. Ukraine already downs about sixty percent of these drones, so it's learning fast. Honestly, I think the cheapest defence wins this decade, not the fanciest. And the companies that crack it could end up in your pension fund. Would you rather pay for missiles or for drone killers?",
+ "caption": "Every drone Nato shoots down with a missile is a terrible trade. Estonia just said the quiet part out loud.",
+ "description": "Estonia's defence minister says Nato could only withstand Russian air strikes for a week, and missiles against drones aren't economical.\nSomeone makes a lot of money from the cheap fix. Missiles or drone killers, what would you fund?",
+ "hashtags": [
+  "putin",
+  "nato",
+  "estonia",
+  "drones",
+  "defence",
+  "worldnews",
+  "geopolitics"
+ ],
+ "intro": {
+  "top": "Estonia's warning",
+  "big": [
+   [
+    "1 WEEK",
+    "red"
+   ],
+   [
+    "OF DEFENCE",
+    "white"
+   ]
+  ],
+  "sub": "Nato vs Russian air strikes",
+  "face": "Vladimir Putin",
+  "face_label": "Russia's president"
+ },
+ "punch": [
+  {
+   "at": "you.",
+   "text": "THAT'S YOU"
+  },
+  {
+   "at": "winners?",
+   "text": "THE WINNERS"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Vladimir Putin",
+   "type": "person",
+   "at": "Putin's"
+  },
+  {
+   "q": "Tallinn",
+   "type": "place",
+   "at": "Estonia's"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    28,
+    57,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Estonia",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "card": {
+    "source": "FT",
+    "date": "8 Dec 2026",
+    "headline": "Nato countries can withstand Russian air strikes for just a week, Estonia warns",
+    "number": "1 WEEK",
+    "number_sub": "Nato's air defence",
+    "label": "Estonia warns"
+   }
+  },
+  {
+   "at": "Martin",
+   "cam": [
+    24.75,
+    59.44,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "Estonia",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      24.75,
+      59.44
+     ],
+     "label": "Tallinn",
+     "sub": "Estonia's defence ministry"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "8 Dec 2026",
+    "headline": "Nato countries can withstand Russian air strikes for just a week, Estonia warns",
+    "number": "NOT ECONOMICAL",
+    "number_sub": "missiles vs drones",
+    "label": "Martin Herem"
+   }
+  },
+  {
+   "at": "Ukraine",
+   "cam": [
+    33,
+    50,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.76
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    },
+    {
+     "from": [
+      39.2,
+      51.7
+     ],
+     "to": [
+      30.6,
+      50.4
+     ]
+    }
+   ],
+   "card": {
+    "source": "Defense News",
+    "date": "14 Oct 2026",
+    "headline": "Estonia weighs buying light jet aircraft to shoot down Russian jet-powered drones",
+    "number": "THOUSANDS",
+    "number_sub": "jet drones a month",
+    "label": "Up from hundreds"
+   }
+  },
+  {
+   "at": "four",
+   "cam": [
+    33,
+    50,
+    3.6
+   ],
+   "card": {
+    "source": "Defense News",
+    "date": "14 Oct 2026",
+    "headline": "Estonia weighs buying light jet aircraft to shoot down Russian jet-powered drones",
+    "number": "400 km/h",
+    "number_sub": "jet drone speed",
+    "label": "Hard to catch"
+   }
+  },
+  {
+   "at": "Baltic",
+   "cam": [
+    24.5,
+    56.5,
+    4.4
+   ],
+   "areas": [
+    {
+     "name": "Estonia",
+     "fill": "blue"
+    },
+    {
+     "name": "Latvia",
+     "fill": "blue"
+    },
+    {
+     "name": "Lithuania",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      24.1,
+      56.95
+     ],
+     "label": "Latvia",
+     "sub": "Drone downed, June"
+    },
+    {
+     "ll": [
+      25.28,
+      54.69
+     ],
+     "label": "Lithuania",
+     "sub": "Drone downed, Sept",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "Defense News",
+    "date": "14 Oct 2026",
+    "headline": "Estonia weighs buying light jet aircraft to shoot down Russian jet-powered drones",
+    "number": "NO JETS",
+    "number_sub": "no Baltic fighter fleet",
+    "label": "Borrowed protection"
+   }
+  },
+  {
+   "at": "follow",
+   "cam": [
+    15,
+    52,
+    2.2
+   ],
+   "view": "Follow the money: who pays, who profits."
+  },
+  {
+   "at": "millions,",
+   "cam": [
+    15,
+    52,
+    2.2
+   ],
+   "view": "Pricey missile, cheap drone. Taxpayers lose."
+  },
+  {
+   "at": "Second",
+   "cam": [
+    24.75,
+    59.44,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "Estonia",
+     "fill": "blue"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "8 Dec 2026",
+    "headline": "Nato countries can withstand Russian air strikes for just a week, Estonia warns",
+    "number": "CHEAPER",
+    "number_sub": "alternatives needed",
+    "label": "Urgent, says Herem"
+   }
+  },
+  {
+   "at": "winners?",
+   "cam": [
+    24.75,
+    59.44,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "Estonia",
+     "fill": "blue"
+    }
+   ],
+   "card": {
+    "source": "Defense News",
+    "date": "14 Oct 2026",
+    "headline": "Estonia weighs buying light jet aircraft to shoot down Russian jet-powered drones",
+    "number": "LIGHT JETS",
+    "number_sub": "+ cannons + interceptors",
+    "label": "Estonia's shopping list"
+   }
+  },
+  {
+   "at": "Latvia",
+   "cam": [
+    27.6,
+    56.8,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Latvia",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      27.9,
+      56.6
+     ],
+     "label": "Wall of drones",
+     "sub": "Latvia's eastern border"
+    }
+   ],
+   "card": {
+    "source": "Defense News",
+    "date": "14 Oct 2026",
+    "headline": "Estonia weighs buying light jet aircraft to shoot down Russian jet-powered drones",
+    "number": "WALL OF DRONES",
+    "number_sub": "radars + interceptors",
+    "label": "Latvia's plan"
+   }
+  },
+  {
+   "at": "sixty",
+   "cam": [
+    31,
+    49,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "card": {
+    "source": "Defense News",
+    "date": "14 Oct 2026",
+    "headline": "Estonia weighs buying light jet aircraft to shoot down Russian jet-powered drones",
+    "number": "60%",
+    "number_sub": "downed in August",
+    "label": "Ukraine's hit rate"
+   }
+  },
+  {
+   "at": "Honestly,",
+   "cam": [
+    15,
+    52,
+    2.2
+   ],
+   "view": "My view: the cheapest defence wins this decade."
+  },
+  {
+   "at": "Would",
+   "cam": [
+    28,
+    57,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Estonia",
+     "fill": "blue"
+    }
+   ],
+   "face": "Vladimir Putin",
+   "question": "Missiles or drone killers?"
+  }
+ ]
+}
