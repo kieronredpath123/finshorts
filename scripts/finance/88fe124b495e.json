@@ -1,0 +1,464 @@
+{
+  "id": "88fe124b495e",
+  "source": "CNBC",
+  "headline": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+  "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+  "format": "newsglobe",
+  "title_card": "Trump wants rate cuts. Why is the Fed about to hike?",
+  "hook_type": "you",
+  "analysis_type": "prediction",
+  "intro": {
+    "top": "Donald Trump",
+    "big": [
+      [
+        "CUT",
+        "red"
+      ],
+      [
+        "vs HIKE",
+        "white"
+      ]
+    ],
+    "sub": "The White House leans on the Fed",
+    "face": "Donald Trump",
+    "face_label": "Demands rate cuts"
+  },
+  "beats": [
+    {
+      "cam": [
+        -77.0365,
+        38.8977,
+        7
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "flag:us"
+        }
+      ],
+      "flags": [
+        "us"
+      ],
+      "face": "Donald Trump",
+      "pins": [
+        {
+          "ll": [
+            -77.0365,
+            38.8977
+          ],
+          "label": "White House",
+          "sub": "Washington"
+        }
+      ]
+    },
+    {
+      "at": "opposite",
+      "cam": [
+        -77.0459,
+        38.8928,
+        8
+      ],
+      "pins": [
+        {
+          "ll": [
+            -77.0459,
+            38.8928
+          ],
+          "label": "Federal Reserve",
+          "sub": "decides today"
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            -77.0365,
+            38.8977
+          ],
+          "to": [
+            -77.0459,
+            38.8928
+          ]
+        }
+      ],
+      "face": "Kevin Warsh"
+    },
+    {
+      "at": "aide",
+      "cam": [
+        -77.0365,
+        38.8977,
+        8
+      ],
+      "pins": [
+        {
+          "ll": [
+            -77.0365,
+            38.8977
+          ],
+          "label": "White House",
+          "sub": "the email came from here"
+        }
+      ],
+      "card": {
+        "source": "CNBC",
+        "date": "9 Dec 2026",
+        "headline": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+        "photo": "Donald Trump",
+        "label": "The email"
+      }
+    },
+    {
+      "at": "governors",
+      "cam": [
+        -77.0459,
+        38.8928,
+        8
+      ],
+      "arcs": [
+        {
+          "from": [
+            -77.0365,
+            38.8977
+          ],
+          "to": [
+            -77.0459,
+            38.8928
+          ]
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            -77.0459,
+            38.8928
+          ],
+          "label": "Fed governors",
+          "sub": "Eccles Building"
+        }
+      ],
+      "card": {
+        "source": "CNBC",
+        "date": "9 Dec 2026",
+        "headline": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+        "number": "CUT RATES",
+        "number_sub": "the demand",
+        "label": "Sent to the Fed board"
+      }
+    },
+    {
+      "at": "sway",
+      "cam": [
+        -77.0365,
+        38.8977,
+        6
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "red"
+        }
+      ],
+      "view": "This is pressure, not a polite suggestion."
+    },
+    {
+      "at": "catch",
+      "cam": [
+        -77.0459,
+        38.8928,
+        8
+      ],
+      "pins": [
+        {
+          "ll": [
+            -77.0459,
+            38.8928
+          ],
+          "label": "Federal Reserve",
+          "sub": "December meeting"
+        }
+      ],
+      "card": {
+        "source": "CNBC",
+        "date": "7 Dec 2026",
+        "headline": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+        "number": "QUARTER POINT",
+        "number_sub": "expected hike today",
+        "label": "The opposite"
+      }
+    },
+    {
+      "at": "survey",
+      "cam": [
+        -77.0459,
+        38.8928,
+        7
+      ],
+      "face": "Kevin Warsh",
+      "card": {
+        "source": "CNBC",
+        "date": "8 Dec 2026",
+        "headline": "Fed survey: After a December hike, inflation worries point to another one by spring",
+        "photo": "Kevin Warsh",
+        "label": "Another hike by spring?"
+      }
+    },
+    {
+      "at": "seventies",
+      "cam": [
+        -77.0365,
+        38.8977,
+        5
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "flag:us"
+        }
+      ],
+      "face": "Richard Nixon",
+      "pins": [
+        {
+          "ll": [
+            -77.0365,
+            38.8977
+          ],
+          "label": "Nixon's White House",
+          "sub": "1970s"
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            -77.0365,
+            38.8977
+          ],
+          "to": [
+            -77.0459,
+            38.8928
+          ]
+        }
+      ]
+    },
+    {
+      "at": "Inflation",
+      "cam": [
+        -98,
+        39,
+        2
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "red"
+        }
+      ],
+      "view": "Last time a president won this fight, inflation won too."
+    },
+    {
+      "at": "markets",
+      "cam": [
+        -74.011,
+        40.706,
+        8
+      ],
+      "pins": [
+        {
+          "ll": [
+            -74.011,
+            40.706
+          ],
+          "label": "Wall Street",
+          "sub": "bond traders"
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            -77.0459,
+            38.8928
+          ],
+          "to": [
+            -74.011,
+            40.706
+          ]
+        }
+      ]
+    },
+    {
+      "at": "mortgage",
+      "cam": [
+        -98,
+        39,
+        2
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "gold"
+        }
+      ],
+      "view": "Pressure for cheap money can make your mortgage dearer."
+    },
+    {
+      "at": "traders",
+      "cam": [
+        -74.011,
+        40.706,
+        8
+      ],
+      "pins": [
+        {
+          "ll": [
+            -74.011,
+            40.706
+          ],
+          "label": "Wall Street",
+          "sub": "moving into bonds"
+        }
+      ],
+      "card": {
+        "source": "CNBC",
+        "date": "8 Dec 2026",
+        "headline": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
+        "number": "5%",
+        "number_sub": "on bonds",
+        "label": "Where money is hiding"
+      }
+    },
+    {
+      "at": "Honestly",
+      "cam": [
+        -77.0459,
+        38.8928,
+        7
+      ],
+      "face": "Kevin Warsh",
+      "view": "My view: Warsh hikes today and holds the line."
+    },
+    {
+      "at": "wrong",
+      "cam": [
+        -77.0459,
+        38.8928,
+        8
+      ],
+      "pins": [
+        {
+          "ll": [
+            -77.0459,
+            38.8928
+          ],
+          "label": "Federal Reserve",
+          "sub": "watch for a surprise skip"
+        }
+      ],
+      "view": "Wrong if the Fed skips the hike with no clear reason."
+    },
+    {
+      "at": "president,",
+      "cam": [
+        -77.04,
+        38.9,
+        5
+      ],
+      "face": "Donald Trump",
+      "arcs": [
+        {
+          "from": [
+            -77.0365,
+            38.8977
+          ],
+          "to": [
+            -77.0459,
+            38.8928
+          ]
+        }
+      ],
+      "question": "Who should set your rate: the president or the Fed?"
+    }
+  ],
+  "script": "Donald Trump wants your loans cheaper. Today he'll probably get the opposite. And the bill for that fight could land on you. A Trump aide, Natalie Harp, emailed Fed board members demanding interest-rate cuts. That email carried the president's views straight to the governors. It shows him escalating efforts to sway the central bank. Here's the catch. The Fed is widely expected to raise rates today, by a quarter point. And a survey of forecasters points to another hike by spring. They think Kevin Warsh faces inflation broader than energy. This has happened before. In the seventies, Richard Nixon leaned hard on Fed chair Arthur Burns to keep money cheap. Burns gave way. Inflation then ran hot for years, and the cure was brutal rates. That's why markets hate a leaned-on central bank. Lenders stop trusting it, and charge more to lend. So pressure meant to lower rates can push long-term borrowing costs up. That's your mortgage and your car loan. Some traders are locking in five percent on bonds. Honestly? I think Warsh hikes today and holds the line. Backing down after a White House email would cost him too much trust. I'd be wrong if the Fed skips this hike with no clear reason. Then the pressure worked, and bond markets will notice fast. So who should set your interest rate? The president, or the Fed?",
+  "visuals": [
+    {
+      "q": "Donald Trump",
+      "type": "person",
+      "at": "Donald"
+    },
+    {
+      "q": "Federal Reserve Eccles Building",
+      "type": "gov",
+      "at": "Fed"
+    },
+    {
+      "q": "Kevin Warsh",
+      "type": "person",
+      "at": "Warsh"
+    },
+    {
+      "q": "Richard Nixon",
+      "type": "person",
+      "at": "Nixon"
+    },
+    {
+      "q": "Arthur Burns",
+      "type": "person",
+      "at": "Burns"
+    },
+    {
+      "q": "Wall Street sign New York",
+      "type": "place",
+      "at": "markets"
+    },
+    {
+      "q": "house keys sold sign",
+      "type": "thing",
+      "at": "mortgage"
+    }
+  ],
+  "data": [
+    {
+      "at": "quarter",
+      "kind": "big",
+      "title": "Expected Fed move today",
+      "items": [
+        {
+          "label": "rate hike",
+          "display": "QUARTER POINT"
+        }
+      ]
+    },
+    {
+      "at": "five",
+      "kind": "big",
+      "title": "What bond buyers are locking in",
+      "items": [
+        {
+          "label": "yield",
+          "display": "5%"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "catch",
+      "text": "THE CATCH"
+    },
+    {
+      "at": "brutal",
+      "text": "BRUTAL"
+    }
+  ],
+  "yt_title": "Trump demanded rate cuts. The Fed is about to hike",
+  "caption": "Trump's aide emailed the Fed demanding rate cuts. The Fed's expected to hike today anyway. Who blinks?",
+  "description": "A Trump aide emailed Fed governors demanding rate cuts, days before the Fed is expected to raise rates by a quarter point.\nLast time a president leaned this hard on the Fed it was Nixon, and that didn't end well for anyone's mortgage. Who should set rates, the president or the Fed?",
+  "hashtags": [
+    "donaldtrump",
+    "federalreserve",
+    "interestrates",
+    "kevinwarsh",
+    "mortgage",
+    "inflation",
+    "stocks"
+  ]
+}
