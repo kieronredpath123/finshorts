@@ -235,6 +235,10 @@ def check_scenes(sc, ch, low):
     return errors, warns
 
 
+FIRST_CUT_WORD = 10        # beat 2 must start by this spoken word (~3s at the fast-pace voice, ~3.4 words a second)
+FIRST_SENTENCE_MAX = 10
+
+
 def check_beats(sc, ch, low):
     """News-globe style (default since 2 Dec 2026, Kieron: "Try make the videos like this. It looks much better")."""
     errors, warns = [], []
@@ -269,7 +273,7 @@ def check_beats(sc, ch, low):
     known_c = {canon(h) for h in known if h}
     cand = next((c for c in read_json(state_dir(ch) / "candidates.json", []) if c.get("id") == sc.get("id")), None)
     src = f"{sc.get('headline', '')} {sc.get('summary', '')} " + (f"{cand.get('headline', '')} {cand.get('summary', '')}" if cand else "")
-    pos, cams = 0, set()
+    pos, cams, first_cut = 0, set(), None
     for k, b in enumerate(beats):
         tag = f"beat {k + 1}"
         if not isinstance(b, dict):
@@ -283,6 +287,8 @@ def check_beats(sc, ch, low):
                 errors.append(f"{tag}: `at` word \"{b['at']}\" isn't spoken after the previous beat's word")
             else:
                 pos = j + 1
+                if k == 1:
+                    first_cut = j
         cam = b.get("cam")
         if cam is not None:
             ok = isinstance(cam, list) and len(cam) == 3 and all(isinstance(v, (int, float)) for v in cam)
@@ -321,6 +327,19 @@ def check_beats(sc, ch, low):
                     errors.append(f"{tag}: number \"{card['number']}\" isn't in the story's headline/summary or the card's headline")
     if len(cams) < 3:
         warns.append(f"only {len(cams)} different camera positions; fly to each place the narration names")
+    # TikTok first 3 seconds (3 Dec 2026, TikTok stats since 25 Nov: 31% of viewers gone by second 1, 49% by second 2,
+    # 61% by second 3, and every video stalls near 190 views). The title frame must give way to the first fly-to by
+    # about second 3, and the first sentence must land the stakes fast. Hard rule on TikTok-only videos, advice elsewhere.
+    # Kieron 9 Dec: "merge only for TikTok": videos YouTube also gets are left as they were (no warning either).
+    tiktok_only = sc.get("opener") == "statement" or sc.get("length") in (40, 60)
+    rule = errors if tiktok_only else []
+    if first_cut is not None and first_cut >= FIRST_CUT_WORD:
+        rule.append(f"beat 2 starts on spoken word {first_cut + 1}; start it by word {FIRST_CUT_WORD} (~3 seconds) so "
+                    "the title frame gives way to the first fly-to before viewers swipe (SCRIPT_GUIDE.md \"TikTok first 3 seconds\")")
+    first = re.split(r"(?<=[.!?])\s", low.strip(), maxsplit=1)[0] if low.strip() else ""
+    if len(first.split()) > FIRST_SENTENCE_MAX:
+        rule.append(f"first sentence is {len(first.split())} words; keep it to {FIRST_SENTENCE_MAX} or fewer: name + "
+                    "what happened + the stakes (SCRIPT_GUIDE.md \"TikTok first 3 seconds\")")
     return errors, warns
 
 

@@ -664,6 +664,9 @@ class NewsGlobe:
         self.words, self.dur, self.photos = words, dur, photos
         self.intro = sc.get("intro") or {}
         self.title = sc.get("title_card", "")
+        # TikTok first-3-seconds opening (PR #45) only on TikTok-only videos; Kieron 9 Dec: "merge only for TikTok",
+        # so videos YouTube also gets keep the opening they had before.
+        self.fast_open = sc.get("opener") == "statement" or sc.get("length") in (40, 60)
         specs = sc["beats"]
         live, j = [], 0
         for k, sp in enumerate(specs):
@@ -708,8 +711,12 @@ class NewsGlobe:
         b = self.beats[n]
         target = self.target(n)
         if n == 0:
-            # intro: slow spin toward the first place
-            return (target[0] - 25 * (1 - ease(lt / max(0.5, b.end - b.start))),) + target[1:]
+            # intro: spin toward the first place, and punch in from further out during the first 0.7s so frame one
+            # is already moving (TikTok, 3 Dec: about half the viewers are gone by second 2)
+            if not self.fast_open:
+                return (target[0] - 25 * (1 - ease(lt / max(0.5, b.end - b.start))),) + target[1:]
+            punch = 0.8 + 0.2 * ease_out(lt / 0.7)
+            return (target[0] - 25 * (1 - ease(lt / max(0.5, b.end - b.start))), target[1], target[2] * punch, target[3])
         prev = self.cam_at(n - 1, self.beats[n - 1].end - self.beats[n - 1].start)
         if lt < FLY and prev != target:
             return fly(prev, target, lt / FLY)
@@ -780,20 +787,24 @@ class NewsGlobe:
                     break
                 size -= 8
             x = W / 2 - tw / 2
-            sc = 0.9 + 0.1 * ease_out(t / 0.4)
+            # complete on frame one (it's the frame TikTok shows while the swipe lands); it settles from slightly big
+            sc = 1.0 + 0.03 * (1 - ease_out(t / 0.35)) if self.fast_open else 0.9 + 0.1 * ease_out(t / 0.4)
             for p in parts:
                 paste(base, p, x + p.width / 2, y + 140, sc, a)
                 x += p.width + 18
-            lw = int(tw * ease_out((t - 0.2) / 0.5))
+            lw = int(tw) if self.fast_open else int(tw * ease_out((t - 0.2) / 0.5))
             if lw > 4:
                 d = ImageDraw.Draw(base)
                 d.rectangle((W / 2 - tw / 2, y + 248, W / 2 - tw / 2 + lw, y + 254), fill=RED + (int(255 * a),))
         if it.get("sub"):
             paste(base, text_img(it["sub"].upper(), 54, "Black", WHITE, 4, (0, 0, 0)), W / 2, y + 310, 1.0,
-                  a * min(1.0, max(0.0, (t - 0.3) / 0.3)))
+                  a if self.fast_open else a * min(1.0, max(0.0, (t - 0.3) / 0.3)))
         face = self.photos.get("p:" + it.get("face", ""))
         if face is not None:
-            sc, al = pop(t, 0.1, 0.4)
+            if self.fast_open:
+                sc, al = 1.0 + 0.05 * (1 - ease_out(t / 0.4)), 1.0     # visible on frame one, no pop-in
+            else:
+                sc, al = pop(t, 0.1, 0.4)
             paste(base, circle_photo(face, 380, 12), W / 2, 1230, sc, al * a)
             if it.get("face_label"):
                 paste(base, chip(it["face_label"].upper(), 40, WHITE, RED, (24, 12), 10, "Black"), W / 2, 1460, sc, al * a)
