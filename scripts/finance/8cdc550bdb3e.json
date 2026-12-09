@@ -1,0 +1,495 @@
+{
+ "id": "8cdc550bdb3e",
+ "source": "FT",
+ "headline": "Saudi tycoon sells part of Four Seasons hotel stake to Bill Gates",
+ "url": "https://www.ft.com/content/20e9977d-65ca-4691-962a-cb6efdfae8c1?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "title_card": "Why is Bill Gates buying while Riyadh is under attack?",
+ "yt_title": "Bill Gates buys from a Saudi prince as Riyadh gets hit",
+ "hook_type": "name_number",
+ "analysis_type": "myth",
+ "script": "Bill Gates just bought from a Saudi prince as Riyadh came under attack. And the timing is the whole story. Prince Alwaleed bin Talal sold part of his Four Seasons hotel stake to Gates. Gates's fund already owned most of the chain. The sale comes as uncertainty mounts across the kingdom. On Tuesday night, Yemen's Iran-backed Houthi rebels hit Riyadh's Kingdom Tower. At least thirteen people were injured. The Houthis had warned they were preparing to strike it. Meanwhile, America is doubling down on Iran oil sanctions. So a prince trims his trophy assets, and a billionaire catches them. You'd assume buying here is reckless. History disagrees. In twenty nineteen, drones hit Saudi Arabia's biggest oil plant. Oil had its biggest one-day jump in decades. Within weeks, most of that jump was gone. Panic is loud. It's rarely long. Your money is closer to this than you think. Saudi oil ends up in your petrol and your heating bill. An attack on Riyadh adds a fear premium to every barrel. That feeds inflation, and your mortgage rate. Call me cynical, but I think Gates sees a discount, not a war zone. Panicked sellers take lower prices. Patient buyers collect. If the Houthis hit oil sites next, I'm wrong, and that premium sticks. So is Gates being brave, or buying at the wrong time?",
+ "caption": "Riyadh gets hit by the Houthis and Bill Gates still buys more Four Seasons from a Saudi prince. Brave or early?",
+ "description": "Prince Alwaleed bin Talal just sold part of his Four Seasons stake to Bill Gates, days after a Houthi strike on Riyadh's Kingdom Tower injured 13.\nLast time Saudi Arabia got hit, the oil panic faded in weeks. Is Gates being smart here or is he early?",
+ "hashtags": [
+  "billgates",
+  "saudiarabia",
+  "fourseasons",
+  "houthis",
+  "riyadh",
+  "oil",
+  "worldnews",
+  "geopolitics"
+ ],
+ "intro": {
+  "top": "Bill Gates",
+  "big": [
+   [
+    "RIYADH",
+    "white"
+   ],
+   [
+    "HIT",
+    "red"
+   ]
+  ],
+  "sub": "Gates buys anyway",
+  "face": "Bill Gates",
+  "face_label": "Buys from a Saudi prince"
+ },
+ "punch": [
+  {
+   "at": "long.",
+   "text": "RARELY LONG"
+  },
+  {
+   "at": "discount,",
+   "text": "A DISCOUNT"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Bill Gates",
+   "type": "person",
+   "at": "Bill"
+  },
+  {
+   "q": "Kingdom Centre Riyadh",
+   "type": "place",
+   "at": "Riyadh"
+  },
+  {
+   "q": "Alwaleed bin Talal",
+   "type": "person",
+   "at": "Alwaleed"
+  },
+  {
+   "q": "Four Seasons Hotels and Resorts",
+   "type": "entity",
+   "at": "Four"
+  },
+  {
+   "q": "Sanaa Yemen",
+   "type": "place",
+   "at": "Yemen's"
+  },
+  {
+   "q": "oil tanker",
+   "type": "thing",
+   "at": "oil"
+  },
+  {
+   "q": "petrol pump",
+   "type": "thing",
+   "at": "petrol"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    46.68,
+    24.71,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    }
+   ],
+   "face": "Bill Gates"
+  },
+  {
+   "at": "Riyadh",
+   "cam": [
+    45.5,
+    20.5,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "Yemen",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      46.68,
+      24.71
+     ],
+     "label": "Riyadh",
+     "sub": "Kingdom Tower"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      44.21,
+      15.35
+     ],
+     "to": [
+      46.68,
+      24.71
+     ],
+     "missile": true
+    }
+   ]
+  },
+  {
+   "at": "Alwaleed",
+   "cam": [
+    46.68,
+    24.71,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      46.68,
+      24.71
+     ],
+     "label": "Prince Alwaleed",
+     "sub": "The seller"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "9 Dec 2026",
+    "headline": "Saudi tycoon sells part of Four Seasons hotel stake to Bill Gates",
+    "photo": "Alwaleed bin Talal",
+    "label": "The seller"
+   }
+  },
+  {
+   "at": "Gates's",
+   "cam": [
+    -40,
+    40,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Bill Gates",
+   "pins": [
+    {
+     "ll": [
+      -122.2,
+      47.68
+     ],
+     "label": "Bill Gates",
+     "sub": "The buyer",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      46.68,
+      24.71
+     ],
+     "to": [
+      -122.2,
+      47.68
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "9 Dec 2026",
+    "headline": "Saudi tycoon sells part of Four Seasons hotel stake to Bill Gates",
+    "photo": "Bill Gates",
+    "label": "The buyer"
+   }
+  },
+  {
+   "at": "Houthi",
+   "cam": [
+    45.5,
+    20.5,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "Yemen",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      44.21,
+      15.35
+     ],
+     "label": "Houthis",
+     "sub": "Yemen",
+     "side": "left"
+    },
+    {
+     "ll": [
+      46.68,
+      24.71
+     ],
+     "label": "Kingdom Tower",
+     "sub": "Riyadh"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      44.21,
+      15.35
+     ],
+     "to": [
+      46.68,
+      24.71
+     ],
+     "missile": true
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "9 Dec 2026",
+    "headline": "Houthi attack on Saudi Arabia’s Kingdom Tower injures 13",
+    "number": "13",
+    "number_sub": "people injured",
+    "label": "Tuesday night"
+   }
+  },
+  {
+   "at": "warned",
+   "cam": [
+    45.5,
+    20.5,
+    3.2
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "9 Dec 2026",
+    "headline": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+    "number": "WARNED",
+    "number_sub": "before the strike",
+    "label": "Kingdom Tower"
+   }
+  },
+  {
+   "at": "America",
+   "cam": [
+    -10,
+    33,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      51.39,
+      35.69
+     ]
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "9 Dec 2026",
+    "headline": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+    "number": "SANCTIONS",
+    "number_sub": "on Iran oil",
+    "label": "U.S. doubles down"
+   }
+  },
+  {
+   "at": "trims",
+   "cam": [
+    -40,
+    40,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      46.68,
+      24.71
+     ],
+     "to": [
+      -122.2,
+      47.68
+     ]
+    }
+   ],
+   "view": "Prince sells. Billionaire buys."
+  },
+  {
+   "at": "reckless.",
+   "cam": [
+    46.68,
+    24.71,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    }
+   ],
+   "face": "Bill Gates",
+   "view": "Reckless? Not quite."
+  },
+  {
+   "at": "twenty",
+   "cam": [
+    49.68,
+    25.94,
+    4.8
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      49.68,
+      25.94
+     ],
+     "label": "Abqaiq",
+     "sub": "Oil plant hit in 2019"
+    }
+   ],
+   "view": "2019: oil spiked, then faded."
+  },
+  {
+   "at": "Panic",
+   "cam": [
+    49.68,
+    25.94,
+    4.8
+   ],
+   "view": "Panic is loud. Rarely long."
+  },
+  {
+   "at": "petrol",
+   "cam": [
+    25,
+    40,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      46.68,
+      24.71
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    }
+   ],
+   "view": "Fear premium hits your bills."
+  },
+  {
+   "at": "cynical,",
+   "cam": [
+    -40,
+    40,
+    1.2
+   ],
+   "face": "Bill Gates",
+   "view": "My view: Gates sees a discount."
+  },
+  {
+   "at": "Houthis",
+   "cam": [
+    47,
+    22,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "Yemen",
+     "fill": "red"
+    }
+   ],
+   "view": "Oil sites hit? Then I'm wrong."
+  },
+  {
+   "at": "brave,",
+   "cam": [
+    46.68,
+    24.71,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    }
+   ],
+   "face": "Bill Gates",
+   "question": "Brave buy, or bad timing?"
+  }
+ ]
+}
