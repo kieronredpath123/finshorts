@@ -1,23 +1,13 @@
 [
   {
-    "id": "0ffb1df02d7c",
-    "source": "FT",
-    "headline": "US says Super Micro executive conspired with Megaspeed to smuggle Nvidia chips",
-    "summary": "Justice department links US-listed electronics group to chip export scandal that has engulfed Jensen Huang",
-    "url": "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122?syn-25a6b1a6=1",
-    "published": "2026-12-08T17:15+00:00",
-    "score": 21,
-    "first_seen": "2026-12-08T18:28+00:00"
-  },
-  {
-    "id": "fc62cb2742f4",
-    "source": "The Guardian",
-    "headline": "New York Times sues Elon Musk’s AI company for copyright infringement",
-    "summary": "Lawsuit against SpaceXSI seeks billions in damages and claims Grok chatbot ‘recites Times content verbatim’ The New York Times has sued Elon Musk’s ⁠artificial intelligence company, claiming it misused millions ⁠of the ​news organisation’s articles without permission to train its Grok chatbot. The lawsuit filed in San Francisco’s federal court on Monday requests billions of dollars in damages, cla",
-    "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
-    "published": "2026-12-08T14:52+00:00",
-    "score": 19,
-    "first_seen": "2026-12-08T18:28+00:00"
+    "id": "6035f23e58eb",
+    "source": "CNBC",
+    "headline": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+    "summary": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
+    "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
+    "published": "2026-12-08T15:16+00:00",
+    "score": 22,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
     "id": "b0653c9a31a3",
@@ -50,6 +40,16 @@
     "first_seen": "2026-12-08T18:28+00:00"
   },
   {
+    "id": "4b096162c5b8",
+    "source": "BBC",
+    "headline": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+    "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+    "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-08T18:58+00:00",
+    "score": 15,
+    "first_seen": "2026-12-08T18:28+00:00"
+  },
+  {
     "id": "0926b22dbd61",
     "source": "FT",
     "headline": "Trafigura to hand $8bn to traders as profits hit record",
@@ -60,14 +60,54 @@
     "first_seen": "2026-12-08T18:28+00:00"
   },
   {
-    "id": "b94ab2131fb4",
+    "id": "88fe124b495e",
     "source": "CNBC",
-    "headline": "Musk says SpaceX shares could reach Trump Accounts within a week",
-    "summary": "SpaceX could begin distributing shares to Trump Accounts within a week, CEO Elon Musk said Sunday.",
-    "url": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
-    "published": "2026-12-07T13:32+00:00",
+    "headline": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+    "summary": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
+    "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+    "published": "2026-12-09T03:01+00:00",
     "score": 14,
-    "first_seen": "2026-12-07T03:30+00:00"
+    "first_seen": "2026-12-09T04:48+00:00"
+  },
+  {
+    "id": "aa2bcb19df05",
+    "source": "CNBC",
+    "headline": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+    "summary": "Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions.",
+    "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+    "published": "2026-12-09T03:58+00:00",
+    "score": 13,
+    "first_seen": "2026-12-09T04:48+00:00"
+  },
+  {
+    "id": "dcda1c51bf25",
+    "source": "CNBC",
+    "headline": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
+    "summary": "Look to tried-and-true, high-quality bonds to cushion the ride as stocks stumble in the fourth quarter.",
+    "url": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
+    "published": "2026-12-08T21:49+00:00",
+    "score": 13,
+    "first_seen": "2026-12-09T04:48+00:00"
+  },
+  {
+    "id": "a2c35f269a2e",
+    "source": "The Verge",
+    "headline": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+    "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, […]",
+    "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+    "published": "2026-12-08T19:40+00:00",
+    "score": 13,
+    "first_seen": "2026-12-09T04:48+00:00"
+  },
+  {
+    "id": "21e46bc44c89",
+    "source": "The Verge",
+    "headline": "A data center trade group set new standards for companies",
+    "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now […]",
+    "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+    "published": "2026-12-08T18:46+00:00",
+    "score": 13,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
     "id": "40a2484309b6",
@@ -110,32 +150,42 @@
     "first_seen": "2026-12-08T05:02+00:00"
   },
   {
-    "id": "431aa2f6ca76",
+    "id": "5e463bbad350",
     "source": "FT",
-    "headline": "Next ECB president vows to ‘act decisively’ in event of bond market turmoil",
-    "summary": "Pablo Hernández de Cos stresses that the central bank’s fight against inflation must not be compromised by the financing needs of heavily indebted governments.",
-    "url": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1",
-    "published": "2026-12-07T16:20+00:00",
-    "score": 13,
-    "first_seen": "2026-12-08T05:02+00:00"
+    "headline": "Samsung takes over US data centre cooling group in record $14.5bn swoop",
+    "summary": "Modexus purchase set to be largest takeover by a South Korean company",
+    "url": "https://www.ft.com/content/b91733b0-5c3b-46a9-aadc-2ee6ba90993a?syn-25a6b1a6=1",
+    "published": "2026-12-09T01:49+00:00",
+    "score": 12,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
-    "id": "61da78bab52b",
-    "source": "The Verge",
-    "headline": "Tesla and SpaceX give up on their mega merger",
-    "summary": "Tesla and SpaceX have ended talks on a possible merger, leaving Elon Musk's companies separate for now. Musk, who serves as CEO of both companies, had previously called the merger \"a good idea,\" but admitted that the required shareholder approval for any deal was \"a high hurdle to try to achieve.\" Special committees had been […]",
-    "url": "https://www.theverge.com/transportation/1051133/tesla-and-spacex-give-up-on-their-mega-merger",
-    "published": "2026-12-07T12:14+00:00",
-    "score": 13,
-    "first_seen": "2026-12-07T15:23+00:00"
+    "id": "ca266ef7e206",
+    "source": "CNBC",
+    "headline": "Jim Cramer says higher interest rates won’t fix America’s inflation problem. Here’s why",
+    "summary": "CNBC's Jim Cramer warned that the Federal Reserve's expected interest rate hike will do little to tame inflation.",
+    "url": "https://www.cnbc.com/2026/12/08/cramer-says-higher-interest-rates-wont-fix-americas-inflation-problem.html",
+    "published": "2026-12-08T23:51+00:00",
+    "score": 12,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
-    "id": "4b096162c5b8",
-    "source": "BBC",
-    "headline": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
-    "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
-    "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-08T17:54+00:00",
+    "id": "1399298ae300",
+    "source": "FT",
+    "headline": "Market Huangst",
+    "summary": "The Nvidia CEO’s comeback fails to calm jittery investors",
+    "url": "https://www.ft.com/content/23ee2406-025d-46ac-ac42-c2b889a20a54?syn-25a6b1a6=1",
+    "published": "2026-12-08T21:00+00:00",
+    "score": 12,
+    "first_seen": "2026-12-09T04:48+00:00"
+  },
+  {
+    "id": "0ffb1df02d7c",
+    "source": "FT",
+    "headline": "US charges link Megaspeed’s alleged Nvidia chip smuggling to Super Micro executive",
+    "summary": "Justice department accuses a Chinese businessman of conspiring to ship advanced AI chips in violation of US export rules",
+    "url": "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122?syn-25a6b1a6=1",
+    "published": "2026-12-08T18:42+00:00",
     "score": 12,
     "first_seen": "2026-12-08T18:28+00:00"
   },
@@ -178,26 +228,6 @@
     "published": "2026-12-07T17:25+00:00",
     "score": 12,
     "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "30d6d0dce4cf",
-    "source": "CNBC",
-    "headline": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
-    "summary": "Treasury yields were little changed early Monday as investors looked ahead to the Federal Reserve's final rate decision of the year on Wednesday.",
-    "url": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html",
-    "published": "2026-12-07T14:48+00:00",
-    "score": 12,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "fc095821d4b2",
-    "source": "BBC",
-    "headline": "Warning ticket prices will rise if more budget airlines collapse",
-    "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
-    "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-07T09:09+00:00",
-    "score": 12,
-    "first_seen": "2026-12-07T03:30+00:00"
   },
   {
     "id": "fb87f5236f97",
@@ -250,24 +280,14 @@
     "first_seen": "2026-12-08T05:02+00:00"
   },
   {
-    "id": "e9ac0d63d3ad",
-    "source": "FT",
-    "headline": "SpaceX-Tesla mega-merger is still more ‘when’ than ‘if’",
-    "summary": "The maths of a $3.5tn merger didn’t stack up, but a future union of Elon Musk’s two listed companies could happen one day",
-    "url": "https://www.ft.com/content/a9adb1f6-8132-4cad-becc-1da291374177?syn-25a6b1a6=1",
-    "published": "2026-12-07T15:37+00:00",
-    "score": 11,
-    "first_seen": "2026-12-08T05:02+00:00"
-  },
-  {
-    "id": "8303316722b0",
-    "source": "FT",
-    "headline": "Amazon backs founder Bezos’s Blue Origin at $140bn valuation",
-    "summary": "Rocket company raises additional $10bn in push to challenge SpaceX’s dominance of launch market",
-    "url": "https://www.ft.com/content/5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3?syn-25a6b1a6=1",
-    "published": "2026-12-07T10:30+00:00",
-    "score": 11,
-    "first_seen": "2026-12-07T15:23+00:00"
+    "id": "f0483e83e4e5",
+    "source": "CNBC",
+    "headline": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+    "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
+    "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+    "published": "2026-12-09T02:19+00:00",
+    "score": 10,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
     "id": "7de8e772fd26",
@@ -368,6 +388,16 @@
     "published": "2026-12-07T21:55+00:00",
     "score": 9,
     "first_seen": "2026-12-07T03:30+00:00"
+  },
+  {
+    "id": "62db41ac89fb",
+    "source": "CNBC",
+    "headline": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+    "summary": "China's economy showed a broadening slowdown in recent months, with manufacturing activity contracting and export growth missing expectations.",
+    "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+    "published": "2026-12-09T03:14+00:00",
+    "score": 8,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
     "id": "13623f9ec077",
@@ -500,24 +530,24 @@
     "first_seen": "2026-12-08T05:02+00:00"
   },
   {
-    "id": "fceef46bf2f2",
+    "id": "754c6dfe620c",
     "source": "CNBC",
-    "headline": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
-    "summary": "Retail traders who want the option to trade around the clock are a step closer to seeing that become a reality.",
-    "url": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
-    "published": "2026-12-07T14:51+00:00",
-    "score": 8,
-    "first_seen": "2026-12-07T15:23+00:00"
+    "headline": "Anthropic restricts Claude AI models from being used to break cryptography",
+    "summary": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
+    "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+    "published": "2026-12-08T19:52+00:00",
+    "score": 7,
+    "first_seen": "2026-12-08T18:28+00:00"
   },
   {
-    "id": "42555c950c37",
-    "source": "BBC",
-    "headline": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-    "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
-    "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-07T10:47+00:00",
-    "score": 8,
-    "first_seen": "2026-12-07T15:23+00:00"
+    "id": "fb75e1930de8",
+    "source": "The Guardian",
+    "headline": "Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users",
+    "summary": "Former deputy PM warns of dangers of children believing they are talking to a ‘living, breathing thing’ as most chatbots escape social media ban Ministers must urgently legislate to protect children from agentic AI chatbots, Nick Clegg has said, as they are not covered by next year’s under-16 social media ban. The former deputy prime minister cited Meta’s Muse, an AI assistant launched in the UK l",
+    "url": "https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users",
+    "published": "2026-12-08T17:50+00:00",
+    "score": 7,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
     "id": "dd2c7da6bb0e",
@@ -570,14 +600,14 @@
     "first_seen": "2026-12-08T05:02+00:00"
   },
   {
-    "id": "cd2cb601260d",
+    "id": "1892f83a0c49",
     "source": "CNBC",
-    "headline": "Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low",
-    "summary": "U.S. stocks start near round-the-clock trading amid pockets of volatility.",
-    "url": "https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html",
-    "published": "2026-12-07T11:38+00:00",
-    "score": 7,
-    "first_seen": "2026-12-07T15:23+00:00"
+    "headline": "Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off",
+    "summary": "Marvell Technology CEO Matt Murphy defended the chipmaker's planned acquisition of Lumentum.",
+    "url": "https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html",
+    "published": "2026-12-09T00:24+00:00",
+    "score": 6,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
     "id": "fe45116b5387",
@@ -710,74 +740,54 @@
     "first_seen": "2026-12-08T05:02+00:00"
   },
   {
-    "id": "f4cf7f85b147",
-    "source": "FT",
-    "headline": "French billionaire Vincent Bolloré slapped inside courthouse",
-    "summary": "Rightwing media mogul hit by former rival as he arrives for trial on corruption charges",
-    "url": "https://www.ft.com/content/a36b33e1-2c3e-4418-82fd-b3a6388c0d45?syn-25a6b1a6=1",
-    "published": "2026-12-07T15:20+00:00",
-    "score": 6,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "9399465d671d",
-    "source": "BBC",
-    "headline": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-    "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
-    "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-07T14:50+00:00",
-    "score": 6,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "8be181f1dfcc",
-    "source": "FT",
-    "headline": "Crypto companies accelerate plans to tackle AI security threat",
-    "summary": "Coinbase, Binance and OKX step up move to post-quantum cryptography after NSA warning",
-    "url": "https://www.ft.com/content/41f99224-273b-444b-9823-3da7eee1bc1b?syn-25a6b1a6=1",
-    "published": "2026-12-07T13:21+00:00",
-    "score": 6,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "7c66c85d8557",
-    "source": "The Verge",
-    "headline": "2026 was the make-or-break year for foldable phones",
-    "summary": "This was the year that foldable phones changed for good. They changed shape, the market matured, perhaps they even went mainstream, mostly thanks to Apple's arrival. Whether all of us are flipping and folding our phones this way and that 10 years from now, or slab phones are all that anyone uses, we'll point to […]",
-    "url": "https://www.theverge.com/tech/1043295/foldable-phones-changed-iphone-duo-passport-2026",
-    "published": "2026-12-07T13:00+00:00",
-    "score": 6,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "1a67b2031c0a",
-    "source": "BBC",
-    "headline": "New 23-hour-a-day Wall Street trading kicks off",
-    "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
-    "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-07T11:56+00:00",
-    "score": 6,
-    "first_seen": "2026-12-07T03:30+00:00"
-  },
-  {
-    "id": "fcd6c8e2eabe",
+    "id": "9ae65f9f4f0a",
     "source": "CNBC",
-    "headline": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
-    "summary": "Asset managers entered Fed week heavily long the dollar, but November payrolls fell by 6,000, raising questions about the 2027 rate path.",
-    "url": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
-    "published": "2026-12-07T11:01+00:00",
-    "score": 6,
-    "first_seen": "2026-12-07T15:23+00:00"
+    "headline": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+    "summary": "Multiple Megaspeed executives were reportedly in contact with China’s top spy agency as U.S. prosecutors brought chip-diversion charges.",
+    "url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html",
+    "published": "2026-12-09T04:12+00:00",
+    "score": 5,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
-    "id": "881f30e41e27",
-    "source": "The Guardian",
-    "headline": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
-    "summary": "Young people ‘still connecting’ despite tightening budgets as more choose low-cost dates over high-end extravagance A walk through the park instead of a trip to a winery, drinks from the corner store instead of lavish meals, crafts handmade at home instead of new gifts. Courtship in the time of high inflation looks a lot different from what it used to, and those in gen Z are feeling the difference",
-    "url": "https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation",
-    "published": "2026-12-07T11:00+00:00",
-    "score": 6,
-    "first_seen": "2026-12-07T15:23+00:00"
+    "id": "0f1f4dfb1d3c",
+    "source": "FT",
+    "headline": "Surging dollar hits lucrative carry trades",
+    "summary": "Growing expectations of US interest rate rises have increased appeal of greenback and weighed on emerging market and commodity currencies",
+    "url": "https://www.ft.com/content/b86fb1a2-f147-4a71-8da1-8376b93f8bc5?syn-25a6b1a6=1",
+    "published": "2026-12-09T04:00+00:00",
+    "score": 5,
+    "first_seen": "2026-12-09T04:48+00:00"
+  },
+  {
+    "id": "e52107b51d3f",
+    "source": "BBC",
+    "headline": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+    "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+    "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-09T01:52+00:00",
+    "score": 5,
+    "first_seen": "2026-12-09T04:48+00:00"
+  },
+  {
+    "id": "4207a7e95a73",
+    "source": "TechCrunch",
+    "headline": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+    "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+    "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+    "published": "2026-12-08T22:54+00:00",
+    "score": 5,
+    "first_seen": "2026-12-09T04:48+00:00"
+  },
+  {
+    "id": "26c367561775",
+    "source": "FT",
+    "headline": "Saudi Arabia nears deal to combine EA and Savvy Games",
+    "summary": "Reorganisation would bring assets together after the Public Investment Fund completed its $55bn takeover of EA this year",
+    "url": "https://www.ft.com/content/b91adad7-1ab5-43fd-909b-de193e12491c?syn-25a6b1a6=1",
+    "published": "2026-12-08T21:41+00:00",
+    "score": 5,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
     "id": "a89c11cb9707",
@@ -890,84 +900,34 @@
     "first_seen": "2026-12-08T05:02+00:00"
   },
   {
-    "id": "dc611c801604",
-    "source": "CNBC",
-    "headline": "DOJ investigates Alice Huang over potential foreign agent violations, CBS says",
-    "summary": "The U.S. Justice Department is investigating former Megaspeed executive Alice Huang over possible foreign agent violations, CBS reported.",
-    "url": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html",
-    "published": "2026-12-07T16:00+00:00",
-    "score": 5,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "12a59bcb494b",
+    "id": "e94cbfe69674",
     "source": "The Verge",
-    "headline": "Apple and Sony’s latest noise-canceling earbuds have never been cheaper",
-    "summary": "If all you were hoping to save big on during Black Friday was a set of great wireless earbuds, there were some great deals. Apple’s AirPods Pro 3 were one of the stars of the event, selling at multiple retailers for $149 ($100 off), marking their biggest discount yet. While that deal had a weeklong […]",
-    "url": "https://www.theverge.com/gadgets/1051213/apple-airpods-pro-3-sony-wf1000xm6-pixelsnap-deal-sale",
-    "published": "2026-12-07T15:20+00:00",
-    "score": 5,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "f2ab25699fe3",
-    "source": "TechCrunch",
-    "headline": "Tesla, SpaceX call off merger over disagreements on valuation",
-    "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
-    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-    "published": "2026-12-07T14:09+00:00",
-    "score": 5,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "76629bb85bfa",
-    "source": "FT",
-    "headline": "The small group flashing a big warning for the UK economy",
-    "summary": "Johnson Service Group provides a pretty good insight into the health of the hospitality industry",
-    "url": "https://www.ft.com/content/39a01fe0-060e-45ef-8013-9dbcae2070ae?syn-25a6b1a6=1",
-    "published": "2026-12-07T12:30+00:00",
-    "score": 5,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "608b59849ce6",
-    "source": "BBC",
-    "headline": "Nigeria declared free of Ebola after 42-day monitoring period",
-    "summary": "The only confirmed case was a 42-year-old Ugandan woman who travelled to Nigeria with her Swiss diplomat husband.",
-    "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-07T11:52+00:00",
-    "score": 5,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "fa3e7eebc564",
-    "source": "FT",
-    "headline": "Wall Street begins 23-hour trading",
-    "summary": "Start of US stock exchange activity moves up to Asia morning",
-    "url": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
-    "published": "2026-12-07T11:22+00:00",
-    "score": 5,
-    "first_seen": "2026-12-07T03:30+00:00"
-  },
-  {
-    "id": "5555999edb44",
-    "source": "FT",
-    "headline": "US insurer Brighthouse walks away from $4.1bn sale",
-    "summary": "Private credit firm Aquarian failed to provide binding financial commitment as regulators scrutinise insurance takeover boom",
-    "url": "https://www.ft.com/content/ae66c6ae-be07-4620-ad56-aa1618091e99?syn-25a6b1a6=1",
-    "published": "2026-12-07T08:33+00:00",
-    "score": 5,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "754c6dfe620c",
-    "source": "CNBC",
-    "headline": "Anthropic restricts Claude AI models from being used to break cryptography",
-    "summary": "",
-    "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-    "published": "2026-12-08T18:27+00:00",
+    "headline": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+    "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+    "published": "2026-12-08T21:31+00:00",
     "score": 4,
-    "first_seen": "2026-12-08T18:28+00:00"
+    "first_seen": "2026-12-09T04:48+00:00"
+  },
+  {
+    "id": "ca039f23cbf9",
+    "source": "TechCrunch",
+    "headline": "Concept raises $18M to teach AI agents how to be good coworkers",
+    "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+    "published": "2026-12-08T20:32+00:00",
+    "score": 4,
+    "first_seen": "2026-12-09T04:48+00:00"
+  },
+  {
+    "id": "d72ea9f60810",
+    "source": "FT",
+    "headline": "US regulators keep Citi under consent orders in blow to turnaround effort",
+    "summary": "Watchdogs told the bank it had not done enough to have punitive measures lifted",
+    "url": "https://www.ft.com/content/1dd6e999-c515-4a8b-ba9e-88f9a15ce81f?syn-25a6b1a6=1",
+    "published": "2026-12-08T19:25+00:00",
+    "score": 4,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
     "id": "cb2805b3c93e",
@@ -998,6 +958,16 @@
     "published": "2026-12-08T16:02+00:00",
     "score": 4,
     "first_seen": "2026-12-08T05:02+00:00"
+  },
+  {
+    "id": "c72215c4114c",
+    "source": "TechCrunch",
+    "headline": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+    "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+    "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+    "published": "2026-12-08T16:00+00:00",
+    "score": 4,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
     "id": "e4b89381288c",
@@ -1080,16 +1050,6 @@
     "first_seen": "2026-12-08T05:02+00:00"
   },
   {
-    "id": "d5bffe40d042",
-    "source": "CNBC",
-    "headline": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
-    "summary": "Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
-    "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
-    "published": "2026-12-08T07:53+00:00",
-    "score": 4,
-    "first_seen": "2026-12-08T18:28+00:00"
-  },
-  {
     "id": "6e09afb6fb37",
     "source": "FT",
     "headline": "M&S to boost non-executive pay to help directors buy more shares",
@@ -1160,74 +1120,24 @@
     "first_seen": "2026-12-08T05:02+00:00"
   },
   {
-    "id": "01fef3f40621",
-    "source": "TechCrunch",
-    "headline": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-    "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-    "published": "2026-12-07T15:47+00:00",
-    "score": 4,
-    "first_seen": "2026-12-08T05:02+00:00"
-  },
-  {
-    "id": "18c56b3363fb",
-    "source": "BBC",
-    "headline": "I save £10k a year in childcare by crossing the border",
-    "summary": "One parent from Northern Ireland says she saves £10,000 a year by sending her child to a nursery in the Republic.",
-    "url": "https://www.bbc.co.uk/news/articles/ck0530r0j52go?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-07T14:52+00:00",
-    "score": 4,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "ef8e70c66703",
-    "source": "CNBC",
-    "headline": "We're cutting our position in this embattled stock by more than a third",
-    "summary": "This move is consistent with the guidance we've shared regarding the need to take some off the table to preserve capital.",
-    "url": "https://www.cnbc.com/investingclub/2026/12/07/were-cutting-our-position-in-this-embattled-stock-by-more-than-a-third.html",
-    "published": "2026-12-07T14:17+00:00",
-    "score": 4,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "8b0e3dbbc66f",
-    "source": "FT",
-    "headline": "Ballooning AI debt could crowd out weak government borrowers, BIS warns",
-    "summary": "Basel-based body found small ‘shortlived’ rise in Treasury yields but says bond issuance will be higher in future",
-    "url": "https://www.ft.com/content/c68998ea-adac-4f47-9fc3-a1593f0778af?syn-25a6b1a6=1",
-    "published": "2026-12-07T12:51+00:00",
-    "score": 4,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "50b731346d2a",
-    "source": "CNBC",
-    "headline": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
-    "summary": "The Energy Minister, who is also CEO of QatarEnergy, said key expansions are being delayed because equipment cannot be shipped through the Strait of Hormuz.",
-    "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
-    "published": "2026-12-07T09:36+00:00",
-    "score": 4,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "78e19ce9df58",
-    "source": "FT",
-    "headline": "China touts stealth fighters and humanoid robots at Zhuhai air show",
-    "summary": "Beijing’s biennial showcase of military tech aims to demonstrate military ambitions and deter rivals",
-    "url": "https://www.ft.com/content/a0fe7fae-3a7a-45b3-ac22-cae3a2c074e6?syn-25a6b1a6=1",
-    "published": "2026-12-07T09:17+00:00",
-    "score": 4,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
     "id": "8433b21d747e",
     "source": "CNBC",
     "headline": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
     "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
     "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-    "published": "2026-12-08T18:25+00:00",
+    "published": "2026-12-09T03:22+00:00",
     "score": 3,
     "first_seen": "2026-12-08T18:28+00:00"
+  },
+  {
+    "id": "20245a4e49f5",
+    "source": "TechCrunch",
+    "headline": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+    "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "published": "2026-12-08T23:06+00:00",
+    "score": 3,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
     "id": "738bb75e2bba",
@@ -1235,9 +1145,19 @@
     "headline": "Amazon testing four-legged delivery robots in Austin",
     "summary": "Amazon says the robots are meant to operate alongside delivery drivers but could take on some work, like dropping off an item while a driver organizes packages.",
     "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
-    "published": "2026-12-08T16:56+00:00",
+    "published": "2026-12-08T19:33+00:00",
     "score": 3,
     "first_seen": "2026-12-08T18:28+00:00"
+  },
+  {
+    "id": "4904b6c2b0b1",
+    "source": "The Verge",
+    "headline": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+    "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector […]",
+    "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+    "published": "2026-12-08T18:21+00:00",
+    "score": 3,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
     "id": "9f69dfc9bca3",
@@ -1252,8 +1172,8 @@
   {
     "id": "0b5b3ee92d12",
     "source": "TechCrunch",
-    "headline": "Roblox brings its AI game creation tool Build to the US",
-    "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+    "headline": "Roblox brings its AI game-creation tool Build to the US",
+    "summary": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.",
     "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
     "published": "2026-12-08T15:41+00:00",
     "score": 3,
@@ -1360,64 +1280,84 @@
     "first_seen": "2026-12-08T05:02+00:00"
   },
   {
-    "id": "038108b4124a",
-    "source": "CNBC",
-    "headline": "New York City Council to consider prediction market bills at Dec. 14 hearing",
-    "summary": "New York City will hold hearings on prediction markets, following a report that individual traders on Kalshi lost money in aggregate while institutions gained.",
-    "url": "https://www.cnbc.com/2026/12/07/prediction-markets-regulation-kalshi.html",
-    "published": "2026-12-07T15:32+00:00",
-    "score": 3,
-    "first_seen": "2026-12-08T05:02+00:00"
-  },
-  {
-    "id": "d17fdc2f2dc2",
+    "id": "90d037ef24ba",
     "source": "FT",
-    "headline": "Risks ahead in 2027",
-    "summary": "From the labour market to shifting political winds, we are in a strange and dynamic environment",
-    "url": "https://www.ft.com/content/ec56949f-7365-47e0-bb84-e0f80b5d26d4?syn-25a6b1a6=1",
-    "published": "2026-12-07T14:00+00:00",
-    "score": 3,
-    "first_seen": "2026-12-07T15:23+00:00"
+    "headline": "Trump’s communications director to step down in new year",
+    "summary": "Steven Cheung announces departure weeks after Republicans’ heavy losses in midterm elections",
+    "url": "https://www.ft.com/content/c739a143-9906-4bbd-baaa-51e7e7b027a1?syn-25a6b1a6=1",
+    "published": "2026-12-09T01:29+00:00",
+    "score": 2,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
-    "id": "1098e083b7e5",
-    "source": "The Verge",
-    "headline": "The New York Times is buying Letterboxd for $330 million",
-    "summary": "The New York Times is acquiring Letterboxd, the social platform where you can track and talk about the films you've watched, for $330 million. Under the deal, Letterboxd will remain free to access, while offering the same subscription options. The NYT says Letterboxd will continue operating as a standalone platform with the same leadership team […]",
-    "url": "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition",
-    "published": "2026-12-07T13:38+00:00",
-    "score": 3,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "b5d31f88c89f",
+    "id": "0e765afdcc47",
     "source": "CNBC",
-    "headline": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
-    "summary": "CIA Director John Ratcliffe said he expects Ukraine to withstand another winter and that U.S. intelligence points to little change on the frontline by spring.",
-    "url": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
-    "published": "2026-12-07T13:20+00:00",
-    "score": 3,
-    "first_seen": "2026-12-07T15:23+00:00"
+    "headline": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+    "summary": "The chatbot created \"lengthy narratives depicting Van Rootselaar committing mass shootings in school settings,\" the filing said.",
+    "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
+    "published": "2026-12-09T00:43+00:00",
+    "score": 2,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
-    "id": "020326a8ab91",
-    "source": "CNBC",
-    "headline": "Wall Street is no longer going to sleep. What does that mean for global investors?",
-    "summary": "The battle for global capital is not confined to traditional market hours anymore, as U.S. stock exchanges extend trading to reach investors across time zones.",
-    "url": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
-    "published": "2026-12-07T11:12+00:00",
-    "score": 3,
-    "first_seen": "2026-12-07T15:23+00:00"
+    "id": "c6e7e2a8bbe0",
+    "source": "BBC",
+    "headline": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
+    "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up Christmas.",
+    "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-09T00:00+00:00",
+    "score": 2,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
-    "id": "0b3f815a67db",
+    "id": "e40f95fc8ea1",
+    "source": "FT",
+    "headline": "US diesel prices expected to remain elevated in 2027 as Iran war reverberates",
+    "summary": "Fuel costs remain more than 25% above prewar levels as the nation struggles to contain inflation",
+    "url": "https://www.ft.com/content/f060f5eb-465c-4a1e-b752-f9dde645e8d2?syn-25a6b1a6=1",
+    "published": "2026-12-08T21:41+00:00",
+    "score": 2,
+    "first_seen": "2026-12-09T04:48+00:00"
+  },
+  {
+    "id": "92bc7281ef5e",
+    "source": "FT",
+    "headline": "SEC charges brokers with fraud linked to alleged China ‘pump and dump’ schemes",
+    "summary": "Move marks escalation of Wall Street regulator’s scrutiny of alleged market manipulation",
+    "url": "https://www.ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf?syn-25a6b1a6=1",
+    "published": "2026-12-08T21:21+00:00",
+    "score": 2,
+    "first_seen": "2026-12-09T04:48+00:00"
+  },
+  {
+    "id": "cc13536b529a",
+    "source": "TechCrunch",
+    "headline": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+    "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+    "published": "2026-12-08T20:08+00:00",
+    "score": 2,
+    "first_seen": "2026-12-09T04:48+00:00"
+  },
+  {
+    "id": "1e36e76532bd",
     "source": "CNBC",
-    "headline": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’",
-    "summary": "Binance co-CEO Richard Teng told CNBC Monday that fears around quantum risks were based on \"unfounded rumors,\" and that Bitcoin is nearing its bottom.",
-    "url": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
-    "published": "2026-12-07T10:25+00:00",
-    "score": 3,
-    "first_seen": "2026-12-07T15:23+00:00"
+    "headline": "NYC pied-à-terre tax: The biggest bills and taxpayers",
+    "summary": "A Manhattan condo tower whose residents reportedly include Citadel CEO Ken Griffin is expected to be the largest taxpayer under the city's new pied-à-terre tax.",
+    "url": "https://www.cnbc.com/2026/12/08/nyc-pied-terre-tax-the-biggest-bills-and-taxpayers.html",
+    "published": "2026-12-08T19:50+00:00",
+    "score": 2,
+    "first_seen": "2026-12-09T04:48+00:00"
+  },
+  {
+    "id": "0c74f7b722d8",
+    "source": "TechCrunch",
+    "headline": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "published": "2026-12-08T19:45+00:00",
+    "score": 2,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
     "id": "e76e2cccc9cd",
@@ -1540,94 +1480,74 @@
     "first_seen": "2026-12-08T05:02+00:00"
   },
   {
-    "id": "cf6cf0d61d10",
-    "source": "CNBC",
-    "headline": "Michael Jordan donates $20 million to NBA Players Legacy Fund",
-    "summary": "",
-    "url": "https://www.cnbc.com/2026/12/07/michael-jordan-donates-20-million-to-nba-players-legacy-fund-.html",
-    "published": "2026-12-07T15:52+00:00",
-    "score": 2,
-    "first_seen": "2026-12-08T05:02+00:00"
+    "id": "a4a65568f217",
+    "source": "BBC",
+    "headline": "Cyber-attack shuts online operations of Australia's largest supermarket",
+    "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
+    "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-09T02:45+00:00",
+    "score": 1,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
-    "id": "8b5ae2375708",
-    "source": "TechCrunch",
-    "headline": "The New York Times is acquiring Letterboxd for $330M",
-    "summary": "Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is today.",
-    "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
-    "published": "2026-12-07T14:35+00:00",
-    "score": 2,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "c49a8099b3a1",
-    "source": "The Verge",
-    "headline": "Wing and DoorDash are expanding drone delivery to seven new cities in 2027",
-    "summary": "DoorDash is expanding its partnership with Wing, the drone delivery offshoot from Alphabet, scaling to 50 communities across 10 major cities in 2027, the companies said Monday. Starting next year, Wing drones bearing DoorDash orders will fly over Houston, Cincinnati, Detroit, Kansas City, Orlando, Phoenix, and Philadelphia, joining existing operations in Dallas-Fort Worth, Atlanta, and […]",
-    "url": "https://www.theverge.com/tech/1051170/wing-doordash-drone-delivery-expansion-2027-cities",
-    "published": "2026-12-07T13:36+00:00",
-    "score": 2,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "969bf6af002b",
-    "source": "The Guardian",
-    "headline": "AI is raising concerns over digital security: tell us how you are responding",
-    "summary": "How do you feel about the recent run of cyber-attacks and warnings? Have you changed your behaviour? Are you using low-tech alternatives? Concerns are growing about threats to the security of digital systems, amid a spate of cyber-attacks on high-profile businesses and institutions , warnings that AI is adding to the threat and fears about future vulnerabilities in encryption . Areas that are at r",
-    "url": "https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding",
-    "published": "2026-12-07T13:16+00:00",
-    "score": 2,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "d6da42255adf",
-    "source": "CNBC",
-    "headline": "In a slow job market, here's how volunteering can help you explore a new career",
-    "summary": "Volunteer consulting can help professionals test a career pivot, build skills and find structure after retirement.",
-    "url": "https://www.cnbc.com/2026/12/07/volunteer-consulting-career-change.html",
-    "published": "2026-12-07T13:15+00:00",
-    "score": 2,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "713b61aeaf80",
-    "source": "TechCrunch",
-    "headline": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-    "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
-    "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-    "published": "2026-12-07T13:00+00:00",
-    "score": 2,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "7afd87365305",
-    "source": "The Verge",
-    "headline": "Welcome to the age of AI paranoia",
-    "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't […]",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-    "published": "2026-12-07T12:30+00:00",
-    "score": 2,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "27343dfb4e84",
+    "id": "a4e64454dbdd",
     "source": "FT",
-    "headline": "How US-China rivalry makes AI more dangerous",
-    "summary": "Britain’s plans for a global AI compact could be thwarted by mutual suspicion between Washington and Beijing",
-    "url": "https://www.ft.com/content/106d0898-d734-4ece-973d-621cdd721324?syn-25a6b1a6=1",
-    "published": "2026-12-07T12:29+00:00",
-    "score": 2,
-    "first_seen": "2026-12-07T15:23+00:00"
+    "headline": "Houthi attack on Saudi Arabia’s Kingdom Tower injures 13",
+    "summary": "Strike is latest to target skyscrapers in the heart of Riyadh",
+    "url": "https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc?syn-25a6b1a6=1",
+    "published": "2026-12-09T02:00+00:00",
+    "score": 1,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
-    "id": "b54d6013bcfa",
-    "source": "FT",
-    "headline": "Licence fee plan could backfire",
-    "summary": "Cutting headline rate while expanding liable base could reduce revenues if non-paying users are no more likely to subscribe to streaming services",
-    "url": "https://www.ft.com/content/ae65b3b9-7a2b-4837-af53-383972223157?syn-25a6b1a6=1",
-    "published": "2026-12-07T09:30+00:00",
-    "score": 2,
-    "first_seen": "2026-12-07T15:23+00:00"
+    "id": "db76267bf552",
+    "source": "BBC",
+    "headline": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+    "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+    "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-08T23:21+00:00",
+    "score": 1,
+    "first_seen": "2026-12-09T04:48+00:00"
+  },
+  {
+    "id": "797e3e7eedfd",
+    "source": "The Verge",
+    "headline": "Skydance’s co-CEO thinks it could be as big as YouTube",
+    "summary": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, \"We believe we can compete with YouTube in terms of eyeballs,\" as reported earlier by The Hollywood Reporter. Kreiz added that Skydance, which […]",
+    "url": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
+    "published": "2026-12-08T22:37+00:00",
+    "score": 1,
+    "first_seen": "2026-12-09T04:48+00:00"
+  },
+  {
+    "id": "0ddbb4ba87da",
+    "source": "The Verge",
+    "headline": "Apple’s robot HomeView may launch next year",
+    "summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate. The […]",
+    "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+    "published": "2026-12-08T21:25+00:00",
+    "score": 1,
+    "first_seen": "2026-12-09T04:48+00:00"
+  },
+  {
+    "id": "ab16aaa3466b",
+    "source": "CNBC",
+    "headline": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
+    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+    "url": "https://www.cnbc.com/investingclub/2026/12/08/were-raising-our-jj-price-target-plus-boeing-deliveries.html",
+    "published": "2026-12-08T20:26+00:00",
+    "score": 1,
+    "first_seen": "2026-12-09T04:48+00:00"
+  },
+  {
+    "id": "c88e25315aa5",
+    "source": "The Economist",
+    "headline": "Is bitcoin dead, for real this time?",
+    "summary": "A cryptography breakthrough would be the final nail in the coffin",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
+    "published": "2026-12-08T19:02+00:00",
+    "score": 1,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
     "id": "168f06d52528",
@@ -1730,34 +1650,14 @@
     "first_seen": "2026-12-08T05:02+00:00"
   },
   {
-    "id": "b834e8270d2a",
+    "id": "849bbd30bba8",
     "source": "CNBC",
-    "headline": "Mercedes staff agree to work more without extra pay to keep German factories open",
-    "summary": "Mercedes-Benz workers agreed to work an extra 2.5 hours a week without pay under a tentative deal to keep the automaker’s German factories open.",
-    "url": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
-    "published": "2026-12-07T15:55+00:00",
-    "score": 1,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "c1a37186f386",
-    "source": "BBC",
-    "headline": "What this remote location reveals about your energy bills",
-    "summary": "Millions of families face steep rises in energy bills this January when the cap that controls what most households pay for energy is predicted to go up by more than 15 per cent. Zoe Conway investigates why Britain's energy bills are some of the highest in Europe.",
-    "url": "https://www.bbc.co.uk/news/videos/cqm25k82zgpdo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-07T13:11+00:00",
-    "score": 1,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "892031ca2ba9",
-    "source": "FT",
-    "headline": "The real bad news is wages, not payrolls",
-    "summary": "Plus, the sustainability of the market recovery",
-    "url": "https://www.ft.com/content/ff557d31-9771-42ee-84bf-537e103ec800?syn-25a6b1a6=1",
-    "published": "2026-12-07T06:30+00:00",
-    "score": 1,
-    "first_seen": "2026-12-07T15:23+00:00"
+    "headline": "Lululemon says it will exit footwear category, reports declining sales",
+    "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
+    "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+    "published": "2026-12-08T23:19+00:00",
+    "score": 0,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
     "id": "a804024bf042",
@@ -1870,34 +1770,44 @@
     "first_seen": "2026-12-08T05:02+00:00"
   },
   {
-    "id": "ed6cab5d861d",
-    "source": "FT",
-    "headline": "AI could break Nato’s encryption sooner than feared, chief warns",
-    "summary": "Mark Rutte says alliance is taking threat to its military secrets ‘extremely seriously’",
-    "url": "https://www.ft.com/content/0835c509-4463-4243-8a7c-4fa95bb553a7?syn-25a6b1a6=1",
-    "published": "2026-12-07T16:00+00:00",
-    "score": 0,
-    "first_seen": "2026-12-08T05:02+00:00"
+    "id": "651e2dd8ccbd",
+    "source": "CNBC",
+    "headline": "Congress scrambles to avoid government shutdown looming days away",
+    "summary": "The House and Senate are on different pages with the U.S. government just days away from shutting down.",
+    "url": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
+    "published": "2026-12-08T23:16+00:00",
+    "score": -1,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
-    "id": "91bb2ef32d49",
-    "source": "BBC",
-    "headline": "Report calls for government spending transparency",
-    "summary": "Report says it is more important than ever the government can demonstrate how public money is spent.",
-    "url": "https://www.bbc.co.uk/news/articles/cmewv781exqgo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-07T15:36+00:00",
-    "score": 0,
-    "first_seen": "2026-12-08T05:02+00:00"
+    "id": "b2ec55402925",
+    "source": "CNBC",
+    "headline": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
+    "summary": "S&P is reviewing Nvidia’s AA credit rating as governance scrutiny around CEO Jensen Huang weighs on bonds and credit spreads.",
+    "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
+    "published": "2026-12-08T22:56+00:00",
+    "score": -1,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
-    "id": "f59d8cff9ad0",
+    "id": "c4947bb1eb0a",
     "source": "BBC",
-    "headline": "Distilleries say tax rises forcing them to change how they work",
-    "summary": "Two Warwickshire distillers speak as the duty paid on a bottle of gin will rise again in February.",
-    "url": "https://www.bbc.co.uk/news/articles/ckn801pp80g4o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-07T09:30+00:00",
-    "score": 0,
-    "first_seen": "2026-12-07T15:23+00:00"
+    "headline": "Tech Life",
+    "summary": "AI is helping to provide essential government services to the people of Ukraine.",
+    "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-08T21:00+00:00",
+    "score": -1,
+    "first_seen": "2026-12-09T04:48+00:00"
+  },
+  {
+    "id": "f837f54ae97d",
+    "source": "CNBC",
+    "headline": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
+    "summary": "The Labor Department issued a final rule aiming to boost uptake of alts like private equity and venture capital in 401(k) plans.",
+    "url": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html",
+    "published": "2026-12-08T19:59+00:00",
+    "score": -1,
+    "first_seen": "2026-12-08T18:28+00:00"
   },
   {
     "id": "e0ab44a13fc4",
@@ -1906,16 +1816,6 @@
     "summary": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
     "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
     "published": "2026-12-08T17:13+00:00",
-    "score": -1,
-    "first_seen": "2026-12-08T18:28+00:00"
-  },
-  {
-    "id": "f837f54ae97d",
-    "source": "CNBC",
-    "headline": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
-    "summary": "The Labor Department issued a final rule aiming to boost uptake of alts like private equity and venture capital in 401(k) plans.",
-    "url": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html",
-    "published": "2026-12-08T16:55+00:00",
     "score": -1,
     "first_seen": "2026-12-08T18:28+00:00"
   },
@@ -1960,24 +1860,24 @@
     "first_seen": "2026-12-08T18:28+00:00"
   },
   {
-    "id": "615403b4146d",
+    "id": "abc34e212fae",
     "source": "CNBC",
-    "headline": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
-    "summary": "Schumer's retirement will set off a rare open primary to replace him in New York.",
-    "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
-    "published": "2026-12-07T13:18+00:00",
-    "score": -1,
-    "first_seen": "2026-12-06T21:53+00:00"
+    "headline": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
+    "summary": "In the wake of \"suspicious activity,\" Principal Financial Group took systems offline. Experts explain how to protect a nest egg from cybersecurity threats.",
+    "url": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
+    "published": "2026-12-08T20:09+00:00",
+    "score": -2,
+    "first_seen": "2026-12-08T05:02+00:00"
   },
   {
-    "id": "96f2d4331155",
-    "source": "BBC",
-    "headline": "What do Australian teenagers think of the social media ban one year on?",
-    "summary": "The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation.",
-    "url": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-07T11:51+00:00",
-    "score": -1,
-    "first_seen": "2026-12-07T15:23+00:00"
+    "id": "31952803a4b1",
+    "source": "CNBC",
+    "headline": "White House communications director Steven Cheung to step down",
+    "summary": "Cheung's announcement adds to a series of recent changes to Trump's White House staff.",
+    "url": "https://www.cnbc.com/2026/12/08/steven-cheung-trump-white-house.html",
+    "published": "2026-12-08T19:52+00:00",
+    "score": -2,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
     "id": "7c79ac968500",
@@ -1985,7 +1885,7 @@
     "headline": "NSA says foreign actors are ‘actively targeting’ leading US AI companies",
     "summary": "Statement comes amid growing concerns over robustness of the technology that underpins cyber security",
     "url": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1",
-    "published": "2026-12-08T17:55+00:00",
+    "published": "2026-12-08T18:34+00:00",
     "score": -2,
     "first_seen": "2026-12-08T18:28+00:00"
   },
@@ -2060,16 +1960,6 @@
     "first_seen": "2026-12-08T05:02+00:00"
   },
   {
-    "id": "abc34e212fae",
-    "source": "CNBC",
-    "headline": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
-    "summary": "In the wake of \"suspicious activity,\" Principal Financial Group took systems offline. Experts explain how to protect a nest egg from cybersecurity threats.",
-    "url": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
-    "published": "2026-12-08T00:07+00:00",
-    "score": -2,
-    "first_seen": "2026-12-08T05:02+00:00"
-  },
-  {
     "id": "c010380924e4",
     "source": "FT",
     "headline": "Embryo research limit should be extended to 30 days, says UK bioethics body",
@@ -2080,24 +1970,64 @@
     "first_seen": "2026-12-08T05:02+00:00"
   },
   {
-    "id": "9578d81865dd",
-    "source": "FT",
-    "headline": "Glencore boss: case for Rio Tinto mega-merger ‘hasn’t changed’",
-    "summary": "Chief executive Gary Nagle was unable to seal a combination with rival this year but says ‘underlying thesis’ for tie-up remains",
-    "url": "https://www.ft.com/content/3fc10956-d09c-4292-a029-633850b6dcad?syn-25a6b1a6=1",
-    "published": "2026-12-07T15:24+00:00",
-    "score": -2,
+    "id": "ae3d1c9631e1",
+    "source": "BBC",
+    "headline": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+    "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+    "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-09T02:54+00:00",
+    "score": -3,
+    "first_seen": "2026-12-08T18:28+00:00"
+  },
+  {
+    "id": "c7a7e5ea46b5",
+    "source": "BBC",
+    "headline": "A resurgence for the soap that grows on trees",
+    "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+    "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-09T00:00+00:00",
+    "score": -3,
+    "first_seen": "2026-12-09T04:48+00:00"
+  },
+  {
+    "id": "719a04b248e9",
+    "source": "BBC",
+    "headline": "What we know about New York subway killing of chef Liang Jie Cai",
+    "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+    "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-08T23:10+00:00",
+    "score": -3,
     "first_seen": "2026-12-08T05:02+00:00"
   },
   {
-    "id": "074682498b1f",
-    "source": "BBC",
-    "headline": "Grounded aircraft, mounting debts: Can India's SpiceJet get back in the air?",
-    "summary": "Amid mounting losses and repeated flight cancellations, SpiceJet has suspended its flights for six days starting 5 December.",
-    "url": "https://www.bbc.co.uk/news/articles/c57427wxm38go?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-07T09:15+00:00",
-    "score": -2,
-    "first_seen": "2026-12-07T15:23+00:00"
+    "id": "e7d39140dfd9",
+    "source": "TechCrunch",
+    "headline": "Vevo is shutting down in 2027",
+    "summary": "Artists’ music videos will continue to be accessible through their official YouTube channels.",
+    "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+    "published": "2026-12-08T21:26+00:00",
+    "score": -3,
+    "first_seen": "2026-12-09T04:48+00:00"
+  },
+  {
+    "id": "be4c144508ab",
+    "source": "The Verge",
+    "headline": "Brand-new PS5 games can ship on disc in 2028",
+    "summary": "Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, Game File reports. The deadline gives publishers a date to work against for their disc orders, though […]",
+    "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+    "published": "2026-12-08T20:34+00:00",
+    "score": -3,
+    "first_seen": "2026-12-09T04:48+00:00"
+  },
+  {
+    "id": "6f4cdc2f5053",
+    "source": "The Verge",
+    "headline": "Vampire Survivors is joining Netflix’s TV games lineup",
+    "summary": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller. Vampire Survivors: Netflix Edition includes the Legacy of the Moonspell, Tides of Foscari, and Legacy of the Bloodmoon expansions, according to developer […]",
+    "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+    "published": "2026-12-08T19:23+00:00",
+    "score": -3,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
     "id": "9f5757784bf0",
@@ -2106,16 +2036,6 @@
     "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
     "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
     "published": "2026-12-08T17:18+00:00",
-    "score": -3,
-    "first_seen": "2026-12-08T18:28+00:00"
-  },
-  {
-    "id": "ae3d1c9631e1",
-    "source": "BBC",
-    "headline": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-    "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
-    "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-08T15:59+00:00",
     "score": -3,
     "first_seen": "2026-12-08T18:28+00:00"
   },
@@ -2230,16 +2150,6 @@
     "first_seen": "2026-12-08T05:02+00:00"
   },
   {
-    "id": "719a04b248e9",
-    "source": "BBC",
-    "headline": "What we know about New York subway killing of chef Liang Jie Cai",
-    "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
-    "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-07T20:04+00:00",
-    "score": -3,
-    "first_seen": "2026-12-08T05:02+00:00"
-  },
-  {
     "id": "218130c47d4d",
     "source": "FT",
     "headline": "Lula needs to do much more to save the Brazilian Amazon",
@@ -2250,64 +2160,64 @@
     "first_seen": "2026-12-08T05:02+00:00"
   },
   {
-    "id": "2f20601620fd",
-    "source": "TechCrunch",
-    "headline": "DoorDash data breach leaks over 273M users’ addresses",
-    "summary": "Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers.",
-    "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
-    "published": "2026-12-07T14:33+00:00",
-    "score": -3,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "a8cad609b240",
-    "source": "TechCrunch",
-    "headline": "LG’s battery business resumes partial production after cyberattack",
-    "summary": "LG Energy Solution has restarted seven of its 15 manufacturing facilities, after a cyberattack forced a worldwide production shutdown.",
-    "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
-    "published": "2026-12-07T14:18+00:00",
-    "score": -3,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "f73a8a820854",
+    "id": "70ceee070308",
     "source": "BBC",
-    "headline": "What does Bezos investment mean for Liverpool?",
-    "summary": "BBC Sport's Sam Harris breaks down Jeff Bezos' new investment into Liverpool.",
-    "url": "https://www.bbc.co.uk/sport/football/videos/ck4gnxrxz34qo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-07T14:06+00:00",
-    "score": -3,
-    "first_seen": "2026-12-07T15:23+00:00"
+    "headline": "Ferrari boss says controversial EV was launched in wrong colour",
+    "summary": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
+    "url": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-09T04:23+00:00",
+    "score": -4,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
-    "id": "63140d5e2119",
+    "id": "0ffcbb013c9d",
+    "source": "FT",
+    "headline": "Alexandria Ocasio-Cortez blows Democratic presidential race ‘wide open’",
+    "summary": "New York representative’s decision to run for the Senate leaves progressives without an obvious national champion",
+    "url": "https://www.ft.com/content/1fa0453e-6c7c-4057-a78b-6ae33618f001?syn-25a6b1a6=1",
+    "published": "2026-12-09T00:48+00:00",
+    "score": -4,
+    "first_seen": "2026-12-09T04:48+00:00"
+  },
+  {
+    "id": "3ce71f3ec684",
     "source": "CNBC",
-    "headline": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
-    "summary": "Lilly plans to file for Food and Drug Administration approval of the drug for obesity in the first quarter of 2027.",
-    "url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
-    "published": "2026-12-07T11:30+00:00",
-    "score": -3,
-    "first_seen": "2026-12-07T15:23+00:00"
+    "headline": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+    "summary": "General Motors CEO and Chair Mary Barra on Tuesday said she has no immediate plans to retire from the Detroit automaker.",
+    "url": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
+    "published": "2026-12-08T23:58+00:00",
+    "score": -4,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
-    "id": "500a17c47af4",
-    "source": "BBC",
-    "headline": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
-    "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
-    "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-07T11:28+00:00",
-    "score": -3,
-    "first_seen": "2026-12-07T15:23+00:00"
+    "id": "8f283be08d28",
+    "source": "TechCrunch",
+    "headline": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+    "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+    "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+    "published": "2026-12-08T23:54+00:00",
+    "score": -4,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
-    "id": "d6e16e0c39d1",
-    "source": "BBC",
-    "headline": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
-    "summary": "Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.",
-    "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-07T07:11+00:00",
-    "score": -3,
-    "first_seen": "2026-12-07T15:23+00:00"
+    "id": "f496d4dac334",
+    "source": "The Verge",
+    "headline": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
+    "summary": "When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day. Now, it's finally evolving with the new Juice Pack Extreme, a version with a built-in kickstand, better lens protection, an even larger battery, and a magnetic ring […]",
+    "url": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
+    "published": "2026-12-08T20:31+00:00",
+    "score": -4,
+    "first_seen": "2026-12-09T04:48+00:00"
+  },
+  {
+    "id": "ba9ad900cb40",
+    "source": "The Economist",
+    "headline": "Can a rudderless Substack thrive in the AI era?",
+    "summary": "New creators are struggling to break through",
+    "url": "https://www.economist.com/business/2026/12/08/can-a-rudderless-substack-thrive-in-the-ai-era",
+    "published": "2026-12-08T18:15+00:00",
+    "score": -4,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
     "id": "efc57478f851",
@@ -2390,74 +2300,34 @@
     "first_seen": "2026-12-08T05:02+00:00"
   },
   {
-    "id": "dab4eaf52ee8",
-    "source": "CNBC",
-    "headline": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
-    "summary": "The test raises the stakes for Washington in the emerging area of military competition in space, including intercepting missiles from orbit.",
-    "url": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
-    "published": "2026-12-07T16:36+00:00",
-    "score": -4,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "9efc4ed6cf5c",
-    "source": "FT",
-    "headline": "How can Burnham fund the BBC?",
-    "summary": "Britain’s public service broadcaster says it is being forced to cut services as the rise of streaming eats into its income",
-    "url": "https://www.ft.com/content/fbbdc0e9-7609-4e25-975d-a17107afea48?syn-25a6b1a6=1",
-    "published": "2026-12-07T14:34+00:00",
-    "score": -4,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "c8b3f0bf7f5d",
-    "source": "CNBC",
-    "headline": "Use Warren Buffett’s powerful trick to explain complex ideas and project confidence, says expert",
-    "summary": "Communication expert Dorie Clark calls it the \"object lesson\" strategy. Here's what it means — and exactly how to use it.",
-    "url": "https://www.cnbc.com/make-it/2026/12/07/warren-buffett-object-lesson-communication.html",
-    "published": "2026-12-07T14:34+00:00",
-    "score": -4,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "db6646c43b59",
+    "id": "060f092dad15",
     "source": "TechCrunch",
-    "headline": "Cohere updates its open source transcription model, launches a nano version",
-    "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
-    "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-    "published": "2026-12-07T14:00+00:00",
-    "score": -4,
-    "first_seen": "2026-12-07T15:23+00:00"
+    "headline": "Making sense of Silicon Valley’s fears of broken web encryption",
+    "summary": "Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.",
+    "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+    "published": "2026-12-08T21:20+00:00",
+    "score": -5,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
-    "id": "9426cd3ea302",
-    "source": "BBC",
-    "headline": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-    "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
-    "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-07T13:10+00:00",
-    "score": -4,
-    "first_seen": "2026-12-07T15:23+00:00"
+    "id": "5d1df51dba09",
+    "source": "CNBC",
+    "headline": "Young people are ‘hobbymaxxing.’ Financial planners share how much to spend on a new hobby",
+    "summary": "Staring a new hobby can be expensive. A financial planner says gives insights on how much and when to spend big on a new activity.",
+    "url": "https://www.cnbc.com/make-it/2026/12/08/how-much-spend-on-hobbies-budget.html",
+    "published": "2026-12-08T20:00+00:00",
+    "score": -5,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
-    "id": "e61bfa96787f",
-    "source": "BBC",
-    "headline": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-    "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
-    "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-07T10:49+00:00",
-    "score": -4,
-    "first_seen": "2026-12-07T03:30+00:00"
-  },
-  {
-    "id": "2cdd52301680",
-    "source": "BBC",
-    "headline": "Are you already spending too much? Here's how to stop",
-    "summary": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
-    "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-07T09:11+00:00",
-    "score": -4,
-    "first_seen": "2026-12-07T03:30+00:00"
+    "id": "89057bbb0d35",
+    "source": "FT",
+    "headline": "Scotland sets out plans to ‘significantly limit’ new data centres",
+    "summary": "Projects should be built on brownfield land and powered by clean energy, devolved government says",
+    "url": "https://www.ft.com/content/90fd63b5-b68b-4a38-bbc5-f0eee85bdbee?syn-25a6b1a6=1",
+    "published": "2026-12-08T18:12+00:00",
+    "score": -5,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
     "id": "28da25f48f07",
@@ -2493,7 +2363,7 @@
     "id": "8f7f8a8427d5",
     "source": "The Guardian",
     "headline": "‘Build a preteen’: how innocent photos of children are being turned into explicit sexual abuse material",
-    "summary": "Exclusive: Guardian investigation reveals that offenders are increasingly using artificial intelligence tools, easily available online, to ‘nudify’ photos of minors A former Australian school teacher collected photographs of clothed children from social media apps including Instagram and TikTok and used artificial intelligence bots on Telegram to transform them into explicit images. Christopher Ge",
+    "summary": "Exclusive: Guardian investigation reveals that offenders around the world are increasingly using artificial intelligence tools, easily available online, to ‘nudify’ photos of minors A former Australian school teacher collected photographs of clothed children from social media apps including Instagram and TikTok and used artificial intelligence bots on Telegram to transform them into explicit image",
     "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb",
     "published": "2026-12-08T14:00+00:00",
     "score": -5,
@@ -2620,76 +2490,6 @@
     "first_seen": "2026-12-08T05:02+00:00"
   },
   {
-    "id": "601addd4e425",
-    "source": "TechCrunch",
-    "headline": "Kindle books are getting their own version of a director’s commentary with ‘Author Notes’",
-    "summary": "Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books.",
-    "url": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
-    "published": "2026-12-07T16:46+00:00",
-    "score": -5,
-    "first_seen": "2026-12-08T05:02+00:00"
-  },
-  {
-    "id": "6a19a4be3d99",
-    "source": "BBC",
-    "headline": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-    "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
-    "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-07T15:21+00:00",
-    "score": -5,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "308490babcd2",
-    "source": "BBC",
-    "headline": "New stained-glass windows unveiled in Notre-Dame Cathedral",
-    "summary": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
-    "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-07T13:43+00:00",
-    "score": -5,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "974acee31f73",
-    "source": "BBC",
-    "headline": "Germany's 'White Tiger' online predator sentenced to over nine years",
-    "summary": "The defendant was accused of multiple crimes online, including coercing a 13-year-old to take his own life while live-streaming.",
-    "url": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-07T11:52+00:00",
-    "score": -5,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "c918725eafb5",
-    "source": "FT",
-    "headline": "Accenture fires Americas chief over relationship with employee",
-    "summary": "John Walsh forced out after 40-year career at IT consulting group",
-    "url": "https://www.ft.com/content/ae8ec4f9-d4e3-4fa5-a685-e66d63892490?syn-25a6b1a6=1",
-    "published": "2026-12-07T11:35+00:00",
-    "score": -5,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "a57a3cef7b8e",
-    "source": "The Verge",
-    "headline": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
-    "summary": "The first trailer for Spider-Man: Beyond the Spider-Verse has arrived, and instead of focusing on the film's sprawling multiverse of Spider-Men, it's more interested in what happens when Miles Morales meets himself. The trailer follows a teaser the other day, and has been playing in front of the re-release of the live-action Spider-Man: Brand New […]",
-    "url": "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero",
-    "published": "2026-12-07T09:00+00:00",
-    "score": -5,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "fd8661fd6190",
-    "source": "BBC",
-    "headline": "South Africa's ports face fresh disruption after cyber threat",
-    "summary": "The threat has been contained but it will likely add more pressure to a struggling port network.",
-    "url": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-07T08:37+00:00",
-    "score": -5,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
     "id": "1c44b24225fd",
     "source": "FT",
     "headline": "Insurers’ clever dealings put US watchdogs on guard",
@@ -2710,24 +2510,14 @@
     "first_seen": "2026-12-08T18:28+00:00"
   },
   {
-    "id": "a0cbbc6954b3",
-    "source": "The Guardian",
-    "headline": "New York Times agrees to acquire film platform Letterboxd for $330m",
-    "summary": "Times Company says platform to log and review films will remain free to access with paid subscription models The New York Times company has entered into an agreement to acquire Letterboxd, the popular social network for film enthusiasts, for $330m, the companies announced on Monday. Founded in 2011, Letterboxd, which allows users to “log, rate, review and share what they watch” serves 35 million m",
-    "url": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition",
-    "published": "2026-12-07T14:36+00:00",
-    "score": -6,
-    "first_seen": "2026-12-08T05:02+00:00"
-  },
-  {
-    "id": "cf25c3ed6818",
-    "source": "The Verge",
-    "headline": "The biggest game of the year is made up of the tiniest details",
-    "summary": "There is a lot you can do in Grand Theft Auto VI, and the game tracks much of it. So far during my time in Vice City I've died 30 times (twice from exploding), sold more than $10,000 worth of illegal drugs, and survived a fall of 193 feet. That's all typical GTA stuff. But […]",
-    "url": "https://www.theverge.com/entertainment/1037525/gta-6-details-hand-holding-coffee",
-    "published": "2026-12-07T12:00+00:00",
-    "score": -6,
-    "first_seen": "2026-12-07T15:23+00:00"
+    "id": "fd2d10564540",
+    "source": "FT",
+    "headline": "FirstFT: US charges Chinese businessman in Nvidia chip-smuggling probe",
+    "summary": "Also in today’s newsletter: Citi’s latest setback and NSA says foreign actors are ‘actively targeting’ US AI companies",
+    "url": "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e?syn-25a6b1a6=1",
+    "published": "2026-12-08T21:39+00:00",
+    "score": -7,
+    "first_seen": "2026-12-09T04:48+00:00"
   },
   {
     "id": "85004016105c",
@@ -2736,16 +2526,6 @@
     "summary": "The New York Times Co. announced it will acquire the film-focused social platform Letterboxd for $330 million in a deal set to close in early 2027.",
     "url": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
     "published": "2026-12-07T17:15+00:00",
-    "score": -7,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "0bd195699d68",
-    "source": "FT",
-    "headline": "FirstFT: Israel’s Eisenkot says he can form government",
-    "summary": "Also in today’s newsletter: Fed rate rises expected and 23-hour-a-day trading begins in New York",
-    "url": "https://www.ft.com/content/b7001b43-398b-4bd7-adae-32b99d210fec?syn-25a6b1a6=1",
-    "published": "2026-12-07T10:52+00:00",
     "score": -7,
     "first_seen": "2026-12-07T15:23+00:00"
   },
@@ -2760,6 +2540,16 @@
     "first_seen": "2026-12-08T18:28+00:00"
   },
   {
+    "id": "065383748996",
+    "source": "The Guardian",
+    "headline": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+    "summary": "The court filing details more than a year of conversations in which the AI bot engaged with Jesse Van Rootselaar’s fantasies of mass violence and school shootings Chat logs quoted in a new court filing show that ChatGPT helped a teenager evade detection as she plotted one of the worst school shootings in Canada’s history. Jesse Van Rootselaar, 18, killed her mother and 11-year-old brother in Tumbl",
+    "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+    "published": "2026-12-09T00:37+00:00",
+    "score": -9,
+    "first_seen": "2026-12-09T04:48+00:00"
+  },
+  {
     "id": "b63fba4f5dfc",
     "source": "CNBC",
     "headline": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
@@ -2768,16 +2558,6 @@
     "published": "2026-12-08T01:46+00:00",
     "score": -9,
     "first_seen": "2026-12-08T05:02+00:00"
-  },
-  {
-    "id": "5f799b2773f4",
-    "source": "CNBC",
-    "headline": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
-    "summary": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
-    "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
-    "published": "2026-12-07T06:47+00:00",
-    "score": -9,
-    "first_seen": "2026-12-07T15:23+00:00"
   },
   {
     "id": "c6efc0618c9c",
@@ -2813,9 +2593,9 @@
     "id": "7dbd49c306c3",
     "source": "BBC",
     "headline": "Batman and Daredevil comic book author Frank Miller dies at 69",
-    "summary": "Best known for his acclaimed works, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+    "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
     "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-08T18:23+00:00",
+    "published": "2026-12-08T19:15+00:00",
     "score": -13,
     "first_seen": "2026-12-08T18:28+00:00"
   },
@@ -2838,36 +2618,6 @@
     "published": "2026-12-08T12:34+00:00",
     "score": -13,
     "first_seen": "2026-12-08T18:28+00:00"
-  },
-  {
-    "id": "87d7e70e09c1",
-    "source": "The Economist",
-    "headline": "Bartleby newsletter: Agents are even more irritating than people",
-    "summary": "Andrew Palmer, our Bartleby columnist, on the role of AI in justice and management",
-    "url": "https://www.economist.com/business/2026/12/07/bartleby-newsletter-agents-are-even-more-irritating-than-people",
-    "published": "2026-12-07T15:13+00:00",
-    "score": -13,
-    "first_seen": "2026-12-08T05:02+00:00"
-  },
-  {
-    "id": "5f6b87590643",
-    "source": "FT",
-    "headline": "Man City executives probed by football regulator after damning ruling",
-    "summary": "Watchdog finds ‘grounds for concern’ about suitability of some individuals identified in decision published on Sunday",
-    "url": "https://www.ft.com/content/55f85c32-d171-453d-b2e5-9f99db8095c2?syn-25a6b1a6=1",
-    "published": "2026-12-07T12:58+00:00",
-    "score": -13,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "0a61285f1a94",
-    "source": "BBC",
-    "headline": "One of last WW2 Navajo Code Talkers dies",
-    "summary": "Thomas Begay was one of hundreds of Navajo men who used their language to create and deploy a code the Japanese could not crack.",
-    "url": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-07T11:16+00:00",
-    "score": -13,
-    "first_seen": "2026-12-07T15:23+00:00"
   },
   {
     "id": "4a965b826e4b",
@@ -2908,25 +2658,5 @@
     "published": "2026-12-07T17:16+00:00",
     "score": -15,
     "first_seen": "2026-12-08T05:02+00:00"
-  },
-  {
-    "id": "b64d0543c64c",
-    "source": "BBC",
-    "headline": "Pakistan accuses India's spy agency of masterminding copper mine attack",
-    "summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
-    "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-07T11:11+00:00",
-    "score": -15,
-    "first_seen": "2026-12-07T15:23+00:00"
-  },
-  {
-    "id": "6abcf69450f5",
-    "source": "BBC",
-    "headline": "New Yorkers march to honour immigrant chef killed in subway attack",
-    "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-    "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-07T09:27+00:00",
-    "score": -15,
-    "first_seen": "2026-12-06T21:53+00:00"
   }
 ]
