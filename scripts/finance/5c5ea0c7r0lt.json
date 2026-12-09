@@ -402,8 +402,8 @@
   {
    "at": "fifth",
    "cam": [
-    60,
-    30,
+    50,
+    42,
     1.0
    ],
    "areas": [
@@ -417,9 +417,21 @@
     }
    ],
    "flags": [
-    "uk"
+    "uk",
+    "cn"
    ],
-   "view": "A fifth of world trade."
+   "view": "A fifth of world trade.",
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "UK economy",
+     "sub": "almost as big",
+     "side": "left"
+    }
+   ]
   },
   {
    "at": "nine",
