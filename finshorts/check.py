@@ -330,8 +330,9 @@ def check_beats(sc, ch, low):
     # TikTok first 3 seconds (3 Dec 2026, TikTok stats since 25 Nov: 31% of viewers gone by second 1, 49% by second 2,
     # 61% by second 3, and every video stalls near 190 views). The title frame must give way to the first fly-to by
     # about second 3, and the first sentence must land the stakes fast. Hard rule on TikTok-only videos, advice elsewhere.
+    # Kieron 9 Dec: "merge only for TikTok": videos YouTube also gets are left as they were (no warning either).
     tiktok_only = sc.get("opener") == "statement" or sc.get("length") in (40, 60)
-    rule = errors if tiktok_only else warns
+    rule = errors if tiktok_only else []
     if first_cut is not None and first_cut >= FIRST_CUT_WORD:
         rule.append(f"beat 2 starts on spoken word {first_cut + 1}; start it by word {FIRST_CUT_WORD} (~3 seconds) so "
                     "the title frame gives way to the first fly-to before viewers swipe (SCRIPT_GUIDE.md \"TikTok first 3 seconds\")")

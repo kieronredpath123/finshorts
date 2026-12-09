@@ -248,9 +248,10 @@ Median curve: 31% gone by second 1, 49% by second 2, 61% by second 3, 76% by sec
   sentence 2, never at word 20-30.
 - **intro `big` = the stakes** (a number from the summary, or the one-word consequence), not a topic label. "STARLINK
   MOBILE" tells nobody why to stay; "$20B" or "BLOCKED" does.
-- `python run.py check` makes both rules ERRORs on TikTok-only videos (`opener=statement` / `length` set) and WARNs on
-  the rest. The renderer draws the whole title, face and underline on frame one and punches the globe in over the
-  first 0.7 seconds, so frame one already moves.
+- **TikTok-only videos only** (`opener=statement` / `length` set; Kieron 9 Dec: "only for TikTok"). `python run.py check`
+  makes both rules ERRORs there and says nothing on videos YouTube also gets, which keep their old opening. On
+  TikTok-only videos the renderer draws the whole title, face and underline on frame one and punches the globe in
+  over the first 0.7 seconds, so frame one already moves.
 
 Plan it like the reel: the hook names the famous person, then fly to where it happened, then each consequence or
 reaction gets its own place (arcs from the people reacting, pins for the companies), then 2-3 `view` beats for the
@@ -378,7 +379,7 @@ Optional but expected in most videos: `data`, `punch`. Add `quotes` whenever the
 
 ## Statement opener (TikTok-only videos, Kieron 20 Nov 2026)
 `python run.py plan` prints `opener=statement` when only TikTok gets this video (the 17:00 and 23:00 slots; the 07:00 TikTok was
-stopped on 3 Dec, and 15:00 joins as a shared slot on 14 Dec). TikTok loses about half its viewers by second 2 with the question title, so these videos open on a claim:
+stopped on 3 Dec; 12, 15, 20 and 22 are shared with YouTube). TikTok loses about half its viewers by second 2 with the question title, so these videos open on a claim:
 - Add `"opener": "statement"` to the script.
 - `title_card` = the boldest true claim in the story as a short statement, ≤60 chars, **no question mark**:
   "Elon Musk just called himself foolish", "Trump is buying Nvidia with your pension's money" (only if the facts say so).
