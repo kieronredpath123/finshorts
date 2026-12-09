@@ -1,0 +1,503 @@
+{
+  "id": "18fa20967b1f",
+  "source": "The Guardian",
+  "headline": "Nvidia investor sues board for damages caused by rehiring Jensen Huang",
+  "url": "https://www.theguardian.com/technology/2026/dec/08/nvidia-board-investor-lawsuit-jensen-huang",
+  "format": "newsglobe",
+  "title_card": "Why is an Nvidia investor suing over Huang's comeback?",
+  "hook_type": "consequence",
+  "analysis_type": "bull_bear",
+  "intro": {
+    "top": "Jensen Huang",
+    "big": [
+      [
+        "SUED",
+        "red"
+      ],
+      [
+        "over the comeback",
+        "white"
+      ]
+    ],
+    "sub": "An Nvidia shareholder takes on the board",
+    "face": "Jensen Huang",
+    "face_label": "Rehired CEO"
+  },
+  "beats": [
+    {
+      "cam": [
+        -100,
+        38,
+        2
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "flag:us"
+        }
+      ],
+      "flags": [
+        "us"
+      ],
+      "face": "Jensen Huang",
+      "pins": [
+        {
+          "ll": [
+            -121.9631,
+            37.3708
+          ],
+          "label": "Nvidia HQ",
+          "sub": "Santa Clara, California"
+        }
+      ]
+    },
+    {
+      "at": "shareholder",
+      "cam": [
+        -121.9631,
+        37.3708,
+        8
+      ],
+      "areas": [
+        {
+          "name": "California",
+          "fill": "red"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            -121.9631,
+            37.3708
+          ],
+          "label": "Nvidia board",
+          "sub": "now being sued"
+        }
+      ],
+      "card": {
+        "source": "The Guardian",
+        "date": "8 Dec 2026",
+        "headline": "Nvidia investor sues board for damages caused by rehiring Jensen Huang",
+        "logo": "Nvidia",
+        "label": "The lawsuit"
+      }
+    },
+    {
+      "at": "directors",
+      "cam": [
+        -121.9631,
+        37.3708,
+        8
+      ],
+      "card": {
+        "source": "The Guardian",
+        "date": "8 Dec 2026",
+        "headline": "Nvidia investor sues board for damages caused by rehiring Jensen Huang",
+        "number": "BREACH",
+        "number_sub": "of fiduciary duty, alleged",
+        "label": "The claim"
+      }
+    },
+    {
+      "at": "affair",
+      "cam": [
+        150,
+        45,
+        1.4
+      ],
+      "areas": [
+        {
+          "name": "China",
+          "fill": "red"
+        }
+      ],
+      "flags": [
+        "us",
+        "cn"
+      ],
+      "pins": [
+        {
+          "ll": [
+            116.4,
+            39.9
+          ],
+          "label": "China",
+          "sub": "suspected intelligence ties"
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            -121.9631,
+            37.3708
+          ],
+          "to": [
+            116.4,
+            39.9
+          ]
+        }
+      ]
+    },
+    {
+      "at": "Alice",
+      "cam": [
+        -121.9631,
+        37.3708,
+        7
+      ],
+      "face": "Jensen Huang",
+      "card": {
+        "source": "The Guardian",
+        "date": "8 Dec 2026",
+        "headline": "Nvidia investor sues board for damages caused by rehiring Jensen Huang",
+        "photo": "Jensen Huang",
+        "label": "Relationship concealed?"
+      }
+    },
+    {
+      "at": "owner",
+      "cam": [
+        -121.9631,
+        37.3708,
+        6
+      ],
+      "areas": [
+        {
+          "name": "California",
+          "fill": "gold"
+        }
+      ],
+      "view": "An owner is suing the people paid to protect owners."
+    },
+    {
+      "at": "bull",
+      "cam": [
+        -74.011,
+        40.706,
+        8
+      ],
+      "areas": [
+        {
+          "name": "New York",
+          "fill": "blue"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            -74.011,
+            40.706
+          ],
+          "label": "Wall Street",
+          "sub": "cheered his return"
+        }
+      ],
+      "view": "Best case: the suit fades and the comeback holds."
+    },
+    {
+      "at": "bear",
+      "cam": [
+        -121.9631,
+        37.3708,
+        8
+      ],
+      "pins": [
+        {
+          "ll": [
+            -121.9631,
+            37.3708
+          ],
+          "label": "Nvidia HQ",
+          "sub": "report delayed"
+        }
+      ],
+      "card": {
+        "source": "BBC",
+        "date": "7 Dec 2026",
+        "headline": "Nvidia shares fall further as Huang's affair delays financial filing",
+        "logo": "Nvidia",
+        "label": "Material weaknesses"
+      }
+    },
+    {
+      "at": "fell",
+      "cam": [
+        -74.011,
+        40.706,
+        8
+      ],
+      "pins": [
+        {
+          "ll": [
+            -74.011,
+            40.706
+          ],
+          "label": "Wall Street",
+          "sub": "Nvidia shares"
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            -121.9631,
+            37.3708
+          ],
+          "to": [
+            -74.011,
+            40.706
+          ]
+        }
+      ],
+      "card": {
+        "source": "FT",
+        "date": "7 Dec 2026",
+        "headline": "Nvidia shares fall 6% after delay to quarterly report",
+        "number": "-6%",
+        "number_sub": "Nvidia shares",
+        "label": "The reaction"
+      }
+    },
+    {
+      "at": "reviewing",
+      "cam": [
+        -74.011,
+        40.706,
+        8
+      ],
+      "pins": [
+        {
+          "ll": [
+            -74.011,
+            40.706
+          ],
+          "label": "S&P",
+          "sub": "credit review"
+        }
+      ],
+      "card": {
+        "source": "CNBC",
+        "date": "8 Dec 2026",
+        "headline": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
+        "number": "AA",
+        "number_sub": "rating under review",
+        "label": "Next casualty?"
+      }
+    },
+    {
+      "at": "Enron's",
+      "cam": [
+        -95.3698,
+        29.7604,
+        7
+      ],
+      "areas": [
+        {
+          "name": "Texas",
+          "fill": "red"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            -95.3698,
+            29.7604
+          ],
+          "label": "Enron",
+          "sub": "Houston, collapsed 2001"
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            -95.3698,
+            29.7604
+          ],
+          "to": [
+            -121.9631,
+            37.3708
+          ]
+        }
+      ],
+      "card": {
+        "source": "TechCrunch",
+        "date": "8 Dec 2026",
+        "headline": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+        "logo": "Enron",
+        "label": "Same seat"
+      }
+    },
+    {
+      "at": "Honestly",
+      "cam": [
+        -121.9631,
+        37.3708,
+        7
+      ],
+      "face": "Jensen Huang",
+      "view": "My view: bearish until that delayed report lands."
+    },
+    {
+      "at": "trackers",
+      "cam": [
+        -98,
+        39,
+        2
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "gold"
+        }
+      ],
+      "view": "Your index fund owns a big slice of this fight."
+    },
+    {
+      "at": "dearer",
+      "cam": [
+        -74.011,
+        40.706,
+        8
+      ],
+      "pins": [
+        {
+          "ll": [
+            -74.011,
+            40.706
+          ],
+          "label": "Bond market",
+          "sub": "Nvidia's borrowing costs"
+        }
+      ],
+      "view": "Lower rating, dearer borrowing, louder doubt."
+    },
+    {
+      "at": "clean",
+      "cam": [
+        -121.9631,
+        37.3708,
+        8
+      ],
+      "pins": [
+        {
+          "ll": [
+            -121.9631,
+            37.3708
+          ],
+          "label": "Nvidia HQ",
+          "sub": "the delayed report"
+        }
+      ],
+      "view": "I'm wrong if the delayed report comes back clean."
+    },
+    {
+      "at": "protect",
+      "cam": [
+        -121.9631,
+        37.3708,
+        6
+      ],
+      "face": "Jensen Huang",
+      "question": "Did the board protect shareholders, or protect Huang?"
+    }
+  ],
+  "script": "Jensen Huang's comeback just got Nvidia sued. And the real target isn't Huang. An Nvidia shareholder has sued the board for rehiring Huang as chief executive. The lawsuit, filed on Friday, says the directors breached their duties. Why? Huang was rehired after revelations of an affair with a tech executive. She's suspected of having ties to Chinese intelligence. The suit also alleges Huang hid that relationship, with Alice Huang. So an owner is suing the people paid to protect owners. Here's the bull case. Shareholder suits are common, and many fade or settle quietly. Investors loved his return, and the shares surged over thirty percent. The bear case is uglier. Nvidia delayed its quarterly report over material weaknesses in its controls. The shares fell six percent. Now S&P is reviewing Nvidia's double-A credit rating. Fun fact: Nvidia took Enron's old seat in the S&P five hundred. Nobody wants that comparison sticking. Honestly? I'm in the bear camp, for now. A delayed filing plus a credit review puts the board's judgement on trial, not just Huang's private life. And your money is in it. Nvidia is one of the biggest holdings in most S&P five hundred trackers. If its rating slips, its borrowing gets dearer, and the doubt gets louder. I'd change my mind if that delayed report lands clean. So, did the board protect shareholders, or protect Huang?",
+  "visuals": [
+    {
+      "q": "Jensen Huang",
+      "type": "person",
+      "at": "Jensen"
+    },
+    {
+      "q": "Nvidia headquarters",
+      "type": "entity",
+      "at": "shareholder"
+    },
+    {
+      "q": "courthouse gavel",
+      "type": "thing",
+      "at": "lawsuit,"
+    },
+    {
+      "q": "Wall Street sign New York",
+      "type": "place",
+      "at": "bull"
+    },
+    {
+      "q": "stock market chart red",
+      "type": "thing",
+      "at": "fell"
+    },
+    {
+      "q": "S&P Global headquarters",
+      "type": "entity",
+      "at": "reviewing"
+    },
+    {
+      "q": "Enron logo",
+      "type": "entity",
+      "at": "Enron's"
+    },
+    {
+      "q": "dollar bills stack",
+      "type": "thing",
+      "at": "trackers"
+    }
+  ],
+  "data": [
+    {
+      "at": "thirty",
+      "kind": "big",
+      "title": "Nvidia shares on Huang's return",
+      "items": [
+        {
+          "label": "surge",
+          "display": "+30%"
+        }
+      ]
+    },
+    {
+      "at": "six",
+      "kind": "stock",
+      "title": "Nvidia shares",
+      "items": [
+        {
+          "value": -6,
+          "display": "-6%"
+        }
+      ]
+    },
+    {
+      "at": "double-A",
+      "kind": "big",
+      "title": "Nvidia credit rating",
+      "items": [
+        {
+          "label": "under review",
+          "display": "AA"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "uglier",
+      "text": "UGLIER"
+    },
+    {
+      "at": "Enron's",
+      "text": "ENRON"
+    }
+  ],
+  "yt_title": "Jensen Huang's comeback just got Nvidia sued",
+  "caption": "Nvidia rehired Jensen Huang and now a shareholder is suing the board for it. The comeback isn't over yet.",
+  "description": "One Nvidia shareholder is suing the board for bringing Jensen Huang back after the affair revelations, and says Huang hid the relationship too.\nThe lawsuit alone won't sink Nvidia, but a delayed filing and a credit review on top is a different story. Did the board get this one wrong?",
+  "hashtags": [
+    "jensenhuang",
+    "nvidia",
+    "nvidiastock",
+    "lawsuit",
+    "ai",
+    "chips",
+    "stocks"
+  ]
+}
