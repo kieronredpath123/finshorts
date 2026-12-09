@@ -236,6 +236,22 @@ required (face-first opening); `big` is 1-2 short words/numbers, one part red.
 - `view`: your opinion line, drawn big under a red MY VIEW chip (use on the analysis beats, no card).
 - `question`: the last beat: the pick-a-side comment question.
 
+### TikTok first 3 seconds (3 Dec 2026, from the TikTok retention curves)
+Since 25 Nov every TikTok lands at 170-270 views, whatever the length, opener, style or posting time. That is
+TikTok's first test batch: it only shows a video to more people when the first one holds them, and ours don't.
+Median curve: 31% gone by second 1, 49% by second 2, 61% by second 3, 76% by second 5. The fix is the opening.
+- **Sentence 1: 10 words or fewer**, and it carries the stakes, not just the topic: name + what happened + why it
+  bites. "Donald Trump's Putin diesel deal just collapsed." Not "Xi Jinping gave Kim Jong Un everything a state visit
+  can offer, except the one thing he needs." (18 words: viewers swipe before the twist).
+- **Beat 2 starts by spoken word 10 (~3 seconds).** The title frame is static text; the first fly-to is the pattern
+  break that catches the people about to swipe. Put beat 2's `at` on a word in sentence 1 or the first words of
+  sentence 2, never at word 20-30.
+- **intro `big` = the stakes** (a number from the summary, or the one-word consequence), not a topic label. "STARLINK
+  MOBILE" tells nobody why to stay; "$20B" or "BLOCKED" does.
+- `python run.py check` makes both rules ERRORs on TikTok-only videos (`opener=statement` / `length` set) and WARNs on
+  the rest. The renderer draws the whole title, face and underline on frame one and punches the globe in over the
+  first 0.7 seconds, so frame one already moves.
+
 Plan it like the reel: the hook names the famous person, then fly to where it happened, then each consequence or
 reaction gets its own place (arcs from the people reacting, pins for the companies), then 2-3 `view` beats for the
 analysis, then the question. Facts only from the headline/summary (or listed sources): never invent places, dates
@@ -361,8 +377,8 @@ Optional but expected in most videos: `data`, `punch`. Add `quotes` whenever the
   (the person, the company, the topic).
 
 ## Statement opener (TikTok-only videos, Kieron 20 Nov 2026)
-`python run.py plan` prints `opener=statement` when only TikTok gets this video (the 17:00 and 23:00 slots for now,
-plus 07:00 from 30 Nov). TikTok loses about half its viewers by second 2 with the question title, so these videos open on a claim:
+`python run.py plan` prints `opener=statement` when only TikTok gets this video (the 17:00 and 23:00 slots; the 07:00 TikTok was
+stopped on 3 Dec, and 15:00 joins as a shared slot on 14 Dec). TikTok loses about half its viewers by second 2 with the question title, so these videos open on a claim:
 - Add `"opener": "statement"` to the script.
 - `title_card` = the boldest true claim in the story as a short statement, ≤60 chars, **no question mark**:
   "Elon Musk just called himself foolish", "Trump is buying Nvidia with your pension's money" (only if the facts say so).
