@@ -1,0 +1,556 @@
+{
+ "source": "FT",
+ "headline": "Beijing's bid to control the South China Sea without war",
+ "summary": "The country is stepping up maritime patrols and land reclamation in one of the Pacific's most strategic waterways",
+ "url": "https://www.ft.com/south-china-sea",
+ "format": "newsglobe",
+ "slot_date": "2026-12-09",
+ "extra_headlines": [
+  "Beijing's bid to control the South China Sea without war",
+  "US and Philippines condemn China's use of a water cannon against a Manila coast guard ship",
+  "China Fires Water Cannon at Philippine Vessel in South China Sea"
+ ],
+ "figures_source": [
+  "FT visual story, Dec 2026: Beijing's bid to control the South China Sea without war (Kieron's screenshots): patrols + land reclamation; Chinese ships shadow and block Filipino boats, often forcing them back with water cannon; in the first half of this year incidents were recorded on average every other day",
+  "https://www.nbcnews.com/world/china/south-china-sea-clash-us-backs-philippines-china-fires-water-cannon-pa-rcna613243 (AP, 7 Dec 2026: BRP Teresa Magbanua, one of the Philippines' largest patrol ships, water-cannoned near research ship Tan Suo Er Hao more than 100 nautical miles off Burgos, Ilocos Norte; Manila protest; US condemns 'repeated aggressive actions'; US treaty obligation to defend Philippines; China calls it baseless)",
+  "https://www.usnews.com/news/world/articles/2026-12-05/china-says-it-used-water-cannon-against-philippine-vessel-in-south-china-sea (Reuters, 5 Dec 2026)",
+  "https://chinapower.csis.org/much-trade-transits-the-south-china-sea/ (CSIS ChinaPower: about $3.37tn of trade through the South China Sea in 2016, ~21% of global trade)"
+ ],
+ "photos": {
+  "Xi Jinping": [
+   "Xi Jinping - 2026 (55063342986) (cropped).jpg"
+  ]
+ },
+ "id": "5c5ea0c7r0lt",
+ "slot": 17,
+ "length": 60,
+ "opener": "statement",
+ "title_card": "Xi Jinping is taking the South China Sea without a war",
+ "yt_title": "Xi Jinping's water cannon war, by the numbers",
+ "hook_type": "consequence",
+ "analysis_type": "scale",
+ "script": "Xi Jinping is taking the South China Sea without war. The Financial Times tracked it, and the numbers are wild. In the first half of this year, Chinese ships blocked or blasted Filipino boats with water cannon on average every other day. That's roughly ninety clashes in six months. Beijing is also building land on reefs, turning rocks into bases. And on Saturday it crept closer. A Chinese coast guard ship fired water cannon at one of Manila's biggest patrol ships, more than a hundred nautical miles off the Philippine coast near Burgos. America condemned it. China called that baseless. Now the scale. About three point four trillion dollars of goods a year moves through this sea. That's a fifth of all world trade, almost as big as Britain's entire economy. Every single day, that's over nine billion dollars sailing past those water cannons. My bet? Beijing never needs a blockade. It just needs every ship captain and every insurer to feel nervous. Nervous means pricier shipping, and that ends up on your receipts. And America has a treaty promising to defend the Philippines if its forces are attacked. Should America step in, yes or no?",
+ "caption": "Water cannon every other day and $9bn of trade a day sailing past. Should America step in?",
+ "description": "FT analysis: Chinese ships blocked or water-cannoned Filipino boats on average every other day in the first half of this year, while Beijing builds on reefs. On Saturday it hit one of Manila's biggest patrol ships off northern Luzon.\nAbout $3.4tn of trade a year passes through (CSIS estimate). Should America step in, yes or no?\nSources: Financial Times, AP, Reuters, CSIS ChinaPower.",
+ "hashtags": [
+  "xijinping",
+  "southchinasea",
+  "china",
+  "philippines",
+  "geopolitics",
+  "shipping",
+  "worldnews",
+  "economy"
+ ],
+ "intro": {
+  "top": "South China Sea",
+  "big": [
+   [
+    "EVERY",
+    "white"
+   ],
+   [
+    "2 DAYS",
+    "red"
+   ]
+  ],
+  "sub": "Water cannon clashes",
+  "face": "Xi Jinping",
+  "face_label": "China's leader"
+ },
+ "punch": [
+  {
+   "at": "ninety",
+   "text": "90 CLASHES"
+  },
+  {
+   "at": "nine",
+   "text": "$9BN A DAY"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    114,
+    13,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "Philippines",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "face": "Xi Jinping"
+  },
+  {
+   "at": "South",
+   "cam": [
+    114,
+    13,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "Philippines",
+     "fill": "blue"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "headline": "Beijing's bid to control the South China Sea without war",
+    "date": "Dec 2026",
+    "label": "FT analysis",
+    "photo": "Xi Jinping"
+   }
+  },
+  {
+   "at": "numbers",
+   "cam": [
+    117.0,
+    13.0,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "Philippines",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      117.76,
+      15.15
+     ],
+     "label": "Scarborough Shoal",
+     "sub": "Flashpoint"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "headline": "Beijing's bid to control the South China Sea without war",
+    "date": "Dec 2026",
+    "label": "First half of 2026",
+    "number": "EVERY 2 DAYS",
+    "number_sub": "water cannon, blocking"
+   }
+  },
+  {
+   "at": "ninety",
+   "cam": [
+    117.0,
+    13.0,
+    4.5
+   ],
+   "view": "About 90 clashes in six months."
+  },
+  {
+   "at": "building",
+   "cam": [
+    114.5,
+    10.0,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "Philippines",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      112.89,
+      9.55
+     ],
+     "label": "Fiery Cross Reef",
+     "sub": "Chinese base",
+     "side": "left"
+    },
+    {
+     "ll": [
+      115.53,
+      9.9
+     ],
+     "label": "Mischief Reef",
+     "sub": "Built-up reef"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      109.5,
+      18.25
+     ],
+     "to": [
+      112.89,
+      9.55
+     ]
+    },
+    {
+     "from": [
+      109.5,
+      18.25
+     ],
+     "to": [
+      115.53,
+      9.9
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "headline": "Beijing's bid to control the South China Sea without war",
+    "date": "Dec 2026",
+    "label": "Reefs into bases",
+    "number": "ISLANDS",
+    "number_sub": "built on reefs"
+   }
+  },
+  {
+   "at": "Saturday",
+   "cam": [
+    120.0,
+    18.5,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "Philippines",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      120.65,
+      18.52
+     ],
+     "label": "Burgos",
+     "sub": "Ilocos Norte"
+    },
+    {
+     "ll": [
+      119.0,
+      19.1
+     ],
+     "label": "Teresa Magbanua",
+     "sub": "Water cannon",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "Reuters",
+    "headline": "China Fires Water Cannon at Philippine Vessel in South China Sea",
+    "date": "5 Dec 2026",
+    "label": "Saturday",
+    "number": "WATER CANNON",
+    "number_sub": "Manila patrol ship hit"
+   }
+  },
+  {
+   "at": "hundred",
+   "cam": [
+    120.0,
+    18.5,
+    5.0
+   ],
+   "arcs": [
+    {
+     "from": [
+      120.65,
+      18.52
+     ],
+     "to": [
+      119.0,
+      19.1
+     ]
+    }
+   ],
+   "card": {
+    "source": "AP",
+    "headline": "US and Philippines condemn China's use of a water cannon against a Manila coast guard ship",
+    "date": "7 Dec 2026",
+    "label": "Closer than before",
+    "number": "100+ NM",
+    "number_sub": "off the Philippine coast"
+   }
+  },
+  {
+   "at": "America",
+   "cam": [
+    -150,
+    30,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      120.98,
+      14.6
+     ]
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "card": {
+    "source": "AP",
+    "headline": "US and Philippines condemn China's use of a water cannon against a Manila coast guard ship",
+    "date": "7 Dec 2026",
+    "label": "US reacts",
+    "number": "CONDEMNED",
+    "number_sub": "China calls it baseless"
+   }
+  },
+  {
+   "at": "scale.",
+   "cam": [
+    112,
+    15,
+    2.2
+   ],
+   "pins": [
+    {
+     "ll": [
+      103.8,
+      1.35
+     ],
+     "label": "Singapore",
+     "sub": "Malacca Strait",
+     "side": "left"
+    },
+    {
+     "ll": [
+      121.47,
+      31.23
+     ],
+     "label": "Shanghai",
+     "sub": "World's busiest port"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      103.8,
+      1.35
+     ],
+     "to": [
+      121.47,
+      31.23
+     ]
+    },
+    {
+     "from": [
+      103.8,
+      1.35
+     ],
+     "to": [
+      139.7,
+      35.7
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "headline": "Beijing's bid to control the South China Sea without war",
+    "date": "Dec 2026",
+    "label": "Trade through the sea",
+    "number": "$3.4tn",
+    "number_sub": "a year, CSIS estimate"
+   }
+  },
+  {
+   "at": "fifth",
+   "cam": [
+    60,
+    30,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "A fifth of world trade."
+  },
+  {
+   "at": "nine",
+   "cam": [
+    112,
+    15,
+    2.2
+   ],
+   "arcs": [
+    {
+     "from": [
+      103.8,
+      1.35
+     ],
+     "to": [
+      121.47,
+      31.23
+     ]
+    },
+    {
+     "from": [
+      103.8,
+      1.35
+     ],
+     "to": [
+      139.7,
+      35.7
+     ]
+    }
+   ],
+   "view": "$9bn a day sails past."
+  },
+  {
+   "at": "bet?",
+   "cam": [
+    114,
+    13,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "Philippines",
+     "fill": "blue"
+    }
+   ],
+   "view": "My bet: no blockade needed."
+  },
+  {
+   "at": "Nervous",
+   "cam": [
+    125,
+    25,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      103.8,
+      1.35
+     ],
+     "to": [
+      139.7,
+      35.7
+     ]
+    }
+   ],
+   "view": "Pricier shipping hits your receipts."
+  },
+  {
+   "at": "treaty",
+   "cam": [
+    -170,
+    25,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Philippines",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      120.98,
+      14.6
+     ]
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Treaty: US defends the Philippines."
+  },
+  {
+   "at": "Should",
+   "cam": [
+    140,
+    20,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Xi Jinping",
+   "question": "Step in? Yes or no."
+  }
+ ]
+}
