@@ -1,0 +1,515 @@
+{
+  "id": "6035f23e58eb",
+  "source": "CNBC",
+  "headline": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+  "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
+  "format": "newsglobe",
+  "title_card": "How much did Trump have riding on Jensen Huang?",
+  "hook_type": "question",
+  "analysis_type": "follow_money",
+  "intro": {
+    "top": "Donald Trump",
+    "big": [
+      [
+        "$104M",
+        "red"
+      ],
+      [
+        "on Nvidia",
+        "white"
+      ]
+    ],
+    "sub": "What the President had riding on Huang",
+    "face": "Donald Trump",
+    "face_label": "Up to $104M exposed"
+  },
+  "beats": [
+    {
+      "cam": [
+        -77.0365,
+        38.8977,
+        7
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "flag:us"
+        }
+      ],
+      "flags": [
+        "us"
+      ],
+      "face": "Donald Trump",
+      "pins": [
+        {
+          "ll": [
+            -77.0365,
+            38.8977
+          ],
+          "label": "White House",
+          "sub": "Washington, DC"
+        }
+      ]
+    },
+    {
+      "at": "Jensen",
+      "cam": [
+        -121.9631,
+        37.3708,
+        8
+      ],
+      "areas": [
+        {
+          "name": "California",
+          "fill": "red"
+        }
+      ],
+      "face": "Jensen Huang",
+      "pins": [
+        {
+          "ll": [
+            -121.9631,
+            37.3708
+          ],
+          "label": "Nvidia HQ",
+          "sub": "Santa Clara, California"
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            -77.0365,
+            38.8977
+          ],
+          "to": [
+            -121.9631,
+            37.3708
+          ]
+        }
+      ]
+    },
+    {
+      "at": "hundred",
+      "cam": [
+        -77.0365,
+        38.8977,
+        7
+      ],
+      "card": {
+        "source": "CNBC",
+        "date": "8 Dec 2026",
+        "headline": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+        "number": "$104M",
+        "number_sub": "Nvidia-linked stock losses, up to",
+        "label": "Trump's exposure"
+      }
+    },
+    {
+      "at": "analysis",
+      "cam": [
+        -77.0365,
+        38.8977,
+        7
+      ],
+      "face": "Donald Trump",
+      "card": {
+        "source": "CNBC",
+        "date": "8 Dec 2026",
+        "headline": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+        "photo": "Donald Trump",
+        "label": "CNBC analysis"
+      }
+    },
+    {
+      "at": "reinstate",
+      "cam": [
+        -121.9631,
+        37.3708,
+        8
+      ],
+      "pins": [
+        {
+          "ll": [
+            -121.9631,
+            37.3708
+          ],
+          "label": "Nvidia HQ",
+          "sub": "Huang back as CEO"
+        }
+      ],
+      "card": {
+        "source": "CNBC",
+        "date": "8 Dec 2026",
+        "headline": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+        "logo": "Nvidia",
+        "label": "The comeback"
+      }
+    },
+    {
+      "at": "sons",
+      "cam": [
+        -98,
+        39,
+        2.2
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "gold"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            -121.9631,
+            37.3708
+          ],
+          "label": "AI startups",
+          "sub": "ties to Trump's sons"
+        }
+      ],
+      "view": "Family money in the same trade."
+    },
+    {
+      "at": "follow",
+      "cam": [
+        -74.011,
+        40.706,
+        8
+      ],
+      "areas": [
+        {
+          "name": "New York",
+          "fill": "blue"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            -74.011,
+            40.706
+          ],
+          "label": "Wall Street",
+          "sub": "who wins if Nvidia steadies"
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            -121.9631,
+            37.3708
+          ],
+          "to": [
+            -74.011,
+            40.706
+          ]
+        }
+      ],
+      "view": "Winner one: anyone holding Nvidia."
+    },
+    {
+      "at": "Second:",
+      "cam": [
+        -121.9631,
+        37.3708,
+        7
+      ],
+      "pins": [
+        {
+          "ll": [
+            -121.9631,
+            37.3708
+          ],
+          "label": "Silicon Valley",
+          "sub": "startups running on Nvidia chips"
+        }
+      ],
+      "view": "Winner two: startups built on its chips."
+    },
+    {
+      "at": "fell",
+      "cam": [
+        -74.011,
+        40.706,
+        8
+      ],
+      "pins": [
+        {
+          "ll": [
+            -74.011,
+            40.706
+          ],
+          "label": "Wall Street",
+          "sub": "Nvidia shares"
+        }
+      ],
+      "card": {
+        "source": "FT",
+        "date": "7 Dec 2026",
+        "headline": "Nvidia shares fall 6% after delay to quarterly report",
+        "number": "-6%",
+        "number_sub": "Nvidia shares",
+        "label": "The losers"
+      }
+    },
+    {
+      "at": "jittery",
+      "cam": [
+        -74.011,
+        40.706,
+        8
+      ],
+      "face": "Jensen Huang",
+      "card": {
+        "source": "FT",
+        "date": "8 Dec 2026",
+        "headline": "Market Huangst",
+        "photo": "Jensen Huang",
+        "label": "Investors still jittery"
+      }
+    },
+    {
+      "at": "Vance",
+      "cam": [
+        -77.009,
+        38.8899,
+        8
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "flag:us"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            -77.009,
+            38.8899
+          ],
+          "label": "Congress",
+          "sub": "export controls"
+        }
+      ],
+      "card": {
+        "source": "CNBC",
+        "date": "7 Dec 2026",
+        "headline": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+        "photo": "JD Vance",
+        "label": "Tighter rules?"
+      }
+    },
+    {
+      "at": "China.",
+      "cam": [
+        150,
+        40,
+        1.4
+      ],
+      "areas": [
+        {
+          "name": "China",
+          "fill": "red"
+        }
+      ],
+      "flags": [
+        "us",
+        "cn"
+      ],
+      "pins": [
+        {
+          "ll": [
+            116.4,
+            39.9
+          ],
+          "label": "China",
+          "sub": "fewer chip sales"
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            -121.9631,
+            37.3708
+          ],
+          "to": [
+            116.4,
+            39.9
+          ]
+        }
+      ]
+    },
+    {
+      "at": "scale,",
+      "cam": [
+        -77.0365,
+        38.8977,
+        7
+      ],
+      "view": "$104M is about $285K a day for a year."
+    },
+    {
+      "at": "trackers.",
+      "cam": [
+        -98,
+        39,
+        2
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "gold"
+        }
+      ],
+      "view": "Your index fund holds a big slice of Nvidia."
+    },
+    {
+      "at": "Honestly?",
+      "cam": [
+        -77.0365,
+        38.8977,
+        7
+      ],
+      "face": "Donald Trump",
+      "view": "My view: politics is now priced into one share."
+    },
+    {
+      "at": "clean",
+      "cam": [
+        -121.9631,
+        37.3708,
+        8
+      ],
+      "pins": [
+        {
+          "ll": [
+            -121.9631,
+            37.3708
+          ],
+          "label": "Nvidia HQ",
+          "sub": "the delayed report"
+        }
+      ],
+      "view": "I'm wrong if the delayed report lands clean."
+    },
+    {
+      "at": "Should",
+      "cam": [
+        -77.0365,
+        38.8977,
+        6
+      ],
+      "face": "Donald Trump",
+      "question": "Should presidents be allowed to hold individual stocks?"
+    }
+  ],
+  "script": "How much did Donald Trump have riding on Jensen Huang? Up to a hundred and four million dollars. And your pension sits on the same side. A CNBC analysis says Trump faced Nvidia-linked stock losses that big. That was before he helped reinstate Huang as Nvidia's boss. His sons have financial ties to the chipmaker too, through AI startups. But follow the money. First winner if Nvidia steadies: anyone holding it. That includes the President's portfolio. Second: AI startups that run on Nvidia chips, including ones tied to his sons. Now the losers. Nvidia shares fell six percent after a delayed quarterly report. Investors are still jittery about the comeback. And Vice President Vance says Congress should strengthen chip export controls. Tighter rules usually mean fewer sales to China. For scale, a hundred and four million is roughly two hundred and eighty-five thousand dollars a day for a year. So where do you sit? Nvidia sits near the top of most index trackers. If you have a workplace pension, you're riding the same chip as the President. Honestly? I think that's the real risk. When politics and one share get this tangled, every headline moves your fund. I'd change my mind if Nvidia's delayed report lands clean. Should presidents be allowed to hold individual stocks at all?",
+  "visuals": [
+    {
+      "q": "Donald Trump",
+      "type": "person",
+      "at": "Donald"
+    },
+    {
+      "q": "Jensen Huang",
+      "type": "person",
+      "at": "Jensen"
+    },
+    {
+      "q": "Nvidia headquarters",
+      "type": "entity",
+      "at": "Nvidia-linked"
+    },
+    {
+      "q": "White House",
+      "type": "gov",
+      "at": "reinstate"
+    },
+    {
+      "q": "Wall Street sign New York",
+      "type": "place",
+      "at": "follow"
+    },
+    {
+      "q": "stock market chart red",
+      "type": "thing",
+      "at": "fell"
+    },
+    {
+      "q": "JD Vance",
+      "type": "person",
+      "at": "Vance"
+    },
+    {
+      "q": "United States Capitol",
+      "type": "gov",
+      "at": "Congress"
+    },
+    {
+      "q": "dollar bills stack",
+      "type": "thing",
+      "at": "trackers."
+    }
+  ],
+  "data": [
+    {
+      "at": "hundred",
+      "kind": "big",
+      "title": "Trump's Nvidia-linked exposure",
+      "items": [
+        {
+          "label": "possible losses",
+          "display": "$104M"
+        }
+      ]
+    },
+    {
+      "at": "six",
+      "kind": "stock",
+      "title": "Nvidia shares",
+      "items": [
+        {
+          "value": -6,
+          "display": "-6%"
+        }
+      ]
+    },
+    {
+      "at": "eighty-five",
+      "kind": "big",
+      "title": "$104M spread over a year",
+      "items": [
+        {
+          "label": "per day",
+          "display": "$285K"
+        }
+      ]
+    }
+  ],
+  "punch": [
+    {
+      "at": "money.",
+      "text": "FOLLOW IT"
+    },
+    {
+      "at": "losers.",
+      "text": "THE LOSERS"
+    },
+    {
+      "at": "risk.",
+      "text": "REAL RISK"
+    }
+  ],
+  "yt_title": "Trump had up to $104M riding on Jensen Huang",
+  "caption": "Up to $104M in Nvidia-linked stock, and your pension is probably holding the same chip.",
+  "description": "CNBC worked out Trump stood to lose up to $104m in Nvidia-linked stocks before Huang got his job back, and his sons have ties to the company through AI startups.\nIf you've got a pension or a tracker, you're in the same trade. Should presidents hold individual stocks at all?",
+  "hashtags": [
+    "donaldtrump",
+    "nvidia",
+    "jensenhuang",
+    "stocks",
+    "ai",
+    "pension",
+    "business"
+  ]
+}
