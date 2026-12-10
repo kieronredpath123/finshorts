@@ -4271,8 +4271,28 @@
       "tiktok"
     ],
     "request_id": "ec44d0d228d24ed591a1adf881138d1a",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "2gWB5uGgNGs",
+        "post_url": "https://www.youtube.com/watch?v=2gWB5uGgNGs",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-09T21:45:06.085Z"
+      },
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7717423621664214305",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7717423621664214305",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-09T21:46:27.142Z"
+      }
+    ],
+    "checked_at": "2026-12-10T08:36:18+00:00"
   },
   "a89c11cb9707": {
     "at": "2026-12-09T22:31:54+00:00",
@@ -4281,8 +4301,19 @@
       "tiktok"
     ],
     "request_id": "6cd0604bba0c4c7b875fafdbdee71df0",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7717448306338647329",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7717448306338647329",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-09T23:22:23.920Z"
+      }
+    ],
+    "checked_at": "2026-12-10T08:36:18+00:00"
   },
   "b1424b8659a6": {
     "at": "2026-12-10T00:58:12+00:00",
@@ -4302,8 +4333,19 @@
       "youtube"
     ],
     "request_id": "f95d27e5584a4b348802cebd076d3baf",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "Rzn3R1CqVD8",
+        "post_url": "https://www.youtube.com/watch?v=Rzn3R1CqVD8",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-10T08:14:03.661Z"
+      }
+    ],
+    "checked_at": "2026-12-10T08:36:18+00:00"
   },
   "1bf468deb786": {
     "at": "2026-12-10T08:29:00+00:00",
