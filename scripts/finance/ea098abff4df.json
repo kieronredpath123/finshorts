@@ -1,0 +1,569 @@
+{
+ "id": "ea098abff4df",
+ "source": "FT",
+ "headline": "Ukraine’s postwar defence to cost up to $900bn",
+ "summary": "Estimate covering 10 years after a truce with Russia would halve if Kyiv joined Nato, according to scenarios agreed with western partners",
+ "url": "https://www.ft.com/content/f353300e-8a62-40d6-9402-aefcf9201a55?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "title_card": "Why would Nato halve Ukraine's $900bn bill to stop Putin?",
+ "yt_title": "Putin's war leaves a $900bn bill. Nato could halve it",
+ "hook_type": "name_number",
+ "analysis_type": "scale",
+ "script": "Vladimir Putin's war now has a price tag for the peace. Up to nine hundred billion dollars, and the cheapest fix is the one Moscow hates most. Western partners have costed defending Ukraine for ten years after a truce with Russia. But if Kyiv joined Nato, that bill would halve. Why? In Nato, an attack on one member is an attack on all. Now make that number physical. Nine hundred billion over ten years is ninety billion a year. About two hundred and fifty million dollars a day. Halved, it's still over a hundred and twenty million a day. And partners help pay. That means European, British and American taxpayers. More defence spending means more borrowing, higher taxes, or cuts elsewhere. You feel that in your tax bill, your pension's government bonds and your mortgage rate. And Marco Rubio is playing down a quick peace deal, so the clock hasn't started. Korea is the closest parallel. The fighting stopped in nineteen fifty-three with an armistice, not a peace treaty. American troops are still there today. I think nine hundred billion is the optimistic number. Security after a war lasts generations, not ten years. Nato is the cheap option, and that's exactly why the Kremlin will fight it. Defence companies win either way. Taxpayers pay either way. So would you rather fund Nato membership, or a fortress?",
+ "caption": "Ten years of keeping Ukraine safe after a truce could cost up to $900bn. Joining Nato halves it. Guess who pays.",
+ "description": "Western partners have worked out what defending Ukraine for ten years after a truce with Russia might cost: up to $900bn, or about half that if Kyiv joins Nato.\nThat's roughly $250m a day for a decade, and a lot of it lands on European, British and American budgets. Nato membership or a fortress, which would you fund?",
+ "hashtags": [
+  "ukraine",
+  "putin",
+  "nato",
+  "russia",
+  "defence",
+  "geopolitics",
+  "worldnews"
+ ],
+ "intro": {
+  "top": "Vladimir Putin",
+  "big": [
+   [
+    "$900BN",
+    "red"
+   ],
+   [
+    "PEACE BILL",
+    "white"
+   ]
+  ],
+  "sub": "Ukraine's defence after a truce",
+  "face": "Vladimir Putin",
+  "face_label": "Russia's president"
+ },
+ "punch": [
+  {
+   "at": "halve.",
+   "text": "HALF"
+  },
+  {
+   "at": "generations,",
+   "text": "GENERATIONS"
+  },
+  {
+   "at": "Taxpayers",
+   "text": "YOU PAY"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Vladimir Putin",
+   "type": "person",
+   "at": "Putin's"
+  },
+  {
+   "q": "Kyiv Independence Square",
+   "type": "place",
+   "at": "Ukraine"
+  },
+  {
+   "q": "NATO headquarters Brussels",
+   "type": "entity",
+   "at": "Nato"
+  },
+  {
+   "q": "Marco Rubio official portrait",
+   "type": "person",
+   "at": "Rubio"
+  },
+  {
+   "q": "Korean Demilitarized Zone",
+   "type": "place",
+   "at": "Korea"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    34,
+    52,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "nine",
+   "cam": [
+    30.52,
+    50.45,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "the bill after a truce"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "10 Dec 2026",
+    "headline": "Ukraine’s postwar defence to cost up to $900bn",
+    "number": "$900BN",
+    "number_sub": "10 years of defence",
+    "label": "Top estimate"
+   }
+  },
+  {
+   "at": "Western",
+   "cam": [
+    10,
+    50,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.13,
+      51.51
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    },
+    {
+     "from": [
+      4.42,
+      50.88
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "10 Dec 2026",
+    "headline": "Ukraine’s postwar defence to cost up to $900bn",
+    "number": "10 YEARS",
+    "number_sub": "after a truce with Russia",
+    "label": "Scenarios agreed"
+   }
+  },
+  {
+   "at": "Kyiv",
+   "cam": [
+    4.42,
+    50.88,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      4.42,
+      50.88
+     ],
+     "label": "Nato HQ",
+     "sub": "Brussels"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      30.52,
+      50.45
+     ],
+     "to": [
+      4.42,
+      50.88
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "10 Dec 2026",
+    "headline": "Ukraine’s postwar defence to cost up to $900bn",
+    "number": "HALF",
+    "number_sub": "if Kyiv joins Nato",
+    "label": "Nato option"
+   }
+  },
+  {
+   "at": "attack",
+   "cam": [
+    10,
+    50,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "gold"
+    }
+   ],
+   "view": "One for all beats a fortress alone."
+  },
+  {
+   "at": "physical.",
+   "cam": [
+    30.52,
+    50.45,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "view": "$90bn a year. About $250m a day."
+  },
+  {
+   "at": "Halved,",
+   "cam": [
+    30.52,
+    50.45,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "view": "Even half is $120m+ a day."
+  },
+  {
+   "at": "partners",
+   "cam": [
+    -30,
+    45,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    },
+    {
+     "from": [
+      -0.13,
+      51.51
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ]
+  },
+  {
+   "at": "pension's",
+   "cam": [
+    -0.13,
+    51.51,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "Your pension",
+     "sub": "government bonds"
+    }
+   ],
+   "view": "Defence bills end up in your mortgage rate."
+  },
+  {
+   "at": "Rubio",
+   "cam": [
+    -77.04,
+    38.9,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Marco Rubio",
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "no quick deal"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "10 Dec 2026",
+    "headline": "Rubio calls Zelenskyy ‘ungrateful’ as he downplays peace deal",
+    "photo": "Marco Rubio",
+    "label": "US secretary of state"
+   }
+  },
+  {
+   "at": "Korea",
+   "cam": [
+    126.68,
+    37.96,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "South Korea",
+     "fill": "blue"
+    },
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      126.68,
+      37.96
+     ],
+     "label": "Panmunjom",
+     "sub": "armistice, 1953"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      126.68,
+      37.96
+     ]
+    }
+   ]
+  },
+  {
+   "at": "American",
+   "cam": [
+    126.68,
+    37.96,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "South Korea",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      127.03,
+      36.97
+     ],
+     "label": "US troops",
+     "sub": "still there"
+    }
+   ]
+  },
+  {
+   "at": "optimistic",
+   "cam": [
+    34,
+    52,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "view": "$900bn is the optimistic number."
+  },
+  {
+   "at": "Kremlin",
+   "cam": [
+    37.62,
+    55.75,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "face": "Vladimir Putin",
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Kremlin",
+     "sub": "against Nato for Kyiv"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ]
+  },
+  {
+   "at": "So",
+   "cam": [
+    34,
+    52,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "face": "Vladimir Putin",
+   "question": "Fund Nato membership, or a fortress?"
+  }
+ ]
+}
