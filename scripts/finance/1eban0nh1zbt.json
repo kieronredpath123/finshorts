@@ -1,0 +1,505 @@
+{
+ "id": "1eban0nh1zbt",
+ "source": "FT",
+ "headline": "Lebanon postpones cabinet meeting after Hizbollah blocks roads",
+ "summary": "Prime minister decries campaign of intimidation after days of demonstrations by Iran-backed group",
+ "url": "https://www.ft.com/world/mideast",
+ "format": "newsglobe",
+ "opener": "statement",
+ "length": 60,
+ "slot_date": "2026-12-10",
+ "slot": 23,
+ "extra_headlines": [
+  "Lebanon postpones cabinet meeting after Hizbollah blocks roads",
+  "Hezbollah protesters force Lebanon cabinet to postpone session",
+  "Cabinet session postponed after Hezbollah protesters block roads to Grand Serail",
+  "Hezbollah protesters block roads to Lebanese government offices",
+  "Cabinet Session Postponed Until Next Week Amid Hezbollah Protests"
+ ],
+ "figures_source": [
+  "FT, 10 Dec 2026, Malaika Kanaaneh Tapper in Beirut: Lebanon postpones cabinet meeting after Hizbollah blocks roads (Kieron's screenshot; standfirst: Prime minister decries campaign of intimidation after days of demonstrations by Iran-backed group).",
+  "Naharnet 10 Dec 2026 (Cabinet session postponed after Hezbollah protesters block roads to Grand Serail): 3pm session postponed to next week, roads to Grand Serail blocked, ten consecutive days of protests, more than 115 security personnel wounded, 77 arrested, 13 charged, Naim Qassem vowed protests will continue indefinitely, Judicial Council rulings cannot be appealed, Salam: 'It is regrettable that the continued blocking of roads in the capital...'.",
+  "Arab News/AFP 10 Dec 2026 (Hezbollah protesters force Lebanon cabinet to postpone session): half a ton of explosives seized, Dec 1 referral to the Judicial Council, Wednesday protests blocked the road to Lebanon's only commercial airport, Israel occupies part of south Lebanon.",
+  "DPA via Yahoo 10 Dec 2026 (Hezbollah protesters block roads to Lebanese government offices): US and Israel demand Hezbollah's disarmament; Hezbollah refuses. This is Beirut (Cabinet Session Postponed Until Next Week Amid Hezbollah Protests).",
+  "History: Lebanon missed a $1.2bn Eurobond payment in March 2020, its first sovereign default (widely reported)."
+ ],
+ "photos": {
+  "Nawaf Salam": [
+   "Participation_of_Nawaf_Salam,_in_the_UNGA_(P-070489-00-14)_(cropped).jpg"
+  ],
+  "Naim Qassem": [
+   "Naim_Qassem_Visits_Tasnim_Office_(3x4_cropped).jpg"
+  ]
+ },
+ "title_card": "Hezbollah just locked out Lebanon's PM Nawaf Salam",
+ "hook_type": "consequence",
+ "analysis_type": "follow_money",
+ "script": "Nawaf Salam's cabinet just got locked out by Hezbollah. Lebanon's prime minister had to cancel today's meeting in Beirut. Burning tyres and roadblocks sealed the roads to the Grand Serail, his own headquarters. Salam called it regrettable and pushed the session to next week. This is day ten of protests. On Wednesday they even blocked the road to Beirut's only commercial airport. The army arrested seventy seven people, and more than a hundred and fifteen security personnel have been hurt. The trigger is half a ton of explosives seized from Hezbollah. The government sent the case to the Judicial Council, a court whose verdicts can't be appealed. Hezbollah chief Naim Qassem says the protests won't stop. So who gains? Hezbollah gains time, because every week of chaos delays disarming it. Lebanon loses, because America and Israel want those weapons under state control, and I'd argue Gulf money won't come back while a militia can shut the capital. Remember, this country defaulted on a one point two billion dollar bond in twenty twenty, and it still needs outside cash. And your money? Hezbollah is Iran's closest ally, on Israel's northern border. My bet is Salam holds firm. But if Israel decides Beirut can't disarm them, a new war there is the risk oil traders price first. Who blinks first, Salam or Hezbollah?",
+ "visuals": [
+  {
+   "q": "Nawaf Salam",
+   "type": "person",
+   "at": "Salam's"
+  },
+  {
+   "q": "Grand Serail Beirut",
+   "type": "gov",
+   "at": "Serail,"
+  },
+  {
+   "q": "Beirut Rafic Hariri International Airport",
+   "type": "place",
+   "at": "airport."
+  },
+  {
+   "q": "Naim Qassem",
+   "type": "person",
+   "at": "Qassem"
+  },
+  {
+   "q": "Beirut skyline",
+   "type": "place",
+   "at": "capital."
+  }
+ ],
+ "punch": [
+  {
+   "at": "regrettable",
+   "text": "LOCKED OUT"
+  },
+  {
+   "at": "gains",
+   "text": "WHO GAINS?"
+  },
+  {
+   "at": "blinks",
+   "text": "WHO BLINKS?"
+  }
+ ],
+ "yt_title": "Hezbollah just locked Lebanon's PM out of his own cabinet",
+ "caption": "Ministers couldn't even get to the building. Day ten of Hezbollah roadblocks in Beirut and the cabinet meeting is off.",
+ "description": "Lebanon's PM Nawaf Salam had to postpone today's cabinet meeting after Hezbollah supporters blocked the roads to the Grand Serail in Beirut. It's day ten of protests over half a ton of seized explosives that the government sent to the Judicial Council. 77 arrests, 115+ security staff hurt, and the airport road was cut on Wednesday.\nSource: Financial Times, plus Naharnet, AFP/Arab News and DPA reporting. Who blinks first, Salam or Hezbollah?",
+ "hashtags": [
+  "lebanon",
+  "hezbollah",
+  "beirut",
+  "oil",
+  "geopolitics",
+  "worldnews"
+ ],
+ "intro": {
+  "top": "Lebanon's prime minister",
+  "big": [
+   [
+    "LOCKED",
+    "red"
+   ],
+   [
+    "OUT",
+    "white"
+   ]
+  ],
+  "sub": "By Hezbollah roadblocks",
+  "face": "Nawaf Salam",
+  "face_label": "Lebanon's PM"
+ },
+ "beats": [
+  {
+   "cam": [
+    35.8,
+    33.9,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Lebanon",
+     "fill": "red"
+    }
+   ],
+   "face": "Nawaf Salam"
+  },
+  {
+   "at": "Hezbollah.",
+   "cam": [
+    35.5008,
+    33.8958,
+    9
+   ],
+   "areas": [
+    {
+     "name": "Lebanon",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      35.5008,
+      33.8958
+     ],
+     "label": "Grand Serail",
+     "sub": "Beirut"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "10 Dec 2026",
+    "headline": "Lebanon postpones cabinet meeting after Hizbollah blocks roads",
+    "photo": "Nawaf Salam",
+    "label": "Lebanon's prime minister"
+   }
+  },
+  {
+   "at": "tyres",
+   "cam": [
+    35.5008,
+    33.8958,
+    10
+   ],
+   "areas": [
+    {
+     "name": "Lebanon",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      35.5008,
+      33.8958
+     ],
+     "label": "Grand Serail",
+     "sub": "roads sealed"
+    }
+   ],
+   "card": {
+    "source": "Naharnet",
+    "date": "10 Dec 2026",
+    "headline": "Cabinet session postponed after Hezbollah protesters block roads to Grand Serail",
+    "number": "BLOCKED",
+    "number_sub": "every road in"
+   }
+  },
+  {
+   "at": "regrettable",
+   "cam": [
+    35.5008,
+    33.8958,
+    9
+   ],
+   "areas": [
+    {
+     "name": "Lebanon",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      35.5008,
+      33.8958
+     ],
+     "label": "Cabinet",
+     "sub": "postponed"
+    }
+   ],
+   "card": {
+    "source": "This is Beirut",
+    "date": "10 Dec 2026",
+    "headline": "Cabinet Session Postponed Until Next Week Amid Hezbollah Protests",
+    "number": "NEXT WEEK",
+    "number_sub": "meeting pushed"
+   }
+  },
+  {
+   "at": "ten",
+   "cam": [
+    35.7,
+    33.85,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Lebanon",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "Naharnet",
+    "date": "10 Dec 2026",
+    "headline": "Cabinet session postponed after Hezbollah protesters block roads to Grand Serail",
+    "number": "DAY 10",
+    "number_sub": "of protests"
+   }
+  },
+  {
+   "at": "airport.",
+   "cam": [
+    35.49,
+    33.86,
+    9
+   ],
+   "areas": [
+    {
+     "name": "Lebanon",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      35.4884,
+      33.8209
+     ],
+     "label": "Beirut airport",
+     "sub": "road blocked Weds"
+    },
+    {
+     "ll": [
+      35.5008,
+      33.8958
+     ],
+     "label": "Grand Serail",
+     "sub": "",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "Arab News",
+    "date": "10 Dec 2026",
+    "headline": "Hezbollah protesters force Lebanon cabinet to postpone session",
+    "number": "AIRPORT",
+    "number_sub": "road cut"
+   }
+  },
+  {
+   "at": "seventy",
+   "cam": [
+    35.6,
+    33.9,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Lebanon",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "Naharnet",
+    "date": "10 Dec 2026",
+    "headline": "Cabinet session postponed after Hezbollah protesters block roads to Grand Serail",
+    "number": "77",
+    "number_sub": "arrested"
+   }
+  },
+  {
+   "at": "explosives",
+   "cam": [
+    35.8,
+    33.85,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Lebanon",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "Arab News",
+    "date": "10 Dec 2026",
+    "headline": "Hezbollah protesters force Lebanon cabinet to postpone session",
+    "number": "HALF A TON",
+    "number_sub": "explosives seized"
+   }
+  },
+  {
+   "at": "Qassem",
+   "cam": [
+    35.8,
+    33.85,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Lebanon",
+     "fill": "red"
+    }
+   ],
+   "face": "Naim Qassem",
+   "card": {
+    "source": "DPA",
+    "date": "10 Dec 2026",
+    "headline": "Hezbollah protesters block roads to Lebanese government offices",
+    "photo": "Naim Qassem",
+    "label": "Hezbollah chief"
+   }
+  },
+  {
+   "at": "gains",
+   "cam": [
+    35.8,
+    33.9,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Lebanon",
+     "fill": "red"
+    }
+   ],
+   "view": "Chaos buys Hezbollah time."
+  },
+  {
+   "at": "Lebanon",
+   "cam": [
+    20,
+    36,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "Lebanon",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.0365,
+      38.8977
+     ],
+     "to": [
+      35.5008,
+      33.8958
+     ]
+    }
+   ],
+   "view": "No disarmament, no money."
+  },
+  {
+   "at": "defaulted",
+   "cam": [
+    35.8,
+    33.9,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Lebanon",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      35.5008,
+      33.8958
+     ],
+     "label": "Beirut",
+     "sub": "defaulted in 2020"
+    }
+   ]
+  },
+  {
+   "at": "ally,",
+   "cam": [
+    43.5,
+    34.5,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Lebanon",
+     "fill": "red"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      51.389,
+      35.689
+     ],
+     "label": "Tehran",
+     "sub": "Hezbollah's backer"
+    },
+    {
+     "ll": [
+      35.45,
+      33.15
+     ],
+     "label": "South Lebanon",
+     "sub": "Israel's border",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      51.389,
+      35.689
+     ],
+     "to": [
+      35.5008,
+      33.8958
+     ]
+    }
+   ]
+  },
+  {
+   "at": "bet",
+   "cam": [
+    35.5,
+    33.6,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Lebanon",
+     "fill": "red"
+    },
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "view": "Salam holds. War risk hits oil first."
+  },
+  {
+   "at": "blinks",
+   "cam": [
+    35.8,
+    33.9,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Lebanon",
+     "fill": "red"
+    }
+   ],
+   "face": "Nawaf Salam",
+   "question": "Who blinks first? Salam or Hezbollah."
+  }
+ ]
+}
