@@ -1,0 +1,614 @@
+{
+ "id": "1bf468deb786",
+ "source": "FT",
+ "headline": "How the plan to topple Iran’s regime fell apart",
+ "summary": "What really happened in Kurdistan when Israel and the US launched their assault on the Islamic Republic?",
+ "url": "https://www.ft.com/world/mideast",
+ "format": "newsglobe",
+ "slot_date": "2026-12-10",
+ "slot": 15,
+ "extra_headlines": [
+  "How the plan to topple Iran’s regime fell apart",
+  "Trump Says He Ruled Out Having Kurdish Forces Join Iran War"
+ ],
+ "figures_source": [
+  "FT Magazine, 10 Dec 2026, Mehul Srivastava and Neri Zilber: How the plan to topple Iran’s regime fell apart (Kieron's screenshot; standfirst: What really happened in Kurdistan when Israel and the US launched their assault on the Islamic Republic?). Coverage of it: thousands of exiled Iranian Kurdish fighters trained and armed by US and Israeli intelligence were to cross from Iraqi Kurdistan; the force never crossed; stood down after a last-minute Trump decision; regime still in power nine months on (https://news-usa.today/how-a-plan-to-topple-irans-regime-fell-apart-after-strikes/)",
+  "https://www.bloomberg.com/news/articles/2026-03-07/trump-says-he-ruled-out-having-kurdish-forces-join-iran-fight (7 Mar 2026, Air Force One: 'I don't want the Kurds going in'; also Hurriyet, Kurdistan24, Washington Examiner)",
+  "https://worldisraelnews.com/trump-nixed-israeli-plan-to-overthrow-iranian-regime-after-turkish-pressure-report/ and Haaretz investigation via https://slguardian.org/operation-puss-in-boots-how-israels-iran-regime-plan-collapsed/ (Israeli reports: Netanyahu approved the Mossad-Kurdish plan; Erdogan pressed Trump to cancel the Kurdish element)",
+  "candidates d13dd944a484 (Iran shutdown), a89c11cb9707 (Bessent depression), 8033391dadd2 / 4d9cc511036b (Eisenkot coalition deal, confidence vote to succeed Netanyahu), 27b9056c248d (Hormuz), e40f95fc8ea1 (diesel >25% above prewar, elevated into 2027), a7bfb1181406 (Trafigura $8bn to 1,400 traders)",
+  "History: March 1991 Kurdish and Shia uprisings in Iraq after President George H. W. Bush urged Iraqis to rise up; US did not intervene, Saddam crushed them and stayed in power until 2003."
+ ],
+ "photos": {
+  "Benjamin Netanyahu": [
+   "Benjamin_Netanyahu,_February_2023_(cropped)(b).jpg"
+  ],
+  "Donald Trump": [
+   "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
+  ]
+ },
+ "title_card": "Why did Netanyahu's plan to topple Iran fall apart?",
+ "yt_title": "Netanyahu's plan to topple Iran fell apart. You pay for it",
+ "hook_type": "consequence",
+ "analysis_type": "ripple",
+ "script": "Benjamin Netanyahu tried to topple Iran's regime. Nine months later, Tehran is still standing, and he may not be. The Financial Times has pieced together what happened in Kurdistan when Israel and America attacked. The plan: thousands of exiled Iranian Kurdish fighters, armed and trained by Israeli and American intelligence, would cross from northern Iraq and spark an uprising. They never crossed. In March, Donald Trump said on Air Force One he didn't want the Kurds going in. Israeli reports say Turkey's Erdogan pushed him to cancel it. So the Islamic Republic survived. This week Iran ordered a nationwide shutdown over flu and fuel shortages, and Scott Bessent says the country is in a depression. Meanwhile in Jerusalem, Gadi Eisenkot has struck a coalition deal to oust Netanyahu in a confidence vote. Iraq's Kurds learned this in nineteen ninety-one: urged to rise up, left alone, and crushed. So follow the chain. A regime that survives digs in. A cornered Tehran keeps threatening tankers in Hormuz. That keeps oil jumpy, and American diesel is still more than twenty five percent above prewar levels, expected to stay high into twenty twenty-seven. You pay that at the pump and in shop prices. Trafigura, meanwhile, is handing eight billion dollars to its traders. My view? This war ends at a negotiating table, not in Tehran's streets. So, should the Kurds have been sent in?",
+ "caption": "Thousands of Kurdish fighters were meant to march on Iran. They never crossed the border. Now Netanyahu might be the one who goes.",
+ "description": "The Financial Times has reported how Israel and the US planned to topple Iran's regime with exiled Kurdish fighters crossing from northern Iraq. The force never crossed: Trump said in March he didn't want the Kurds going in, and Israeli reports say Erdogan pushed him to cancel it. Nine months on the regime is still there, Iran is in a nationwide shutdown, and Gadi Eisenkot has a coalition deal to oust Netanyahu.\nIraq's Kurds were left alone the same way in 1991. Should the Kurds have been sent in this time?\nSource: Financial Times, Bloomberg, CNBC, BBC.",
+ "hashtags": [
+  "iran",
+  "netanyahu",
+  "israel",
+  "kurds",
+  "trump",
+  "oil",
+  "geopolitics",
+  "worldnews"
+ ],
+ "intro": {
+  "top": "Benjamin Netanyahu",
+  "big": [
+   [
+    "TOPPLE IRAN?",
+    "red"
+   ]
+  ],
+  "sub": "The plan that fell apart",
+  "face": "Benjamin Netanyahu",
+  "face_label": "Israel's prime minister"
+ },
+ "punch": [
+  {
+   "at": "never",
+   "text": "NEVER CROSSED"
+  },
+  {
+   "at": "survived.",
+   "text": "SURVIVED"
+  },
+  {
+   "at": "crushed",
+   "text": "CRUSHED"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Benjamin Netanyahu",
+   "type": "person",
+   "at": "Netanyahu"
+  },
+  {
+   "q": "Donald Trump",
+   "type": "person",
+   "at": "Trump"
+  },
+  {
+   "q": "Tehran",
+   "type": "place",
+   "at": "Tehran"
+  },
+  {
+   "q": "oil tanker",
+   "type": "thing",
+   "at": "tankers"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    44,
+    33,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "blue"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Benjamin Netanyahu"
+  },
+  {
+   "at": "Financial",
+   "cam": [
+    44.01,
+    36.19,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "Iraq",
+     "fill": "gold"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      44.01,
+      36.19
+     ],
+     "label": "Erbil",
+     "sub": "Iraqi Kurdistan"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "10 Dec 2026",
+    "headline": "How the plan to topple Iran’s regime fell apart",
+    "photo": "Benjamin Netanyahu",
+    "label": "Israel's prime minister"
+   }
+  },
+  {
+   "at": "thousands",
+   "cam": [
+    45.5,
+    35.5,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Iraq",
+     "fill": "gold"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      44.01,
+      36.19
+     ],
+     "label": "Kurdish camps",
+     "sub": "northern Iraq"
+    },
+    {
+     "ll": [
+      47.0,
+      35.31
+     ],
+     "label": "Iranian Kurdistan",
+     "sub": "planned uprising"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      44.01,
+      36.19
+     ],
+     "to": [
+      47.0,
+      35.31
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "10 Dec 2026",
+    "headline": "How the plan to topple Iran’s regime fell apart",
+    "number": "THOUSANDS",
+    "number_sub": "exiled Kurdish fighters",
+    "label": "The plan"
+   }
+  },
+  {
+   "at": "never",
+   "cam": [
+    45.5,
+    35.5,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Iraq",
+     "fill": "gold"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      47.0,
+      35.31
+     ],
+     "label": "Border",
+     "sub": "never crossed"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "10 Dec 2026",
+    "headline": "How the plan to topple Iran’s regime fell apart",
+    "number": "STOOD DOWN",
+    "number_sub": "never crossed",
+    "label": "What happened"
+   }
+  },
+  {
+   "at": "Trump",
+   "cam": [
+    -30,
+    40,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      44.01,
+      36.19
+     ]
+    }
+   ],
+   "card": {
+    "source": "Bloomberg",
+    "date": "7 Mar 2026",
+    "headline": "Trump Says He Ruled Out Having Kurdish Forces Join Iran War",
+    "photo": "Donald Trump",
+    "label": "On Air Force One"
+   }
+  },
+  {
+   "at": "Erdogan",
+   "cam": [
+    32.86,
+    39.93,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "Turkey",
+     "fill": "gold"
+    },
+    {
+     "name": "Iraq",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      32.86,
+      39.93
+     ],
+     "label": "Ankara",
+     "sub": "opposed Kurdish push"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      32.86,
+      39.93
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ]
+    }
+   ]
+  },
+  {
+   "at": "survived.",
+   "cam": [
+    51.39,
+    35.69,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      51.39,
+      35.69
+     ],
+     "label": "Tehran",
+     "sub": "regime still standing"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "10 Dec 2026",
+    "headline": "How the plan to topple Iran’s regime fell apart",
+    "number": "9 MONTHS",
+    "number_sub": "still in power",
+    "label": "The Islamic Republic"
+   }
+  },
+  {
+   "at": "shutdown",
+   "cam": [
+    51.39,
+    35.69,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "9 Dec 2026",
+    "headline": "Iran orders nationwide shutdown amid flu surge and fuel shortages",
+    "number": "SHUTDOWN",
+    "number_sub": "flu and fuel shortages",
+    "label": "Iran this week"
+   }
+  },
+  {
+   "at": "Bessent",
+   "cam": [
+    51.39,
+    35.69,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "8 Dec 2026",
+    "headline": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
+    "number": "DEPRESSION",
+    "number_sub": "US Treasury chief",
+    "label": "Scott Bessent"
+   }
+  },
+  {
+   "at": "Jerusalem,",
+   "cam": [
+    35.21,
+    31.77,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      35.21,
+      31.77
+     ],
+     "label": "Jerusalem",
+     "sub": "confidence vote"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "9 Dec 2026",
+    "headline": "Israel’s Eisenkot strikes vital coalition deal",
+    "number": "VOTE",
+    "number_sub": "to oust Netanyahu",
+    "label": "Gadi Eisenkot"
+   }
+  },
+  {
+   "at": "Iraq's",
+   "cam": [
+    44.36,
+    33.31,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "Iraq",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      44.36,
+      33.31
+     ],
+     "label": "Baghdad",
+     "sub": "1991 uprising"
+    },
+    {
+     "ll": [
+      44.01,
+      36.19
+     ],
+     "label": "Kurds rose up",
+     "sub": "then crushed"
+    }
+   ]
+  },
+  {
+   "at": "chain.",
+   "cam": [
+    48,
+    33,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Iraq",
+     "fill": "gold"
+    }
+   ],
+   "view": "Survive, dig in, hit the oil."
+  },
+  {
+   "at": "Hormuz.",
+   "cam": [
+    56.25,
+    26.57,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.25,
+      26.57
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "tankers under threat"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "9 Dec 2026",
+    "headline": "US urges traders and shipowners to send more oil through Strait of Hormuz",
+    "photo": "oil tanker",
+    "label": "Oil route"
+   }
+  },
+  {
+   "at": "diesel",
+   "cam": [
+    -60,
+    38,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "8 Dec 2026",
+    "headline": "US diesel prices expected to remain elevated in 2027 as Iran war reverberates",
+    "number": "+25%",
+    "number_sub": "diesel vs prewar",
+    "label": "Your fuel bill"
+   }
+  },
+  {
+   "at": "Trafigura",
+   "cam": [
+    6.14,
+    46.2,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "Switzerland",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      6.14,
+      46.2
+     ],
+     "label": "Trafigura",
+     "sub": "Swiss oil trader"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "8 Dec 2026",
+    "headline": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
+    "number": "$8BN",
+    "number_sub": "to 1,400 traders",
+    "label": "War windfall"
+   }
+  },
+  {
+   "at": "view?",
+   "cam": [
+    48,
+    33,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "view": "It ends at a table, not in the streets."
+  },
+  {
+   "at": "So,",
+   "cam": [
+    44,
+    33,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "blue"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Iraq",
+     "fill": "gold"
+    }
+   ],
+   "face": "Benjamin Netanyahu",
+   "question": "Should the Kurds have gone in?"
+  }
+ ]
+}
