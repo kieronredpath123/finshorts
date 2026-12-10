@@ -1,0 +1,505 @@
+{
+ "id": "7ruce10dec20",
+ "source": "FT",
+ "headline": "Trump says US and China will extend trade truce",
+ "summary": "US president to meet China's Xi Jinping at G20 summit next week",
+ "url": "https://www.ft.com/us-china-trade-dispute",
+ "format": "newsglobe",
+ "slot_date": "2026-12-10",
+ "slot": 20,
+ "extra_headlines": [
+  "Trump says US and China will extend trade truce",
+  "Trump says will extend China trade truce",
+  "Trump Says US Will Extend Its Trade Truce With China"
+ ],
+ "figures_source": [
+  "FT, 10 Dec 2026, Steff Chávez and Aime Williams: Trump says US and China will extend trade truce (Kieron's screenshot; standfirst: US president to meet China's Xi Jinping at G20 summit next week; caption: fourth meeting of the year at the G20 in Miami next week)",
+  "https://sg.news.yahoo.com/trump-says-extend-china-trade-153025852.html (AFP: 'We'll extend it, yeah, we'll do better'; truce expires 10 January; struck Oct 2025, extended two months in September; China to buy more soybeans and pause rare earth restrictions; US tariffs on China rose above 100 percent; new US tariffs targeting excess industrial capacity; Beijing warned of 'necessary measures'; G20 Miami 14-15 Dec, fourth meeting this year)",
+  "https://www.bloomberg.com/news/articles/2026-12-10/trump-says-us-will-extend-its-trade-truce-with-china (headline)",
+  "IEA Global Critical Minerals Outlook: China accounts for roughly 90% of rare earth refining"
+ ],
+ "photos": {
+  "Donald Trump": [
+   "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
+  ],
+  "Xi Jinping": [
+   "Xi Jinping - 2026 (55063342986) (cropped).jpg"
+  ]
+ },
+ "title_card": "Is Trump's China truce a real deal or a delay?",
+ "yt_title": "Trump extends the China truce. The real prize isn't soybeans",
+ "hook_type": "question",
+ "analysis_type": "ripple",
+ "script": "Why is Donald Trump extending his China trade truce again? The real prize isn't soybeans. At the White House on Thursday, Trump said America and China will extend their truce. His words: we'll extend it, we'll do better. The current deal runs out on January tenth. Next week he meets Xi Jinping at the G20 in Miami, their fourth meeting this year. So what's actually in this deal? It was struck in Busan, South Korea, in October twenty twenty-five. Washington cut some tariffs on Chinese goods. Beijing paused its rare earth export controls and promised to buy American soybeans. Trump says they'll buy a lot more. Remember where this started. In twenty twenty-five, American tariffs on China went above one hundred percent. Now the bit nobody mentions. China refines roughly nine in ten of the world's rare earths, the metals inside your phone, your car's motors and fighter jets. That's Beijing's leverage, and it's why Trump keeps extending. Soybeans are the sweetener for farm states. Here's my read. Short extensions are a leash, not peace. Washington just added new tariffs aimed at China's factories, and Beijing is threatening necessary measures. If Miami goes well, expect cheaper imports and calmer chip stocks. If it goes badly, your next gadget costs more. I think they shake hands and kick the can again. So is this a real deal, or just another delay?",
+ "caption": "Trump says the China trade truce gets extended before he meets Xi in Miami. Soybeans are the headline, rare earths are the real story.",
+ "description": "Trump says the US and China will extend their trade truce, which was due to run out on 10 January. He meets Xi Jinping at the G20 in Miami next week, their fourth meeting this year.\nChina refines about 90% of the world's rare earths, which is why this keeps getting extended. Is it a real deal or just another delay?\nSource: Financial Times, AFP, Bloomberg.",
+ "hashtags": [
+  "trump",
+  "xijinping",
+  "china",
+  "tariffs",
+  "g20",
+  "stockmarket",
+  "geopolitics",
+  "economy"
+ ],
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "TRUCE",
+    "red"
+   ],
+   [
+    "EXTENDED",
+    "white"
+   ]
+  ],
+  "sub": "Trump vs Xi, round four",
+  "face": "Donald Trump",
+  "face_label": "US president"
+ },
+ "punch": [
+  {
+   "at": "extend",
+   "text": "EXTENDED"
+  },
+  {
+   "at": "leverage,",
+   "text": "LEVERAGE"
+  },
+  {
+   "at": "leash,",
+   "text": "A LEASH"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Trump"
+  },
+  {
+   "q": "Xi Jinping",
+   "type": "person",
+   "at": "Xi"
+  },
+  {
+   "q": "Busan",
+   "type": "place",
+   "at": "Busan,"
+  },
+  {
+   "q": "soybeans harvest",
+   "type": "thing",
+   "at": "soybeans."
+  },
+  {
+   "q": "rare earth metals",
+   "type": "thing",
+   "at": "rare"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    -170,
+    35,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "White",
+   "cam": [
+    -77.04,
+    38.9,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "White House",
+     "sub": "Thursday, 10 Dec"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "10 Dec 2026",
+    "headline": "Trump says US and China will extend trade truce",
+    "photo": "Donald Trump",
+    "label": "US president"
+   }
+  },
+  {
+   "at": "words:",
+   "cam": [
+    -77.04,
+    38.9,
+    6.0
+   ],
+   "card": {
+    "source": "AFP",
+    "date": "10 Dec 2026",
+    "headline": "Trump says will extend China trade truce",
+    "number": "EXTENDED",
+    "number_sub": "\"We'll do better\"",
+    "label": "Trump's words"
+   }
+  },
+  {
+   "at": "January",
+   "cam": [
+    -170,
+    35,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    }
+   ],
+   "card": {
+    "source": "Bloomberg",
+    "date": "10 Dec 2026",
+    "headline": "Trump Says US Will Extend Its Trade Truce With China",
+    "number": "10 JAN",
+    "number_sub": "old truce deadline",
+    "label": "Was due to expire"
+   }
+  },
+  {
+   "at": "Miami,",
+   "cam": [
+    -80.19,
+    25.76,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "Florida",
+     "fill": "blue"
+    }
+   ],
+   "face": "Xi Jinping",
+   "pins": [
+    {
+     "ll": [
+      -80.19,
+      25.76
+     ],
+     "label": "Miami",
+     "sub": "G20 summit, 14-15 Dec"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "10 Dec 2026",
+    "headline": "Trump says US and China will extend trade truce",
+    "photo": "Xi Jinping",
+    "label": "4th meeting this year"
+   }
+  },
+  {
+   "at": "Busan,",
+   "cam": [
+    129.08,
+    35.18,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "South Korea",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      129.08,
+      35.18
+     ],
+     "label": "Busan",
+     "sub": "Where the truce began"
+    }
+   ],
+   "card": {
+    "source": "AFP",
+    "date": "10 Dec 2026",
+    "headline": "Trump says will extend China trade truce",
+    "number": "OCT 2025",
+    "number_sub": "Trump-Xi truce struck",
+    "label": "The original deal"
+   }
+  },
+  {
+   "at": "Beijing",
+   "cam": [
+    116.4,
+    39.9,
+    3.5
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Beijing",
+     "sub": "Export curbs paused"
+    }
+   ],
+   "card": {
+    "source": "AFP",
+    "date": "10 Dec 2026",
+    "headline": "Trump says will extend China trade truce",
+    "number": "RARE EARTHS",
+    "number_sub": "export controls paused",
+    "label": "China's side"
+   }
+  },
+  {
+   "at": "promised",
+   "cam": [
+    -170,
+    40,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Iowa",
+     "fill": "gold"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -93.6,
+      41.6
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    }
+   ],
+   "card": {
+    "source": "Bloomberg",
+    "date": "10 Dec 2026",
+    "headline": "Trump Says US Will Extend Its Trade Truce With China",
+    "number": "SOYBEANS",
+    "number_sub": "China buys more",
+    "label": "Trump: 'a lot more'"
+   }
+  },
+  {
+   "at": "above",
+   "cam": [
+    -170,
+    35,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    }
+   ],
+   "card": {
+    "source": "AFP",
+    "date": "10 Dec 2026",
+    "headline": "Trump says will extend China trade truce",
+    "number": "100%+",
+    "number_sub": "US tariffs on China, 2025",
+    "label": "At the peak"
+   }
+  },
+  {
+   "at": "refines",
+   "cam": [
+    105,
+    35,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "card": {
+    "source": "AFP",
+    "date": "10 Dec 2026",
+    "headline": "Trump says will extend China trade truce",
+    "number": "~90%",
+    "number_sub": "of rare earth refining",
+    "label": "China's grip (IEA)"
+   }
+  },
+  {
+   "at": "leverage,",
+   "cam": [
+    105,
+    35,
+    2.0
+   ],
+   "view": "Rare earths are Beijing's real weapon."
+  },
+  {
+   "at": "read.",
+   "cam": [
+    -170,
+    35,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "view": "A short extension is a leash, not peace."
+  },
+  {
+   "at": "tariffs",
+   "cam": [
+    116.4,
+    39.9,
+    3.5
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "9 Dec 2026",
+    "headline": "China shock 2.0 is shaking global trade",
+    "number": "NEW TARIFFS",
+    "number_sub": "aimed at China's factories",
+    "label": "Fresh tension"
+   }
+  },
+  {
+   "at": "think",
+   "cam": [
+    -80.19,
+    25.76,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "Florida",
+     "fill": "blue"
+    }
+   ],
+   "view": "My call: handshake, then another delay."
+  },
+  {
+   "at": "So",
+   "cam": [
+    -170,
+    35,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "face": "Donald Trump",
+   "question": "Real deal or just a delay?"
+  }
+ ]
+}
