@@ -1,0 +1,483 @@
+{
+ "id": "344577be55a4",
+ "source": "CNBC",
+ "headline": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+ "url": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
+ "format": "newsglobe",
+ "title_card": "Would Trump really pull US troops out of Europe?",
+ "hook_type": "name_number",
+ "analysis_type": "bull_bear",
+ "script": "Donald Trump just turned US troops into leverage. Everyone's calling it a bluff. I think that misses where the real cost lands. Trump threatened to pull American troops from overseas and cut military aid to Ukraine. The trigger? Congress failing to agree a funding deal, and the government shutting down. The Pentagon is now preparing to pull troops from Europe and halt that aid. The deadline is Friday, the eleventh of December. The House has advanced a stopgap patch. The Senate is mulling a rival plan. So this threat squeezes both parties at once. Here's the best case. A patch passes by Friday night, the threat fades, and markets shrug. They usually do. Even the record thirty five day shutdown in twenty nineteen barely dented stocks. Now the worst case. Funding lapses, and Ukraine's aid stops in the middle of winter. Europe would have to fill that gap fast, with its own money. My bet is the patch passes. But the damage is already done. Europe has just heard that American protection can be switched off over a budget row. I'd expect bigger defence budgets in Berlin, Paris and London. That money comes from your taxes, or from more government borrowing. And heavier borrowing tends to push up the rate on your mortgage. So is this smart pressure on Congress, or a bluff that costs Europe for years?",
+ "visuals": [
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Trump"
+  },
+  {
+   "q": "Ramstein Air Base",
+   "type": "place",
+   "at": "troops"
+  },
+  {
+   "q": "Kyiv Independence Square",
+   "type": "place",
+   "at": "Ukraine."
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Congress"
+  },
+  {
+   "q": "The Pentagon",
+   "type": "gov",
+   "at": "Pentagon"
+  },
+  {
+   "q": "Bundestag Reichstag building",
+   "type": "place",
+   "at": "Berlin,"
+  },
+  {
+   "q": "house keys sold sign",
+   "type": "thing",
+   "at": "mortgage."
+  }
+ ],
+ "punch": [
+  {
+   "at": "worst",
+   "text": "AID STOPS"
+  },
+  {
+   "at": "done.",
+   "text": "DAMAGE DONE"
+  }
+ ],
+ "yt_title": "Trump just put US troops in Europe on the table",
+ "caption": "Shutdown deadline is Friday and the troops in Europe are now part of the haggling. Europe pays either way.",
+ "description": "Trump says US troops could come home from overseas and Ukraine's military aid could stop if the government shuts down. Deadline is Friday.\nEven if Congress patches it, Europe now knows its protection is a bargaining chip. Smart pressure or a bluff that costs Europe for years?",
+ "hashtags": [
+  "trump",
+  "ukraine",
+  "nato",
+  "shutdown",
+  "worldnews",
+  "defence",
+  "politics"
+ ],
+ "intro": {
+  "top": "Donald Trump's shutdown threat",
+  "big": [
+   [
+    "TROOPS",
+    "red"
+   ],
+   [
+    "OUT?",
+    "white"
+   ]
+  ],
+  "sub": "Deadline: Friday",
+  "face": "Donald Trump",
+  "face_label": "US President"
+ },
+ "beats": [
+  {
+   "cam": [
+    -77.04,
+    38.9,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "troops",
+   "cam": [
+    -30,
+    45,
+    1.4
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      7.6,
+      49.44
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      7.6,
+      49.44
+     ],
+     "label": "US troops",
+     "sub": "Europe"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "8 Dec 2026",
+    "headline": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+    "photo": "Donald Trump",
+    "label": "The threat"
+   }
+  },
+  {
+   "at": "Ukraine.",
+   "cam": [
+    31,
+    49,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "us",
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "Military aid at risk"
+    }
+   ]
+  },
+  {
+   "at": "Congress",
+   "cam": [
+    -77.01,
+    38.89,
+    6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "US Capitol",
+     "sub": "No funding deal yet"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "8 Dec 2026",
+    "headline": "Congress scrambles to avoid government shutdown looming days away",
+    "label": "Days away",
+    "number": "SHUTDOWN",
+    "number_sub": "if no deal"
+   }
+  },
+  {
+   "at": "Pentagon",
+   "cam": [
+    10,
+    50,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      7.6,
+      49.44
+     ],
+     "label": "Ramstein",
+     "sub": "Germany"
+    },
+    {
+     "ll": [
+      -77.06,
+      38.87
+     ],
+     "label": "Pentagon",
+     "sub": "Washington",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      7.6,
+      49.44
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ]
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "8 Dec 2026",
+    "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+    "label": "Plans drawn up",
+    "number": "PULLOUT",
+    "number_sub": "troops from Europe"
+   }
+  },
+  {
+   "at": "deadline",
+   "cam": [
+    -77.01,
+    38.89,
+    6
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "8 Dec 2026",
+    "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+    "label": "Budget deadline",
+    "number": "FRIDAY",
+    "number_sub": "11 December"
+   }
+  },
+  {
+   "at": "House",
+   "cam": [
+    -77.01,
+    38.89,
+    7
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "9 Dec 2026",
+    "headline": "House advances government shutdown patch, as Senate mulls dueling proposal",
+    "label": "Two rival plans",
+    "number": "PATCH",
+    "number_sub": "House vs Senate"
+   }
+  },
+  {
+   "at": "squeezes",
+   "cam": [
+    -98,
+    39,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "view": "Pressure on both parties at once."
+  },
+  {
+   "at": "best",
+   "cam": [
+    -74.01,
+    40.71,
+    5
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Wall Street",
+     "sub": "Shutdowns rarely bite"
+    }
+   ],
+   "view": "Best case: a patch passes, markets shrug."
+  },
+  {
+   "at": "worst",
+   "cam": [
+    31,
+    49,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "red"
+    }
+   ],
+   "view": "Worst case: Ukraine's aid stops mid-winter."
+  },
+  {
+   "at": "Europe",
+   "cam": [
+    10,
+    50,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      2.35,
+      48.86
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    },
+    {
+     "from": [
+      13.4,
+      52.52
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ]
+  },
+  {
+   "at": "bet",
+   "cam": [
+    -30,
+    45,
+    1.4
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      7.6,
+      49.44
+     ]
+    }
+   ],
+   "view": "The patch passes. The damage stays."
+  },
+  {
+   "at": "Berlin,",
+   "cam": [
+    6,
+    51,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      13.4,
+      52.52
+     ],
+     "label": "Berlin",
+     "sub": "Defence budget"
+    },
+    {
+     "ll": [
+      2.35,
+      48.86
+     ],
+     "label": "Paris",
+     "sub": "Defence budget",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "London",
+     "sub": "Defence budget",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "taxes,",
+   "cam": [
+    -0.13,
+    51.51,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "view": "Europe's bill lands on your mortgage."
+  },
+  {
+   "at": "smart",
+   "cam": [
+    -30,
+    45,
+    1.3
+   ],
+   "face": "Donald Trump",
+   "question": "Smart pressure, or a costly bluff?"
+  }
+ ]
+}
