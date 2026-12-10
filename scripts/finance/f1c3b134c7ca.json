@@ -1,0 +1,299 @@
+{
+ "id": "f1c3b134c7ca",
+ "source": "The Guardian",
+ "headline": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
+ "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+ "format": "newsglobe",
+ "opener": "statement",
+ "length": 40,
+ "title_card": "Trump's aide emailed the Fed for a cut. It hiked anyway",
+ "hook_type": "you",
+ "analysis_type": "prediction",
+ "script": "Donald Trump's aide emailed the Fed demanding a cut. The Fed hiked anyway, and you pay. Natalie Harp, his executive assistant, reportedly wrote to Fed board members days before the vote. The Fed raised rates for the second time this year, and signalled more rises in twenty twenty seven. Trump had called higher rates very unfair. Now, your wallet. Every hike lands on mortgages, car loans and credit cards. Home sales already plunged nearly fifteen percent in November. I think rates stay high well into next year. A Fed seen taking orders loses the market's trust, and that costs more than any hike. So a pushy email makes saying no easier, not harder. Should a president get a say on rates, yes or no?",
+ "visuals": [
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Trump's"
+  },
+  {
+   "q": "Federal Reserve Eccles Building",
+   "type": "gov",
+   "at": "Fed"
+  },
+  {
+   "q": "White House",
+   "type": "gov",
+   "at": "Harp,"
+  },
+  {
+   "q": "house keys sold sign",
+   "type": "thing",
+   "at": "mortgages,"
+  },
+  {
+   "q": "credit cards",
+   "type": "thing",
+   "at": "credit"
+  }
+ ],
+ "data": [
+  {
+   "at": "plunged",
+   "kind": "big",
+   "title": "US home sales, November",
+   "items": [
+    {
+     "label": "existing home sales",
+     "display": "-15%"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "hike.",
+   "text": "TRUST"
+  },
+  {
+   "at": "easier,",
+   "text": "NO."
+  }
+ ],
+ "yt_title": "Trump's aide emailed the Fed for a cut. It hiked anyway",
+ "caption": "Trump's assistant reportedly emailed the Fed asking for a cut days before the vote. They raised rates anyway.",
+ "description": "Natalie Harp, Trump's executive assistant, reportedly emailed Fed board members urging a cut days before the vote. The Fed raised rates anyway and pointed to more in 2027.\nIf you've got a mortgage or a car loan, this one's yours. Should a president get a say on rates?",
+ "hashtags": [
+  "donaldtrump",
+  "federalreserve",
+  "interestrates",
+  "mortgage",
+  "economy",
+  "breakingnews"
+ ],
+ "intro": {
+  "top": "Trump's aide vs the Fed",
+  "big": [
+   [
+    "HIKED",
+    "red"
+   ],
+   [
+    "ANYWAY",
+    "white"
+   ]
+  ],
+  "sub": "An email asking for a cut",
+  "face": "Donald Trump",
+  "face_label": "Wanted a cut"
+ },
+ "beats": [
+  {
+   "cam": [
+    -77.0365,
+    38.8977,
+    7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "Fed",
+   "cam": [
+    -77.0459,
+    38.8928,
+    9
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.0459,
+      38.8928
+     ],
+     "label": "Federal Reserve",
+     "sub": "Washington DC"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "9 Dec 2026",
+    "headline": "Fed defies Trump with interest rate rise and ‘hawkish’ projections",
+    "label": "Second hike of 2026",
+    "number": "HIKED",
+    "number_sub": "despite Trump"
+   }
+  },
+  {
+   "at": "Harp,",
+   "cam": [
+    -77.0365,
+    38.8977,
+    9
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.0365,
+      38.8977
+     ],
+     "label": "White House",
+     "sub": "Natalie Harp's email",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -77.0459,
+      38.8928
+     ],
+     "label": "Federal Reserve",
+     "sub": "Board members"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.0365,
+      38.8977
+     ],
+     "to": [
+      -77.0459,
+      38.8928
+     ]
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "9 Dec 2026",
+    "headline": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
+    "label": "Trump's executive assistant",
+    "logo": "Federal Reserve"
+   }
+  },
+  {
+   "at": "second",
+   "cam": [
+    -77.0459,
+    38.8928,
+    8
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.0459,
+      38.8928
+     ],
+     "label": "Federal Reserve",
+     "sub": "Rates up again"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "9 Dec 2026",
+    "headline": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+    "label": "More rises signalled",
+    "number": "2027",
+    "number_sub": "further rises likely"
+   }
+  },
+  {
+   "at": "unfair.",
+   "cam": [
+    -77.0365,
+    38.8977,
+    7
+   ],
+   "face": "Donald Trump",
+   "pins": [
+    {
+     "ll": [
+      -77.0365,
+      38.8977
+     ],
+     "label": "White House",
+     "sub": "\"Very unfair\""
+    }
+   ]
+  },
+  {
+   "at": "mortgages,",
+   "cam": [
+    -98,
+    39,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "9 Dec 2026",
+    "headline": "Fed raises interest rates as Trump demands a cut - here's what it means",
+    "label": "Mortgages, car loans",
+    "number": "YOU",
+    "number_sub": "pay the hike"
+   }
+  },
+  {
+   "at": "plunged",
+   "cam": [
+    -98,
+    39,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "9 Dec 2026",
+    "headline": "November home sales plunge nearly 15%, even as prices finally fall",
+    "label": "Existing home sales",
+    "number": "-15%",
+    "number_sub": "in November"
+   }
+  },
+  {
+   "at": "think",
+   "cam": [
+    -60,
+    35,
+    1.6
+   ],
+   "view": "Rates stay high well into 2027."
+  },
+  {
+   "at": "pushy",
+   "cam": [
+    -77.0459,
+    38.8928,
+    6
+   ],
+   "view": "The email made saying no easier."
+  },
+  {
+   "at": "yes",
+   "cam": [
+    -40,
+    30,
+    1.4
+   ],
+   "face": "Donald Trump",
+   "question": "Should a president get a say on rates? Yes or no."
+  }
+ ],
+ "slot": 17
+}
