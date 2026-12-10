@@ -1,0 +1,607 @@
+{
+ "id": "9a1c7e3b52d0",
+ "source": "FT",
+ "headline": "Vladimir Putin vows to expand Crimea corridor and fortify Kaliningrad",
+ "summary": "Russian president issues veiled nuclear threat to European countries and brings up fake call between Andy Burnham and Emmanuel Macron",
+ "url": "https://www.ft.com/russian-politics",
+ "format": "newsglobe",
+ "slot_date": "2026-12-10",
+ "slot": 22,
+ "extra_headlines": [
+  "Vladimir Putin vows to expand Crimea corridor and fortify Kaliningrad",
+  "Putin says he will expand Crimea corridor and bolster Kaliningrad defences",
+  "Putin Says Russia Will Strengthen Kaliningrad Defenses With New Weapons",
+  "Putin vows Kaliningrad military buildup, issues nuclear warning to West"
+ ],
+ "figures_source": [
+  "FT, 10 Dec 2026, Max Seddon, Anastasia Stognei, Christopher Miller: Vladimir Putin vows to expand Crimea corridor and fortify Kaliningrad (Kieron's screenshot; standfirst: veiled nuclear threat, fake Burnham-Macron call; caption: falsely claimed capture of Orikhiv). Republished: https://www.irishtimes.com/world/europe/2026/12/10/putin-says-he-will-expand-crimea-corridor-and-bolster-kaliningrad-defences/ (tactical nuclear arsenal 'several times larger than the joint potential of all Nato countries'; bridge rebuilt by next summer; Orikhiv at least 7km from Russian positions per DeepState; GDP growth about 1%, rising food inflation, backs high rates)",
+  "https://thedefensepost.com/2026/12/10/russia-strengthen-kaliningrad/ (new weapons, systems not named; Kaliningrad hosts Baltic Fleet between Poland and Lithuania; Oreshnik range 3,500 to 5,000 km)",
+  "https://www.turkiyetoday.com/world/putin-vows-kaliningrad-military-buildup-issues-nuclear-warning-to-west-3234242"
+ ],
+ "photos": {
+  "Vladimir Putin": [
+   "Vladimir Putin 17-11-2021 (cropped).jpg",
+   "Vladimir Putin (2020-02-20).jpg"
+  ],
+  "Emmanuel Macron": [
+   "Emmanuel_Macron_2025_(cropped).jpg"
+  ]
+ },
+ "title_card": "Is Putin's nuclear threat hiding a weaker Russia?",
+ "yt_title": "Putin's nuclear threat isn't the number to watch",
+ "hook_type": "consequence",
+ "analysis_type": "follow_money",
+ "script": "Vladimir Putin is about to pour money into Kaliningrad. Everyone's staring at the wrong number. At his year-end press conference in Moscow, Putin vowed to fortify Kaliningrad. That's Russia's Baltic exclave, wedged between Poland and Lithuania. He promised new weapons, so nobody thinks about taking it. Then the veiled nuclear threat: his tactical arsenal, he claims, dwarfs all of NATO's. His Oreshnik missile, he says, flies up to five thousand kilometres. He vowed to widen the land corridor to Crimea, and rebuild the bridge by next summer. His excuse? A transcript of Andy Burnham and Emmanuel Macron supposedly plotting a Baltic blockade. London and Paris say it's fake. And he claimed Russia captured Orikhiv. Ukrainian maps say it's still held, seven kilometres from Russian lines. Now the number nobody's watching. Putin admitted Russia's economy is growing about one percent. Food prices are climbing, and he backs high interest rates. Follow the money. Every missile battery and bridge girder comes out of a barely growing budget. Russians pay first, at the supermarket. Europe pays next, in bigger defence budgets. That means your taxes. The winners are arms makers like Rheinmetall and BAE, sitting in plenty of European tracker funds. Honestly, I think the nuclear talk is leverage. That fake call helps paint Europe as unfit for the peace talks. So is Putin getting stronger, or just louder?",
+ "caption": "Everyone heard the nuclear threat. The bit I'd worry about if I were Putin was the one percent.",
+ "description": "Putin used his year-end press conference to vow a stronger Kaliningrad and a wider land corridor to Crimea, with a veiled nuclear warning to Europe and that fake Burnham-Macron call as his excuse.\nHe also admitted Russia's economy is growing about one percent. Is he getting stronger, or just louder?",
+ "hashtags": [
+  "putin",
+  "russia",
+  "kaliningrad",
+  "crimea",
+  "nato",
+  "ukraine",
+  "geopolitics",
+  "worldnews"
+ ],
+ "intro": {
+  "top": "Vladimir Putin",
+  "big": [
+   [
+    "NUCLEAR",
+    "red"
+   ],
+   [
+    "WARNING",
+    "white"
+   ]
+  ],
+  "sub": "Kaliningrad and Crimea",
+  "face": "Vladimir Putin",
+  "face_label": "Russia's president"
+ },
+ "punch": [
+  {
+   "at": "fake.",
+   "text": "FAKE"
+  },
+  {
+   "at": "supermarket.",
+   "text": "YOU PAY"
+  },
+  {
+   "at": "leverage.",
+   "text": "LEVERAGE"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Vladimir Putin",
+   "type": "person",
+   "at": "Putin"
+  },
+  {
+   "q": "Emmanuel Macron",
+   "type": "person",
+   "at": "Macron"
+  },
+  {
+   "q": "Kaliningrad",
+   "type": "place",
+   "at": "Kaliningrad."
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    24,
+    53,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Poland",
+     "fill": "gold"
+    },
+    {
+     "name": "Lithuania",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "press",
+   "cam": [
+    37.62,
+    55.76,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.76
+     ],
+     "label": "Moscow",
+     "sub": "Year-end press conference"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "10 Dec 2026",
+    "headline": "Vladimir Putin vows to expand Crimea corridor and fortify Kaliningrad",
+    "photo": "Vladimir Putin",
+    "label": "Year-end press conference"
+   }
+  },
+  {
+   "at": "Kaliningrad.",
+   "cam": [
+    20.5,
+    54.7,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Poland",
+     "fill": "gold"
+    },
+    {
+     "name": "Lithuania",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      20.51,
+      54.71
+     ],
+     "label": "Kaliningrad",
+     "sub": "Baltic Fleet home"
+    }
+   ],
+   "card": {
+    "source": "Irish Times",
+    "date": "10 Dec 2026",
+    "headline": "Putin says he will expand Crimea corridor and bolster Kaliningrad defences",
+    "number": "FORTIFY",
+    "number_sub": "Russia's Baltic exclave",
+    "label": "Putin's order"
+   }
+  },
+  {
+   "at": "wedged",
+   "cam": [
+    21.5,
+    54.0,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Poland",
+     "fill": "gold"
+    },
+    {
+     "name": "Lithuania",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      20.51,
+      54.71
+     ],
+     "label": "Kaliningrad",
+     "sub": "Russia"
+    },
+    {
+     "ll": [
+      21.01,
+      52.23
+     ],
+     "label": "Poland",
+     "sub": "NATO",
+     "side": "left"
+    },
+    {
+     "ll": [
+      25.28,
+      54.69
+     ],
+     "label": "Lithuania",
+     "sub": "NATO"
+    }
+   ]
+  },
+  {
+   "at": "weapons,",
+   "cam": [
+    20.5,
+    54.7,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      20.51,
+      54.71
+     ],
+     "label": "Kaliningrad",
+     "sub": "New weapons"
+    }
+   ],
+   "card": {
+    "source": "The Defense Post",
+    "date": "10 Dec 2026",
+    "headline": "Putin Says Russia Will Strengthen Kaliningrad Defenses With New Weapons",
+    "number": "WEAPONS",
+    "number_sub": "systems not named",
+    "label": "Kaliningrad buildup"
+   }
+  },
+  {
+   "at": "tactical",
+   "cam": [
+    15,
+    54,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "card": {
+    "source": "Türkiye Today",
+    "date": "10 Dec 2026",
+    "headline": "Putin vows Kaliningrad military buildup, issues nuclear warning to West",
+    "number": "NUCLEAR",
+    "number_sub": "bigger than NATO: claim",
+    "label": "Putin's warning"
+   }
+  },
+  {
+   "at": "Oreshnik",
+   "cam": [
+    37.6,
+    55.7,
+    1.1
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "ranges": [
+    {
+     "ll": [
+      37.62,
+      55.76
+     ],
+     "km": 5000,
+     "label": "Oreshnik: up to 5,000km"
+    }
+   ],
+   "card": {
+    "source": "The Defense Post",
+    "date": "10 Dec 2026",
+    "headline": "Putin Says Russia Will Strengthen Kaliningrad Defenses With New Weapons",
+    "number": "5,000km",
+    "number_sub": "Oreshnik range, top end",
+    "label": "Putin's claim"
+   }
+  },
+  {
+   "at": "Crimea,",
+   "cam": [
+    35.5,
+    46.3,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      36.5,
+      45.3
+     ],
+     "label": "Crimean Bridge",
+     "sub": "Rebuild by summer"
+    },
+    {
+     "ll": [
+      34.1,
+      44.95
+     ],
+     "label": "Crimea",
+     "sub": "Annexed 2014",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      38.0,
+      47.1
+     ],
+     "to": [
+      34.1,
+      44.95
+     ]
+    }
+   ],
+   "card": {
+    "source": "Irish Times",
+    "date": "10 Dec 2026",
+    "headline": "Putin says he will expand Crimea corridor and bolster Kaliningrad defences",
+    "number": "SUMMER",
+    "number_sub": "bridge rebuild target",
+    "label": "Crimea corridor"
+   }
+  },
+  {
+   "at": "transcript",
+   "cam": [
+    2.0,
+    50.5,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.13,
+      51.51
+     ],
+     "to": [
+      2.35,
+      48.86
+     ]
+    }
+   ],
+   "face": "Emmanuel Macron",
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "London",
+     "sub": "Burnham",
+     "side": "left"
+    },
+    {
+     "ll": [
+      2.35,
+      48.86
+     ],
+     "label": "Paris",
+     "sub": "Macron"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "10 Dec 2026",
+    "headline": "Vladimir Putin vows to expand Crimea corridor and fortify Kaliningrad",
+    "photo": "Emmanuel Macron",
+    "label": "The call UK and France call fake"
+   }
+  },
+  {
+   "at": "Orikhiv.",
+   "cam": [
+    35.78,
+    47.57,
+    8.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      35.78,
+      47.57
+     ],
+     "label": "Orikhiv",
+     "sub": "Still Ukrainian"
+    },
+    {
+     "ll": [
+      35.14,
+      47.84
+     ],
+     "label": "Zaporizhzhia",
+     "sub": "City",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "10 Dec 2026",
+    "headline": "Vladimir Putin vows to expand Crimea corridor and fortify Kaliningrad",
+    "number": "7km",
+    "number_sub": "from nearest Russian lines",
+    "label": "False capture claim"
+   }
+  },
+  {
+   "at": "economy",
+   "cam": [
+    37.62,
+    55.76,
+    3.5
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "card": {
+    "source": "Irish Times",
+    "date": "10 Dec 2026",
+    "headline": "Putin says he will expand Crimea corridor and bolster Kaliningrad defences",
+    "number": "1%",
+    "number_sub": "Russian GDP growth",
+    "label": "Putin's own figure"
+   }
+  },
+  {
+   "at": "money.",
+   "cam": [
+    30,
+    55,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "view": "Fortresses cost money Russia barely has."
+  },
+  {
+   "at": "Europe",
+   "cam": [
+    8,
+    51,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "gold"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Poland",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      6.78,
+      51.23
+     ],
+     "label": "Rheinmetall",
+     "sub": "Düsseldorf"
+    },
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "BAE Systems",
+     "sub": "London",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Honestly,",
+   "cam": [
+    25,
+    53,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "view": "The nukes are leverage, not a plan."
+  },
+  {
+   "at": "So",
+   "cam": [
+    25,
+    52,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "face": "Vladimir Putin",
+   "question": "Stronger, or just louder?"
+  }
+ ]
+}
