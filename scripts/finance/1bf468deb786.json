@@ -84,11 +84,6 @@
    "q": "Tehran",
    "type": "place",
    "at": "Tehran"
-  },
-  {
-   "q": "oil tanker",
-   "type": "thing",
-   "at": "tankers"
   }
  ],
  "beats": [
@@ -510,7 +505,8 @@
     "source": "FT",
     "date": "9 Dec 2026",
     "headline": "US urges traders and shipowners to send more oil through Strait of Hormuz",
-    "photo": "oil tanker",
+    "number": "MORE OIL",
+    "number_sub": "despite Iran's attacks",
     "label": "Oil route"
    }
   },
