@@ -1,0 +1,515 @@
+{
+ "id": "b1424b8659a6",
+ "source": "FT",
+ "headline": "Marco Rubio calls Volodymyr Zelenskyy ‘ungrateful’ as he downplays peace deal",
+ "summary": "US secretary of state casts doubt on quick end to Russia's war in Ukraine days after FBI director visits Moscow",
+ "url": "https://www.ft.com/us-politics-policy",
+ "format": "newsglobe",
+ "slot_date": "2026-12-10",
+ "slot": 12,
+ "extra_headlines": [
+  "Marco Rubio calls Volodymyr Zelenskyy ‘ungrateful’ as he downplays peace deal",
+  "Rubio calls Zelenskyy’s comments ‘ungrateful’",
+  "Rubio calls Zelensky 'ungrateful' for questioning Trump's G20 snub",
+  "Rubio: Zelensky should apologize to Trump over Oval Office showdown"
+ ],
+ "figures_source": [
+  "FT, 9 Dec 2026, Amy Mackinnon and Ella Lee: Marco Rubio calls Volodymyr Zelenskyy ‘ungrateful’ as he downplays peace deal (Kieron's screenshot; standfirst: US secretary of state casts doubt on quick end to Russia's war in Ukraine days after FBI director visits Moscow; caption quote: 'Ukraine as a sovereign nation-state would not exist were it not for the support of the United States')",
+  "https://www.bbc.co.uk/news/articles/c68943jnvq82o (candidate b1424b8659a6: Zelensky had accused the Trump administration of not wanting Ukraine to win)",
+  "https://www.nbcnews.com/politics/national-security/rubio-calls-zelenskyys-comments-ungrateful-rcna613405 (State Dept news conference 9 Dec; 'an ungrateful statement'; only expressions he recommends are appreciation and gratitude; Patel Moscow trip downplayed; Zelensky's Politico interview)",
+  "https://www.yahoo.com/news/politics/articles/rubio-calls-zelensky-ungrateful-questioning-211915223.html (G20 in Miami 14-15 Dec; Putin invited, declined in person, sends Lavrov; Zelensky not invited; Rubio: G20 decisions about economics; US military aid effectively frozen)",
+  "https://www.yahoo.com/news/rubio-zelensky-apologize-trump-over-034620417.html (Feb/Mar 2025: Rubio said Zelensky should apologize after the 28 Feb 2025 Oval Office row; US paused military aid on 3 Mar 2025; EU ReArm Europe plan 4 Mar 2025; European defence stocks rallied)"
+ ],
+ "photos": {
+  "Marco Rubio": [
+   "Official_portrait_of_Secretary_Marco_Rubio_(cropped)(2).jpg"
+  ],
+  "Volodymyr Zelenskyy": [
+   "Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg"
+  ],
+  "Kash Patel": [
+   "Official_Portrait_of_FBI_Director_Kash_Patel_(cropped).jpg"
+  ],
+  "Vladimir Putin": [
+   "Vladimir Putin 17-11-2021 (cropped).jpg",
+   "Vladimir Putin (2020-02-20).jpg"
+  ]
+ },
+ "title_card": "Why is Marco Rubio calling Zelenskyy ungrateful?",
+ "yt_title": "Rubio calls Zelenskyy ungrateful, and Europe gets the bill",
+ "hook_type": "question",
+ "analysis_type": "prediction",
+ "script": "Why is Marco Rubio calling Volodymyr Zelenskyy ungrateful? Look at who pays and it makes sense. America's secretary of state says Ukraine as a sovereign nation-state would not exist were it not for the support of the United States. Zelenskyy had said the Trump administration doesn't want Ukraine to win. Rubio's reply? The only thing Zelenskyy should send Washington is gratitude. He also cast doubt on a quick end to Russia's war, days after FBI director Kash Patel visited Moscow. Then there's Miami. The G20 meets there next week. Putin was invited. Zelenskyy wasn't. Rubio says that summit is about economics, not the war. Now, this has happened before. February twenty twenty-five, the Oval Office blow-up. Rubio said Zelenskyy should apologise. Days later, Washington paused military aid, and Europe rushed out its biggest rearmament plan in a generation. European defence shares soared. Here's my read. Every time America cools on Kyiv, Europe picks up the bill. That means bigger defence budgets funded by your taxes, and fatter order books for the arms makers sitting in your pension. A longer war also keeps energy and food prices jumpy. My prediction: no peace deal this year, and Europe pledges more money before Washington does. If a deal is signed by New Year, I'm wrong. So who's right, Rubio or Zelenskyy?",
+ "caption": "Rubio says Ukraine wouldn't exist without America. Zelenskyy says Washington doesn't want Ukraine to win. Someone's paying for this.",
+ "description": "US secretary of state Marco Rubio called Volodymyr Zelenskyy's comments ungrateful and cast doubt on a quick peace deal, days after FBI director Kash Patel visited Moscow. Putin is invited to the G20 in Miami next week, Zelenskyy isn't.\nLast time this happened (Oval Office, Feb 2025) US aid was paused and Europe rearmed. Who do you think is right, Rubio or Zelenskyy?\nSource: Financial Times, BBC, NBC News.",
+ "hashtags": [
+  "rubio",
+  "zelensky",
+  "ukraine",
+  "trump",
+  "putin",
+  "g20",
+  "worldnews",
+  "geopolitics"
+ ],
+ "intro": {
+  "top": "Marco Rubio",
+  "big": [
+   [
+    "UNGRATEFUL",
+    "red"
+   ]
+  ],
+  "sub": "Rubio vs Zelenskyy",
+  "face": "Marco Rubio",
+  "face_label": "US secretary of state"
+ },
+ "punch": [
+  {
+   "at": "ungrateful?",
+   "text": "UNGRATEFUL"
+  },
+  {
+   "at": "wasn't.",
+   "text": "NOT INVITED"
+  },
+  {
+   "at": "paused",
+   "text": "AID PAUSED"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Marco Rubio",
+   "type": "person",
+   "at": "Marco"
+  },
+  {
+   "q": "Volodymyr Zelenskyy",
+   "type": "person",
+   "at": "Zelenskyy"
+  },
+  {
+   "q": "Kyiv",
+   "type": "place",
+   "at": "Kyiv"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    -25,
+    45,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "us",
+    "ua"
+   ],
+   "face": "Marco Rubio"
+  },
+  {
+   "at": "secretary",
+   "cam": [
+    -77.04,
+    38.9,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "State Department",
+     "sub": "Washington, DC"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "9 Dec 2026",
+    "headline": "Marco Rubio calls Volodymyr Zelenskyy ‘ungrateful’ as he downplays peace deal",
+    "photo": "Marco Rubio",
+    "label": "US secretary of state"
+   }
+  },
+  {
+   "at": "sovereign",
+   "cam": [
+    -77.04,
+    38.9,
+    6.0
+   ],
+   "card": {
+    "source": "FT",
+    "date": "9 Dec 2026",
+    "headline": "Marco Rubio calls Volodymyr Zelenskyy ‘ungrateful’ as he downplays peace deal",
+    "number": "WOULDN'T EXIST",
+    "number_sub": "without US support",
+    "label": "Rubio on Ukraine"
+   }
+  },
+  {
+   "at": "had",
+   "cam": [
+    30.52,
+    50.45,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "face": "Volodymyr Zelenskyy",
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "Zelenskyy hits back"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "9 Dec 2026",
+    "headline": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+    "photo": "Volodymyr Zelenskyy",
+    "label": "Zelenskyy's claim"
+   }
+  },
+  {
+   "at": "gratitude.",
+   "cam": [
+    -25,
+    47,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "card": {
+    "source": "NBC News",
+    "date": "9 Dec 2026",
+    "headline": "Rubio calls Zelenskyy’s comments ‘ungrateful’",
+    "number": "GRATITUDE",
+    "number_sub": "all Rubio wants",
+    "label": "Rubio's advice"
+   }
+  },
+  {
+   "at": "Patel",
+   "cam": [
+    37.62,
+    55.76,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "us",
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.76
+     ],
+     "label": "Moscow",
+     "sub": "FBI director's visit"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "9 Dec 2026",
+    "headline": "Marco Rubio calls Volodymyr Zelenskyy ‘ungrateful’ as he downplays peace deal",
+    "photo": "Kash Patel",
+    "label": "FBI director in Moscow"
+   }
+  },
+  {
+   "at": "Miami.",
+   "cam": [
+    -80.19,
+    25.76,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "Florida",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -80.19,
+      25.76
+     ],
+     "label": "Miami",
+     "sub": "G20 summit, 14-15 Dec"
+    }
+   ],
+   "card": {
+    "source": "Yahoo News",
+    "date": "9 Dec 2026",
+    "headline": "Rubio calls Zelensky 'ungrateful' for questioning Trump's G20 snub",
+    "number": "14-15 DEC",
+    "number_sub": "G20 in Miami",
+    "label": "Next week"
+   }
+  },
+  {
+   "at": "Putin",
+   "cam": [
+    -25,
+    42,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "face": "Vladimir Putin",
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.76
+     ],
+     "to": [
+      -80.19,
+      25.76
+     ]
+    }
+   ],
+   "card": {
+    "source": "Yahoo News",
+    "date": "9 Dec 2026",
+    "headline": "Rubio calls Zelensky 'ungrateful' for questioning Trump's G20 snub",
+    "photo": "Vladimir Putin",
+    "label": "Invited, Zelenskyy not"
+   }
+  },
+  {
+   "at": "February",
+   "cam": [
+    -77.04,
+    38.9,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Marco Rubio",
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Oval Office",
+     "sub": "28 Feb 2025"
+    }
+   ],
+   "card": {
+    "source": "Yahoo News",
+    "date": "Mar 2025",
+    "headline": "Rubio: Zelensky should apologize to Trump over Oval Office showdown",
+    "number": "FEB 2025",
+    "number_sub": "Oval Office blow-up",
+    "label": "This happened before"
+   }
+  },
+  {
+   "at": "paused",
+   "cam": [
+    -25,
+    47,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "card": {
+    "source": "Yahoo News",
+    "date": "Mar 2025",
+    "headline": "Rubio: Zelensky should apologize to Trump over Oval Office showdown",
+    "number": "AID PAUSED",
+    "number_sub": "days after the row",
+    "label": "March 2025"
+   }
+  },
+  {
+   "at": "Europe",
+   "cam": [
+    4.35,
+    50.85,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      4.35,
+      50.85
+     ],
+     "label": "Brussels",
+     "sub": "Rearmament plan"
+    }
+   ]
+  },
+  {
+   "at": "read.",
+   "cam": [
+    15,
+    50,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "view": "When America cools, Europe pays."
+  },
+  {
+   "at": "taxes,",
+   "cam": [
+    15,
+    50,
+    2.2
+   ],
+   "view": "Your taxes, your pension, your bills."
+  },
+  {
+   "at": "prediction:",
+   "cam": [
+    15,
+    50,
+    2.2
+   ],
+   "view": "My call: no peace deal this year."
+  },
+  {
+   "at": "So",
+   "cam": [
+    -25,
+    45,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "face": "Marco Rubio",
+   "question": "Rubio or Zelenskyy: who's right?"
+  }
+ ]
+}
