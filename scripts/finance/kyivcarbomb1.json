@@ -1,1 +1,546 @@
-{"slot_date": "2026-12-11", "slot": 18}
+{
+ "source": "FT",
+ "headline": "Car bomb kills three senior military officers in Kyiv",
+ "summary": "Ukraine blames Russia for explosion that also killed former National Guardsman",
+ "url": "https://www.ft.com/war-in-ukraine",
+ "format": "newsglobe",
+ "slot_date": "2026-12-11",
+ "extra_headlines": [
+  "Car bomb kills three senior military officers in Kyiv",
+  "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+  "Car bomb in Kyiv kills senior military officers, including Ukrainian Brigadier General Serhiy Sirchenko"
+ ],
+ "figures_source": [
+  "FT, 11 Dec 2026, Christopher Miller in Kyiv: Car bomb kills three senior military officers in Kyiv (Kieron's screenshot; standfirst: Ukraine blames Russia for explosion that also killed former National Guardsman; caption: police and security service officers examine the wreckage of the car following the blast in central Kyiv on Friday)",
+  "https://nilepost.co.ug/news/394425/car-bomb-kills-three-senior-ukrainian-military-figures-in-centre-of-kyiv (BBC/agencies: four killed on Velyka Zhytomyrska Street; Brig Gen Serhiy Sirchenko, deputy commander of North Operational Command, Hero of Ukraine, ex-commander 11th Army Corps; Lt Col Bogdan Kalyniuk; Maj Viktor Romaniuk; prosecutors: terrorist act resulting in loss of life; SBU: part of a Russian policy of destabilising the socio-political situation in Ukraine, thwarted 152 such attacks this year; witnesses thought it was a missile but no air raid alert; hours earlier ballistic missiles hit Kyiv with little warning; thought to be deadliest incident for senior military figures in years; last week Ukraine and Poland uncovered a sabotage network planning attacks on military personnel in Ukraine and Europe; Russia: lieutenant general killed by car bomb near Moscow last year, general killed in Moscow in 2024)",
+  "https://meduza.io/en/news/2026/12/11/car-bomb-in-kyiv-kills-senior-military-officers-including-ukrainian-brigadier-general-serhiy-sirchenko (RBC-Ukraine, Unian, FT name Sirchenko, Kalyniuk, Romaniuk; Prosecutor General: terrorist attack)",
+  "https://www.bbc.co.uk/news/articles/cxvg2mq375leo (candidate 460766f49fa0: Putin annual phone-in 10 Dec, conquest of east Ukraine inevitable, vows to continue war until victory)",
+  "https://www.bbc.co.uk/news/articles/cme87k3j64w9o (candidate f6f8460d0817: Ukrainian strike on Taganrog kills 14, Wednesday)",
+  "https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb (candidate 7e0b986d00f7: Rubio downplays peace deal)"
+ ],
+ "photos": {
+  "Vladimir Putin": [
+   "Vladimir Putin 17-11-2021 (cropped).jpg",
+   "Vladimir Putin (2020-02-20).jpg"
+  ],
+  "Marco Rubio": [
+   "Official_portrait_of_Secretary_Marco_Rubio_(cropped)(2).jpg"
+  ]
+ },
+ "visuals": [
+  {
+   "q": "Vladimir Putin",
+   "type": "person",
+   "at": "Putin's"
+  },
+  {
+   "q": "Kyiv",
+   "type": "place",
+   "at": "Kyiv"
+  }
+ ],
+ "id": "kyivcarbomb1",
+ "slot": 18,
+ "title_card": "Is Putin's war now being fought with car bombs in Kyiv?",
+ "yt_title": "Putin blamed for Kyiv car bomb that killed 3 officers",
+ "hook_type": "question",
+ "analysis_type": "bull_bear",
+ "script": "Is Vladimir Putin's war now being fought with car bombs in Kyiv? A car bomb just killed three senior Ukrainian officers in the capital. One was Brigadier General Serhiy Sirchenko, a Hero of Ukraine. A former National Guardsman died too. Ukraine blames Russia. Its security service calls it part of a Russian policy to destabilise the country. Prosecutors call it a terrorist act. And it came hours after ballistic missiles hit Kyiv with almost no warning. Yesterday, Putin told Russians that conquering east Ukraine is inevitable. A Ukrainian strike killed fourteen people in the Russian city of Taganrog. And Marco Rubio is downplaying any quick peace deal. So what does a longer war do to your money? Best case: this stays a one-off, talks restart, and the war premium on European gas and diesel slowly fades. Worst case: a shadow war of bombs and sabotage spreads west. Ukraine and Poland just uncovered a sabotage network aimed at soldiers across Europe. That means more defence spending, paid from your taxes, and energy bills that stay high. Honestly, I lean to the worst case. Russia has lost generals to bombs in Moscow too, and neither side slowed down. Killings like this don't end wars. They harden them. My bet: no ceasefire before spring. A signed deal would prove me wrong. So is this a turning point, or just another week of war?",
+ "caption": "Kyiv car bomb kills three senior Ukrainian officers and Ukraine blames Russia. A longer war costs you too",
+ "description": "A car bomb in central Kyiv killed Brigadier General Serhiy Sirchenko and two other senior officers, plus a former National Guardsman. Ukraine blames Russia.\nPutin says the war goes on, Rubio sounds less sure about a deal, and Europe's energy and defence bills ride on it. Turning point or just another week?",
+ "hashtags": [
+  "ukraine",
+  "kyiv",
+  "putin",
+  "russia",
+  "war",
+  "worldnews",
+  "geopolitics",
+  "breakingnews"
+ ],
+ "intro": {
+  "top": "Vladimir Putin",
+  "big": [
+   [
+    "KYIV",
+    "red"
+   ],
+   [
+    "CAR BOMB",
+    "white"
+   ]
+  ],
+  "sub": "3 senior officers killed",
+  "face": "Vladimir Putin",
+  "face_label": "Ukraine blames Russia"
+ },
+ "punch": [
+  {
+   "at": "inevitable.",
+   "text": "INEVITABLE"
+  },
+  {
+   "at": "harden",
+   "text": "HARDER"
+  },
+  {
+   "at": "spring.",
+   "text": "NO CEASEFIRE"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    33,
+    50,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "car",
+   "cam": [
+    30.513,
+    50.455,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.513,
+      50.455
+     ],
+     "label": "Velyka Zhytomyrska St",
+     "sub": "Central Kyiv"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "11 Dec 2026",
+    "headline": "Car bomb kills three senior military officers in Kyiv",
+    "number": "THREE",
+    "number_sub": "senior officers",
+    "label": "Central Kyiv"
+   }
+  },
+  {
+   "at": "Brigadier",
+   "cam": [
+    30.513,
+    50.455,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "card": {
+    "source": "Meduza",
+    "date": "11 Dec 2026",
+    "headline": "Car bomb in Kyiv kills senior military officers, including Ukrainian Brigadier General Serhiy Sirchenko",
+    "number": "GENERAL",
+    "number_sub": "Hero of Ukraine",
+    "label": "Serhiy Sirchenko"
+   }
+  },
+  {
+   "at": "blames",
+   "cam": [
+    34,
+    52.5,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "face": "Vladimir Putin",
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.76
+     ],
+     "to": [
+      30.513,
+      50.455
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.76
+     ],
+     "label": "Moscow",
+     "sub": "Blamed by Kyiv"
+    }
+   ]
+  },
+  {
+   "at": "security",
+   "cam": [
+    30.513,
+    50.455,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "11 Dec 2026",
+    "headline": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+    "number": "152",
+    "number_sub": "attacks foiled this year",
+    "label": "Security service"
+   }
+  },
+  {
+   "at": "ballistic",
+   "cam": [
+    30.513,
+    50.455,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.55,
+      50.4
+     ],
+     "label": "Missile strike",
+     "sub": "Hours earlier",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Yesterday,",
+   "cam": [
+    37.62,
+    55.76,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.76
+     ],
+     "label": "Moscow",
+     "sub": "Putin's phone-in"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "10 Dec 2026",
+    "headline": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+    "photo": "Vladimir Putin",
+    "label": "Annual phone-in"
+   }
+  },
+  {
+   "at": "Taganrog.",
+   "cam": [
+    37.5,
+    47.8,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      38.9,
+      47.21
+     ],
+     "label": "Taganrog",
+     "sub": "Russia"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      35.5,
+      47.9
+     ],
+     "to": [
+      38.9,
+      47.21
+     ]
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "10 Dec 2026",
+    "headline": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+    "number": "14",
+    "number_sub": "killed",
+    "label": "Ukrainian strike"
+   }
+  },
+  {
+   "at": "Rubio",
+   "cam": [
+    -20,
+    62,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "us",
+    "ua"
+   ],
+   "face": "Marco Rubio",
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.89
+     ],
+     "to": [
+      30.513,
+      50.455
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "9 Dec 2026",
+    "headline": "Rubio calls Zelenskyy ‘ungrateful’ as he downplays peace deal",
+    "photo": "Marco Rubio",
+    "label": "Peace deal doubts"
+   }
+  },
+  {
+   "at": "Best",
+   "cam": [
+    15,
+    50,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    }
+   ],
+   "view": "Best case: the war premium fades."
+  },
+  {
+   "at": "Poland",
+   "cam": [
+    24,
+    51,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      21.01,
+      52.23
+     ],
+     "label": "Warsaw",
+     "sub": "Sabotage network found"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      21.01,
+      52.23
+     ],
+     "to": [
+      30.513,
+      50.455
+     ]
+    }
+   ]
+  },
+  {
+   "at": "defence",
+   "cam": [
+    15,
+    50,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "view": "Worst case: you pay twice."
+  },
+  {
+   "at": "Honestly,",
+   "cam": [
+    37.62,
+    55.76,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.76
+     ],
+     "label": "Moscow",
+     "sub": "Generals killed by bombs"
+    }
+   ],
+   "view": "Killings harden wars."
+  },
+  {
+   "at": "bet:",
+   "cam": [
+    33,
+    50,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "view": "My bet: no ceasefire before spring."
+  },
+  {
+   "at": "turning",
+   "cam": [
+    33,
+    50,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "face": "Vladimir Putin",
+   "question": "Turning point or just another week?"
+  }
+ ]
+}
