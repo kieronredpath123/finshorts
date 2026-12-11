@@ -1,0 +1,521 @@
+{
+ "id": "3e3d1c160e7f",
+ "source": "BBC",
+ "headline": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+ "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "title_card": "Why is Jensen Huang working for just $1 a year?",
+ "yt_title": "Jensen Huang now earns $1. The real price was $189m",
+ "hook_type": "name_number",
+ "analysis_type": "myth",
+ "script": "Jensen Huang now earns one dollar a year. Don't feel sorry for him. The real bill is far bigger, and you might be paying part of it. Nvidia has cut its boss's pay to a single dollar. It also warned of possible fines after an alleged China spy scandal. Huang has admitted Nvidia's chips were smuggled into China. On Thursday he expressed regret at a classified hearing in Washington. One called his affair a counter-intelligence catastrophe. Here's what most people miss. The dollar salary is theatre. His old base pay was one point five million. That was never the real money. He forfeited up to one hundred and eighty-nine million dollars in unvested stock when he resigned. And there are no bonuses until twenty twenty-eight. The stock rally from his comeback has been erased in under three weeks. The SEC, the Justice Department and Commerce are all investigating. Nvidia sits near the top of almost every big tracker fund. If your pension tracks the S&P five hundred, part of it is riding on one man's testimony. Honestly? Fines are survivable. The bigger risk is his own fix: renting chips to foreign customers instead of selling them. Renting means slower cash, and I think that outlasts any fine. So is Huang still worth the risk, or should Nvidia move on?",
+ "beats": [
+  {
+   "cam": [
+    -121.97,
+    37.37,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Jensen Huang"
+  },
+  {
+   "at": "single",
+   "cam": [
+    -121.97,
+    37.37,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -121.97,
+      37.37
+     ],
+     "label": "Nvidia HQ",
+     "sub": "Santa Clara, California"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "10 Dec 2026",
+    "headline": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+    "number": "$1",
+    "number_sub": "Huang's new salary",
+    "label": "Pay cut"
+   }
+  },
+  {
+   "at": "warned",
+   "cam": [
+    -121.97,
+    37.37,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "TechCrunch",
+    "date": "10 Dec 2026",
+    "headline": "Nvidia just issued a slew of new warnings about problems with its business",
+    "logo": "Nvidia",
+    "label": "Fines warning"
+   }
+  },
+  {
+   "at": "smuggled",
+   "cam": [
+    112,
+    32,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "arcs": [
+    {
+     "from": [
+      103.82,
+      1.35
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "China",
+     "sub": "where the chips went"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "11 Dec 2026",
+    "headline": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+    "photo": "Jensen Huang",
+    "label": "Smuggling"
+   }
+  },
+  {
+   "at": "classified",
+   "cam": [
+    -77.01,
+    38.89,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "US Capitol",
+     "sub": "House intelligence committee"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "10 Dec 2026",
+    "headline": "Jensen Huang expresses regret in testimony before House intelligence committee",
+    "photo": "Jensen Huang",
+    "label": "Classified hearing"
+   }
+  },
+  {
+   "at": "counter-intelligence",
+   "cam": [
+    -77.01,
+    38.89,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "11 Dec 2026",
+    "headline": "Jensen Huang’s affair was a ‘counter-intelligence catastrophe’, lawmaker says",
+    "photo": "Jensen Huang",
+    "label": "House Democrats"
+   }
+  },
+  {
+   "at": "theatre.",
+   "cam": [
+    -121.97,
+    37.37,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Jensen Huang",
+   "view": "The $1 salary is theatre."
+  },
+  {
+   "at": "forfeited",
+   "cam": [
+    -121.97,
+    37.37,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -121.97,
+      37.37
+     ],
+     "label": "Nvidia HQ",
+     "sub": "Santa Clara"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "10 Dec 2026",
+    "headline": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+    "number": "$189M",
+    "number_sub": "unvested stock forfeited",
+    "label": "The real cost"
+   }
+  },
+  {
+   "at": "bonuses",
+   "cam": [
+    -121.97,
+    37.37,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "10 Dec 2026",
+    "headline": "What Jensen Huang's $1 Nvidia salary actually means",
+    "number": "ZERO",
+    "number_sub": "bonuses until 2028",
+    "label": "Pay cut"
+   }
+  },
+  {
+   "at": "erased",
+   "cam": [
+    -74.01,
+    40.71,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Wall Street",
+     "sub": "comeback rally gone"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "10 Dec 2026",
+    "headline": "Nvidia stock erases gains sparked by Jensen Huang’s surprise return",
+    "logo": "Nvidia",
+    "label": "Shares"
+   }
+  },
+  {
+   "at": "Justice",
+   "cam": [
+    -77.01,
+    38.89,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "SEC, DOJ, Commerce",
+     "sub": "all investigating"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "10 Dec 2026",
+    "headline": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+    "logo": "Nvidia",
+    "label": "Investigations"
+   }
+  },
+  {
+   "at": "pension",
+   "cam": [
+    -0.13,
+    51.51,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "Your pension",
+     "sub": "tracks the S&P 500"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -74.01,
+      40.71
+     ],
+     "to": [
+      -0.13,
+      51.51
+     ]
+    }
+   ],
+   "flags": [
+    "uk",
+    "us"
+   ],
+   "view": "Your tracker fund is betting on Huang."
+  },
+  {
+   "at": "Fines",
+   "cam": [
+    -121.97,
+    37.37,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Jensen Huang",
+   "view": "Fines are survivable."
+  },
+  {
+   "at": "renting",
+   "cam": [
+    103.82,
+    1.35,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Singapore",
+     "fill": "red"
+    },
+    {
+     "name": "Malaysia",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      103.82,
+      1.35
+     ],
+     "label": "Foreign customers",
+     "sub": "rent, not buy"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -121.97,
+      37.37
+     ],
+     "to": [
+      103.82,
+      1.35
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "10 Dec 2026",
+    "headline": "Nvidia proposes renting its chips to foreign customers to limit smuggling",
+    "logo": "Nvidia",
+    "label": "Huang's fix"
+   }
+  },
+  {
+   "at": "slower",
+   "cam": [
+    -121.97,
+    37.37,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Jensen Huang",
+   "view": "Renting is slower cash. That's the real risk."
+  },
+  {
+   "at": "So",
+   "cam": [
+    -121.97,
+    37.37,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Jensen Huang",
+   "question": "Is Huang still worth the risk?"
+  }
+ ],
+ "caption": "Huang's on a $1 salary now. Nobody's crying for him, but your tracker fund might be.",
+ "description": "Nvidia cut Jensen Huang's pay to $1 after the alleged China spy scandal, and he gave up up to $189m in stock when he resigned.\nThe salary is the smallest part of this. If your pension tracks the S&P 500, would you still back Huang?",
+ "hashtags": [
+  "jensenhuang",
+  "nvidia",
+  "chips",
+  "china",
+  "ai",
+  "stocks",
+  "tech"
+ ],
+ "intro": {
+  "top": "Jensen Huang",
+  "big": [
+   [
+    "$1",
+    "red"
+   ],
+   [
+    "A YEAR",
+    "white"
+   ]
+  ],
+  "sub": "Nvidia's boss after the spy scandal",
+  "face": "Jensen Huang",
+  "face_label": "Nvidia CEO"
+ },
+ "punch": [
+  {
+   "at": "theatre.",
+   "text": "THEATRE"
+  },
+  {
+   "at": "investigating.",
+   "text": "3 PROBES"
+  },
+  {
+   "at": "risk",
+   "text": "THE REAL RISK"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Jensen Huang",
+   "type": "person",
+   "at": "Huang"
+  },
+  {
+   "q": "Nvidia headquarters",
+   "type": "entity",
+   "at": "Nvidia"
+  },
+  {
+   "q": "computer chip",
+   "type": "thing",
+   "at": "chips"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Washington"
+  },
+  {
+   "q": "Wall Street sign New York",
+   "type": "place",
+   "at": "stock"
+  }
+ ]
+}
