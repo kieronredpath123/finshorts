@@ -1,1 +1,608 @@
-{"slot_date": "2026-12-11", "slot": 20}
+{
+ "id": "putinholcf20",
+ "source": "FT",
+ "headline": "Trump says Putin agreed to holiday ceasefire in Ukraine",
+ "summary": "US president claims Russia's leader agreed to pause fighting after a 'productive' phone call",
+ "url": "https://www.ft.com/war-in-ukraine",
+ "format": "newsglobe",
+ "slot_date": "2026-12-11",
+ "slot": 20,
+ "extra_headlines": [
+  "Trump says Putin agreed to holiday ceasefire in Ukraine",
+  "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange",
+  "U.S. President Donald Trump announces holiday ceasefires in Ukraine after a call with Russian President Vladimir Putin",
+  "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end"
+ ],
+ "figures_source": [
+  "FT, 11 Dec 2026, Steff Chavez in Washington: Trump says Putin agreed to holiday ceasefire in Ukraine (Kieron's screenshot; standfirst: US president claims Russia's leader agreed to pause fighting after a 'productive' phone call; caption: Donald Trump said he had a 'very productive conversation' with Russia's Vladimir Putin)",
+  "https://www.ksat.com/news/politics/2026/12/11/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-and-finalized-a-prisoner-exchange/ (AP: Truth Social post; ceasefires Dec 31-Jan 2 and Jan 6-8, New Year's and Orthodox Christmas; Dec 24-26 'is being considered by both sides'; 'very productive conversation'; swap agreed in Abu Dhabi talks, 3,404 prisoners, half each side; Kherson-region ceasefire Oct 27-Nov 1 let about 800 residents evacuate)",
+  "https://meduza.io/en/news/2026/12/11/u-s-president-donald-trump-announces-holiday-ceasefires-in-ukraine-after-a-call-with-russian-president-vladimir-putin (Ushakov: Moscow initiated the call, 45 minutes; Kremlin: Putin proposed the ceasefires; related: Sept 2026 Trump claimed an energy truce but neither side stopped strikes; 2023 'Spare us the hypocrisy' Ukraine doesn't want Putin's Orthodox Christmas ceasefire)",
+  "https://www.bbc.co.uk/news/articles/cxvg2mq375leo (candidate 460766f49fa0: Putin annual phone-in 10 Dec, conquest of east Ukraine inevitable)"
+ ],
+ "photos": {
+  "Donald Trump": [
+   "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
+  ],
+  "Vladimir Putin": [
+   "Vladimir Putin 17-11-2021 (cropped).jpg",
+   "Vladimir Putin (2020-02-20).jpg"
+  ]
+ },
+ "visuals": [
+  {
+   "q": "Donald Trump",
+   "type": "person",
+   "at": "Trump"
+  },
+  {
+   "q": "Vladimir Putin",
+   "type": "person",
+   "at": "Putin"
+  }
+ ],
+ "title_card": "Is Putin's holiday ceasefire real, or a pause to reload?",
+ "yt_title": "Trump says Putin agreed to a holiday ceasefire. Don't buy it",
+ "hook_type": "name_number",
+ "analysis_type": "myth",
+ "script": "Donald Trump says Putin agreed to pause the war for six days. After a forty-five minute call, Trump says Vladimir Putin agreed to a holiday ceasefire from December thirty-first to January second, and again from January sixth to eighth, Orthodox Christmas. Trump called it a very productive conversation. The Kremlin says the idea was Putin's. A Christmas pause from the twenty-fourth is still being considered. And both sides will swap three thousand four hundred and four prisoners, agreed in talks in Abu Dhabi. The myth is that a ceasefire means peace is coming. History says these truces rarely hold. In September, Trump announced an energy truce, and neither side stopped strikes. In twenty twenty-three, Ukraine refused Putin's Orthodox Christmas ceasefire and called it hypocrisy. The one truce that worked, in Kherson this autumn, lasted under a week and let about eight hundred people leave. And just yesterday, Putin said conquering east Ukraine is inevitable. So what does this mean for your money? Traders love the word ceasefire. Oil and European gas can dip on a headline like this. But six quiet days don't change a war economy, and defence budgets aren't shrinking. My view: the prisoner swap is the real news. The ceasefire is a pause to reload. If the guns stay silent past January eighth, I'm wrong. So is this the start of peace, or just a holiday break?",
+ "caption": "Putin holiday ceasefire in Ukraine: Trump says Russia agreed to pause the war over New Year. History says don't relax yet",
+ "description": "Trump says Putin agreed to two short holiday ceasefires in Ukraine (31 Dec to 2 Jan and 6 to 8 Jan) after a 45-minute call, plus a 3,404-prisoner swap. Last time a truce was announced, the strikes didn't stop.\nI think the swap is the real news and the pause is a breather. Am I wrong? Start of peace or just a holiday break?\nSource: FT, AP, Meduza.",
+ "hashtags": [
+  "putin",
+  "ukraine",
+  "ceasefire",
+  "trump",
+  "russia",
+  "worldnews",
+  "geopolitics",
+  "news"
+ ],
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "6 DAYS",
+    "red"
+   ],
+   [
+    "OF PEACE?",
+    "white"
+   ]
+  ],
+  "sub": "Putin agreed, says Trump",
+  "face": "Donald Trump",
+  "face_label": "'Very productive' call"
+ },
+ "punch": [
+  {
+   "at": "rarely",
+   "text": "RARELY HOLDS"
+  },
+  {
+   "at": "reload.",
+   "text": "RELOAD"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    -20,
+    62,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us",
+    "ru"
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "forty-five",
+   "cam": [
+    -20,
+    62,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "us",
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.89
+     ],
+     "to": [
+      37.62,
+      55.76
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.89
+     ],
+     "label": "Washington",
+     "sub": "Trump",
+     "side": "left"
+    },
+    {
+     "ll": [
+      37.62,
+      55.76
+     ],
+     "label": "Moscow",
+     "sub": "Putin"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "11 Dec 2026",
+    "headline": "Trump says Putin agreed to holiday ceasefire in Ukraine",
+    "number": "45 MIN",
+    "number_sub": "phone call",
+    "label": "Trump-Putin call"
+   }
+  },
+  {
+   "at": "December",
+   "cam": [
+    33,
+    49,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "card": {
+    "source": "Meduza",
+    "date": "11 Dec 2026",
+    "headline": "U.S. President Donald Trump announces holiday ceasefires in Ukraine after a call with Russian President Vladimir Putin",
+    "number": "DEC 31",
+    "number_sub": "to January 2",
+    "label": "Pause one"
+   }
+  },
+  {
+   "at": "sixth",
+   "cam": [
+    33,
+    49,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "card": {
+    "source": "Meduza",
+    "date": "11 Dec 2026",
+    "headline": "U.S. President Donald Trump announces holiday ceasefires in Ukraine after a call with Russian President Vladimir Putin",
+    "number": "JAN 6",
+    "number_sub": "to January 8",
+    "label": "Orthodox Christmas"
+   }
+  },
+  {
+   "at": "productive",
+   "cam": [
+    -77.04,
+    38.89,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.89
+     ],
+     "label": "White House",
+     "sub": "Truth Social post"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "11 Dec 2026",
+    "headline": "Trump says Putin agreed to holiday ceasefire in Ukraine",
+    "photo": "Donald Trump",
+    "label": "'Very productive'"
+   }
+  },
+  {
+   "at": "Kremlin",
+   "cam": [
+    37.62,
+    55.76,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.76
+     ],
+     "label": "Kremlin",
+     "sub": "Says it was Putin's idea"
+    }
+   ],
+   "card": {
+    "source": "AP",
+    "date": "11 Dec 2026",
+    "headline": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange",
+    "photo": "Vladimir Putin",
+    "label": "Putin's proposal"
+   }
+  },
+  {
+   "at": "prisoners,",
+   "cam": [
+    45,
+    40,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      54.37,
+      24.45
+     ],
+     "label": "Abu Dhabi",
+     "sub": "Swap agreed here"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      54.37,
+      24.45
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    },
+    {
+     "from": [
+      54.37,
+      24.45
+     ],
+     "to": [
+      37.62,
+      55.76
+     ]
+    }
+   ],
+   "card": {
+    "source": "AP",
+    "date": "11 Dec 2026",
+    "headline": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange",
+    "number": "3,404",
+    "number_sub": "prisoners home",
+    "label": "Prisoner swap"
+   }
+  },
+  {
+   "at": "History",
+   "cam": [
+    33,
+    49,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "view": "Holiday truces rarely hold."
+  },
+  {
+   "at": "September,",
+   "cam": [
+    33,
+    49,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "face": "Donald Trump",
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Energy truce",
+     "sub": "Sept: strikes went on"
+    }
+   ]
+  },
+  {
+   "at": "twenty",
+   "cam": [
+    30.52,
+    50.45,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "2023: said no to Putin's truce"
+    }
+   ]
+  },
+  {
+   "at": "Kherson",
+   "cam": [
+    32.62,
+    46.64,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      32.62,
+      46.64
+     ],
+     "label": "Kherson",
+     "sub": "~800 evacuated"
+    }
+   ]
+  },
+  {
+   "at": "yesterday,",
+   "cam": [
+    37.62,
+    55.76,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "card": {
+    "source": "BBC",
+    "date": "10 Dec 2026",
+    "headline": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+    "photo": "Vladimir Putin",
+    "label": "Annual phone-in"
+   }
+  },
+  {
+   "at": "money?",
+   "cam": [
+    15,
+    50,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "view": "Oil and gas dip on hope."
+  },
+  {
+   "at": "six",
+   "cam": [
+    15,
+    50,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "view": "Defence budgets aren't shrinking."
+  },
+  {
+   "at": "view:",
+   "cam": [
+    33,
+    49,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "view": "A pause to reload."
+  },
+  {
+   "at": "start",
+   "cam": [
+    -20,
+    62,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "us",
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "question": "Start of peace or a holiday break?"
+  }
+ ]
+}
