@@ -1,0 +1,678 @@
+{
+ "id": "b5656c243e9a",
+ "source": "FT",
+ "headline": "Germany to install anti-ballistic radars on Nato’s eastern flank",
+ "summary": "Berlin in talks with Polish and Romanian authorities about stationing equipment capable of detecting Russian ballistic missiles",
+ "url": "https://www.ft.com/eu-defence",
+ "format": "newsglobe",
+ "slot_date": "2026-12-11",
+ "slot": 12,
+ "extra_headlines": [
+  "Germany in talks to deploy anti-ballistic radars on NATO's eastern flank, source says",
+  "Germany wants to deploy radars capable of detecting ballistic missiles on NATO’s eastern flank",
+  "Ukraine, HENSOLDT to Explore TRL-4D LR Radar Deployment Amid Russian Missile Threat",
+  "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end"
+ ],
+ "figures_source": [
+  "FT, 11 Dec 2026, Laura Pitel, Henry Foy, Christopher Miller, Marton Dunai (Kieron's screenshot; caption: TRL-4D LR, between four and 10 units in Poland and Romania)",
+  "https://www.devdiscourse.com/article/international/4019920-germany-in-talks-to-deploy-anti-ballistic-radars-on-natos-eastern-flank-source-says (Reuters: at least four TRL-4D LR, Hensoldt + Elta, run by Hensoldt employees, data into NATO then Ukraine)",
+  "https://meduza.io/en/news/2026/12/11/germany-wants-to-deploy-radars-capable-of-detecting-ballistic-missiles-on-nato-s-eastern-flank (four to 10 stations; deal as early as end of 2026; hundreds of billions of euros of German defence spending)",
+  "https://thedefensepost.com/2026/10/08/hensoldt-trl-4d-radar/ (reported range more than 400 km)",
+  "Aegis Ashore sites Redzikowo (Poland) and Deveselu (Romania): US-operated, public record"
+ ],
+ "photos": {
+  "Vladimir Putin": [
+   "Vladimir Putin 17-11-2021 (cropped).jpg",
+   "Vladimir Putin (2020-02-20).jpg"
+  ]
+ },
+ "title_card": "Does Germany's radar wall make Europe safer?",
+ "yt_title": "Putin just lost his surprise: German radars on his border",
+ "hook_type": "you",
+ "analysis_type": "prediction",
+ "script": "Vladimir Putin just lost his element of surprise, and you're helping pay for it. Germany wants missile-spotting radars right on Russia's doorstep. Berlin is in talks with Poland and Romania, NATO's eastern flank, about stationing between four and ten radars built to detect Russian ballistic missiles. They're Hensoldt TRL-4D systems, made with Israel's Elta, with a reported range beyond four hundred kilometres. Hensoldt staff, not soldiers, would run them. The data feeds NATO, then goes on to Ukraine. A deal could be signed by the end of this year. And the timing isn't random. Putin has just called the conquest of eastern Ukraine inevitable. Now my prediction. Picture a Russian missile launched toward Warsaw tonight. Right now, Europe leans on American eyes, like the Aegis bases at Redzikowo in Poland and Deveselu in Romania. With these radars, Europe would see it coming on its own. That's the real story. Europe is buying its own early warning, because it no longer wants to depend on Washington picking up the phone. I think that means years of defence spending, not months. Germany has already put hundreds of billions of euros behind its military. Hensoldt, listed in Frankfurt, is the obvious winner, and it sits in plenty of European defence funds. The loser is your tax bill. So does this make Europe safer, or just make Putin angrier?",
+ "caption": "Germany radars in Poland and Romania to spot Russian missiles. Safer, or just poking Putin?",
+ "description": "Germany is in talks to put four to ten Hensoldt radars in Poland and Romania that can spot Russian ballistic missiles the moment they launch, with the data going to NATO and then Ukraine.\nFirst reported by the FT. My take: Europe is buying its own early warning. Does this make Europe safer, or just make Putin angrier?",
+ "hashtags": [
+  "putin",
+  "russia",
+  "germany",
+  "nato",
+  "poland",
+  "romania",
+  "missiles",
+  "worldnews"
+ ],
+ "intro": {
+  "top": "Vladimir Putin",
+  "big": [
+   [
+    "MISSILE",
+    "red"
+   ],
+   [
+    "RADARS",
+    "white"
+   ]
+  ],
+  "sub": "On Russia's doorstep",
+  "face": "Vladimir Putin",
+  "face_label": "Russia's president"
+ },
+ "punch": [
+  {
+   "at": "Ukraine.",
+   "text": "TO UKRAINE"
+  },
+  {
+   "at": "tonight.",
+   "text": "WHAT IF?"
+  },
+  {
+   "at": "bill.",
+   "text": "YOU PAY"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Vladimir Putin",
+   "type": "person",
+   "at": "Putin"
+  },
+  {
+   "q": "Berlin",
+   "type": "place",
+   "at": "Berlin"
+  },
+  {
+   "q": "Warsaw",
+   "type": "place",
+   "at": "Warsaw"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    25,
+    52,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Poland",
+     "fill": "gold"
+    },
+    {
+     "name": "Romania",
+     "fill": "gold"
+    },
+    {
+     "name": "Germany",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "Berlin",
+   "cam": [
+    13.4,
+    52.52,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      13.4,
+      52.52
+     ],
+     "label": "Berlin",
+     "sub": "In talks"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "11 Dec 2026",
+    "headline": "Germany to install anti-ballistic radars on Nato’s eastern flank",
+    "number": "4 TO 10",
+    "number_sub": "radars planned",
+    "label": "Nato's eastern flank"
+   }
+  },
+  {
+   "at": "Romania,",
+   "cam": [
+    22,
+    49,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "gold"
+    },
+    {
+     "name": "Poland",
+     "fill": "gold"
+    },
+    {
+     "name": "Romania",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      21.01,
+      52.23
+     ],
+     "label": "Poland",
+     "sub": "Host country"
+    },
+    {
+     "ll": [
+      26.1,
+      44.43
+     ],
+     "label": "Romania",
+     "sub": "Host country",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      13.4,
+      52.52
+     ],
+     "to": [
+      21.01,
+      52.23
+     ]
+    },
+    {
+     "from": [
+      13.4,
+      52.52
+     ],
+     "to": [
+      26.1,
+      44.43
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Hensoldt",
+   "cam": [
+    20,
+    50,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Poland",
+     "fill": "gold"
+    },
+    {
+     "name": "Romania",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "Reuters",
+    "date": "11 Dec 2026",
+    "headline": "Germany in talks to deploy anti-ballistic radars on NATO's eastern flank, source says",
+    "number": "TRL-4D",
+    "number_sub": "Hensoldt + Elta radar",
+    "label": "The radar"
+   }
+  },
+  {
+   "at": "range",
+   "cam": [
+    25,
+    50,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Poland",
+     "fill": "gold"
+    },
+    {
+     "name": "Romania",
+     "fill": "gold"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "ranges": [
+    {
+     "ll": [
+      21.01,
+      52.23
+     ],
+     "km": 400,
+     "label": "400km+ reported"
+    },
+    {
+     "ll": [
+      26.1,
+      44.43
+     ],
+     "km": 400,
+     "label": "400km+ reported"
+    }
+   ],
+   "card": {
+    "source": "The Defense Post",
+    "date": "8 Oct 2026",
+    "headline": "Ukraine, HENSOLDT to Explore TRL-4D LR Radar Deployment Amid Russian Missile Threat",
+    "number": "400km+",
+    "number_sub": "reported range",
+    "label": "How far it sees"
+   }
+  },
+  {
+   "at": "staff,",
+   "cam": [
+    20,
+    51,
+    3.5
+   ],
+   "areas": [
+    {
+     "name": "Poland",
+     "fill": "gold"
+    },
+    {
+     "name": "Romania",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      21.01,
+      52.23
+     ],
+     "label": "Radar site",
+     "sub": "Run by civilians"
+    }
+   ],
+   "card": {
+    "source": "Reuters",
+    "date": "11 Dec 2026",
+    "headline": "Germany in talks to deploy anti-ballistic radars on NATO's eastern flank, source says",
+    "number": "CIVILIANS",
+    "number_sub": "Hensoldt staff run it",
+    "label": "Not soldiers"
+   }
+  },
+  {
+   "at": "Ukraine.",
+   "cam": [
+    26,
+    51,
+    3.5
+   ],
+   "areas": [
+    {
+     "name": "Poland",
+     "fill": "gold"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "Gets the data"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      21.01,
+      52.23
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ]
+  },
+  {
+   "at": "signed",
+   "cam": [
+    18,
+    51,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "gold"
+    },
+    {
+     "name": "Poland",
+     "fill": "gold"
+    },
+    {
+     "name": "Romania",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "Meduza",
+    "date": "11 Dec 2026",
+    "headline": "Germany wants to deploy radars capable of detecting ballistic missiles on NATO’s eastern flank",
+    "number": "END 2026",
+    "number_sub": "deal could be done",
+    "label": "Timing"
+   }
+  },
+  {
+   "at": "conquest",
+   "cam": [
+    37.62,
+    55.76,
+    3.5
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.76
+     ],
+     "label": "Moscow",
+     "sub": "Annual phone-in"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "11 Dec 2026",
+    "headline": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+    "photo": "Vladimir Putin",
+    "label": "Putin's vow"
+   }
+  },
+  {
+   "at": "Picture",
+   "cam": [
+    21,
+    53.5,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Poland",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      20.51,
+      54.71
+     ],
+     "to": [
+      21.01,
+      52.23
+     ],
+     "missile": true,
+     "label": "illustrative"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      21.01,
+      52.23
+     ],
+     "label": "Warsaw",
+     "sub": "What if?"
+    }
+   ],
+   "view": "What if one launched tonight?"
+  },
+  {
+   "at": "Aegis",
+   "cam": [
+    20,
+    49,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Poland",
+     "fill": "gold"
+    },
+    {
+     "name": "Romania",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      16.95,
+      54.48
+     ],
+     "label": "Redzikowo",
+     "sub": "US Aegis base"
+    },
+    {
+     "ll": [
+      24.4,
+      44.08
+     ],
+     "label": "Deveselu",
+     "sub": "US Aegis base",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "own.",
+   "cam": [
+    24,
+    51,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Poland",
+     "fill": "gold"
+    },
+    {
+     "name": "Romania",
+     "fill": "gold"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "ranges": [
+    {
+     "ll": [
+      21.01,
+      52.23
+     ],
+     "km": 400,
+     "label": "Europe's own eyes"
+    },
+    {
+     "ll": [
+      26.1,
+      44.43
+     ],
+     "km": 400,
+     "label": "Europe's own eyes"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      20.51,
+      54.71
+     ],
+     "to": [
+      21.01,
+      52.23
+     ],
+     "missile": true
+    }
+   ]
+  },
+  {
+   "at": "story.",
+   "cam": [
+    10,
+    50,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "gold"
+    },
+    {
+     "name": "Poland",
+     "fill": "gold"
+    },
+    {
+     "name": "Romania",
+     "fill": "gold"
+    }
+   ],
+   "view": "Europe wants its own eyes."
+  },
+  {
+   "at": "months.",
+   "cam": [
+    12,
+    51,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "gold"
+    }
+   ],
+   "view": "Years of spending, not months."
+  },
+  {
+   "at": "Hensoldt,",
+   "cam": [
+    8.68,
+    50.11,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      8.68,
+      50.11
+     ],
+     "label": "Frankfurt",
+     "sub": "Hensoldt shares"
+    }
+   ],
+   "card": {
+    "source": "Meduza",
+    "date": "11 Dec 2026",
+    "headline": "Germany wants to deploy radars capable of detecting ballistic missiles on NATO’s eastern flank",
+    "number": "BILLIONS",
+    "number_sub": "German defence boost",
+    "label": "Who wins"
+   }
+  },
+  {
+   "at": "So",
+   "cam": [
+    25,
+    52,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Poland",
+     "fill": "gold"
+    },
+    {
+     "name": "Romania",
+     "fill": "gold"
+    },
+    {
+     "name": "Germany",
+     "fill": "gold"
+    }
+   ],
+   "face": "Vladimir Putin",
+   "question": "Safer, or angrier?"
+  }
+ ]
+}
