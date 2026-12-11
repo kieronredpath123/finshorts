@@ -1,0 +1,466 @@
+{
+ "id": "0678083552b1",
+ "source": "The Guardian",
+ "headline": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
+ "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+ "format": "newsglobe",
+ "title_card": "Who pays for Elon Musk's AI smoke plume?",
+ "yt_title": "Elon Musk's AI smoke can be seen from space",
+ "hook_type": "you",
+ "analysis_type": "ripple",
+ "script": "Elon Musk's AI cloud isn't a cloud. It's a smoke plume you can see from space. And the bill for it doesn't stop at his fence. Musk's AI data centre in Tennessee runs on a fleet of gas turbines. Researchers from MIT say its pollution plume can be detected from space. The trick? Calling those turbines mobile sources, which reportedly sidesteps the usual rules. Neighbours are already suing over the noise. So SpaceX is building a sixty-four foot wall. Here's the chain I'd follow. Step one: AI needs power faster than grids can be built. Step two: companies burn gas on site, or pull from the grid. Step three: everyone else on that grid competes for the same electricity. Look at Ireland. Data centres swallow half of Dublin's power and twenty-three percent of the whole country's. Irish homes pay the most for electricity in Europe, and experts blame the data centres. Then there's Texas. Its grid operator says most proposed data centres there don't even have customers. That's a lot of power booked for demand that may never show. My bet? Within a year, data centre power becomes an election issue in Britain and America. Bills are where voters feel AI first. If your energy bill climbs next winter, part of it could be this. So should AI pay its own power bill, or should we all share it?",
+ "intro": {
+  "top": "Elon Musk",
+  "big": [
+   [
+    "SEEN",
+    "red"
+   ],
+   [
+    "FROM SPACE",
+    "white"
+   ]
+  ],
+  "sub": "Musk's AI data centre",
+  "face": "Elon Musk",
+  "face_label": "AI data centre"
+ },
+ "beats": [
+  {
+   "cam": [
+    -90,
+    36,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Elon Musk"
+  },
+  {
+   "at": "Tennessee",
+   "cam": [
+    -90.05,
+    35.15,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "Tennessee",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -90.05,
+      35.15
+     ],
+     "label": "Colossus",
+     "sub": "Memphis, Tennessee"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "11 Dec 2026",
+    "headline": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
+    "photo": "Elon Musk",
+    "label": "Gas-powered AI"
+   }
+  },
+  {
+   "at": "MIT",
+   "cam": [
+    -81,
+    39,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Massachusetts",
+     "fill": "gold"
+    },
+    {
+     "name": "Tennessee",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -71.09,
+      42.36
+     ],
+     "label": "MIT",
+     "sub": "the researchers"
+    },
+    {
+     "ll": [
+      -90.05,
+      35.15
+     ],
+     "label": "Colossus",
+     "sub": "Memphis",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -71.09,
+      42.36
+     ],
+     "to": [
+      -90.05,
+      35.15
+     ]
+    }
+   ]
+  },
+  {
+   "at": "mobile",
+   "cam": [
+    -90.05,
+    35.15,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "Tennessee",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "11 Dec 2026",
+    "headline": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
+    "number": "MOBILE",
+    "number_sub": "how the turbines are classed",
+    "label": "The loophole"
+   }
+  },
+  {
+   "at": "suing",
+   "cam": [
+    -90.05,
+    35.15,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "Tennessee",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "TechCrunch",
+    "date": "11 Dec 2026",
+    "headline": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "logo": "SpaceX",
+    "label": "Noise lawsuits"
+   }
+  },
+  {
+   "at": "sixty-four",
+   "cam": [
+    -90.05,
+    35.15,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "Tennessee",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "TechCrunch",
+    "date": "11 Dec 2026",
+    "headline": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "number": "64 FT",
+    "number_sub": "wall around Colossus",
+    "label": "The fix"
+   }
+  },
+  {
+   "at": "chain",
+   "cam": [
+    -90,
+    36,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Elon Musk",
+   "view": "Follow the power, not the smoke."
+  },
+  {
+   "at": "everyone",
+   "cam": [
+    -90,
+    36,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "view": "Their demand. Your grid."
+  },
+  {
+   "at": "Ireland.",
+   "cam": [
+    -7.8,
+    53.3,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Ireland",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -6.26,
+      53.35
+     ],
+     "label": "Dublin",
+     "sub": "half its power to data centres"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "11 Dec 2026",
+    "headline": "Ireland has the most expensive household electricity in Europe. Experts blame datacentres",
+    "number": "HALF",
+    "number_sub": "of Dublin's power",
+    "label": "Data centres"
+   }
+  },
+  {
+   "at": "twenty-three",
+   "cam": [
+    -7.8,
+    53.3,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Ireland",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "11 Dec 2026",
+    "headline": "Ireland has the most expensive household electricity in Europe. Experts blame datacentres",
+    "number": "23%",
+    "number_sub": "of Ireland's power",
+    "label": "Whole country"
+   }
+  },
+  {
+   "at": "Europe,",
+   "cam": [
+    5,
+    50,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Ireland",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Ireland shows who really pays."
+  },
+  {
+   "at": "Texas.",
+   "cam": [
+    -99,
+    31,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.74,
+      30.27
+     ],
+     "label": "Texas grid",
+     "sub": "operator's warning"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "11 Dec 2026",
+    "headline": "Majority of proposed data centres in Texas do not have customers",
+    "number": "NO BUYERS",
+    "number_sub": "for most planned sites",
+    "label": "Texas"
+   }
+  },
+  {
+   "at": "bet?",
+   "cam": [
+    -40,
+    47,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk",
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.01,
+      38.89
+     ],
+     "to": [
+      -0.13,
+      51.51
+     ]
+    }
+   ],
+   "view": "Power bills become an election issue."
+  },
+  {
+   "at": "energy",
+   "cam": [
+    -0.13,
+    51.51,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "Your bill",
+     "sub": "next winter"
+    }
+   ],
+   "view": "AI's bill lands on yours."
+  },
+  {
+   "at": "share",
+   "cam": [
+    -90,
+    36,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Elon Musk",
+   "question": "Should AI pay its own power bill?"
+  }
+ ],
+ "punch": [
+  {
+   "at": "trick?",
+   "text": "THE TRICK"
+  },
+  {
+   "at": "customers.",
+   "text": "NO CUSTOMERS"
+  },
+  {
+   "at": "first.",
+   "text": "VOTERS FEEL IT"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Elon Musk",
+   "type": "person",
+   "at": "Elon"
+  },
+  {
+   "q": "gas turbine",
+   "type": "thing",
+   "at": "turbines."
+  },
+  {
+   "q": "SpaceX headquarters",
+   "type": "entity",
+   "at": "SpaceX"
+  },
+  {
+   "q": "Dublin city",
+   "type": "place",
+   "at": "Dublin's"
+  },
+  {
+   "q": "electricity pylon",
+   "type": "thing",
+   "at": "electricity"
+  },
+  {
+   "q": "Texas State Capitol",
+   "type": "place",
+   "at": "Texas."
+  }
+ ],
+ "caption": "Elon Musk's AI data centre pollution can be seen from space. Ireland shows who ends up paying the power bill.",
+ "description": "MIT researchers say the gas turbines running Musk's Tennessee AI data centre throw out a plume you can spot from space.\nIreland already pays the most for electricity in Europe and experts blame data centres. Should AI pay its own power bill or do we all chip in?",
+ "figures_source": [
+  "https://www.theguardian.com/world/2026/dec/11/ireland-expensive-household-electricity-europe-datacentres"
+ ],
+ "hashtags": [
+  "elonmusk",
+  "datacenter",
+  "electricitybill",
+  "ai",
+  "spacex",
+  "pollution",
+  "tech"
+ ]
+}
