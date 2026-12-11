@@ -1,0 +1,321 @@
+{
+ "id": "dcdad7fd8886",
+ "source": "CNBC",
+ "headline": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+ "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+ "format": "newsglobe",
+ "opener": "statement",
+ "length": 40,
+ "title_card": "Bill Gates says cyberattacks will hit every week",
+ "hook_type": "contrarian",
+ "analysis_type": "prediction",
+ "script": "Bill Gates warns of weekly cyberattacks. Investors love it. Australia just showed why. Supermarkets, banks and government departments were hit in one relentless week. Albanese's government blames AI in the hands of criminal gangs. Hundreds of finance companies scrambled to respond. Meanwhile investors ploughed money into cyber security stocks, and they soared. Fear, it turns out, is a business model. I think this sticks. Within a year, security becomes a fixed cost, like rent, for every shop and bank. They won't eat that cost. You will, through card fees, account charges and the weekly shop. What changes my mind? A quiet few months with no big hacks. If your pension holds a tech fund, you already own a slice of the winners. So is Gates right, or just scaremongering?",
+ "intro": {
+  "top": "Bill Gates warns",
+  "big": [
+   [
+    "EVERY",
+    "red"
+   ],
+   [
+    "WEEK",
+    "white"
+   ]
+  ],
+  "sub": "AI-powered cyberattacks",
+  "face": "Bill Gates",
+  "face_label": "Microsoft co-founder"
+ },
+ "beats": [
+  {
+   "cam": [
+    -122.12,
+    47.67,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Washington",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.12,
+      47.67
+     ],
+     "label": "Microsoft",
+     "sub": "Redmond, Washington"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Bill Gates",
+   "card": {
+    "source": "CNBC",
+    "date": "11 Dec 2026",
+    "headline": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+    "photo": "Bill Gates",
+    "label": "Microsoft co-founder"
+   }
+  },
+  {
+   "at": "Australia",
+   "cam": [
+    140,
+    -28,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.12,
+      47.67
+     ],
+     "to": [
+      149.13,
+      -35.28
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      149.13,
+      -35.28
+     ],
+     "label": "Canberra",
+     "sub": "Government targeted"
+    }
+   ]
+  },
+  {
+   "at": "Supermarkets",
+   "cam": [
+    149,
+    -33,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      151.21,
+      -33.87
+     ],
+     "label": "Sydney",
+     "sub": "Shops and banks hit",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "11 Dec 2026",
+    "headline": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks",
+    "number": "HUNDREDS",
+    "number_sub": "finance firms scrambling",
+    "label": "Australia hacked"
+   }
+  },
+  {
+   "at": "Albanese's",
+   "cam": [
+    149.13,
+    -35.28,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "face": "Anthony Albanese",
+   "card": {
+    "source": "The Guardian",
+    "date": "11 Dec 2026",
+    "headline": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks",
+    "photo": "Anthony Albanese",
+    "label": "Government blames AI gangs"
+   }
+  },
+  {
+   "at": "investors",
+   "cam": [
+    -98,
+    39,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "11 Dec 2026",
+    "headline": "Cyber security stocks soar as AI fears mount",
+    "number": "SOARING",
+    "number_sub": "cyber security stocks",
+    "label": "Investors pile in"
+   }
+  },
+  {
+   "at": "Fear,",
+   "cam": [
+    20,
+    10,
+    1.0
+   ],
+   "view": "Fear is a business model."
+  },
+  {
+   "at": "think",
+   "cam": [
+    149,
+    -33,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "gold"
+    }
+   ],
+   "view": "Security becomes a cost like rent."
+  },
+  {
+   "at": "You",
+   "cam": [
+    149,
+    -33,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "gold"
+    }
+   ],
+   "view": "Shops won't pay it. You will."
+  },
+  {
+   "at": "changes",
+   "cam": [
+    100,
+    0,
+    1.2
+   ],
+   "view": "Wrong if hacks go quiet."
+  },
+  {
+   "at": "pension",
+   "cam": [
+    -98,
+    39,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "view": "Your tech fund owns the winners."
+  },
+  {
+   "at": "Gates",
+   "cam": [
+    -122.12,
+    47.67,
+    5
+   ],
+   "face": "Bill Gates",
+   "question": "Gates right, or scaremongering?"
+  }
+ ],
+ "data": [
+  {
+   "at": "soared",
+   "kind": "stock",
+   "title": "Cyber security stocks",
+   "items": [
+    {
+     "value": 5,
+     "display": "SOARING"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "criminal",
+   "text": "AI GANGS"
+  },
+  {
+   "at": "business",
+   "text": "BUSINESS MODEL"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Bill Gates",
+   "type": "person",
+   "at": "Bill"
+  },
+  {
+   "q": "Australia",
+   "type": "place",
+   "at": "Australia"
+  },
+  {
+   "q": "Anthony Albanese",
+   "type": "person",
+   "at": "Albanese's"
+  },
+  {
+   "q": "supermarket checkout",
+   "type": "thing",
+   "at": "Supermarkets"
+  },
+  {
+   "q": "Microsoft",
+   "type": "entity",
+   "at": "Gates"
+  },
+  {
+   "q": "computer server room",
+   "type": "thing",
+   "at": "security"
+  }
+ ],
+ "yt_title": "Bill Gates says cyberattacks will hit every week",
+ "caption": "Bill Gates cyberattack warning: every week now. Australia's supermarkets and banks just got hacked and cyber security stocks are soaring",
+ "description": "Bill Gates says cyberattacks will be happening every week as AI spreads. Australia just had a week of attacks on supermarkets, banks and government departments, and cyber security stocks soared.\nWho really ends up paying for it? Is Gates right or scaremongering?",
+ "hashtags": [
+  "billgates",
+  "cyberattack",
+  "australia",
+  "hackers",
+  "ai",
+  "stocks",
+  "tech"
+ ]
+}
