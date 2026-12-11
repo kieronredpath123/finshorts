@@ -362,7 +362,9 @@ Optional but expected in most videos: `data`, `punch`. Add `quotes` whenever the
 - `yt_title` ≤60 chars. Specific and punchy: name the thing and the number or consequence. Make it scroll-stopping: a famous name, a shock number or a sharp tension ("Jensen Huang just made Nvidia fans nervous"), but never promise something the story does not deliver.
   Good: "Heating oil is up 59% and it's hitting everyone". "Trump Media's $1bn debt problem, explained".
   Bad: generic clickbait ("You won't believe this!"), all caps, emoji spam, or just the headline copied.
-- `caption` ≤150 chars, no hashtags. Used as the TikTok caption. One line in the persona's voice.
+- `caption` ≤150 chars, no hashtags. Used as the TikTok caption. One line in the persona's voice. Open it with the
+  plain words a viewer would type into TikTok search (the country/person + the event, e.g. "Iran just shut the whole
+  country down"), because TikTok search brought our biggest TikTok (11 Dec). No wordplay in the first 6 words.
 - `description` 2–3 short lines for YouTube, written casually like the channel owner typed it.
   Vary the phrasing every time. A line of context, then the "so what" or a question for the comments.
   Banned AI tells: "In this video", "dive into", "delve", "let's explore", "unpack", "game-changer",
