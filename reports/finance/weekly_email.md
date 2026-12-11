@@ -2,7 +2,7 @@ Subject: FinShorts monetisation: week to 11 Dec
 
 YouTube: 2.0% of the way to monetised (last week 1.6%, up 0.39%)
   Subscribers: 37 of 1,000 (3.7%, was 30)
-  Views, last 90 days: 29.8k of 10.00M (0.30%, was 21.4k)
+  Views, last 90 days: 29.9k of 10.00M (0.30%, was 21.4k)
 
 TikTok: 12.2% of the way to monetised (last week 8.4%, up 3.8%)
   Followers: 13 of 10.0k (0.13%, was 6)

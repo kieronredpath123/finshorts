@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-11T08:26:37+00:00",
+  "updated": "2026-12-11T10:05:31+00:00",
   "monetisation": {
     "youtube": {
       "label": "YouTube Partner Program (Shorts route)",
       "followers": 37.0,
       "followers_goal": 1000,
       "followers_word": "subscribers",
-      "views": 29834.0,
+      "views": 29901.0,
       "views_goal": 10000000,
       "window_days": 90,
       "views_source": "sum of our videos' views; channel totals lag a few days",
-      "views_per_day_7d": 767.0,
+      "views_per_day_7d": 1257.7142857142858,
       "followers_per_day_7d": 1.1428571428571428,
       "met": false
     },
@@ -19,7 +19,7 @@
       "followers": 13.0,
       "followers_goal": 10000,
       "followers_word": "followers",
-      "views": 24338.0,
+      "views": 24343.0,
       "views_goal": 100000,
       "window_days": 30,
       "views_source": "sum of our videos' views; channel totals lag a few days",
@@ -32,7 +32,7 @@
     "tiktok": {
       "videos": 100,
       "mature_videos": 95,
-      "avg_views_48h": 248.69473684210527,
+      "avg_views_48h": 248.70526315789473,
       "format": [
         {
           "value": "newsglobe",
@@ -603,7 +603,7 @@
         {
           "id": "a89c11cb9707",
           "headline": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
-          "views_48h": 4096.0
+          "views_48h": 4097.0
         },
         {
           "id": "97a84867dfb0",
@@ -671,16 +671,16 @@
         "40s": {
           "n": 24,
           "settled": 23,
-          "views": 8600.0,
+          "views": 8601.0,
           "followers": 5.0,
           "median_views_48h": 192.0,
-          "avg_views_48h": 370.1304347826087,
+          "avg_views_48h": 370.17391304347825,
           "avg_watch_pct": 0.16781611279000694,
           "median_avg_watch_s": 6.495,
           "full_watch": 0.04525,
           "kept_2s": 0.48,
           "for_you": 0.9385,
-          "followers_per_1k": 0.5813953488372093
+          "followers_per_1k": 0.5813277525869085
         },
         "60s+": {
           "n": 20,
@@ -699,9 +699,9 @@
       }
     },
     "youtube": {
-      "videos": 148,
+      "videos": 149,
       "mature_videos": 143,
-      "avg_views_48h": 190.45454545454547,
+      "avg_views_48h": 190.7062937062937,
       "format": [
         {
           "value": "newsglobe",
@@ -732,7 +732,7 @@
       "opener": [
         {
           "value": "question",
-          "avg_views": 190,
+          "avg_views": 191,
           "n": 143
         }
       ],
@@ -759,7 +759,7 @@
         },
         {
           "value": "name_number",
-          "avg_views": 133,
+          "avg_views": 134,
           "n": 26
         }
       ],
@@ -801,7 +801,7 @@
         },
         {
           "value": "bull_bear",
-          "avg_views": 131,
+          "avg_views": 132,
           "n": 19
         }
       ],
@@ -823,7 +823,7 @@
         },
         {
           "value": "CNBC",
-          "avg_views": 200,
+          "avg_views": 201,
           "n": 49
         },
         {
@@ -870,7 +870,7 @@
         },
         {
           "value": "ukraine",
-          "avg_views": 411,
+          "avg_views": 416,
           "n": 7
         },
         {
@@ -925,7 +925,7 @@
         },
         {
           "value": "cut",
-          "avg_views": 266,
+          "avg_views": 275,
           "n": 4
         },
         {
@@ -970,7 +970,7 @@
         },
         {
           "value": "trump",
-          "avg_views": 217,
+          "avg_views": 218,
           "n": 35
         },
         {
@@ -1259,7 +1259,7 @@
         },
         {
           "value": "08:30",
-          "avg_views": 212,
+          "avg_views": 214,
           "n": 23
         },
         {
@@ -1333,7 +1333,7 @@
             "n": 3,
             "settled": 3,
             "median_views_48h": 26.0,
-            "avg_watch_pct": 0.6282599181067622,
+            "avg_watch_pct": 0.6367524871088853,
             "median_avg_watch_s": 33.0,
             "kept_2s": null,
             "for_you": null,
@@ -1343,8 +1343,8 @@
             "n": 11,
             "settled": 11,
             "median_views_48h": 31.0,
-            "avg_watch_pct": 0.9221134984335358,
-            "median_avg_watch_s": 41.0,
+            "avg_watch_pct": 1.1908542492780836,
+            "median_avg_watch_s": 44.0,
             "kept_2s": null,
             "for_you": null,
             "followers_per_1k": null
