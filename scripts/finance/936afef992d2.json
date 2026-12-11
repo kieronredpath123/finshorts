@@ -1,0 +1,525 @@
+{
+ "id": "936afef992d2",
+ "source": "CNBC",
+ "headline": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+ "summary": "Oil prices declined as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
+ "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+ "format": "newsglobe",
+ "title_card": "Is Trump's Iran war ending, and what happens to oil?",
+ "yt_title": "Trump's Iran war might be ending. Oil thinks so",
+ "hook_type": "you",
+ "analysis_type": "ripple",
+ "script": "Donald Trump's Iran war could be about to shrink your petrol bill. And the reason isn't Trump. Oil prices slid overnight, as traders bet the war might cool. In Israel, Benjamin Netanyahu is out. Former military chief Gadi Eisenkot replaced the country's longest-serving prime minister, and vowed to change its course. Trump congratulated him. In Washington, the House advanced a resolution to halt the Iran war. The White House opposes it, warning of material risks to American forces. And Trump says the troops can't come home, because Iran can never have a nuclear weapon. Meanwhile, American officials are pleading with shipowners to push more crude through the Strait of Hormuz, despite Iranian attacks. So picture this war actually winding down. Follow the ripple. Tankers stop dodging attacks, so shipping and insurance get cheaper. Petrol and diesel drop a few weeks later. Then inflation cools. That matters, because the Fed just signalled more rate rises, and stocks slid on it. Cheaper oil gives the Fed room to stop. That reaches your mortgage, your car loan and your pension fund. Remember the first Gulf War? Oil spiked on the fear, then crashed once the outcome looked clear. Honestly, I think traders are early. Trump is still saying no, and one House vote doesn't end a war. So is the Iran war ending, or is this just a pause?",
+ "caption": "Iran war news: oil prices slide as Netanyahu is ousted and the House moves to halt Trump's war. Traders might be early",
+ "description": "Oil slid after Netanyahu was replaced by Gadi Eisenkot and the House pushed a resolution to halt the Iran war. Trump still says the troops stay.\nIf the war really winds down, cheaper oil could be what lets the Fed stop hiking. Ending, or just a pause?",
+ "hashtags": [
+  "iran",
+  "oilprice",
+  "trump",
+  "israel",
+  "netanyahu",
+  "hormuz",
+  "worldnews",
+  "stocks"
+ ],
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "IRAN WAR",
+    "red"
+   ],
+   [
+    "ENDING?",
+    "white"
+   ]
+  ],
+  "sub": "Oil prices slide",
+  "face": "Donald Trump",
+  "face_label": "Two political shocks"
+ },
+ "punch": [
+  {
+   "at": "out.",
+   "text": "OUT"
+  },
+  {
+   "at": "cools.",
+   "text": "INFLATION COOLS"
+  },
+  {
+   "at": "early.",
+   "text": "TOO EARLY?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump",
+   "type": "person",
+   "at": "Trump's"
+  },
+  {
+   "q": "Benjamin Netanyahu",
+   "type": "person",
+   "at": "Netanyahu"
+  },
+  {
+   "q": "Gadi Eisenkot",
+   "type": "person",
+   "at": "Eisenkot"
+  },
+  {
+   "q": "Strait of Hormuz",
+   "type": "place",
+   "at": "Hormuz,"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    48,
+    31,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "Oil",
+   "cam": [
+    56.4,
+    26.6,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.4,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "Oil chokepoint"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "11 Dec 2026",
+    "headline": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+    "number": "SLIDING",
+    "number_sub": "oil prices",
+    "label": "Hopes of de-escalation"
+   }
+  },
+  {
+   "at": "Netanyahu",
+   "cam": [
+    35.0,
+    31.5,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      35.21,
+      31.77
+     ],
+     "label": "Jerusalem",
+     "sub": "New government"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "10 Dec 2026",
+    "headline": "Gadi Eisenkot wins confidence vote to form new government in Israel",
+    "photo": "Benjamin Netanyahu",
+    "label": "Out of power"
+   }
+  },
+  {
+   "at": "Eisenkot",
+   "cam": [
+    35.0,
+    31.5,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "face": "Gadi Eisenkot",
+   "card": {
+    "source": "BBC",
+    "date": "11 Dec 2026",
+    "headline": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+    "photo": "Gadi Eisenkot",
+    "label": "Israel's new PM"
+   }
+  },
+  {
+   "at": "congratulated",
+   "cam": [
+    -20,
+    38,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.89
+     ],
+     "to": [
+      35.21,
+      31.77
+     ]
+    }
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "BBC",
+    "date": "11 Dec 2026",
+    "headline": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+    "photo": "Donald Trump",
+    "label": "Congratulated by Trump"
+   }
+  },
+  {
+   "at": "Washington,",
+   "cam": [
+    -77.04,
+    38.89,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.009,
+      38.89
+     ],
+     "label": "US Capitol",
+     "sub": "House vote"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "11 Dec 2026",
+    "headline": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+    "number": "HALT?",
+    "number_sub": "House resolution",
+    "label": "Shutdown looms"
+   }
+  },
+  {
+   "at": "troops",
+   "cam": [
+    -10,
+    35,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.89
+     ],
+     "to": [
+      51.39,
+      35.69
+     ]
+    }
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "CNBC",
+    "date": "10 Dec 2026",
+    "headline": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
+    "photo": "Donald Trump",
+    "label": "Trump says no"
+   }
+  },
+  {
+   "at": "shipowners",
+   "cam": [
+    56.4,
+    26.4,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Oman",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.4,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "Under attack"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      50.2,
+      26.5
+     ],
+     "to": [
+      58.5,
+      24.5
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "9 Dec 2026",
+    "headline": "US pleads with shipowners to take more risk to get oil through Strait of Hormuz",
+    "number": "MORE RISK",
+    "number_sub": "US ask to shipowners",
+    "label": "Tankers"
+   }
+  },
+  {
+   "at": "picture",
+   "cam": [
+    52,
+    27,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "view": "Peace would be a price cut."
+  },
+  {
+   "at": "Petrol",
+   "cam": [
+    10,
+    40,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      56.4,
+      26.6
+     ],
+     "to": [
+      -0.13,
+      51.51
+     ]
+    },
+    {
+     "from": [
+      56.4,
+      26.6
+     ],
+     "to": [
+      -74.0,
+      40.7
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "Your petrol",
+     "sub": "Weeks later",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Fed",
+   "cam": [
+    -77.04,
+    38.89,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.046,
+      38.893
+     ],
+     "label": "Federal Reserve",
+     "sub": "More hikes signalled"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "11 Dec 2026",
+    "headline": "Stocks slide and dollar surges after Fed signals further rate rises",
+    "number": "HIKES",
+    "number_sub": "more signalled",
+    "label": "Wall Street slides"
+   }
+  },
+  {
+   "at": "mortgage,",
+   "cam": [
+    -40,
+    40,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "view": "Cheaper oil, cheaper borrowing."
+  },
+  {
+   "at": "Gulf",
+   "cam": [
+    47.5,
+    29.3,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Kuwait",
+     "fill": "gold"
+    },
+    {
+     "name": "Iraq",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      47.98,
+      29.37
+     ],
+     "label": "Kuwait",
+     "sub": "1991 Gulf War"
+    }
+   ],
+   "view": "Fear spikes oil. Clarity sinks it."
+  },
+  {
+   "at": "Honestly,",
+   "cam": [
+    48,
+    31,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "view": "Traders are early. Trump still says no."
+  },
+  {
+   "at": "pause?",
+   "cam": [
+    30,
+    32,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Donald Trump",
+   "question": "Ending, or just a pause?"
+  }
+ ]
+}
