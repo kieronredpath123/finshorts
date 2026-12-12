@@ -1,0 +1,604 @@
+{
+ "id": "34ad8c6c22af",
+ "source": "FT",
+ "headline": "Takaichi to lift Japan’s defence spending to $411bn over five years",
+ "url": "https://www.ft.com/content/92967c79-d501-4175-9197-a966b58cfc65?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "intro": {
+  "top": "Sanae Takaichi",
+  "big": [
+   [
+    "$411bn",
+    "red"
+   ],
+   [
+    "vs China",
+    "white"
+   ]
+  ],
+  "sub": "Japan's prime minister",
+  "face": "Sanae Takaichi",
+  "face_label": "Arming up"
+ },
+ "title_card": "Why is Japan's Takaichi spending $411bn to face down China?",
+ "yt_title": "Japan just put $411bn on facing down China",
+ "hook_type": "consequence",
+ "analysis_type": "scale",
+ "script": "Sanae Takaichi just put a price on her fear of China. And the bill could reach your pocket. Japan's prime minister will lift defence spending to four hundred and eleven billion dollars over five years. It comes as strains with China rise, after her remarks on Taiwan. Beijing's Zhuhai air show just displayed more than three thousand pieces of mostly military kit. Let's make that budget physical. Four hundred and eleven billion over five years is about eighty-two billion a year. That's roughly two hundred and twenty-five million dollars, every single day. For a country that kept its military small since nineteen forty-five, that's a huge break with history. Here's where your money comes in. Taiwan makes most of the world's advanced chips. Your phone, your laptop, even your car depend on them. Now imagine the worst case. If China ever blockaded Taiwan, Japan sits right next door. Shipping lanes would freeze, chips would stall, and electronics prices would jump. Honestly? I don't think this budget means war is coming. I think it's Japan buying insurance, and doing it loudly. Deterrence is expensive, but a war would cost everyone far more. What would prove me wrong is ships moving, not speeches. My bet: defence makers win either way, and Japanese taxpayers carry the cost. So is Japan smart to arm up, or is it poking the dragon?",
+ "beats": [
+  {
+   "cam": [
+    138,
+    36,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    }
+   ],
+   "flags": [
+    "jp"
+   ],
+   "face": "Sanae Takaichi"
+  },
+  {
+   "at": "bill",
+   "cam": [
+    139.69,
+    35.69,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    }
+   ],
+   "flags": [
+    "jp"
+   ],
+   "pins": [
+    {
+     "ll": [
+      139.69,
+      35.69
+     ],
+     "label": "Tokyo",
+     "sub": "Japan's government"
+    }
+   ],
+   "face": "Sanae Takaichi"
+  },
+  {
+   "at": "defence",
+   "cam": [
+    139.69,
+    35.69,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    }
+   ],
+   "flags": [
+    "jp"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "11 Dec 2026",
+    "headline": "Takaichi to lift Japan’s defence spending to $411bn over five years",
+    "number": "$411bn",
+    "number_sub": "over five years",
+    "label": "Defence budget"
+   }
+  },
+  {
+   "at": "strains",
+   "cam": [
+    128,
+    30,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    },
+    {
+     "name": "China",
+     "fill": "red"
+    },
+    {
+     "name": "Taiwan",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "jp",
+    "cn"
+   ],
+   "arcs": [
+    {
+     "from": [
+      139.69,
+      35.69
+     ],
+     "to": [
+      121.56,
+      25.03
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      121.56,
+      25.03
+     ],
+     "label": "Taiwan",
+     "sub": "the flashpoint",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "11 Dec 2026",
+    "headline": "Takaichi to lift Japan’s defence spending to $411bn over five years",
+    "photo": "Sanae Takaichi",
+    "label": "Taiwan remarks"
+   }
+  },
+  {
+   "at": "Zhuhai",
+   "cam": [
+    113.58,
+    22.27,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      113.58,
+      22.27
+     ],
+     "label": "Zhuhai air show",
+     "sub": "Guangdong, China"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "11 Dec 2026",
+    "headline": "Air show marks ‘graduation party’ for China’s weapons technology",
+    "number": "3,000+",
+    "number_sub": "pieces of military kit",
+    "label": "China's show"
+   }
+  },
+  {
+   "at": "physical",
+   "cam": [
+    138,
+    36,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    }
+   ],
+   "flags": [
+    "jp"
+   ],
+   "view": "$411bn ÷ 5 years = about $82bn a year."
+  },
+  {
+   "at": "roughly",
+   "cam": [
+    138,
+    36,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    }
+   ],
+   "flags": [
+    "jp"
+   ],
+   "view": "About $225m every single day."
+  },
+  {
+   "at": "nineteen",
+   "cam": [
+    138,
+    36,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    }
+   ],
+   "flags": [
+    "jp"
+   ],
+   "view": "The biggest break with post-war Japan."
+  },
+  {
+   "at": "Taiwan",
+   "cam": [
+    121,
+    23.7,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "Taiwan",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      121.56,
+      25.03
+     ],
+     "label": "Taiwan",
+     "sub": "advanced chip factories"
+    }
+   ]
+  },
+  {
+   "at": "phone",
+   "cam": [
+    150,
+    30,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "Taiwan",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      121.56,
+      25.03
+     ],
+     "to": [
+      -122.0,
+      37.4
+     ]
+    },
+    {
+     "from": [
+      121.56,
+      25.03
+     ],
+     "to": [
+      8.7,
+      50.1
+     ]
+    },
+    {
+     "from": [
+      121.56,
+      25.03
+     ],
+     "to": [
+      -0.12,
+      51.5
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      121.56,
+      25.03
+     ],
+     "label": "Taiwan chips",
+     "sub": "in your phone and car"
+    }
+   ]
+  },
+  {
+   "at": "imagine",
+   "cam": [
+    125,
+    28,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    },
+    {
+     "name": "Taiwan",
+     "fill": "gold"
+    },
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    }
+   ],
+   "flags": [
+    "cn",
+    "jp"
+   ],
+   "arcs": [
+    {
+     "from": [
+      116.4,
+      39.9
+     ],
+     "to": [
+      121.56,
+      25.03
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      121.56,
+      25.03
+     ],
+     "label": "Taiwan",
+     "sub": "blockade scenario",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Shipping",
+   "cam": [
+    125,
+    25,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Taiwan",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      121.56,
+      25.03
+     ],
+     "to": [
+      139.69,
+      35.69
+     ]
+    },
+    {
+     "from": [
+      121.56,
+      25.03
+     ],
+     "to": [
+      103.8,
+      1.35
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      103.8,
+      1.35
+     ],
+     "label": "Singapore",
+     "sub": "shipping lanes"
+    }
+   ]
+  },
+  {
+   "at": "Honestly",
+   "cam": [
+    138,
+    36,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    }
+   ],
+   "flags": [
+    "jp"
+   ],
+   "view": "Not war. Insurance, bought loudly."
+  },
+  {
+   "at": "prove",
+   "cam": [
+    125,
+    28,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    },
+    {
+     "name": "Taiwan",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "view": "Proof would be ships moving, not speeches."
+  },
+  {
+   "at": "bet",
+   "cam": [
+    138,
+    36,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    }
+   ],
+   "flags": [
+    "jp"
+   ],
+   "view": "Defence makers win. Taxpayers pay."
+  },
+  {
+   "at": "smart",
+   "cam": [
+    128,
+    30,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    },
+    {
+     "name": "China",
+     "fill": "red"
+    },
+    {
+     "name": "Taiwan",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "jp",
+    "cn"
+   ],
+   "question": "Smart to arm up, or poking the dragon?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Sanae Takaichi",
+   "type": "person",
+   "at": "Takaichi"
+  },
+  {
+   "q": "Tokyo National Diet Building",
+   "type": "place",
+   "at": "Japan's"
+  },
+  {
+   "q": "Japan Self-Defense Forces",
+   "type": "thing",
+   "at": "defence"
+  },
+  {
+   "q": "Taipei 101",
+   "type": "place",
+   "at": "Taiwan"
+  },
+  {
+   "q": "Zhuhai Airshow",
+   "type": "place",
+   "at": "Zhuhai"
+  },
+  {
+   "q": "semiconductor chip",
+   "type": "thing",
+   "at": "chips"
+  },
+  {
+   "q": "smartphone",
+   "type": "thing",
+   "at": "phone"
+  },
+  {
+   "q": "container ship",
+   "type": "thing",
+   "at": "Shipping"
+  },
+  {
+   "q": "Japanese yen banknotes",
+   "type": "thing",
+   "at": "taxpayers"
+  }
+ ],
+ "data": [
+  {
+   "at": "dollars",
+   "kind": "big",
+   "title": "Japan defence spending",
+   "items": [
+    {
+     "label": "over five years",
+     "display": "$411bn"
+    }
+   ]
+  },
+  {
+   "at": "eighty-two",
+   "kind": "big",
+   "title": "Per year",
+   "items": [
+    {
+     "label": "$411bn over 5 years",
+     "display": "$82bn"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "history",
+   "text": "NO MORE SMALL"
+  },
+  {
+   "at": "insurance",
+   "text": "INSURANCE"
+  }
+ ],
+ "caption": "Japan defence spending jumps to $411bn as China and Taiwan tension grows. Smart insurance or poking the dragon?",
+ "description": "Japan is lifting defence spending to $411bn over five years, with tension with China over Taiwan rising.\nThat's roughly $225m a day, and the bit that touches the rest of us is the chips Taiwan makes. Smart insurance or a provocation?",
+ "extra_headlines": [
+  "Air show marks ‘graduation party’ for China’s weapons technology"
+ ],
+ "figures_source": [
+  "https://www.ft.com/content/91387004-3f3c-4fff-a47c-ee1016910b9d?syn-25a6b1a6=1"
+ ],
+ "hashtags": [
+  "japan",
+  "china",
+  "taiwan",
+  "takaichi",
+  "defence",
+  "geopolitics",
+  "worldnews",
+  "stocks"
+ ]
+}
