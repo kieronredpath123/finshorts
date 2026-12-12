@@ -1,0 +1,514 @@
+{
+ "id": "serbiablastpv",
+ "source": "FT",
+ "headline": "Hundreds injured as Serbian arms factory rocked by explosions",
+ "summary": "Authorities are not ruling out sabotage as incident devastates small town south-west of Belgrade",
+ "url": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8",
+ "format": "newsglobe",
+ "extra_headlines": [
+  "11 dead and over 1,000 injured in Serbian arms factory explosions",
+  "At least 11 dead and 1,700 injured in massive blasts at Serbian explosives factory",
+  "'It's a catastrophe': Moment blast rips through Serbia explosives factory"
+ ],
+ "figures_source": [
+  "FT, 12 Dec 2026, Marton Dunai (Kieron's screenshot, updated 16:32): 11 dead and over 1,000 injured in Serbian arms factory explosions; standfirst: Authorities are investigating potential sabotage as incident devastates small town south-west of Belgrade; caption: the factory makes military-grade explosives and is located less than 20 miles from the capital",
+  "NBC News 12 Dec 2026 https://www.nbcnews.com/world/europe/powerful-explosions-rip-industrial-area-serbia-rcna614184 : Prva Iskra Baric plant; at least 11 dead, 1,772 sought hospital help; town of about 6,000 evacuated; Defence Minister Bratislav Gasic: sabotage not ruled out; Vucic called the explosions 'very suspicious'; organised crime prosecutor investigating with police and army; Russia criticised Serbia after ammunition it produced was used by Ukraine; Serbia formally suspended ammunition exports in June 2025, believed to have resumed",
+  "BBC 12 Dec 2026 (candidate 72045f447169): 'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+  "Background: Czech government in April 2021 attributed the 2014 Vrbetice ammunition depot explosions to Russian military intelligence (GRU)"
+ ],
+ "title_card": "Why does Vucic call Serbia's bomb factory blast suspicious?",
+ "yt_title": "Serbia's bomb factory blast: was it sabotage?",
+ "hook_type": "consequence",
+ "analysis_type": "history",
+ "script": "Aleksandar Vucic calls this bomb factory blast very suspicious. And if he's right, the trail leads far beyond Serbia. Early on Saturday, explosions levelled the Prva Iskra plant in Baric, a small town south-west of Belgrade. It makes military-grade explosives. Eleven people are dead. More than seventeen hundred sought hospital help, officials say. The whole town of six thousand was evacuated. Serbia's defence minister says sabotage is not ruled out. So why would anyone hit a factory in Serbia? Because Serbian ammunition has ended up in Ukraine. Russia has criticised Belgrade over exactly that. Serbia formally suspended arms exports in twenty twenty five, but they're believed to have resumed. Nobody has blamed anyone yet. But Europe has seen this before. In twenty fourteen, ammunition depots blew up at Vrbetice in the Czech Republic. Seven years later, Prague blamed Russian military intelligence. My bet? Investigators study that exact playbook here. Europe now has to guard every arms plant like a target. That means guards, insurance and spare capacity. Europe has struggled to make enough shells since the war began. Lose one big explosives maker, and every shell gets dearer. Your taxes buy those shells, in budgets already stretched by rearmament. I'd expect European defence shares to shrug this off, maybe even rise. So, sabotage or a terrible accident? Which side are you on?",
+ "visuals": [],
+ "caption": "Serbia explosives factory blast near Belgrade: 11 dead, sabotage not ruled out, and Serbian shells have ended up in Ukraine",
+ "description": "An explosives factory in Baric, just outside Belgrade, blew up on Saturday. 11 dead, 1,700 needing hospital help, and Serbia isn't ruling out sabotage.\nSerbian ammunition has turned up in Ukraine before, which is why people are asking questions. Sabotage or accident, what do you think?",
+ "hashtags": [
+  "serbia",
+  "explosion",
+  "belgrade",
+  "sabotage",
+  "ukraine",
+  "russia",
+  "worldnews"
+ ],
+ "intro": {
+  "top": "Serbia bomb factory",
+  "big": [
+   [
+    "11",
+    "red"
+   ],
+   [
+    "DEAD",
+    "white"
+   ]
+  ],
+  "sub": "Sabotage not ruled out",
+  "face": "Aleksandar Vučić",
+  "face_label": "Calls it very suspicious"
+ },
+ "punch": [
+  {
+   "at": "before.",
+   "text": "NOT THE FIRST"
+  },
+  {
+   "at": "dearer.",
+   "text": "DEARER SHELLS"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    20.4,
+    44.3,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Serbia",
+     "fill": "red"
+    }
+   ],
+   "face": "Aleksandar Vučić"
+  },
+  {
+   "at": "trail",
+   "cam": [
+    24,
+    48,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "Serbia",
+     "fill": "red"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ]
+  },
+  {
+   "at": "Prva",
+   "cam": [
+    20.26,
+    44.65,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Serbia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      20.26,
+      44.65
+     ],
+     "label": "Baric",
+     "sub": "Prva Iskra explosives plant"
+    },
+    {
+     "ll": [
+      20.46,
+      44.82
+     ],
+     "label": "Belgrade",
+     "sub": "Under 20 miles away",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "12 Dec 2026",
+    "headline": "11 dead and over 1,000 injured in Serbian arms factory explosions",
+    "number": "11",
+    "number_sub": "dead",
+    "label": "Baric, Serbia"
+   }
+  },
+  {
+   "at": "seventeen",
+   "cam": [
+    20.26,
+    44.65,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Serbia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      20.26,
+      44.65
+     ],
+     "label": "Baric",
+     "sub": "Hospitals overwhelmed"
+    }
+   ],
+   "card": {
+    "source": "NBC News",
+    "date": "12 Dec 2026",
+    "headline": "At least 11 dead and 1,700 injured in massive blasts at Serbian explosives factory",
+    "number": "1,700",
+    "number_sub": "injured",
+    "label": "Officials say"
+   }
+  },
+  {
+   "at": "evacuated.",
+   "cam": [
+    20.26,
+    44.65,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "Serbia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      20.26,
+      44.65
+     ],
+     "label": "Baric",
+     "sub": "Town evacuated"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "12 Dec 2026",
+    "headline": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+    "number": "6,000",
+    "number_sub": "residents",
+    "label": "Evacuated"
+   }
+  },
+  {
+   "at": "sabotage",
+   "cam": [
+    20.46,
+    44.82,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Serbia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      20.46,
+      44.82
+     ],
+     "label": "Belgrade",
+     "sub": "Defence ministry"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "12 Dec 2026",
+    "headline": "Hundreds injured as Serbian arms factory rocked by explosions",
+    "number": "SABOTAGE?",
+    "number_sub": "not ruled out",
+    "label": "Investigation"
+   }
+  },
+  {
+   "at": "Ukraine.",
+   "cam": [
+    26,
+    47,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Serbia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "arcs": [
+    {
+     "from": [
+      20.26,
+      44.65
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "Serbian shells used"
+    }
+   ]
+  },
+  {
+   "at": "Russia",
+   "cam": [
+    30,
+    50,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Serbia",
+     "fill": "red"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      20.46,
+      44.82
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Moscow",
+     "sub": "Criticised Belgrade"
+    }
+   ]
+  },
+  {
+   "at": "suspended",
+   "cam": [
+    20.46,
+    44.82,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "Serbia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      20.46,
+      44.82
+     ],
+     "label": "Arms exports",
+     "sub": "Suspended 2025, believed resumed"
+    }
+   ]
+  },
+  {
+   "at": "Vrbetice",
+   "cam": [
+    17.78,
+    49.05,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Czechia",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      17.78,
+      49.05
+     ],
+     "label": "Vrbetice",
+     "sub": "Depot blasts, 2014"
+    }
+   ]
+  },
+  {
+   "at": "Prague",
+   "cam": [
+    14.42,
+    50.08,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Czechia",
+     "fill": "gold"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      17.78,
+      49.05
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      14.42,
+      50.08
+     ],
+     "label": "Prague",
+     "sub": "Blamed Russian intelligence"
+    }
+   ]
+  },
+  {
+   "at": "bet?",
+   "cam": [
+    20.4,
+    44.6,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "Serbia",
+     "fill": "red"
+    }
+   ],
+   "view": "They'll study the same playbook."
+  },
+  {
+   "at": "guard",
+   "cam": [
+    12,
+    49,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Serbia",
+     "fill": "red"
+    },
+    {
+     "name": "Czechia",
+     "fill": "gold"
+    }
+   ],
+   "view": "Every arms plant is now a target."
+  },
+  {
+   "at": "shells",
+   "cam": [
+    10,
+    50,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "Serbia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "view": "Fewer makers = dearer shells."
+  },
+  {
+   "at": "taxes",
+   "cam": [
+    -0.13,
+    51.51,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "Your taxes",
+     "sub": "Rearmament budgets"
+    }
+   ]
+  },
+  {
+   "at": "sabotage",
+   "cam": [
+    20.4,
+    44.3,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Serbia",
+     "fill": "red"
+    }
+   ],
+   "face": "Aleksandar Vučić",
+   "question": "Sabotage or accident?"
+  }
+ ]
+}
