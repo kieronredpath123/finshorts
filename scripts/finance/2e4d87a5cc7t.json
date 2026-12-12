@@ -1,1 +1,325 @@
-{"slot_date": "2026-12-12", "slot": 17}
+{
+ "source": "FT",
+ "headline": "Iran expands attacks to throttle Gulf oil exports",
+ "summary": "Shipowners rethink transhipment system after vessels struck off Fujairah in Gulf of Oman",
+ "url": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369",
+ "format": "newsglobe",
+ "slot_date": "2026-12-12",
+ "extra_headlines": [
+  "Iran expands attacks to throttle Gulf oil exports",
+  "Oil tumbles to four-month low over Iran peace hopes",
+  "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+  "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+  "U.S. House advances resolution to halt Iran war as government shutdown looms"
+ ],
+ "figures_source": [
+  "FT, 12 Dec 2026, Alice Hancock and Verity Ratcliffe: Iran expands attacks to throttle Gulf oil exports (Kieron's screenshot; standfirst: Shipowners rethink transhipment system after vessels struck off Fujairah in Gulf of Oman; caption: Bandar Abbas, Iran. The regime hit four ships in quick succession over the weekend; first line: Iran has extended its attacks on shipping to the seas beyond the Strait of Hormuz)",
+  "candidate d521a103401f (FT 11 Dec): Oil tumbles to four-month low over Iran peace hopes; Brent crude falls as much as 7.1% following ousting of Benjamin Netanyahu as Israeli PM and House resolution to restrict US military involvement",
+  "candidate f93becede667 (CNBC 11 Dec): IEA cut its 2027 global oil supply forecast by 1.3 million barrels per day, citing rising security risks",
+  "candidate 8042b3c72d9b (CNBC 11 Dec): U.S. naval blockade against Iran, Tehran runs out of oil revenue",
+  "candidate cdce9b46c1d3 (CNBC 11 Dec): U.S. House advances resolution to halt Iran war"
+ ],
+ "id": "2e4d87a5cc7t",
+ "slot": 17,
+ "length": 40,
+ "opener": "statement",
+ "title_card": "Iran is now hitting tankers outside Hormuz, and oil could jump",
+ "yt_title": "Iran hits ships outside Hormuz, oil price risk",
+ "hook_type": "name_number",
+ "analysis_type": "follow_money",
+ "script": "Iran just hit four ships beyond the Strait of Hormuz. Vessels were struck off Fujairah, in the Gulf of Oman. That port is the Gulf's escape route around Hormuz. Now Iran is attacking the way around too, and shipowners are rethinking it. So follow the money. Tanker owners win first, because riskier seas mean higher shipping rates. Insurers charge more. And you pay for all of it at the pump. On Friday, Brent oil fell as much as seven point one percent on peace hopes. Honestly, I think that drop came too early. The energy agency already cut next year's supply forecast by one point three million barrels a day, because of tanker attacks. Hit the bypass, and the price comes back. So will oil jump again, or is the peace trade right?",
+ "caption": "Iran oil tanker attacks now outside the Strait of Hormuz. Four ships hit off Fujairah, and oil prices could jump again",
+ "description": "Iran has hit four ships off Fujairah in the Gulf of Oman, beyond the Strait of Hormuz. Shipowners are rethinking how oil moves there.\nOil fell on peace hopes on Friday. Will it jump again?\nSource: Financial Times",
+ "hashtags": [
+  "iran",
+  "oilprice",
+  "straitofhormuz",
+  "oil",
+  "worldnews",
+  "middleeast"
+ ],
+ "intro": {
+  "top": "Iran tanker attacks",
+  "big": [
+   [
+    "4 SHIPS",
+    "red"
+   ],
+   [
+    "HIT",
+    "white"
+   ]
+  ],
+  "sub": "Beyond Hormuz now",
+  "face": "Abbas Araghchi",
+  "face_label": "Iran's foreign minister"
+ },
+ "punch": [
+  {
+   "at": "win",
+   "text": "WINNER"
+  },
+  {
+   "at": "you",
+   "text": "THAT'S YOU"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    56.3,
+    26.2,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "face": "Abbas Araghchi"
+  },
+  {
+   "at": "Strait",
+   "cam": [
+    56.3,
+    26.6,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.3,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "The old flashpoint"
+    }
+   ]
+  },
+  {
+   "at": "Vessels",
+   "cam": [
+    56.34,
+    25.12,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.34,
+      25.12
+     ],
+     "label": "Fujairah",
+     "sub": "Ships struck offshore"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "12 Dec 2026",
+    "headline": "Iran expands attacks to throttle Gulf oil exports",
+    "number": "FOUR",
+    "number_sub": "ships hit",
+    "label": "Gulf of Oman"
+   }
+  },
+  {
+   "at": "escape",
+   "cam": [
+    55.5,
+    25.5,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      53.5,
+      24.2
+     ],
+     "to": [
+      56.34,
+      25.12
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.34,
+      25.12
+     ],
+     "label": "Fujairah",
+     "sub": "Route around Hormuz"
+    }
+   ]
+  },
+  {
+   "at": "money.",
+   "cam": [
+    56.0,
+    25.5,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "view": "Winner: tanker owners."
+  },
+  {
+   "at": "pump.",
+   "cam": [
+    -0.13,
+    51.51,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "Your petrol",
+     "sub": "Shipping risk adds up"
+    }
+   ],
+   "view": "You pay at the pump."
+  },
+  {
+   "at": "Friday,",
+   "cam": [
+    30,
+    40,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "11 Dec 2026",
+    "headline": "Oil tumbles to four-month low over Iran peace hopes",
+    "number": "-7.1%",
+    "number_sub": "Brent oil",
+    "label": "Peace hopes"
+   }
+  },
+  {
+   "at": "Honestly,",
+   "cam": [
+    56.34,
+    25.12,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "view": "That oil drop came too early."
+  },
+  {
+   "at": "agency",
+   "cam": [
+    20,
+    40,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "11 Dec 2026",
+    "headline": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+    "number": "1.3M",
+    "number_sub": "barrels a day cut",
+    "label": "Tanker attacks"
+   }
+  },
+  {
+   "at": "will",
+   "cam": [
+    56.0,
+    25.8,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "face": "Abbas Araghchi",
+   "question": "Will oil jump again?"
+  }
+ ]
+}
