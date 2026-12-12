@@ -1,0 +1,496 @@
+{
+ "id": "807546ecab26",
+ "source": "The Guardian",
+ "headline": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks",
+ "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks",
+ "format": "newsglobe",
+ "title_card": "Why can't Albanese stop Australia getting hacked? Is your bank next?",
+ "yt_title": "Australia got hacked all week. Your bank could be next",
+ "hook_type": "question",
+ "analysis_type": "ripple",
+ "script": "Why can't Anthony Albanese stop Australia getting hacked? For a week, it's been one attack after another. And the next target might be your bank. Supermarkets, banks and government departments have all been hit. Woolworths' online shopping went down. Internal documents say the hack reached CCTV, and even checks on hot chickens. Then the attorney general's department was hit too. The government blames AI in the hands of criminal gangs. Albanese says he'll raise it with tech leaders at the G20 in Miami. Here's how the damage travels. First, the shop goes offline and sales stop. Then stolen personal data, from millions of Australians, feeds the scammers. Next, every bank and insurer has to spend more on defence. And it isn't just Australia. In Britain, Hargreaves Lansdown was hacked, and rivals rushed to check their own security. Ryanair says half a million passengers were caught in a data breach. Investors already know where the money flows. Cyber security stocks soared. Bill Gates warned this week that attacks will be happening every week. Honestly? I think the bill lands on customers, not hackers. Every dollar of defence ends up in your fees and your shopping. Australia has been here before, with the Optus and Medibank breaches. Both times, it felt like a one-off. It wasn't. So is your bank next, or is this just Australia's bad week?",
+ "beats": [
+  {
+   "cam": [
+    133.8,
+    -25.5,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "face": "Anthony Albanese"
+  },
+  {
+   "at": "attack",
+   "cam": [
+    151.0,
+    -33.9,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      151.21,
+      -33.87
+     ],
+     "label": "Sydney",
+     "sub": "supermarkets and banks"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "12 Dec 2026",
+    "headline": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks",
+    "photo": "Anthony Albanese",
+    "label": "A week of attacks"
+   }
+  },
+  {
+   "at": "Woolworths'",
+   "cam": [
+    151.0,
+    -33.9,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      150.95,
+      -33.73
+     ],
+     "label": "Woolworths",
+     "sub": "online shopping down"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "11 Dec 2026",
+    "headline": "Revealed: Woolworths cyber-attack far greater than reported, with CCTV and checks on hot chickens hit",
+    "logo": "Woolworths Group",
+    "label": "Supermarket hack"
+   }
+  },
+  {
+   "at": "attorney",
+   "cam": [
+    149.13,
+    -35.28,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      149.13,
+      -35.28
+     ],
+     "label": "Canberra",
+     "sub": "attorney general's department"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "11 Dec 2026",
+    "headline": "Anthony Albanese reassures Australians after high profile cyber attacks",
+    "photo": "Anthony Albanese",
+    "label": "Government hit"
+   }
+  },
+  {
+   "at": "criminal",
+   "cam": [
+    149.13,
+    -35.28,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "face": "Anthony Albanese",
+   "view": "AI in criminal hands. That's the official line."
+  },
+  {
+   "at": "Miami",
+   "cam": [
+    -80.19,
+    25.76,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      149.13,
+      -35.28
+     ],
+     "to": [
+      -80.19,
+      25.76
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -80.19,
+      25.76
+     ],
+     "label": "G20 summit",
+     "sub": "Miami"
+    }
+   ],
+   "face": "Anthony Albanese"
+  },
+  {
+   "at": "damage",
+   "cam": [
+    133.8,
+    -25.5,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "view": "Follow the damage, step by step."
+  },
+  {
+   "at": "millions",
+   "cam": [
+    147.0,
+    -31.0,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "11 Dec 2026",
+    "headline": "Your personal information has been stolen in a cyber-attack. Can you sue?",
+    "number": "MILLIONS",
+    "number_sub": "Australians' data exposed",
+    "label": "Your data"
+   }
+  },
+  {
+   "at": "Britain,",
+   "cam": [
+    -2.59,
+    51.45,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "arcs": [
+    {
+     "from": [
+      151.21,
+      -33.87
+     ],
+     "to": [
+      -2.59,
+      51.45
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -2.59,
+      51.45
+     ],
+     "label": "Hargreaves Lansdown",
+     "sub": "Bristol"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "11 Dec 2026",
+    "headline": "Cyber attack at Hargreaves Lansdown prompts rivals to check their security",
+    "logo": "Hargreaves Lansdown",
+    "label": "UK investment platform"
+   }
+  },
+  {
+   "at": "Ryanair",
+   "cam": [
+    -6.26,
+    53.35,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Ireland",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -6.26,
+      53.35
+     ],
+     "label": "Ryanair",
+     "sub": "Dublin"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "11 Dec 2026",
+    "headline": "Ryanair reports data breach, affecting half a million passengers",
+    "logo": "Ryanair",
+    "label": "Passengers hit"
+   }
+  },
+  {
+   "at": "Cyber",
+   "cam": [
+    -74.01,
+    40.71,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Wall Street",
+     "sub": "cyber stocks up"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "11 Dec 2026",
+    "headline": "Cyber security stocks soar as AI fears mount",
+    "number": "SOARING",
+    "number_sub": "cyber security stocks",
+    "label": "Who wins"
+   }
+  },
+  {
+   "at": "Gates",
+   "cam": [
+    -122.33,
+    47.61,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.33,
+      47.61
+     ],
+     "label": "Bill Gates",
+     "sub": "Seattle"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "11 Dec 2026",
+    "headline": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+    "photo": "Bill Gates",
+    "label": "Every week"
+   }
+  },
+  {
+   "at": "Honestly?",
+   "cam": [
+    133.8,
+    -25.5,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "face": "Anthony Albanese",
+   "view": "The bill lands on customers, not hackers."
+  },
+  {
+   "at": "fees",
+   "cam": [
+    -0.13,
+    51.51,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "view": "Defence costs end up in your fees and shopping."
+  },
+  {
+   "at": "Optus",
+   "cam": [
+    149.13,
+    -35.28,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "view": "Optus. Medibank. Now this. One-offs, apparently."
+  },
+  {
+   "at": "So",
+   "cam": [
+    133.8,
+    -25.5,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "face": "Anthony Albanese",
+   "question": "Is your bank next, or just Australia's bad week?"
+  }
+ ],
+ "intro": {
+  "top": "Anthony Albanese",
+  "big": [
+   [
+    "HACKED",
+    "red"
+   ],
+   [
+    "ALL WEEK",
+    "white"
+   ]
+  ],
+  "sub": "Supermarkets, banks, government",
+  "face": "Anthony Albanese",
+  "face_label": "Australia's PM"
+ },
+ "punch": [
+  {
+   "at": "chickens.",
+   "text": "HOT CHICKENS"
+  },
+  {
+   "at": "customers,",
+   "text": "YOU PAY"
+  },
+  {
+   "at": "wasn't.",
+   "text": "IT WASN'T"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Anthony Albanese",
+   "type": "person",
+   "at": "Albanese"
+  },
+  {
+   "q": "Woolworths supermarket",
+   "type": "entity",
+   "at": "Woolworths'"
+  },
+  {
+   "q": "Parliament House Canberra",
+   "type": "place",
+   "at": "department"
+  },
+  {
+   "q": "Hargreaves Lansdown",
+   "type": "entity",
+   "at": "Hargreaves"
+  },
+  {
+   "q": "Ryanair",
+   "type": "entity",
+   "at": "Ryanair"
+  },
+  {
+   "q": "Bill Gates",
+   "type": "person",
+   "at": "Gates"
+  }
+ ],
+ "caption": "Australia cyber attack wave hit Woolworths, banks and the government in one week. The cleanup bill always finds its way to customers.",
+ "description": "Australia has had a week of cyber attacks on supermarkets, banks and government departments, and the UK's had Hargreaves Lansdown and Ryanair.\nSomeone pays for all the extra security and I doubt it's the hackers. Is your bank next?",
+ "hashtags": [
+  "australia",
+  "cyberattack",
+  "woolworths",
+  "hack",
+  "albanese",
+  "cybersecurity",
+  "worldnews"
+ ]
+}
