@@ -1,1 +1,519 @@
-{"id": "zelmoscow23t", "slot_date": "2026-12-12", "slot": 23}
+{
+ "source": "FT",
+ "headline": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
+ "summary": "US president urges Ukrainian counterpart to travel to Moscow for direct negotiations with Vladimir Putin in 50-minute call between the leaders",
+ "url": "https://www.yahoo.com/news/articles/trump-urges-zelenskiy-moscow-peace-175937938.html",
+ "format": "newsglobe",
+ "extra_headlines": [
+  "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
+  "'Trump raised his voice': New details revealed about tense call with wartime world leader",
+  "Trump urges Zelenskiy to go to Moscow for peace negotiations, FT reports"
+ ],
+ "figures_source": [
+  "FT, 12 Dec 2026, Christopher Miller in Kyiv and Henry Foy in Miami: Trump accuses Zelenskyy of obstructing peace efforts in tense call (Kieron's screenshot; standfirst: US president urges Ukrainian counterpart to travel to Moscow for direct negotiations with Vladimir Putin in 50-minute call between the leaders)",
+  "Reuters via Yahoo 12 Dec (https://www.yahoo.com/news/articles/trump-urges-zelenskiy-moscow-peace-175937938.html): Trump called the tone 'very good'; 'You gotta end a war that 25,000 people a month are being killed (in)'; FT: Trump questioned whether Kyiv was committed to peace; Putin this week vowed to continue the war; Witkoff nearly two years of talks",
+  "Raw Story 12 Dec citing Axios (https://www.rawstory.com/trump-yelling-at-wartime-leader/): Trump raised his voice; 50-minute call right after a 45-minute Putin call; Trump said Elon Musk believes Zelensky doesn't want to end the war, Zelensky disputed it; Zelensky: 'come to Ukraine and see for yourself'",
+  "History (public record): 28 Feb 2025 Oval Office clash, minerals deal not signed that day, US aid paused about a week; US-Ukraine minerals deal signed 30 Apr 2025"
+ ],
+ "photos": {
+  "Volodymyr Zelensky": [
+   "Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg"
+  ],
+  "Vladimir Putin": [
+   "Vladimir Putin 17-11-2021 (cropped).jpg",
+   "Vladimir Putin (2020-02-20).jpg"
+  ],
+  "Donald Trump": [
+   "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
+  ]
+ },
+ "id": "zelmoscow23t",
+ "slot_date": "2026-12-12",
+ "slot": 23,
+ "length": 60,
+ "opener": "statement",
+ "title_card": "Zelensky was told to go to Moscow and deal with Putin",
+ "yt_title": "Trump tells Zelensky to go to Moscow, Ukraine war deal",
+ "hook_type": "contrarian",
+ "analysis_type": "myth",
+ "script": "Zelensky was just told to go meet Putin in Moscow. The push came from Donald Trump, in a tense fifty minute call on Friday. Trump accused him of obstructing peace efforts, and questioned whether Kyiv even wants a deal. Axios reports Trump raised his voice. He even said Elon Musk believes Zelensky doesn't want the war to end. Zelensky disputed it, and told Trump to come to Ukraine and see for himself. Publicly, Trump called the call very good. But this isn't their first blow-up. In February twenty twenty five, their Oval Office meeting collapsed on live TV. A minerals deal was shelved that day, and American aid was paused for about a week. Two months later, the minerals deal was signed anyway. So here's my read. Every Trump and Zelensky fight so far has ended in a deal about money, not land. Minerals, rebuilding contracts, weapons. Watch the price, not the shouting. If Zelensky refuses Moscow, I expect Washington to squeeze, and Europe to pick up more of the bill. That means bigger defence budgets, and you pay through your taxes. And if he goes? Cheaper gas for Europe, and defence stocks lose their war premium fast. Meanwhile Putin vowed this week to keep fighting. So who is really blocking peace here, Zelensky or Putin?",
+ "caption": "Trump tells Zelensky to go to Moscow and meet Putin. Tense call, raised voices, and Musk got dragged in. Who is really blocking peace?",
+ "description": "Trump tells Zelensky to go to Moscow for direct talks with Putin after a tense 50-minute call. Every Trump and Zelensky fight so far has ended in a money deal.\nWho is really blocking peace, Zelensky or Putin?\nSource: Financial Times; Axios via Raw Story; Reuters",
+ "hashtags": [
+  "zelensky",
+  "trump",
+  "ukraine",
+  "putin",
+  "ukrainewar",
+  "worldnews"
+ ],
+ "intro": {
+  "top": "Trump to Zelensky",
+  "big": [
+   [
+    "GO TO",
+    "white"
+   ],
+   [
+    "MOSCOW",
+    "red"
+   ]
+  ],
+  "sub": "Tense 50-minute call",
+  "face": "Volodymyr Zelensky",
+  "face_label": "Ukraine's president"
+ },
+ "beats": [
+  {
+   "cam": [
+    30.5,
+    50.0,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "face": "Volodymyr Zelensky"
+  },
+  {
+   "at": "Moscow.",
+   "cam": [
+    34.0,
+    53.0,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      30.52,
+      50.45
+     ],
+     "to": [
+      37.62,
+      55.75
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Moscow",
+     "sub": "Putin's capital"
+    }
+   ]
+  },
+  {
+   "at": "Trump,",
+   "cam": [
+    -77.04,
+    38.89,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.89
+     ],
+     "label": "Washington",
+     "sub": "Friday's call"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "12 Dec 2026",
+    "headline": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
+    "number": "50 MIN",
+    "number_sub": "phone call",
+    "label": "Tense call"
+   }
+  },
+  {
+   "at": "obstructing",
+   "cam": [
+    -25,
+    45,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.89
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "12 Dec 2026",
+    "headline": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
+    "photo": "Volodymyr Zelensky",
+    "label": "Accused"
+   }
+  },
+  {
+   "at": "Axios",
+   "cam": [
+    -77.04,
+    38.89,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "Raw Story",
+    "date": "12 Dec 2026",
+    "headline": "'Trump raised his voice': New details revealed about tense call with wartime world leader",
+    "number": "LOUD",
+    "number_sub": "raised voice",
+    "label": "Axios reports"
+   }
+  },
+  {
+   "at": "Musk",
+   "cam": [
+    -77.04,
+    38.89,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Elon Musk",
+   "card": {
+    "source": "Raw Story",
+    "date": "12 Dec 2026",
+    "headline": "'Trump raised his voice': New details revealed about tense call with wartime world leader",
+    "photo": "Elon Musk",
+    "label": "Cited by Trump"
+   }
+  },
+  {
+   "at": "disputed",
+   "cam": [
+    30.52,
+    50.45,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "face": "Volodymyr Zelensky",
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "Come and see"
+    }
+   ]
+  },
+  {
+   "at": "Publicly,",
+   "cam": [
+    -77.04,
+    38.89,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.89
+     ],
+     "label": "Trump",
+     "sub": "\"Very good\" call"
+    }
+   ]
+  },
+  {
+   "at": "February",
+   "cam": [
+    -77.04,
+    38.89,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.89
+     ],
+     "label": "Oval Office",
+     "sub": "Feb 2025 blow-up"
+    }
+   ]
+  },
+  {
+   "at": "minerals",
+   "cam": [
+    31.5,
+    48.5,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      33.0,
+      48.0
+     ],
+     "label": "Minerals deal",
+     "sub": "Signed 2 months later"
+    }
+   ]
+  },
+  {
+   "at": "read.",
+   "cam": [
+    0,
+    48,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "view": "It's about money, not land."
+  },
+  {
+   "at": "refuses",
+   "cam": [
+    10,
+    50,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.89
+     ],
+     "to": [
+      4.35,
+      50.85
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      4.35,
+      50.85
+     ],
+     "label": "Europe",
+     "sub": "Picks up the bill"
+    }
+   ]
+  },
+  {
+   "at": "taxes.",
+   "cam": [
+    -0.13,
+    51.51,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "Your taxes",
+     "sub": "Bigger defence budgets"
+    }
+   ]
+  },
+  {
+   "at": "goes?",
+   "cam": [
+    20,
+    50,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "view": "Peace = cheaper gas, defence stocks drop."
+  },
+  {
+   "at": "vowed",
+   "cam": [
+    37.62,
+    55.75,
+    3.5
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Putin",
+     "sub": "Vows to keep fighting"
+    }
+   ]
+  },
+  {
+   "at": "really",
+   "cam": [
+    33,
+    52,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "face": "Volodymyr Zelensky",
+   "question": "Who's blocking peace: Zelensky or Putin?"
+  }
+ ]
+}
