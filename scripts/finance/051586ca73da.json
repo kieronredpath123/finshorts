@@ -1,0 +1,529 @@
+{
+  "id": "051586ca73da",
+  "source": "CNBC",
+  "headline": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+  "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+  "format": "newsglobe",
+  "title_card": "Will Netflix's World Cup win make your Netflix pricier?",
+  "yt_title": "Netflix just beat Amazon for the World Cup",
+  "hook_type": "contrarian",
+  "analysis_type": "history",
+  "script": "Netflix just beat Amazon for the World Cup. Everyone's calling it a win for fans. Your wallet might disagree. Netflix has won the American rights to the twenty thirty and twenty thirty-four men's World Cups. The bid was about three point eight billion dollars for both. It beat Amazon, and a joint offer from Fox and Univision. That's nearly two billion per World Cup. We've seen this film before. Amazon grabbed Thursday night football. Apple streams every Major League Soccer game. Netflix already shows Christmas Day NFL games and live wrestling. Every time, the sport drags new subscribers in. Then the price creeps up. Live sport is the one thing nobody waits to watch. That's exactly why it costs so much. So who pays three point eight billion back? Partly advertisers. Mostly you, through the monthly bill. And if you hold an S and P five hundred tracker, you already own a slice of Netflix. Call me cynical, but I think this ends with a pricier plan or more ads, well before twenty thirty. I'd be wrong if Netflix keeps prices flat while it chases more sport. The twenty thirty games run from Spain and Morocco to South America. Then twenty thirty-four goes to Saudi Arabia. Huge crowds, huge leverage. So, is the World Cup worth a pricier Netflix to you, or will you find another way to watch?",
+  "intro": {
+    "top": "Netflix",
+    "big": [
+      [
+        "$3.8B",
+        "red"
+      ],
+      [
+        "WORLD CUP",
+        "white"
+      ]
+    ],
+    "sub": "Netflix beats Amazon and Fox",
+    "face": "Ted Sarandos",
+    "face_label": "Netflix boss"
+  },
+  "beats": [
+    {
+      "cam": [
+        -98,
+        39,
+        2.2
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "flag:us"
+        }
+      ],
+      "flags": [
+        "us"
+      ],
+      "face": "Ted Sarandos"
+    },
+    {
+      "at": "American",
+      "cam": [
+        -121.96,
+        37.24,
+        6.5
+      ],
+      "areas": [
+        {
+          "name": "California",
+          "fill": "red"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            -121.96,
+            37.24
+          ],
+          "label": "Netflix",
+          "sub": "Los Gatos, California"
+        }
+      ],
+      "card": {
+        "source": "CNBC",
+        "date": "11 Dec 2026",
+        "headline": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+        "logo": "Netflix",
+        "label": "US rights won"
+      }
+    },
+    {
+      "at": "three",
+      "cam": [
+        -121.96,
+        37.24,
+        6.5
+      ],
+      "areas": [
+        {
+          "name": "California",
+          "fill": "red"
+        }
+      ],
+      "card": {
+        "source": "CNBC",
+        "date": "11 Dec 2026",
+        "headline": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+        "number": "$3.8B",
+        "number_sub": "for both World Cups",
+        "label": "The bid"
+      }
+    },
+    {
+      "at": "Amazon,",
+      "cam": [
+        -98,
+        42,
+        2.4
+      ],
+      "areas": [
+        {
+          "name": "California",
+          "fill": "red"
+        },
+        {
+          "name": "Washington",
+          "fill": "gold"
+        },
+        {
+          "name": "New York",
+          "fill": "gold"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            -121.96,
+            37.24
+          ],
+          "label": "Netflix",
+          "sub": "winner",
+          "side": "left"
+        },
+        {
+          "ll": [
+            -122.33,
+            47.61
+          ],
+          "label": "Amazon",
+          "sub": "Seattle",
+          "side": "left"
+        },
+        {
+          "ll": [
+            -74.0,
+            40.75
+          ],
+          "label": "Fox + Univision",
+          "sub": "joint bid"
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            -122.33,
+            47.61
+          ],
+          "to": [
+            -121.96,
+            37.24
+          ]
+        },
+        {
+          "from": [
+            -74.0,
+            40.75
+          ],
+          "to": [
+            -121.96,
+            37.24
+          ]
+        }
+      ]
+    },
+    {
+      "at": "Fox",
+      "cam": [
+        -74.0,
+        40.75,
+        7.0
+      ],
+      "areas": [
+        {
+          "name": "New York",
+          "fill": "red"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            -74.0,
+            40.75
+          ],
+          "label": "Fox",
+          "sub": "loses the World Cup"
+        }
+      ],
+      "card": {
+        "source": "FT",
+        "date": "11 Dec 2026",
+        "headline": "Netflix strikes deal worth at least $3.5bn to stream World Cup in US",
+        "logo": "Fox Corporation",
+        "label": "Outbid"
+      }
+    },
+    {
+      "at": "nearly",
+      "cam": [
+        -98,
+        39,
+        2.2
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "flag:us"
+        }
+      ],
+      "card": {
+        "source": "FT",
+        "date": "11 Dec 2026",
+        "headline": "Netflix strikes deal worth at least $3.5bn to stream World Cup in US",
+        "number": "$3.5bn+",
+        "number_sub": "at least, says the FT",
+        "label": "The price tag"
+      }
+    },
+    {
+      "at": "film",
+      "cam": [
+        -98,
+        39,
+        2.2
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "flag:us"
+        }
+      ],
+      "face": "Ted Sarandos",
+      "view": "Sport is the new subscription bait."
+    },
+    {
+      "at": "Netflix",
+      "cam": [
+        -121.96,
+        37.24,
+        6.5
+      ],
+      "areas": [
+        {
+          "name": "California",
+          "fill": "red"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            -121.96,
+            37.24
+          ],
+          "label": "Netflix",
+          "sub": "NFL + wrestling already"
+        }
+      ]
+    },
+    {
+      "at": "price",
+      "cam": [
+        -98,
+        39,
+        2.2
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "flag:us"
+        }
+      ],
+      "view": "First the sport. Then the price rise."
+    },
+    {
+      "at": "advertisers.",
+      "cam": [
+        -98,
+        39,
+        2.2
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "flag:us"
+        }
+      ],
+      "card": {
+        "source": "The Verge",
+        "date": "11 Dec 2026",
+        "headline": "Netflix is reportedly paying up to $4 billion to stream the next two World Cups",
+        "number": "$4B",
+        "number_sub": "top of the reported range",
+        "label": "Who pays it back"
+      }
+    },
+    {
+      "at": "cynical,",
+      "cam": [
+        -98,
+        39,
+        2.2
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "flag:us"
+        }
+      ],
+      "face": "Ted Sarandos",
+      "view": "Pricier plan or more ads by 2030."
+    },
+    {
+      "at": "Spain",
+      "cam": [
+        -6,
+        36,
+        3.2
+      ],
+      "areas": [
+        {
+          "name": "Spain",
+          "fill": "red"
+        },
+        {
+          "name": "Portugal",
+          "fill": "red"
+        },
+        {
+          "name": "Morocco",
+          "fill": "red"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            -3.7,
+            40.42
+          ],
+          "label": "2030",
+          "sub": "Spain, Portugal, Morocco"
+        }
+      ]
+    },
+    {
+      "at": "South",
+      "cam": [
+        -30,
+        -5,
+        1.4
+      ],
+      "areas": [
+        {
+          "name": "Spain",
+          "fill": "red"
+        },
+        {
+          "name": "Morocco",
+          "fill": "red"
+        },
+        {
+          "name": "Uruguay",
+          "fill": "gold"
+        },
+        {
+          "name": "Argentina",
+          "fill": "gold"
+        },
+        {
+          "name": "Paraguay",
+          "fill": "gold"
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            -3.7,
+            40.42
+          ],
+          "to": [
+            -56.16,
+            -34.9
+          ]
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            -56.16,
+            -34.9
+          ],
+          "label": "Opening games",
+          "sub": "South America",
+          "side": "left"
+        }
+      ]
+    },
+    {
+      "at": "Saudi",
+      "cam": [
+        45,
+        24,
+        3.4
+      ],
+      "areas": [
+        {
+          "name": "Saudi Arabia",
+          "fill": "red"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            46.68,
+            24.71
+          ],
+          "label": "2034",
+          "sub": "Saudi Arabia"
+        }
+      ]
+    },
+    {
+      "at": "leverage.",
+      "cam": [
+        -30,
+        25,
+        1.0
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "flag:us"
+        },
+        {
+          "name": "Saudi Arabia",
+          "fill": "red"
+        },
+        {
+          "name": "Spain",
+          "fill": "red"
+        }
+      ],
+      "view": "Netflix now owns America's biggest match."
+    },
+    {
+      "at": "worth",
+      "cam": [
+        -98,
+        39,
+        2.2
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "flag:us"
+        }
+      ],
+      "face": "Ted Sarandos",
+      "question": "Pay more for the World Cup, or watch elsewhere?"
+    }
+  ],
+  "punch": [
+    {
+      "at": "creeps",
+      "text": "PRICE UP"
+    },
+    {
+      "at": "Mostly",
+      "text": "YOU PAY"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Netflix",
+      "type": "entity",
+      "at": "Netflix"
+    },
+    {
+      "q": "Amazon",
+      "type": "entity",
+      "at": "Amazon"
+    },
+    {
+      "q": "Fox Corporation",
+      "type": "entity",
+      "at": "Fox"
+    },
+    {
+      "q": "football World Cup trophy",
+      "type": "thing",
+      "at": "World"
+    },
+    {
+      "q": "soccer stadium",
+      "type": "thing",
+      "at": "Soccer"
+    },
+    {
+      "q": "television remote",
+      "type": "thing",
+      "at": "monthly"
+    },
+    {
+      "q": "Madrid",
+      "type": "place",
+      "at": "Spain"
+    },
+    {
+      "q": "Riyadh",
+      "type": "place",
+      "at": "Saudi"
+    }
+  ],
+  "caption": "Netflix World Cup deal: Netflix beat Amazon and Fox for the 2030 and 2034 World Cups in the US. Guess who pays the $3.8bn back.",
+  "description": "Netflix paid about $3.8bn for the US rights to the 2030 and 2034 World Cups, beating Amazon and a Fox/Univision bid.\nEvery time a streamer lands big sport the price creeps up after. Would you pay more for Netflix to watch the World Cup?",
+  "hashtags": [
+    "netflix",
+    "worldcup",
+    "amazon",
+    "fifa",
+    "football",
+    "streaming",
+    "sports"
+  ]
+}
