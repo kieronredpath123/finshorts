@@ -1,0 +1,461 @@
+{
+ "id": "f498b64f3796",
+ "source": "FT",
+ "headline": "South African envoy pitches metals deal in bid for invitation to Trump’s G20",
+ "url": "https://www.ft.com/content/3fcd023e-6dfd-4b60-ba8b-7f2ea4b99f70?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "title_card": "Why is South Africa offering Trump $31bn?",
+ "hook_type": "name_number",
+ "analysis_type": "follow_money",
+ "script": "Donald Trump just got a thirty-one billion dollar offer. And it comes from a country that isn't even invited. South Africa wants a seat at Trump's G20 summit. Its ambassador in Washington, Roelf Meyer, is pitching a deal to earn one. Sweeping mineral concessions for America. Plus up to thirty-one billion dollars of liquefied natural gas purchases. That gas would be American. Follow the money and the winners line up fast. First, US gas exporters. A buyer worth thirty-one billion dollars, and they didn't even have to chase it. Second, Trump himself. Countries are now paying for a chair at his table. Third, American manufacturers, if those minerals include metals they struggle to buy elsewhere. South Africa holds some of the richest reserves on Earth, platinum above all. The loser? Honestly, I think it's South African taxpayers. They'd fund a gas bill that buys a dinner invitation. Then there's you. More American gas shipped abroad leaves less at home. My bet: that nudges US gas prices up a little, and your heating bill feels it. If platinum gets cheaper, that helps every carmaker building catalytic converters. This is diplomacy turned into a purchase order. Every leader watching just learned the price of entry. So is South Africa buying a seat, or buying peace with Trump?",
+ "intro": {
+  "top": "South Africa offers Trump",
+  "big": [
+   [
+    "$31BN",
+    "red"
+   ],
+   [
+    "DEAL",
+    "white"
+   ]
+  ],
+  "sub": "For a seat at his G20",
+  "face": "Donald Trump",
+  "face_label": "G20 host"
+ },
+ "beats": [
+  {
+   "cam": [
+    -77.04,
+    38.9,
+    5
+   ],
+   "areas": [
+    {
+     "name": "District of Columbia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "White House",
+     "sub": "Washington, DC"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "FT",
+    "date": "11 Dec 2026",
+    "headline": "South African envoy pitches metals deal in bid for invitation to Trump’s G20",
+    "photo": "Donald Trump",
+    "label": "Offer on the table"
+   }
+  },
+  {
+   "at": "South",
+   "cam": [
+    25,
+    -29,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "South Africa",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      28.19,
+      -25.75
+     ],
+     "label": "Pretoria",
+     "sub": "South Africa's capital"
+    }
+   ]
+  },
+  {
+   "at": "ambassador",
+   "cam": [
+    -25,
+    0,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "South Africa",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      28.19,
+      -25.75
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "Envoy Roelf Meyer",
+     "side": "left"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "11 Dec 2026",
+    "headline": "South African envoy pitches metals deal in bid for invitation to Trump’s G20",
+    "number": "$31BN",
+    "number_sub": "offered to Washington",
+    "label": "The pitch"
+   }
+  },
+  {
+   "at": "Sweeping",
+   "cam": [
+    27.4,
+    -25.1,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "South Africa",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      27.4,
+      -25.1
+     ],
+     "label": "Bushveld",
+     "sub": "Platinum belt"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "11 Dec 2026",
+    "headline": "South African envoy pitches metals deal in bid for invitation to Trump’s G20",
+    "number": "MINERALS",
+    "number_sub": "sweeping concessions",
+    "label": "Metals on offer"
+   }
+  },
+  {
+   "at": "liquefied",
+   "cam": [
+    -40,
+    -5,
+    1.2
+   ],
+   "arcs": [
+    {
+     "from": [
+      -93.34,
+      29.73
+     ],
+     "to": [
+      18.42,
+      -33.92
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -93.34,
+      29.73
+     ],
+     "label": "US gas exporters",
+     "sub": "Gulf Coast"
+    },
+    {
+     "ll": [
+      18.42,
+      -33.92
+     ],
+     "label": "Cape Town",
+     "sub": "Gas buyer",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "11 Dec 2026",
+    "headline": "South African envoy pitches metals deal in bid for invitation to Trump’s G20",
+    "number": "$31BN",
+    "number_sub": "of US gas, LNG",
+    "label": "Up to"
+   }
+  },
+  {
+   "at": "Follow",
+   "cam": [
+    -20,
+    10,
+    1.0
+   ],
+   "view": "Follow the money."
+  },
+  {
+   "at": "exporters",
+   "cam": [
+    -93,
+    30.5,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Louisiana",
+     "fill": "blue"
+    },
+    {
+     "name": "Texas",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -93.34,
+      29.73
+     ],
+     "label": "LNG terminals",
+     "sub": "Gulf Coast"
+    }
+   ],
+   "view": "Winner one: US gas."
+  },
+  {
+   "at": "Trump",
+   "cam": [
+    -77.04,
+    38.9,
+    5
+   ],
+   "face": "Donald Trump",
+   "view": "Countries pay for a chair."
+  },
+  {
+   "at": "manufacturers",
+   "cam": [
+    -98,
+    39,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "US factories need metals."
+  },
+  {
+   "at": "platinum",
+   "cam": [
+    27.4,
+    -25.1,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "South Africa",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      27.4,
+      -25.1
+     ],
+     "label": "Platinum",
+     "sub": "Richest reserves on Earth"
+    }
+   ]
+  },
+  {
+   "at": "Honestly",
+   "cam": [
+    25,
+    -29,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "South Africa",
+     "fill": "gold"
+    }
+   ],
+   "view": "Taxpayers fund a dinner invite."
+  },
+  {
+   "at": "My",
+   "cam": [
+    -98,
+    39,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "view": "US gas prices nudge up."
+  },
+  {
+   "at": "platinum",
+   "cam": [
+    27.4,
+    -25.1,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "South Africa",
+     "fill": "gold"
+    }
+   ],
+   "view": "Cheaper parts for carmakers."
+  },
+  {
+   "at": "diplomacy",
+   "cam": [
+    0,
+    0,
+    1.0
+   ],
+   "arcs": [
+    {
+     "from": [
+      28.19,
+      -25.75
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ]
+    }
+   ],
+   "view": "Diplomacy as a purchase order."
+  },
+  {
+   "at": "South",
+   "cam": [
+    -77.04,
+    38.9,
+    5
+   ],
+   "face": "Donald Trump",
+   "question": "Buying a seat, or buying peace?"
+  }
+ ],
+ "data": [
+  {
+   "at": "liquefied",
+   "kind": "big",
+   "title": "US gas South Africa would buy",
+   "items": [
+    {
+     "label": "up to, in LNG",
+     "display": "$31bn"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "loser",
+   "text": "THE LOSER"
+  },
+  {
+   "at": "entry",
+   "text": "PRICE OF ENTRY"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "Union Buildings Pretoria",
+   "type": "place",
+   "at": "South"
+  },
+  {
+   "q": "Roelf Meyer",
+   "type": "person",
+   "at": "Roelf"
+  },
+  {
+   "q": "LNG tanker",
+   "type": "thing",
+   "at": "liquefied"
+  },
+  {
+   "q": "White House",
+   "type": "gov",
+   "at": "Trump"
+  },
+  {
+   "q": "platinum bars",
+   "type": "thing",
+   "at": "platinum"
+  },
+  {
+   "q": "gas stove flame",
+   "type": "thing",
+   "at": "heating"
+  },
+  {
+   "q": "catalytic converter",
+   "type": "thing",
+   "at": "catalytic"
+  }
+ ],
+ "yt_title": "South Africa offers Trump $31bn to get into his G20",
+ "caption": "South Africa is offering Trump $31bn of US gas and its minerals just to get a G20 invite. Who actually wins here?",
+ "description": "South Africa's ambassador is pitching Washington sweeping mineral concessions and up to $31bn of US gas purchases, all for an invitation to Trump's G20.\nGreat news for American gas exporters, less so for South African taxpayers. Is it buying a seat or buying peace?",
+ "hashtags": [
+  "trump",
+  "southafrica",
+  "g20",
+  "lng",
+  "minerals",
+  "platinum",
+  "worldnews"
+ ]
+}
