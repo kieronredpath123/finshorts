@@ -1,0 +1,507 @@
+{
+ "id": "wk2650geo",
+ "series": "week_in_review",
+ "source": "BBC",
+ "headline": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+ "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
+ "format": "newsglobe",
+ "slot_date": "2026-12-13",
+ "slot": 12,
+ "title_card": "Putin, Iran, Japan: who pays for this week's arms race?",
+ "yt_title": "Putin's week in 60 seconds, and the $170bn bill behind it",
+ "hook_type": "you",
+ "analysis_type": "scale",
+ "caption": "Putin, Iran, Ukraine ceasefire and Japan's $411bn army: the week in world news on one map. Everyone is rearming and the bill lands on you.",
+ "description": "This week in geopolitics, from Moscow to Tokyo, on one map: Kaliningrad, Estonia's one-week warning, the Kyiv car bomb, Trump's holiday ceasefires, Iran hitting ships off Fujairah and Japan's $411bn defence plan.\nMy view: ceasefire headlines move oil for a day, defence budgets only go up. Which one costs you more, the war or the peace?",
+ "hashtags": [
+  "putin",
+  "ukraine",
+  "iran",
+  "worldnews",
+  "geopolitics",
+  "oil"
+ ],
+ "script": "Vladimir Putin's war made this the week the whole world reached for your wallet. Here's the week in geopolitics. Start in Moscow. Putin vowed to fortify Kaliningrad and called conquering east Ukraine inevitable. In Estonia, the defence minister warned Nato could withstand Russian air strikes for just a week. In Kyiv, a car bomb killed three senior military officers. Ukraine blames Russia. In Washington, Donald Trump got Putin and Zelensky behind holiday ceasefires and a prisoner swap. Off Fujairah, Iran hit four ships outside Hormuz. And in Tokyo, Sanae Takaichi will lift Japan's defence spending to four hundred and eleven billion dollars over five years. Now add it up. Japan's plan is about eighty-two billion a year. Ukraine's postwar defence could cost up to nine hundred billion over ten years. That's another ninety billion a year. Just those two bills top one hundred and seventy billion dollars a year, before Europe's own rearmament. Governments pay with borrowing. So it lands in your taxes, your pension's bonds and your mortgage rate. Oil fell seven percent on peace hopes, then Iran hit the bypass route. My bet? Ceasefire headlines move oil for a day. Defence budgets only go one way, and arms makers win. I'm wrong if a real peace deal gets signed. So which costs you more, the war or the price of peace?",
+ "intro": {
+  "top": "Vladimir Putin",
+  "big": [
+   [
+    "WEEK",
+    "red"
+   ],
+   [
+    "IN REVIEW",
+    "white"
+   ]
+  ],
+  "sub": "Geopolitics, 7 - 12 Dec",
+  "face": "Vladimir Putin",
+  "face_label": "Six stops, one bill"
+ },
+ "beats": [
+  {
+   "cam": [
+    50,
+    55,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "geopolitics.",
+   "cam": [
+    60,
+    42,
+    1.05
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Moscow",
+     "side": "left"
+    },
+    {
+     "ll": [
+      24.75,
+      59.44
+     ],
+     "label": "Estonia"
+    },
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv"
+    },
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington"
+    },
+    {
+     "ll": [
+      56.33,
+      25.12
+     ],
+     "label": "Gulf of Oman"
+    },
+    {
+     "ll": [
+      139.69,
+      35.69
+     ],
+     "label": "Tokyo"
+    }
+   ]
+  },
+  {
+   "at": "Moscow.",
+   "cam": [
+    30,
+    55,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Lithuania",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Moscow"
+    },
+    {
+     "ll": [
+      20.51,
+      54.71
+     ],
+     "label": "Kaliningrad",
+     "sub": "To be fortified",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      20.51,
+      54.71
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "10 Dec 2026",
+    "headline": "Vladimir Putin vows to expand Crimea corridor and fortify Kaliningrad",
+    "photo": "Vladimir Putin",
+    "label": "Putin's year-end press conference"
+   }
+  },
+  {
+   "at": "Estonia,",
+   "cam": [
+    25.5,
+    58.8,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Estonia",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      24.75,
+      59.44
+     ],
+     "label": "Tallinn",
+     "sub": "Nato's warning"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "8 Dec 2026",
+    "headline": "Nato countries can withstand Russian air strikes for just a week, Estonia warns",
+    "number": "1 WEEK",
+    "number_sub": "of Russian air strikes",
+    "label": "Estonia's defence minister"
+   }
+  },
+  {
+   "at": "Kyiv,",
+   "cam": [
+    30.5,
+    50.4,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "Car bomb"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "11 Dec 2026",
+    "headline": "Car bomb kills three senior military officers in Kyiv",
+    "number": "3",
+    "number_sub": "senior officers killed",
+    "label": "Ukraine blames Russia"
+   }
+  },
+  {
+   "at": "Washington,",
+   "cam": [
+    -25,
+    50,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us",
+    "ru",
+    "ua"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      37.62,
+      55.75
+     ]
+    },
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "BBC",
+    "date": "12 Dec 2026",
+    "headline": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+    "photo": "Donald Trump",
+    "label": "Holiday ceasefires + prisoner swap"
+   }
+  },
+  {
+   "at": "Fujairah,",
+   "cam": [
+    56.6,
+    25.6,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    },
+    {
+     "name": "Oman",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.33,
+      25.12
+     ],
+     "label": "Fujairah",
+     "sub": "Ships struck"
+    },
+    {
+     "ll": [
+      56.25,
+      26.57
+     ],
+     "label": "Strait of Hormuz",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "12 Dec 2026",
+    "headline": "Iran expands attacks to throttle Gulf oil exports",
+    "number": "4",
+    "number_sub": "ships hit beyond Hormuz",
+    "label": "The bypass route"
+   }
+  },
+  {
+   "at": "Tokyo,",
+   "cam": [
+    135,
+    35,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    },
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "jp"
+   ],
+   "pins": [
+    {
+     "ll": [
+      139.69,
+      35.69
+     ],
+     "label": "Tokyo",
+     "sub": "$411bn plan"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "11 Dec 2026",
+    "headline": "Takaichi to lift Japan’s defence spending to $411bn over five years",
+    "photo": "Sanae Takaichi",
+    "label": "Sanae Takaichi, Japan's prime minister"
+   }
+  },
+  {
+   "at": "add",
+   "cam": [
+    70,
+    40,
+    1.1
+   ],
+   "view": "Everyone is rearming at once."
+  },
+  {
+   "at": "Ukraine's",
+   "cam": [
+    31,
+    49,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "10 Dec 2026",
+    "headline": "Ukraine’s postwar defence to cost up to $900bn",
+    "number": "$900BN",
+    "number_sub": "over ten years",
+    "label": "The price of peace"
+   }
+  },
+  {
+   "at": "Governments",
+   "cam": [
+    10,
+    45,
+    1.2
+   ],
+   "view": "$170bn a year. Your taxes, bonds and mortgage."
+  },
+  {
+   "at": "Oil",
+   "cam": [
+    56.3,
+    26.4,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "11 Dec 2026",
+    "headline": "Oil tumbles to four-month low over Iran peace hopes",
+    "number": "-7.1%",
+    "number_sub": "Brent at its low on Friday",
+    "label": "Then Iran hit the bypass"
+   }
+  },
+  {
+   "at": "bet?",
+   "cam": [
+    40,
+    35,
+    1.1
+   ],
+   "view": "Ceasefires move oil. Defence budgets only go up."
+  },
+  {
+   "at": "which",
+   "cam": [
+    60,
+    42,
+    1.05
+   ],
+   "question": "The war or the price of peace?"
+  }
+ ],
+ "extra_headlines": [
+  "Vladimir Putin vows to expand Crimea corridor and fortify Kaliningrad",
+  "Nato countries can withstand Russian air strikes for just a week, Estonia warns"
+ ],
+ "figures_source": [
+  "FT 10 Dec 2026 (scripts/finance/9a1c7e3b52d0.json, fact-checked): Putin vows to fortify Kaliningrad; BBC 10 Dec candidate 460766f49fa0: conquest of east Ukraine inevitable",
+  "FT 8 Dec 2026 (scripts/finance/e5t0n1a8air0.json): Estonia's defence minister Martin Herem, Nato can withstand Russian air strikes for just a week",
+  "candidate 8bdc14d3b2a5 (FT 11 Dec): car bomb kills three senior officers in Kyiv, Ukraine blames Russia",
+  "candidate 620ce8dfad01 (BBC 12 Dec): Putin and Zelensky held separate calls with Trump on prisoner swap and ceasefire proposals",
+  "candidate 2e4d87a5cc73 (FT 12 Dec): vessels struck off Fujairah in Gulf of Oman; four ships (scripts/finance/2e4d87a5cc7t.json)",
+  "FT 11 Dec (scripts/finance/34ad8c6c22af.json): Takaichi lifts Japan's defence spending to $411bn over five years (= ~$82bn a year)",
+  "FT 10 Dec (scripts/finance/ea098abff4df.json): Ukraine's postwar defence up to $900bn over ten years (= $90bn a year)",
+  "candidate d521a103401f (FT 11 Dec): Brent fell as much as 7.1% on Iran peace hopes"
+ ],
+ "photos": {
+  "Vladimir Putin": [
+   "Vladimir Putin 17-11-2021 (cropped).jpg",
+   "Vladimir Putin (2020-02-20).jpg"
+  ],
+  "Donald Trump": [
+   "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
+  ]
+ },
+ "visuals": []
+}
