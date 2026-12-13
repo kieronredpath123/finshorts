@@ -1,0 +1,538 @@
+{
+ "id": "dcaf9c0ce228",
+ "source": "CNBC",
+ "headline": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
+ "url": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
+ "format": "newsglobe",
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "RECORD",
+    "red"
+   ],
+   [
+    "LOW",
+    "white"
+   ]
+  ],
+  "sub": "Approval on inflation",
+  "face": "Donald Trump",
+  "face_label": "All-time low"
+ },
+ "title_card": "Who's really pushing up your bills, Trump or AI?",
+ "yt_title": "Trump's inflation rating just hit a record low",
+ "hook_type": "question",
+ "analysis_type": "ripple",
+ "script": "Why did Donald Trump just hit a record low? It's about your shopping, and the Fed's own worry list points somewhere else. A CNBC survey found voter approval of his handling of inflation and the cost of living fell to an all-time low. The same week, Chicago Fed president Austan Goolsbee said inflation is getting worse. Fed governor Christopher Waller pressed the case for more rate hikes. Global stocks sold off, with the AI trade and a hawkish Fed keeping investors on edge. Follow the chain. Most people assume a president sets prices. Not directly, he doesn't. Goolsbee flagged two things: services, and items tied to the AI buildout. Think of data centres hungry for electricity, chips and builders. That spending competes with everyone else for the same power and workers. So your energy bill can quietly help fund the AI boom. And rate hikes don't stay in Washington. In Britain, people coming off five-year fixed mortgages face what's being called a massive payment shock. Fixed rates rose this year, so the next deal costs more. Honestly? I think blaming one politician misses the bigger machine. Bills follow energy, wages and borrowing costs, not speeches. I'd change my mind if prices cooled while AI spending kept roaring. My bet: borrowing stays expensive into the spring. So who's really driving your bills, the White House or the data centres?",
+ "beats": [
+  {
+   "cam": [
+    -90,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "worry",
+   "cam": [
+    -77.04,
+    38.9,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Federal Reserve",
+     "sub": "Washington, DC"
+    }
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "survey",
+   "cam": [
+    -77.04,
+    38.9,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "12 Dec 2026",
+    "headline": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
+    "photo": "Donald Trump",
+    "label": "Cost of living"
+   }
+  },
+  {
+   "at": "Chicago",
+   "cam": [
+    -87.63,
+    41.88,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "Illinois",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -87.63,
+      41.88
+     ],
+     "label": "Chicago Fed",
+     "sub": "Illinois"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "11 Dec 2026",
+    "headline": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+    "photo": "Austan Goolsbee",
+    "label": "\"Getting worse\""
+   }
+  },
+  {
+   "at": "Waller",
+   "cam": [
+    -77.04,
+    38.9,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -87.63,
+      41.88
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Fed board",
+     "sub": "Washington, DC",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "11 Dec 2026",
+    "headline": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+    "photo": "Christopher Waller",
+    "label": "More hikes"
+   }
+  },
+  {
+   "at": "Global",
+   "cam": [
+    -74.01,
+    40.71,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Wall Street",
+     "sub": "New York"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "11 Dec 2026",
+    "headline": "Tech sell-off hits global stocks and oil plunges to multi-month lows",
+    "number": "SELL-OFF",
+    "number_sub": "AI trade + hawkish Fed",
+    "label": "Markets"
+   }
+  },
+  {
+   "at": "chain",
+   "cam": [
+    -90,
+    38,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Presidents don't set prices directly."
+  },
+  {
+   "at": "services",
+   "cam": [
+    -87.63,
+    41.88,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -87.63,
+      41.88
+     ],
+     "label": "Goolsbee's worry list",
+     "sub": "services + AI buildout"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "11 Dec 2026",
+    "headline": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+    "logo": "Federal Reserve",
+    "label": "Services + AI"
+   }
+  },
+  {
+   "at": "data",
+   "cam": [
+    -95,
+    38,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -95,
+      38
+     ],
+     "label": "AI data centres",
+     "sub": "power, chips, builders"
+    }
+   ]
+  },
+  {
+   "at": "Washington",
+   "cam": [
+    -38,
+    45,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -0.12,
+      51.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Britain",
+   "cam": [
+    -2,
+    53.5,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.12,
+      51.5
+     ],
+     "label": "UK mortgages",
+     "sub": "five-year fixes ending"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "12 Dec 2026",
+    "headline": "UK borrowers coming off five-year mortgages face ‘massive’ payment shock",
+    "number": "SHOCK",
+    "number_sub": "fixed rates up this year",
+    "label": "Your mortgage"
+   }
+  },
+  {
+   "at": "Honestly",
+   "cam": [
+    -38,
+    45,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "view": "One politician isn't the whole machine."
+  },
+  {
+   "at": "change",
+   "cam": [
+    -95,
+    38,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Wrong if prices cool while AI spending roars."
+  },
+  {
+   "at": "bet",
+   "cam": [
+    -77.04,
+    38.9,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Borrowing stays expensive into spring."
+  },
+  {
+   "at": "driving",
+   "cam": [
+    -60,
+    42,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "question": "White House or the data centres?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Trump"
+  },
+  {
+   "q": "Federal Reserve Eccles Building",
+   "type": "gov",
+   "at": "Fed's"
+  },
+  {
+   "q": "Austan Goolsbee",
+   "type": "person",
+   "at": "Goolsbee"
+  },
+  {
+   "q": "Christopher Waller official portrait",
+   "type": "person",
+   "at": "Waller"
+  },
+  {
+   "q": "New York Stock Exchange",
+   "type": "place",
+   "at": "stocks"
+  },
+  {
+   "q": "data center server racks",
+   "type": "thing",
+   "at": "data"
+  },
+  {
+   "q": "electricity pylons",
+   "type": "thing",
+   "at": "electricity"
+  },
+  {
+   "q": "Bank of England building",
+   "type": "entity",
+   "at": "Britain"
+  },
+  {
+   "q": "house keys",
+   "type": "thing",
+   "at": "mortgages"
+  }
+ ],
+ "data": [
+  {
+   "at": "all-time",
+   "kind": "big",
+   "title": "Trump approval on inflation",
+   "items": [
+    {
+     "label": "CNBC survey",
+     "display": "ALL-TIME LOW"
+    }
+   ]
+  },
+  {
+   "at": "sold",
+   "kind": "stock",
+   "title": "Global stocks",
+   "items": [
+    {
+     "value": -5,
+     "display": "SELL-OFF"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "chain",
+   "text": "FOLLOW IT"
+  },
+  {
+   "at": "roaring",
+   "text": "ROARING"
+  }
+ ],
+ "caption": "Trump inflation approval hits record low. The Fed's own worry list points at AI data centres. Who's really driving your bills?",
+ "description": "Voters just gave Trump his worst score yet on inflation and the cost of living, and the same week the Fed's Goolsbee said inflation is getting worse.\nThe bit nobody's talking about is the AI buildout competing for power and workers. Who do you reckon is really driving your bills?",
+ "hashtags": [
+  "trump",
+  "inflation",
+  "costofliving",
+  "federalreserve",
+  "interestrates",
+  "mortgages",
+  "ai",
+  "economy"
+ ]
+}
