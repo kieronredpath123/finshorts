@@ -1,1 +1,519 @@
-{"id": "a7tether18y", "slot_date": "2026-12-13", "slot": 18}
+{
+ "source": "FT",
+ "headline": "Kremlin-backed fintech laundered $10bn using Tether",
+ "summary": "Moscow's A7 scheme leaned heavily on stablecoin USDT to help Russian businesses pay for imports despite western sanctions",
+ "url": "https://en.lb.ua/news/2026/12/13/54324_ft_kremlin-linked_fintech.html",
+ "format": "newsglobe",
+ "extra_headlines": [
+  "Kremlin-backed fintech laundered $10bn using Tether",
+  "A7 fintech moved $10 billion in USDT through 169 wallets despite sanctions",
+  "FT: Kremlin-Linked Fintech Laundered 10bn via Tether Cryptocurrency",
+  "Kremlin-backed payments firm A7 moved over $10bn of Tether's USDT to help Russian firms get around sanctions, reports FT"
+ ],
+ "figures_source": [
+  "FT, 12 Dec 2026, Chris Cook, Anastasia Stognei and Nikou Asgari: Kremlin-backed fintech laundered $10bn using Tether (Kieron's screenshot; standfirst: Moscow's A7 scheme leaned heavily on stablecoin USDT to help Russian businesses pay for imports despite western sanctions)",
+  "LB.ua 13 Dec citing FT (https://en.lb.ua/news/2026/12/13/54324_ft_kremlin-linked_fintech.html): more than $10bn through Tether wallets in first six months of 2025; $2.2bn to nine large clients; one wallet $575m in two months; 361bn roubles ($4.3bn) cash in ~10 weeks into a Promsvyazbank account; Promsvyazbank = state bank serving the defence industry and part-owner of A7; founder Ilan Shor, fugitive Moldovan oligarch; cash desk with US-sanctioned Grinex in Moscow City towers; USDT bought from sellers in Russia and Hong Kong; Tether: 'To date, we have frozen more than $7bn linked to illicit activity'; Elliptic's Tom Robinson: 'More USDT flows through A7 than through any other sanctions-evasion scheme we have identified so far.'",
+  "Coin-Turk citing FT (https://en.coin-turk.com/a7-fintech-moved-10-billion-in-usdt-through-169-wallets-despite-sanctions/): 169 wallets; Tether froze 6 of them as of November 2025; funds sometimes routed through Kyrgyzstan, roubles converted to renminbi to buy USDT on Hong Kong exchanges",
+  "Dealroom note on the FT report (https://app.dealroom.co/news/note/kremlin-backed-payments-firm-a7-moved-over-10bn-of-tether-s-usdt-to-help-russian-firms-get-around-sanctions-reports-ft)",
+  "General knowledge: USDT is a stablecoin pegged one to one to the US dollar and the most traded crypto token"
+ ],
+ "photos": {
+  "Vladimir Putin": [
+   "Vladimir Putin 17-11-2021 (cropped).jpg",
+   "Vladimir Putin (2020-02-20).jpg"
+  ]
+ },
+ "id": "a7tether18y",
+ "slot_date": "2026-12-13",
+ "slot": 18,
+ "title_card": "What if the US shuts Putin's $10bn crypto escape route?",
+ "yt_title": "Putin's Russia moved $10bn in crypto past sanctions",
+ "hook_type": "you",
+ "analysis_type": "prediction",
+ "script": "Vladimir Putin's sanctions dodge runs through the coin in your crypto app. Leaked files show a Kremlin-backed firm moved over ten billion dollars in it. And the next move could hit far more than Russia. The firm is A7, a Moscow payments company. It's part-owned by Promsvyazbank, the state bank serving Russia's defence industry. Its founder is Ilan Shor, a fugitive Moldovan oligarch. In six months of twenty twenty five, over ten billion dollars of Tether's USDT ran through its wallets. USDT is a stablecoin, pinned one to one to the US dollar. Russian firms used it to pay for imports the sanctions were meant to stop. The coins came from sellers in Russia and Hong Kong. Elliptic's Tom Robinson says more USDT flows through A7 than any other sanctions-evasion scheme they've found. So what if Washington shuts this route? My bet? Within six months, America sanctions on at least one big Hong Kong crypto exchange. Not on Tether itself. Tether says it has frozen over seven billion dollars linked to crime. If that happens, Russian imports get dearer, and the war costs more to fund. I think crypto holders should brace for a wobble, because most crypto trading runs through USDT. What would prove me wrong? Another year of silence while those wallets keep moving. So who should Washington hit first, Tether or Hong Kong?",
+ "caption": "Russia Tether sanctions: a Kremlin-backed firm moved $10bn in USDT. Who should Washington hit first, Tether or Hong Kong?",
+ "description": "Leaked files show a Kremlin-backed Moscow firm ran over $10bn of Tether's USDT through its wallets in six months, so Russian firms could keep paying for imports.\nMy bet is Hong Kong exchanges get hit before Tether does. Who would you go after first?",
+ "hashtags": [
+  "russia",
+  "tether",
+  "sanctions",
+  "putin",
+  "usdt",
+  "crypto",
+  "worldnews"
+ ],
+ "intro": {
+  "top": "Putin's Russia",
+  "big": [
+   [
+    "$10BN",
+    "red"
+   ],
+   [
+    "CRYPTO",
+    "white"
+   ]
+  ],
+  "sub": "Past western sanctions",
+  "face": "Vladimir Putin",
+  "face_label": "Russia's president"
+ },
+ "beats": [
+  {
+   "cam": [
+    37.62,
+    55.75,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "app.",
+   "cam": [
+    -77.04,
+    38.89,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.89
+     ],
+     "label": "USDT",
+     "sub": "In every crypto app"
+    }
+   ]
+  },
+  {
+   "at": "Leaked",
+   "cam": [
+    37.62,
+    55.75,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "12 Dec 2026",
+    "headline": "Kremlin-backed fintech laundered $10bn using Tether",
+    "number": "$10BN",
+    "number_sub": "in USDT",
+    "label": "Leaked files"
+   }
+  },
+  {
+   "at": "next",
+   "cam": [
+    60,
+    45,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "ru",
+    "cn"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.89
+     ],
+     "to": [
+      37.62,
+      55.75
+     ]
+    }
+   ]
+  },
+  {
+   "at": "A7,",
+   "cam": [
+    37.62,
+    55.75,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "A7",
+     "sub": "Moscow payments firm"
+    }
+   ]
+  },
+  {
+   "at": "Promsvyazbank,",
+   "cam": [
+    37.62,
+    55.75,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Promsvyazbank",
+     "sub": "State defence bank"
+    }
+   ]
+  },
+  {
+   "at": "Shor,",
+   "cam": [
+    28.86,
+    47.01,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "Moldova",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      28.86,
+      47.01
+     ],
+     "to": [
+      37.62,
+      55.75
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      28.86,
+      47.01
+     ],
+     "label": "Ilan Shor",
+     "sub": "Fugitive oligarch"
+    }
+   ]
+  },
+  {
+   "at": "wallets.",
+   "cam": [
+    37.62,
+    55.75,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "card": {
+    "source": "Coin-Turk",
+    "date": "13 Dec 2026",
+    "headline": "A7 fintech moved $10 billion in USDT through 169 wallets despite sanctions",
+    "number": "169",
+    "number_sub": "A7 wallets",
+    "label": "6 months of 2025"
+   }
+  },
+  {
+   "at": "stablecoin,",
+   "cam": [
+    -77.04,
+    38.89,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.89
+     ],
+     "label": "1 USDT = $1",
+     "sub": "A stablecoin"
+    }
+   ]
+  },
+  {
+   "at": "imports",
+   "cam": [
+    60,
+    50,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "card": {
+    "source": "Dealroom",
+    "date": "12 Dec 2026",
+    "headline": "Kremlin-backed payments firm A7 moved over $10bn of Tether's USDT to help Russian firms get around sanctions, reports FT",
+    "number": "IMPORTS",
+    "number_sub": "despite sanctions",
+    "label": "The point"
+   }
+  },
+  {
+   "at": "Hong",
+   "cam": [
+    85,
+    42,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "ru",
+    "cn"
+   ],
+   "arcs": [
+    {
+     "from": [
+      114.17,
+      22.32
+     ],
+     "to": [
+      37.62,
+      55.75
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      114.17,
+      22.32
+     ],
+     "label": "Hong Kong",
+     "sub": "USDT sellers"
+    }
+   ]
+  },
+  {
+   "at": "Elliptic's",
+   "cam": [
+    37.62,
+    55.75,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "card": {
+    "source": "LB.ua",
+    "date": "13 Dec 2026",
+    "headline": "FT: Kremlin-Linked Fintech Laundered 10bn via Tether Cryptocurrency",
+    "number": "NO. 1",
+    "number_sub": "USDT sanctions dodge",
+    "label": "Elliptic"
+   }
+  },
+  {
+   "at": "bet?",
+   "cam": [
+    114.17,
+    22.32,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.89
+     ],
+     "to": [
+      114.17,
+      22.32
+     ]
+    }
+   ],
+   "view": "Hong Kong exchanges get hit within 6 months."
+  },
+  {
+   "at": "Tether",
+   "cam": [
+    -40,
+    35,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "LB.ua",
+    "date": "13 Dec 2026",
+    "headline": "FT: Kremlin-Linked Fintech Laundered 10bn via Tether Cryptocurrency",
+    "number": "$7BN",
+    "number_sub": "frozen by Tether",
+    "label": "Tether's reply"
+   }
+  },
+  {
+   "at": "dearer,",
+   "cam": [
+    37.62,
+    55.75,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "view": "Dearer imports = a costlier war."
+  },
+  {
+   "at": "holders",
+   "cam": [
+    -0.13,
+    51.51,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Crypto holders: brace for a wobble."
+  },
+  {
+   "at": "hit",
+   "cam": [
+    60,
+    40,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "ru",
+    "cn"
+   ],
+   "face": "Vladimir Putin",
+   "question": "Hit first: Tether or Hong Kong?"
+  }
+ ]
+}
