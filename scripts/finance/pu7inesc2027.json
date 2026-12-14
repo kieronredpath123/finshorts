@@ -1,0 +1,483 @@
+{
+ "id": "pu7inesc2027",
+ "source": "FT",
+ "headline": "Vladimir Putin ‘highly likely’ to intensify Ukraine attacks, says UK military chief",
+ "summary": "Top commander sounds alarm over rising Russian threat, including escalation of hybrid warfare against Nato countries",
+ "url": "https://www.freemalaysiatoday.com/category/world/2026/12/14/putin-to-expand-hybrid-attacks-on-nato-nations-in-2027-says-uk-forces-chief",
+ "format": "newsglobe",
+ "extra_headlines": [
+  "Vladimir Putin ‘highly likely’ to intensify Ukraine attacks, says UK military chief",
+  "Putin to expand hybrid attacks on Nato nations in 2027, says UK forces chief",
+  "Russia to Intensify Ukraine Attacks and Hybrid Warfare in 2027, UK Military Chief to Warn",
+  "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
+  "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine"
+ ],
+ "figures_source": [
+  "FT, 13 Dec 2026, Charles Clover: Vladimir Putin ‘highly likely’ to intensify Ukraine attacks, says UK military chief (Kieron's screenshot; standfirst: Top commander sounds alarm over rising Russian threat, including escalation of hybrid warfare against Nato countries)",
+  "AFP via Free Malaysia Today 14 Dec (url above): Chief of the Defence Staff Richard Knighton, RUSI lecture Monday; Putin will highly likely intensify pressure on Ukraine in 2027; probably more assertive sub-threshold activity against Nato states; Russia almost certainly does not want war with Nato; this year Moscow almost doubled short-range ballistic missile launches, deployed thousands more attack drones, fired 120 Zircon hypersonic missiles vs barely double figures in 2025; attempted drone attack on Leipzig airport (cited by defence intelligence chief Matthew Jones); UK biggest sustained increase in defence spending since the Cold War",
+  "Reuters via US News 13 Dec: https://www.usnews.com/news/world/articles/2026-12-13/russia-to-intensify-ukraine-attacks-and-hybrid-warfare-in-2027-uk-military-chief-to-warn (declassified Joint Intelligence Committee assessment)",
+  "CNBC candidate d5ce32421489: Trump says Putin agreed holiday ceasefire, 3,404-person prisoner exchange",
+  "BBC candidate 384ec852deae: attacks kill 29 in Ukraine"
+ ],
+ "photos": {
+  "Vladimir Putin": [
+   "Vladimir Putin 17-11-2021 (cropped).jpg",
+   "Vladimir Putin (2020-02-20).jpg"
+  ]
+ },
+ "title_card": "What if Putin's holiday ceasefire is just a reload?",
+ "yt_title": "Putin agreed a ceasefire. UK's top general expects worse",
+ "hook_type": "question",
+ "analysis_type": "ripple",
+ "script": "Vladimir Putin just agreed a holiday ceasefire. So why does Britain's top military chief say he's about to hit harder? Air Chief Marshal Richard Knighton runs Britain's armed forces. He says Putin will highly likely intensify pressure on Ukraine in twenty twenty seven. And Russia will probably step up hybrid attacks on Nato countries, the sabotage and drones that stop short of war. The numbers back him. This year Russia fired a hundred and twenty Zircon hypersonic missiles. Last year, barely double figures. Short-range ballistic launches almost doubled. Even Leipzig airport faced an attempted drone attack. Yet the same assessment says Russia almost certainly does not want war with Nato. Donald Trump says Putin agreed that ceasefire, plus a prisoner swap of three thousand four hundred and four people. So what if the ceasefire is just a reload? I see two ripples. First, defence budgets. Britain is lining up its biggest sustained rise in defence spending since the Cold War. That's your taxes, and I think it keeps European defence firms busy next year. Second, energy. Every strike on power plants or refineries nudges gas and diesel prices up, and that lands on your bills. My view? The ceasefire buys Putin time to restock, not peace. What would change my mind? A truce that holds past January with no new missile records. Is Putin's holiday ceasefire real, or a reload?",
+ "caption": "Putin Ukraine war 2027: Britain's top military chief says Russia will hit harder, ceasefire or not. Real truce or a reload?",
+ "description": "Britain's Chief of the Defence Staff says Putin will highly likely step up attacks on Ukraine in 2027, and push more sabotage and drone attacks on Nato countries, days after agreeing a holiday ceasefire.\nI think the truce buys him time to restock. Is it real, or a reload?\nSource: Financial Times, Reuters, AFP.",
+ "hashtags": [
+  "putin",
+  "ukraine",
+  "russia",
+  "nato",
+  "war",
+  "ceasefire",
+  "worldnews"
+ ],
+ "visuals": [
+  {
+   "type": "person",
+   "name": "Vladimir Putin",
+   "at": "Putin"
+  }
+ ],
+ "punch": [
+  {
+   "at": "reload?",
+   "text": "RELOAD?"
+  },
+  {
+   "at": "restock,",
+   "text": "NOT PEACE"
+  }
+ ],
+ "intro": {
+  "top": "Britain's top general:",
+  "big": [
+   [
+    "PUTIN",
+    "white"
+   ],
+   [
+    "ESCALATES",
+    "red"
+   ]
+  ],
+  "sub": "Ceasefire or reload?",
+  "face": "Vladimir Putin",
+  "face_label": "Russia's president"
+ },
+ "beats": [
+  {
+   "cam": [
+    37.62,
+    55.75,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "Britain's",
+   "cam": [
+    -0.13,
+    51.51,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "London",
+     "sub": "UK defence chief"
+    }
+   ]
+  },
+  {
+   "at": "Knighton",
+   "cam": [
+    -0.13,
+    51.51,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "13 Dec 2026",
+    "headline": "Vladimir Putin ‘highly likely’ to intensify Ukraine attacks, says UK military chief",
+    "number": "2027",
+    "number_sub": "Putin escalates",
+    "label": "Defence chief"
+   }
+  },
+  {
+   "at": "intensify",
+   "cam": [
+    34,
+    52,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "More pressure"
+    }
+   ]
+  },
+  {
+   "at": "hybrid",
+   "cam": [
+    15,
+    54,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      -0.13,
+      51.51
+     ]
+    },
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      12.24,
+      51.42
+     ]
+    }
+   ],
+   "card": {
+    "source": "Reuters",
+    "date": "13 Dec 2026",
+    "headline": "Russia to Intensify Ukraine Attacks and Hybrid Warfare in 2027, UK Military Chief to Warn",
+    "number": "HYBRID",
+    "number_sub": "attacks on Nato",
+    "label": "JIC view"
+   }
+  },
+  {
+   "at": "Zircon",
+   "cam": [
+    37.62,
+    55.75,
+    3.5
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "card": {
+    "source": "AFP",
+    "date": "14 Dec 2026",
+    "headline": "Putin to expand hybrid attacks on Nato nations in 2027, says UK forces chief",
+    "number": "120",
+    "number_sub": "Zircon missiles",
+    "label": "This year"
+   }
+  },
+  {
+   "at": "Short-range",
+   "cam": [
+    33,
+    50,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "12 Dec 2026",
+    "headline": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+    "number": "29",
+    "number_sub": "killed in strikes",
+    "label": "Ukraine"
+   }
+  },
+  {
+   "at": "Leipzig",
+   "cam": [
+    12.24,
+    51.42,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      12.24,
+      51.42
+     ],
+     "label": "Leipzig airport",
+     "sub": "Drone attack attempt"
+    }
+   ]
+  },
+  {
+   "at": "certainly",
+   "cam": [
+    20,
+    55,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "card": {
+    "source": "AFP",
+    "date": "14 Dec 2026",
+    "headline": "Putin to expand hybrid attacks on Nato nations in 2027, says UK forces chief",
+    "number": "NO WAR",
+    "number_sub": "Russia wants, UK says",
+    "label": "The catch"
+   }
+  },
+  {
+   "at": "Trump",
+   "cam": [
+    -77.04,
+    38.89,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "11 Dec 2026",
+    "headline": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
+    "number": "3,404",
+    "number_sub": "prisoner swap",
+    "label": "The ceasefire"
+   }
+  },
+  {
+   "at": "ripples.",
+   "cam": [
+    37.62,
+    55.75,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "view": "Ceasefire = time to reload?"
+  },
+  {
+   "at": "budgets.",
+   "cam": [
+    -0.13,
+    51.51,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "UK: biggest defence rise since Cold War"
+  },
+  {
+   "at": "energy.",
+   "cam": [
+    20,
+    50,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "view": "Strikes on energy = higher bills"
+  },
+  {
+   "at": "view?",
+   "cam": [
+    37.62,
+    55.75,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "view": "Time to restock, not peace."
+  },
+  {
+   "at": "real,",
+   "cam": [
+    30,
+    52,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "face": "Vladimir Putin",
+   "question": "Ceasefire: real or a reload?"
+  }
+ ]
+}
