@@ -1,0 +1,463 @@
+{
+ "id": "34746ed6217e",
+ "source": "CNBC",
+ "headline": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
+ "summary": "The deal comes ahead of BP’s Strategy Day, where investors will look for clues on how CEO Meg O’Neill plans to invest the company’s Iran war windfall.",
+ "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
+ "format": "newsglobe",
+ "length": 60,
+ "opener": "statement",
+ "title_card": "BP just quit the North Sea after 60 years",
+ "hook_type": "name_number",
+ "analysis_type": "myth",
+ "script": "BP just quit the North Sea after sixty years. And the reason isn't the one you'd guess. BP agreed a three point six billion dollar deal to sell its North Sea production. The buyer is Serica Energy, a London-listed firm. The deal creates the biggest publicly owned company working in UK waters. Most people will read this as BP turning green. I don't buy that. The timing gives it away. This lands right before BP's Strategy Day. Investors want one answer from its boss, Meg O'Neill. How will she spend BP's Iran war windfall? So BP isn't leaving oil. It's leaving old British oil, and keeping the cash for somewhere else. Second myth: the North Sea isn't shutting down. Serica is buying production, so the rigs keep pumping under a new name. What really changes is who owns Britain's oil. Expect a loud row about Britain's energy plan this week. Now your money. BP sits inside almost every UK pension and FTSE tracker. If that windfall comes back as dividends and buybacks, your pension quietly wins. If it goes into risky projects abroad, that's a bet with your retirement. My guess? Shareholders get the cash first, and Britain gets the argument. Sixty years, three point six billion, and the oil still flows. So was BP right to walk away from Britain?",
+ "intro": {
+  "top": "BP",
+  "big": [
+   [
+    "$3.6BN",
+    "red"
+   ],
+   [
+    "EXIT",
+    "white"
+   ]
+  ],
+  "sub": "Out of the North Sea after 60 years",
+  "face": "Meg O'Neill",
+  "face_label": "BP's CEO"
+ },
+ "beats": [
+  {
+   "cam": [
+    -2.5,
+    55.5,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "face": "Meg O'Neill"
+  },
+  {
+   "at": "North",
+   "cam": [
+    0.5,
+    57.0,
+    4.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      1.0,
+      57.5
+     ],
+     "label": "North Sea",
+     "sub": "BP since the 1960s"
+    }
+   ]
+  },
+  {
+   "at": "agreed",
+   "cam": [
+    0.5,
+    57.0,
+    4.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "14 Dec 2026",
+    "headline": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
+    "number": "$3.6BN",
+    "number_sub": "North Sea sale",
+    "label": "The deal"
+   }
+  },
+  {
+   "at": "Serica",
+   "cam": [
+    -0.13,
+    51.51,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "Serica Energy",
+     "sub": "London-listed buyer"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      1.0,
+      57.5
+     ],
+     "to": [
+      -0.13,
+      51.51
+     ]
+    }
+   ]
+  },
+  {
+   "at": "creates",
+   "cam": [
+    -0.13,
+    51.51,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "14 Dec 2026",
+    "headline": "BP brings down curtain on six decades in North Sea with $3.6bn asset sale",
+    "number": "LARGEST",
+    "number_sub": "public firm in UK waters",
+    "label": "Serica"
+   }
+  },
+  {
+   "at": "Most",
+   "cam": [
+    -2.5,
+    54.5,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "red"
+    }
+   ],
+   "view": "This isn't BP going green."
+  },
+  {
+   "at": "Strategy",
+   "cam": [
+    -0.13,
+    51.51,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "face": "Meg O'Neill",
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "BP HQ",
+     "sub": "Strategy Day next"
+    }
+   ]
+  },
+  {
+   "at": "Iran",
+   "cam": [
+    45,
+    40,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "arcs": [
+    {
+     "from": [
+      53.7,
+      32.4
+     ],
+     "to": [
+      -0.13,
+      51.51
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      53.7,
+      32.4
+     ],
+     "label": "Iran war",
+     "sub": "BP's windfall"
+    }
+   ]
+  },
+  {
+   "at": "leaving",
+   "cam": [
+    10,
+    45,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "BP keeps oil. It drops old British oil."
+  },
+  {
+   "at": "pumping",
+   "cam": [
+    0.5,
+    57.0,
+    4.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      1.0,
+      57.5
+     ],
+     "label": "Same rigs",
+     "sub": "New owner"
+    }
+   ]
+  },
+  {
+   "at": "row",
+   "cam": [
+    -2.5,
+    54.5,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "14 Dec 2026",
+    "headline": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+    "number": "60 YRS",
+    "number_sub": "of BP in the North Sea",
+    "label": "Energy debate"
+   }
+  },
+  {
+   "at": "pension",
+   "cam": [
+    -0.13,
+    51.51,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "You",
+     "sub": "Pension + FTSE tracker"
+    }
+   ]
+  },
+  {
+   "at": "Shareholders",
+   "cam": [
+    -0.13,
+    51.51,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Shareholders get the cash first."
+  },
+  {
+   "at": "walk",
+   "cam": [
+    -2.5,
+    55.5,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "face": "Meg O'Neill",
+   "question": "Was BP right to leave the North Sea?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "BP",
+   "type": "entity",
+   "at": "BP"
+  },
+  {
+   "q": "North Sea oil platform",
+   "type": "thing",
+   "at": "North"
+  },
+  {
+   "q": "Serica Energy",
+   "type": "entity",
+   "at": "Serica"
+  },
+  {
+   "q": "Meg O'Neill",
+   "type": "person",
+   "at": "Meg"
+  },
+  {
+   "q": "London Stock Exchange",
+   "type": "place",
+   "at": "FTSE"
+  },
+  {
+   "q": "oil rig",
+   "type": "thing",
+   "at": "rigs"
+  }
+ ],
+ "data": [
+  {
+   "at": "three",
+   "kind": "big",
+   "title": "BP North Sea sale",
+   "items": [
+    {
+     "label": "deal value",
+     "display": "$3.6bn"
+    }
+   ]
+  },
+  {
+   "at": "sixty",
+   "kind": "big",
+   "title": "BP in the North Sea",
+   "items": [
+    {
+     "label": "years",
+     "display": "60+"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "green.",
+   "text": "NOT GREEN"
+  },
+  {
+   "at": "windfall?",
+   "text": "WAR CASH"
+  }
+ ],
+ "yt_title": "BP just sold its way out of the North Sea",
+ "caption": "BP North Sea exit: a $3.6bn sale ends 60 years of BP oil off Britain. Was BP right to walk away?",
+ "description": "BP is selling its North Sea production to Serica Energy for $3.6bn, ending more than 60 years there.\nThe rigs keep running, the real question is what BP does with its Iran war windfall. Good move or bad for Britain?",
+ "hashtags": [
+  "bp",
+  "northsea",
+  "oil",
+  "uk",
+  "serica",
+  "energy",
+  "business"
+ ]
+}
