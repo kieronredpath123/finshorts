@@ -1,0 +1,509 @@
+{
+ "source": "The Guardian",
+ "headline": "UK accuses Russia of launching major cyber-attack on energy sector",
+ "summary": "PM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSB How ‘FSB Centre 16’ has escalated Russian cyber-attacks against UK Russia launched a major cyber-attack on British energy systems, the UK has said, the first known strike of its kind against Britain by a state-sponsored hacking group linked to Russian intelligence. Andy Burnham said the U",
+ "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+ "format": "newsglobe",
+ "id": "b3df49464b51",
+ "title_card": "Why did Putin's spies hack Britain's energy?",
+ "yt_title": "Putin's spies hacked Britain's energy. Your bill is next",
+ "hook_type": "question",
+ "analysis_type": "ripple",
+ "script": "Vladimir Putin's spies just hit Britain's power grid. Not with missiles. With keyboards. And the real target isn't your lights. It's your bill. Britain says Russia launched a major cyber-attack on its energy systems this summer. It's the first known strike of its kind against Britain by a state hacking group. That group is linked to the FSB, Russia's security service. The government says Russia was almost certainly behind it. The damage was limited, and supply was never threatened. But in its words, the hostile intent was clear. Prime Minister Andy Burnham has promised a robust response. Think about Ukraine. There, Russia knocks out power stations so people shiver through winter. Strategists call the British version sub-threshold. Acts designed to create fear, without starting a war. Now follow the chain. First, energy firms must spend far more on defence. Most UK utilities haven't even started critical cyber defence work yet. Second, that cost lands on you, because utilities pass their costs to customers. Third, insurers price in the risk, and energy shares carry a quiet discount. Honestly? I think this was a test, not the main event. You probe a fence before you climb it. My prediction: Britain sanctions named FSB officers before spring. What would prove me wrong is silence. So was this a warning shot, or a dress rehearsal?",
+ "caption": "Russia cyber attack on UK energy: Britain says FSB-linked hackers hit its energy systems this summer. Warning shot or dress rehearsal?",
+ "description": "Britain says a hacking group linked to Russia's FSB launched a major cyber-attack on its energy systems this summer, the first known attack of its kind on the UK. The damage was limited, but the bill for defending the grid lands on all of us.\nI think it was a test run. Was it a warning shot or a dress rehearsal?",
+ "hashtags": [
+  "russia",
+  "cyberattack",
+  "uk",
+  "putin",
+  "energy",
+  "hackers",
+  "worldnews"
+ ],
+ "intro": {
+  "top": "Putin's spies",
+  "big": [
+   [
+    "HACKED",
+    "red"
+   ],
+   [
+    "UK ENERGY",
+    "white"
+   ]
+  ],
+  "sub": "Britain's power grid",
+  "face": "Vladimir Putin",
+  "face_label": "Russia's president"
+ },
+ "beats": [
+  {
+   "cam": [
+    37.62,
+    55.75,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "grid.",
+   "cam": [
+    -0.13,
+    51.51,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "UK power grid",
+     "sub": "Hit by hackers"
+    }
+   ]
+  },
+  {
+   "at": "keyboards.",
+   "cam": [
+    15,
+    54,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru",
+    "uk"
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      -0.13,
+      51.51
+     ]
+    }
+   ]
+  },
+  {
+   "at": "bill.",
+   "cam": [
+    -0.13,
+    51.51,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "The real target is your bill."
+  },
+  {
+   "at": "launched",
+   "cam": [
+    -0.13,
+    51.51,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "14 Dec 2026",
+    "headline": "UK accuses Russia of launching major cyber-attack on energy sector",
+    "number": "FIRST",
+    "number_sub": "attack of its kind",
+    "label": "Energy systems"
+   }
+  },
+  {
+   "at": "FSB,",
+   "cam": [
+    37.62,
+    55.75,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "pins": [
+    {
+     "ll": [
+      37.63,
+      55.76
+     ],
+     "label": "FSB",
+     "sub": "Russia's security service"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "14 Dec 2026",
+    "headline": "Russian spies attacked UK energy sector this summer, says Burnham",
+    "number": "FSB",
+    "number_sub": "state hacking group",
+    "label": "Linked to"
+   }
+  },
+  {
+   "at": "almost",
+   "cam": [
+    -0.13,
+    51.51,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "14 Dec 2026",
+    "headline": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+    "number": "LIMITED",
+    "number_sub": "supply not threatened",
+    "label": "The damage"
+   }
+  },
+  {
+   "at": "Burnham",
+   "cam": [
+    -0.13,
+    51.5,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.1276,
+      51.5034
+     ],
+     "label": "Downing Street",
+     "sub": "Robust response"
+    }
+   ]
+  },
+  {
+   "at": "Ukraine.",
+   "cam": [
+    30.52,
+    50.45,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "14 Dec 2026",
+    "headline": "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
+    "number": "BLACKOUTS",
+    "number_sub": "Russia's war tactic",
+    "label": "Ukraine"
+   }
+  },
+  {
+   "at": "sub-threshold.",
+   "cam": [
+    15,
+    54,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "red"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru",
+    "uk"
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      -0.13,
+      51.51
+     ]
+    }
+   ],
+   "view": "Fear, without starting a war."
+  },
+  {
+   "at": "chain.",
+   "cam": [
+    -0.13,
+    51.51,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "Step 1",
+     "sub": "Energy firms pay up"
+    }
+   ]
+  },
+  {
+   "at": "Most",
+   "cam": [
+    -0.13,
+    51.51,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "14 Dec 2026",
+    "headline": "Most UK utilities yet to start critical cyber defence work",
+    "number": "NOT STARTED",
+    "number_sub": "cyber defence work",
+    "label": "UK utilities"
+   }
+  },
+  {
+   "at": "Second,",
+   "cam": [
+    -1.5,
+    52.5,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Their defence bill becomes yours."
+  },
+  {
+   "at": "insurers",
+   "cam": [
+    -0.09,
+    51.51,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.09,
+      51.513
+     ],
+     "label": "City of London",
+     "sub": "Energy shares discounted"
+    }
+   ]
+  },
+  {
+   "at": "Honestly?",
+   "cam": [
+    37.62,
+    55.75,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "view": "A test, not the main event."
+  },
+  {
+   "at": "prediction:",
+   "cam": [
+    15,
+    54,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "uk",
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.13,
+      51.51
+     ],
+     "to": [
+      37.62,
+      55.75
+     ]
+    }
+   ],
+   "view": "FSB sanctions before spring."
+  },
+  {
+   "at": "warning",
+   "cam": [
+    20,
+    52,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru",
+    "uk"
+   ],
+   "face": "Vladimir Putin",
+   "question": "Warning shot or dress rehearsal?"
+  }
+ ],
+ "photos": {
+  "Vladimir Putin": [
+   "Vladimir Putin 17-11-2021 (cropped).jpg",
+   "Vladimir Putin (2020-02-20).jpg"
+  ]
+ }
+}
