@@ -4802,7 +4802,18 @@
       "youtube"
     ],
     "request_id": "cc620cc89e72408b850247340df31c45",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "JRjvTpp9C_o",
+        "post_url": "https://www.youtube.com/watch?v=JRjvTpp9C_o",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-14T08:15:05.069Z"
+      }
+    ],
+    "checked_at": "2026-12-14T09:12:43+00:00"
   }
 }
