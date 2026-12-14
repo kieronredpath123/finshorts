@@ -1,0 +1,440 @@
+{
+ "id": "d62b67d03757",
+ "source": "CNBC",
+ "headline": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+ "summary": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.",
+ "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+ "format": "newsglobe",
+ "title_card": "Does Mark Zuckerberg really understand AI?",
+ "yt_title": "Zuckerberg doesn't get AI, says Anthropic's boss",
+ "hook_type": "you",
+ "analysis_type": "prediction",
+ "script": "Mark Zuckerberg just got told he doesn't understand AI. And your pension is betting he does. The man saying it builds AI for a living. Anthropic's boss, Dario Amodei, calls the technology unpredictable. He says industry leaders need to be deeply concerned. Then he named names. People in chips and software, like Zuckerberg and Jensen Huang, don't understand the nature of these systems, he says. That's a brutal thing to say about the people spending the most. And the money behind them is enormous. Deals borrowing against AI chips have now passed two hundred billion dollars. Lenders could be exposed if those chips lose value fast. Meanwhile, Wall Street banks are forecasting double-digit gains for US stocks in twenty twenty seven. They say the tech sell-off has run its course. Here's the problem for you. A global tracker fund is heavy in the same giant tech names. Honestly? If the builders are worried, I think that confidence looks thin. My prediction? Safety becomes the next big cost line. By the summer, I expect louder talk of AI rules, starting at this G20, and softer spending promises. Microsoft's president is already urging Congress to move faster on safeguards. I'm wrong if we get another year of record AI budgets and no new rules. So does Zuckerberg really understand AI? Your pension is betting yes. Who's right, Amodei or the spenders?",
+ "caption": "Mark Zuckerberg AI warning: Anthropic boss Dario Amodei says big tech bosses don't understand AI. Your pension is betting they do.",
+ "description": "Anthropic's Dario Amodei says AI is unpredictable and that people like Zuckerberg and Jensen Huang don't understand what they're building.\nMeanwhile $200bn has been borrowed against AI chips and the banks still see big gains next year. Who do you believe, Amodei or the spenders?",
+ "hashtags": [
+  "zuckerberg",
+  "anthropic",
+  "ai",
+  "darioamodei",
+  "meta",
+  "tech",
+  "stocks"
+ ],
+ "visuals": [
+  {
+   "type": "person",
+   "q": "Mark Zuckerberg",
+   "at": "Zuckerberg"
+  },
+  {
+   "type": "person",
+   "q": "Dario Amodei",
+   "at": "Amodei,"
+  },
+  {
+   "type": "entity",
+   "q": "Microsoft",
+   "at": "Microsoft's"
+  }
+ ],
+ "punch": [
+  {
+   "at": "brutal",
+   "text": "BRUTAL."
+  },
+  {
+   "at": "thin.",
+   "text": "THIN."
+  }
+ ],
+ "intro": {
+  "top": "Mark Zuckerberg",
+  "big": [
+   [
+    "DOESN'T GET",
+    "white"
+   ],
+   [
+    "AI?",
+    "red"
+   ]
+  ],
+  "sub": "Says Anthropic's boss",
+  "face": "Mark Zuckerberg",
+  "face_label": "Meta CEO"
+ },
+ "beats": [
+  {
+   "cam": [
+    -122.15,
+    37.48,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Mark Zuckerberg",
+   "pins": [
+    {
+     "ll": [
+      -122.15,
+      37.48
+     ],
+     "label": "Meta HQ",
+     "sub": "Menlo Park"
+    }
+   ]
+  },
+  {
+   "at": "pension",
+   "cam": [
+    -122.15,
+    37.48,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Your pension is betting he does."
+  },
+  {
+   "at": "builds",
+   "cam": [
+    -122.42,
+    37.77,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Dario Amodei",
+   "pins": [
+    {
+     "ll": [
+      -122.42,
+      37.77
+     ],
+     "label": "Anthropic",
+     "sub": "San Francisco"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.42,
+      37.77
+     ],
+     "to": [
+      -122.15,
+      37.48
+     ]
+    }
+   ]
+  },
+  {
+   "at": "unpredictable.",
+   "cam": [
+    -122.42,
+    37.77,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "13 Dec 2026",
+    "headline": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+    "photo": "Dario Amodei",
+    "label": "Anthropic CEO"
+   }
+  },
+  {
+   "at": "names.",
+   "cam": [
+    -122.15,
+    37.48,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Mark Zuckerberg",
+   "card": {
+    "source": "CNBC",
+    "date": "13 Dec 2026",
+    "headline": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+    "photo": "Mark Zuckerberg",
+    "label": "Named"
+   }
+  },
+  {
+   "at": "spending",
+   "cam": [
+    -98,
+    39,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "The loudest warning comes from inside AI."
+  },
+  {
+   "at": "borrowing",
+   "cam": [
+    -74.01,
+    40.71,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Wall Street",
+     "sub": "AI chip lenders"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "14 Dec 2026",
+    "headline": "Chip-backed AI debt deals surpass $200bn",
+    "number": "$200BN",
+    "number_sub": "borrowed against AI chips",
+    "label": "AI debt"
+   }
+  },
+  {
+   "at": "Lenders",
+   "cam": [
+    -74.01,
+    40.71,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "If chips lose value, lenders get hurt."
+  },
+  {
+   "at": "Wall",
+   "cam": [
+    -74.01,
+    40.71,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "14 Dec 2026",
+    "headline": "US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks",
+    "number": "2027",
+    "number_sub": "double-digit gains forecast",
+    "label": "Wall Street banks"
+   }
+  },
+  {
+   "at": "problem",
+   "cam": [
+    -98,
+    39,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Your tracker fund owns the same bet."
+  },
+  {
+   "at": "prediction?",
+   "cam": [
+    -98,
+    39,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Safety becomes AI's next big cost."
+  },
+  {
+   "at": "G20,",
+   "cam": [
+    -80.19,
+    25.76,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -80.19,
+      25.76
+     ],
+     "label": "G20 summit",
+     "sub": "Miami, Florida"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "14 Dec 2026",
+    "headline": "Oracle and Anthropic divide the tech trade",
+    "logo": "Anthropic",
+    "label": "AI trade split"
+   }
+  },
+  {
+   "at": "Microsoft's",
+   "cam": [
+    -77.04,
+    38.89,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.89
+     ],
+     "label": "US Congress",
+     "sub": "Urged to move faster"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "14 Dec 2026",
+    "headline": "Microsoft president warns lack of public trust could hold back AI innovation",
+    "logo": "Microsoft",
+    "label": "AI safeguards"
+   }
+  },
+  {
+   "at": "wrong",
+   "cam": [
+    -98,
+    39,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Record AI budgets, no new rules."
+  },
+  {
+   "at": "Who's",
+   "cam": [
+    -110,
+    38,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Mark Zuckerberg",
+   "question": "Amodei or the spenders?"
+  }
+ ]
+}
