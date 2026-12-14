@@ -1,0 +1,614 @@
+{
+ "id": "96c209a936a3",
+ "source": "CNBC",
+ "headline": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+ "summary": "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.",
+ "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+ "format": "newsglobe",
+ "title_card": "Why isn't oil panicking over Trump's Iran offensive talk?",
+ "yt_title": "Trump talks Iran offensive. Why is oil so calm?",
+ "hook_type": "consequence",
+ "analysis_type": "history",
+ "script": "Donald Trump just floated going on the offensive against Iran. And oil traders barely blinked, for a reason worth knowing. His words were blunt: finish it all up. The war is now in its tenth month. Its next phase is tangled up in America's annual defence bill fight. Then came the Strait of Hormuz. Iran's Revolutionary Guard navy claims five oil tankers hit mines and caught fire. It says that happened despite American military escorts. Washington disputes the claim. So why so calm? Because the Gulf's biggest producers are pumping anyway. OPEC says Saudi Arabia, the UAE and Iraq are back at prewar output. In the late nineteen eighties, the Tanker War hit this same Gulf. America escorted tankers then too, and one of the first convoys struck a mine. Shipping kept moving, and oil stayed surprisingly cheap through most of it. Is this time different? I think the market is pricing the barrels, not the threat. Supply is back, so fear gets a discount. But offensive talk from the White House is a new ingredient. If the escorts turn into strikes, that discount can vanish fast. You'd feel it at the pump first, then in flights and the weekly shop. Your pension tracker holds both sides of this bet: oil majors and airlines. So is Trump's offensive talk a budget bargaining chip, or the real next phase?",
+ "intro": {
+  "top": "Trump floats an",
+  "big": [
+   [
+    "IRAN",
+    "white"
+   ],
+   [
+    "OFFENSIVE",
+    "red"
+   ]
+  ],
+  "sub": "War in its 10th month",
+  "face": "Donald Trump",
+  "face_label": "US president"
+ },
+ "quotes": [
+  {
+   "at": "blunt:",
+   "name": "Donald Trump",
+   "platform": "statement",
+   "text": "Finish it all up"
+  }
+ ],
+ "punch": [
+  {
+   "at": "calm?",
+   "text": "WHY SO CALM?"
+  },
+  {
+   "at": "pump",
+   "text": "YOUR PETROL"
+  }
+ ],
+ "data": [
+  {
+   "at": "five",
+   "kind": "big",
+   "title": "Tankers Iran claims hit",
+   "items": [
+    {
+     "label": "US disputes it",
+     "display": "5"
+    }
+   ]
+  },
+  {
+   "at": "prewar",
+   "kind": "big",
+   "title": "Saudi, UAE, Iraq output",
+   "items": [
+    {
+     "label": "back to",
+     "display": "PREWAR"
+    }
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    -77.04,
+    38.89,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "offensive",
+   "cam": [
+    51.39,
+    32.0,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.89
+     ],
+     "to": [
+      51.39,
+      35.69
+     ]
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "14 Dec 2026",
+    "headline": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+    "photo": "Donald Trump",
+    "label": "Offensive talk"
+   }
+  },
+  {
+   "at": "traders",
+   "cam": [
+    30,
+    35,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.3,
+      26.6
+     ],
+     "label": "Oil",
+     "sub": "Barely moved"
+    }
+   ],
+   "view": "Oil isn't scared. Yet."
+  },
+  {
+   "at": "tenth",
+   "cam": [
+    51.39,
+    32.0,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "14 Dec 2026",
+    "headline": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+    "number": "TENTH",
+    "number_sub": "month of war",
+    "label": "Still going"
+   }
+  },
+  {
+   "at": "defence",
+   "cam": [
+    -77.04,
+    38.89,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.89
+     ],
+     "label": "Capitol",
+     "sub": "Defence bill fight"
+    }
+   ]
+  },
+  {
+   "at": "Strait",
+   "cam": [
+    56.3,
+    26.6,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Oman",
+     "fill": "blue"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.3,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "Oil chokepoint"
+    }
+   ]
+  },
+  {
+   "at": "Revolutionary",
+   "cam": [
+    56.3,
+    26.6,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.3,
+      26.6
+     ],
+     "label": "Mines claimed",
+     "sub": "Iran's version"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "13 Dec 2026",
+    "headline": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
+    "number": "FIVE",
+    "number_sub": "tankers claimed hit",
+    "label": "Iran's claim"
+   }
+  },
+  {
+   "at": "escorts.",
+   "cam": [
+    56.0,
+    26.0,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      58.6,
+      24.5
+     ],
+     "to": [
+      53.0,
+      26.8
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      58.6,
+      24.5
+     ],
+     "label": "US escorts",
+     "sub": "Through the strait",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "disputes",
+   "cam": [
+    -77.04,
+    38.89,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "13 Dec 2026",
+    "headline": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
+    "number": "DISPUTED",
+    "number_sub": "by the US",
+    "label": "Washington"
+   }
+  },
+  {
+   "at": "producers",
+   "cam": [
+    48.0,
+    27.0,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    },
+    {
+     "name": "Iraq",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      46.7,
+      24.7
+     ],
+     "label": "Saudi Arabia",
+     "sub": "Pumping",
+     "side": "left"
+    },
+    {
+     "ll": [
+      44.36,
+      33.31
+     ],
+     "label": "Iraq",
+     "sub": "Pumping",
+     "side": "left"
+    },
+    {
+     "ll": [
+      54.37,
+      24.45
+     ],
+     "label": "UAE",
+     "sub": "Pumping"
+    }
+   ]
+  },
+  {
+   "at": "OPEC",
+   "cam": [
+    48.0,
+    27.0,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    },
+    {
+     "name": "Iraq",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "14 Dec 2026",
+    "headline": "Biggest Middle Eastern oil producers lift output to prewar levels, says Opec",
+    "number": "PREWAR",
+    "number_sub": "output again",
+    "label": "Saudi, UAE, Iraq"
+   }
+  },
+  {
+   "at": "nineteen",
+   "cam": [
+    50.0,
+    28.0,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Iraq",
+     "fill": "gold"
+    },
+    {
+     "name": "Kuwait",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      47.98,
+      29.37
+     ],
+     "label": "Tanker War",
+     "sub": "Late 1980s"
+    }
+   ]
+  },
+  {
+   "at": "surprisingly",
+   "cam": [
+    50.0,
+    28.0,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "view": "Last time, oil shrugged it off."
+  },
+  {
+   "at": "pricing",
+   "cam": [
+    48.0,
+    27.0,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    },
+    {
+     "name": "Iraq",
+     "fill": "gold"
+    }
+   ],
+   "view": "Pricing the barrels, not the threat."
+  },
+  {
+   "at": "White",
+   "cam": [
+    -77.04,
+    38.89,
+    3.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "view": "Escorts to strikes = discount gone."
+  },
+  {
+   "at": "pump",
+   "cam": [
+    -0.13,
+    51.51,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "Your bills",
+     "sub": "Petrol, flights, food"
+    }
+   ]
+  },
+  {
+   "at": "bargaining",
+   "cam": [
+    10,
+    35,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "question": "Bargaining chip or real next phase?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "defence"
+  },
+  {
+   "q": "Strait of Hormuz",
+   "type": "place",
+   "at": "Strait"
+  },
+  {
+   "q": "oil tanker",
+   "type": "thing",
+   "at": "tankers"
+  },
+  {
+   "q": "OPEC",
+   "type": "entity",
+   "at": "OPEC"
+  },
+  {
+   "q": "oil tanker convoy",
+   "type": "thing",
+   "at": "convoys"
+  },
+  {
+   "q": "petrol pump",
+   "type": "thing",
+   "at": "pump"
+  },
+  {
+   "q": "airliner",
+   "type": "thing",
+   "at": "airlines."
+  }
+ ],
+ "caption": "Trump Iran war: he says the US could go on the offensive, yet oil barely moved. Here's why the Gulf isn't panicking.",
+ "description": "Trump says the US could go on the offensive against Iran, and Iran claims five tankers hit mines in Hormuz (the US disputes it). Oil still barely flinched because Saudi, UAE and Iraq are pumping at prewar levels.\nIs the offensive talk a budget bargaining chip or the real next phase?",
+ "hashtags": [
+  "trump",
+  "iran",
+  "straitofhormuz",
+  "oil",
+  "opec",
+  "worldnews",
+  "oilprice"
+ ]
+}
