@@ -1,58 +1,39 @@
-# Strategy notes (rewritten 7 Dec 2026 from the 6 Dec 23:08 UTC data; next rewrite Monday 14 Dec)
-Week 30 Nov-6 Dec: YouTube +71% (avg 172 vs 103 per video), globe 249 avg (n=22) vs 189 standard all-time, 56 explainer.
-TikTok views +75% but median still ~200, average watch ~9s, 1 new follower all week.
-
-## Update 11 Dec (Kieron OK'd; videos posted 4-10 Dec, views at ~2 days)
-- YouTube avg 243 vs 113 per video (+115%), subs +8. What-if globe videos 842 avg vs 207 for the rest; Putin leads
-  the top 6. Trump-led globe videos 218 vs 244: no edge, so don't force Trump just to fill the quota.
-- TikTok median flat at ~200. The only breakout (Bessent/Iran depression, 4,096) got 96% of its views from
-  TikTok SEARCH, not For You. So every TikTok `caption` and the first 4 `hashtags` must carry the plain words
-  people type into search (see "TikTok search words" below).
+# Strategy notes (rewritten 14 Dec 2026 from the 14 Dec 06:59 UTC data; next rewrite Monday 21 Dec)
+Week 7-13 Dec: YouTube avg 346 vs 178 per video (+94%), subs +8. TikTok median flat ~197, but search captions gave 3 breakouts, followers +9.
 
 ## YouTube slots: lean into
-- FIRST CHOICE every YouTube slot: a Putin/war/nuclear/Nato story told as a what-if globe video, when a real
-  candidate carries it. Aim for 2 a day (one at 15:00, one at 18:00 or 22:00).
-- Geopolitical "what if" angle when a real story carries the stakes (nuclear, war, World War 3, Taiwan, where
-  you'd be safe): Sarov 1,004 and WW3 685, the week's #1 and #3. Aim for one a day, in 15:00 or 22:00 (260/230
-  avg). Facts from the headline/summary only; the what-if lives in the view beats, as analysis, never as news.
-- Putin, war and energy: Putin videos average ~400 (n=4); tie the war to oil, gas or diesel prices.
-- Trump plus a big name in a fight: Trump shields Huang 755, Trump/Xi/Putin 1,172. Trump anchor rules unchanged
-  (about 1 in 3, never two in a row, max 3 in any 8, neutral, about money).
-- Musk and Buffett on giant money moves or fights (Buffett $158bn 415), not product news.
+- FIRST CHOICE every slot: war/geopolitics with a money angle when a real candidate carries it (Putin, Ukraine, Nato,
+  Iran, Europe defence, China/Taiwan). 20 such videos averaged 467 vs 186 for 15 business/tech ones.
+- Putin-led: 620 avg (n=6): $900bn war bill 1,015, nuclear threat 604, drones vs Nato 553.
+- Trump inside a war story: US troops in Europe 744, Putin ceasefire 744, Iran/Hormuz oil 586 and 579.
+  Trump anchor rules unchanged (about 1 in 3, never two in a row, max 3 in any 8, neutral, about money).
+- What-if framing when the stakes are real (Hormuz what-if 586; Sarov 1,004 last fortnight). Topic matters more than wording.
 - yt_title = mega name first + what happened + a sharp consequence.
 
 ## YouTube slots: avoid
-- Second-tier names: Altman 16/37, Saylor 150, Zuckerberg, Ellison, Dangote. Send them to TikTok-only slots.
-- Dry policy with no mega face: ECB/Meloni 16, hemp 21, power-bill law 25, Trump/Modi 35.
-- Crypto prices and Trump meme coin stories.
-- Nvidia/Huang daily: 8+ Huang videos again this week, later ones 46-134. Max 2 of any 8 (check.py enforces).
-- Repeats: a second video on a posted story (Xi/Kim again: 0) or a topic rerun within 2 weeks (Musk election again: 46).
+- Business/tech with no war or fight: Netflix World Cup 18, wind farms 21, Microsoft AI 56, Bezos rockets 150. Max 1 a day.
+- Nvidia/Jensen Huang on either platform this week (6 YouTube videos averaged 251; overused three weeks running).
+- Fed/rates and dry policy: Trump vs Fed 119. Second-tier names: send to TikTok-only slots or skip.
+- Repeats: a second video on a posted story, or a topic rerun within 2 weeks.
 
-## TikTok-only slots: lean into (judge on average watch). All videos: most dramatic fact first, a number by second 3
-- Drama you can picture: spies, leaks, hacks, attacks, hostages. Macron fake call/MI6 18s, Deutsche Bank leak
-  13s (615 views), Ukraine hits warship 14s, Pakistan mine hostages 333 in 5 hours.
-- Your job, your shopping: Microsoft pays 60,000 to leave 606, Trump diesel deal and groceries 12s.
-- Giant company vs giant company: Amazon vs Microsoft Office 18s (44% watched, best ever), OpenAI vs Apple 12s.
-- Musk and Buffett: Musk wants Huang back 700 (top TikTok), Buffett 11s holds and 2 of our few followers.
+## TikTok: search is the engine (all TikToks)
+- Since 11 Dec, median search share 68% (was 4%); 3 of 10 videos passed 500 (1 of 50 before).
+- Breakouts = named country/person + scary event people type in: Serbia blast 1,698 (99% search), Australia hack 1,195 (85%),
+  Bill Gates cyberattacks 525 (65%), Bessent Iran depression 4,105 (96%).
+- `caption` opens with the plain search words (country/person + event: "Serbia explosion", "Australia cyber attack",
+  "Iran oil", "layoffs"), common spelling (Zelensky). No wordplay in the first 6 words.
+- First 4 `hashtags` = those same search words, not generic tags.
+- TikTok-only slots: pick breaking incidents (blasts, hacks, attacks, war moves, oil shocks, layoffs) over market mechanics.
+- Search hits also hold: 13-14s average watch vs ~8s typical. Most dramatic fact first, a number by second 3.
 
-## TikTok search words (all TikToks, from 11 Dec)
-- `caption` opens with the searchable subject in plain words: the country/person + the event, e.g. "Iran just shut
-  the whole country down", "Putin's nuclear city explosion", "Microsoft layoffs". No wordplay in the first 6 words.
-- Name the trending search term people would actually type (country, leader, company, "recession", "layoffs",
-  "oil price", "war"), spelled the common way (Zelensky, not Zelenskyy).
-- First 4 `hashtags` = those same search words (e.g. iran, scottbessent, oil, recession), not generic tags.
-- Prefer candidates on topics people are actively searching today (breaking war/sanctions/crash/layoff news).
-
-## TikTok-only slots: avoid
-- Abstract market mechanics: rates, IPOs, funding rounds, share structures. Fed rates 3s, Hassabis 3s,
-  Anthropic ownership 2s, SoftBank 2s.
-- Crypto/meme coin price stories (meme coin gala 25 views, 2s).
+## TikTok: avoid
+- Abstract market mechanics: rates, truces, budgets, IPOs. Fed email 2 views, China truce 6, Japan $411bn 9.
+- Crypto/meme coin price stories.
 
 ## Experiments this week
-- TikTok search wording (from 11 Dec): judge Fri 18 Dec on Search share of views and median views vs ~200.
-- YouTube Putin/what-if push (from 11 Dec): judge Fri 18 Dec on avg views per video vs 243.
-- TikTok 40s vs 60s+ test until 19 Dec (follow `run.py plan`): 40s avg watch 18% vs 13%, views level.
-- What-if YouTube steer: judge Monday 14 Dec on what-if vs other globe videos (now ~845 vs ~140, n=2; need 4+).
-- Sunday week in review: first one held 15s (22%) on TikTok with 1 follower; judge after 3.
-- TikTok topic steer: judge on average watch (~9s now) and new followers (1 this week); first-3s fix is PR #45.
+- TikTok search picks: judge Fri 18 Dec on search share (68% now) and videos over 500 (3 of 10 now).
+- YouTube war-first: judge Mon 21 Dec on avg views per video vs 346.
+- TikTok 5 a day (22:00 dropped): 7 of 28 got under 50 views this week; judge Thu 17 Dec.
+- TikTok 40s vs 60s+ test until 19 Dec (follow `run.py plan`): medians level (193 vs 198).
+- Sunday week in review: judge after 3.
 - Every video is newsglobe (Kieron); split screen, explainer, whiteboard and ASMR are STOPPED.
