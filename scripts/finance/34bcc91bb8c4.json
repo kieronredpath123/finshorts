@@ -1,0 +1,391 @@
+{
+ "id": "34bcc91bb8c4",
+ "source": "TechCrunch",
+ "headline": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+ "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+ "format": "newsglobe",
+ "opener": "statement",
+ "length": 40,
+ "title_card": "Microsoft dumped Larry Ellison and he's laughing",
+ "hook_type": "consequence",
+ "analysis_type": "follow_money",
+ "script": "Larry Ellison just got dumped by Microsoft. And he's laughing. Microsoft wound down a contract to rent Oracle's cloud. Oracle says it sold those abandoned chips immediately at a profit. Then it said its OpenAI project finished early, and revenue beat forecasts. Follow the money. Microsoft frees up cash. Oracle swaps one giant customer for another. OpenAI becomes the customer Oracle can't afford to lose. That's the catch. Investors already ask if Ellison is betting the house on OpenAI. It rhymes with the dot-com bust, when firms built networks for customers who never came. Your tracker fund holds Oracle and Microsoft, so you're in this bet too. Honestly? I think Oracle wins this round. But if OpenAI slows its spending, that laugh stops fast. So who really won the breakup, Microsoft or Ellison?",
+ "intro": {
+  "top": "Oracle vs Microsoft",
+  "big": [
+   [
+    "DUMPED",
+    "red"
+   ],
+   [
+    "& RESOLD",
+    "white"
+   ]
+  ],
+  "sub": "Microsoft walked away from Oracle's cloud",
+  "face": "Larry Ellison",
+  "face_label": "Oracle's founder"
+ },
+ "beats": [
+  {
+   "cam": [
+    -98.0,
+    38.0,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Larry Ellison"
+  },
+  {
+   "at": "Microsoft.",
+   "cam": [
+    -120.5,
+    47.4,
+    7.0
+   ],
+   "areas": [
+    {
+     "name": "Washington",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.12,
+      47.64
+     ],
+     "label": "Microsoft",
+     "sub": "Redmond, Washington"
+    }
+   ]
+  },
+  {
+   "at": "wound",
+   "cam": [
+    -110.0,
+    39.0,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Washington",
+     "fill": "red"
+    },
+    {
+     "name": "Texas",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.12,
+      47.64
+     ],
+     "label": "Microsoft",
+     "sub": "Contract wound down"
+    },
+    {
+     "ll": [
+      -97.74,
+      30.27
+     ],
+     "label": "Oracle",
+     "sub": "Austin, Texas",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.12,
+      47.64
+     ],
+     "to": [
+      -97.74,
+      30.27
+     ]
+    }
+   ]
+  },
+  {
+   "at": "sold",
+   "cam": [
+    -99.0,
+    31.0,
+    7.0
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "TechCrunch",
+    "date": "15 Dec 2026",
+    "headline": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+    "logo": "Oracle",
+    "label": "Resold straight away"
+   }
+  },
+  {
+   "at": "OpenAI",
+   "cam": [
+    -119.5,
+    37.0,
+    7.0
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.42,
+      37.77
+     ],
+     "label": "OpenAI",
+     "sub": "San Francisco"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -97.74,
+      30.27
+     ],
+     "to": [
+      -122.42,
+      37.77
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "14 Dec 2026",
+    "headline": "Oracle says it completed OpenAI project early, boosting investor outlook",
+    "logo": "OpenAI",
+    "label": "Revenue beat forecasts"
+   }
+  },
+  {
+   "at": "Follow",
+   "cam": [
+    -98.0,
+    38.0,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Washington",
+     "fill": "red"
+    },
+    {
+     "name": "Texas",
+     "fill": "blue"
+    },
+    {
+     "name": "California",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.12,
+      47.64
+     ],
+     "to": [
+      -97.74,
+      30.27
+     ]
+    },
+    {
+     "from": [
+      -97.74,
+      30.27
+     ],
+     "to": [
+      -122.42,
+      37.77
+     ]
+    }
+   ],
+   "view": "Oracle swapped one giant for another."
+  },
+  {
+   "at": "Investors",
+   "cam": [
+    -99.0,
+    31.0,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Larry Ellison",
+   "card": {
+    "source": "The Economist",
+    "date": "15 Dec 2026",
+    "headline": "Is Oracle betting the house on OpenAI?",
+    "photo": "Larry Ellison",
+    "label": "Investors worry"
+   }
+  },
+  {
+   "at": "tracker",
+   "cam": [
+    -45.0,
+    45.0,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -74.01,
+      40.71
+     ],
+     "to": [
+      -0.13,
+      51.51
+     ]
+    }
+   ],
+   "view": "Your pension is in this bet too."
+  },
+  {
+   "at": "Honestly?",
+   "cam": [
+    -110.0,
+    38.0,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "blue"
+    },
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "view": "Oracle wins this round. OpenAI decides the next."
+  },
+  {
+   "at": "who",
+   "cam": [
+    -98.0,
+    38.0,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Larry Ellison",
+   "question": "Who won the breakup: Microsoft or Ellison?"
+  }
+ ],
+ "punch": [
+  {
+   "at": "catch.",
+   "text": "THE CATCH"
+  },
+  {
+   "at": "fast.",
+   "text": "STOPS FAST"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Larry Ellison",
+   "type": "person",
+   "at": "Larry"
+  },
+  {
+   "q": "Microsoft",
+   "type": "entity",
+   "at": "Microsoft."
+  },
+  {
+   "q": "Oracle",
+   "type": "entity",
+   "at": "Oracle's"
+  },
+  {
+   "q": "Nvidia GPU",
+   "type": "thing",
+   "at": "chips"
+  },
+  {
+   "q": "OpenAI",
+   "type": "entity",
+   "at": "OpenAI"
+  },
+  {
+   "q": "data center servers",
+   "type": "thing",
+   "at": "networks"
+  }
+ ],
+ "yt_title": "Microsoft dumped Oracle and Larry Ellison didn't flinch",
+ "caption": "Oracle Microsoft contract is over, and Larry Ellison says Oracle resold the chips straight away. Who really won this one?",
+ "description": "Microsoft wound down a big Oracle cloud contract, and Oracle says it resold the freed-up chips straight away.\nThe bit I'd watch is how much now rides on OpenAI. Who came out ahead, Microsoft or Ellison?",
+ "hashtags": [
+  "oracle",
+  "microsoft",
+  "larryellison",
+  "openai",
+  "ai",
+  "stocks",
+  "tech"
+ ]
+}
