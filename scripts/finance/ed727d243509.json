@@ -1,0 +1,482 @@
+{
+ "id": "ed727d243509",
+ "source": "FT",
+ "headline": "Biggest Middle Eastern oil producers lift output to prewar levels, says Opec",
+ "summary": "Saudi Arabia, UAE and Iraq have raised production despite continued attacks on shipping",
+ "url": "https://www.ft.com/content/b2d8c075-6bcd-4dce-ae3f-0cd249a975e1?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "title_card": "Why is Saudi Arabia's oil comeback good for your mortgage?",
+ "yt_title": "Saudi Arabia just opened the oil taps. Watch UK mortgages",
+ "hook_type": "you",
+ "analysis_type": "ripple",
+ "caption": "Saudi Arabia oil output is back to prewar levels and UK borrowing just fell under 5%. The tankers are still being hit though.",
+ "description": "Opec says Saudi Arabia, the UAE and Iraq are pumping at prewar levels again, even with ships still getting attacked.\nCheaper oil just helped push UK 10-year borrowing under 5%, which is what fixed mortgages get priced off. Smart move by the Gulf or too early?",
+ "hashtags": [
+  "saudiarabia",
+  "oil",
+  "opec",
+  "mortgage",
+  "iran",
+  "uk",
+  "worldnews",
+  "economy"
+ ],
+ "intro": {
+  "top": "Mohammed bin Salman",
+  "big": [
+   [
+    "OIL",
+    "red"
+   ],
+   [
+    "IS BACK",
+    "white"
+   ]
+  ],
+  "sub": "Saudi Arabia's crown prince",
+  "face": "Mohammed bin Salman",
+  "face_label": "Prewar output again"
+ },
+ "beats": [
+  {
+   "cam": [
+    46.7,
+    24.7,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    }
+   ],
+   "face": "Mohammed bin Salman",
+   "pins": [
+    {
+     "ll": [
+      46.7,
+      24.7
+     ],
+     "label": "Riyadh",
+     "sub": "Saudi Arabia"
+    }
+   ]
+  },
+  {
+   "at": "mortgage",
+   "cam": [
+    -2.5,
+    53.5,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "Your mortgage",
+     "sub": "London, UK"
+    }
+   ]
+  },
+  {
+   "at": "Opec",
+   "cam": [
+    50.5,
+    26.0,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    },
+    {
+     "name": "Iraq",
+     "fill": "gold"
+    }
+   ],
+   "face": "Mohammed bin Salman",
+   "card": {
+    "source": "FT",
+    "date": "14 Dec 2026",
+    "headline": "Biggest Middle Eastern oil producers lift output to prewar levels, says Opec",
+    "photo": "Mohammed bin Salman",
+    "label": "Saudi Arabia's crown prince"
+   }
+  },
+  {
+   "at": "Saudi",
+   "cam": [
+    50.5,
+    26.0,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    },
+    {
+     "name": "Iraq",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      46.7,
+      24.7
+     ],
+     "label": "Saudi Arabia",
+     "sub": "Output back up"
+    },
+    {
+     "ll": [
+      54.37,
+      24.45
+     ],
+     "label": "UAE",
+     "sub": "Output back up",
+     "side": "left"
+    },
+    {
+     "ll": [
+      44.36,
+      33.31
+     ],
+     "label": "Iraq",
+     "sub": "Output back up"
+    }
+   ]
+  },
+  {
+   "at": "shipping.",
+   "cam": [
+    56.3,
+    26.6,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.3,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "Attacks on shipping"
+    }
+   ]
+  },
+  {
+   "at": "throttle",
+   "cam": [
+    56.3,
+    26.6,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "12 Dec 2026",
+    "headline": "Iran expands attacks to throttle Gulf oil exports",
+    "number": "IRAN",
+    "number_sub": "attacks on exports",
+    "label": "Only days ago"
+   }
+  },
+  {
+   "at": "chain.",
+   "cam": [
+    25,
+    40,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    },
+    {
+     "name": "Iraq",
+     "fill": "gold"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "arcs": [
+    {
+     "from": [
+      46.7,
+      24.7
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    },
+    {
+     "from": [
+      54.37,
+      24.45
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "inflation.",
+   "cam": [
+    25,
+    40,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "view": "More barrels. Cheaper energy. Softer inflation."
+  },
+  {
+   "at": "traders",
+   "cam": [
+    -2.5,
+    53.5,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "14 Dec 2026",
+    "headline": "UK 10-year borrowing costs fall below 5% as oil price drop fuels gilt rally",
+    "number": "<5%",
+    "number_sub": "UK 10-year borrowing",
+    "label": "Gilt rally"
+   }
+  },
+  {
+   "at": "remortgaging",
+   "cam": [
+    -2.5,
+    53.5,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "Fixed mortgages",
+     "sub": "Priced off this rate"
+    }
+   ]
+  },
+  {
+   "at": "view.",
+   "cam": [
+    46.7,
+    24.7,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    }
+   ],
+   "face": "Mohammed bin Salman",
+   "view": "The Gulf won't be bullied."
+  },
+  {
+   "at": "seventies",
+   "cam": [
+    25,
+    40,
+    1.0
+   ],
+   "view": "The 1970s oil shock, in reverse."
+  },
+  {
+   "at": "careful.",
+   "cam": [
+    56.3,
+    26.6,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.3,
+      26.6
+     ],
+     "label": "Tankers",
+     "sub": "Still under attack"
+    }
+   ]
+  },
+  {
+   "at": "calm,",
+   "cam": [
+    30,
+    40,
+    1.1
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    },
+    {
+     "name": "Iraq",
+     "fill": "gold"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "view": "One tanker strike undoes it."
+  },
+  {
+   "at": "taps",
+   "cam": [
+    46.7,
+    24.7,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    }
+   ],
+   "face": "Mohammed bin Salman",
+   "question": "Saudi taps open: smart move or too soon?"
+  }
+ ],
+ "script": "Mohammed bin Salman's oil is flowing again, and your mortgage noticed. But one thing could still undo it. Opec says the Middle East's biggest producers have lifted output back to prewar levels. That's Saudi Arabia, the UAE and Iraq. They did it despite continued attacks on shipping. Days ago, Iran was trying to throttle Gulf oil exports. Now the barrels are back. Follow the chain. More oil means a lower oil price. Lower oil means cheaper energy and softer inflation. Add weak economic data, and traders cut their bets on interest rate rises. That just pushed Britain's ten year borrowing cost below five percent. Lenders watch that rate when they price fixed mortgages. So if you're remortgaging next year, this is quietly good news. Petrol and heating bills should follow, a few weeks behind. Here's my view. I think this is the Gulf telling the market it won't be bullied. Saudi Arabia wants its customers back before someone else grabs them. The nineteen seventies showed everyone what an oil shock does to borrowing costs. This is that story running in reverse. But I'd be careful. Those attacks on shipping haven't stopped. One big tanker strike, and this rally unwinds in a day. So the producers are betting on calm, and so is your mortgage rate. Is Saudi Arabia right to open the taps now, or is it too soon?",
+ "visuals": [
+  {
+   "q": "Mohammed bin Salman",
+   "type": "person",
+   "at": "Mohammed"
+  },
+  {
+   "q": "OPEC headquarters Vienna",
+   "type": "entity",
+   "at": "Opec"
+  },
+  {
+   "q": "Riyadh skyline",
+   "type": "place",
+   "at": "Saudi"
+  },
+  {
+   "q": "oil tanker",
+   "type": "thing",
+   "at": "shipping."
+  },
+  {
+   "q": "oil barrels",
+   "type": "thing",
+   "at": "barrels"
+  },
+  {
+   "q": "Bank of England building",
+   "type": "entity",
+   "at": "traders"
+  },
+  {
+   "q": "house keys",
+   "type": "thing",
+   "at": "remortgaging"
+  },
+  {
+   "q": "petrol pump",
+   "type": "thing",
+   "at": "Petrol"
+  }
+ ],
+ "punch": [
+  {
+   "at": "bullied.",
+   "text": "NOT BULLIED"
+  },
+  {
+   "at": "reverse.",
+   "text": "IN REVERSE"
+  }
+ ]
+}
