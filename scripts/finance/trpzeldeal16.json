@@ -1,0 +1,679 @@
+{
+ "id": "trpzeldeal16",
+ "source": "Kyiv Independent",
+ "headline": "Trump claims Putin wants peace deal more than Zelensky despite Moscow rejecting ceasefire",
+ "summary": "Trump told reporters in Miami on Dec. 12 that Putin wants to make a deal more than Zelensky, as Moscow keeps rejecting a ceasefire Kyiv says it would accept.",
+ "url": "https://kyivindependent.com/trump-claims-putin-wants-peace-deal-more-than-zelensky-despite-moscow-rejecting-ceasefire/",
+ "format": "newsglobe",
+ "slot_date": "2026-12-16",
+ "slot": 12,
+ "extra_headlines": [
+  "Trump claims Putin wants peace deal more than Zelensky despite Moscow rejecting ceasefire",
+  "Trump Claims Putin Wants Peace Deal More Than Zelensky",
+  "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
+  "Putin’s appearance at G20 overshadows Trump’s Miami summit"
+ ],
+ "figures_source": [
+  "https://kyivindependent.com/trump-claims-putin-wants-peace-deal-more-than-zelensky-despite-moscow-rejecting-ceasefire/ (13 Dec 2026: Trump to reporters in Miami 12 Dec: 'He doesn't make a deal. He's killing a lot of people, and he's got to make a deal.' 'Putin wants to make a deal more than Zelensky.' Kyiv willing to accept an immediate ceasefire, YES; Moscow rejects it and insists Kyiv surrender parts of Donetsk and Luhansk oblasts Russian forces haven't captured)",
+  "https://www.kyivpost.com/post/92825 (13 Dec 2026: 'I think Putin wants to make a deal more than Zelensky.' 'losing 25,000 people a month together'; Friday call lasted 50 MIN per Axios/FT; urged Zelensky to 'go to Moscow'; pressed for a deal before Democratic majorities take Congress on JAN 3; Putin joins G20 by video)",
+  "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html (candidate 998add5bf7ae, G20: Western leaders confront Putin)",
+  "https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c (candidate 7a7facbb8508: Putin's hardline comments condemned by European leaders)",
+  "History: Korean War armistice talks began July 1951, armistice signed July 1953 at Panmunjom while fighting continued."
+ ],
+ "photos": {
+  "Donald Trump": [
+   "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
+  ],
+  "Vladimir Putin": [
+   "Vladimir Putin 17-11-2021 (cropped).jpg",
+   "Vladimir Putin (2020-02-20).jpg"
+  ],
+  "Volodymyr Zelenskyy": [
+   "Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg"
+  ]
+ },
+ "visuals": [
+  {
+   "q": "Donald Trump",
+   "type": "person",
+   "at": "Trump"
+  },
+  {
+   "q": "Vladimir Putin",
+   "type": "person",
+   "at": "Putin"
+  },
+  {
+   "q": "Volodymyr Zelenskyy",
+   "type": "person",
+   "at": "Zelensky."
+  }
+ ],
+ "title_card": "Does Putin really want a deal more than Zelensky?",
+ "yt_title": "Trump says Putin wants peace more than Zelensky",
+ "hook_type": "question",
+ "analysis_type": "prediction",
+ "script": "Donald Trump says Putin wants peace more than Zelensky. Is he right? In Miami, Trump said, I think Putin wants to make a deal more than Zelensky. He said Zelensky doesn't make a deal, and he's killing a lot of people. It came a day after a tense fifty minute phone call. Trump reportedly told Zelensky to go to Moscow, and he wants a deal before Democrats take Congress on January third. He says both sides are losing twenty five thousand people a month together. But here's the catch. Kyiv says it will accept an immediate ceasefire. Moscow keeps refusing, and wants land in Donetsk and Luhansk its troops haven't captured. Then Putin joined Trump's own G20 summit by video, and European leaders condemned him. So who really wants the deal? Wanting peace on your own terms is not the same as wanting peace. History backs that up. In Korea, the two sides talked for two years while the fighting carried on. My prediction: no deal by January third. Kyiv gets pushed hard, and something lands by spring. For your money, defence stocks in Europe stay strong either way, because Europe now pays for the weapons. Oil and gas are the ones that dip on every peace headline, then bounce back when talks stall. Don't chase ceasefire headlines. So who's really blocking peace, Putin or Zelensky?",
+ "caption": "Trump says Putin wants a peace deal more than Zelensky. Moscow still won't take a ceasefire though. Who's right?",
+ "description": "Trump told reporters in Miami that Putin wants a deal more than Zelensky, a day after a tense call with Kyiv. Kyiv says yes to a ceasefire now, Moscow keeps saying no.\nI don't see a deal by January 3rd. Who do you think is really blocking peace, Putin or Zelensky?",
+ "hashtags": [
+  "trump",
+  "putin",
+  "zelensky",
+  "ukraine",
+  "russia",
+  "peacedeal",
+  "worldnews",
+  "geopolitics"
+ ],
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "PUTIN",
+    "red"
+   ],
+   [
+    "WANTS PEACE?",
+    "white"
+   ]
+  ],
+  "sub": "More than Zelensky, he says",
+  "face": "Donald Trump",
+  "face_label": "Miami, 12 Dec"
+ },
+ "punch": [
+  {
+   "at": "catch.",
+   "text": "THE CATCH"
+  },
+  {
+   "at": "chase",
+   "text": "DON'T CHASE IT"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    -30,
+    55,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us",
+    "ua"
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "Miami,",
+   "cam": [
+    -80.3,
+    27.5,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "pins": [
+    {
+     "ll": [
+      -80.34,
+      25.81
+     ],
+     "label": "Miami",
+     "sub": "Trump to reporters"
+    }
+   ],
+   "card": {
+    "source": "Kyiv Independent",
+    "date": "13 Dec 2026",
+    "headline": "Trump claims Putin wants peace deal more than Zelensky despite Moscow rejecting ceasefire",
+    "photo": "Donald Trump",
+    "label": "'Putin wants a deal'"
+   }
+  },
+  {
+   "at": "killing",
+   "cam": [
+    33,
+    49,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "face": "Volodymyr Zelenskyy",
+   "card": {
+    "source": "Kyiv Post",
+    "date": "13 Dec 2026",
+    "headline": "Trump Claims Putin Wants Peace Deal More Than Zelensky",
+    "photo": "Volodymyr Zelenskyy",
+    "label": "'He doesn't make a deal'"
+   }
+  },
+  {
+   "at": "fifty",
+   "cam": [
+    -20,
+    52,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "us",
+    "ua"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.89
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.89
+     ],
+     "label": "Washington",
+     "sub": "Trump",
+     "side": "left"
+    },
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "Zelensky"
+    }
+   ],
+   "card": {
+    "source": "Kyiv Post",
+    "date": "13 Dec 2026",
+    "headline": "Trump Claims Putin Wants Peace Deal More Than Zelensky",
+    "number": "50 MIN",
+    "number_sub": "tense call",
+    "label": "Trump-Zelensky call"
+   }
+  },
+  {
+   "at": "Moscow,",
+   "cam": [
+    34,
+    53,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "arcs": [
+    {
+     "from": [
+      30.52,
+      50.45
+     ],
+     "to": [
+      37.62,
+      55.76
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.76
+     ],
+     "label": "Moscow",
+     "sub": "'Go to Moscow'"
+    }
+   ]
+  },
+  {
+   "at": "Congress",
+   "cam": [
+    -77.0,
+    38.9,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.89
+     ],
+     "label": "Capitol",
+     "sub": "Democrats take over"
+    }
+   ],
+   "card": {
+    "source": "Kyiv Post",
+    "date": "13 Dec 2026",
+    "headline": "Trump Claims Putin Wants Peace Deal More Than Zelensky",
+    "number": "JAN 3",
+    "number_sub": "Trump's deadline",
+    "label": "New Congress"
+   }
+  },
+  {
+   "at": "twenty",
+   "cam": [
+    34,
+    49,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "card": {
+    "source": "Kyiv Post",
+    "date": "13 Dec 2026",
+    "headline": "Trump Claims Putin Wants Peace Deal More Than Zelensky",
+    "number": "25,000",
+    "number_sub": "lost a month",
+    "label": "Trump's figure"
+   }
+  },
+  {
+   "at": "Kyiv",
+   "cam": [
+    30.5,
+    50.4,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "face": "Volodymyr Zelenskyy",
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "Yes to a ceasefire now"
+    }
+   ],
+   "card": {
+    "source": "Kyiv Independent",
+    "date": "13 Dec 2026",
+    "headline": "Trump claims Putin wants peace deal more than Zelensky despite Moscow rejecting ceasefire",
+    "number": "YES",
+    "number_sub": "to ceasefire",
+    "label": "Kyiv's position"
+   }
+  },
+  {
+   "at": "Donetsk",
+   "cam": [
+    38.5,
+    48.3,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "pins": [
+    {
+     "ll": [
+      37.8,
+      48.0
+     ],
+     "label": "Donetsk",
+     "sub": "Moscow wants it all",
+     "side": "left"
+    },
+    {
+     "ll": [
+      39.3,
+      48.57
+     ],
+     "label": "Luhansk",
+     "sub": "Not yet captured"
+    }
+   ]
+  },
+  {
+   "at": "G20",
+   "cam": [
+    -25,
+    45,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us",
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.76
+     ],
+     "to": [
+      -80.34,
+      25.81
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -80.34,
+      25.81
+     ],
+     "label": "G20, Miami",
+     "sub": "Putin by video",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "15 Dec 2026",
+    "headline": "Putin’s appearance at G20 overshadows Trump’s Miami summit",
+    "photo": "Vladimir Putin",
+    "label": "Putin at the G20"
+   }
+  },
+  {
+   "at": "condemned",
+   "cam": [
+    10,
+    50,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "uk",
+    "ua"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "15 Dec 2026",
+    "headline": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
+    "number": "G20",
+    "number_sub": "Europe pushes back",
+    "label": "Europe vs Putin"
+   }
+  },
+  {
+   "at": "terms",
+   "cam": [
+    37,
+    55,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "view": "His terms aren't peace."
+  },
+  {
+   "at": "Korea,",
+   "cam": [
+    127,
+    38,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    },
+    {
+     "name": "South Korea",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      126.68,
+      37.96
+     ],
+     "label": "Panmunjom",
+     "sub": "1951-53: talks for 2 years"
+    }
+   ]
+  },
+  {
+   "at": "prediction:",
+   "cam": [
+    34,
+    49,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "view": "No deal by January 3."
+  },
+  {
+   "at": "defence",
+   "cam": [
+    12,
+    50,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Defence stays strong."
+  },
+  {
+   "at": "Oil",
+   "cam": [
+    40,
+    45,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "view": "Don't chase peace headlines."
+  },
+  {
+   "at": "blocking",
+   "cam": [
+    -30,
+    55,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "face": "Donald Trump",
+   "question": "Putin or Zelensky?"
+  }
+ ]
+}
