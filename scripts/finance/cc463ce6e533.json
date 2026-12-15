@@ -1,0 +1,565 @@
+{
+ "id": "cc463ce6e533",
+ "source": "CNBC",
+ "headline": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
+ "summary": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses denuclearization, a possible Trump-Kim meeting and Alaska LNG.",
+ "url": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
+ "format": "newsglobe",
+ "title_card": "What if Kim Jong Un sits down with Trump again?",
+ "hook_type": "question",
+ "analysis_type": "bull_bear",
+ "intro": {
+  "top": "Kim Jong Un",
+  "big": [
+   [
+    "TRUMP",
+    "red"
+   ],
+   [
+    "SUMMIT?",
+    "white"
+   ]
+  ],
+  "sub": "South Korea backs nuclear talks",
+  "face": "Kim Jong Un",
+  "face_label": "Talks back on the table"
+ },
+ "script": "Is Kim Jong Un about to get another sit-down with Donald Trump? South Korea's president just floated it, and his real pitch was to your wallet. Lee Jae Myung told CNBC he backs nuclear talks with the North. He also discussed a possible Trump and Kim meeting. In the same interview, he said now may be the cheapest time to buy Korean stocks. He even talked about Alaska gas, an American energy project. Korean shares have traded cheaply for decades. Traders call it the Korea discount. Part of that discount is a nuclear neighbour next door. Trump has tried this before. Singapore in twenty eighteen. Hanoi in twenty nineteen. Big handshakes, no deal. Best case: real talks lower the risk, and the discount starts closing. Samsung and the other Korean giants inside your global tracker fund would get re-rated. Worst case: another photo op, the North keeps building, and nothing changes. Honestly, I'm in the worst case camp. Summits sell headlines, not warheads. The bigger money move is Alaska gas. Buying American energy is how allies keep Washington friendly on trade. And a president calling his own market cheap is a sales pitch, not a forecast. I'll believe it when foreign funds pile in, not when Seoul says so. So would a Trump and Kim summit change anything, or is it Hanoi all over again?",
+ "visuals": [
+  {
+   "q": "Kim Jong Un",
+   "type": "person",
+   "at": "Kim"
+  },
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Trump?"
+  },
+  {
+   "q": "Lee Jae Myung",
+   "type": "person",
+   "at": "Lee"
+  },
+  {
+   "q": "Seoul skyline",
+   "type": "place",
+   "at": "Korean"
+  },
+  {
+   "q": "LNG tanker",
+   "type": "thing",
+   "at": "Alaska"
+  },
+  {
+   "q": "Samsung",
+   "type": "entity",
+   "at": "Samsung"
+  }
+ ],
+ "data": [
+  {
+   "at": "cheapest",
+   "kind": "big",
+   "title": "Korean stocks",
+   "items": [
+    {
+     "label": "Lee: time to buy",
+     "display": "CHEAPEST"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "discount.",
+   "text": "KOREA DISCOUNT"
+  },
+  {
+   "at": "warheads.",
+   "text": "NOT WARHEADS"
+  },
+  {
+   "at": "pitch,",
+   "text": "SALES PITCH"
+  }
+ ],
+ "yt_title": "Kim Jong Un could get another Trump summit. Who profits?",
+ "caption": "Kim Jong Un Trump meeting back on the table, says South Korea. And Seoul says its stocks are cheap. I'm not convinced",
+ "description": "South Korea's president Lee Jae Myung told CNBC he backs nuclear talks with the North, floated a possible Trump and Kim meeting, and said now may be the cheapest time to buy Korean stocks.\nSingapore and Hanoi ended with handshakes and no deal. Does round three move markets or is it just another photo op?",
+ "hashtags": [
+  "kimjongun",
+  "trump",
+  "northkorea",
+  "southkorea",
+  "korea",
+  "geopolitics",
+  "worldnews"
+ ],
+ "beats": [
+  {
+   "cam": [
+    127.5,
+    38.0,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "South Korea",
+     "fill": "blue"
+    },
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "face": "Kim Jong Un",
+   "pins": [
+    {
+     "ll": [
+      125.75,
+      39.03
+     ],
+     "label": "Pyongyang",
+     "sub": "Kim Jong Un"
+    }
+   ]
+  },
+  {
+   "at": "Trump?",
+   "cam": [
+    -160,
+    45,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "South Korea",
+     "fill": "blue"
+    },
+    {
+     "name": "North Korea",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      125.75,
+      39.03
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "Trump"
+    }
+   ]
+  },
+  {
+   "at": "president",
+   "cam": [
+    127.0,
+    37.5,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "South Korea",
+     "fill": "blue"
+    },
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "face": "Lee Jae Myung",
+   "pins": [
+    {
+     "ll": [
+      126.98,
+      37.57
+     ],
+     "label": "Seoul",
+     "sub": "President Lee Jae Myung"
+    }
+   ]
+  },
+  {
+   "at": "backs",
+   "cam": [
+    127.0,
+    37.5,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "South Korea",
+     "fill": "blue"
+    },
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "13 Dec 2026",
+    "headline": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
+    "photo": "Lee Jae Myung",
+    "label": "Talks with the North"
+   }
+  },
+  {
+   "at": "possible",
+   "cam": [
+    127.3,
+    38.3,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "South Korea",
+     "fill": "blue"
+    },
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "face": "Kim Jong Un",
+   "arcs": [
+    {
+     "from": [
+      126.98,
+      37.57
+     ],
+     "to": [
+      125.75,
+      39.03
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      125.75,
+      39.03
+     ],
+     "label": "Pyongyang",
+     "sub": "Possible Trump-Kim meeting",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "cheapest",
+   "cam": [
+    127.0,
+    37.5,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "South Korea",
+     "fill": "blue"
+    },
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "13 Dec 2026",
+    "headline": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
+    "number": "CHEAPEST",
+    "number_sub": "time to buy, says Lee",
+    "label": "Korea discount"
+   }
+  },
+  {
+   "at": "Alaska",
+   "cam": [
+    -175,
+    52,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "South Korea",
+     "fill": "blue"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -149.9,
+      61.2
+     ],
+     "to": [
+      126.98,
+      37.57
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -149.9,
+      61.2
+     ],
+     "label": "Alaska LNG",
+     "sub": "US gas project"
+    }
+   ]
+  },
+  {
+   "at": "Traders",
+   "cam": [
+    127.0,
+    37.5,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "South Korea",
+     "fill": "blue"
+    },
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      126.98,
+      37.57
+     ],
+     "label": "Korea discount",
+     "sub": "Cheap for decades"
+    }
+   ]
+  },
+  {
+   "at": "Singapore",
+   "cam": [
+    104,
+    2,
+    4.5
+   ],
+   "face": "Donald Trump",
+   "pins": [
+    {
+     "ll": [
+      103.82,
+      1.35
+     ],
+     "label": "Singapore",
+     "sub": "Trump-Kim summit, 2018"
+    }
+   ]
+  },
+  {
+   "at": "Hanoi",
+   "cam": [
+    105.8,
+    21.0,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Vietnam",
+     "fill": "gold"
+    }
+   ],
+   "face": "Kim Jong Un",
+   "pins": [
+    {
+     "ll": [
+      105.85,
+      21.03
+     ],
+     "label": "Hanoi",
+     "sub": "2019: no deal"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      103.82,
+      1.35
+     ],
+     "to": [
+      105.85,
+      21.03
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Best",
+   "cam": [
+    127.0,
+    37.5,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "South Korea",
+     "fill": "blue"
+    },
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "view": "Best case: the Korea discount shrinks."
+  },
+  {
+   "at": "Worst",
+   "cam": [
+    126.5,
+    38.5,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "South Korea",
+     "fill": "blue"
+    },
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "view": "Worst case: another photo op."
+  },
+  {
+   "at": "Summits",
+   "cam": [
+    127.3,
+    38.0,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "South Korea",
+     "fill": "blue"
+    },
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "view": "Summits sell headlines, not warheads."
+  },
+  {
+   "at": "bigger",
+   "cam": [
+    -175,
+    52,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "South Korea",
+     "fill": "blue"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -149.9,
+      61.2
+     ],
+     "to": [
+      126.98,
+      37.57
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -149.9,
+      61.2
+     ],
+     "label": "Alaska gas",
+     "sub": "The real money move"
+    }
+   ]
+  },
+  {
+   "at": "sales",
+   "cam": [
+    127.0,
+    37.5,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "South Korea",
+     "fill": "blue"
+    },
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "view": "A sales pitch, not a forecast."
+  },
+  {
+   "at": "summit",
+   "cam": [
+    127.5,
+    38.0,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "South Korea",
+     "fill": "blue"
+    },
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "face": "Kim Jong Un",
+   "question": "Would a Trump-Kim summit change anything?"
+  }
+ ]
+}
