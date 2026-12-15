@@ -1,0 +1,951 @@
+{
+ "id": "dd927a81e260",
+ "source": "CNBC",
+ "headline": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+ "summary": "Tesla said European Union countries had voted in favor of its assisted driving.",
+ "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+ "format": "newsglobe",
+ "title_card": "Will Musk's Europe win actually sell more Teslas?",
+ "yt_title": "Elon Musk wins Europe's vote on Tesla driving",
+ "hook_type": "consequence",
+ "analysis_type": "myth",
+ "script": "Elon Musk just won a vote across Europe. Tesla shares rose. But the real test isn't Musk's. It's yours. European Union countries voted in favour of Tesla's assisted driving system. That's according to Tesla itself. Americans have had this for years. Europe's rules kept it parked. So the easy headline writes itself: Tesla is back in Europe. I don't buy it. Most people will assume approval means sales. It doesn't. Tesla's European problem was never software. It was Chinese rivals like BYD selling cheaper electric cars. And, many argue, buyers cooling on Musk himself. A driving feature doesn't close a price gap. Now look at Britain, the very same day. The government is cutting its electric vehicle sales target. New petrol and diesel cars are still due to go in twenty thirty. By twenty thirty-five, every new car must be zero emission. That's your next car decision, not Musk's. Think about when the iPhone landed. Features alone didn't win. Price and trust did. So what does this mean for your money? A global tracker fund almost certainly holds Tesla. Today's rise helps you a tiny bit. The bigger question is whether drivers pay extra for it. My prediction: slow take-up next year, and the share price moves more on Musk than on Europe. Strong European sales would prove me wrong. Would you let your car drive you on the motorway?",
+ "caption": "Tesla self driving Europe: EU countries voted yes to Musk's assisted driving. Would you trust it on the motorway?",
+ "description": "EU countries just voted in favour of Tesla's assisted driving and the shares went up on it.\nApproval isn't the same as people buying the cars though, especially with BYD around. Would you let your car drive you on the motorway?",
+ "hashtags": [
+  "tesla",
+  "elonmusk",
+  "selfdriving",
+  "europe",
+  "electriccars",
+  "cars",
+  "stocks"
+ ],
+ "visuals": [
+  {
+   "q": "Elon Musk",
+   "type": "person",
+   "at": "Musk"
+  },
+  {
+   "q": "Tesla",
+   "type": "entity",
+   "at": "Tesla"
+  }
+ ],
+ "intro": {
+  "top": "Elon Musk's Tesla",
+  "big": [
+   [
+    "EU",
+    "red"
+   ],
+   [
+    "SAYS YES",
+    "white"
+   ]
+  ],
+  "sub": "Assisted driving approved",
+  "face": "Elon Musk",
+  "face_label": "Tesla boss"
+ },
+ "beats": [
+  {
+   "cam": [
+    10,
+    50,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Denmark",
+     "fill": "blue"
+    },
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Czechia",
+     "fill": "blue"
+    },
+    {
+     "name": "Romania",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    },
+    {
+     "name": "Hungary",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Elon Musk"
+  },
+  {
+   "at": "Europe.",
+   "cam": [
+    4.35,
+    50.85,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Denmark",
+     "fill": "blue"
+    },
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Czechia",
+     "fill": "blue"
+    },
+    {
+     "name": "Romania",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    },
+    {
+     "name": "Hungary",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      4.35,
+      50.85
+     ],
+     "label": "EU vote",
+     "sub": "Brussels"
+    }
+   ],
+   "face": "Elon Musk"
+  },
+  {
+   "at": "rose.",
+   "cam": [
+    -40,
+    42,
+    1.1
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Denmark",
+     "fill": "blue"
+    },
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Czechia",
+     "fill": "blue"
+    },
+    {
+     "name": "Romania",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    },
+    {
+     "name": "Hungary",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      4.35,
+      50.85
+     ],
+     "to": [
+      -97.74,
+      30.27
+     ]
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "15 Dec 2026",
+    "headline": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+    "logo": "Tesla",
+    "label": "Shares up"
+   }
+  },
+  {
+   "at": "yours.",
+   "cam": [
+    -0.13,
+    51.51,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "The real test is yours."
+  },
+  {
+   "at": "Union",
+   "cam": [
+    10,
+    50,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Denmark",
+     "fill": "blue"
+    },
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Czechia",
+     "fill": "blue"
+    },
+    {
+     "name": "Romania",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    },
+    {
+     "name": "Hungary",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      4.35,
+      50.85
+     ],
+     "label": "Vote: yes",
+     "sub": "EU countries"
+    }
+   ],
+   "face": "Elon Musk"
+  },
+  {
+   "at": "Americans",
+   "cam": [
+    -97.74,
+    30.27,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.74,
+      30.27
+     ],
+     "label": "Tesla HQ",
+     "sub": "Austin, Texas"
+    }
+   ]
+  },
+  {
+   "at": "parked.",
+   "cam": [
+    13.8,
+    52.39,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      13.8,
+      52.39
+     ],
+     "label": "Tesla Gigafactory",
+     "sub": "near Berlin"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -97.74,
+      30.27
+     ],
+     "to": [
+      13.8,
+      52.39
+     ]
+    }
+   ]
+  },
+  {
+   "at": "assume",
+   "cam": [
+    10,
+    50,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Denmark",
+     "fill": "blue"
+    },
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Czechia",
+     "fill": "blue"
+    },
+    {
+     "name": "Romania",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    },
+    {
+     "name": "Hungary",
+     "fill": "blue"
+    }
+   ],
+   "view": "Approval isn't sales."
+  },
+  {
+   "at": "BYD",
+   "cam": [
+    114.06,
+    22.54,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "arcs": [
+    {
+     "from": [
+      114.06,
+      22.54
+     ],
+     "to": [
+      4.35,
+      50.85
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      114.06,
+      22.54
+     ],
+     "label": "BYD",
+     "sub": "Shenzhen, China"
+    }
+   ]
+  },
+  {
+   "at": "Britain,",
+   "cam": [
+    -0.13,
+    51.51,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "15 Dec 2026",
+    "headline": "UK electric vehicle sales target to be cut by government",
+    "number": "CUT",
+    "number_sub": "UK electric car sales target",
+    "label": "Same day"
+   }
+  },
+  {
+   "at": "thirty-five,",
+   "cam": [
+    -0.13,
+    51.51,
+    4.4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Your next car, not Musk's."
+  },
+  {
+   "at": "iPhone",
+   "cam": [
+    -30,
+    40,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Denmark",
+     "fill": "blue"
+    },
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Czechia",
+     "fill": "blue"
+    },
+    {
+     "name": "Romania",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    },
+    {
+     "name": "Hungary",
+     "fill": "blue"
+    }
+   ],
+   "view": "Price and trust win, not features."
+  },
+  {
+   "at": "tracker",
+   "cam": [
+    -74.01,
+    40.71,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Your tracker fund",
+     "sub": "holds Tesla"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "15 Dec 2026",
+    "headline": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+    "number": "RISING",
+    "number_sub": "Tesla shares",
+    "label": "Your fund"
+   }
+  },
+  {
+   "at": "prediction:",
+   "cam": [
+    10,
+    50,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Denmark",
+     "fill": "blue"
+    },
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Czechia",
+     "fill": "blue"
+    },
+    {
+     "name": "Romania",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    },
+    {
+     "name": "Hungary",
+     "fill": "blue"
+    }
+   ],
+   "face": "Elon Musk",
+   "view": "Slow take-up next year."
+  },
+  {
+   "at": "motorway?",
+   "cam": [
+    -0.13,
+    52,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Denmark",
+     "fill": "blue"
+    },
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Czechia",
+     "fill": "blue"
+    },
+    {
+     "name": "Romania",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    },
+    {
+     "name": "Hungary",
+     "fill": "blue"
+    }
+   ],
+   "face": "Elon Musk",
+   "question": "Would you let a Tesla drive you?"
+  }
+ ],
+ "punch": [
+  {
+   "at": "buy",
+   "text": "NOT BUYING IT"
+  },
+  {
+   "at": "software.",
+   "text": "NOT SOFTWARE"
+  }
+ ]
+}
