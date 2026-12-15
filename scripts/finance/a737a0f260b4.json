@@ -1,0 +1,473 @@
+{
+ "id": "a737a0f260b4",
+ "source": "BBC",
+ "headline": "Billionaire Warren Buffett leaves millions for longtime employees",
+ "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+ "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "length": 60,
+ "opener": "statement",
+ "title_card": "Warren Buffett left his kids under 1% of his fortune",
+ "hook_type": "name_number",
+ "analysis_type": "scale",
+ "script": "Warren Buffett's will gives his kids just twenty million each. And the biggest winners aren't family at all. His wife gets one hundred million dollars. Each of his three children inherits twenty million. That's less than one percent of his estimated wealth. Longtime employees get millions too. About one hundred and eighty million goes to friends and family. The bulk of a one hundred and sixty billion dollar fortune goes to charity. Stack up every family gift, all one hundred and eighty million. It's barely a tenth of one percent of the fortune. For every thousand dollars Buffett had, his inner circle shares about one dollar. Each child gets roughly twelve cents of it. Sounds harsh. Honestly? I think it's the smartest line in the whole will. Buffett said for decades that rich kids should get enough to do anything, not enough to do nothing. Twenty million is still life-changing money. Now your money. Berkshire Hathaway sits inside most big American index trackers. So if your pension holds one, you already own a sliver of the company that made all this. And he built it by compounding, not by inheriting. My bet: every billionaire now gets asked the same question. How much are you leaving your kids? Twenty million each, out of one hundred and sixty billion. So was Buffett fair to his children, or too harsh?",
+ "intro": {
+  "top": "Warren Buffett's will",
+  "big": [
+   [
+    "$20M",
+    "red"
+   ],
+   [
+    "EACH",
+    "white"
+   ]
+  ],
+  "sub": "Under 1% of his fortune for his kids",
+  "face": "Warren Buffett",
+  "face_label": "The will is out"
+ },
+ "beats": [
+  {
+   "cam": [
+    -98,
+    39,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Warren Buffett"
+  },
+  {
+   "at": "kids",
+   "cam": [
+    -95.94,
+    41.26,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "Nebraska",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -95.94,
+      41.26
+     ],
+     "label": "Omaha",
+     "sub": "Buffett's home town"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "14 Dec 2026",
+    "headline": "Billionaire Warren Buffett leaves millions for longtime employees",
+    "number": "$20M",
+    "number_sub": "each of his 3 children",
+    "label": "The will"
+   }
+  },
+  {
+   "at": "wife",
+   "cam": [
+    -95.94,
+    41.26,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "Nebraska",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "14 Dec 2026",
+    "headline": "Billionaire Warren Buffett leaves millions for longtime employees",
+    "number": "$100M",
+    "number_sub": "to his wife",
+    "label": "Family"
+   }
+  },
+  {
+   "at": "less",
+   "cam": [
+    -95.94,
+    41.26,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "Nebraska",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Warren Buffett",
+   "pins": [
+    {
+     "ll": [
+      -95.94,
+      41.26
+     ],
+     "label": "Kids' share",
+     "sub": "Under 1% of his wealth"
+    }
+   ]
+  },
+  {
+   "at": "employees",
+   "cam": [
+    -95.94,
+    41.26,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "Nebraska",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -95.94,
+      41.26
+     ],
+     "label": "Berkshire HQ",
+     "sub": "Longtime staff get millions"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "14 Dec 2026",
+    "headline": "Billionaire Warren Buffett leaves millions for longtime employees",
+    "logo": "Berkshire Hathaway",
+    "label": "Staff"
+   }
+  },
+  {
+   "at": "friends",
+   "cam": [
+    -95.94,
+    41.26,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "Nebraska",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "14 Dec 2026",
+    "headline": "Buffett’s final payout: $180mn in parting gifts for friends and family",
+    "number": "$180M",
+    "number_sub": "to friends and family",
+    "label": "Inner circle"
+   }
+  },
+  {
+   "at": "charity",
+   "cam": [
+    -98,
+    39,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "14 Dec 2026",
+    "headline": "Buffett’s final payout: $180mn in parting gifts for friends and family",
+    "number": "CHARITY",
+    "number_sub": "gets the bulk",
+    "label": "The fortune"
+   }
+  },
+  {
+   "at": "Stack",
+   "cam": [
+    -98,
+    39,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "All that family money: 0.1% of it."
+  },
+  {
+   "at": "thousand",
+   "cam": [
+    -95.94,
+    41.26,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Warren Buffett",
+   "pins": [
+    {
+     "ll": [
+      -95.94,
+      41.26
+     ],
+     "label": "$1 per $1,000",
+     "sub": "Family and friends' share"
+    }
+   ]
+  },
+  {
+   "at": "Honestly?",
+   "cam": [
+    -95.94,
+    41.26,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "Nebraska",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Harsh? No. Smartest line in the will."
+  },
+  {
+   "at": "decades",
+   "cam": [
+    -95.94,
+    41.26,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "Nebraska",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Warren Buffett",
+   "pins": [
+    {
+     "ll": [
+      -95.94,
+      41.26
+     ],
+     "label": "Enough to do anything",
+     "sub": "Not enough to do nothing"
+    }
+   ]
+  },
+  {
+   "at": "pension",
+   "cam": [
+    -74.0,
+    40.7,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "New York",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Wall Street",
+     "sub": "Berkshire in your tracker"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -95.94,
+      41.26
+     ],
+     "to": [
+      -74.01,
+      40.71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "bet:",
+   "cam": [
+    -98,
+    39,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Every billionaire gets this question next."
+  },
+  {
+   "at": "fair",
+   "cam": [
+    -95.94,
+    41.26,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "Nebraska",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Warren Buffett",
+   "question": "Was Buffett fair to his kids, or too harsh?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Warren Buffett",
+   "type": "person",
+   "at": "Warren"
+  },
+  {
+   "q": "Omaha Nebraska skyline",
+   "type": "place",
+   "at": "kids"
+  },
+  {
+   "q": "Berkshire Hathaway",
+   "type": "entity",
+   "at": "employees"
+  },
+  {
+   "q": "stack of dollar bills",
+   "type": "thing",
+   "at": "barely"
+  },
+  {
+   "q": "Wall Street sign New York",
+   "type": "place",
+   "at": "trackers"
+  },
+  {
+   "q": "last will and testament document",
+   "type": "thing",
+   "at": "bet:"
+  }
+ ],
+ "data": [
+  {
+   "at": "less",
+   "kind": "big",
+   "title": "Each child's share",
+   "items": [
+    {
+     "label": "of his estimated wealth",
+     "display": "<1%"
+    }
+   ]
+  },
+  {
+   "at": "bulk",
+   "kind": "compare",
+   "title": "Where the fortune goes",
+   "items": [
+    {
+     "label": "Friends + family",
+     "value": 0.18,
+     "display": "$180M"
+    },
+    {
+     "label": "Fortune",
+     "value": 160,
+     "display": "$160BN"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "harsh.",
+   "text": "HARSH?"
+  },
+  {
+   "at": "compounding,",
+   "text": "NOT INHERITED"
+  }
+ ],
+ "yt_title": "Warren Buffett's will: $20m each for his kids",
+ "caption": "Warren Buffett will revealed: his kids get $20m each, under 1% of a $160bn fortune. Fair or too harsh?",
+ "description": "Buffett's will is out. His wife gets $100m, each of his three kids $20m, and the bulk of $160bn goes to charity.\nLess than 1% to his own children. Would you call that fair or harsh?",
+ "hashtags": [
+  "warrenbuffett",
+  "buffettwill",
+  "inheritance",
+  "berkshirehathaway",
+  "billionaire",
+  "money",
+  "wealth"
+ ]
+}
