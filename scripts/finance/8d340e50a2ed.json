@@ -1,0 +1,549 @@
+{
+ "id": "8d340e50a2ed",
+ "source": "The Guardian",
+ "headline": "Burnham ramps up warnings on threat of ‘catastrophic’ AI event as he sets out case for G20 deal",
+ "summary": "PM hopes to finalise deal on international safeguards when UK hosts G20 next year but says getting US and China onboard will be ‘challenge’ Andy Burnham has begun a charm offensive at the G20 to try to convince world leaders to sign up to global AI safety standards, admitting it will be a “challenge” to get the US and China to reach agreement. He was due to meet the Chinese president, Xi Jinping, ",
+ "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+ "format": "newsglobe",
+ "title_card": "Why does Andy Burnham fear AI but want it everywhere?",
+ "yt_title": "Andy Burnham warns of AI catastrophe, then goes all in",
+ "hook_type": "contrarian",
+ "analysis_type": "bull_bear",
+ "caption": "Andy Burnham AI warning at the G20: he wants global safety rules, but the US and China decide if it happens.",
+ "description": "Burnham's at the G20 pushing world leaders to sign global AI safety rules, and admits the US and China are the hard part.\nSame week he wants AI in every public service. Your pension is heavy in AI either way. Would you sign or let the race run?",
+ "hashtags": [
+  "andyburnham",
+  "ai",
+  "g20",
+  "aisafety",
+  "xijinping",
+  "uk",
+  "worldnews",
+  "tech"
+ ],
+ "intro": {
+  "top": "Andy Burnham",
+  "big": [
+   [
+    "AI",
+    "red"
+   ],
+   [
+    "CATASTROPHE?",
+    "white"
+   ]
+  ],
+  "sub": "UK Prime Minister",
+  "face": "Andy Burnham",
+  "face_label": "Wants a G20 AI deal"
+ },
+ "beats": [
+  {
+   "cam": [
+    -2.5,
+    53.5,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "face": "Andy Burnham",
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "Downing Street",
+     "sub": "London, UK"
+    }
+   ]
+  },
+  {
+   "at": "everywhere.",
+   "cam": [
+    -2.5,
+    53.5,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "face": "Andy Burnham",
+   "card": {
+    "source": "The Guardian",
+    "date": "15 Dec 2026",
+    "headline": "Burnham plans to embed AI across UK public services and economy",
+    "photo": "Andy Burnham",
+    "label": "UK Prime Minister"
+   }
+  },
+  {
+   "at": "London.",
+   "cam": [
+    20,
+    40,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "United States"
+    },
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Beijing",
+     "sub": "China",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "G20,",
+   "cam": [
+    -98,
+    39,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "uk",
+    "us"
+   ],
+   "face": "Andy Burnham",
+   "card": {
+    "source": "The Guardian",
+    "date": "14 Dec 2026",
+    "headline": "Burnham ramps up warnings on threat of ‘catastrophic’ AI event as he sets out case for G20 deal",
+    "photo": "Andy Burnham",
+    "label": "Charm offensive at the G20"
+   }
+  },
+  {
+   "at": "global",
+   "cam": [
+    20,
+    40,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.13,
+      51.5
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ]
+    },
+    {
+     "from": [
+      -0.13,
+      51.5
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "Global AI rules",
+     "sub": "Burnham's pitch"
+    }
+   ]
+  },
+  {
+   "at": "hosts",
+   "cam": [
+    -2.5,
+    53.5,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "G20 host",
+     "sub": "Next year"
+    }
+   ]
+  },
+  {
+   "at": "Xi",
+   "cam": [
+    104,
+    35,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "face": "Xi Jinping",
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Xi Jinping",
+     "sub": "Due to meet Burnham"
+    }
+   ]
+  },
+  {
+   "at": "challenge.",
+   "cam": [
+    20,
+    40,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "view": "US and China: the real decision."
+  },
+  {
+   "at": "embed",
+   "cam": [
+    -2.5,
+    53.5,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "face": "Andy Burnham",
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "AI in public services",
+     "sub": "Burnham's plan"
+    }
+   ]
+  },
+  {
+   "at": "Bletchley",
+   "cam": [
+    -0.74,
+    52.0,
+    7.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.74,
+      52.0
+     ],
+     "label": "Bletchley Park",
+     "sub": "AI summit, 2023"
+    }
+   ]
+  },
+  {
+   "at": "Chip",
+   "cam": [
+    -98,
+    39,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "14 Dec 2026",
+    "headline": "Chip-backed AI debt deals surpass $200bn",
+    "number": "$200bn",
+    "number_sub": "chip-backed AI debt",
+    "label": "The money at stake"
+   }
+  },
+  {
+   "at": "pension",
+   "cam": [
+    -98,
+    39,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Your pension",
+     "sub": "Heavy in AI giants"
+    }
+   ]
+  },
+  {
+   "at": "Best",
+   "cam": [
+    20,
+    40,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "view": "Best case: one rulebook, fewer crashes."
+  },
+  {
+   "at": "Worst",
+   "cam": [
+    -2.5,
+    53.5,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Worst case: Britain regulates alone."
+  },
+  {
+   "at": "Honestly,",
+   "cam": [
+    20,
+    40,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    }
+   ],
+   "view": "Nobody brakes mid race."
+  },
+  {
+   "at": "Would",
+   "cam": [
+    -2.5,
+    53.5,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "face": "Andy Burnham",
+   "question": "Global AI rules, or let the race run?"
+  }
+ ],
+ "script": "Andy Burnham is warning of a catastrophic AI event. Yet he wants AI everywhere. And the people who decide his plan aren't in London. At the G20, the Prime Minister is pushing world leaders to sign up to global AI safety standards. He hopes to seal it when Britain hosts the G20 next year. He was due to meet China's president, Xi Jinping. He admits getting America and China on board will be a challenge. Most people assume he's anti AI. He isn't. He also plans to embed AI across UK public services and the economy. So this is a fight over who writes the rules. Britain tried this before, at Bletchley Park in twenty twenty three. Lots of nice words. No binding rules. Chip backed AI debt deals have passed two hundred billion dollars. If your pension tracks the American market, a huge slice is AI companies. Best case, shared rules cut the odds of one disaster crashing them all. Worst case, America and China walk away, and Britain regulates alone. Then AI money builds elsewhere. Honestly, I think the worst case is likelier. Washington and Beijing are racing, and nobody brakes mid race. What would prove me wrong? Xi signing anything next year. So Burnham's plan gets decided in Washington and Beijing. Would you sign global AI rules, or let the race run?",
+ "visuals": [
+  {
+   "q": "Andy Burnham",
+   "type": "person",
+   "at": "Andy"
+  },
+  {
+   "q": "10 Downing Street",
+   "type": "place",
+   "at": "London."
+  },
+  {
+   "q": "Xi Jinping",
+   "type": "person",
+   "at": "Xi"
+  },
+  {
+   "q": "Bletchley Park mansion",
+   "type": "place",
+   "at": "Bletchley"
+  },
+  {
+   "q": "computer chip",
+   "type": "thing",
+   "at": "Chip"
+  },
+  {
+   "q": "New York Stock Exchange",
+   "type": "entity",
+   "at": "pension"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Washington"
+  },
+  {
+   "q": "Beijing skyline",
+   "type": "place",
+   "at": "Beijing"
+  }
+ ],
+ "data": [
+  {
+   "at": "dollars.",
+   "kind": "big",
+   "title": "Chip-backed AI debt",
+   "items": [
+    {
+     "label": "deals so far",
+     "display": "$200bn"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "isn't.",
+   "text": "HE ISN'T"
+  },
+  {
+   "at": "likelier.",
+   "text": "WORST CASE"
+  }
+ ]
+}
