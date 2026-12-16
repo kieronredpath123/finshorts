@@ -1,0 +1,530 @@
+{
+ "id": "2853cca76b03",
+ "source": "FT",
+ "headline": "Argentine ‘WWIII refuge’ owners buy one of country’s largest estates",
+ "summary": "Acquisition creates an area the size of Mallorca for a group of investors as debate grows over rural land use",
+ "url": "https://www.ft.com/content/89d4acd9-e09f-41d9-8bc7-6ae5b8d41123?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "slot_date": "2026-12-16",
+ "slot": 15,
+ "extra_headlines": [
+  "Argentine ‘WWIII refuge’ owners buy one of country’s largest estates",
+  "Thiel-linked group buys vast estate in Argentina’s Mendoza province"
+ ],
+ "figures_source": [
+  "FT, 15 Dec 2026 (Kieron's screenshot): Argentine ‘WWIII refuge’ owners buy one of country’s largest estates; standfirst: area the size of Mallorca, debate over rural land use; caption: Martín Varsavsky took a stake in El Sosneado in late November",
+  "Infobae 11 Dec 2026 https://www.infobae.com/economia/2026/12/11/el-sosneado-un-magnate-argentino-empresarios-de-mendoza-y-allegados-a-peter-thiel-compraron-una-megaestancia-de-328400-hectareas/ : 328,400 ha, Barbera brothers (Grupo Broda) + Varsavsky (titular director), board lawyers Quintanar and Cardoso close to Peter Thiel, Thiel's own role NOT confirmed, seller Sominar, price not disclosed",
+  "Perfil 11 Dec 2026 https://www.perfil.com/politica/la-trama-detras-de-la-compra-de-el-sosneado-que-une-a-peter-thiel-martin-varsavsky-y-el-grupo-broda-aOfKO4X3t9ol : 16x City of Buenos Aires, lagoons where two rivers rise, Volcan Maipo 5,323 m, Overo sulphur mine to 1978, 100+ oil wells, Wamani 30,000 ha next door (refuge for extreme conditions), 1972 Andes crash nearby",
+  "Cronista / Golem on Wamani: pitched as WW3 refuge; Varsavsky: 170m war deaths in 125 years, only 200,000 in the Americas"
+ ],
+ "photos": {
+  "Peter Thiel": [
+   "Peter_Thiel_on_March_5_2026.jpg"
+  ],
+  "Martín Varsavsky": [
+   "Martin_Varsavsky_2011.jpg"
+  ]
+ },
+ "title_card": "Why are billionaires buying a WW3 hideout in Argentina?",
+ "yt_title": "Thiel-linked group buys an estate the size of Mallorca",
+ "hook_type": "contrarian",
+ "analysis_type": "scale",
+ "script": "Peter Thiel-linked lawyers now sit on the board of an Andes estate the size of Mallorca. And it borders a World War Three refuge. The estate is El Sosneado, in Argentina's Mendoza province. The buyers are the Barbera brothers of Grupo Broda, with tech entrepreneur Martín Varsavsky as a director. Two lawyers close to Thiel joined the board, but Thiel himself isn't confirmed in the deal. Next door is Wamani, Varsavsky's ranch, pitched as a shelter if a world war breaks out. Now the scale. Three hundred and twenty eight thousand hectares. That's sixteen times Buenos Aires. Two rivers rise in its lagoons. It has volcanoes, an old sulphur mine and more than a hundred oil wells. The nineteen seventy two Andes plane crash happened near here. Here's my read. This isn't a doomsday bunker. It's a land bet with a doomsday story on top. Water, oil and minerals, bought in a country where the peso has been crushed for years. Varsavsky's pitch: in a hundred and twenty five years, wars killed about a hundred and seventy million people, and only around two hundred thousand in the Americas. For your money, the lesson is simple. When the rich buy hard assets far from danger, they're showing you what they fear. My bet is tourism and oil first, bunkers never. So would you hide from World War Three in Argentina?",
+ "caption": "Argentina WW3 refuge: Thiel-linked buyers take an Andes estate the size of Mallorca, right next to a doomsday ranch. Bunker or land grab?",
+ "description": "New owners, including Martín Varsavsky and a board with lawyers close to Peter Thiel, have bought El Sosneado in Mendoza, Argentina: 328,400 hectares, about the size of Mallorca, next to Varsavsky's Wamani ranch, pitched as a World War Three refuge.\nI think it's a land and resources bet with a doomsday story on top. Would you hide out in Argentina?\nSource: Financial Times, Infobae, Perfil.",
+ "hashtags": [
+  "argentina",
+  "ww3",
+  "peterthiel",
+  "billionaires",
+  "bunker",
+  "realestate"
+ ],
+ "visuals": [
+  {
+   "type": "person",
+   "name": "Peter Thiel",
+   "at": "Peter"
+  },
+  {
+   "type": "person",
+   "name": "Martín Varsavsky",
+   "at": "Varsavsky"
+  },
+  {
+   "type": "place",
+   "name": "Andes mountains",
+   "at": "Andes"
+  }
+ ],
+ "punch": [
+  {
+   "at": "refuge.",
+   "text": "WW3 REFUGE"
+  },
+  {
+   "at": "never.",
+   "text": "NO BUNKER"
+  }
+ ],
+ "intro": {
+  "top": "Next to a WW3 refuge",
+  "big": [
+   [
+    "ESTATE THE",
+    "white"
+   ],
+   [
+    "SIZE OF MALLORCA",
+    "red"
+   ]
+  ],
+  "sub": "Thiel-linked buyers",
+  "face": "Peter Thiel",
+  "face_label": "Lawyers on the board"
+ },
+ "beats": [
+  {
+   "cam": [
+    -69.5,
+    -34.6,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Argentina",
+     "fill": "blue"
+    }
+   ],
+   "face": "Peter Thiel",
+   "pins": [
+    {
+     "ll": [
+      -69.58,
+      -35.08
+     ],
+     "label": "El Sosneado",
+     "sub": "Mendoza, Argentina"
+    }
+   ]
+  },
+  {
+   "at": "Mallorca.",
+   "cam": [
+    -30,
+    -5,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "Argentina",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      2.95,
+      39.6
+     ],
+     "to": [
+      -69.58,
+      -35.08
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      2.95,
+      39.6
+     ],
+     "label": "Mallorca",
+     "sub": "Same size"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "15 Dec 2026",
+    "headline": "Argentine ‘WWIII refuge’ owners buy one of country’s largest estates",
+    "number": "MALLORCA",
+    "number_sub": "Size of the estate",
+    "label": "New owners"
+   }
+  },
+  {
+   "at": "refuge.",
+   "cam": [
+    -69.5,
+    -34.5,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "Argentina",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -69.45,
+      -33.95
+     ],
+     "label": "Wamani",
+     "sub": "WW3 refuge ranch"
+    },
+    {
+     "ll": [
+      -69.58,
+      -35.08
+     ],
+     "label": "El Sosneado",
+     "sub": "The new estate",
+     "side": "left"
+    }
+   ],
+   "view": "Bunker next door."
+  },
+  {
+   "at": "Mendoza",
+   "cam": [
+    -66,
+    -36,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Argentina",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -68.83,
+      -32.89
+     ],
+     "label": "Mendoza",
+     "sub": "Wine country"
+    },
+    {
+     "ll": [
+      -69.58,
+      -35.08
+     ],
+     "label": "El Sosneado",
+     "sub": "San Rafael",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Broda,",
+   "cam": [
+    -69.5,
+    -34.6,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Argentina",
+     "fill": "blue"
+    }
+   ],
+   "face": "Martín Varsavsky",
+   "card": {
+    "source": "Matrix News",
+    "date": "11 Dec 2026",
+    "headline": "Thiel-linked group buys vast estate in Argentina’s Mendoza province",
+    "photo": "Martín Varsavsky",
+    "label": "Director"
+   }
+  },
+  {
+   "at": "lawyers",
+   "cam": [
+    -60,
+    -20,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Argentina",
+     "fill": "blue"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Peter Thiel",
+   "arcs": [
+    {
+     "from": [
+      -122.42,
+      37.77
+     ],
+     "to": [
+      -69.58,
+      -35.08
+     ]
+    }
+   ],
+   "card": {
+    "source": "Matrix News",
+    "date": "11 Dec 2026",
+    "headline": "Thiel-linked group buys vast estate in Argentina’s Mendoza province",
+    "photo": "Peter Thiel",
+    "label": "Thiel-linked"
+   }
+  },
+  {
+   "at": "Wamani,",
+   "cam": [
+    -69.45,
+    -33.95,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Argentina",
+     "fill": "blue"
+    }
+   ],
+   "face": "Martín Varsavsky",
+   "pins": [
+    {
+     "ll": [
+      -69.45,
+      -33.95
+     ],
+     "label": "Wamani",
+     "sub": "Varsavsky's ranch"
+    }
+   ]
+  },
+  {
+   "at": "hectares.",
+   "cam": [
+    -69.5,
+    -34.6,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Argentina",
+     "fill": "blue"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "15 Dec 2026",
+    "headline": "Argentine ‘WWIII refuge’ owners buy one of country’s largest estates",
+    "number": "328,400",
+    "number_sub": "Hectares",
+    "label": "The scale"
+   }
+  },
+  {
+   "at": "sixteen",
+   "cam": [
+    -64,
+    -34.6,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Argentina",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -58.38,
+      -34.6
+     ],
+     "to": [
+      -69.58,
+      -35.08
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -58.38,
+      -34.6
+     ],
+     "label": "Buenos Aires",
+     "sub": "16x smaller"
+    }
+   ],
+   "view": "16x Buenos Aires."
+  },
+  {
+   "at": "volcanoes,",
+   "cam": [
+    -69.8,
+    -34.6,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "Argentina",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -69.83,
+      -34.16
+     ],
+     "label": "Maipo volcano",
+     "sub": "5,323 m"
+    },
+    {
+     "ll": [
+      -69.58,
+      -35.08
+     ],
+     "label": "100+ oil wells",
+     "sub": "On the estate",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "crash",
+   "cam": [
+    -70.0,
+    -34.8,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "Argentina",
+     "fill": "blue"
+    },
+    {
+     "name": "Chile",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -70.29,
+      -34.76
+     ],
+     "label": "1972 crash site",
+     "sub": "Andes"
+    }
+   ]
+  },
+  {
+   "at": "read.",
+   "cam": [
+    -65,
+    -34,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Argentina",
+     "fill": "blue"
+    }
+   ],
+   "view": "A land bet, not a bunker."
+  },
+  {
+   "at": "peso",
+   "cam": [
+    -64,
+    -34.6,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Argentina",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -58.38,
+      -34.6
+     ],
+     "label": "Buenos Aires",
+     "sub": "Peso crushed"
+    }
+   ],
+   "view": "Hard assets, cheap pesos."
+  },
+  {
+   "at": "pitch:",
+   "cam": [
+    -40,
+    0,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "Argentina",
+     "fill": "blue"
+    },
+    {
+     "name": "Brazil",
+     "fill": "blue"
+    },
+    {
+     "name": "Chile",
+     "fill": "blue"
+    }
+   ],
+   "face": "Martín Varsavsky",
+   "view": "Americas: 200,000 war dead."
+  },
+  {
+   "at": "fear.",
+   "cam": [
+    -69.5,
+    -34.6,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Argentina",
+     "fill": "blue"
+    }
+   ],
+   "view": "They're showing you their fear."
+  },
+  {
+   "at": "hide",
+   "cam": [
+    -60,
+    -25,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Argentina",
+     "fill": "blue"
+    }
+   ],
+   "face": "Peter Thiel",
+   "question": "Would you hide out in Argentina?"
+  }
+ ]
+}
