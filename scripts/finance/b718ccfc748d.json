@@ -1,0 +1,471 @@
+{
+ "id": "b718ccfc748d",
+ "source": "TechCrunch",
+ "headline": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+ "summary": "That can fund a lot of nuclear weapons.",
+ "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+ "format": "newsglobe",
+ "title_card": "Why do Kim Jong Un's hackers want crypto?",
+ "yt_title": "Kim Jong Un's hackers stole a record $7.4bn this year",
+ "hook_type": "you",
+ "analysis_type": "ripple",
+ "script": "Kim Jong Un's hackers just had their best year. And the bill could land on you. North Korean hackers stole a record seven point four billion dollars in cryptocurrency in twenty twenty six. No missiles fired. Just keyboards. Why crypto? North Korea lives under some of the heaviest sanctions on Earth. Stolen coins are hard cash it can't get any other way. Call me cynical, but some of that likely reaches the weapons programme. Now follow the ripple. Step one, an exchange gets drained. Step two, regulators make every exchange and bank check harder. Step three, those costs land on customers, in fees and slower transfers. It's not just crypto. British prime minister Andy Burnham says cyber attacks could cut off access to bank accounts. He warned hackers could leave people unable to withdraw cash. He even said a catastrophic event could happen within weeks. Meanwhile Google just launched its most powerful cyber AI model, called Titanium. Access is limited to a small group of partners. Here's what worries me. The same tools that defend a bank can be pointed at one. Seven point four billion is roughly a billion dollars every seven weeks. My bet? Twenty twenty seven beats this record, unless exchanges get far tougher. If next year's total comes in lower, I'm wrong. So when hackers drain an exchange, who should pay: the exchange, or you?",
+ "caption": "North Korea hackers stole a record $7.4 billion in crypto this year. How that ends up in your bank fees.",
+ "description": "North Korean hackers stole a record $7.4bn in crypto in 2026, and Andy Burnham is warning cyber attacks could cut people off from their bank accounts.\nThat's roughly a billion every seven weeks for a heavily sanctioned state. When an exchange gets drained, who should pick up the bill, the exchange or its customers?",
+ "hashtags": [
+  "northkorea",
+  "kimjongun",
+  "hackers",
+  "crypto",
+  "cybersecurity",
+  "andyburnham",
+  "google"
+ ],
+ "intro": {
+  "top": "Kim Jong Un's hackers",
+  "big": [
+   [
+    "$7.4B",
+    "red"
+   ],
+   [
+    "STOLEN",
+    "white"
+   ]
+  ],
+  "sub": "A record year of crypto theft",
+  "face": "Kim Jong Un",
+  "face_label": "North Korea's leader"
+ },
+ "visuals": [
+  {
+   "q": "Kim Jong Un",
+   "type": "person",
+   "at": "Kim"
+  },
+  {
+   "q": "Pyongyang skyline",
+   "type": "place",
+   "at": "North"
+  },
+  {
+   "q": "bitcoin coin",
+   "type": "thing",
+   "at": "crypto?"
+  },
+  {
+   "q": "computer keyboard",
+   "type": "thing",
+   "at": "keyboards."
+  },
+  {
+   "q": "Andy Burnham",
+   "type": "person",
+   "at": "Burnham"
+  },
+  {
+   "q": "cash machine",
+   "type": "thing",
+   "at": "withdraw"
+  },
+  {
+   "q": "Google headquarters",
+   "type": "entity",
+   "at": "Google"
+  }
+ ],
+ "data": [
+  {
+   "at": "record",
+   "kind": "big",
+   "title": "Crypto stolen in 2026",
+   "items": [
+    {
+     "label": "North Korean hackers",
+     "display": "$7.4B"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "keyboards.",
+   "text": "JUST KEYBOARDS"
+  },
+  {
+   "at": "weeks.",
+   "text": "WITHIN WEEKS"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    127.0,
+    39.0,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "face": "Kim Jong Un"
+  },
+  {
+   "at": "bill",
+   "cam": [
+    60,
+    40,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "arcs": [
+    {
+     "from": [
+      125.75,
+      39.02
+     ],
+     "to": [
+      -0.13,
+      51.51
+     ]
+    }
+   ],
+   "view": "The bill could reach you."
+  },
+  {
+   "at": "stole",
+   "cam": [
+    127.0,
+    39.5,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      125.75,
+      39.02
+     ],
+     "label": "Pyongyang",
+     "sub": "North Korea"
+    }
+   ],
+   "card": {
+    "source": "TechCrunch",
+    "date": "16 Dec 2026",
+    "headline": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+    "number": "$7.4B",
+    "number_sub": "crypto stolen",
+    "label": "A record"
+   }
+  },
+  {
+   "at": "missiles",
+   "cam": [
+    127.0,
+    39.5,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "view": "No missiles. Just keyboards."
+  },
+  {
+   "at": "sanctions",
+   "cam": [
+    118,
+    38,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    },
+    {
+     "name": "China",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "view": "Crypto is cash it can't get."
+  },
+  {
+   "at": "cynical,",
+   "cam": [
+    126.5,
+    39.8,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "face": "Kim Jong Un",
+   "view": "I bet some funds weapons."
+  },
+  {
+   "at": "ripple.",
+   "cam": [
+    60,
+    40,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      125.75,
+      39.02
+     ],
+     "to": [
+      -0.13,
+      51.51
+     ]
+    },
+    {
+     "from": [
+      125.75,
+      39.02
+     ],
+     "to": [
+      -74.0,
+      40.7
+     ]
+    }
+   ]
+  },
+  {
+   "at": "customers,",
+   "cam": [
+    -0.13,
+    51.51,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "Your bank",
+     "sub": "Fees and slower transfers"
+    }
+   ]
+  },
+  {
+   "at": "Burnham",
+   "cam": [
+    -1.5,
+    53.0,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "16 Dec 2026",
+    "headline": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+    "number": "CASH",
+    "number_sub": "access at risk",
+    "label": "PM's warning"
+   }
+  },
+  {
+   "at": "catastrophic",
+   "cam": [
+    -80.19,
+    25.76,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "uk",
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -80.19,
+      25.76
+     ],
+     "label": "After the G20",
+     "sub": "Miami, Florida"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "16 Dec 2026",
+    "headline": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+    "number": "WEEKS",
+    "number_sub": "to a catastrophe?",
+    "label": "Burnham says"
+   }
+  },
+  {
+   "at": "Google",
+   "cam": [
+    -122.08,
+    37.42,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "16 Dec 2026",
+    "headline": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+    "logo": "Google",
+    "label": "Titanium"
+   }
+  },
+  {
+   "at": "worries",
+   "cam": [
+    -122.08,
+    37.42,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "blue"
+    }
+   ],
+   "view": "Defence tools can attack too."
+  },
+  {
+   "at": "every",
+   "cam": [
+    127.0,
+    39.0,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "view": "A billion every seven weeks."
+  },
+  {
+   "at": "bet?",
+   "cam": [
+    60,
+    40,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "view": "2027 beats this record."
+  },
+  {
+   "at": "wrong.",
+   "cam": [
+    60,
+    40,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "view": "Lower total? I'm wrong."
+  },
+  {
+   "at": "pay:",
+   "cam": [
+    60,
+    40,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "face": "Kim Jong Un",
+   "question": "Who pays for a hack: exchange or you?"
+  }
+ ]
+}
