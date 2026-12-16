@@ -1,0 +1,457 @@
+{
+ "id": "d85c45e8de16",
+ "source": "The Guardian",
+ "headline": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
+ "url": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
+ "format": "newsglobe",
+ "opener": "statement",
+ "length": 60,
+ "title_card": "Trump is suing the BBC your £150 levy would fund",
+ "hook_type": "name_number",
+ "analysis_type": "prediction",
+ "script": "Donald Trump wants ten billion dollars from the BBC. And you might end up funding the side he's suing. Trump has agreed to answer questions under oath in his defamation lawsuit. Seven hours, on the record, on the nineteenth and twentieth of January. Now the twist. The government just proposed a new way to fund the BBC. Every UK household would pay a hundred and fifty pounds a year. The licence fee is one hundred and eighty. Pay it today? You'd save thirty pounds. Don't pay it? You'd start paying a hundred and fifty. That should lift the BBC's income by hundreds of millions. The BBC is also being told to move its headquarters out of London. And Scotland's government says it will oppose the levy. Here's my prediction. I think this lawsuit settles before Trump ever sits in that chair. Neither side wants seven hours of sworn answers on the evening news. And there's a pattern. ABC and Paramount both settled with him rather than go to trial. If he's answering questions on the nineteenth, I'm wrong. Here's why it's your money. Ten billion dollars is more than a full year of licence fee money. Any payout, and every legal bill, comes out of one pot. Under this plan, every household fills it, including yours. So should the BBC settle with Trump, or fight him in court?",
+ "figures_source": [
+  "The Guardian 15 Dec 2026 (candidate d85c45e8de16): Trump to be deposed 19-20 January, seven hours on the record over two days, $10bn defamation lawsuit against the BBC, after months of legal wrangling",
+  "BBC 15 Dec 2026 (candidate cc7a801355dc): Trump agrees to answer questions under oath in BBC defamation lawsuit",
+  "BBC 16 Dec 2026 (candidate 2717d233c983): Government to propose £150 fee on all households to fund BBC; licence fee cut from £180",
+  "FT 16 Dec 2026 (candidate 1f47d33a2d82): Every UK household to pay £150 levy to fund the BBC",
+  "FT 16 Dec 2026 (candidate e7a0c62af3f6): national media licence likely to increase BBC income by hundreds of millions of pounds",
+  "FT 16 Dec 2026 (candidate c226d8c89b65): BBC told to move HQ out of London as part of new funding deal",
+  "FT 15 Dec 2026 (candidate a2bf4886ecb8): Scottish government rejects Burnham's draft plan to fund BBC"
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump",
+   "type": "person",
+   "at": "Trump"
+  },
+  {
+   "q": "Broadcasting House London",
+   "type": "entity",
+   "at": "BBC"
+  }
+ ],
+ "intro": {
+  "top": "Trump vs the BBC",
+  "big": [
+   [
+    "$10BN",
+    "red"
+   ],
+   [
+    "LAWSUIT",
+    "white"
+   ]
+  ],
+  "sub": "Under oath in January",
+  "face": "Donald Trump",
+  "face_label": "Suing the BBC"
+ },
+ "punch": [
+  {
+   "at": "twist",
+   "text": "THE TWIST"
+  },
+  {
+   "at": "wrong",
+   "text": "I'M WRONG"
+  },
+  {
+   "at": "yours",
+   "text": "YOURS"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    -40,
+    47,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "BBC",
+   "cam": [
+    -0.1436,
+    51.5188,
+    7.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.1436,
+      51.5188
+     ],
+     "label": "BBC HQ",
+     "sub": "Broadcasting House"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "15 Dec 2026",
+    "headline": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
+    "number": "$10BN",
+    "number_sub": "defamation lawsuit",
+    "label": "Trump v BBC"
+   }
+  },
+  {
+   "at": "oath",
+   "cam": [
+    -77.0365,
+    38.8977,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "arcs": [
+    {
+     "from": [
+      -77.0365,
+      38.8977
+     ],
+     "to": [
+      -0.1436,
+      51.5188
+     ]
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "15 Dec 2026",
+    "headline": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+    "photo": "Donald Trump",
+    "label": "Deposition agreed"
+   }
+  },
+  {
+   "at": "Seven",
+   "cam": [
+    -77.0365,
+    38.8977,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "The Guardian",
+    "date": "15 Dec 2026",
+    "headline": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
+    "number": "7 HOURS",
+    "number_sub": "19 and 20 January",
+    "label": "On the record"
+   }
+  },
+  {
+   "at": "government",
+   "cam": [
+    -0.1276,
+    51.5034,
+    7.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.1276,
+      51.5034
+     ],
+     "label": "Downing Street",
+     "sub": "New BBC funding plan"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "16 Dec 2026",
+    "headline": "Government to propose £150 fee on all households to fund BBC",
+    "number": "£150",
+    "number_sub": "every household",
+    "label": "New BBC levy"
+   }
+  },
+  {
+   "at": "licence",
+   "cam": [
+    -2.5,
+    54,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "16 Dec 2026",
+    "headline": "Every UK household to pay £150 levy to fund the BBC",
+    "number": "£180",
+    "number_sub": "licence fee today",
+    "label": "Cut to £150"
+   }
+  },
+  {
+   "at": "income",
+   "cam": [
+    -0.1436,
+    51.5188,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "16 Dec 2026",
+    "headline": "How Burnham’s £150 levy could leave the BBC richer but more divisive",
+    "number": "MORE CASH",
+    "number_sub": "hundreds of millions",
+    "label": "BBC income"
+   }
+  },
+  {
+   "at": "headquarters",
+   "cam": [
+    -1.5,
+    52.5,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.1436,
+      51.5188
+     ],
+     "label": "London",
+     "sub": "BBC told to move out"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "16 Dec 2026",
+    "headline": "BBC told to move HQ out of London as part of new funding deal",
+    "number": "MOVE HQ",
+    "number_sub": "out of London",
+    "label": "Funding deal"
+   }
+  },
+  {
+   "at": "Scotland's",
+   "cam": [
+    -3.1749,
+    55.9521,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -3.1749,
+      55.9521
+     ],
+     "label": "Holyrood",
+     "sub": "Edinburgh"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "15 Dec 2026",
+    "headline": "Scottish government rejects Burnham’s draft plan to fund BBC",
+    "number": "REJECTED",
+    "number_sub": "Scottish government",
+    "label": "SNP opposes levy"
+   }
+  },
+  {
+   "at": "prediction",
+   "cam": [
+    -40,
+    47,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "face": "Donald Trump",
+   "view": "This settles before January."
+  },
+  {
+   "at": "ABC",
+   "cam": [
+    -73.9857,
+    40.7484,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -73.9857,
+      40.7484
+     ],
+     "label": "New York",
+     "sub": "ABC and Paramount settled"
+    }
+   ],
+   "view": "Networks pay to make it stop."
+  },
+  {
+   "at": "money",
+   "cam": [
+    -0.1436,
+    51.5188,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.1436,
+      51.5188
+     ],
+     "label": "One pot",
+     "sub": "Payouts and legal bills"
+    }
+   ],
+   "view": "Any payout is your money."
+  },
+  {
+   "at": "should",
+   "cam": [
+    -40,
+    47,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "face": "Donald Trump",
+   "question": "Settle with Trump, or fight?"
+  }
+ ],
+ "yt_title": "Trump wants $10bn from the BBC, and you'd fund it",
+ "caption": "Trump BBC lawsuit: he'll answer questions under oath in January, as every UK household gets a £150 BBC levy",
+ "description": "Trump will be questioned under oath for seven hours in January over his $10bn BBC lawsuit. Same week, every UK household gets asked to pay £150 for the BBC.\nMy guess is it settles first. Settle or fight, what would you do?",
+ "hashtags": [
+  "trump",
+  "bbc",
+  "bbclawsuit",
+  "licencefee",
+  "uk",
+  "ukpolitics",
+  "worldnews"
+ ]
+}
