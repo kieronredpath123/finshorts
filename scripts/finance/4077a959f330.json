@@ -1,0 +1,579 @@
+{
+ "id": "4077a959f330",
+ "source": "CNBC",
+ "headline": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
+ "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
+ "format": "newsglobe",
+ "figures_source": [
+  "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html (Rep. Sam Liccardo's Ukraine Satellite Communications Accountability Act: commission on who made each Starlink/Starshield restriction; pauses new federal funding and new FAA/FCC licences; NASA freezes new SpaceX deals; Ukrainian officials: limits without warning, cut connectivity when drones exceeded about 100 mph, some drones dropped; White House, SpaceX and Pentagon each deny sole responsibility; Musk accused Zelenskyy of lying in November; Liccardo: 'non-punitive', no interruption = no adverse consequences)"
+ ],
+ "visuals": [
+  {
+   "q": "Elon Musk",
+   "type": "person",
+   "at": "Musk"
+  },
+  {
+   "q": "SpaceX",
+   "type": "entity",
+   "at": "SpaceX."
+  },
+  {
+   "q": "Volodymyr Zelenskyy",
+   "type": "person",
+   "at": "Zelensky"
+  }
+ ],
+ "title_card": "Could Elon Musk lose his government money over Ukraine?",
+ "yt_title": "Elon Musk's SpaceX faces a funding freeze over Ukraine",
+ "hook_type": "consequence",
+ "analysis_type": "bull_bear",
+ "script": "Elon Musk could lose every new government dollar over Ukraine. And the people who'd really pay aren't in Congress. House Democrats just introduced a bill to freeze new federal funding for SpaceX. It also pauses new launch licences. The trigger is Starlink in Ukraine. Ukrainian officials say limits arrived without warning and cut drones off mid-flight. Above about a hundred miles an hour, the link reportedly dropped, and so did some drones. Last month, Musk accused Zelensky of lying about it. The White House, SpaceX and the Pentagon each deny sole responsibility. The bill wants a commission to find out who made each call. Its sponsor, Sam Liccardo, calls it non-punitive. Promise no interruptions, and nothing happens. Here's the bull case. It stalls, like most bills do, and SpaceX shrugs. The bear case? NASA freezes new deals with the rocket company it leans on to reach space. Honestly, I think the bull case wins. But the risk doesn't vanish. One company now controls the internet over a war zone. Governments hate that leverage. For your money, SpaceX now carries political risk, like an oil major. If you own its shares, or a fund that does, every Washington fight can move your price. And the people who'd really pay? Ukraine's soldiers, whose drones depend on one man's satellites. So should one billionaire hold the off switch in a war?",
+ "caption": "Elon Musk Starlink Ukraine row: Democrats want SpaceX's government money frozen until someone admits who cut the drones off.",
+ "description": "A House bill wants new federal money and launch licences for SpaceX paused until there's an answer on who limited Starlink for Ukraine's drones. Musk says Zelensky's lying, and nobody in Washington will own it.\nI doubt the bill goes anywhere, but one company running the internet over a war zone isn't going away. Should one person hold that switch?",
+ "hashtags": [
+  "elonmusk",
+  "starlink",
+  "ukraine",
+  "spacex",
+  "nasa",
+  "zelensky",
+  "worldnews",
+  "geopolitics"
+ ],
+ "intro": {
+  "top": "Elon Musk",
+  "big": [
+   [
+    "FUNDS",
+    "red"
+   ],
+   [
+    "FROZEN?",
+    "white"
+   ]
+  ],
+  "sub": "Over Starlink in Ukraine",
+  "face": "Elon Musk",
+  "face_label": "House bill, 16 Dec"
+ },
+ "punch": [
+  {
+   "at": "dropped,",
+   "text": "DROPPED"
+  },
+  {
+   "at": "leverage.",
+   "text": "LEVERAGE"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    -40,
+    45,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "us",
+    "ua"
+   ],
+   "face": "Elon Musk"
+  },
+  {
+   "at": "Democrats",
+   "cam": [
+    -77.04,
+    38.9,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Elon Musk",
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "US Capitol",
+     "sub": "Washington"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "16 Dec 2026",
+    "headline": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
+    "number": "FREEZE",
+    "number_sub": "new federal funds",
+    "label": "House bill"
+   }
+  },
+  {
+   "at": "licences",
+   "cam": [
+    -118.33,
+    33.92,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Elon Musk",
+   "pins": [
+    {
+     "ll": [
+      -118.33,
+      33.92
+     ],
+     "label": "SpaceX HQ",
+     "sub": "Hawthorne, California"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "16 Dec 2026",
+    "headline": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
+    "photo": "Elon Musk",
+    "label": "Launch licences paused"
+   }
+  },
+  {
+   "at": "Starlink",
+   "cam": [
+    -30,
+    45,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "us",
+    "ua"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -118.33,
+      33.92
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -118.33,
+      33.92
+     ],
+     "label": "SpaceX",
+     "sub": "Starlink",
+     "side": "left"
+    },
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "Ukraine's army"
+    }
+   ]
+  },
+  {
+   "at": "drones",
+   "cam": [
+    34,
+    48.8,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.8,
+      48.3
+     ],
+     "label": "Front line",
+     "sub": "Drone operations"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "16 Dec 2026",
+    "headline": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
+    "number": "CUT OFF",
+    "number_sub": "without warning",
+    "label": "Ukrainian officials"
+   }
+  },
+  {
+   "at": "hundred",
+   "cam": [
+    34,
+    48.8,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "16 Dec 2026",
+    "headline": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
+    "number": "100 MPH",
+    "number_sub": "link dropped above",
+    "label": "Reported limit"
+   }
+  },
+  {
+   "at": "Zelensky",
+   "cam": [
+    30.52,
+    50.45,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "face": "Volodymyr Zelenskyy",
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "Zelensky"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "30 Nov 2026",
+    "headline": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian Americans",
+    "photo": "Volodymyr Zelenskyy",
+    "label": "Musk vs Zelensky"
+   }
+  },
+  {
+   "at": "White",
+   "cam": [
+    -77.04,
+    38.9,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "White House",
+     "sub": "Denies it"
+    },
+    {
+     "ll": [
+      -77.06,
+      38.87
+     ],
+     "label": "Pentagon",
+     "sub": "Denies it",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "16 Dec 2026",
+    "headline": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
+    "number": "NOBODY",
+    "number_sub": "takes the blame",
+    "label": "Who cut it?"
+   }
+  },
+  {
+   "at": "Liccardo,",
+   "cam": [
+    -77.04,
+    38.9,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "16 Dec 2026",
+    "headline": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
+    "number": "NO CUTS",
+    "number_sub": "= no penalty",
+    "label": "Sponsor's offer"
+   }
+  },
+  {
+   "at": "bull",
+   "cam": [
+    -98,
+    39,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Elon Musk",
+   "view": "Bill stalls. SpaceX shrugs."
+  },
+  {
+   "at": "NASA",
+   "cam": [
+    -80.6,
+    28.57,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -80.6,
+      28.57
+     ],
+     "label": "Kennedy Space Center",
+     "sub": "NASA's launch base"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "16 Dec 2026",
+    "headline": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
+    "number": "NO NEW DEALS",
+    "number_sub": "NASA freeze",
+    "label": "Bear case"
+   }
+  },
+  {
+   "at": "Honestly,",
+   "cam": [
+    -98,
+    39,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Elon Musk",
+   "view": "Bull case wins. For now."
+  },
+  {
+   "at": "controls",
+   "cam": [
+    -20,
+    45,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us",
+    "ua"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -118.33,
+      33.92
+     ],
+     "to": [
+      37.8,
+      48.3
+     ]
+    }
+   ],
+   "view": "One man's off switch."
+  },
+  {
+   "at": "money,",
+   "cam": [
+    -98,
+    39,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Political risk, priced in."
+  },
+  {
+   "at": "soldiers,",
+   "cam": [
+    34,
+    48.8,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "face": "Volodymyr Zelenskyy",
+   "pins": [
+    {
+     "ll": [
+      37.8,
+      48.3
+     ],
+     "label": "Front line",
+     "sub": "Drones need Starlink"
+    }
+   ]
+  },
+  {
+   "at": "billionaire",
+   "cam": [
+    -30,
+    45,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "us",
+    "ua"
+   ],
+   "face": "Elon Musk",
+   "question": "Should Musk hold the off switch?"
+  }
+ ]
+}
