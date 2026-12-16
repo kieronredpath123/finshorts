@@ -5005,8 +5005,19 @@
       "youtube"
     ],
     "request_id": "d1b2a58477b24fd499eaae4a05b29b0b",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "O4xpDHmlSpw",
+        "post_url": "https://www.youtube.com/watch?v=O4xpDHmlSpw",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-15T08:32:03.572Z"
+      }
+    ],
+    "checked_at": "2026-12-16T03:14:55+00:00"
   },
   "9cfe54e076a7": {
     "at": "2026-12-15T11:41:44+00:00",
@@ -5016,8 +5027,28 @@
       "tiktok"
     ],
     "request_id": "1d19f46bb96d4242ab1db07a5ca78de2",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "IvfSdpLXx_E",
+        "post_url": "https://www.youtube.com/watch?v=IvfSdpLXx_E",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-15T12:07:03.320Z"
+      },
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7719501187455700257",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7719501187455700257",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-15T12:08:36.612Z"
+      }
+    ],
+    "checked_at": "2026-12-16T03:14:55+00:00"
   },
   "dd927a81e260": {
     "at": "2026-12-15T14:39:51+00:00",
@@ -5027,8 +5058,28 @@
       "tiktok"
     ],
     "request_id": "19e8e6f31feb48cd9c35421d0e6c4757",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "I-oi81uPScA",
+        "post_url": "https://www.youtube.com/watch?v=I-oi81uPScA",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-15T14:55:06.409Z"
+      },
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7719544480088476961",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7719544480088476961",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-15T14:56:57.789Z"
+      }
+    ],
+    "checked_at": "2026-12-16T03:14:55+00:00"
   },
   "a737a0f260b4": {
     "at": "2026-12-15T16:29:54+00:00",
@@ -5037,8 +5088,19 @@
       "tiktok"
     ],
     "request_id": "e5e3cc12d3474281aa01604f68713b0f",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7719583152586362145",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7719583152586362145",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-15T17:27:00.098Z"
+      }
+    ],
+    "checked_at": "2026-12-16T03:14:55+00:00"
   },
   "133ee9f847e2": {
     "at": "2026-12-15T17:31:30+00:00",
@@ -5047,8 +5109,19 @@
       "youtube"
     ],
     "request_id": "86aefc19592c418a8297db14ec02c8d0",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "XfwvAXrkTvA",
+        "post_url": "https://www.youtube.com/watch?v=XfwvAXrkTvA",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-15T18:16:05.143Z"
+      }
+    ],
+    "checked_at": "2026-12-16T03:14:55+00:00"
   },
   "ed727d243509": {
     "at": "2026-12-15T19:32:51+00:00",
@@ -5058,8 +5131,28 @@
       "tiktok"
     ],
     "request_id": "6b7f84f2e8e044dfb2f8d162b80d81ac",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "qsZpWHfyL1E",
+        "post_url": "https://www.youtube.com/watch?v=qsZpWHfyL1E",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-15T19:47:03.543Z"
+      },
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7719619747595291943",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7719619747595291943",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-15T19:48:36.118Z"
+      }
+    ],
+    "checked_at": "2026-12-16T03:14:55+00:00"
   },
   "8d340e50a2ed": {
     "at": "2026-12-15T21:39:43+00:00",
@@ -5069,8 +5162,28 @@
       "tiktok"
     ],
     "request_id": "f4bfe96c824f42f297996f6d1677e365",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "MVR-GwxzBr8",
+        "post_url": "https://www.youtube.com/watch?v=MVR-GwxzBr8",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-15T22:22:05.788Z"
+      },
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7719659680187845921",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7719659680187845921",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-15T22:23:07.316Z"
+      }
+    ],
+    "checked_at": "2026-12-16T03:14:55+00:00"
   },
   "34bcc91bb8c4": {
     "at": "2026-12-15T22:33:40+00:00",
@@ -5079,8 +5192,19 @@
       "tiktok"
     ],
     "request_id": "97bb03619dfb44a9a74ff6344495a377",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7719665555598265633",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7719665555598265633",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-15T22:46:24.177Z"
+      }
+    ],
+    "checked_at": "2026-12-16T03:14:55+00:00"
   },
   "trpzeldeal16": {
     "at": "2026-12-16T02:20:44+00:00",
