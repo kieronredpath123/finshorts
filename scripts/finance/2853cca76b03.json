@@ -68,15 +68,15 @@
   }
  ],
  "intro": {
-  "top": "Next to a WW3 refuge",
+  "top": "Estate the size of Mallorca",
   "big": [
    [
-    "ESTATE THE",
-    "white"
+    "WW3",
+    "red"
    ],
    [
-    "SIZE OF MALLORCA",
-    "red"
+    "HIDEOUT",
+    "white"
    ]
   ],
   "sub": "Thiel-linked buyers",
@@ -406,18 +406,14 @@
   {
    "at": "crash",
    "cam": [
-    -70.0,
+    -69.8,
     -34.8,
-    5.0
+    3.6
    ],
    "areas": [
     {
      "name": "Argentina",
      "fill": "blue"
-    },
-    {
-     "name": "Chile",
-     "fill": "red"
     }
    ],
    "pins": [
