@@ -1,0 +1,305 @@
+{
+ "id": "34c2e139dfb4",
+ "source": "The Guardian",
+ "headline": "Warren Buffett’s will sets aside millions for his longtime employees",
+ "url": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
+ "format": "newsglobe",
+ "figures_source": "Same-day candidate 1d8ece86280b (FT, \\$180mn gifts, \\$160bn fortune mostly to charity)",
+ "opener": "statement",
+ "length": 40,
+ "title_card": "Warren Buffett's will pays his office staff $100,000 each",
+ "hook_type": "name_number",
+ "analysis_type": "myth",
+ "script": "Warren Buffett's will gives his office staff a hundred grand. And his own kids got a sliver. In Omaha, every Berkshire head office worker with six months' service gets one hundred thousand dollars. His wife gets one hundred million. His three kids, twenty million each. All in, about one hundred eighty million in gifts. Sounds huge. It isn't. His fortune is around one hundred sixty billion, and the bulk goes to charity. That's roughly one dollar in nine hundred. I think people misread this as a billionaire spoiling his circle. He always said kids should get enough to do anything, not enough to do nothing. For your money: he wanted his wife's cash mostly in a cheap S and P five hundred tracker. The same fund in most pensions. Generous or stingy with his kids?",
+ "intro": {
+  "top": "Warren Buffett's will",
+  "big": [
+   [
+    "$100K",
+    "red"
+   ],
+   [
+    "EACH",
+    "white"
+   ]
+  ],
+  "sub": "For his head office staff",
+  "face": "Warren Buffett",
+  "face_label": "Berkshire founder"
+ },
+ "beats": [
+  {
+   "cam": [
+    -96.0,
+    39.0,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Warren Buffett"
+  },
+  {
+   "at": "office",
+   "cam": [
+    -99.5,
+    41.5,
+    7.0
+   ],
+   "areas": [
+    {
+     "name": "Nebraska",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -95.94,
+      41.26
+     ],
+     "label": "Berkshire HQ",
+     "sub": "Omaha, Nebraska"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "15 Dec 2026",
+    "headline": "Warren Buffett’s will sets aside millions for his longtime employees",
+    "photo": "Warren Buffett",
+    "label": "Staff of six months+"
+   }
+  },
+  {
+   "at": "wife",
+   "cam": [
+    -99.5,
+    41.5,
+    7.0
+   ],
+   "areas": [
+    {
+     "name": "Nebraska",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -95.94,
+      41.26
+     ],
+     "label": "Berkshire HQ",
+     "sub": "Omaha, Nebraska"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "15 Dec 2026",
+    "headline": "Warren Buffett’s will sets aside millions for his longtime employees",
+    "number": "$100M",
+    "number_sub": "to his wife",
+    "label": "Kids: $20m each"
+   }
+  },
+  {
+   "at": "gifts",
+   "cam": [
+    -96.0,
+    39.0,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Nebraska",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "14 Dec 2026",
+    "headline": "Buffett’s final payout: $180mn in parting gifts for friends and family",
+    "number": "$180M",
+    "number_sub": "parting gifts",
+    "label": "Family and friends"
+   }
+  },
+  {
+   "at": "fortune",
+   "cam": [
+    -96.0,
+    39.0,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "14 Dec 2026",
+    "headline": "Buffett’s final payout: $180mn in parting gifts for friends and family",
+    "number": "$160bn",
+    "number_sub": "fortune, mostly to charity",
+    "label": "The bulk to charity"
+   }
+  },
+  {
+   "at": "misread",
+   "cam": [
+    -99.5,
+    41.5,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "Nebraska",
+     "fill": "red"
+    }
+   ],
+   "face": "Warren Buffett",
+   "view": "Not spoiling them. Cutting them off."
+  },
+  {
+   "at": "enough",
+   "cam": [
+    -96.0,
+    39.0,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Nebraska",
+     "fill": "red"
+    }
+   ],
+   "face": "Warren Buffett",
+   "view": "Enough to do anything, not nothing."
+  },
+  {
+   "at": "tracker.",
+   "cam": [
+    -45.0,
+    45.0,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -74.01,
+      40.71
+     ],
+     "to": [
+      -0.13,
+      51.51
+     ]
+    }
+   ],
+   "view": "His pick for his wife is in your pension."
+  },
+  {
+   "at": "Generous",
+   "cam": [
+    -96.0,
+    39.0,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Warren Buffett",
+   "question": "Buffett and his kids: generous or stingy?"
+  }
+ ],
+ "punch": [
+  {
+   "at": "isn't.",
+   "text": "IT ISN'T"
+  },
+  {
+   "at": "misread",
+   "text": "MISREAD"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Warren Buffett",
+   "type": "person",
+   "at": "Warren"
+  },
+  {
+   "q": "Berkshire Hathaway",
+   "type": "entity",
+   "at": "Berkshire"
+  },
+  {
+   "q": "Omaha Nebraska skyline",
+   "type": "place",
+   "at": "Omaha,"
+  },
+  {
+   "q": "dollar bills stack",
+   "type": "thing",
+   "at": "dollars."
+  },
+  {
+   "q": "charity donation",
+   "type": "thing",
+   "at": "charity."
+  },
+  {
+   "q": "stock market chart",
+   "type": "thing",
+   "at": "pensions."
+  }
+ ],
+ "yt_title": "Warren Buffett's will gave his staff $100,000 each",
+ "caption": "Warren Buffett will details: his office staff get $100,000 each, his kids $20m, and almost all of the $160bn goes to charity",
+ "description": "Buffett's will leaves $100k to every Berkshire head office worker with six months in, $20m to each of his kids and most of the fortune to charity.\nPeople call it generous. I think it's him keeping a promise to his kids. Fair or harsh?",
+ "hashtags": [
+  "warrenbuffett",
+  "buffettwill",
+  "berkshirehathaway",
+  "billionaire",
+  "inheritance",
+  "money",
+  "investing"
+ ]
+}
