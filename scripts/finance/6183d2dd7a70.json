@@ -1,0 +1,543 @@
+{
+ "id": "6183d2dd7a70",
+ "source": "BBC",
+ "headline": "UN decries Haiti raids that killed nearly 300 people",
+ "summary": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
+ "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo",
+ "format": "newsglobe",
+ "slot_date": "2026-12-16",
+ "slot": 20,
+ "extra_headlines": [
+  "Nearly 300 killed in Haiti anti-gang offensive",
+  "UN rights chief decries death toll of nearly 300 in Haiti anti-gang drive",
+  "Nearly 300 killed in nine days in Haiti gangs crackdown: UN"
+ ],
+ "figures_source": [
+  "FT 15 Dec 2026 (Kieron's screenshot): Nearly 300 killed in Haiti anti-gang offensive; UN calls for independent investigation into alleged human rights violations by security forces including Salvadoran troops; residents evacuated from Carrefour",
+  "Al Jazeera 15 Dec 2026 https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive : 297 killed, ~150 injured, 2-10 Dec, Carrefour; Türk: 'No weapons are made in Haiti'; Vectus Global founded by Erik Prince; helicopter gunfire and armed drones; 16,000+ displaced by 13 Dec; Bukele sent about 2,500 troops in October after four Salvadoran technicians went missing in a gang attack",
+  "UPI 15 Dec 2026 https://www.upi.com/Top_News/World-News/2026/12/15/latam-haiti-carrefour-operations-deaths/4401797346511 : 16,688 displaced (IOM), moved by bus and boat to Leogane and Gressier from 10 Dec; authorities regained several critical infrastructure sites; Türk quote on manner of operations",
+  "AFP via Yahoo 15 Dec 2026: Nearly 300 killed in nine days in Haiti gangs crackdown: UN"
+ ],
+ "photos": {
+  "Nayib Bukele": [
+   "Presidente_Nayib_Bukele_(cropped).jpg"
+  ]
+ },
+ "title_card": "Who really pays for Haiti's gang war?",
+ "yt_title": "Bukele's army is fighting Haiti's gangs. Now the UN asks why",
+ "hook_type": "consequence",
+ "analysis_type": "follow_money",
+ "script": "Nayib Bukele's army is now fighting Haiti's gangs. And the bill for this war lands somewhere you wouldn't expect. In nine days, nearly three hundred people were killed near Port-au-Prince. The UN counts two hundred and ninety seven dead and about a hundred and fifty injured. More than sixteen thousand people fled. Haitian police led the offensive. Bukele sent about two thousand five hundred Salvadoran troops in October, after four Salvadoran workers went missing in a gang attack. Contractors from Vectus Global, a firm founded by Blackwater's Erik Prince, reportedly joined, with drones and helicopter gunfire. The UN rights chief, Volker Türk, wants an independent investigation into how it was done. He also made a sharp point. No weapons are made in Haiti. Follow the money. The gangs lose ground, and authorities say key sites are back in their hands. Bukele wins a global showcase for his tough on gangs brand. Private security firms win a new kind of customer: whole governments. The losers: ordinary Haitians caught in the middle. And you? Haiti is a two hour flight from Miami. When it burns, migration and aid bills land on American and European taxpayers. Honestly, I think this is where conflict is heading. Countries renting out armies, and companies selling force. My bet is the investigation names nobody. So should countries be allowed to rent out their armies?",
+ "caption": "Haiti gang war: nearly 300 killed in 9 days with El Salvador's troops in the fight. Should countries rent out their armies?",
+ "description": "The UN counts 297 people killed and about 150 injured in nine days of anti-gang operations in Carrefour, near Port-au-Prince, with Haitian police, Salvadoran troops sent by Nayib Bukele and reportedly contractors from Erik Prince's Vectus Global. Over 16,000 people fled. Volker Türk wants an independent investigation.\nI think hired armies and private force are where conflict is heading. Should countries be allowed to rent out their armies?\nSource: Financial Times, BBC, Al Jazeera, UPI.",
+ "hashtags": [
+  "haiti",
+  "bukele",
+  "elsalvador",
+  "news",
+  "geopolitics",
+  "worldnews"
+ ],
+ "visuals": [
+  {
+   "type": "person",
+   "name": "Nayib Bukele",
+   "at": "Nayib"
+  },
+  {
+   "type": "place",
+   "name": "Port-au-Prince",
+   "at": "Port-au-Prince."
+  }
+ ],
+ "punch": [
+  {
+   "at": "Haiti.",
+   "text": "NO GUNS MADE"
+  },
+  {
+   "at": "nobody.",
+   "text": "NOBODY"
+  }
+ ],
+ "intro": {
+  "top": "Nearly 300 killed in 9 days",
+  "big": [
+   [
+    "HAITI",
+    "red"
+   ],
+   [
+    "WAR",
+    "white"
+   ]
+  ],
+  "sub": "Bukele's troops",
+  "face": "Nayib Bukele",
+  "face_label": "Sent his army"
+ },
+ "beats": [
+  {
+   "cam": [
+    -72.4,
+    18.6,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Haiti",
+     "fill": "red"
+    }
+   ],
+   "face": "Nayib Bukele",
+   "pins": [
+    {
+     "ll": [
+      -72.4,
+      18.53
+     ],
+     "label": "Carrefour",
+     "sub": "Port-au-Prince"
+    }
+   ]
+  },
+  {
+   "at": "gangs.",
+   "cam": [
+    -80,
+    16,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Haiti",
+     "fill": "red"
+    },
+    {
+     "name": "El Salvador",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -89.19,
+      13.69
+     ],
+     "to": [
+      -72.34,
+      18.54
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -89.19,
+      13.69
+     ],
+     "label": "El Salvador",
+     "sub": "Bukele's troops"
+    }
+   ],
+   "face": "Nayib Bukele"
+  },
+  {
+   "at": "days,",
+   "cam": [
+    -72.4,
+    18.6,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Haiti",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -72.4,
+      18.53
+     ],
+     "label": "Carrefour",
+     "sub": "2-10 December"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "15 Dec 2026",
+    "headline": "Nearly 300 killed in Haiti anti-gang offensive",
+    "number": "~300",
+    "number_sub": "Killed in 9 days",
+    "label": "Offensive"
+   }
+  },
+  {
+   "at": "counts",
+   "cam": [
+    -72.4,
+    18.6,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Haiti",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "15 Dec 2026",
+    "headline": "UN decries Haiti raids that killed nearly 300 people",
+    "number": "297",
+    "number_sub": "Dead, UN count",
+    "label": "UN figures"
+   }
+  },
+  {
+   "at": "sixteen",
+   "cam": [
+    -72.5,
+    18.55,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "Haiti",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -72.63,
+      18.51
+     ],
+     "label": "Léogâne",
+     "sub": "Moved by bus and boat",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -72.4,
+      18.53
+     ],
+     "to": [
+      -72.63,
+      18.51
+     ]
+    }
+   ],
+   "card": {
+    "source": "AFP",
+    "date": "15 Dec 2026",
+    "headline": "Nearly 300 killed in nine days in Haiti gangs crackdown: UN",
+    "number": "16,000+",
+    "number_sub": "Fled their homes",
+    "label": "Displaced"
+   }
+  },
+  {
+   "at": "police",
+   "cam": [
+    -72.4,
+    18.6,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "Haiti",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -72.34,
+      18.54
+     ],
+     "label": "Port-au-Prince",
+     "sub": "Haitian police"
+    }
+   ]
+  },
+  {
+   "at": "sent",
+   "cam": [
+    -81,
+    16,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Haiti",
+     "fill": "red"
+    },
+    {
+     "name": "El Salvador",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -89.19,
+      13.69
+     ],
+     "to": [
+      -72.4,
+      18.53
+     ]
+    }
+   ],
+   "face": "Nayib Bukele",
+   "card": {
+    "source": "Al Jazeera",
+    "date": "15 Dec 2026",
+    "headline": "UN rights chief decries death toll of nearly 300 in Haiti anti-gang drive",
+    "photo": "Nayib Bukele",
+    "label": "2,500 troops"
+   }
+  },
+  {
+   "at": "Contractors",
+   "cam": [
+    -77,
+    22,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Haiti",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -72.4,
+      18.53
+     ]
+    }
+   ],
+   "card": {
+    "source": "Al Jazeera",
+    "date": "15 Dec 2026",
+    "headline": "UN rights chief decries death toll of nearly 300 in Haiti anti-gang drive",
+    "number": "DRONES",
+    "number_sub": "And gunships",
+    "label": "Vectus Global"
+   }
+  },
+  {
+   "at": "Türk,",
+   "cam": [
+    -40,
+    30,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "Haiti",
+     "fill": "red"
+    },
+    {
+     "name": "Switzerland",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      6.14,
+      46.2
+     ],
+     "to": [
+      -72.34,
+      18.54
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      6.14,
+      46.2
+     ],
+     "label": "UN rights office",
+     "sub": "Geneva"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "15 Dec 2026",
+    "headline": "UN decries Haiti raids that killed nearly 300 people",
+    "number": "PROBE",
+    "number_sub": "UN wants answers",
+    "label": "Investigation"
+   }
+  },
+  {
+   "at": "weapons",
+   "cam": [
+    -72.4,
+    18.8,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Haiti",
+     "fill": "red"
+    }
+   ],
+   "view": "No guns made here. Ask who sells them."
+  },
+  {
+   "at": "money.",
+   "cam": [
+    -75,
+    18,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Haiti",
+     "fill": "red"
+    }
+   ],
+   "view": "Follow the money."
+  },
+  {
+   "at": "Bukele",
+   "cam": [
+    -81,
+    16,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "El Salvador",
+     "fill": "gold"
+    },
+    {
+     "name": "Haiti",
+     "fill": "red"
+    }
+   ],
+   "face": "Nayib Bukele",
+   "view": "Bukele wins a showcase."
+  },
+  {
+   "at": "Private",
+   "cam": [
+    -77,
+    22,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Haiti",
+     "fill": "red"
+    }
+   ],
+   "view": "New customer: governments."
+  },
+  {
+   "at": "Miami.",
+   "cam": [
+    -76,
+    22,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Haiti",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -72.34,
+      18.54
+     ],
+     "to": [
+      -80.19,
+      25.76
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -80.19,
+      25.76
+     ],
+     "label": "Miami",
+     "sub": "2 hours away"
+    }
+   ]
+  },
+  {
+   "at": "Honestly,",
+   "cam": [
+    -60,
+    20,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "Haiti",
+     "fill": "red"
+    },
+    {
+     "name": "El Salvador",
+     "fill": "blue"
+    }
+   ],
+   "view": "Armies for rent."
+  },
+  {
+   "at": "rent",
+   "cam": [
+    -78,
+    17,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Haiti",
+     "fill": "red"
+    },
+    {
+     "name": "El Salvador",
+     "fill": "blue"
+    }
+   ],
+   "face": "Nayib Bukele",
+   "question": "Should countries rent out their armies?"
+  }
+ ]
+}
