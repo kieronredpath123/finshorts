@@ -1,0 +1,554 @@
+{
+ "id": "936868ea5f01",
+ "source": "FT",
+ "headline": "US in talks to sell F-35 jets to Turkey after Russia missile pledge, Trump says",
+ "summary": "US president says Ankara will give up S-400 missiles after meeting with Recep Tayyip Erdoğan at G20 summit",
+ "url": "https://www.ft.com/content/83ff11d8-be45-4821-b7db-2ee32900dd04?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "title_card": "Why would Erdoğan dump Russia's missiles for US jets?",
+ "yt_title": "Trump says Erdoğan will dump Russia's missiles for F-35s",
+ "hook_type": "you",
+ "analysis_type": "history",
+ "script": "Recep Tayyip Erdoğan's missile swap could reach your pension. And the real loser isn't Turkey. Donald Trump says the US is in talks to sell F-35 jets to Turkey. The catch? Ankara gives up its Russian S-400 missiles. Trump says that came after meeting Erdoğan at his G20 summit in Florida. That's Trump's account so far, so treat it as a claim. This has happened before, in reverse. In twenty nineteen, Turkey took delivery of the S-400 from Russia. Washington threw it out of the F-35 programme. A Nato member running Russian air defence was a red line. Turkey then spent years without America's best jet. So why switch back now? My read: Russia is busy feeding its own war in Ukraine. Arms buyers notice that, and they shop elsewhere. Now follow it to your money. The F-35 is built by Lockheed Martin. Lockheed sits inside most big American index funds. Own a world tracker in your pension, and you own a sliver of it. Russia, meanwhile, loses its showcase customer. Every S-400 in a Nato country was an advert to other buyers. Honestly? I think the deal happens, but slowly. Congress has held up jet sales to Turkey before. If Ankara still has those missiles next winter, I'm wrong. So who really lost at Trump's G20: Putin, or Erdoğan?",
+ "caption": "Turkey F-35 deal: Trump says Erdoğan will give up Russia's S-400 missiles. Putin just lost his best advert.",
+ "description": "Trump says the US is in talks to sell F-35 jets to Turkey, with Ankara giving up its Russian S-400 missiles, after he met Erdoğan at the G20 in Florida.\nTurkey was thrown out of the F-35 programme in 2019 for buying those missiles. If this happens, Lockheed wins and Russia loses its showcase customer. Who lost more here, Putin or Erdoğan?",
+ "hashtags": [
+  "turkey",
+  "erdogan",
+  "f35",
+  "russia",
+  "putin",
+  "trump",
+  "nato"
+ ],
+ "intro": {
+  "top": "Erdoğan's missile swap",
+  "big": [
+   [
+    "F-35",
+    "red"
+   ],
+   [
+    "FOR S-400",
+    "white"
+   ]
+  ],
+  "sub": "US jets for Russian missiles, Trump says",
+  "face": "Recep Tayyip Erdoğan",
+  "face_label": "Turkey's president"
+ },
+ "beats": [
+  {
+   "cam": [
+    32.85,
+    39.5,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Turkey",
+     "fill": "red"
+    }
+   ],
+   "face": "Recep Tayyip Erdoğan",
+   "pins": [
+    {
+     "ll": [
+      32.85,
+      39.93
+     ],
+     "label": "Ankara",
+     "sub": "Turkey"
+    }
+   ]
+  },
+  {
+   "at": "loser",
+   "cam": [
+    35,
+    48,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Turkey",
+     "fill": "red"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      32.85,
+      39.93
+     ]
+    }
+   ],
+   "view": "The loser isn't Turkey."
+  },
+  {
+   "at": "talks",
+   "cam": [
+    -30,
+    38,
+    1.1
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Turkey",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      32.85,
+      39.93
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "14 Dec 2026",
+    "headline": "US in talks to sell F-35 jets to Turkey after Russia missile pledge, Trump says",
+    "number": "F-35",
+    "number_sub": "US jets for Turkey",
+    "label": "Trump says"
+   }
+  },
+  {
+   "at": "catch?",
+   "cam": [
+    34,
+    47,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Turkey",
+     "fill": "red"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      32.85,
+      39.93
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Moscow",
+     "sub": "Made the S-400"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "14 Dec 2026",
+    "headline": "US in talks to sell F-35 jets to Turkey after Russia missile pledge, Trump says",
+    "number": "S-400",
+    "number_sub": "Russian missiles to go",
+    "label": "The price"
+   }
+  },
+  {
+   "at": "meeting",
+   "cam": [
+    -80.19,
+    25.76,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "pins": [
+    {
+     "ll": [
+      -80.19,
+      25.76
+     ],
+     "label": "G20 summit",
+     "sub": "Miami, Florida"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "15 Dec 2026",
+    "headline": "Four takeaways from Trump’s G20 summit",
+    "photo": "Recep Tayyip Erdoğan",
+    "label": "Met Trump"
+   }
+  },
+  {
+   "at": "claim.",
+   "cam": [
+    -77.04,
+    38.9,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Trump's word, for now."
+  },
+  {
+   "at": "twenty",
+   "cam": [
+    34,
+    47,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Turkey",
+     "fill": "red"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      32.85,
+      39.93
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      32.85,
+      39.93
+     ],
+     "label": "2019",
+     "sub": "S-400 arrives"
+    }
+   ]
+  },
+  {
+   "at": "Washington",
+   "cam": [
+    -30,
+    38,
+    1.1
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Turkey",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      32.85,
+      39.93
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "Turkey out of F-35s"
+    }
+   ]
+  },
+  {
+   "at": "Nato",
+   "cam": [
+    15,
+    48,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "Turkey",
+     "fill": "red"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Russian kit in Nato: red line."
+  },
+  {
+   "at": "Ukraine.",
+   "cam": [
+    33,
+    52,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "face": "Vladimir Putin",
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Ukraine",
+     "sub": "Russia's own war"
+    }
+   ]
+  },
+  {
+   "at": "Lockheed",
+   "cam": [
+    -97.33,
+    32.75,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.33,
+      32.75
+     ],
+     "label": "F-35 factory",
+     "sub": "Fort Worth, Texas"
+    }
+   ]
+  },
+  {
+   "at": "pension,",
+   "cam": [
+    -0.13,
+    51.51,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Your tracker owns a slice."
+  },
+  {
+   "at": "showcase",
+   "cam": [
+    37.62,
+    55.75,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Moscow",
+     "sub": "Loses its advert"
+    }
+   ]
+  },
+  {
+   "at": "Honestly?",
+   "cam": [
+    -30,
+    40,
+    1.1
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Turkey",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "It happens, but slowly."
+  },
+  {
+   "at": "winter,",
+   "cam": [
+    32.85,
+    39.5,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Turkey",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      32.85,
+      39.93
+     ],
+     "label": "Ankara",
+     "sub": "Still has S-400s?"
+    }
+   ],
+   "view": "Missiles still there? I'm wrong."
+  },
+  {
+   "at": "lost",
+   "cam": [
+    35,
+    47,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "Turkey",
+     "fill": "red"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "question": "Who lost more: Putin or Erdoğan?"
+  }
+ ]
+}
