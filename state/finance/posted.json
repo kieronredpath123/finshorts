@@ -5542,8 +5542,28 @@
       "tiktok"
     ],
     "request_id": "0a022d5111d846fd9c8128b8cdfa3f2e",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "_tEsuIHuPiI",
+        "post_url": "https://www.youtube.com/watch?v=_tEsuIHuPiI",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-17T20:16:03.925Z"
+      },
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7720369395381341473",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7720369395381341473",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-17T20:17:54.905Z"
+      }
+    ],
+    "checked_at": "2026-12-17T22:34:24+00:00"
   },
   "lutnickmegaspeed": {
     "at": "2026-12-17T19:57:05+00:00",
@@ -5553,8 +5573,28 @@
       "tiktok"
     ],
     "request_id": "bab58f6092f84e67bb7c31f604ff1064",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "SvXpk8nwJYc",
+        "post_url": "https://www.youtube.com/watch?v=SvXpk8nwJYc",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-17T20:12:04.439Z"
+      },
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7720368375066627367",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7720368375066627367",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-17T20:13:55.735Z"
+      }
+    ],
+    "checked_at": "2026-12-17T22:34:24+00:00"
   },
   "f28139b4b50c": {
     "at": "2026-12-17T21:35:49+00:00",
