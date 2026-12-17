@@ -1,0 +1,334 @@
+{
+ "id": "cefe6658d205",
+ "source": "BBC",
+ "headline": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+ "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "opener": "statement",
+ "length": 40,
+ "title_card": "Sundar Pichai's Google just paid a record $1bn",
+ "hook_type": "you",
+ "analysis_type": "ripple",
+ "script": "Sundar Pichai's Google just paid a record billion dollars. And the fine isn't even the expensive part. America's Federal Trade Commission accused Google of pushing AI on children. Its school products allegedly let kids use the Gemini chatbot without parental consent. Google settled for one billion. Schools can now switch the AI off and keep plain Search. In November, Google said that couldn't be done. Here's the chain. The regulator gets a billion. For Google, honestly, that's a parking ticket. The real cost is the reversal. I'd argue every pupil on Gemini was a future paying customer. Switch them off and that pipeline shrinks. Most global trackers hold Google, so that's your pension too. My bet is other regulators copy this within a year. Was this a fair fine, or far too small?",
+ "intro": {
+  "top": "Google pays a record",
+  "big": [
+   [
+    "$1BN",
+    "red"
+   ],
+   [
+    "FINE",
+    "white"
+   ]
+  ],
+  "sub": "AI pushed on kids in schools",
+  "face": "Sundar Pichai",
+  "face_label": "Google CEO"
+ },
+ "beats": [
+  {
+   "cam": [
+    -122.08,
+    37.42,
+    6
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.08,
+      37.42
+     ],
+     "label": "Google HQ",
+     "sub": "Mountain View, California"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Sundar Pichai",
+   "card": {
+    "source": "BBC",
+    "date": "16 Dec 2026",
+    "headline": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+    "photo": "Sundar Pichai",
+    "label": "Google boss"
+   }
+  },
+  {
+   "at": "billion",
+   "cam": [
+    -77.02,
+    38.89,
+    6
+   ],
+   "areas": [
+    {
+     "name": "District of Columbia",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.08,
+      37.42
+     ],
+     "to": [
+      -77.02,
+      38.89
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.02,
+      38.89
+     ],
+     "label": "FTC",
+     "sub": "Washington, DC"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "16 Dec 2026",
+    "headline": "Google agrees to allow schools to turn off AI features in $1bn US settlement",
+    "number": "$1BN",
+    "number_sub": "record settlement",
+    "label": "Paid to the FTC"
+   }
+  },
+  {
+   "at": "Commission",
+   "cam": [
+    -77.02,
+    38.89,
+    6
+   ],
+   "areas": [
+    {
+     "name": "District of Columbia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.02,
+      38.89
+     ],
+     "label": "FTC",
+     "sub": "Washington, DC"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "16 Dec 2026",
+    "headline": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
+    "logo": "Google",
+    "label": "Children's privacy claims"
+   }
+  },
+  {
+   "at": "Gemini",
+   "cam": [
+    -98,
+    39,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "The Verge",
+    "date": "16 Dec 2026",
+    "headline": "Google scraps plan to force schools to allow AI summaries to use search",
+    "number": "NO CONSENT",
+    "number_sub": "parents not asked, FTC says",
+    "label": "Gemini in schools"
+   }
+  },
+  {
+   "at": "November",
+   "cam": [
+    -122.08,
+    37.42,
+    5
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.08,
+      37.42
+     ],
+     "label": "Google HQ",
+     "sub": "Mountain View, California"
+    }
+   ],
+   "card": {
+    "source": "TechCrunch",
+    "date": "16 Dec 2026",
+    "headline": "Google will let schools switch off AI in Search after $1B FTC settlement",
+    "number": "U-TURN",
+    "number_sub": "since November",
+    "label": "Reversal"
+   }
+  },
+  {
+   "at": "chain",
+   "cam": [
+    -90,
+    38,
+    2.2
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.08,
+      37.42
+     ],
+     "to": [
+      -77.02,
+      38.89
+     ]
+    }
+   ],
+   "view": "A billion is a parking ticket."
+  },
+  {
+   "at": "reversal",
+   "cam": [
+    -122.08,
+    37.42,
+    4
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "gold"
+    }
+   ],
+   "view": "The U-turn costs more than the fine."
+  },
+  {
+   "at": "trackers",
+   "cam": [
+    -98,
+    39,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "view": "Your pension owns Google."
+  },
+  {
+   "at": "bet",
+   "cam": [
+    -30,
+    30,
+    1.2
+   ],
+   "view": "Other regulators copy this within a year."
+  },
+  {
+   "at": "fair",
+   "cam": [
+    -122.08,
+    37.42,
+    5
+   ],
+   "face": "Sundar Pichai",
+   "question": "Fair fine, or far too small?"
+  }
+ ],
+ "data": [
+  {
+   "at": "settled",
+   "kind": "big",
+   "title": "Google's FTC settlement",
+   "items": [
+    {
+     "label": "record payout",
+     "display": "$1bn"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "parking",
+   "text": "PARKING TICKET"
+  },
+  {
+   "at": "shrinks",
+   "text": "PIPELINE SHRINKS"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Sundar Pichai",
+   "type": "person",
+   "at": "Sundar"
+  },
+  {
+   "q": "Google",
+   "type": "entity",
+   "at": "Google"
+  },
+  {
+   "q": "Federal Trade Commission building",
+   "type": "gov",
+   "at": "Commission"
+  },
+  {
+   "q": "school classroom laptops",
+   "type": "thing",
+   "at": "children"
+  },
+  {
+   "q": "Gemini",
+   "type": "entity",
+   "at": "Gemini"
+  },
+  {
+   "q": "stock market screen",
+   "type": "thing",
+   "at": "trackers"
+  }
+ ],
+ "yt_title": "Google just paid a record $1bn over AI in schools",
+ "caption": "Google fine: $1 billion over pushing AI on kids in schools. The money's the cheap part, the U-turn is what really costs them",
+ "description": "Google is paying a record $1bn to settle FTC claims it pushed AI on children through its school products, and schools can now switch the AI off.\nA billion is small change for Google. Losing a generation of Gemini users isn't. Fair fine or way too small?",
+ "hashtags": [
+  "google",
+  "googlefine",
+  "ai",
+  "schools",
+  "gemini",
+  "tech",
+  "stocks"
+ ]
+}
