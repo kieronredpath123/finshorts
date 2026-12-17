@@ -1,0 +1,474 @@
+{
+ "id": "173b696c59b5",
+ "source": "BBC",
+ "headline": "Trump vetoes Epstein files bill minutes before deadline",
+ "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+ "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
+ "format": "newsglobe",
+ "slot_date": "2026-12-17",
+ "slot": 12,
+ "extra_headlines": [
+  "Donald Trump vetoes bill to release more Epstein files",
+  "Trump vetoes Epstein files bill, setting up override showdown with Congress",
+  "Trump vetoes Epstein files bill minutes before midnight deadline",
+  "Trump vetoes bill calling for release of more Epstein files",
+  "Trump Vetoes Epstein Bill Despite Nearly Unanimous Congressional Support",
+  "President Trump vetoes Jeffrey Epstein files bill, rejecting bipartisan demands for more transparency"
+ ],
+ "figures_source": [
+  "BBC 17 Dec 2026 (candidate 173b696c59b5): veto minutes before deadline",
+  "FT 17 Dec 2026 (Kieron's screenshot): Trump says legislation would not 'result in additional public transparency'; would divert DOJ resources",
+  "NBC News 16 Dec 2026: Epstein Files Transparency Act II vetoed <20 min before midnight; House 419-4 on 1 Dec, Senate unanimous consent 2 Dec; lets victims, state prosecutors and members of Congress sue DOJ; Trump: unconstitutional, would harm victims, no additional transparency; Massie: DOJ withholds over 3 million files; override vote Thursday 9am ET, two-thirds both chambers",
+  "CBS News 17 Dec 2026: DOJ says it already released every permissible document; Sen. Tom Cotton backs override",
+  "History: Congress overrode Trump's FY2021 NDAA veto on 1 Jan 2021; Trump signed the first Epstein Files Transparency Act in Nov 2025 after initially opposing it"
+ ],
+ "photos": {
+  "Thomas Massie": [
+   "Massie_Thomas_119th_Congress_(cropped_2).jpg"
+  ]
+ },
+ "title_card": "Can Congress overrule Trump on the Epstein files?",
+ "hook_type": "contrarian",
+ "analysis_type": "history",
+ "script": "Everyone thinks Donald Trump just buried the Epstein files. He may have done the opposite. On Wednesday night, under twenty minutes before it became law, Trump vetoed a bill to release more of them. The House had passed it four hundred and nineteen to four. The Senate passed it without a single objection. It would let survivors, state prosecutors and Congress sue the Justice Department for holding files back. Trump calls it unconstitutional, says it would harm victims, and says it adds no transparency. The department says it already released everything it legally can. Thomas Massie, the Republican behind the bill, says more than three million files are still being withheld. Today the House votes on an override, needing two thirds of both chambers. This has happened before. In his first term, Congress overrode his veto of a defence bill. And last year he opposed the first Epstein law, then signed it once the votes were clearly there. So here's my read. A veto against numbers like these rarely kills a bill. It keeps it on the front page for another week. Why does that touch your money? Your taxes and the budget behind your pension's shares all run through those same votes. If his own party overrules him today, his grip looks weaker going into next year. So will Congress override Trump, or back down?",
+ "visuals": [
+  {
+   "q": "Donald Trump",
+   "type": "person",
+   "at": "Trump"
+  },
+  {
+   "q": "Thomas Massie",
+   "type": "person",
+   "at": "Massie"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "entity",
+   "at": "House"
+  }
+ ],
+ "intro": {
+  "top": "Trump vs Congress",
+  "big": [
+   [
+    "VETO",
+    "red"
+   ],
+   [
+    "EPSTEIN",
+    "white"
+   ]
+  ],
+  "sub": "Override vote today",
+  "face": "Donald Trump",
+  "face_label": "Vetoed the bill"
+ },
+ "punch": [
+  {
+   "at": "opposite",
+   "text": "THE OPPOSITE"
+  },
+  {
+   "at": "before",
+   "text": "BEEN HERE"
+  },
+  {
+   "at": "weaker",
+   "text": "WEAKER"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    -96,
+    40,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "vetoed",
+   "cam": [
+    -77.0365,
+    38.8977,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.0365,
+      38.8977
+     ],
+     "label": "White House",
+     "sub": "Veto before midnight"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "17 Dec 2026",
+    "headline": "Trump vetoes Epstein files bill minutes before deadline",
+    "photo": "Donald Trump",
+    "label": "Vetoed"
+   }
+  },
+  {
+   "at": "House",
+   "cam": [
+    -77.0091,
+    38.8899,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.0091,
+      38.8899
+     ],
+     "label": "Capitol",
+     "sub": "House and Senate"
+    }
+   ],
+   "card": {
+    "source": "Washington Sun",
+    "date": "17 Dec 2026",
+    "headline": "Trump Vetoes Epstein Bill Despite Nearly Unanimous Congressional Support",
+    "number": "NEARLY ALL",
+    "number_sub": "of Congress voted yes",
+    "label": "Bipartisan"
+   }
+  },
+  {
+   "at": "Senate",
+   "cam": [
+    -77.0091,
+    38.8899,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "WBAL",
+    "date": "17 Dec 2026",
+    "headline": "President Trump vetoes Jeffrey Epstein files bill, rejecting bipartisan demands for more transparency",
+    "number": "UNANIMOUS",
+    "number_sub": "in the Senate",
+    "label": "No objection"
+   }
+  },
+  {
+   "at": "sue",
+   "cam": [
+    -77.025,
+    38.8933,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.025,
+      38.8933
+     ],
+     "label": "Justice Department",
+     "sub": "Could be sued"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "17 Dec 2026",
+    "headline": "Donald Trump vetoes bill to release more Epstein files",
+    "number": "SUE DOJ",
+    "number_sub": "if files held back",
+    "label": "What the bill does"
+   }
+  },
+  {
+   "at": "unconstitutional",
+   "cam": [
+    -77.0365,
+    38.8977,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "Axios",
+    "date": "17 Dec 2026",
+    "headline": "Trump vetoes bill calling for release of more Epstein files",
+    "photo": "Donald Trump",
+    "label": "Trump's reasons"
+   }
+  },
+  {
+   "at": "department",
+   "cam": [
+    -77.025,
+    38.8933,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.025,
+      38.8933
+     ],
+     "label": "DOJ",
+     "sub": "Says it released all it can"
+    }
+   ],
+   "card": {
+    "source": "CBS News",
+    "date": "17 Dec 2026",
+    "headline": "Trump vetoes Epstein files bill minutes before midnight deadline",
+    "number": "ALL RELEASED",
+    "number_sub": "says the DOJ",
+    "label": "DOJ's line"
+   }
+  },
+  {
+   "at": "Massie",
+   "cam": [
+    -84.27,
+    38.2,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -84.27,
+      38.2
+     ],
+     "label": "Kentucky",
+     "sub": "Massie's district"
+    }
+   ],
+   "card": {
+    "source": "NBC News",
+    "date": "16 Dec 2026",
+    "headline": "Trump vetoes Epstein files bill, setting up override showdown with Congress",
+    "photo": "Thomas Massie",
+    "label": "Bill's sponsor"
+   }
+  },
+  {
+   "at": "override",
+   "cam": [
+    -77.0091,
+    38.8899,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.0091,
+      38.8899
+     ],
+     "label": "House vote",
+     "sub": "Needs two thirds"
+    }
+   ],
+   "card": {
+    "source": "NBC News",
+    "date": "16 Dec 2026",
+    "headline": "Trump vetoes Epstein files bill, setting up override showdown with Congress",
+    "number": "OVERRIDE",
+    "number_sub": "vote today",
+    "label": "Showdown"
+   }
+  },
+  {
+   "at": "before",
+   "cam": [
+    -77.0091,
+    38.8899,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "view": "Congress has beaten his veto before."
+  },
+  {
+   "at": "signed",
+   "cam": [
+    -77.0365,
+    38.8977,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "view": "He fought the first law, then signed it."
+  },
+  {
+   "at": "read",
+   "cam": [
+    -96,
+    40,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "view": "A veto keeps it on the front page."
+  },
+  {
+   "at": "money",
+   "cam": [
+    -74.0113,
+    40.7069,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.0113,
+      40.7069
+     ],
+     "label": "Wall Street",
+     "sub": "Your pension's shares"
+    }
+   ],
+   "view": "Your money runs through Congress."
+  },
+  {
+   "at": "will",
+   "cam": [
+    -96,
+    40,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "question": "Override Trump, or back down?"
+  }
+ ],
+ "yt_title": "Trump vetoed the Epstein files bill. Will Congress overrule?",
+ "caption": "Trump vetoes the Epstein files bill minutes before it became law. The House votes on an override today",
+ "description": "Trump vetoed the second Epstein files bill late Wednesday, less than 20 minutes before it would have become law. It passed the House 419-4 and the Senate unanimously. An override needs two thirds of both chambers.\nSources: BBC, FT, NBC News, CBS News.\nWill Congress override him, or back down?",
+ "hashtags": [
+  "trump",
+  "epsteinfiles",
+  "congress",
+  "uspolitics",
+  "worldnews",
+  "news"
+ ]
+}
