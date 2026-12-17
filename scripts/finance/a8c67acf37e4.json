@@ -1,1 +1,948 @@
-{"slot_date": "2026-12-17", "slot": 18}
+{
+ "source": "FT",
+ "headline": "EU fines TikTok almost €2bn for being too addictive",
+ "summary": "Brussels levies highest digital penalty yet and orders changes to app’s infinite scroll and autoplay functions",
+ "url": "https://www.ft.com/content/cdc92a44-2db5-48e3-963c-b3421eb0bb69",
+ "format": "newsglobe",
+ "slot_date": "2026-12-17",
+ "figures_source": [
+  "CNBC 17 Dec 2026 https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html : Commission fined TikTok €1.91bn, record under the Digital Services Act; previous largest DSA fine €550m on AliExpress in July; infinite scroll, autoplay, highly personalised feeds 'reinforce excessive and compulsive use'; Henna Virkkunen: 'The app functions like a slot machine, that even minors can access 24/7'; TikTok must adapt design, action plan due end of May 2027, else periodic penalty payments; TikTok strongly disagrees and will appeal; more than 189 million EU users; owned by Beijing-headquartered ByteDance; probe opened February 2024",
+  "The Verge 17 Dec 2026 (candidate 08f2e8ddc01e): €1.91 billion; infinite scroll, autoplay, short videos and personalised feeds",
+  "BBC 17 Dec 2026 (candidate 2ee5b77e0994): TikTok strongly disagreed and will appeal",
+  "Maths: €1.91bn / €550m = 3.5x; €1.91bn / 189m EU users = about €10 per user"
+ ],
+ "photos": {
+  "Ursula von der Leyen": [
+   "Ursula_von_der_Leyen_2024.jpg"
+  ]
+ },
+ "id": "a8c67acf37e4",
+ "slot": 18,
+ "title_card": "Why did Ursula von der Leyen fine TikTok almost €2bn?",
+ "hook_type": "question",
+ "analysis_type": "ripple",
+ "script": "Why did Ursula von der Leyen's Commission just fine TikTok almost two billion euros? And why should Meta's investors be the ones sweating? On Thursday Brussels fined TikTok one point nine one billion euros. It's the highest penalty yet under the Digital Services Act. The reason is simple. Brussels says TikTok is built to be too addictive. Infinite scroll, autoplay and personalised feeds, it says, reinforce compulsive use. Henna Virkkunen, the EU's tech chief, compared the app to a slot machine. TikTok, owned by Beijing's ByteDance, strongly disagrees and will appeal. It has until the end of next May to submit a plan to change. Now follow the ripple. Step one, TikTok has to build real limits for one hundred and eighty nine million Europeans. Step two, fewer minutes scrolling means fewer ads seen, so less money per user. Step three, the precedent. Instagram Reels and YouTube Shorts run on the same endless feed. Step four is you. Meta and Alphabet are among the biggest holdings in most global tracker funds and pensions. I think the fine itself barely matters. It works out at about ten euros per European user. The design order is the real bill, and I doubt it stops at TikTok. If Meta faces a similar case within a year, I'm right. So is Europe protecting users, or punishing success?",
+ "visuals": [
+  {
+   "q": "Ursula von der Leyen",
+   "type": "person",
+   "at": "Ursula"
+  },
+  {
+   "q": "TikTok",
+   "type": "entity",
+   "at": "TikTok"
+  },
+  {
+   "q": "Meta Platforms",
+   "type": "entity",
+   "at": "Meta's"
+  },
+  {
+   "q": "Berlaymont building Brussels",
+   "type": "place",
+   "at": "Brussels"
+  },
+  {
+   "q": "Henna Virkkunen",
+   "type": "person",
+   "at": "Henna"
+  },
+  {
+   "q": "ByteDance",
+   "type": "entity",
+   "at": "ByteDance"
+  },
+  {
+   "q": "Alphabet Inc",
+   "type": "entity",
+   "at": "Alphabet"
+  }
+ ],
+ "intro": {
+  "top": "Ursula von der Leyen",
+  "big": [
+   [
+    "€1.9BN",
+    "red"
+   ],
+   [
+    "FINE",
+    "white"
+   ]
+  ],
+  "sub": "TikTok too addictive",
+  "face": "Ursula von der Leyen",
+  "face_label": "EU Commission chief"
+ },
+ "punch": [
+  {
+   "at": "sweating",
+   "text": "META?"
+  },
+  {
+   "at": "you",
+   "text": "YOUR PENSION"
+  },
+  {
+   "at": "bill",
+   "text": "REAL BILL"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    10,
+    50,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    }
+   ],
+   "face": "Ursula von der Leyen"
+  },
+  {
+   "cam": [
+    4.35,
+    50.85,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    }
+   ],
+   "at": "Thursday",
+   "face": "Ursula von der Leyen",
+   "pins": [
+    {
+     "ll": [
+      4.3517,
+      50.8503
+     ],
+     "label": "European Commission",
+     "sub": "Brussels"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "17 Dec 2026",
+    "headline": "EU fines TikTok almost €2bn for being too addictive",
+    "photo": "Ursula von der Leyen",
+    "label": "Highest digital penalty"
+   }
+  },
+  {
+   "cam": [
+    4.35,
+    50.85,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    }
+   ],
+   "at": "highest",
+   "card": {
+    "source": "BBC",
+    "date": "17 Dec 2026",
+    "headline": "TikTok fined €1.9bn and told to stop 'addictive features'",
+    "number": "€1.9BN",
+    "number_sub": "record DSA fine",
+    "label": "Digital Services Act"
+   }
+  },
+  {
+   "cam": [
+    10,
+    50,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    }
+   ],
+   "at": "addictive",
+   "card": {
+    "source": "The Verge",
+    "date": "17 Dec 2026",
+    "headline": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
+    "logo": "TikTok",
+    "label": "Scroll, autoplay, feeds"
+   }
+  },
+  {
+   "cam": [
+    4.35,
+    50.85,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    }
+   ],
+   "at": "Henna",
+   "card": {
+    "source": "CNBC",
+    "date": "17 Dec 2026",
+    "headline": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
+    "number": "24/7",
+    "number_sub": "even for minors",
+    "label": "Like a slot machine"
+   }
+  },
+  {
+   "at": "Beijing's",
+   "cam": [
+    60,
+    45,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "arcs": [
+    {
+     "from": [
+      116.4074,
+      39.9042
+     ],
+     "to": [
+      4.3517,
+      50.8503
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4074,
+      39.9042
+     ],
+     "label": "ByteDance",
+     "sub": "Beijing"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "17 Dec 2026",
+    "headline": "TikTok fined €1.9bn and told to stop 'addictive features'",
+    "logo": "TikTok",
+    "label": "TikTok will appeal"
+   }
+  },
+  {
+   "cam": [
+    4.35,
+    50.85,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    }
+   ],
+   "at": "May",
+   "card": {
+    "source": "FT",
+    "date": "17 Dec 2026",
+    "headline": "EU fines TikTok almost €2bn for being too addictive",
+    "number": "MAY 2027",
+    "number_sub": "plan due",
+    "label": "Scroll and autoplay"
+   }
+  },
+  {
+   "cam": [
+    10,
+    50,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    }
+   ],
+   "at": "ripple",
+   "card": {
+    "source": "CNBC",
+    "date": "17 Dec 2026",
+    "headline": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
+    "number": "189M",
+    "number_sub": "EU users",
+    "label": "Step one: limits"
+   }
+  },
+  {
+   "at": "fewer",
+   "cam": [
+    116.4,
+    39.9,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4074,
+      39.9042
+     ],
+     "label": "ByteDance",
+     "sub": "Beijing HQ"
+    }
+   ],
+   "view": "Fewer minutes, fewer ads."
+  },
+  {
+   "at": "precedent",
+   "cam": [
+    -122.1,
+    37.45,
+    7.0
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.1484,
+      37.4848
+     ],
+     "label": "Meta",
+     "sub": "Instagram Reels"
+    },
+    {
+     "ll": [
+      -122.084,
+      37.422
+     ],
+     "label": "Google",
+     "sub": "YouTube Shorts",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      4.3517,
+      50.8503
+     ],
+     "to": [
+      -122.1484,
+      37.4848
+     ]
+    }
+   ]
+  },
+  {
+   "at": "you",
+   "cam": [
+    -74.0,
+    40.7,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.0113,
+      40.7069
+     ],
+     "label": "Wall Street",
+     "sub": "Your pension's shares"
+    }
+   ],
+   "view": "Step four is your pension."
+  },
+  {
+   "cam": [
+    10,
+    50,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    }
+   ],
+   "at": "barely",
+   "face": "Ursula von der Leyen",
+   "view": "About €10 a user. Small."
+  },
+  {
+   "cam": [
+    10,
+    50,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    }
+   ],
+   "at": "design",
+   "face": "Ursula von der Leyen",
+   "view": "The design order is the real bill."
+  },
+  {
+   "cam": [
+    10,
+    50,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    }
+   ],
+   "at": "protecting",
+   "face": "Ursula von der Leyen",
+   "question": "Protecting users, or punishing success?"
+  }
+ ],
+ "yt_title": "Ursula von der Leyen just fined TikTok €1.9bn",
+ "caption": "TikTok fine EU: almost two billion for addictive design, and Instagram and YouTube use the same scroll.",
+ "description": "Brussels fined TikTok €1.91bn for being too addictive and wants infinite scroll and autoplay changed.\nIf it works on TikTok, Reels and Shorts look next. Protecting users or punishing success?",
+ "hashtags": [
+  "tiktok",
+  "eu",
+  "ursulavonderleyen",
+  "meta",
+  "bytedance",
+  "socialmedia",
+  "tech",
+  "worldnews"
+ ]
+}
