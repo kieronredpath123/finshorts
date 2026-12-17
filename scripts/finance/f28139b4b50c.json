@@ -1,0 +1,916 @@
+{
+ "id": "f28139b4b50c",
+ "source": "BBC",
+ "headline": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+ "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+ "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "photos": {
+  "Narendra Modi": [
+   "The_official_portrait_of_Shri_Narendra_Modi,_the_Prime_Minister_of_the_Republic_of_India.jpg"
+  ]
+ },
+ "title_card": "Why did Modi and the EU just sign the 'mother of all deals'?",
+ "hook_type": "question",
+ "analysis_type": "bull_bear",
+ "script": "Why did Narendra Modi's India just sign what's being called the mother of all deals? And why might your shopping basket care more than Washington? India and the European Union have signed a landmark trade deal. It opens markets on both sides. And it lands in the middle of Donald Trump's global tariff wars. The bigger plan is Modi's. New Delhi has been pushing its economy toward exports, away from growth led by spending at home. One analysis says his mega deals could turn India into a two trillion dollar export powerhouse. So what's going on? When America builds walls, everyone else builds roads around them. Europe needs buyers. India needs customers. Both want to lean less on Washington. Bull case first. Cheaper Indian goods reach European shelves. European firms sell into a country of well over a billion people. And both get a cushion against American tariffs. Now the bear case. Trade deals get signed fast and delivered slowly. Tariff cuts often phase in over years, and Indian factories still have to prove they can scale. Honestly? I lean bull, but slowly. I think the real winner is the shopper. More competition usually means cheaper clothes, phones and medicines over time. If Indian exports barely move in two years, I'm wrong. So is this the deal that makes tariffs matter less, or just a nice signing photo?",
+ "visuals": [
+  {
+   "q": "Narendra Modi",
+   "type": "person",
+   "at": "Narendra"
+  },
+  {
+   "q": "European Commission Berlaymont building",
+   "type": "place",
+   "at": "European"
+  },
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "New Delhi",
+   "type": "place",
+   "at": "Delhi"
+  },
+  {
+   "q": "container ship port",
+   "type": "thing",
+   "at": "exports"
+  },
+  {
+   "q": "Brussels",
+   "type": "place",
+   "at": "Europe"
+  },
+  {
+   "q": "shopping basket",
+   "type": "thing",
+   "at": "shelves"
+  }
+ ],
+ "intro": {
+  "top": "Narendra Modi",
+  "big": [
+   [
+    "$2T",
+    "red"
+   ],
+   [
+    "EXPORTS",
+    "white"
+   ]
+  ],
+  "sub": "India and EU sign",
+  "face": "Narendra Modi",
+  "face_label": "'Mother of all deals'"
+ },
+ "data": [
+  {
+   "at": "two",
+   "kind": "big",
+   "title": "India's export goal",
+   "items": [
+    {
+     "label": "export powerhouse",
+     "display": "$2tn"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "roads",
+   "text": "ROADS."
+  },
+  {
+   "at": "slowly",
+   "text": "SLOWLY."
+  },
+  {
+   "at": "shopper",
+   "text": "YOU WIN?"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    45,
+    38,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    },
+    {
+     "name": "India",
+     "fill": "gold"
+    }
+   ],
+   "face": "Narendra Modi"
+  },
+  {
+   "at": "European",
+   "cam": [
+    45,
+    38,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    },
+    {
+     "name": "India",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      77.209,
+      28.6139
+     ],
+     "to": [
+      4.3517,
+      50.8503
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      77.209,
+      28.6139
+     ],
+     "label": "New Delhi",
+     "sub": "India"
+    },
+    {
+     "ll": [
+      4.3517,
+      50.8503
+     ],
+     "label": "Brussels",
+     "sub": "European Union",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "17 Dec 2026",
+    "headline": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+    "photo": "Narendra Modi",
+    "label": "Landmark trade deal"
+   }
+  },
+  {
+   "at": "opens",
+   "cam": [
+    45,
+    38,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    },
+    {
+     "name": "India",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      4.3517,
+      50.8503
+     ],
+     "to": [
+      77.209,
+      28.6139
+     ]
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "17 Dec 2026",
+    "headline": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+    "number": "BOTH WAYS",
+    "number_sub": "markets opened",
+    "label": "India and the EU"
+   }
+  },
+  {
+   "at": "Trump's",
+   "cam": [
+    -77.0,
+    38.9,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.0365,
+      38.8977
+     ],
+     "label": "White House",
+     "sub": "Tariff wars"
+    }
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "BBC",
+    "date": "17 Dec 2026",
+    "headline": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+    "photo": "Donald Trump",
+    "label": "Global tariff wars"
+   }
+  },
+  {
+   "at": "Delhi",
+   "cam": [
+    78,
+    22,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "India",
+     "fill": "gold"
+    }
+   ],
+   "face": "Narendra Modi",
+   "pins": [
+    {
+     "ll": [
+      77.209,
+      28.6139
+     ],
+     "label": "New Delhi",
+     "sub": "Export push"
+    },
+    {
+     "ll": [
+      72.8777,
+      19.076
+     ],
+     "label": "Mumbai",
+     "sub": "Ports and factories",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "17 Dec 2026",
+    "headline": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+    "photo": "Narendra Modi",
+    "label": "Exports over home spending"
+   }
+  },
+  {
+   "at": "two",
+   "cam": [
+    78,
+    22,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "India",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "17 Dec 2026",
+    "headline": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+    "number": "$2T",
+    "number_sub": "export goal",
+    "label": "Mega trade deals"
+   }
+  },
+  {
+   "at": "walls",
+   "cam": [
+    -20,
+    35,
+    1.1
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    },
+    {
+     "name": "India",
+     "fill": "gold"
+    },
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      77.209,
+      28.6139
+     ],
+     "to": [
+      4.3517,
+      50.8503
+     ]
+    }
+   ],
+   "view": "America builds walls. Others build roads."
+  },
+  {
+   "at": "bull",
+   "cam": [
+    10,
+    50,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      4.3517,
+      50.8503
+     ],
+     "label": "European shelves",
+     "sub": "Cheaper Indian goods"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      77.209,
+      28.6139
+     ],
+     "to": [
+      4.3517,
+      50.8503
+     ]
+    }
+   ],
+   "view": "Bull: cheaper goods, bigger markets."
+  },
+  {
+   "at": "billion",
+   "cam": [
+    78,
+    22,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "India",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      4.3517,
+      50.8503
+     ],
+     "to": [
+      77.209,
+      28.6139
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      77.209,
+      28.6139
+     ],
+     "label": "India",
+     "sub": "1bn+ shoppers"
+    }
+   ]
+  },
+  {
+   "at": "bear",
+   "cam": [
+    45,
+    38,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    },
+    {
+     "name": "India",
+     "fill": "gold"
+    }
+   ],
+   "view": "Bear: signed fast, delivered slowly."
+  },
+  {
+   "at": "Honestly",
+   "cam": [
+    45,
+    38,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    },
+    {
+     "name": "India",
+     "fill": "gold"
+    }
+   ],
+   "face": "Narendra Modi",
+   "view": "I lean bull, but slowly."
+  },
+  {
+   "at": "shopper",
+   "cam": [
+    10,
+    50,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    }
+   ],
+   "view": "The real winner is the shopper."
+  },
+  {
+   "at": "wrong",
+   "cam": [
+    78,
+    22,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "India",
+     "fill": "gold"
+    }
+   ],
+   "face": "Narendra Modi",
+   "view": "Flat exports in two years? I'm wrong."
+  },
+  {
+   "at": "tariffs",
+   "cam": [
+    45,
+    38,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    },
+    {
+     "name": "India",
+     "fill": "gold"
+    }
+   ],
+   "face": "Narendra Modi",
+   "question": "Tariff beater, or just a nice photo?"
+  }
+ ],
+ "yt_title": "Modi just signed the 'mother of all deals' with the EU",
+ "caption": "India EU trade deal just got signed in the middle of Trump's tariff wars. Cheaper stuff for you, or just a nice photo?",
+ "description": "India and the EU have signed a big trade deal, and Modi wants India selling two trillion dollars' worth of stuff abroad.\nI think shoppers win this one eventually, but it'll take years. Tariff beater or just a nice photo?",
+ "hashtags": [
+  "india",
+  "eu",
+  "modi",
+  "tradedeal",
+  "tariffs",
+  "trump",
+  "worldnews",
+  "business"
+ ]
+}
