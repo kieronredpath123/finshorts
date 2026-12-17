@@ -1,0 +1,562 @@
+{
+ "id": "lutnickmegaspeed",
+ "source": "FT",
+ "headline": "Lutnick agrees Megaspeed smuggled Nvidia chips into China",
+ "url": "https://www.ft.com/",
+ "format": "newsglobe",
+ "slot": 15,
+ "slot_date": "2026-12-17",
+ "title_card": "Who let Nvidia's chips slip into China, Lutnick?",
+ "hook_type": "consequence",
+ "analysis_type": "follow_money",
+ "script": "Howard Lutnick just admitted Nvidia chips reached China. And the bill for it may land in your pension. He told senators Megaspeed, a Singapore cloud company, smuggled Nvidia chips into China. He says Megaspeed's Alice Huang will be indicted very soon. She's the suspected Chinese spy who reportedly had an affair with Jensen Huang. Critics say Commerce was too slow to blacklist Megaspeed. Lutnick's defence? Nvidia's own no sale list was just as good. He says Nvidia cut Megaspeed off in June last year. A State Department cable reportedly found one point two billion dollars of smuggled chips reached China. And Lutnick says Huang texted him that licences cost Nvidia forty billion dollars in sales. The smugglers won first. Nvidia, by Lutnick's account, kept selling to Megaspeed until last June. Now Nvidia pays. Tougher checks mean fewer sales, and that forty billion hole gets deeper. Washington loses too. A company's private list doing the government's job looks weak. Own a US tracker fund or workplace pension? Nvidia is one of its biggest holdings. It has already halved since October. Two point nine trillion dollars, gone. Chip stocks rallied before this hearing. Honestly? I don't think that lasts. The indictment is the headline. The real risk is Congress writing stricter export rules. That hits Nvidia's sales for years, not days. So who should have stopped Megaspeed?",
+ "extra_headlines": [
+  "Lutnick agrees Megaspeed smuggled Nvidia chips into China",
+  "Lutnick says Nvidia’s ‘no sale’ list equivalent to US’s blacklist",
+  "Howard Lutnick hearing: US commerce secretary says Megaspeed’s Alice Huang to be indicted ‘very soon’",
+  "Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
+  "Watch Live: Howard Lutnick testifies at Senate hearing on Nvidia chip scandal"
+ ],
+ "figures_source": [
+  "FT live blog 17 Dec 2026 (Kieron's screenshots): Lutnick agrees Megaspeed smuggled Nvidia chips into China; acknowledged some Nvidia chips were likely smuggled into China; says Nvidia's 'no sale' list equivalent to US blacklist; expects Megaspeed's Alice Huang, the suspected Chinese spy who had an affair with Nvidia's Jensen Huang, to be indicted 'very soon'",
+  "AP via CTV 17 Dec 2026 https://www.ctvnews.ca/world/article/lutnick-says-alice-huang-chinese-businesswoman-in-nvidia-scandal-will-soon-be-indicted/ : Lutnick says Alice Huang will soon be indicted",
+  "CBS News live blog 17 Dec 2026 https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/ : Megaspeed is a Singaporean cloud computing company; critics say Lutnick slow-walked entity listing; Lutnick says Nvidia put Megaspeed on its no-sale list in June 2025 and cut off supply; June 2026 State Dept cable: at least $1.2 billion in smuggled chips reached China over 18 months; Lutnick says Huang texted '$40 billion of sales gone because of your licenses'",
+  "FT 16 Dec 2026 (candidate 8cdd0bf9dd5b): Nvidia stock halves from October record, about $2.9tn lost",
+  "CNBC 17 Dec 2026 (candidate 579c40e28a8c): chip stocks rally ahead of Lutnick testimony"
+ ],
+ "visuals": [
+  {
+   "q": "Howard Lutnick",
+   "type": "person",
+   "at": "Howard"
+  },
+  {
+   "q": "Nvidia",
+   "type": "entity",
+   "at": "Nvidia"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "senators"
+  },
+  {
+   "q": "Singapore skyline",
+   "type": "place",
+   "at": "Singapore"
+  },
+  {
+   "q": "Jensen Huang",
+   "type": "person",
+   "at": "Jensen"
+  },
+  {
+   "q": "Wall Street sign New York",
+   "type": "place",
+   "at": "pension"
+  }
+ ],
+ "intro": {
+  "top": "Howard Lutnick",
+  "big": [
+   [
+    "SMUGGLED",
+    "red"
+   ],
+   [
+    "NVIDIA",
+    "white"
+   ]
+  ],
+  "sub": "Chips reached China, he admits",
+  "face": "Howard Lutnick",
+  "face_label": "US commerce secretary"
+ },
+ "punch": [
+  {
+   "at": "good",
+   "text": "JUST AS GOOD?"
+  },
+  {
+   "at": "weak",
+   "text": "LOOKS WEAK"
+  },
+  {
+   "at": "days",
+   "text": "YEARS, NOT DAYS"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    -77.0091,
+    38.8899,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Howard Lutnick"
+  },
+  {
+   "at": "senators",
+   "cam": [
+    -77.0091,
+    38.8899,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Howard Lutnick",
+   "pins": [
+    {
+     "ll": [
+      -77.0091,
+      38.8899
+     ],
+     "label": "US Senate",
+     "sub": "Lutnick testifies"
+    }
+   ],
+   "card": {
+    "source": "CBS",
+    "date": "17 Dec 2026",
+    "headline": "Watch Live: Howard Lutnick testifies at Senate hearing on Nvidia chip scandal",
+    "photo": "Howard Lutnick",
+    "label": "Senate hearing"
+   }
+  },
+  {
+   "at": "Megaspeed",
+   "cam": [
+    103.8198,
+    1.3521,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Singapore",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      103.8198,
+      1.3521
+     ],
+     "label": "Megaspeed",
+     "sub": "Singapore cloud firm"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      103.8198,
+      1.3521
+     ],
+     "to": [
+      116.3912,
+      39.9067
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "17 Dec 2026",
+    "headline": "Lutnick agrees Megaspeed smuggled Nvidia chips into China",
+    "logo": "Nvidia",
+    "label": "Smuggled into China"
+   }
+  },
+  {
+   "at": "indicted",
+   "cam": [
+    -77.0091,
+    38.8899,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Howard Lutnick",
+   "card": {
+    "source": "FT",
+    "date": "17 Dec 2026",
+    "headline": "Howard Lutnick hearing: US commerce secretary says Megaspeed’s Alice Huang to be indicted ‘very soon’",
+    "number": "VERY SOON",
+    "number_sub": "indictment expected",
+    "label": "Alice Huang"
+   }
+  },
+  {
+   "at": "spy",
+   "cam": [
+    -121.9636,
+    37.3706,
+    7.0
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Jensen Huang",
+   "pins": [
+    {
+     "ll": [
+      -121.9636,
+      37.3706
+     ],
+     "label": "Nvidia HQ",
+     "sub": "Santa Clara, California"
+    }
+   ],
+   "card": {
+    "source": "AP",
+    "date": "17 Dec 2026",
+    "headline": "Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
+    "photo": "Jensen Huang",
+    "label": "Nvidia scandal"
+   }
+  },
+  {
+   "at": "blacklist",
+   "cam": [
+    -77.0091,
+    38.8899,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Howard Lutnick",
+   "card": {
+    "source": "FT",
+    "date": "17 Dec 2026",
+    "headline": "Lutnick says Nvidia’s ‘no sale’ list equivalent to US’s blacklist",
+    "number": "NO SALE",
+    "number_sub": "Nvidia's own list",
+    "label": "Lutnick's defence"
+   }
+  },
+  {
+   "at": "June",
+   "cam": [
+    -121.9636,
+    37.3706,
+    7.0
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Jensen Huang",
+   "pins": [
+    {
+     "ll": [
+      -121.9636,
+      37.3706
+     ],
+     "label": "Nvidia",
+     "sub": "Cut Megaspeed off, June 2025"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -121.9636,
+      37.3706
+     ],
+     "to": [
+      103.8198,
+      1.3521
+     ]
+    }
+   ]
+  },
+  {
+   "at": "cable",
+   "cam": [
+    121.0,
+    23.7,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Taiwan",
+     "fill": "red"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "arcs": [
+    {
+     "from": [
+      121.5654,
+      25.033
+     ],
+     "to": [
+      116.3912,
+      39.9067
+     ]
+    }
+   ],
+   "card": {
+    "source": "CBS",
+    "date": "17 Dec 2026",
+    "headline": "Watch Live: Howard Lutnick testifies at Senate hearing on Nvidia chip scandal",
+    "number": "$1.2BN",
+    "number_sub": "smuggled chips",
+    "label": "State Dept cable"
+   }
+  },
+  {
+   "at": "texted",
+   "cam": [
+    -121.9636,
+    37.3706,
+    7.0
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Jensen Huang",
+   "card": {
+    "source": "CBS",
+    "date": "17 Dec 2026",
+    "headline": "Watch Live: Howard Lutnick testifies at Senate hearing on Nvidia chip scandal",
+    "number": "$40BN",
+    "number_sub": "sales lost, Huang texted",
+    "label": "Huang to Lutnick"
+   }
+  },
+  {
+   "at": "smugglers",
+   "cam": [
+    -175,
+    70,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "arcs": [
+    {
+     "from": [
+      103.8198,
+      1.3521
+     ],
+     "to": [
+      116.3912,
+      39.9067
+     ]
+    },
+    {
+     "from": [
+      -121.9636,
+      37.3706
+     ],
+     "to": [
+      103.8198,
+      1.3521
+     ]
+    }
+   ],
+   "view": "Smugglers won first."
+  },
+  {
+   "at": "pays",
+   "cam": [
+    -121.9636,
+    37.3706,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Jensen Huang",
+   "view": "Now Nvidia pays."
+  },
+  {
+   "at": "pension",
+   "cam": [
+    -74.0113,
+    40.7069,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.0113,
+      40.7069
+     ],
+     "label": "Wall Street",
+     "sub": "In your tracker fund"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "16 Dec 2026",
+    "headline": "Nvidia stock halves from October’s record high",
+    "number": "$2.9TN",
+    "number_sub": "market value lost",
+    "label": "Halved since October"
+   }
+  },
+  {
+   "at": "rallied",
+   "cam": [
+    -74.0113,
+    40.7069,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "17 Dec 2026",
+    "headline": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
+    "number": "RALLY",
+    "number_sub": "before the hearing",
+    "label": "Chip stocks"
+   }
+  },
+  {
+   "at": "risk",
+   "cam": [
+    -77.0091,
+    38.8899,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Howard Lutnick",
+   "view": "Stricter rules last longer."
+  },
+  {
+   "at": "stopped",
+   "cam": [
+    -175,
+    70,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "face": "Howard Lutnick",
+   "question": "Nvidia's job, or Lutnick's?"
+  }
+ ],
+ "yt_title": "Lutnick admits Nvidia chips were smuggled into China",
+ "caption": "Lutnick hearing: Nvidia chips smuggled into China via Megaspeed, and Alice Huang could be indicted soon",
+ "description": "Lutnick told senators Megaspeed smuggled Nvidia chips into China and says Alice Huang will be indicted very soon.\nHis defence is that Nvidia's own no sale list did the job. Whose job was it to stop this, Nvidia's or Commerce's?",
+ "hashtags": [
+  "howardlutnick",
+  "nvidia",
+  "megaspeed",
+  "chips",
+  "china",
+  "jensenhuang",
+  "breakingnews"
+ ]
+}
