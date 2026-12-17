@@ -1,0 +1,526 @@
+{
+ "id": "09210467afa3",
+ "source": "FT",
+ "headline": "Alleged conman inserted himself into US-Iran talks",
+ "summary": "Discredited FBI informant Gaurav Srivastava has used US Treasury contacts to present himself as a channel between Washington and Tehran",
+ "url": "https://www.ft.com/content/219b5814-aafc-4874-9586-4adc6dd5df82?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "slot_date": "2026-12-17",
+ "slot": 8.5,
+ "extra_headlines": [
+  "Indian-Origin Man Accused Of Posing As CIA Agent Emerges As Secret Link Between US And Iran",
+  "Accused Fraudster Used as Unofficial Iran Conduit Met with Vance, Bessent at White House"
+ ],
+ "figures_source": [
+  "FT 16 Dec 2026 (Kieron's screenshot + feed): Alleged conman inserted himself into US-Iran talks; channel since September; Treasury contacts incl. Gene Lange; showed a Treasury letter to Iran's government appearing to back his role; claims ties to speaker Ghalibaf",
+  "Axios via Archyde 17 Dec 2026 https://www.archyde.com/accused-fraudster-used-as-unofficial-iran-conduit-met-with-vance-bessent-at-white-house/ : met Vance and Bessent at the White House on 3 Dec; Emirati and Qatari officials in an Iran session with Witkoff and Kushner declined to meet him after learning he was in the building; paid FBI informant 2019-2024, closed 'for cause' 2024; Troost suit over $43mn+, alleged CIA impersonation; Srivastava denies, calls suit baseless and recordings fake",
+  "Daily Jagran 17 Dec 2026 https://www.thedailyjagran.com/world/news/indian-origin-man-gaurav-srivastava-accused-of-posing-as-cia-agent-emerges-secret-link-between-us-iran-report-10340211"
+ ],
+ "photos": {
+  "JD Vance": [
+   "March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance_(medium_crop)_(2).jpg"
+  ],
+  "Scott Bessent": [
+   "Official_portrait_of_Treasury_Secretary_Scott_Bessent_(borderless)_(cropped).jpg"
+  ]
+ },
+ "title_card": "Did an accused conman get into JD Vance's Iran talks?",
+ "yt_title": "JD Vance met the accused fake spy passing messages to Iran",
+ "hook_type": "question",
+ "analysis_type": "ripple",
+ "script": "Why did JD Vance meet a man accused of posing as a CIA agent? He was carrying messages to Iran. His name is Gaurav Srivastava. The Financial Times says he has acted as a channel between Washington and Tehran since September, using contacts at the US Treasury. He even showed people a Treasury letter to Iran that seemed to back his role. Axios says he met Vance and Scott Bessent at the White House on December the third. The same day, Qatari and Emirati officials came to talk about Iran. When they heard he was in the building, they refused to meet him. His past is the problem. He was a paid FBI informant from twenty nineteen, until the FBI dropped him for cause. A Dutch oil trader, Niels Troost, is suing him, saying he posed as a CIA agent and cost him over forty three million dollars. Srivastava denies it all and says the recordings are fake. Here's the ripple. Iran talks decide how freely oil moves through the Gulf. If the real mediators walk away, a deal takes longer, and fear keeps oil prices high. That lands on your petrol and your heating bill. Honestly, I think this is what happens when diplomacy goes freelance. Nobody checked who was at the door. So should someone with no official job carry messages for a superpower?",
+ "caption": "Iran talks: an ex FBI informant accused of posing as a CIA agent was passing US messages to Tehran. Who let him in?",
+ "description": "The FT says Gaurav Srivastava, a former FBI informant dropped 'for cause', has been acting as a channel between Washington and Tehran since September using US Treasury contacts. Axios says he met JD Vance and Scott Bessent at the White House on 3 December, and Gulf mediators refused to meet him. Dutch oil trader Niels Troost is suing him over $43 million, alleging he posed as a CIA agent. Srivastava denies all of it.\nI think freelance diplomacy is how talks fall apart, and slow Iran talks keep oil fear alive. Should someone with no official job carry messages for a superpower?\nSource: Financial Times, Axios.",
+ "hashtags": [
+  "iran",
+  "jdvance",
+  "usiran",
+  "news",
+  "geopolitics",
+  "worldnews"
+ ],
+ "visuals": [
+  {
+   "type": "person",
+   "name": "JD Vance",
+   "at": "Vance"
+  },
+  {
+   "type": "person",
+   "name": "Scott Bessent",
+   "at": "Bessent"
+  },
+  {
+   "type": "place",
+   "name": "Tehran",
+   "at": "Tehran"
+  }
+ ],
+ "punch": [
+  {
+   "at": "refused",
+   "text": "REFUSED"
+  },
+  {
+   "at": "freelance.",
+   "text": "FREELANCE"
+  }
+ ],
+ "intro": {
+  "top": "Passing US messages to Iran",
+  "big": [
+   [
+    "IRAN",
+    "red"
+   ],
+   [
+    "TALKS",
+    "white"
+   ]
+  ],
+  "sub": "Accused fake CIA agent",
+  "face": "JD Vance",
+  "face_label": "Met him on 3 Dec"
+ },
+ "beats": [
+  {
+   "cam": [
+    -15,
+    70,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "JD Vance"
+  },
+  {
+   "at": "messages",
+   "cam": [
+    -15,
+    70,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      51.39,
+      35.69
+     ]
+    }
+   ],
+   "face": "JD Vance"
+  },
+  {
+   "at": "Gaurav",
+   "cam": [
+    -77.04,
+    38.9,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "Treasury contacts"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "16 Dec 2026",
+    "headline": "Alleged conman inserted himself into US-Iran talks",
+    "number": "SINCE SEPT",
+    "number_sub": "Unofficial channel",
+    "label": "Back channel"
+   }
+  },
+  {
+   "at": "Tehran",
+   "cam": [
+    51.4,
+    33,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      51.39,
+      35.69
+     ],
+     "label": "Tehran",
+     "sub": "Got his messages"
+    }
+   ],
+   "card": {
+    "source": "Daily Jagran",
+    "date": "17 Dec 2026",
+    "headline": "Indian-Origin Man Accused Of Posing As CIA Agent Emerges As Secret Link Between US And Iran",
+    "number": "LETTER",
+    "number_sub": "From US Treasury",
+    "label": "Showed people"
+   }
+  },
+  {
+   "at": "Axios",
+   "cam": [
+    -77.04,
+    38.9,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "White House",
+     "sub": "3 December"
+    }
+   ],
+   "card": {
+    "source": "Axios",
+    "date": "17 Dec 2026",
+    "headline": "Accused Fraudster Used as Unofficial Iran Conduit Met with Vance, Bessent at White House",
+    "photo": "Scott Bessent",
+    "label": "Met Vance + Bessent"
+   }
+  },
+  {
+   "at": "Qatari",
+   "cam": [
+    52.5,
+    25,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Qatar",
+     "fill": "blue"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "blue"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      51.53,
+      25.29
+     ],
+     "label": "Qatar",
+     "sub": "Mediator",
+     "side": "left"
+    },
+    {
+     "ll": [
+      54.37,
+      24.45
+     ],
+     "label": "UAE",
+     "sub": "Mediator"
+    }
+   ]
+  },
+  {
+   "at": "refused",
+   "cam": [
+    -15,
+    70,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      51.53,
+      25.29
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ]
+    }
+   ],
+   "card": {
+    "source": "Axios",
+    "date": "17 Dec 2026",
+    "headline": "Accused Fraudster Used as Unofficial Iran Conduit Met with Vance, Bessent at White House",
+    "number": "NO MEETING",
+    "number_sub": "Gulf mediators said no",
+    "label": "Snubbed"
+   }
+  },
+  {
+   "at": "FBI",
+   "cam": [
+    -77.04,
+    38.9,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "16 Dec 2026",
+    "headline": "Alleged conman inserted himself into US-Iran talks",
+    "number": "2019-2024",
+    "number_sub": "Paid FBI informant",
+    "label": "Dropped for cause"
+   }
+  },
+  {
+   "at": "Dutch",
+   "cam": [
+    -30,
+    50,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "Netherlands",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      4.9,
+      52.37
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      4.9,
+      52.37
+     ],
+     "label": "Niels Troost",
+     "sub": "Oil trader suing"
+    }
+   ],
+   "card": {
+    "source": "Daily Jagran",
+    "date": "17 Dec 2026",
+    "headline": "Indian-Origin Man Accused Of Posing As CIA Agent Emerges As Secret Link Between US And Iran",
+    "number": "$43MN+",
+    "number_sub": "Claimed in lawsuit",
+    "label": "Alleged fraud"
+   }
+  },
+  {
+   "at": "denies",
+   "cam": [
+    -30,
+    50,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "He denies it all."
+  },
+  {
+   "at": "ripple.",
+   "cam": [
+    54,
+    27,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.3,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "Gulf oil route"
+    }
+   ],
+   "view": "Iran talks = Gulf oil."
+  },
+  {
+   "at": "mediators",
+   "cam": [
+    54,
+    27,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "view": "Slow deal, oil fear stays."
+  },
+  {
+   "at": "petrol",
+   "cam": [
+    20,
+    45,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Your petrol and heating bill."
+  },
+  {
+   "at": "Honestly,",
+   "cam": [
+    -15,
+    70,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Diplomacy gone freelance."
+  },
+  {
+   "at": "should",
+   "cam": [
+    -15,
+    70,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "JD Vance",
+   "question": "Should freelancers carry a superpower's messages?"
+  }
+ ]
+}
