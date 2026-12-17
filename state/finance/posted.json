@@ -5469,8 +5469,28 @@
       "tiktok"
     ],
     "request_id": "f5c0b490c06e4545a1f6167918b4ed48",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "N98OI-kaJec",
+        "post_url": "https://www.youtube.com/watch?v=N98OI-kaJec",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-17T15:24:05.364Z"
+      },
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7720294153761869089",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7720294153761869089",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-17T15:25:26.446Z"
+      }
+    ],
+    "checked_at": "2026-12-17T18:06:04+00:00"
   },
   "a8c67acf37et": {
     "at": "2026-12-17T16:33:12+00:00",
@@ -5479,8 +5499,19 @@
       "tiktok"
     ],
     "request_id": "18dc948626464943970d495c80688eea",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7720314501454662945",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7720314501454662945",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-17T16:44:56.438Z"
+      }
+    ],
+    "checked_at": "2026-12-17T18:06:04+00:00"
   },
   "a8c67acf37e4": {
     "at": "2026-12-17T16:51:51+00:00",
@@ -5489,7 +5520,18 @@
       "youtube"
     ],
     "request_id": "bed806f1c1de49638a61cac3923f836a",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "wy1AIuIYtow",
+        "post_url": "https://www.youtube.com/watch?v=wy1AIuIYtow",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-17T18:01:50.927Z"
+      }
+    ],
+    "checked_at": "2026-12-17T18:06:04+00:00"
   }
 }
