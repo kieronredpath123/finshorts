@@ -1,0 +1,506 @@
+{
+ "id": "fc4f47b112e1",
+ "source": "CNBC",
+ "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+ "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+ "format": "newsglobe",
+ "title_card": "Is cheap oil a trap now Trump's Iran war hit 5 tankers?",
+ "yt_title": "Trump's Iran war hits 5 tankers in a day and oil jumps",
+ "hook_type": "name_number",
+ "analysis_type": "myth",
+ "script": "Donald Trump's Iran war just hit five tankers in a day. And the people who pay for it aren't in the Gulf. At least five tankers came under attack in the Persian Gulf and the Strait of Hormuz in one day. That's according to maritime security agencies. Oil prices jumped three percent. It caps one of the heaviest weeks of attacks since America and Israel launched this war. Trump has said America could go on the offensive. And it isn't only Hormuz. A tanker caught fire off Djibouti, with seven people missing. India says that ship was attacked. Here's the myth. Most people assumed this war was winding down. Brent crude had just slid to a four month low. The Bank of England even held rates at four percent today, after that drop in oil. The vote was five to four. Honestly? I think the market got too relaxed. Traders priced in peace while the shipping lanes said the opposite. Iran doesn't need to shut Hormuz. Scaring every tanker captain does the job. Insurance climbs, routes get longer, and that lands on your petrol, your flights and your food shop. Gulf states are hunting for their own way out of the crosshairs. That tells you how they read it. I'll be wrong if the attacks stop by January. So is cheap oil a trap right now, yes or no?",
+ "caption": "Iran tanker attacks: five ships hit in a day around Hormuz and oil jumped 3%. The market thought this war was winding down.",
+ "description": "Five tankers attacked around Hormuz in a single day and oil's up 3%, a week after Brent hit a four-month low.\nThe Bank of England held rates partly on cheaper oil. Was the market too relaxed about this war?",
+ "hashtags": [
+  "iran",
+  "oil",
+  "straitofhormuz",
+  "tankerattack",
+  "trump",
+  "oilprice",
+  "worldnews"
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "oil tanker",
+   "type": "thing",
+   "at": "tankers"
+  },
+  {
+   "q": "Bank of England building",
+   "type": "entity",
+   "at": "Bank"
+  },
+  {
+   "q": "petrol pump",
+   "type": "thing",
+   "at": "petrol"
+  }
+ ],
+ "punch": [
+  {
+   "at": "myth.",
+   "text": "THE MYTH"
+  },
+  {
+   "at": "trap",
+   "text": "TRAP?"
+  }
+ ],
+ "intro": {
+  "top": "Iran war at sea",
+  "big": [
+   [
+    "5",
+    "red"
+   ],
+   [
+    "TANKERS",
+    "white"
+   ]
+  ],
+  "sub": "Hit in one day",
+  "face": "Donald Trump",
+  "face_label": "US president"
+ },
+ "beats": [
+  {
+   "cam": [
+    54.5,
+    26.5,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "Gulf.",
+   "cam": [
+    52.5,
+    26.8,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    },
+    {
+     "name": "Qatar",
+     "fill": "gold"
+    }
+   ]
+  },
+  {
+   "at": "Strait",
+   "cam": [
+    56.3,
+    26.6,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.3,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "5 tankers in a day"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "17 Dec 2026",
+    "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+    "number": "FIVE",
+    "number_sub": "tankers attacked",
+    "label": "In one day"
+   }
+  },
+  {
+   "at": "jumped",
+   "cam": [
+    56.3,
+    26.6,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "17 Dec 2026",
+    "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+    "number": "+3%",
+    "number_sub": "oil price",
+    "label": "Surge"
+   }
+  },
+  {
+   "at": "heaviest",
+   "cam": [
+    54.0,
+    27.0,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "16 Dec 2026",
+    "headline": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
+    "number": "HEAVIEST",
+    "number_sub": "week of attacks",
+    "label": "Since the war began"
+   }
+  },
+  {
+   "at": "offensive.",
+   "cam": [
+    -77.04,
+    38.89,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.89
+     ],
+     "label": "Washington",
+     "sub": "War on Iran"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "Dec 2026",
+    "headline": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+    "photo": "Donald Trump",
+    "label": "US president"
+   }
+  },
+  {
+   "at": "Djibouti,",
+   "cam": [
+    43.15,
+    11.6,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "Djibouti",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      56.3,
+      26.6
+     ],
+     "to": [
+      43.6,
+      11.9
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      43.6,
+      11.9
+     ],
+     "label": "Tanker fire",
+     "sub": "Off Djibouti"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "17 Dec 2026",
+    "headline": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+    "number": "SEVEN",
+    "number_sub": "missing",
+    "label": "Gulf of Aden"
+   }
+  },
+  {
+   "at": "India",
+   "cam": [
+    65.0,
+    20.0,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "India",
+     "fill": "gold"
+    },
+    {
+     "name": "Djibouti",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      77.2,
+      28.6
+     ],
+     "to": [
+      43.6,
+      11.9
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      77.2,
+      28.6
+     ],
+     "label": "India",
+     "sub": "Says it was attacked",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "myth.",
+   "cam": [
+    30,
+    40,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "view": "Everyone thought this war was ending."
+  },
+  {
+   "at": "Brent",
+   "cam": [
+    30,
+    40,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "17 Dec 2026",
+    "headline": "Is the market too bearish on oil?",
+    "number": "LOW",
+    "number_sub": "four-month Brent",
+    "label": "Before the attacks"
+   }
+  },
+  {
+   "at": "Bank",
+   "cam": [
+    -0.09,
+    51.51,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.09,
+      51.51
+     ],
+     "label": "Bank of England",
+     "sub": "Held at 4%"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "17 Dec 2026",
+    "headline": "Bank of England holds rates steady at 4%",
+    "number": "4%",
+    "number_sub": "rates held",
+    "label": "Vote: five to four"
+   }
+  },
+  {
+   "at": "relaxed.",
+   "cam": [
+    56.0,
+    26.0,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "view": "The market got too relaxed."
+  },
+  {
+   "at": "Scaring",
+   "cam": [
+    56.3,
+    26.6,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "view": "Iran doesn't need to shut Hormuz."
+  },
+  {
+   "at": "petrol,",
+   "cam": [
+    -0.13,
+    51.51,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "Your bills",
+     "sub": "Petrol, flights, food"
+    }
+   ]
+  },
+  {
+   "at": "states",
+   "cam": [
+    50.0,
+    25.0,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    },
+    {
+     "name": "Qatar",
+     "fill": "gold"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "17 Dec 2026",
+    "headline": "Gulf states seek their own paths out of Iran crosshairs",
+    "number": "EXIT",
+    "number_sub": "Gulf allies",
+    "label": "Fear attacks at home"
+   }
+  },
+  {
+   "at": "cheap",
+   "cam": [
+    54.5,
+    26.5,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "question": "Is cheap oil a trap right now?"
+  }
+ ]
+}
