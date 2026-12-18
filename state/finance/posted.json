@@ -5740,5 +5740,23 @@
     "request_id": "37cdeb8b66104dcb8cfe60daf477fcc4",
     "status": "scheduled",
     "results": []
+  },
+  "baf8652ce209": {
+    "at": "2026-12-18T17:36:10+00:00",
+    "visibility": "public",
+    "platforms": [
+      "youtube"
+    ],
+    "request_id": "40dff6a4e06a4d7c8237f0264c36dfa9",
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "s08sm4O5e60",
+        "post_url": "https://www.youtube.com/watch?v=s08sm4O5e60",
+        "error_message": null
+      }
+    ]
   }
 }
