@@ -1,0 +1,646 @@
+{
+ "id": "baf8652ce209",
+ "source": "BBC",
+ "headline": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+ "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+ "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "title_card": "Why does Zelensky say Trump is taking Russia's side?",
+ "hook_type": "consequence",
+ "analysis_type": "bull_bear",
+ "script": "Volodymyr Zelensky just accused Donald Trump of taking Russia's side. And the bill for this row could land on your payslip. At the G20 summit in Miami, Trump said Ukraine doesn't want a peace deal. Zelensky's answer was one word. Nonsense. He said Trump's remarks showed he was taking Russia's side. Trump has also claimed Putin wants peace more than Zelensky does. That's despite Moscow rejecting a ceasefire. And he says it takes two to tango. Strip out the insults and this fight is about one thing. Time. The bull case is a deal soon. Energy fears ease, and Europe can slow its defence spending. The bear case is a long stalemate. Ukraine's postwar defence alone could cost up to nine hundred billion dollars. Even spread over ten years, that's ninety billion dollars a year. Somebody has to pay it. If Washington steps back, Europe picks up more of the tab. That means higher taxes, more borrowing and squeezed public budgets. Including Britain's. I think the bear case wins. Public rows like this don't speed deals up. They slow them down. What would prove me wrong? Putin signing a real deal before spring. Honestly, I'd be surprised. So when Zelensky says nonsense, he isn't only defending Ukraine. He's arguing about who pays for the next ten years. Who do you think blinks first, Washington or Moscow?",
+ "visuals": [
+  {
+   "q": "Volodymyr Zelensky",
+   "type": "person",
+   "at": "Volodymyr"
+  },
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "Miami skyline",
+   "type": "place",
+   "at": "Miami"
+  },
+  {
+   "q": "Vladimir Putin",
+   "type": "person",
+   "at": "Putin"
+  },
+  {
+   "q": "Moscow Kremlin",
+   "type": "place",
+   "at": "Moscow"
+  },
+  {
+   "q": "European Parliament Brussels",
+   "type": "place",
+   "at": "Europe"
+  },
+  {
+   "q": "Palace of Westminster",
+   "type": "place",
+   "at": "Britain's"
+  }
+ ],
+ "intro": {
+  "top": "Volodymyr Zelensky",
+  "big": [
+   [
+    "NONSENSE",
+    "red"
+   ]
+  ],
+  "sub": "His reply to Trump at the G20",
+  "face": "Volodymyr Zelensky",
+  "face_label": "Hits back at Trump"
+ },
+ "punch": [
+  {
+   "at": "Nonsense",
+   "text": "NONSENSE."
+  },
+  {
+   "at": "pay",
+   "text": "WHO PAYS?"
+  },
+  {
+   "at": "surprised",
+   "text": "DOUBT IT."
+  }
+ ],
+ "data": [
+  {
+   "at": "cost",
+   "kind": "big",
+   "title": "Ukraine's postwar defence",
+   "items": [
+    {
+     "label": "up to",
+     "display": "$900bn"
+    }
+   ]
+  }
+ ],
+ "extra_headlines": [],
+ "beats": [
+  {
+   "cam": [
+    -20,
+    40,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "ua",
+    "us"
+   ],
+   "face": "Volodymyr Zelensky"
+  },
+  {
+   "at": "Miami",
+   "cam": [
+    -80.2,
+    26.5,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -80.19,
+      25.76
+     ],
+     "label": "G20 summit",
+     "sub": "Miami, Florida"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "BBC",
+    "date": "17 Dec 2026",
+    "headline": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+    "photo": "Donald Trump",
+    "label": "G20 remarks"
+   }
+  },
+  {
+   "at": "Nonsense",
+   "cam": [
+    30.5,
+    49.0,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "Zelensky replies"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      30.52,
+      50.45
+     ],
+     "to": [
+      -80.19,
+      25.76
+     ]
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "face": "Volodymyr Zelensky",
+   "card": {
+    "source": "BBC",
+    "date": "17 Dec 2026",
+    "headline": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+    "photo": "Volodymyr Zelensky",
+    "label": "Zelensky's answer"
+   }
+  },
+  {
+   "at": "remarks",
+   "cam": [
+    34,
+    52,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "Ukraine",
+     "side": "left"
+    },
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Moscow",
+     "sub": "Russia"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "view": "Zelensky: Trump is \"taking Russia's side\""
+  },
+  {
+   "at": "claimed",
+   "cam": [
+    37.6,
+    55.75,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Kremlin",
+     "sub": "Moscow"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "card": {
+    "source": "FT",
+    "date": "Dec 2026",
+    "headline": "Trump claims Putin wants peace deal more than Zelensky despite Moscow rejecting ceasefire",
+    "photo": "Vladimir Putin",
+    "label": "Trump's claim"
+   }
+  },
+  {
+   "at": "rejecting",
+   "cam": [
+    37.6,
+    55.75,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Kremlin",
+     "sub": "Ceasefire rejected"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "Dec 2026",
+    "headline": "Trump claims Putin wants peace deal more than Zelensky despite Moscow rejecting ceasefire",
+    "number": "NO",
+    "number_sub": "to a ceasefire",
+    "label": "Moscow"
+   }
+  },
+  {
+   "at": "tango",
+   "cam": [
+    -30,
+    42,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -80.19,
+      25.76
+     ],
+     "to": [
+      37.62,
+      55.75
+     ]
+    },
+    {
+     "from": [
+      -80.19,
+      25.76
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "flags": [
+    "us",
+    "ru"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "Dec 2026",
+    "headline": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+    "logo": "G20",
+    "label": "Miami summit"
+   }
+  },
+  {
+   "at": "Time",
+   "cam": [
+    32,
+    49,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "view": "This fight is about time, not words"
+  },
+  {
+   "at": "bull",
+   "cam": [
+    10,
+    50,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "uk",
+    "ua"
+   ],
+   "view": "Bull case: deal soon, energy fears ease"
+  },
+  {
+   "at": "bear",
+   "cam": [
+    32,
+    49,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "view": "Bear case: a long stalemate"
+  },
+  {
+   "at": "postwar",
+   "cam": [
+    31,
+    49,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "Postwar defence"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "Dec 2026",
+    "headline": "Ukraine’s postwar defence to cost up to $900bn",
+    "number": "$900bn",
+    "number_sub": "postwar defence",
+    "label": "Up to"
+   }
+  },
+  {
+   "at": "Washington",
+   "cam": [
+    -35,
+    45,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "Steps back?"
+    },
+    {
+     "ll": [
+      4.35,
+      50.85
+     ],
+     "label": "Europe",
+     "sub": "Pays more?"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      4.35,
+      50.85
+     ]
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ]
+  },
+  {
+   "at": "Britain's",
+   "cam": [
+    -2,
+    54,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "Your taxes",
+     "sub": "London"
+    }
+   ],
+   "flags": [
+    "uk"
+   ]
+  },
+  {
+   "at": "wins",
+   "cam": [
+    32,
+    49,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "face": "Volodymyr Zelensky",
+   "view": "My bet: rows slow deals down"
+  },
+  {
+   "at": "spring",
+   "cam": [
+    37.6,
+    55.75,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "face": "Vladimir Putin",
+   "view": "Wrong if Putin signs before spring"
+  },
+  {
+   "at": "blinks",
+   "cam": [
+    -20,
+    45,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      37.62,
+      55.75
+     ]
+    }
+   ],
+   "flags": [
+    "us",
+    "ru"
+   ],
+   "face": "Volodymyr Zelensky",
+   "question": "Who blinks first: Washington or Moscow?"
+  }
+ ],
+ "yt_title": "Zelensky says Trump is taking Russia's side, and who pays",
+ "caption": "Zelensky Trump peace deal row: Zelensky calls Trump's claim nonsense, and the bill could land in Europe",
+ "description": "Trump told the G20 in Miami that Ukraine doesn't want a peace deal. Zelensky called it nonsense and said Trump was taking Russia's side.\nThe longer this drags, the bigger Europe's defence bill gets. Who blinks first, Washington or Moscow?",
+ "hashtags": [
+  "zelensky",
+  "trump",
+  "ukraine",
+  "peacedeal",
+  "putin",
+  "russia",
+  "worldnews",
+  "g20"
+ ]
+}
