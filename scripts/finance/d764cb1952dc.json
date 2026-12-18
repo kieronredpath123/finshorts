@@ -1,0 +1,319 @@
+{
+ "id": "d764cb1952dc",
+ "source": "BBC",
+ "headline": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+ "summary": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
+ "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "opener": "statement",
+ "length": 40,
+ "title_card": "Xi Jinping's carmakers are banned from America until 2042",
+ "hook_type": "contrarian",
+ "analysis_type": "myth",
+ "script": "Xi Jinping's carmakers are banned from America until twenty forty-two. And almost nobody will notice. US lawmakers just voted to block Chinese vehicle sales for sixteen more years. But it's mostly symbolic. Huge tariffs already keep Chinese cars out. Here's the myth. You hear ban and picture cheap electric cars stopped at the border. They were never getting in. The real point is the date. Sixteen years tells Ford, GM and Tesla that America is theirs. Japan's carmakers got squeezed in the eighties too. They answered by building factories in America. Less competition usually means higher sticker prices for American drivers. In Britain, it's the opposite. BYD is already fighting for your driveway. My bet? That pushes UK prices down while Americans pay up. So who wins this, American workers or Chinese carmakers?",
+ "visuals": [
+  {
+   "q": "Xi Jinping",
+   "type": "person",
+   "at": "Xi"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "lawmakers"
+  },
+  {
+   "q": "Ford Motor Company",
+   "type": "entity",
+   "at": "Ford"
+  },
+  {
+   "q": "Toyota",
+   "type": "entity",
+   "at": "Japan's"
+  },
+  {
+   "q": "BYD Auto",
+   "type": "entity",
+   "at": "BYD"
+  }
+ ],
+ "intro": {
+  "top": "Xi Jinping",
+  "big": [
+   [
+    "BANNED",
+    "red"
+   ],
+   [
+    "TO 2042",
+    "white"
+   ]
+  ],
+  "sub": "Chinese cars out of US",
+  "face": "Xi Jinping",
+  "face_label": "China's leader"
+ },
+ "punch": [
+  {
+   "at": "never",
+   "text": "NEVER COMING"
+  },
+  {
+   "at": "opposite",
+   "text": "THE OPPOSITE"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    110,
+    34,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "face": "Xi Jinping"
+  },
+  {
+   "at": "banned",
+   "cam": [
+    -98,
+    39,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.009,
+      38.8899
+     ],
+     "label": "Congress",
+     "sub": "Washington"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "17 Dec 2026",
+    "headline": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+    "number": "2042",
+    "number_sub": "ban runs until",
+    "label": "Chinese vehicle sales"
+   }
+  },
+  {
+   "at": "symbolic",
+   "cam": [
+    -98,
+    39,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "17 Dec 2026",
+    "headline": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+    "photo": "Xi Jinping",
+    "label": "Mostly symbolic"
+   }
+  },
+  {
+   "at": "myth",
+   "cam": [
+    -98,
+    39,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "They were never getting in."
+  },
+  {
+   "at": "date",
+   "cam": [
+    -98,
+    39,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Xi Jinping",
+   "view": "The date is the point."
+  },
+  {
+   "at": "Ford",
+   "cam": [
+    -83.1,
+    42.3,
+    7.0
+   ],
+   "areas": [
+    {
+     "name": "Michigan",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -83.0458,
+      42.3314
+     ],
+     "label": "Detroit",
+     "sub": "Ford and GM"
+    }
+   ]
+  },
+  {
+   "at": "Japan's",
+   "cam": [
+    138,
+    36,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    }
+   ],
+   "flags": [
+    "jp"
+   ],
+   "pins": [
+    {
+     "ll": [
+      139.69,
+      35.69
+     ],
+     "label": "Tokyo",
+     "sub": "Squeezed in the 1980s"
+    }
+   ]
+  },
+  {
+   "at": "Britain",
+   "cam": [
+    -2,
+    54,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.1276,
+      51.5072
+     ],
+     "label": "UK drivers",
+     "sub": "Chinese brands on sale"
+    }
+   ]
+  },
+  {
+   "at": "bet",
+   "cam": [
+    -2,
+    54,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk",
+    "us"
+   ],
+   "view": "UK prices down, US prices up."
+  },
+  {
+   "at": "who",
+   "cam": [
+    -175,
+    70,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "face": "Xi Jinping",
+   "question": "US workers or Chinese carmakers?"
+  }
+ ],
+ "yt_title": "Xi Jinping's carmakers are banned from America until 2042",
+ "caption": "Chinese car ban: America just shut out Xi Jinping's carmakers until 2042, and it barely changes a thing. So who pays?",
+ "description": "US lawmakers voted to ban Chinese car sales until 2042, but tariffs already kept them out.\nThe date is the real story. Who wins, American workers or Chinese carmakers?",
+ "hashtags": [
+  "chinesecars",
+  "carban",
+  "xijinping",
+  "byd",
+  "ev",
+  "cars",
+  "china",
+  "worldnews"
+ ]
+}
