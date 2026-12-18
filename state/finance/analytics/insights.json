@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-18T11:02:56+00:00",
+  "updated": "2026-12-18T21:04:13+00:00",
   "monetisation": {
     "youtube": {
       "label": "YouTube Partner Program (Shorts route)",
       "followers": 46.0,
       "followers_goal": 1000,
       "followers_word": "subscribers",
-      "views": 41047.0,
+      "views": 41967.0,
       "views_goal": 10000000,
       "window_days": 90,
       "views_source": "sum of our videos' views; channel totals lag a few days",
-      "views_per_day_7d": 796.2857142857143,
+      "views_per_day_7d": 1521.4285714285713,
       "followers_per_day_7d": 1.375,
       "met": false
     },
@@ -19,25 +19,25 @@
       "followers": 18.0,
       "followers_goal": 10000,
       "followers_word": "followers",
-      "views": 31973.0,
+      "views": 32763.0,
       "views_goal": 100000,
       "window_days": 30,
       "views_source": "channel daily views (30 of 30 days recorded)",
-      "views_per_day_7d": 1038.7142857142858,
+      "views_per_day_7d": 1151.5714285714287,
       "followers_per_day_7d": 0.625,
       "met": false
     }
   },
   "platforms": {
     "tiktok": {
-      "videos": 136,
-      "mature_videos": 129,
-      "avg_views_48h": 240.8294573643411,
+      "videos": 140,
+      "mature_videos": 134,
+      "avg_views_48h": 235.955223880597,
       "format": [
         {
           "value": "newsglobe",
-          "avg_views": 290,
-          "n": 67
+          "avg_views": 278,
+          "n": 72
         },
         {
           "value": "asmr",
@@ -63,13 +63,13 @@
       "opener": [
         {
           "value": "statement",
-          "avg_views": 264,
-          "n": 50
+          "avg_views": 259,
+          "n": 51
         },
         {
           "value": "question",
-          "avg_views": 226,
-          "n": 79
+          "avg_views": 222,
+          "n": 83
         }
       ],
       "hook_type": [
@@ -80,13 +80,13 @@
         },
         {
           "value": "consequence",
-          "avg_views": 323,
-          "n": 44
+          "avg_views": 316,
+          "n": 45
         },
         {
           "value": "contrarian",
-          "avg_views": 227,
-          "n": 12
+          "avg_views": 225,
+          "n": 13
         },
         {
           "value": "question",
@@ -95,13 +95,13 @@
         },
         {
           "value": "name_number",
-          "avg_views": 179,
-          "n": 32
+          "avg_views": 178,
+          "n": 34
         },
         {
           "value": "you",
-          "avg_views": 176,
-          "n": 23
+          "avg_views": 169,
+          "n": 24
         }
       ],
       "analysis_type": [
@@ -112,8 +112,8 @@
         },
         {
           "value": "history",
-          "avg_views": 395,
-          "n": 7
+          "avg_views": 371,
+          "n": 8
         },
         {
           "value": "none",
@@ -122,13 +122,13 @@
         },
         {
           "value": "follow_money",
-          "avg_views": 212,
-          "n": 26
+          "avg_views": 205,
+          "n": 27
         },
         {
           "value": "myth",
-          "avg_views": 170,
-          "n": 20
+          "avg_views": 169,
+          "n": 22
         },
         {
           "value": "bull_bear",
@@ -136,21 +136,21 @@
           "n": 12
         },
         {
-          "value": "scale",
-          "avg_views": 162,
-          "n": 12
-        },
-        {
           "value": "prediction",
           "avg_views": 157,
           "n": 20
+        },
+        {
+          "value": "scale",
+          "avg_views": 151,
+          "n": 13
         }
       ],
       "source": [
         {
           "value": "CNBC",
-          "avg_views": 333,
-          "n": 31
+          "avg_views": 324,
+          "n": 32
         },
         {
           "value": "The Guardian",
@@ -159,8 +159,8 @@
         },
         {
           "value": "BBC",
-          "avg_views": 231,
-          "n": 9
+          "avg_views": 229,
+          "n": 10
         },
         {
           "value": "The Verge",
@@ -169,8 +169,8 @@
         },
         {
           "value": "FT",
-          "avg_views": 201,
-          "n": 56
+          "avg_views": 196,
+          "n": 59
         },
         {
           "value": "TechCrunch",
@@ -186,8 +186,8 @@
       "topics": [
         {
           "value": "iran",
-          "avg_views": 679,
-          "n": 8
+          "avg_views": 608,
+          "n": 9
         },
         {
           "value": "bitcoin",
@@ -215,6 +215,11 @@
           "n": 4
         },
         {
+          "value": "record",
+          "avg_views": 268,
+          "n": 2
+        },
+        {
           "value": "bank of england",
           "avg_views": 268,
           "n": 1
@@ -222,11 +227,6 @@
         {
           "value": "gold",
           "avg_views": 268,
-          "n": 1
-        },
-        {
-          "value": "record",
-          "avg_views": 264,
           "n": 1
         },
         {
@@ -290,6 +290,11 @@
           "n": 1
         },
         {
+          "value": "stock",
+          "avg_views": 216,
+          "n": 3
+        },
+        {
           "value": "buffett",
           "avg_views": 214,
           "n": 4
@@ -335,11 +340,6 @@
           "n": 28
         },
         {
-          "value": "china",
-          "avg_views": 205,
-          "n": 9
-        },
-        {
           "value": "hack",
           "avg_views": 204,
           "n": 1
@@ -375,14 +375,14 @@
           "n": 3
         },
         {
-          "value": "stock",
-          "avg_views": 188,
-          "n": 2
-        },
-        {
           "value": "putin",
           "avg_views": 188,
           "n": 8
+        },
+        {
+          "value": "china",
+          "avg_views": 186,
+          "n": 10
         },
         {
           "value": "acquire",
@@ -400,11 +400,6 @@
           "n": 1
         },
         {
-          "value": "price",
-          "avg_views": 183,
-          "n": 1
-        },
-        {
           "value": "billion",
           "avg_views": 175,
           "n": 7
@@ -416,13 +411,8 @@
         },
         {
           "value": "lawsuit",
-          "avg_views": 170,
+          "avg_views": 172,
           "n": 2
-        },
-        {
-          "value": "nvidia",
-          "avg_views": 170,
-          "n": 12
         },
         {
           "value": "amazon",
@@ -430,18 +420,13 @@
           "n": 5
         },
         {
-          "value": "oil",
-          "avg_views": 165,
-          "n": 7
+          "value": "nvidia",
+          "avg_views": 166,
+          "n": 14
         },
         {
           "value": "investor",
           "avg_views": 164,
-          "n": 4
-        },
-        {
-          "value": "chip",
-          "avg_views": 160,
           "n": 4
         },
         {
@@ -450,9 +435,9 @@
           "n": 2
         },
         {
-          "value": "chips",
-          "avg_views": 151,
-          "n": 3
+          "value": "oil",
+          "avg_views": 149,
+          "n": 8
         },
         {
           "value": "strike",
@@ -465,19 +450,19 @@
           "n": 2
         },
         {
-          "value": "surge",
-          "avg_views": 140,
-          "n": 2
-        },
-        {
           "value": "ukraine",
           "avg_views": 137,
           "n": 9
         },
         {
           "value": "trump",
-          "avg_views": 129,
-          "n": 25
+          "avg_views": 132,
+          "n": 26
+        },
+        {
+          "value": "chip",
+          "avg_views": 131,
+          "n": 5
         },
         {
           "value": "fed",
@@ -510,6 +495,16 @@
           "n": 9
         },
         {
+          "value": "chips",
+          "avg_views": 117,
+          "n": 4
+        },
+        {
+          "value": "price",
+          "avg_views": 110,
+          "n": 2
+        },
+        {
           "value": "shares",
           "avg_views": 109,
           "n": 5
@@ -518,6 +513,11 @@
           "value": "billionaire",
           "avg_views": 108,
           "n": 1
+        },
+        {
+          "value": "surge",
+          "avg_views": 106,
+          "n": 3
         },
         {
           "value": "mortgage",
@@ -543,8 +543,8 @@
       "style": [
         {
           "value": "newsglobe",
-          "avg_views": 290,
-          "n": 67
+          "avg_views": 278,
+          "n": 72
         },
         {
           "value": "coral",
@@ -600,8 +600,8 @@
         },
         {
           "value": "12:00",
-          "avg_views": 234,
-          "n": 30
+          "avg_views": 233,
+          "n": 31
         },
         {
           "value": "07:00",
@@ -609,24 +609,24 @@
           "n": 5
         },
         {
-          "value": "17:00",
-          "avg_views": 209,
-          "n": 13
-        },
-        {
           "value": "18:00",
-          "avg_views": 195,
+          "avg_views": 196,
           "n": 15
         },
         {
+          "value": "17:00",
+          "avg_views": 194,
+          "n": 14
+        },
+        {
           "value": "20:00",
-          "avg_views": 193,
-          "n": 23
+          "avg_views": 180,
+          "n": 25
         },
         {
           "value": "15:00",
-          "avg_views": 153,
-          "n": 7
+          "avg_views": 168,
+          "n": 8
         },
         {
           "value": "08:30",
@@ -704,27 +704,27 @@
       },
       "length_test": {
         "40s": {
-          "n": 29,
+          "n": 30,
           "settled": 28,
-          "views": 9729.0,
+          "views": 9826.0,
           "followers": 5.0,
           "median_views_48h": 193.0,
-          "avg_views_48h": 341.07142857142856,
-          "avg_watch_pct": 0.17520660793537066,
-          "median_avg_watch_s": 6.34,
-          "full_watch": 0.0446,
-          "kept_2s": 0.49,
-          "for_you": 0.856,
-          "followers_per_1k": 0.5139274334463974
+          "avg_views_48h": 341.10714285714283,
+          "avg_watch_pct": 0.17245429221482494,
+          "median_avg_watch_s": 6.3100000000000005,
+          "full_watch": 0.0429,
+          "kept_2s": 0.485,
+          "for_you": 0.8574999999999999,
+          "followers_per_1k": 0.5088540606554041
         },
         "60s+": {
           "n": 25,
-          "settled": 24,
-          "views": 4252.0,
+          "settled": 25,
+          "views": 4262.0,
           "followers": 0,
-          "median_views_48h": 195.0,
-          "avg_views_48h": 174.20833333333334,
-          "avg_watch_pct": 0.1509606898841288,
+          "median_views_48h": 192.0,
+          "avg_views_48h": 167.8,
+          "avg_watch_pct": 0.1495707821918211,
           "median_avg_watch_s": 8.26,
           "full_watch": 0.037,
           "kept_2s": 0.56,
@@ -734,14 +734,14 @@
       }
     },
     "youtube": {
-      "videos": 187,
-      "mature_videos": 180,
-      "avg_views_48h": 216.03333333333333,
+      "videos": 190,
+      "mature_videos": 185,
+      "avg_views_48h": 218.15135135135134,
       "format": [
         {
           "value": "newsglobe",
-          "avg_views": 277,
-          "n": 83
+          "avg_views": 278,
+          "n": 88
         },
         {
           "value": "standard",
@@ -767,20 +767,20 @@
       "opener": [
         {
           "value": "question",
-          "avg_views": 216,
-          "n": 180
+          "avg_views": 218,
+          "n": 185
         }
       ],
       "hook_type": [
         {
           "value": "contrarian",
-          "avg_views": 261,
-          "n": 15
+          "avg_views": 311,
+          "n": 16
         },
         {
           "value": "question",
-          "avg_views": 240,
-          "n": 52
+          "avg_views": 236,
+          "n": 53
         },
         {
           "value": "you",
@@ -789,20 +789,20 @@
         },
         {
           "value": "name_number",
-          "avg_views": 204,
-          "n": 31
+          "avg_views": 199,
+          "n": 33
         },
         {
           "value": "consequence",
-          "avg_views": 188,
-          "n": 43
+          "avg_views": 185,
+          "n": 44
         }
       ],
       "analysis_type": [
         {
           "value": "history",
-          "avg_views": 333,
-          "n": 12
+          "avg_views": 390,
+          "n": 13
         },
         {
           "value": "prediction",
@@ -810,24 +810,24 @@
           "n": 23
         },
         {
-          "value": "follow_money",
-          "avg_views": 233,
-          "n": 27
-        },
-        {
           "value": "scale",
           "avg_views": 232,
           "n": 14
         },
         {
+          "value": "follow_money",
+          "avg_views": 227,
+          "n": 28
+        },
+        {
           "value": "ripple",
-          "avg_views": 211,
-          "n": 26
+          "avg_views": 206,
+          "n": 27
         },
         {
           "value": "myth",
-          "avg_views": 190,
-          "n": 33
+          "avg_views": 186,
+          "n": 35
         },
         {
           "value": "none",
@@ -847,14 +847,14 @@
           "n": 1
         },
         {
-          "value": "FT",
-          "avg_views": 254,
-          "n": 71
+          "value": "BBC",
+          "avg_views": 317,
+          "n": 12
         },
         {
-          "value": "BBC",
-          "avg_views": 249,
-          "n": 11
+          "value": "FT",
+          "avg_views": 246,
+          "n": 74
         },
         {
           "value": "TechCrunch",
@@ -864,7 +864,7 @@
         {
           "value": "CNBC",
           "avg_views": 197,
-          "n": 57
+          "n": 58
         },
         {
           "value": "The Guardian",
@@ -895,7 +895,7 @@
         },
         {
           "value": "ukraine",
-          "avg_views": 505,
+          "avg_views": 507,
           "n": 13
         },
         {
@@ -914,19 +914,9 @@
           "n": 7
         },
         {
-          "value": "chip",
-          "avg_views": 400,
-          "n": 6
-        },
-        {
           "value": "europe",
           "avg_views": 362,
           "n": 1
-        },
-        {
-          "value": "china",
-          "avg_views": 360,
-          "n": 8
         },
         {
           "value": "tsmc",
@@ -934,18 +924,23 @@
           "n": 1
         },
         {
-          "value": "chips",
-          "avg_views": 334,
-          "n": 4
+          "value": "chip",
+          "avg_views": 350,
+          "n": 7
+        },
+        {
+          "value": "china",
+          "avg_views": 326,
+          "n": 9
         },
         {
           "value": "iran",
-          "avg_views": 308,
-          "n": 12
+          "avg_views": 301,
+          "n": 13
         },
         {
           "value": "spacex",
-          "avg_views": 298,
+          "avg_views": 299,
           "n": 11
         },
         {
@@ -959,18 +954,13 @@
           "n": 4
         },
         {
-          "value": "price",
-          "avg_views": 288,
-          "n": 2
-        },
-        {
-          "value": "oil",
-          "avg_views": 282,
-          "n": 7
-        },
-        {
           "value": "plunge",
           "avg_views": 278,
+          "n": 5
+        },
+        {
+          "value": "chips",
+          "avg_views": 277,
           "n": 5
         },
         {
@@ -979,19 +969,24 @@
           "n": 7
         },
         {
+          "value": "trump",
+          "avg_views": 274,
+          "n": 44
+        },
+        {
+          "value": "oil",
+          "avg_views": 273,
+          "n": 8
+        },
+        {
           "value": "war",
           "avg_views": 266,
           "n": 28
         },
         {
-          "value": "nvidia",
-          "avg_views": 259,
-          "n": 25
-        },
-        {
-          "value": "trump",
-          "avg_views": 255,
-          "n": 43
+          "value": "price",
+          "avg_views": 262,
+          "n": 3
         },
         {
           "value": "huang",
@@ -999,14 +994,14 @@
           "n": 22
         },
         {
-          "value": "record",
-          "avg_views": 248,
-          "n": 6
-        },
-        {
           "value": "tumble",
           "avg_views": 246,
           "n": 2
+        },
+        {
+          "value": "nvidia",
+          "avg_views": 244,
+          "n": 27
         },
         {
           "value": "us",
@@ -1014,14 +1009,14 @@
           "n": 11
         },
         {
-          "value": "stock",
-          "avg_views": 242,
-          "n": 7
-        },
-        {
           "value": "jensen",
           "avg_views": 233,
           "n": 16
+        },
+        {
+          "value": "record",
+          "avg_views": 220,
+          "n": 7
         },
         {
           "value": "musk",
@@ -1034,9 +1029,19 @@
           "n": 9
         },
         {
+          "value": "stock",
+          "avg_views": 218,
+          "n": 8
+        },
+        {
           "value": "uk",
           "avg_views": 217,
           "n": 6
+        },
+        {
+          "value": "surge",
+          "avg_views": 210,
+          "n": 1
         },
         {
           "value": "inflation",
@@ -1247,8 +1252,8 @@
       "style": [
         {
           "value": "newsglobe",
-          "avg_views": 277,
-          "n": 83
+          "avg_views": 278,
+          "n": 88
         },
         {
           "value": "lilac",
@@ -1293,23 +1298,23 @@
       ],
       "slot": [
         {
+          "value": "12:00",
+          "avg_views": 261,
+          "n": 31
+        },
+        {
           "value": "18:00",
-          "avg_views": 259,
-          "n": 30
+          "avg_views": 253,
+          "n": 31
         },
         {
           "value": "15:00",
-          "avg_views": 249,
-          "n": 27
-        },
-        {
-          "value": "12:00",
-          "avg_views": 234,
-          "n": 30
+          "avg_views": 242,
+          "n": 28
         },
         {
           "value": "22:00",
-          "avg_views": 221,
+          "avg_views": 222,
           "n": 20
         },
         {
@@ -1324,8 +1329,8 @@
         },
         {
           "value": "20:00",
-          "avg_views": 151,
-          "n": 30
+          "avg_views": 150,
+          "n": 32
         },
         {
           "value": "23:00",
@@ -1345,6 +1350,11 @@
           "views_48h": 1167.0
         },
         {
+          "id": "173b696c59b5",
+          "headline": "Trump vetoes Epstein files bill minutes before deadline",
+          "views_48h": 1063.0
+        },
+        {
           "id": "28509d8a3a74",
           "headline": "Nvidia is abandoning China after Jensen Huang’s ouster",
           "views_48h": 1036.0
@@ -1353,11 +1363,6 @@
           "id": "73b84a666fa7",
           "headline": "Trump bought Nvidia, Palantir, SpaceX in September as federal deals, White House ties grew",
           "views_48h": 1026.0
-        },
-        {
-          "id": "ea098abff4df",
-          "headline": "Ukraine’s postwar defence to cost up to $900bn",
-          "views_48h": 1010.0
         }
       ],
       "bottom": [
