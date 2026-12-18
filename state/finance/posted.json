@@ -5780,5 +5780,31 @@
     "request_id": "3ce5a972fa8a4cb78377c4e1332c88e7",
     "status": "scheduled",
     "results": []
+  },
+  "3f9d254ed698": {
+    "at": "2026-12-18T21:54:37+00:00",
+    "visibility": "public",
+    "platforms": [
+      "youtube",
+      "tiktok"
+    ],
+    "request_id": "1c2c922dd9014fed8614a2136707b23c",
+    "status": "retryable",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": false,
+        "platform_post_id": null,
+        "post_url": null,
+        "error_message": null
+      },
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": null,
+        "post_url": null,
+        "error_message": null
+      }
+    ]
   }
 }
