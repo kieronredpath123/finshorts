@@ -1,0 +1,481 @@
+{
+ "id": "a3052a68e10a",
+ "source": "CNBC",
+ "headline": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
+ "summary": "Trump Account holders are expected to receive SpaceX shares next week, CEO Elon Musk said in a post on X late Wednesday.",
+ "url": "https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html",
+ "format": "newsglobe",
+ "photos": {
+  "Pete Hegseth": [
+   "Pete_Hegseth_Official_Portrait.jpg"
+  ]
+ },
+ "title_card": "Why is Elon Musk putting SpaceX shares into kids' Trump Accounts?",
+ "hook_type": "consequence",
+ "analysis_type": "follow_money",
+ "script": "Elon Musk says SpaceX shares are about to land in kids' accounts. And the timing says more than the gift. Musk posted on X late Wednesday that Trump Account holders should get SpaceX shares next week. Possibly as soon as Tuesday. Trump Accounts are the new government-backed savings accounts for American children. So a lot of kids could soon own a slice of a rocket company. Same week, Washington. A Republican chairman who oversees the military just sold his entire SpaceX stake. Scrutiny of Musk is mounting. SpaceX's federal contracts have surged under Trump. And Defense Secretary Pete Hegseth has tapped Musk to help shape the Pentagon's technology strategy. Follow the money. The big winner is SpaceX. A company living on government work just gained tiny shareholders whose parents vote. The loser? Anyone hoping for a clean line between Musk's business and the state. And you? If your child has one of these accounts, they may soon own part of a defence contractor. But it's one stock, tied to one man's politics. Call me cynical, but I don't think this is charity. I think it's armour. It's harder to squeeze a company that families across America now own. When a lawmaker dumps SpaceX the same week kids get it, somebody is reading the room differently. So is this a gift to American kids, or a shield for SpaceX?",
+ "visuals": [
+  {
+   "q": "Elon Musk",
+   "type": "person",
+   "at": "Elon"
+  },
+  {
+   "q": "SpaceX",
+   "type": "entity",
+   "at": "SpaceX"
+  },
+  {
+   "q": "Falcon 9 rocket launch",
+   "type": "thing",
+   "at": "rocket"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Washington"
+  },
+  {
+   "q": "Pete Hegseth",
+   "type": "person",
+   "at": "Hegseth"
+  },
+  {
+   "q": "The Pentagon",
+   "type": "gov",
+   "at": "Pentagon's"
+  },
+  {
+   "q": "stock certificate",
+   "type": "thing",
+   "at": "stock"
+  }
+ ],
+ "intro": {
+  "top": "Elon Musk",
+  "big": [
+   [
+    "SPACEX",
+    "red"
+   ],
+   [
+    "FOR KIDS",
+    "white"
+   ]
+  ],
+  "sub": "Shares land Tuesday",
+  "face": "Elon Musk",
+  "face_label": "Posted on X"
+ },
+ "punch": [
+  {
+   "at": "mounting",
+   "text": "SCRUTINY."
+  },
+  {
+   "at": "armour",
+   "text": "ARMOUR."
+  },
+  {
+   "at": "shield",
+   "text": "SHIELD?"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    -96,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Elon Musk"
+  },
+  {
+   "at": "posted",
+   "cam": [
+    -97.2,
+    27.5,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.157,
+      25.997
+     ],
+     "label": "SpaceX",
+     "sub": "Starbase, Texas"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "17 Dec 2026",
+    "headline": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
+    "photo": "Elon Musk",
+    "label": "Musk on X"
+   }
+  },
+  {
+   "at": "Tuesday",
+   "cam": [
+    -97.2,
+    27.5,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.157,
+      25.997
+     ],
+     "label": "SpaceX",
+     "sub": "Starbase, Texas"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "17 Dec 2026",
+    "headline": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
+    "number": "TUESDAY",
+    "number_sub": "shares could arrive",
+    "label": "Next week"
+   }
+  },
+  {
+   "at": "savings",
+   "cam": [
+    -96,
+    39,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "17 Dec 2026",
+    "headline": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
+    "number": "KIDS",
+    "number_sub": "Trump Account holders",
+    "label": "Children's accounts"
+   }
+  },
+  {
+   "at": "rocket",
+   "cam": [
+    -97.2,
+    27.5,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.157,
+      25.997
+     ],
+     "label": "Starbase",
+     "sub": "SpaceX rockets"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "17 Dec 2026",
+    "headline": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
+    "logo": "SpaceX",
+    "label": "A slice of SpaceX"
+   }
+  },
+  {
+   "at": "Washington",
+   "cam": [
+    -77.0,
+    38.9,
+    8.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -97.157,
+      25.997
+     ],
+     "to": [
+      -77.009,
+      38.89
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.009,
+      38.89
+     ],
+     "label": "Capitol",
+     "sub": "Washington"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "17 Dec 2026",
+    "headline": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+    "number": "SOLD ALL",
+    "number_sub": "his SpaceX stake",
+    "label": "GOP oversight chairman"
+   }
+  },
+  {
+   "at": "Scrutiny",
+   "cam": [
+    -77.0,
+    38.9,
+    8.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.009,
+      38.89
+     ],
+     "label": "Capitol",
+     "sub": "Washington"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "17 Dec 2026",
+    "headline": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+    "number": "SURGED",
+    "number_sub": "SpaceX federal contracts",
+    "label": "Under Trump"
+   }
+  },
+  {
+   "at": "Hegseth",
+   "cam": [
+    -77.0,
+    38.9,
+    8.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.056,
+      38.871
+     ],
+     "label": "Pentagon",
+     "sub": "Arlington, Virginia",
+     "side": "left"
+    }
+   ],
+   "face": "Pete Hegseth",
+   "card": {
+    "source": "CNBC",
+    "date": "17 Dec 2026",
+    "headline": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+    "photo": "Pete Hegseth",
+    "label": "Pentagon tech strategy"
+   }
+  },
+  {
+   "at": "winner",
+   "cam": [
+    -96,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Elon Musk",
+   "view": "SpaceX gains shareholders who vote."
+  },
+  {
+   "at": "loser",
+   "cam": [
+    -87,
+    34,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.009,
+      38.89
+     ],
+     "to": [
+      -97.157,
+      25.997
+     ]
+    }
+   ],
+   "view": "Musk's business and the state blur."
+  },
+  {
+   "at": "child",
+   "cam": [
+    -96,
+    39,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "17 Dec 2026",
+    "headline": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
+    "number": "ONE STOCK",
+    "number_sub": "one man's politics",
+    "label": "Your kid's account"
+   }
+  },
+  {
+   "at": "cynical",
+   "cam": [
+    -96,
+    38,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Elon Musk",
+   "view": "Not charity. Armour."
+  },
+  {
+   "at": "lawmaker",
+   "cam": [
+    -80,
+    36,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.009,
+      38.89
+     ],
+     "label": "Capitol",
+     "sub": "Seller"
+    },
+    {
+     "ll": [
+      -97.157,
+      25.997
+     ],
+     "label": "SpaceX",
+     "sub": "Giver",
+     "side": "left"
+    }
+   ],
+   "view": "Somebody is reading the room."
+  },
+  {
+   "at": "gift",
+   "cam": [
+    -96,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Elon Musk",
+   "question": "Gift for kids, or shield for SpaceX?"
+  }
+ ],
+ "yt_title": "Elon Musk is putting SpaceX shares in kids' accounts",
+ "caption": "Elon Musk SpaceX shares are heading into Trump Accounts next week. Generous, or a very clever shield?",
+ "description": "Musk says kids with Trump Accounts should get SpaceX shares as soon as Tuesday. Same week a GOP chairman who oversees the military sold all of his.\nI don't buy that it's pure charity. Gift for the kids or a shield for SpaceX, what do you reckon?",
+ "hashtags": [
+  "elonmusk",
+  "spacex",
+  "trumpaccounts",
+  "musk",
+  "stocks",
+  "pentagon",
+  "business",
+  "tech"
+ ]
+}
