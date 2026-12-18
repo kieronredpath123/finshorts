@@ -1,0 +1,669 @@
+{
+ "id": "8aa683f14604",
+ "source": "BBC",
+ "headline": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+ "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+ "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "title_card": "Why does Ukraine keep hitting Putin's Crimea bridge?",
+ "hook_type": "question",
+ "analysis_type": "history",
+ "script": "Vladimir Putin's bridge to Crimea just got hit. Why does Ukraine keep coming back to it? The answer is money, not missiles. Ukraine struck the Russian bridge to Crimea, a Moscow-installed official says. Train services were briefly suspended. How bad the damage is, nobody can say yet. This lands days after Putin vowed to expand his Crimea corridor. And his war has already pushed Russia into expensive borrowing. This has happened before. Putin opened this bridge himself in twenty eighteen. A truck bomb hit it in twenty twenty-two. Sea drones hit it again the next summer. Each time, Moscow repaired it and paid. So the bridge is two things at once. A supply line, and a symbol. Every hit forces Russia to spend on repairs and guards instead of the front line. Now the part that reaches your wallet. A longer war keeps Europe raising defence budgets. Ukraine's postwar defence alone could cost up to nine hundred billion dollars. My bet is a big share of that lands on European taxpayers. That's you, if you live in Britain. Honestly? I don't think one strike changes the map. I think it changes the price. Russia already pays more to borrow. Every repair makes the corridor dearer to hold. So the target was never just the concrete. It's Putin's budget. Would you bet on that bridge staying open all winter, or not?",
+ "visuals": [
+  {
+   "q": "Vladimir Putin",
+   "type": "person",
+   "at": "Vladimir"
+  },
+  {
+   "q": "Crimean Bridge",
+   "type": "place",
+   "at": "bridge"
+  },
+  {
+   "q": "Moscow Kremlin",
+   "type": "place",
+   "at": "Moscow-installed"
+  },
+  {
+   "q": "Crimean Bridge train",
+   "type": "thing",
+   "at": "Train"
+  },
+  {
+   "q": "Bank of Russia building",
+   "type": "entity",
+   "at": "borrowing"
+  },
+  {
+   "q": "naval drone",
+   "type": "thing",
+   "at": "drones"
+  },
+  {
+   "q": "European Parliament Brussels",
+   "type": "place",
+   "at": "Europe"
+  },
+  {
+   "q": "Palace of Westminster",
+   "type": "place",
+   "at": "Britain"
+  }
+ ],
+ "intro": {
+  "top": "Vladimir Putin",
+  "big": [
+   [
+    "BRIDGE",
+    "red"
+   ],
+   [
+    "HIT",
+    "white"
+   ]
+  ],
+  "sub": "Ukraine strikes Crimea link",
+  "face": "Vladimir Putin",
+  "face_label": "His Crimea bridge"
+ },
+ "punch": [
+  {
+   "at": "paid",
+   "text": "MOSCOW PAID."
+  },
+  {
+   "at": "price",
+   "text": "THE PRICE."
+  },
+  {
+   "at": "budget",
+   "text": "HIS BUDGET."
+  }
+ ],
+ "extra_headlines": [],
+ "beats": [
+  {
+   "cam": [
+    37,
+    50,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "Crimea",
+   "cam": [
+    35.2,
+    45.6,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      36.51,
+      45.31
+     ],
+     "label": "Crimea bridge",
+     "sub": "Kerch Strait"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "18 Dec 2026",
+    "headline": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+    "number": "HIT",
+    "number_sub": "bridge to Crimea",
+    "label": "18 December"
+   }
+  },
+  {
+   "at": "struck",
+   "cam": [
+    35.2,
+    45.6,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      36.51,
+      45.31
+     ],
+     "label": "Crimea bridge",
+     "sub": "Kerch Strait"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      30.52,
+      50.45
+     ],
+     "to": [
+      36.51,
+      45.31
+     ],
+     "missile": true
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "18 Dec 2026",
+    "headline": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+    "photo": "Crimean Bridge",
+    "label": "Moscow-installed official"
+   }
+  },
+  {
+   "at": "Train",
+   "cam": [
+    35.2,
+    45.6,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      36.51,
+      45.31
+     ],
+     "label": "Crimea bridge",
+     "sub": "Kerch Strait"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "18 Dec 2026",
+    "headline": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+    "number": "TRAINS",
+    "number_sub": "temporarily suspended",
+    "label": "Damage unclear"
+   }
+  },
+  {
+   "at": "vowed",
+   "cam": [
+    37.6,
+    55.75,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Kremlin",
+     "sub": "Moscow"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      36.51,
+      45.31
+     ]
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "card": {
+    "source": "FT",
+    "date": "10 Dec 2026",
+    "headline": "Vladimir Putin vows to expand Crimea corridor and fortify Kaliningrad",
+    "photo": "Vladimir Putin",
+    "label": "Putin's promise"
+   }
+  },
+  {
+   "at": "borrowing",
+   "cam": [
+    37.6,
+    55.75,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Kremlin",
+     "sub": "Moscow"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "2 Dec 2026",
+    "headline": "Putin’s war with Ukraine pushes Russia into expensive borrowing",
+    "number": "DEARER",
+    "number_sub": "Russian borrowing",
+    "label": "War costs"
+   }
+  },
+  {
+   "at": "before",
+   "cam": [
+    35.2,
+    45.6,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      36.51,
+      45.31
+     ],
+     "label": "Crimea bridge",
+     "sub": "Kerch Strait"
+    }
+   ],
+   "view": "Putin opened it in 2018. It's been hit before."
+  },
+  {
+   "at": "truck",
+   "cam": [
+    35.2,
+    45.6,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      36.51,
+      45.31
+     ],
+     "label": "Crimea bridge",
+     "sub": "Kerch Strait"
+    },
+    {
+     "ll": [
+      36.6,
+      45.1
+     ],
+     "label": "2022 truck bomb",
+     "sub": "Repaired",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "drones",
+   "cam": [
+    35.2,
+    45.6,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      36.51,
+      45.31
+     ],
+     "label": "Crimea bridge",
+     "sub": "Kerch Strait"
+    },
+    {
+     "ll": [
+      36.4,
+      45.45
+     ],
+     "label": "2023 sea drones",
+     "sub": "Repaired",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "supply",
+   "cam": [
+    35.5,
+    46.5,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      36.51,
+      45.31
+     ],
+     "label": "Crimea bridge",
+     "sub": "Kerch Strait"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      38.9,
+      47.2
+     ],
+     "to": [
+      36.51,
+      45.31
+     ]
+    },
+    {
+     "from": [
+      36.51,
+      45.31
+     ],
+     "to": [
+      34.1,
+      44.95
+     ]
+    }
+   ],
+   "view": "A supply line and a symbol"
+  },
+  {
+   "at": "wallet",
+   "cam": [
+    12,
+    50,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "uk",
+    "ua"
+   ]
+  },
+  {
+   "at": "postwar",
+   "cam": [
+    12,
+    50,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.13,
+      51.51
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    },
+    {
+     "from": [
+      4.35,
+      50.85
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "10 Dec 2026",
+    "headline": "Ukraine’s postwar defence to cost up to $900bn",
+    "number": "$900bn",
+    "number_sub": "up to, postwar defence",
+    "label": "Who pays?"
+   }
+  },
+  {
+   "at": "Britain",
+   "cam": [
+    -2,
+    54,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "Your taxes",
+     "sub": "London"
+    }
+   ],
+   "flags": [
+    "uk"
+   ]
+  },
+  {
+   "at": "Honestly",
+   "cam": [
+    35.2,
+    45.6,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      36.51,
+      45.31
+     ],
+     "label": "Crimea bridge",
+     "sub": "Kerch Strait"
+    }
+   ],
+   "view": "It won't change the map. It changes the price."
+  },
+  {
+   "at": "target",
+   "cam": [
+    37.6,
+    55.75,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "face": "Vladimir Putin",
+   "view": "The real target: Putin's budget"
+  },
+  {
+   "at": "Would",
+   "cam": [
+    35.2,
+    45.6,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      36.51,
+      45.31
+     ],
+     "label": "Crimea bridge",
+     "sub": "Kerch Strait"
+    }
+   ],
+   "face": "Vladimir Putin",
+   "question": "Bridge open all winter: yes or no?"
+  }
+ ],
+ "yt_title": "Putin's Crimea bridge hit again, and it's about money",
+ "caption": "Crimea bridge attack: Ukraine hit Putin's bridge again and the real damage is to Russia's budget",
+ "description": "Ukraine has hit the bridge to Crimea again, trains were stopped and nobody knows the damage yet.\nIt's been hit before, and every repair comes out of a war chest that's already borrowing dear. Does it stay open all winter?",
+ "hashtags": [
+  "crimeabridge",
+  "crimea",
+  "ukraine",
+  "putin",
+  "russia",
+  "worldnews",
+  "war",
+  "breakingnews"
+ ]
+}
