@@ -1,0 +1,488 @@
+{
+ "id": "3f9d254ed698",
+ "source": "FT",
+ "headline": "Trump-linked firm sets up vehicle to invest in Bezos AI venture",
+ "summary": "Dominari-backed entity acquires $14mn interest in start-up working with US government on industrial and defence technology",
+ "url": "https://www.ft.com/content/8e04b1ac-10d7-41a6-9b7b-5a0bd1bb26e2?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "title_card": "Why is a Trump-linked firm buying into Bezos's AI venture?",
+ "hook_type": "contrarian",
+ "analysis_type": "prediction",
+ "script": "Jeff Bezos has a new Trump-linked shareholder. Everyone will stare at the money. The money is the boring part. A Trump-linked firm has set up a vehicle to invest in Bezos's AI venture. Dominari backs it. It bought a fourteen million dollar interest. And that start-up works with the US government on industrial and defence technology. Fourteen million sounds huge. In defence, it's less than one fighter jet. So this was never about cash. It's about access. Defence work runs on trust, clearances and relationships in Washington. A shareholder close to the president can open doors. Or at least look like it can. Here's my prediction. Within twelve months, this start-up wins a bigger government contract. And Congress starts asking who introduced whom. I'd be wrong if the contracts stay small and nobody asks. Where's your money? Government defence contracts are paid with your taxes. Connected investors get in early, privately, at a low price. You only get a chance years later, at a stock market listing, at a much higher price. The insiders own the upside. The public funds the customer. Honestly, I'd watch the contracts, not the cheque. So why would Trump's orbit pay fourteen million for a sliver? Because in defence, the right friends are worth more than the money. Smart business, or a conflict waiting to happen?",
+ "visuals": [
+  {
+   "q": "Jeff Bezos",
+   "type": "person",
+   "at": "Jeff"
+  },
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Trump-linked"
+  },
+  {
+   "q": "The Pentagon",
+   "type": "gov",
+   "at": "defence"
+  },
+  {
+   "q": "F-35 fighter jet",
+   "type": "thing",
+   "at": "jet"
+  },
+  {
+   "q": "White House",
+   "type": "gov",
+   "at": "president"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Congress"
+  },
+  {
+   "q": "New York Stock Exchange",
+   "type": "place",
+   "at": "listing"
+  }
+ ],
+ "intro": {
+  "top": "Jeff Bezos",
+  "big": [
+   [
+    "$14mn",
+    "red"
+   ],
+   [
+    "STAKE",
+    "white"
+   ]
+  ],
+  "sub": "A Trump-linked firm buys in",
+  "face": "Jeff Bezos",
+  "face_label": "New shareholder"
+ },
+ "punch": [
+  {
+   "at": "boring",
+   "text": "BORING."
+  },
+  {
+   "at": "access",
+   "text": "ACCESS."
+  },
+  {
+   "at": "upside",
+   "text": "THEY WIN."
+  }
+ ],
+ "data": [
+  {
+   "at": "fourteen",
+   "kind": "big",
+   "title": "Interest bought",
+   "items": [
+    {
+     "label": "in Bezos's AI venture",
+     "display": "$14mn"
+    }
+   ]
+  }
+ ],
+ "extra_headlines": [],
+ "beats": [
+  {
+   "cam": [
+    -96,
+    38,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Jeff Bezos"
+  },
+  {
+   "at": "money",
+   "cam": [
+    -96,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Jeff Bezos",
+   "card": {
+    "source": "FT",
+    "date": "18 Dec 2026",
+    "headline": "Trump-linked firm sets up vehicle to invest in Bezos AI venture",
+    "photo": "Jeff Bezos",
+    "label": "Bezos AI venture"
+   }
+  },
+  {
+   "at": "Trump-linked",
+   "cam": [
+    -77.036,
+    38.898,
+    7.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.036,
+      38.898
+     ],
+     "label": "White House",
+     "sub": "Washington"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "FT",
+    "date": "18 Dec 2026",
+    "headline": "Trump-linked firm sets up vehicle to invest in Bezos AI venture",
+    "photo": "Donald Trump",
+    "label": "Trump-linked firm"
+   }
+  },
+  {
+   "at": "Dominari",
+   "cam": [
+    -74.006,
+    40.713,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "18 Dec 2026",
+    "headline": "Trump-linked firm sets up vehicle to invest in Bezos AI venture",
+    "number": "$14mn",
+    "number_sub": "interest bought",
+    "label": "Dominari-backed"
+   }
+  },
+  {
+   "at": "defence",
+   "cam": [
+    -77.056,
+    38.871,
+    8.0
+   ],
+   "areas": [
+    {
+     "name": "Virginia",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.056,
+      38.871
+     ],
+     "label": "The Pentagon",
+     "sub": "Defence technology"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "18 Dec 2026",
+    "headline": "Trump-linked firm sets up vehicle to invest in Bezos AI venture",
+    "logo": "United States Department of Defense",
+    "label": "Government work"
+   }
+  },
+  {
+   "at": "jet",
+   "cam": [
+    -77.056,
+    38.871,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "$14mn: less than one fighter jet"
+  },
+  {
+   "at": "access",
+   "cam": [
+    -77.036,
+    38.898,
+    7.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.036,
+      38.898
+     ],
+     "label": "Washington",
+     "sub": "Where doors open"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Jeff Bezos",
+   "view": "Not cash. Access."
+  },
+  {
+   "at": "president",
+   "cam": [
+    -77.036,
+    38.898,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.036,
+      38.898
+     ],
+     "to": [
+      -77.056,
+      38.871
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.036,
+      38.898
+     ],
+     "label": "White House",
+     "sub": "Trump's orbit"
+    },
+    {
+     "ll": [
+      -77.056,
+      38.871
+     ],
+     "label": "Pentagon",
+     "sub": "The customer",
+     "side": "left"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "prediction",
+   "cam": [
+    -77.056,
+    38.871,
+    7.0
+   ],
+   "areas": [
+    {
+     "name": "Virginia",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "My bet: a bigger contract within 12 months"
+  },
+  {
+   "at": "Congress",
+   "cam": [
+    -77.009,
+    38.889,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.009,
+      38.889
+     ],
+     "label": "US Capitol",
+     "sub": "Who introduced whom?"
+    }
+   ],
+   "flags": [
+    "us"
+   ]
+  },
+  {
+   "at": "taxes",
+   "cam": [
+    -96,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "18 Dec 2026",
+    "headline": "Trump-linked firm sets up vehicle to invest in Bezos AI venture",
+    "number": "$14mn",
+    "number_sub": "for a private stake",
+    "label": "Your taxes pay the customer"
+   }
+  },
+  {
+   "at": "listing",
+   "cam": [
+    -74.011,
+    40.706,
+    8.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.011,
+      40.706
+     ],
+     "label": "Wall Street",
+     "sub": "Where you get in, later"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Insiders early. You later, pricier."
+  },
+  {
+   "at": "cheque",
+   "cam": [
+    -77.036,
+    38.898,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Jeff Bezos",
+   "view": "Watch the contracts, not the cheque"
+  },
+  {
+   "at": "Smart",
+   "cam": [
+    -96,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.036,
+      38.898
+     ],
+     "to": [
+      -77.056,
+      38.871
+     ]
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Jeff Bezos",
+   "question": "Smart business or a conflict waiting to happen?"
+  }
+ ],
+ "yt_title": "Jeff Bezos just got a Trump-linked shareholder",
+ "caption": "Jeff Bezos Trump AI defence startup: a Trump-linked firm just bought $14mn of his venture and the money isn't the point",
+ "description": "A Trump-linked firm set up a vehicle to buy a $14mn slice of Bezos's AI venture, which does industrial and defence work for the US government.\nIn defence, I reckon access beats cash every time. Smart business or a conflict waiting to happen?",
+ "hashtags": [
+  "jeffbezos",
+  "trump",
+  "ai",
+  "defence",
+  "pentagon",
+  "bezos",
+  "business",
+  "worldnews"
+ ]
+}
