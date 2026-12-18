@@ -1,0 +1,538 @@
+{
+ "id": "d682d53a7b75",
+ "source": "CNBC",
+ "headline": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+ "summary": "SpaceX’s federal contracts have surged under Trump as Defense Secretary Pete Hegseth has tapped Elon Musk to help shape the Pentagon’s technology strategy.",
+ "url": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
+ "format": "newsglobe",
+ "title_card": "Why did Musk's military watchdog sell all his SpaceX shares?",
+ "hook_type": "question",
+ "analysis_type": "follow_money",
+ "script": "Why did Elon Musk just lose a shareholder in Congress? And the real story isn't the man who sold. He's the Republican congressman who chairs military oversight. He sold his entire SpaceX stake. SpaceX's federal contracts have surged under Donald Trump. Defence Secretary Pete Hegseth has tapped Musk to help shape the Pentagon's technology strategy. So the man helping write the plan also sells the hardware. That's why scrutiny of Musk is mounting. And a watchdog holding the stock looked awful. Follow the money. Winner one is SpaceX. Government work is steady, huge and hard to cancel. Winner two is anyone holding SpaceX shares, for now. The likely loser is the taxpayer. When one supplier helps write the shopping list, competition gets thinner. Thinner competition usually means higher prices. And you fund the Pentagon through your taxes. None of this is new. Eisenhower warned about the military industrial complex in nineteen sixty one. The difference now is one man sitting on both sides of the table. Honestly, I think this sale is a warning light, not a scandal. Politicians sell when they expect awkward questions. My bet is more hearings on SpaceX contracts next year. I'd be wrong if Congress quietly lets it drop. So why sell everything? Because owning SpaceX just became a conflict nobody wants to explain. Should one man advise the Pentagon and sell to it?",
+ "visuals": [
+  {
+   "q": "Elon Musk",
+   "type": "person",
+   "at": "Elon"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Congress"
+  },
+  {
+   "q": "SpaceX Starbase",
+   "type": "entity",
+   "at": "SpaceX"
+  },
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "Pete Hegseth",
+   "type": "person",
+   "at": "Hegseth"
+  },
+  {
+   "q": "The Pentagon",
+   "type": "gov",
+   "at": "Pentagon's"
+  },
+  {
+   "q": "Dwight D. Eisenhower",
+   "type": "person",
+   "at": "Eisenhower"
+  }
+ ],
+ "intro": {
+  "top": "Elon Musk",
+  "big": [
+   [
+    "SOLD",
+    "red"
+   ],
+   [
+    "IT ALL",
+    "white"
+   ]
+  ],
+  "sub": "A military watchdog dumps SpaceX",
+  "face": "Elon Musk",
+  "face_label": "Scrutiny mounts"
+ },
+ "punch": [
+  {
+   "at": "everything",
+   "text": "ALL OF IT."
+  },
+  {
+   "at": "awful",
+   "text": "AWKWARD."
+  },
+  {
+   "at": "prices",
+   "text": "YOU PAY."
+  }
+ ],
+ "data": [
+  {
+   "at": "entire",
+   "kind": "big",
+   "title": "SpaceX stake sold",
+   "items": [
+    {
+     "label": "of his shares",
+     "display": "ALL"
+    }
+   ]
+  }
+ ],
+ "extra_headlines": [],
+ "beats": [
+  {
+   "cam": [
+    -96,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Elon Musk"
+  },
+  {
+   "at": "Congress",
+   "cam": [
+    -77.009,
+    38.889,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.009,
+      38.889
+     ],
+     "label": "US Capitol",
+     "sub": "Washington"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "17 Dec 2026",
+    "headline": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+    "logo": "SpaceX",
+    "label": "Stake sold"
+   }
+  },
+  {
+   "at": "oversight",
+   "cam": [
+    -77.009,
+    38.889,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.009,
+      38.889
+     ],
+     "label": "Military oversight",
+     "sub": "House chairman"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "17 Dec 2026",
+    "headline": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+    "number": "ALL",
+    "number_sub": "of his SpaceX stake",
+    "label": "Sold"
+   }
+  },
+  {
+   "at": "contracts",
+   "cam": [
+    -97.157,
+    25.997,
+    7.0
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.157,
+      25.997
+     ],
+     "label": "SpaceX Starbase",
+     "sub": "Texas"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "17 Dec 2026",
+    "headline": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+    "logo": "SpaceX",
+    "label": "Contracts surged"
+   }
+  },
+  {
+   "at": "Trump",
+   "cam": [
+    -77.036,
+    38.898,
+    7.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.036,
+      38.898
+     ],
+     "label": "White House",
+     "sub": "Washington"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "CNBC",
+    "date": "17 Dec 2026",
+    "headline": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+    "photo": "Donald Trump",
+    "label": "Under Trump"
+   }
+  },
+  {
+   "at": "Hegseth",
+   "cam": [
+    -77.056,
+    38.871,
+    8.0
+   ],
+   "areas": [
+    {
+     "name": "Virginia",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.056,
+      38.871
+     ],
+     "label": "The Pentagon",
+     "sub": "Arlington, Virginia"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Pete Hegseth",
+   "card": {
+    "source": "CNBC",
+    "date": "17 Dec 2026",
+    "headline": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+    "photo": "Pete Hegseth",
+    "label": "Tapped Musk"
+   }
+  },
+  {
+   "at": "hardware",
+   "cam": [
+    -88,
+    32,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.056,
+      38.871
+     ],
+     "to": [
+      -97.157,
+      25.997
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.056,
+      38.871
+     ],
+     "label": "Pentagon",
+     "sub": "Writes the plan"
+    },
+    {
+     "ll": [
+      -97.157,
+      25.997
+     ],
+     "label": "SpaceX",
+     "sub": "Sells the hardware",
+     "side": "left"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Helps write the plan. Sells the hardware."
+  },
+  {
+   "at": "scrutiny",
+   "cam": [
+    -77.009,
+    38.889,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.009,
+      38.889
+     ],
+     "label": "Congress",
+     "sub": "Scrutiny mounts"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Elon Musk",
+   "card": {
+    "source": "CNBC",
+    "date": "17 Dec 2026",
+    "headline": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+    "photo": "Elon Musk",
+    "label": "Scrutiny of Musk"
+   }
+  },
+  {
+   "at": "Follow",
+   "cam": [
+    -105,
+    31,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "gold"
+    },
+    {
+     "name": "California",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -118.328,
+      33.92
+     ],
+     "label": "SpaceX HQ",
+     "sub": "Hawthorne, California"
+    },
+    {
+     "ll": [
+      -97.157,
+      25.997
+     ],
+     "label": "Starbase",
+     "sub": "Texas",
+     "side": "left"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Winner: SpaceX"
+  },
+  {
+   "at": "taxpayer",
+   "cam": [
+    -96,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Loser: the taxpayer"
+  },
+  {
+   "at": "Eisenhower",
+   "cam": [
+    -77.009,
+    38.889,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Dwight D. Eisenhower",
+   "view": "1961: Eisenhower's warning"
+  },
+  {
+   "at": "scandal",
+   "cam": [
+    -77.009,
+    38.889,
+    7.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Elon Musk",
+   "view": "A warning light, not a scandal"
+  },
+  {
+   "at": "hearings",
+   "cam": [
+    -77.009,
+    38.889,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.009,
+      38.889
+     ],
+     "label": "Capitol Hill",
+     "sub": "More hearings?"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "My bet: more hearings next year"
+  },
+  {
+   "at": "Should",
+   "cam": [
+    -96,
+    38,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.056,
+      38.871
+     ],
+     "to": [
+      -97.157,
+      25.997
+     ]
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Elon Musk",
+   "question": "Advise the Pentagon AND sell to it: fine or not?"
+  }
+ ],
+ "yt_title": "Musk's Pentagon role just made a SpaceX owner sell",
+ "caption": "Elon Musk SpaceX Pentagon conflict: the Republican who oversees the military just sold every SpaceX share",
+ "description": "The Republican who chairs military oversight in the House just sold his whole SpaceX stake. SpaceX contracts have surged under Trump and Hegseth has Musk helping shape Pentagon tech.\nFeels like a warning light to me. Should one man advise the Pentagon and sell to it?",
+ "hashtags": [
+  "elonmusk",
+  "spacex",
+  "pentagon",
+  "hegseth",
+  "trump",
+  "defence",
+  "worldnews",
+  "stocks"
+ ]
+}
