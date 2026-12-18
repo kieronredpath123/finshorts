@@ -1,0 +1,496 @@
+{
+ "id": "81c23a70bb9b",
+ "source": "CNBC",
+ "headline": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+ "summary": "Daniela Amodei, the co-founder and president of Anthropic, is now the richest self-made woman in America, worth roughly $32 billion.",
+ "url": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
+ "format": "newsglobe",
+ "opener": "statement",
+ "length": 60,
+ "title_card": "Daniela Amodei just became America's richest self-made woman",
+ "hook_type": "name_number",
+ "analysis_type": "scale",
+ "script": "Daniela Amodei is now worth thirty-two billion dollars. And your pension is about to own a slice of it. She co-founded Anthropic, the AI company behind Claude, with her brother Dario. That makes her the richest self-made woman in America. The FT just named the siblings its People of the Year. That came after the biggest IPO in history. Over eighty-one billion dollars raised, topping SpaceX. Picture thirty-two billion another way. Earn a million dollars every single day. You'd need about eighty-eight years to match her. She got there in roughly five. Anthropic is set to join the Nasdaq-100. Every tracker fund copying that index has to buy the shares. So if your pension or ISA holds a Nasdaq tracker, you'll own a sliver. Amazon and Google will own nearly thirty percent of it too. Now the catch. Anthropic shares already slid on fears over the AI boom. SoftBank plunged over sixteen percent in that sell-off. Fortunes this big are mostly shares, not cash. In the dot-com bust, paper fortunes like this melted fast. Honestly? I think her number swings by billions before summer. Index buying can lift a price. It can't prove the business is worth it. What would change my mind? Anthropic earning like a giant, not just raising like one. So is thirty-two billion real wealth, or an AI bubble on paper?",
+ "visuals": [
+  {
+   "q": "Daniela Amodei",
+   "type": "person",
+   "at": "Daniela"
+  },
+  {
+   "q": "Anthropic",
+   "type": "entity",
+   "at": "Anthropic"
+  },
+  {
+   "q": "Dario Amodei",
+   "type": "person",
+   "at": "Dario"
+  },
+  {
+   "q": "Nasdaq MarketSite Times Square",
+   "type": "place",
+   "at": "Nasdaq-100"
+  },
+  {
+   "q": "Amazon",
+   "type": "entity",
+   "at": "Amazon"
+  },
+  {
+   "q": "Google",
+   "type": "entity",
+   "at": "Google"
+  },
+  {
+   "q": "SoftBank",
+   "type": "entity",
+   "at": "SoftBank"
+  }
+ ],
+ "intro": {
+  "top": "Daniela Amodei",
+  "big": [
+   [
+    "$32B",
+    "red"
+   ],
+   [
+    "SELF-MADE",
+    "white"
+   ]
+  ],
+  "sub": "Richest self-made woman in America",
+  "face": "Daniela Amodei",
+  "face_label": "Anthropic co-founder"
+ },
+ "punch": [
+  {
+   "at": "match",
+   "text": "88 YEARS"
+  },
+  {
+   "at": "catch",
+   "text": "THE CATCH"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    -110,
+    38,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Daniela Amodei"
+  },
+  {
+   "at": "worth",
+   "cam": [
+    -98,
+    39,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "17 Dec 2026",
+    "headline": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+    "number": "$32B",
+    "number_sub": "net worth",
+    "label": "Richest self-made woman"
+   }
+  },
+  {
+   "at": "Anthropic",
+   "cam": [
+    -122.42,
+    37.77,
+    7.0
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.3965,
+      37.7897
+     ],
+     "label": "Anthropic",
+     "sub": "San Francisco"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "17 Dec 2026",
+    "headline": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+    "photo": "Daniela Amodei",
+    "label": "Co-founder and president"
+   }
+  },
+  {
+   "at": "FT",
+   "cam": [
+    -0.13,
+    51.5,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk",
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.13,
+      51.5
+     ],
+     "to": [
+      -122.42,
+      37.77
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "18 Dec 2026",
+    "headline": "FT People of the Year: Dario and Daniela Amodei",
+    "photo": "Dario Amodei",
+    "label": "Co-founder siblings"
+   }
+  },
+  {
+   "at": "IPO",
+   "cam": [
+    -74.0,
+    40.75,
+    7.0
+   ],
+   "areas": [
+    {
+     "name": "New York",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -73.9857,
+      40.7569
+     ],
+     "label": "Nasdaq",
+     "sub": "New York"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "17 Dec 2026",
+    "headline": "Anthropic IPO raises over $81 billion in largest offering on record, topping SpaceX",
+    "number": "$81B",
+    "number_sub": "raised",
+    "label": "Largest offering on record"
+   }
+  },
+  {
+   "at": "Picture",
+   "cam": [
+    -98,
+    39,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "$1M a day for 88 years."
+  },
+  {
+   "at": "Nasdaq-100",
+   "cam": [
+    -74.0,
+    40.75,
+    7.0
+   ],
+   "areas": [
+    {
+     "name": "New York",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "18 Dec 2026",
+    "headline": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+    "logo": "Anthropic",
+    "label": "Index trackers must buy"
+   }
+  },
+  {
+   "at": "ISA",
+   "cam": [
+    -2,
+    54,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.1276,
+      51.5072
+     ],
+     "label": "Your ISA",
+     "sub": "Nasdaq tracker"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -73.99,
+      40.76
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Amazon",
+   "cam": [
+    -122.2,
+    42.5,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Washington",
+     "fill": "gold"
+    },
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.3321,
+      47.6062
+     ],
+     "label": "Amazon",
+     "sub": "Seattle"
+    },
+    {
+     "ll": [
+      -122.0838,
+      37.3861
+     ],
+     "label": "Google",
+     "sub": "Mountain View",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.33,
+      47.61
+     ],
+     "to": [
+      -122.4,
+      37.79
+     ]
+    }
+   ],
+   "card": {
+    "source": "TechCrunch",
+    "date": "17 Dec 2026",
+    "headline": "Amazon and Google will together own nearly 30% of Anthropic after its IPO",
+    "number": "30%",
+    "number_sub": "Amazon + Google",
+    "label": "Big Tech's slice"
+   }
+  },
+  {
+   "at": "slid",
+   "cam": [
+    -74.0,
+    40.75,
+    7.0
+   ],
+   "areas": [
+    {
+     "name": "New York",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "17 Dec 2026",
+    "headline": "Anthropic shares slide as fears over AI boom dominate",
+    "logo": "Anthropic",
+    "label": "AI boom fears"
+   }
+  },
+  {
+   "at": "SoftBank",
+   "cam": [
+    138.5,
+    36,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    }
+   ],
+   "flags": [
+    "jp"
+   ],
+   "pins": [
+    {
+     "ll": [
+      139.69,
+      35.69
+     ],
+     "label": "SoftBank",
+     "sub": "Tokyo"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "17 Dec 2026",
+    "headline": "SoftBank plunges over 16% as AI sell-off hits Asian tech stocks following Anthropic debut",
+    "number": "-16%",
+    "number_sub": "SoftBank shares",
+    "label": "AI sell-off"
+   }
+  },
+  {
+   "at": "dot-com",
+   "cam": [
+    -98,
+    39,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Paper fortunes melt fast."
+  },
+  {
+   "at": "Honestly",
+   "cam": [
+    -98,
+    39,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Daniela Amodei",
+   "view": "Her number swings by billions."
+  },
+  {
+   "at": "real",
+   "cam": [
+    -100,
+    30,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Daniela Amodei",
+   "question": "Real wealth or AI bubble?"
+  }
+ ],
+ "yt_title": "Daniela Amodei is now worth $32 billion",
+ "caption": "Daniela Amodei richest self made woman in America at $32 billion, and your Nasdaq tracker is about to own her company",
+ "description": "Anthropic's Daniela Amodei is now worth about $32bn, richest self-made woman in America.\nMost of that is shares, and Nasdaq trackers are about to buy in. Real wealth or AI bubble on paper?",
+ "hashtags": [
+  "danielaamodei",
+  "anthropic",
+  "richestwoman",
+  "nasdaq",
+  "ai",
+  "billionaire",
+  "tech",
+  "stocks"
+ ]
+}
