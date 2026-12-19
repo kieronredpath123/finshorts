@@ -1,0 +1,468 @@
+{
+ "id": "0d8a13b42e0e",
+ "source": "The Guardian",
+ "headline": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+ "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+ "format": "newsglobe",
+ "opener": "statement",
+ "title_card": "Bill Gates warned of weekly hacks. Britain gets 100",
+ "hook_type": "name_number",
+ "analysis_type": "ripple",
+ "script": "Bill Gates predicted weekly hacks. Britain is getting a hundred. Every single week. And the real bill lands somewhere you won't expect. The UK's data watchdog says over one hundred cyber attacks a week now hit people's personal information. It says this is almost certainly the worst hacking year on record. The fuel is AI. It makes scams cheaper, faster and harder to spot. And Britain isn't alone. In Australia, hackers hit Woolworths so hard that farmers dumped produce and shelves went bare. Crypto thefts passed nine billion dollars this year. Six point three billion of that came from one Binance heist. The UK even accused Russia of a major attack on its energy sector. Now follow the ripple. Step one, a company gets hacked. Step two, it claims on its insurance. In America, cyber insurance claims just hit a record. Step three, insurers raise premiums to cover the flood. Step four, firms pass that cost into your shopping, your bank fees and your energy bill. So you pay twice. Once with your data. Then again at the till. Call me cynical, but this is the hidden inflation nobody puts in the figures. Gates said every week. Britain's number is a hundred. Hackers only need one weak password. So who's the weak door, you or your bank?",
+ "visuals": [
+  {
+   "q": "Bill Gates",
+   "type": "person",
+   "at": "Gates"
+  },
+  {
+   "q": "Woolworths",
+   "type": "entity",
+   "at": "Woolworths"
+  },
+  {
+   "q": "Binance",
+   "type": "entity",
+   "at": "Binance"
+  }
+ ],
+ "intro": {
+  "top": "UK cyber attacks",
+  "big": [
+   [
+    "100+",
+    "red"
+   ],
+   [
+    "A WEEK",
+    "white"
+   ]
+  ],
+  "sub": "Worst hacking year on record",
+  "face": "Bill Gates",
+  "face_label": "Warned of weekly hacks"
+ },
+ "beats": [
+  {
+   "cam": [
+    -40,
+    48,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "face": "Bill Gates",
+   "flags": [
+    "uk",
+    "us"
+   ]
+  },
+  {
+   "at": "Britain",
+   "cam": [
+    -2,
+    54,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "London",
+     "sub": "100+ attacks a week"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "18 Dec 2026",
+    "headline": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+    "number": "100+",
+    "number_sub": "attacks a week",
+    "label": "UK data watchdog"
+   }
+  },
+  {
+   "at": "bill",
+   "cam": [
+    -2,
+    54,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "Your wallet",
+     "sub": "Where the bill lands"
+    }
+   ]
+  },
+  {
+   "at": "worst",
+   "cam": [
+    -2,
+    54,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "18 Dec 2026",
+    "headline": "We have never seen this many cyber-attacks. This is why they're happening",
+    "number": "RECORD",
+    "number_sub": "worst hacking year",
+    "label": "Explosion in hacking"
+   }
+  },
+  {
+   "at": "AI.",
+   "cam": [
+    -30,
+    45,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.33,
+      47.61
+     ],
+     "to": [
+      -0.13,
+      51.51
+     ]
+    }
+   ],
+   "face": "Bill Gates",
+   "card": {
+    "source": "CNBC",
+    "date": "11 Dec 2026",
+    "headline": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+    "photo": "Bill Gates",
+    "label": "Gates' warning"
+   }
+  },
+  {
+   "at": "Australia,",
+   "cam": [
+    140,
+    -28,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      151.21,
+      -33.87
+     ],
+     "label": "Woolworths",
+     "sub": "IT chaos"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "18 Dec 2026",
+    "headline": "How cyber hackers stole Australia’s Christmas",
+    "logo": "Woolworths",
+    "label": "Empty shelves"
+   }
+  },
+  {
+   "at": "Crypto",
+   "cam": [
+    60,
+    25,
+    1.1
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "red"
+    },
+    {
+     "name": "Australia",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "18 Dec 2026",
+    "headline": "Crypto thefts soar past $9bn to new high, researchers say",
+    "number": "$9bn",
+    "number_sub": "crypto stolen in 2026",
+    "label": "New high"
+   }
+  },
+  {
+   "at": "Binance",
+   "cam": [
+    60,
+    25,
+    1.1
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "18 Dec 2026",
+    "headline": "Crypto thefts soar past $9bn to new high, researchers say",
+    "number": "$6.3bn",
+    "number_sub": "one Binance heist",
+    "label": "Biggest heist"
+   }
+  },
+  {
+   "at": "Russia",
+   "cam": [
+    18,
+    55,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "uk",
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.76
+     ],
+     "to": [
+      -0.13,
+      51.51
+     ]
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "14 Dec 2026",
+    "headline": "UK accuses Russia of launching major cyber-attack on energy sector",
+    "number": "ENERGY",
+    "number_sub": "sector targeted",
+    "label": "UK accusation"
+   }
+  },
+  {
+   "at": "ripple.",
+   "cam": [
+    -2,
+    54,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "view": "Hacks become your bills."
+  },
+  {
+   "at": "America,",
+   "cam": [
+    -98,
+    39,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "18 Dec 2026",
+    "headline": "US cyber insurance claims hit record after surge in AI-powered attacks",
+    "number": "RECORD",
+    "number_sub": "insurance claims",
+    "label": "Insurers swamped"
+   }
+  },
+  {
+   "at": "premiums",
+   "cam": [
+    -40,
+    45,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -74.0,
+      40.71
+     ],
+     "to": [
+      -0.13,
+      51.51
+     ]
+    }
+   ],
+   "view": "Premiums up. Prices up."
+  },
+  {
+   "at": "twice.",
+   "cam": [
+    -2,
+    54,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "You",
+     "sub": "Data, then prices"
+    }
+   ],
+   "view": "You pay twice."
+  },
+  {
+   "at": "cynical,",
+   "cam": [
+    -2,
+    54,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "view": "Hidden inflation nobody counts."
+  },
+  {
+   "at": "who's",
+   "cam": [
+    -2,
+    54,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "face": "Bill Gates",
+   "question": "Weak door: you or your bank?"
+  }
+ ],
+ "punch": [
+  {
+   "at": "twice.",
+   "text": "TWICE"
+  },
+  {
+   "at": "till.",
+   "text": "AT THE TILL"
+  }
+ ],
+ "yt_title": "UK cyber attacks hit 100 a week, and you pay twice",
+ "caption": "UK cyber attack wave: Britain is hit 100+ times a week and the cost ends up in your shopping",
+ "description": "The UK's data watchdog says Britain gets hit by over 100 cyber attacks a week, and this is set to be the worst hacking year yet.\nCompanies claim on insurance, premiums go up, and guess who pays in the end. Who's the weak link, you or your bank?",
+ "hashtags": [
+  "ukcyberattack",
+  "cyberattack",
+  "hackers",
+  "billgates",
+  "uk",
+  "cybersecurity",
+  "ai"
+ ],
+ "figures_source": [
+  "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss (BBC, 18 Dec 2026: Crypto thefts soar past $9bn to new high, researchers say. A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.)"
+ ]
+}
