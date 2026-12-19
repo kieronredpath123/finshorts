@@ -1,0 +1,490 @@
+{
+ "id": "90823de47ca9",
+ "source": "BBC",
+ "headline": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+ "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "title_card": "Why is Sanae Takaichi rearming Japan against China?",
+ "yt_title": "Japan's Takaichi calls China its greatest threat. Who pays?",
+ "hook_type": "contrarian",
+ "analysis_type": "history",
+ "script": "Everyone thinks Japan is Asia's peaceful giant. Sanae Takaichi just ended that idea. And the bill lands somewhere you wouldn't expect. Japan has approved a sweeping defence overhaul. Its own words? A strong sense of crisis. The plan calls China Japan's greatest strategic challenge. Beijing hit back fast, accusing Tokyo of threatening regional peace. Takaichi had already pushed for a large rise in security spending. Now it's official policy. This has happened before, just slower. After the Second World War, Japan wrote war out of its constitution. For decades it kept defence spending near one percent of its economy. Then it promised to double that. This plan goes further. So is this time different? I think yes, because the money is real now. Here's the catch. Japan already carries the biggest debt pile in the rich world. And the Bank of Japan just raised rates to a thirty-one year high. Borrowing for missiles just got dearer. Who wins? Japanese defence makers, almost certainly. Who pays? Japanese taxpayers, and maybe you. Japan is one of the biggest countries in a global tracker fund. China is also Japan's biggest trading partner. My bet is Beijing answers with trade pressure, not warships. Cars and chips feel it first. Proof I'm wrong? Beijing staying quiet into the new year. So that's where the bill lands. Is Japan making itself safer, or just poorer?",
+ "caption": "Japan defence spending boost just got approved and it calls China its greatest strategic challenge. Beijing is not happy.",
+ "description": "Japan just signed off a big defence overhaul and named China its greatest strategic challenge. Beijing says Tokyo is threatening regional peace.\nThe timing is awkward with Japanese rates at a 31 year high. Safer or just poorer, what do you reckon?",
+ "hashtags": [
+  "japan",
+  "china",
+  "sanaetakaichi",
+  "japandefence",
+  "defence",
+  "worldnews",
+  "geopolitics"
+ ],
+ "visuals": [
+  {
+   "q": "Sanae Takaichi official portrait",
+   "type": "person",
+   "at": "Sanae"
+  },
+  {
+   "q": "Japan Self-Defense Forces",
+   "type": "thing",
+   "at": "defence"
+  },
+  {
+   "q": "Xi Jinping official portrait",
+   "type": "person",
+   "at": "Beijing"
+  },
+  {
+   "q": "Bank of Japan headquarters",
+   "type": "entity",
+   "at": "Bank"
+  },
+  {
+   "q": "Mitsubishi Heavy Industries",
+   "type": "entity",
+   "at": "makers,"
+  },
+  {
+   "q": "container ship port",
+   "type": "thing",
+   "at": "trading"
+  }
+ ],
+ "punch": [
+  {
+   "at": "real",
+   "text": "IT'S REAL NOW"
+  },
+  {
+   "at": "warships.",
+   "text": "TRADE, NOT SHIPS"
+  }
+ ],
+ "data": [
+  {
+   "at": "thirty-one",
+   "kind": "big",
+   "title": "Bank of Japan rates",
+   "items": [
+    {
+     "label": "year high",
+     "display": "31"
+    }
+   ]
+  }
+ ],
+ "intro": {
+  "top": "Sanae Takaichi",
+  "big": [
+   [
+    "CRISIS",
+    "red"
+   ],
+   [
+    "MODE",
+    "white"
+   ]
+  ],
+  "sub": "Japan rearms",
+  "face": "Sanae Takaichi",
+  "face_label": "Japan's prime minister"
+ },
+ "beats": [
+  {
+   "cam": [
+    139.69,
+    35.69,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    }
+   ],
+   "flags": [
+    "jp"
+   ],
+   "face": "Sanae Takaichi"
+  },
+  {
+   "at": "Sanae",
+   "cam": [
+    139.69,
+    35.69,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    }
+   ],
+   "flags": [
+    "jp"
+   ],
+   "pins": [
+    {
+     "ll": [
+      139.69,
+      35.69
+     ],
+     "label": "Tokyo",
+     "sub": "Defence overhaul"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "18 Dec 2026",
+    "headline": "Japan approves sweeping defence overhaul to combat rising threats",
+    "photo": "Sanae Takaichi",
+    "label": "Prime minister"
+   }
+  },
+  {
+   "at": "crisis.",
+   "cam": [
+    139.69,
+    35.69,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    }
+   ],
+   "flags": [
+    "jp"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "19 Dec 2026",
+    "headline": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+    "number": "CRISIS",
+    "number_sub": "Tokyo's own word",
+    "label": "Defence boost"
+   }
+  },
+  {
+   "at": "China",
+   "cam": [
+    128,
+    35,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "jp",
+    "cn"
+   ],
+   "arcs": [
+    {
+     "from": [
+      139.69,
+      35.69
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Beijing",
+   "cam": [
+    116.4,
+    39.9,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "face": "Xi Jinping",
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Beijing",
+     "sub": "Threatening peace, it says"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      116.4,
+      39.9
+     ],
+     "to": [
+      139.69,
+      35.69
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Takaichi",
+   "cam": [
+    139.69,
+    35.69,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    }
+   ],
+   "flags": [
+    "jp"
+   ],
+   "face": "Sanae Takaichi",
+   "card": {
+    "source": "FT",
+    "date": "18 Dec 2026",
+    "headline": "Japan approves sweeping defence overhaul to combat rising threats",
+    "number": "LARGE RISE",
+    "number_sub": "security spending",
+    "label": "Already sought"
+   }
+  },
+  {
+   "at": "before,",
+   "cam": [
+    138,
+    37,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "red"
+    }
+   ],
+   "view": "Japan's pacifism is ending."
+  },
+  {
+   "at": "double",
+   "cam": [
+    139.69,
+    35.69,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    }
+   ],
+   "flags": [
+    "jp"
+   ],
+   "view": "This time the money is real."
+  },
+  {
+   "at": "debt",
+   "cam": [
+    139.69,
+    35.69,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    }
+   ],
+   "flags": [
+    "jp"
+   ],
+   "pins": [
+    {
+     "ll": [
+      139.74,
+      35.69
+     ],
+     "label": "Bank of Japan",
+     "sub": "Tokyo"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "18 Dec 2026",
+    "headline": "Bank of Japan raises rates to 31-year high",
+    "number": "31 YEARS",
+    "number_sub": "highest rates since",
+    "label": "Borrowing costs"
+   }
+  },
+  {
+   "at": "wins?",
+   "cam": [
+    139.69,
+    35.69,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    }
+   ],
+   "flags": [
+    "jp"
+   ],
+   "view": "Defence makers win. Taxpayers pay."
+  },
+  {
+   "at": "tracker",
+   "cam": [
+    60,
+    40,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "red"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.13,
+      51.51
+     ],
+     "to": [
+      139.69,
+      35.69
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      139.69,
+      35.69
+     ],
+     "label": "Japan",
+     "sub": "Big slice of your tracker"
+    }
+   ]
+  },
+  {
+   "at": "trading",
+   "cam": [
+    128,
+    35,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "jp",
+    "cn"
+   ],
+   "arcs": [
+    {
+     "from": [
+      121.47,
+      31.23
+     ],
+     "to": [
+      139.69,
+      35.69
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      121.47,
+      31.23
+     ],
+     "label": "Shanghai",
+     "sub": "Biggest trade partner",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "bet",
+   "cam": [
+    128,
+    35,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "face": "Xi Jinping",
+   "view": "China hits back with trade, not ships."
+  },
+  {
+   "at": "safer,",
+   "cam": [
+    128,
+    35,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "jp",
+    "cn"
+   ],
+   "face": "Sanae Takaichi",
+   "question": "Is Japan safer, or just poorer?"
+  }
+ ]
+}
