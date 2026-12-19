@@ -1,0 +1,517 @@
+{
+ "id": "1f345144a9e4",
+ "source": "The Guardian",
+ "headline": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+ "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+ "format": "newsglobe",
+ "opener": "statement",
+ "title_card": "Google's AI insider quits, warning of an AI Chernobyl",
+ "hook_type": "contrarian",
+ "analysis_type": "myth",
+ "script": "Sundar Pichai's Google just lost a leading AI researcher. He's warning of an AI Chernobyl. And Wall Street's answer should worry you more than his. Neel Nanda is resigning from Google DeepMind, Google's elite AI lab. He says the industry is advancing too fast. Soon, he warns, we could lose the ability to monitor how these models operate. His ask is blunt. Slow AI development, now. He isn't alone. In San Francisco, a twenty two year old just ended a four week hunger strike over AI safety. Here's the myth. Most people assume warnings like this spook investors. They don't. Wall Street projects trillion dollar revenues for Anthropic, a company that itself wants to pace AI. Google just launched Gemini Helium, cutting some coding costs by up to thirty percent. Micron says there's no slowdown in sight. The money is sprinting while the scientists beg for brakes. Now remember the real Chernobyl. One disaster turned much of the world against nuclear power for decades. That's the risk hiding in your pension. Your tracker fund leans heavily on AI giants like Google. One serious AI accident, and strict rules could arrive overnight. Honestly? I think markets are pricing that chance at zero. I'd be wrong if the next year passes with no scare at all. So when the insiders pull the brakes, who's right, the scientist or the market?",
+ "visuals": [
+  {
+   "q": "Sundar Pichai",
+   "type": "person",
+   "at": "Sundar"
+  },
+  {
+   "q": "Google DeepMind",
+   "type": "entity",
+   "at": "DeepMind,"
+  },
+  {
+   "q": "Chernobyl Nuclear Power Plant",
+   "type": "place",
+   "at": "Chernobyl."
+  },
+  {
+   "q": "Wall Street sign New York",
+   "type": "place",
+   "at": "Wall"
+  }
+ ],
+ "intro": {
+  "top": "Google AI insider quits",
+  "big": [
+   [
+    "AI",
+    "white"
+   ],
+   [
+    "CHERNOBYL",
+    "red"
+   ]
+  ],
+  "sub": "\"Slow AI development, now\"",
+  "face": "Sundar Pichai",
+  "face_label": "Google boss"
+ },
+ "beats": [
+  {
+   "cam": [
+    -40,
+    45,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "face": "Sundar Pichai",
+   "flags": [
+    "us",
+    "uk"
+   ]
+  },
+  {
+   "at": "lost",
+   "cam": [
+    -1,
+    52,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.126,
+      51.535
+     ],
+     "label": "Google DeepMind",
+     "sub": "London"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "18 Dec 2026",
+    "headline": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+    "logo": "Google DeepMind",
+    "label": "Resigning"
+   }
+  },
+  {
+   "at": "Chernobyl.",
+   "cam": [
+    30,
+    51,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.1,
+      51.39
+     ],
+     "label": "Chernobyl",
+     "sub": "1986 nuclear disaster"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.126,
+      51.535
+     ],
+     "to": [
+      30.1,
+      51.39
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Wall",
+   "cam": [
+    -74,
+    40.7,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "New York",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Wall Street",
+     "sub": "Betting on speed"
+    }
+   ]
+  },
+  {
+   "at": "Neel",
+   "cam": [
+    -1,
+    52,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.126,
+      51.535
+     ],
+     "label": "Google DeepMind",
+     "sub": "Elite AI lab"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "18 Dec 2026",
+    "headline": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+    "number": "SLOW DOWN",
+    "number_sub": "AI development, now",
+    "label": "His warning"
+   }
+  },
+  {
+   "at": "monitor",
+   "cam": [
+    -1,
+    52,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "red"
+    }
+   ],
+   "view": "Nobody watching the machine."
+  },
+  {
+   "at": "San",
+   "cam": [
+    -122.4,
+    37.7,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.42,
+      37.77
+     ],
+     "label": "San Francisco",
+     "sub": "4-week hunger strike"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "19 Dec 2026",
+    "headline": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
+    "number": "4 WEEKS",
+    "number_sub": "hunger strike over AI safety",
+    "label": "Aged 22"
+   }
+  },
+  {
+   "at": "myth.",
+   "cam": [
+    -40,
+    45,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "view": "Warnings don't scare money."
+  },
+  {
+   "at": "projects",
+   "cam": [
+    -74,
+    40.7,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "New York",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Wall Street",
+     "sub": "Trillion-dollar bets"
+    }
+   ],
+   "card": {
+    "source": "TechCrunch",
+    "date": "18 Dec 2026",
+    "headline": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "number": "$1tn+",
+    "number_sub": "projected Anthropic revenues",
+    "label": "Wall Street's bet"
+   }
+  },
+  {
+   "at": "Gemini",
+   "cam": [
+    -122.1,
+    37.4,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.08,
+      37.42
+     ],
+     "label": "Google HQ",
+     "sub": "Mountain View"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "18 Dec 2026",
+    "headline": "Google launches Gemini Helium AI model that can cut coding costs",
+    "number": "-30%",
+    "number_sub": "some coding costs",
+    "label": "Gemini Helium"
+   }
+  },
+  {
+   "at": "Micron",
+   "cam": [
+    -116.2,
+    43.6,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Idaho",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -116.2,
+      43.6
+     ],
+     "label": "Micron",
+     "sub": "Boise, Idaho"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "18 Dec 2026",
+    "headline": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+    "logo": "Micron Technology",
+    "label": "No slowdown"
+   }
+  },
+  {
+   "at": "sprinting",
+   "cam": [
+    -60,
+    42,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "gold"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.126,
+      51.535
+     ],
+     "to": [
+      -74.01,
+      40.71
+     ]
+    }
+   ],
+   "view": "Money sprints. Scientists brake."
+  },
+  {
+   "at": "real",
+   "cam": [
+    30,
+    51,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.1,
+      51.39
+     ],
+     "label": "Chernobyl",
+     "sub": "Nuclear froze for decades"
+    }
+   ]
+  },
+  {
+   "at": "pension.",
+   "cam": [
+    -1,
+    52,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "Your pension",
+     "sub": "Heavy on AI giants"
+    }
+   ],
+   "view": "Your pension is the bet."
+  },
+  {
+   "at": "Honestly?",
+   "cam": [
+    -40,
+    45,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "view": "Markets price zero risk."
+  },
+  {
+   "at": "who's",
+   "cam": [
+    -40,
+    45,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "face": "Sundar Pichai",
+   "question": "Scientist or market: who's right?"
+  }
+ ],
+ "punch": [
+  {
+   "at": "don't.",
+   "text": "THEY DON'T"
+  },
+  {
+   "at": "overnight.",
+   "text": "OVERNIGHT"
+  }
+ ],
+ "yt_title": "Google AI researcher quits, warns of an AI Chernobyl",
+ "caption": "Google AI researcher quits and warns of an AI Chernobyl. Wall Street's reaction is the scary part",
+ "description": "A leading Google DeepMind researcher is resigning and says AI is moving too fast to monitor.\nMeanwhile Wall Street is betting harder than ever on speed. Who's right here, the scientist or the market?",
+ "hashtags": [
+  "googleai",
+  "aichernobyl",
+  "deepmind",
+  "aisafety",
+  "google",
+  "ai",
+  "tech"
+ ],
+ "extra_headlines": [],
+ "figures_source": [
+  "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html (CNBC, 18 Dec 2026: Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.)",
+  "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/ (TechCrunch, 18 Dec 2026: Wall Street projects trillion-dollar revenues for Anthropic. $1tn)",
+  "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic (The Guardian, 19 Dec 2026: Elliot Callender, 22, four-week hunger strike over AI safety standards. 4 weeks)",
+  "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html (CNBC, 18 Dec 2026: Micron suggested that there's no slowdown in sight.)"
+ ]
+}
