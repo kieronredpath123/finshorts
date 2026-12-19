@@ -1,0 +1,526 @@
+{
+ "id": "107863f83488",
+ "source": "BBC",
+ "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+ "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "title_card": "Why is Putin's Russia hitting ships inside Nato waters?",
+ "yt_title": "Putin's Russia accused of hitting ships in Nato waters",
+ "hook_type": "question",
+ "analysis_type": "follow_money",
+ "script": "Why is Vladimir Putin's Russia now hitting ships inside Nato waters? And the bill lands somewhere you'd never look. Romania says Russia attacked three cargo ships in its waters. Romania is a Nato member. That's the line most people assumed Moscow wouldn't cross. Concern has been growing across Europe over Russian moves against countries backing Ukraine. And this was already the most dangerous year for shipping in decades. More than five hundred ships struck, from the Gulf to the Black Sea. So who pays? First in line, the insurers. Every attack means they charge more for war cover in that sea. Next, the ship owners. They pay up, or they stay away and the cargo waits. Then the grain traders. Romania's coast became a key exit for Ukrainian grain after twenty twenty two. Last in line? You. Wheat that costs more to ship ends up as dearer bread and pasta. Here's my read. I don't think this is random. Hitting ships tests how fast Nato answers, without firing at a single soldier. Nato's mutual defence promise has only been triggered once, after nine eleven. My bet is it isn't triggered here either. Expect angry statements and higher premiums. That's the quiet price of this war, and it reaches your shopping before any headline does. So should Nato answer with force, or with money?",
+ "caption": "Romania Russia ships attack: Romania says Russia hit three cargo ships in its waters, inside Nato. Who actually pays for this?",
+ "description": "Romania says Russia attacked three cargo ships in its own waters. Romania is in Nato, which is what makes this one different.\nThe cost doesn't stay at sea. Insurers charge more for war cover and it ends up in your shopping. Should Nato answer with force or with money?",
+ "hashtags": [
+  "romania",
+  "russia",
+  "nato",
+  "putin",
+  "blacksea",
+  "shipping",
+  "worldnews"
+ ],
+ "visuals": [
+  {
+   "q": "Vladimir Putin official portrait",
+   "type": "person",
+   "at": "Vladimir"
+  },
+  {
+   "q": "cargo ship",
+   "type": "thing",
+   "at": "ships"
+  },
+  {
+   "q": "Romania flag",
+   "type": "place",
+   "at": "Romania"
+  },
+  {
+   "q": "NATO headquarters Brussels",
+   "type": "entity",
+   "at": "Nato"
+  },
+  {
+   "q": "container ship sea",
+   "type": "thing",
+   "at": "shipping"
+  },
+  {
+   "q": "wheat grain",
+   "type": "thing",
+   "at": "grain"
+  }
+ ],
+ "punch": [
+  {
+   "at": "cross.",
+   "text": "LINE CROSSED"
+  },
+  {
+   "at": "random.",
+   "text": "NOT RANDOM"
+  },
+  {
+   "at": "price",
+   "text": "QUIET PRICE"
+  }
+ ],
+ "intro": {
+  "top": "Romania accuses Russia:",
+  "big": [
+   [
+    "3 SHIPS",
+    "red"
+   ],
+   [
+    "HIT",
+    "white"
+   ]
+  ],
+  "sub": "Inside Nato waters",
+  "face": "Vladimir Putin",
+  "face_label": "Russia's president"
+ },
+ "beats": [
+  {
+   "cam": [
+    37.62,
+    55.75,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "Romania",
+   "cam": [
+    28.6,
+    44.6,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Romania",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      33.5,
+      44.6
+     ],
+     "to": [
+      29.8,
+      44.0
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      29.8,
+      44.0
+     ],
+     "label": "Romanian waters",
+     "sub": "Black Sea"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "19 Dec 2026",
+    "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "number": "THREE",
+    "number_sub": "cargo ships attacked",
+    "label": "Romania says"
+   }
+  },
+  {
+   "at": "member.",
+   "cam": [
+    15,
+    49,
+    1.9
+   ],
+   "areas": [
+    {
+     "name": "Romania",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Bulgaria",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      4.42,
+      50.88
+     ],
+     "label": "Nato HQ",
+     "sub": "Brussels"
+    }
+   ]
+  },
+  {
+   "at": "Moscow",
+   "cam": [
+    37.62,
+    55.75,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      29.8,
+      44.0
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Concern",
+   "cam": [
+    22,
+    50,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Romania",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "ua"
+   ]
+  },
+  {
+   "at": "dangerous",
+   "cam": [
+    42,
+    36,
+    1.5
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.3,
+      26.6
+     ],
+     "label": "The Gulf",
+     "sub": "Ships struck"
+    },
+    {
+     "ll": [
+      34,
+      43.3
+     ],
+     "label": "Black Sea",
+     "sub": "Ships struck",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      56.3,
+      26.6
+     ],
+     "to": [
+      34,
+      43.3
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "Dec 2026",
+    "headline": "2026 was the most dangerous year for global shipping in decades",
+    "number": "500+",
+    "number_sub": "ships struck this year",
+    "label": "Shipping"
+   }
+  },
+  {
+   "at": "insurers.",
+   "cam": [
+    34,
+    43.3,
+    3.0
+   ],
+   "pins": [
+    {
+     "ll": [
+      34,
+      43.3
+     ],
+     "label": "War cover",
+     "sub": "Price goes up"
+    }
+   ]
+  },
+  {
+   "at": "owners.",
+   "cam": [
+    31,
+    43.5,
+    3.4
+   ],
+   "pins": [
+    {
+     "ll": [
+      29.0,
+      41.1
+     ],
+     "label": "Bosporus",
+     "sub": "Cargo waits",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      30.7,
+      46.5
+     ],
+     "to": [
+      29.0,
+      41.1
+     ]
+    }
+   ]
+  },
+  {
+   "at": "grain",
+   "cam": [
+    30,
+    46,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Romania",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.73,
+      46.48
+     ],
+     "label": "Odesa",
+     "sub": "Ukrainian grain"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      30.73,
+      46.48
+     ],
+     "to": [
+      28.65,
+      44.17
+     ]
+    }
+   ]
+  },
+  {
+   "at": "You.",
+   "cam": [
+    -1.5,
+    52.5,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "Your shop",
+     "sub": "Bread and pasta"
+    }
+   ]
+  },
+  {
+   "at": "read.",
+   "cam": [
+    30,
+    47,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Romania",
+     "fill": "blue"
+    }
+   ],
+   "face": "Vladimir Putin",
+   "view": "Not random. A test of Nato."
+  },
+  {
+   "at": "mutual",
+   "cam": [
+    -30,
+    45,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.0,
+      40.71
+     ],
+     "label": "9/11",
+     "sub": "Only time triggered"
+    },
+    {
+     "ll": [
+      4.42,
+      50.88
+     ],
+     "label": "Nato",
+     "sub": "Article Five",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -74.0,
+      40.71
+     ],
+     "to": [
+      4.42,
+      50.88
+     ]
+    }
+   ]
+  },
+  {
+   "at": "bet",
+   "cam": [
+    15,
+    49,
+    1.9
+   ],
+   "areas": [
+    {
+     "name": "Romania",
+     "fill": "blue"
+    }
+   ],
+   "view": "Statements, not soldiers."
+  },
+  {
+   "at": "quiet",
+   "cam": [
+    30,
+    45,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Romania",
+     "fill": "gold"
+    }
+   ],
+   "view": "Your shopping pays first."
+  },
+  {
+   "at": "should",
+   "cam": [
+    37.62,
+    55.75,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "question": "Nato: force or money?"
+  }
+ ],
+ "figures_source": [
+  "FT candidate b960ae989e05: 2026 was the most dangerous year for global shipping in decades (summary: More than 500 ships struck amid conflicts from the Gulf to the Black Sea)"
+ ]
+}
