@@ -1,0 +1,482 @@
+{
+ "id": "dfdd6b674d3a",
+ "source": "FT",
+ "headline": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
+ "url": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "title_card": "Can Congress stop Trump's Iran war with money?",
+ "yt_title": "Trump's Iran war could sink a 65-year-old defence bill",
+ "hook_type": "consequence",
+ "analysis_type": "history",
+ "script": "Donald Trump's Iran war just jammed America's defence bill. And the first people to feel it aren't in Washington. Congress is deadlocked over the yearly defence bill. Democrats want to curtail Trump's military action against Iran. Neither side is budging. The stand-off threatens to derail the bill for the first time in sixty five years. Sixty five years. It passed during Vietnam. It passed during Iraq. This fight has happened before, though. In the seventies, Congress used money to wind down the war in Vietnam. Funding is the one lever lawmakers truly hold, and they know it. Here's my read. I don't think the bill dies. I think it slips into the new year, then passes with strings on Iran. Sixty five years of habit is hard to break. Now the money. That bill is where weapons makers get their orders. If it slips, those orders wait. Your pension tracker almost certainly holds defence companies. I'd expect a wobble there, not a crash. The bigger risk is oil. Every week of deadlock is a week with no clear end to the war. Markets hate no clear end. Tanker insurance stays high, and that lands in your petrol and your food shop. So who feels it first? Drivers, not politicians. Who wins this stand-off, Trump or Congress?",
+ "caption": "Iran war vote has Congress deadlocked and the US defence bill could fail for the first time in 65 years.",
+ "description": "Congress can't agree on the defence bill because Democrats want limits on Trump's military action in Iran. It hasn't failed in 65 years.\nMy guess is it slips into January and passes with strings attached. Who wins this one, Trump or Congress?",
+ "hashtags": [
+  "iran",
+  "trump",
+  "congress",
+  "iranwar",
+  "defence",
+  "oil",
+  "worldnews"
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Congress"
+  },
+  {
+   "q": "Pentagon building",
+   "type": "gov",
+   "at": "weapons"
+  },
+  {
+   "q": "oil tanker",
+   "type": "thing",
+   "at": "oil."
+  },
+  {
+   "q": "petrol pump",
+   "type": "thing",
+   "at": "petrol"
+  }
+ ],
+ "punch": [
+  {
+   "at": "slips",
+   "text": "DELAYED"
+  },
+  {
+   "at": "Drivers,",
+   "text": "DRIVERS PAY"
+  }
+ ],
+ "data": [
+  {
+   "at": "sixty",
+   "kind": "big",
+   "title": "Defence bill streak",
+   "items": [
+    {
+     "label": "years without failing",
+     "display": "65"
+    }
+   ]
+  }
+ ],
+ "intro": {
+  "top": "Trump's Iran war",
+  "big": [
+   [
+    "65",
+    "red"
+   ],
+   [
+    "YEARS",
+    "white"
+   ]
+  ],
+  "sub": "Defence bill at risk",
+  "face": "Donald Trump",
+  "face_label": "US president"
+ },
+ "beats": [
+  {
+   "cam": [
+    -77.009,
+    38.89,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "pins": [
+    {
+     "ll": [
+      -77.009,
+      38.89
+     ],
+     "label": "US Capitol",
+     "sub": "Bill deadlocked"
+    }
+   ]
+  },
+  {
+   "at": "Washington.",
+   "cam": [
+    -10,
+    35,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.009,
+      38.89
+     ],
+     "to": [
+      51.4,
+      35.7
+     ]
+    }
+   ],
+   "flags": [
+    "us"
+   ]
+  },
+  {
+   "at": "deadlocked",
+   "cam": [
+    -77.009,
+    38.89,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.009,
+      38.89
+     ],
+     "label": "US Capitol",
+     "sub": "Bill deadlocked"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "19 Dec 2026",
+    "headline": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
+    "number": "65 YEARS",
+    "number_sub": "never derailed before",
+    "label": "First time"
+   }
+  },
+  {
+   "at": "curtail",
+   "cam": [
+    -77.009,
+    38.89,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "CNBC",
+    "date": "Dec 2026",
+    "headline": "Trump is running out of time in Iran as Democrats vow to defund his war",
+    "photo": "Donald Trump",
+    "label": "US president"
+   }
+  },
+  {
+   "at": "Iran.",
+   "cam": [
+    53.5,
+    32.5,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      51.4,
+      35.7
+     ],
+     "label": "Tehran",
+     "sub": "The war at stake"
+    }
+   ]
+  },
+  {
+   "at": "derail",
+   "cam": [
+    -77.009,
+    38.89,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.009,
+      38.89
+     ],
+     "label": "US Capitol",
+     "sub": "Bill deadlocked"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "19 Dec 2026",
+    "headline": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
+    "number": "65",
+    "number_sub": "years in a row it passed",
+    "label": "Streak at risk"
+   }
+  },
+  {
+   "at": "Vietnam.",
+   "cam": [
+    106.0,
+    16.0,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Vietnam",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      105.85,
+      21.03
+     ],
+     "label": "Vietnam",
+     "sub": "Bill still passed"
+    }
+   ]
+  },
+  {
+   "at": "Iraq.",
+   "cam": [
+    44.0,
+    33.0,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Iraq",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      44.36,
+      33.31
+     ],
+     "label": "Iraq",
+     "sub": "Bill still passed"
+    }
+   ]
+  },
+  {
+   "at": "seventies,",
+   "cam": [
+    106.0,
+    16.0,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Vietnam",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.009,
+      38.89
+     ],
+     "to": [
+      105.85,
+      21.03
+     ]
+    }
+   ],
+   "view": "Congress has pulled the money lever before."
+  },
+  {
+   "at": "read.",
+   "cam": [
+    -77.009,
+    38.89,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "view": "It slips, then passes with strings on Iran."
+  },
+  {
+   "at": "weapons",
+   "cam": [
+    -77.009,
+    38.89,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.05,
+      38.87
+     ],
+     "label": "Pentagon",
+     "sub": "Orders could wait"
+    }
+   ]
+  },
+  {
+   "at": "pension",
+   "cam": [
+    -1.5,
+    52.5,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "A wobble in defence shares, not a crash."
+  },
+  {
+   "at": "oil.",
+   "cam": [
+    56.3,
+    26.6,
+    4.6
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.3,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "No clear end"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "18 Dec 2026",
+    "headline": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+    "number": "+5%",
+    "number_sub": "oil this week",
+    "label": "More than"
+   }
+  },
+  {
+   "at": "petrol",
+   "cam": [
+    -1.5,
+    52.5,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "Your bills",
+     "sub": "Petrol and food"
+    }
+   ]
+  },
+  {
+   "at": "wins",
+   "cam": [
+    -20,
+    35,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "question": "Who wins this, Trump or Congress?"
+  }
+ ]
+}
