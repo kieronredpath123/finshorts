@@ -1,0 +1,473 @@
+{
+ "id": "8de84418be7a",
+ "source": "CNBC",
+ "headline": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+ "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+ "format": "newsglobe",
+ "title_card": "Why is Trump's Iran war spreading beyond Hormuz?",
+ "yt_title": "Trump's Iran war spreads past Hormuz and oil jumps 5%",
+ "hook_type": "question",
+ "analysis_type": "prediction",
+ "script": "Why is Donald Trump's Iran war now spreading beyond Hormuz? And the next thing it hits isn't a tanker. Oil gained more than five percent this week. Iran's tanker attacks have spread beyond the Strait of Hormuz. On Wednesday, Iran's Revolutionary Guards Navy declared a new phase. A new phase in what it calls management of the strait. Trump has said America could go on the offensive. So both sides are talking bigger, not smaller. Here's how I read that phrase. Iran is telling every shipping firm that it decides who passes. It doesn't need a blockade for that. It needs fear. Fear moves insurance, and insurance moves prices. Five percent in one week sounds small. It isn't. Four weeks like that would add more than twenty percent. That's maths, not a forecast. Now my actual call. I think the next jump comes from a ship outside the Gulf, not inside it. Why? Because spreading the attacks is the whole point. A wider map means more routes to insure. And I think oil ends this year higher than where this week started. Here's the chain for you. Petrol moves first, within weeks. Then flights. Then the last thing it hits, your food shop, because so much of it travels by sea. I'll be wrong if the attacks stop before New Year. So who blinks first, Iran or Trump?",
+ "caption": "Iran oil attacks have spread beyond the Strait of Hormuz and oil is up 5% this week. Iran's navy is calling it a new phase.",
+ "description": "Oil's up more than 5% this week and Iran's tanker attacks aren't staying in Hormuz anymore. Its Revolutionary Guards Navy says this is a new phase.\nMy guess is the next hit lands outside the Gulf. Who do you think backs down first, Iran or Trump?",
+ "hashtags": [
+  "iran",
+  "oilprice",
+  "straitofhormuz",
+  "trump",
+  "oil",
+  "worldnews",
+  "breakingnews"
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "oil tanker",
+   "type": "thing",
+   "at": "tanker."
+  },
+  {
+   "q": "container ship",
+   "type": "thing",
+   "at": "shipping"
+  },
+  {
+   "q": "petrol pump",
+   "type": "thing",
+   "at": "Petrol"
+  },
+  {
+   "q": "airliner",
+   "type": "thing",
+   "at": "flights."
+  },
+  {
+   "q": "supermarket shelves",
+   "type": "thing",
+   "at": "food"
+  }
+ ],
+ "punch": [
+  {
+   "at": "fear.",
+   "text": "FEAR."
+  },
+  {
+   "at": "outside",
+   "text": "OUTSIDE THE GULF"
+  }
+ ],
+ "data": [
+  {
+   "at": "gained",
+   "kind": "stock",
+   "title": "Oil this week",
+   "items": [
+    {
+     "value": 5,
+     "display": "+5%"
+    }
+   ]
+  }
+ ],
+ "intro": {
+  "top": "Iran war spreads",
+  "big": [
+   [
+    "+5%",
+    "red"
+   ],
+   [
+    "OIL",
+    "white"
+   ]
+  ],
+  "sub": "In one week",
+  "face": "Donald Trump",
+  "face_label": "US president"
+ },
+ "beats": [
+  {
+   "cam": [
+    54.5,
+    26.5,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "tanker.",
+   "cam": [
+    56.3,
+    26.6,
+    4.6
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.3,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "Attacks spreading"
+    }
+   ]
+  },
+  {
+   "at": "Oil",
+   "cam": [
+    56.3,
+    26.6,
+    4.6
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "18 Dec 2026",
+    "headline": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+    "number": "+5%",
+    "number_sub": "oil this week",
+    "label": "More than"
+   }
+  },
+  {
+   "at": "beyond",
+   "cam": [
+    52.0,
+    20.0,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Oman",
+     "fill": "gold"
+    },
+    {
+     "name": "Yemen",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      56.3,
+      26.6
+     ],
+     "to": [
+      58.5,
+      22.0
+     ]
+    },
+    {
+     "from": [
+      56.3,
+      26.6
+     ],
+     "to": [
+      50.0,
+      14.0
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.3,
+      26.6
+     ],
+     "label": "Hormuz",
+     "sub": "No longer the limit",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Wednesday,",
+   "cam": [
+    56.3,
+    26.6,
+    4.6
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "18 Dec 2026",
+    "headline": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+    "number": "NEW PHASE",
+    "number_sub": "Revolutionary Guards Navy",
+    "label": "Declared Wednesday"
+   }
+  },
+  {
+   "at": "offensive.",
+   "cam": [
+    -77.04,
+    38.89,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.89
+     ],
+     "label": "Washington",
+     "sub": "Talking offensive"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "Dec 2026",
+    "headline": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+    "photo": "Donald Trump",
+    "label": "US president"
+   }
+  },
+  {
+   "at": "bigger,",
+   "cam": [
+    10,
+    32,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.89
+     ],
+     "to": [
+      51.4,
+      35.7
+     ]
+    }
+   ],
+   "view": "Both sides are escalating."
+  },
+  {
+   "at": "decides",
+   "cam": [
+    56.3,
+    26.6,
+    4.6
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "view": "Iran wants to decide who passes."
+  },
+  {
+   "at": "insurance,",
+   "cam": [
+    -0.09,
+    51.51,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.09,
+      51.51
+     ],
+     "label": "Shipping insurers",
+     "sub": "London"
+    }
+   ]
+  },
+  {
+   "at": "Four",
+   "cam": [
+    54.5,
+    26.5,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "18 Dec 2026",
+    "headline": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+    "number": "+5%",
+    "number_sub": "one week; four like it top twenty",
+    "label": "Simple maths"
+   }
+  },
+  {
+   "at": "call.",
+   "cam": [
+    45.0,
+    15.0,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Yemen",
+     "fill": "gold"
+    },
+    {
+     "name": "Djibouti",
+     "fill": "gold"
+    }
+   ],
+   "view": "The next hit lands outside the Gulf."
+  },
+  {
+   "at": "Petrol",
+   "cam": [
+    -0.13,
+    51.51,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "Your bills",
+     "sub": "Petrol, flights, food"
+    }
+   ]
+  },
+  {
+   "at": "New",
+   "cam": [
+    54.5,
+    26.5,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "view": "Wrong if the attacks stop by New Year."
+  },
+  {
+   "at": "blinks",
+   "cam": [
+    20,
+    32,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "question": "Who blinks first, Iran or Trump?"
+  }
+ ]
+}
