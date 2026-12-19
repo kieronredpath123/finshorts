@@ -1,0 +1,492 @@
+{
+ "id": "3f6d47e6f2b9",
+ "source": "CNBC",
+ "headline": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+ "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+ "format": "newsglobe",
+ "title_card": "Is Dario Amodei's Anthropic about to land in your pension?",
+ "yt_title": "Dario Amodei's Anthropic hits $2 trillion. Now the hard part",
+ "hook_type": "you",
+ "analysis_type": "bull_bear",
+ "script": "Dario Amodei's Anthropic is about to land in your tracker fund. And the timing is the part nobody mentions. Anthropic shares jumped twelve percent on Friday. That closed it above two trillion dollars for the first time. It went public in November, in a record listing. Then trading got off to a rocky start. Now it's set to join the Nasdaq one hundred. Funds that track that index have to buy the shares. If you hold a Nasdaq tracker in a pension or an app, you'll own a slice automatically. Here's the bull case. Forced buying from index funds, and Wall Street projecting trillion dollar revenues one day. Here's the bear case. Lock-ups are expiring, so early staff and investors can finally sell. Some hedge funds are already dumping. And in Britain, its staff were paid one point two million pounds each on average last year. Meanwhile Anthropic and lawmakers want to slow AI down, while investors bet on speed. Two trillion puts it in a club of only a handful of companies ever. Most took decades to get there. This one listed last month. Honestly, I think it's bearish in the short run. Not on the company, on the timing. Index buyers arriving just as insiders unlock means a wall of selling meeting a wall of buying. So is two trillion the start, or the top?",
+ "caption": "Anthropic stock hits $2 trillion and it's joining the Nasdaq 100. Great news for trackers, or perfect timing for insiders to sell?",
+ "description": "Anthropic jumped 12% on Friday and closed above $2 trillion for the first time, a month after listing. It's also about to join the Nasdaq 100.\nIf you've got a Nasdaq tracker you'll end up owning some. Lock-ups are ending at the same time though. Start of something or the top?",
+ "hashtags": [
+  "anthropic",
+  "darioamodei",
+  "nasdaq100",
+  "aistocks",
+  "claude",
+  "ai",
+  "stocks"
+ ],
+ "visuals": [
+  {
+   "q": "Dario Amodei",
+   "type": "person",
+   "at": "Dario"
+  },
+  {
+   "q": "Anthropic",
+   "type": "entity",
+   "at": "Anthropic"
+  },
+  {
+   "q": "Nasdaq MarketSite Times Square",
+   "type": "entity",
+   "at": "Nasdaq"
+  },
+  {
+   "q": "Wall Street sign New York",
+   "type": "place",
+   "at": "Wall"
+  },
+  {
+   "q": "London skyline",
+   "type": "place",
+   "at": "Britain,"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "lawmakers"
+  }
+ ],
+ "data": [
+  {
+   "at": "jumped",
+   "kind": "stock",
+   "title": "Anthropic shares",
+   "items": [
+    {
+     "value": 12,
+     "display": "+12%"
+    }
+   ]
+  },
+  {
+   "at": "trillion",
+   "kind": "big",
+   "title": "Anthropic market value",
+   "items": [
+    {
+     "label": "first close above",
+     "display": "$2T"
+    }
+   ]
+  },
+  {
+   "at": "pounds",
+   "kind": "big",
+   "title": "Average UK staff pay, 2025",
+   "items": [
+    {
+     "label": "per employee",
+     "display": "£1.2m"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "bull",
+   "text": "BULL CASE"
+  },
+  {
+   "at": "bear",
+   "text": "BEAR CASE"
+  },
+  {
+   "at": "timing.",
+   "text": "THE TIMING"
+  }
+ ],
+ "intro": {
+  "top": "Anthropic closes above",
+  "big": [
+   [
+    "$2T",
+    "red"
+   ],
+   [
+    "+12%",
+    "white"
+   ]
+  ],
+  "sub": "Next stop: the Nasdaq 100",
+  "face": "Dario Amodei",
+  "face_label": "Anthropic CEO"
+ },
+ "figures_source": [
+  "CNBC candidate be972d9d23e9: Anthropic is set to join the Nasdaq-100 (summary: expiring lock-ups and hedge fund dumping)",
+  "TechCrunch candidate d62a01499d2c: Wall Street projects trillion-dollar revenues for Anthropic",
+  "Guardian candidate c6dacd8825f0: Anthropic paid UK staff £1.2m on average last year"
+ ],
+ "beats": [
+  {
+   "cam": [
+    -98,
+    39,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Dario Amodei"
+  },
+  {
+   "at": "tracker",
+   "cam": [
+    -122.42,
+    37.77,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.42,
+      37.77
+     ],
+     "label": "Anthropic HQ",
+     "sub": "San Francisco"
+    }
+   ],
+   "face": "Dario Amodei"
+  },
+  {
+   "at": "jumped",
+   "cam": [
+    -74.01,
+    40.71,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "New York",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Nasdaq",
+     "sub": "New York"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "18 Dec 2026",
+    "headline": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+    "number": "$2T",
+    "number_sub": "first close above",
+    "label": "Shares +12%"
+   }
+  },
+  {
+   "at": "record",
+   "cam": [
+    -122.42,
+    37.77,
+    7.5
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.42,
+      37.77
+     ],
+     "label": "Claude",
+     "sub": "Anthropic's AI assistant"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "18 Dec 2026",
+    "headline": "FT People of the Year: Dario and Daniela Amodei",
+    "photo": "Dario Amodei",
+    "label": "Record IPO"
+   }
+  },
+  {
+   "at": "rocky",
+   "cam": [
+    -98,
+    39,
+    2.2
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.42,
+      37.77
+     ],
+     "to": [
+      -74.01,
+      40.71
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Nasdaq debut",
+     "sub": "Rocky start",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Nasdaq",
+   "cam": [
+    -74.01,
+    40.71,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "New York",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Nasdaq 100",
+     "sub": "Anthropic joins"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "18 Dec 2026",
+    "headline": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+    "logo": "Anthropic",
+    "label": "Index entry"
+   }
+  },
+  {
+   "at": "track",
+   "cam": [
+    -40,
+    45,
+    1.3
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.13,
+      51.51
+     ],
+     "to": [
+      -74.01,
+      40.71
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "Your pension",
+     "sub": "Nasdaq tracker"
+    }
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    }
+   ]
+  },
+  {
+   "at": "bull",
+   "cam": [
+    -74.01,
+    40.71,
+    6.5
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Wall Street",
+     "sub": "Betting on speed"
+    }
+   ],
+   "card": {
+    "source": "TechCrunch",
+    "date": "18 Dec 2026",
+    "headline": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "number": "$1T+",
+    "number_sub": "revenue Wall Street projects",
+    "label": "Bull case"
+   }
+  },
+  {
+   "at": "bear",
+   "cam": [
+    -98,
+    39,
+    2.2
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.42,
+      37.77
+     ],
+     "label": "Lock-ups end",
+     "sub": "Insiders can sell"
+    }
+   ],
+   "view": "Lock-ups expiring. Hedge funds selling."
+  },
+  {
+   "at": "Britain,",
+   "cam": [
+    -2,
+    53,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "Anthropic UK",
+     "sub": "London"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "18 Dec 2026",
+    "headline": "Anthropic paid UK staff £1.2m on average last year",
+    "number": "£1.2m",
+    "number_sub": "average UK pay, 2025",
+    "label": "Staff pay"
+   }
+  },
+  {
+   "at": "lawmakers",
+   "cam": [
+    -77.04,
+    38.89,
+    7.0
+   ],
+   "areas": [
+    {
+     "name": "District of Columbia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.89
+     ],
+     "label": "Lawmakers",
+     "sub": "Want AI slowed"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.89
+     ],
+     "to": [
+      -74.01,
+      40.71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "club",
+   "cam": [
+    -98,
+    39,
+    1.6
+   ],
+   "face": "Dario Amodei",
+   "view": "A $2T club. Most took decades."
+  },
+  {
+   "at": "Honestly,",
+   "cam": [
+    -74.01,
+    40.71,
+    6.0
+   ],
+   "face": "Dario Amodei",
+   "view": "Bear for now. It's the timing."
+  },
+  {
+   "at": "wall",
+   "cam": [
+    -74.01,
+    40.71,
+    6.0
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Buyers vs sellers",
+     "sub": "Same week"
+    }
+   ],
+   "view": "Index buying meets insider selling."
+  },
+  {
+   "at": "start,",
+   "cam": [
+    -122.42,
+    37.77,
+    5.0
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Dario Amodei",
+   "question": "$2T: the start or the top?"
+  }
+ ]
+}
