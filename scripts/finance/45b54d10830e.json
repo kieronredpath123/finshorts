@@ -1,0 +1,465 @@
+{
+ "id": "45b54d10830e",
+ "source": "BBC",
+ "headline": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+ "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "title_card": "Why is Netanyahu's $6bn US arms deal causing a fight in Washington?",
+ "yt_title": "Netanyahu gets $6bn of US weapons and Washington erupts",
+ "hook_type": "consequence",
+ "analysis_type": "scale",
+ "script": "Benjamin Netanyahu is about to get six billion dollars of American weapons. And the real fight over it is happening in Washington. The State Department says it will sell seven point eight billion dollars of arms to four allies. Six billion of that goes to Israel. That's over three quarters. The other three allies share about one point eight billion. A top Democrat says they're outraged. Democrats had already vowed to defund Trump's war in Iran. For scale, America's yearly military aid to Israel is about three point eight billion dollars. This single sale beats a whole year of it. That's roughly sixteen million dollars a day. So where does that money land? Mostly with American arms makers building missiles and jets. Own a US tracker fund? You already own a slice. There's a second line on your bill too. Oil rose more than five percent this week as Iranian tanker attacks spread beyond Hormuz. More weapons in the region rarely calms that price. Honestly? I think this sale goes through. Big arms deals with Israel almost always survive the noise in Congress. What would prove me wrong? Democrats tying it to the Iran war money fight. If that happens, defence shares feel it before anyone else. Really, this is about who controls America's war budget. So should Congress block it, or let it ship?",
+ "caption": "Israel US weapons sale: Netanyahu's Israel gets six billion of a $7.8bn arms package and a top Democrat is outraged. Who really cashes in?",
+ "description": "The State Department wants to sell $7.8bn of weapons to four allies and $6bn of it goes to Israel. A top Democrat is not happy.\nThat's bigger than a full year of US military aid to Israel, and most of the money ends up with American arms makers. Should Congress block it or let it ship?",
+ "hashtags": [
+  "israel",
+  "netanyahu",
+  "usarms",
+  "congress",
+  "iran",
+  "defence",
+  "worldnews"
+ ],
+ "visuals": [
+  {
+   "q": "Benjamin Netanyahu official portrait",
+   "type": "person",
+   "at": "Benjamin"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Washington."
+  },
+  {
+   "q": "Harry S Truman Federal Building State Department",
+   "type": "gov",
+   "at": "State"
+  },
+  {
+   "q": "Tel Aviv skyline",
+   "type": "place",
+   "at": "Israel."
+  },
+  {
+   "q": "oil tanker",
+   "type": "thing",
+   "at": "tanker"
+  },
+  {
+   "q": "fighter jet",
+   "type": "thing",
+   "at": "jets."
+  }
+ ],
+ "punch": [
+  {
+   "at": "outraged.",
+   "text": "OUTRAGED"
+  },
+  {
+   "at": "budget.",
+   "text": "WHO CONTROLS IT?"
+  }
+ ],
+ "data": [
+  {
+   "at": "quarters",
+   "kind": "compare",
+   "title": "$7.8bn arms package",
+   "items": [
+    {
+     "label": "Israel",
+     "value": 6,
+     "display": "$6bn"
+    },
+    {
+     "label": "Three other allies",
+     "value": 1.8,
+     "display": "$1.8bn"
+    }
+   ]
+  },
+  {
+   "at": "sixteen",
+   "kind": "big",
+   "title": "$6bn spread over a year",
+   "items": [
+    {
+     "label": "per day",
+     "display": "$16m"
+    }
+   ]
+  }
+ ],
+ "intro": {
+  "top": "Benjamin Netanyahu",
+  "big": [
+   [
+    "$6BN",
+    "red"
+   ],
+   [
+    "US ARMS",
+    "white"
+   ]
+  ],
+  "sub": "Washington is fighting over it",
+  "face": "Benjamin Netanyahu",
+  "face_label": "Israel's prime minister"
+ },
+ "beats": [
+  {
+   "cam": [
+    34.85,
+    31.4,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "face": "Benjamin Netanyahu"
+  },
+  {
+   "at": "Washington.",
+   "cam": [
+    -77.04,
+    38.9,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "The real fight"
+    }
+   ]
+  },
+  {
+   "at": "State",
+   "cam": [
+    -77.04,
+    38.9,
+    3.4
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "19 Dec 2026",
+    "headline": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+    "number": "$7.8BN",
+    "number_sub": "weapons for four allies",
+    "label": "State Department"
+   }
+  },
+  {
+   "at": "Israel.",
+   "cam": [
+    -20,
+    36,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    },
+    {
+     "name": "Israel",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      34.85,
+      31.4
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      34.85,
+      31.4
+     ],
+     "label": "Israel",
+     "sub": "$6bn of it"
+    }
+   ]
+  },
+  {
+   "at": "quarters",
+   "cam": [
+    34.85,
+    31.4,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "gold"
+    }
+   ],
+   "face": "Benjamin Netanyahu"
+  },
+  {
+   "at": "outraged.",
+   "cam": [
+    -77.04,
+    38.9,
+    3.4
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "Capitol",
+     "sub": "Democrats push back"
+    }
+   ]
+  },
+  {
+   "at": "defund",
+   "cam": [
+    10,
+    34,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      53.7,
+      32.4
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "Dec 2026",
+    "headline": "Trump is running out of time in Iran as Democrats vow to defund his war",
+    "photo": "Donald Trump",
+    "label": "The bigger fight"
+   }
+  },
+  {
+   "at": "scale,",
+   "cam": [
+    -20,
+    36,
+    1.2
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      34.85,
+      31.4
+     ]
+    }
+   ],
+   "view": "Bigger than a year of US aid."
+  },
+  {
+   "at": "sixteen",
+   "cam": [
+    34.85,
+    31.4,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "gold"
+    }
+   ]
+  },
+  {
+   "at": "arms",
+   "cam": [
+    -95,
+    38,
+    1.9
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.0,
+      40.71
+     ],
+     "label": "Your tracker fund",
+     "sub": "Owns the arms makers"
+    }
+   ]
+  },
+  {
+   "at": "Oil",
+   "cam": [
+    56.3,
+    26.6,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.3,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "Tanker attacks spread"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "18 Dec 2026",
+    "headline": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+    "number": "+5%",
+    "number_sub": "oil this week",
+    "label": "Your bill"
+   }
+  },
+  {
+   "at": "Honestly?",
+   "cam": [
+    34.85,
+    31.4,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "face": "Benjamin Netanyahu",
+   "view": "This sale goes through."
+  },
+  {
+   "at": "wrong?",
+   "cam": [
+    -77.04,
+    38.9,
+    3.4
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Unless Democrats tie it to Iran."
+  },
+  {
+   "at": "budget.",
+   "cam": [
+    -30,
+    36,
+    1.1
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      34.85,
+      31.4
+     ]
+    },
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      53.7,
+      32.4
+     ]
+    }
+   ],
+   "view": "It's about the war budget."
+  },
+  {
+   "at": "should",
+   "cam": [
+    -77.04,
+    38.9,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Benjamin Netanyahu",
+   "question": "Block it or let it ship?"
+  }
+ ],
+ "figures_source": [
+  "FT used 939c61f41aa0: Trump is running out of time in Iran as Democrats vow to defund his war",
+  "CNBC used 8de84418be7a: Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz"
+ ]
+}
