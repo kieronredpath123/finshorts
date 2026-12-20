@@ -1,0 +1,536 @@
+{
+ "id": "wk2651geo",
+ "series": "week_in_review",
+ "source": "BBC",
+ "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+ "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+ "format": "newsglobe",
+ "slot_date": "2026-12-20",
+ "slot": 12,
+ "title_card": "Putin, Iran, Trump: who pays for this week at sea?",
+ "yt_title": "Putin's week in 60 seconds, and who pays for the sea war",
+ "hook_type": "contrarian",
+ "analysis_type": "follow_money",
+ "caption": "Putin, Crimea bridge, Romania ships, Iran oil, Trump and Zelensky: the week in world news on one map, and why the bill lands at sea.",
+ "description": "This week in geopolitics on one map: the Crimea bridge strike, Russia accused of hitting ships off Romania, Iran's tanker attacks past Hormuz, Trump vs Zelensky in Miami, Trump offering Xi more chips and Japan's defence boost.\nThe summit got the headlines, the sea got the bill. What hits your wallet harder this winter, the war at sea or the peace talks?",
+ "hashtags": [
+  "putin",
+  "iran",
+  "ukraine",
+  "geopolitics",
+  "worldnews",
+  "oil"
+ ],
+ "script": "Everyone's watching Putin's peace talks. Ships are paying the real price. Here's the week in geopolitics. Start in Crimea. Ukraine struck Putin's bridge, and trains were briefly suspended. Off Romania, Russia is accused of attacking three cargo ships in Nato waters. In the Gulf, Iran's tanker attacks spread beyond Hormuz, and oil gained over five percent. In Miami, Donald Trump said Ukraine doesn't want a deal. Zelensky called that nonsense. Trump also told Xi Jinping America is willing to sell China more chips. And in Tokyo, Sanae Takaichi's government approved a major defence spending boost. Now follow the money. Everyone watched the summit. I watched the sea. Two seas, one week, in a year when over five hundred ships were struck. That makes war insurance dearer on both routes. Insurers charge ship owners, owners charge traders, and traders charge you. Black Sea grain becomes your bread. Gulf oil becomes your petrol, then flights. Everyone keeps rearming. Japan is borrowing for missiles with rates at a thirty-one year high. Ukraine's postwar defence could cost up to nine hundred billion dollars. Here's my call. The peace headlines fade by January. The shipping bills don't. The quiet winners are insurers and arms makers. I'm wrong if the sea attacks stop by New Year. So what hits your wallet harder this winter, the war at sea or the peace talks?",
+ "intro": {
+  "top": "Vladimir Putin",
+  "big": [
+   [
+    "WEEK",
+    "red"
+   ],
+   [
+    "IN REVIEW",
+    "white"
+   ]
+  ],
+  "sub": "Geopolitics, 14 - 19 Dec",
+  "face": "Vladimir Putin",
+  "face_label": "Six stops, one bill"
+ },
+ "beats": [
+  {
+   "cam": [
+    50,
+    55,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "geopolitics.",
+   "cam": [
+    40,
+    38,
+    1.0
+   ],
+   "pins": [
+    {
+     "ll": [
+      36.5,
+      45.3
+     ],
+     "label": "Crimea"
+    },
+    {
+     "ll": [
+      28.65,
+      44.17
+     ],
+     "label": "Romania",
+     "side": "left"
+    },
+    {
+     "ll": [
+      56.25,
+      26.57
+     ],
+     "label": "Hormuz"
+    },
+    {
+     "ll": [
+      -80.19,
+      25.76
+     ],
+     "label": "Miami"
+    },
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Beijing",
+     "side": "left"
+    },
+    {
+     "ll": [
+      139.69,
+      35.69
+     ],
+     "label": "Tokyo"
+    }
+   ]
+  },
+  {
+   "at": "Crimea.",
+   "cam": [
+    35,
+    46,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      36.5,
+      45.3
+     ],
+     "label": "Crimea bridge",
+     "sub": "Kerch Strait"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "18 Dec 2026",
+    "headline": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+    "photo": "Crimean Bridge",
+    "label": "Trains briefly suspended"
+   }
+  },
+  {
+   "at": "Romania,",
+   "cam": [
+    29.5,
+    44.5,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Romania",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      28.65,
+      44.17
+     ],
+     "label": "Romanian waters",
+     "sub": "Black Sea"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      33.5,
+      44.6
+     ],
+     "to": [
+      28.65,
+      44.17
+     ]
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "19 Dec 2026",
+    "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "number": "THREE",
+    "number_sub": "cargo ships attacked",
+    "label": "Inside Nato waters"
+   }
+  },
+  {
+   "at": "Gulf,",
+   "cam": [
+    55,
+    26.5,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Oman",
+     "fill": "blue"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.25,
+      26.57
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "Attacks spreading"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "18 Dec 2026",
+    "headline": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+    "number": "+5%",
+    "number_sub": "oil this week",
+    "label": "Beyond Hormuz"
+   }
+  },
+  {
+   "at": "Miami,",
+   "cam": [
+    -30,
+    40,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "us",
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -80.19,
+      25.76
+     ],
+     "label": "Miami",
+     "sub": "G20 summit"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -80.19,
+      25.76
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "BBC",
+    "date": "17 Dec 2026",
+    "headline": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+    "photo": "Volodymyr Zelensky",
+    "label": "Zelensky's answer"
+   }
+  },
+  {
+   "at": "Xi",
+   "cam": [
+    -175,
+    70,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "16 Dec 2026",
+    "headline": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+    "photo": "Xi Jinping",
+    "label": "Xinhua's account"
+   }
+  },
+  {
+   "at": "Tokyo,",
+   "cam": [
+    135,
+    35,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    },
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "jp"
+   ],
+   "pins": [
+    {
+     "ll": [
+      139.69,
+      35.69
+     ],
+     "label": "Tokyo",
+     "sub": "Defence boost"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "18 Dec 2026",
+    "headline": "Japan approves sweeping defence overhaul to combat rising threats",
+    "photo": "Sanae Takaichi",
+    "label": "Japan's prime minister"
+   }
+  },
+  {
+   "at": "follow",
+   "cam": [
+    45,
+    35,
+    1.1
+   ],
+   "view": "Everyone watched the summit. Watch the sea."
+  },
+  {
+   "at": "Two",
+   "cam": [
+    42,
+    35,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "Romania",
+     "fill": "blue"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      28.65,
+      44.17
+     ],
+     "to": [
+      56.25,
+      26.57
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "Dec 2026",
+    "headline": "2026 was the most dangerous year for global shipping in decades",
+    "number": "500+",
+    "number_sub": "ships struck this year",
+    "label": "Two seas, one week"
+   }
+  },
+  {
+   "at": "Insurers",
+   "cam": [
+    20,
+    45,
+    1.2
+   ],
+   "view": "Insurers, owners, traders... then you."
+  },
+  {
+   "at": "Japan",
+   "cam": [
+    138,
+    36,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    }
+   ],
+   "flags": [
+    "jp"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "18 Dec 2026",
+    "headline": "Bank of Japan raises rates to 31-year high",
+    "number": "31 YEARS",
+    "number_sub": "highest rates since",
+    "label": "Missiles on credit"
+   }
+  },
+  {
+   "at": "postwar",
+   "cam": [
+    31,
+    49,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "10 Dec 2026",
+    "headline": "Ukraine’s postwar defence to cost up to $900bn",
+    "number": "$900BN",
+    "number_sub": "up to, postwar defence",
+    "label": "Europe's tab"
+   }
+  },
+  {
+   "at": "call.",
+   "cam": [
+    40,
+    35,
+    1.1
+   ],
+   "view": "Peace headlines fade. Shipping bills don't."
+  },
+  {
+   "at": "winter,",
+   "cam": [
+    40,
+    38,
+    1.0
+   ],
+   "question": "The war at sea or the peace talks?"
+  }
+ ],
+ "extra_headlines": [
+  "Japan approves sweeping defence overhaul to combat rising threats",
+  "Bank of Japan raises rates to 31-year high"
+ ],
+ "figures_source": [
+  "candidate 8aa683f14604 (BBC 18 Dec, scripts/finance/8aa683f14604.json): Ukraine strikes Russian bridge to Crimea; train services briefly suspended",
+  "candidate 107863f83488 (BBC 19 Dec): Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+  "candidate 8de84418be7a (CNBC 18 Dec): oil gained more than 5% this week as Iranian tanker attacks spread beyond Hormuz",
+  "candidate baf8652ce209 (BBC 17 Dec): Trump at G20 in Miami said Ukraine doesn't want a peace deal; Zelensky: 'nonsense'",
+  "candidate d8efcd4fbbc4 (CNBC 16 Dec): Trump tells Xi U.S. willing to export more chips to China, per Xinhua",
+  "candidate 90823de47ca9 (BBC 19 Dec) + FT 18 Dec 'Japan approves sweeping defence overhaul to combat rising threats': major defence spending boost",
+  "FT candidate b960ae989e05: 2026 was the most dangerous year for global shipping in decades (more than 500 ships struck)",
+  "FT 18 Dec (scripts/finance/90823de47ca9.json): Bank of Japan raises rates to 31-year high",
+  "FT 10 Dec (scripts/finance/ea098abff4df.json): Ukraine's postwar defence to cost up to $900bn",
+  "https://www.ft.com/content/6692743e-56d1-4f27-9b7e-f1ea9cd19da5 (FT 18 Dec, candidate at the time)",
+  "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898 (FT 18 Dec, candidate at the time)"
+ ],
+ "photos": {
+  "Vladimir Putin": [
+   "Vladimir Putin 17-11-2021 (cropped).jpg",
+   "Vladimir Putin (2020-02-20).jpg"
+  ],
+  "Donald Trump": [
+   "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
+  ],
+  "Volodymyr Zelensky": [
+   "Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg"
+  ],
+  "Xi Jinping": [
+   "Xi Jinping - 2026 (55063342986) (cropped).jpg"
+  ]
+ },
+ "visuals": []
+}
