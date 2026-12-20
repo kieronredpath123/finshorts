@@ -1,0 +1,515 @@
+{
+ "id": "cf9bcbae3ad2",
+ "source": "FT",
+ "headline": "How cyber hackers stole Australia’s Christmas",
+ "summary": "Farmers dump produce and shoppers face gaps on shelves as supermarket Woolworths grapples with IT chaos",
+ "url": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535",
+ "format": "newsglobe",
+ "slot_date": "2026-12-20",
+ "slot": 15,
+ "extra_headlines": [
+  "Woolworths cyber attack: Food shortages, hoarding warning and online shopping outage could last until Easter",
+  "“Just killing us”: Farmers count the cost of Woolworths cyber attack",
+  "Woolworths cyber attack leaves shelves bare before Christmas",
+  "Australian Supermarket Cyberattack Sparks Food Supply Chain Meltdown As Shelves Empty & Farmers Dump Food",
+  "Co-op left with empty shelves as it battles cyber attack"
+ ],
+ "figures_source": [
+  "FT 18 Dec 2026 (candidate cf9bcbae3ad2, Kieron's screenshot): farmers dump produce, gaps on shelves; attacks brought down automated ordering and distribution at the biggest supermarket chain; piece opens on a dairy farm on the NSW coast",
+  "The Nightly 17-18 Dec 2026 https://thenightly.com.au/australia/woolworths-cyber-attack-food-shortages-hoarding-warning-and-online-shopping-outage-could-last-until-easter-c-23309981 : hack 4 Dec; files on 14 million Everyday Rewards customers stolen; A$7.6bn cut from Woolworths' value; Woolworths admits A$180m sales hit; JP Morgan A$849m lost sales; Citi says sell, customers to Coles; Tony Burke asks people to buy only what they need; hardest hit SE Queensland",
+  "AAP via SmartCompany 18 Dec 2026 https://www.smartcompany.com.au/economy/killing-us-farmers-count-cost-of-woolworths-cyber-attack/ : two heists 4 and 8 Dec totalling 14 million records; WA strawberry grower Neil Handasyde stopped picking half his farm; shortages in all states except WA, Tas, NT",
+  "Woolworths (via search summaries of thesenior.com.au 'Woolworths cyber attack leaves shelves bare before Christmas'): worst-affected SE Queensland, Adelaide, metro Melbourne",
+  "Bloomberg via ZeroHedge 18 Dec 2026: Tilba Dairy (NSW south coast) dumped about 10,000 litres of milk after losing contact with Woolworths",
+  "History: UK Co-op empty shelves after April-May 2025 cyber attack; Marks and Spencer said its 2025 cyber attack cost about 300 million pounds of operating profit"
+ ],
+ "title_card": "Could hackers empty your supermarket like Australia's?",
+ "hook_type": "you",
+ "analysis_type": "follow_money",
+ "script": "Anthony Albanese's Australia just showed how hackers could empty your supermarket at Christmas. On December fourth, criminals broke into Woolworths, the country's biggest supermarket chain. Four days later they hit it again. Fourteen million loyalty card records, gone. Woolworths shut its systems down, and the machine that orders and delivers the food went dark. Now shelves are bare across Queensland, Melbourne and Adelaide. On the New South Wales coast, a dairy dumped ten thousand litres of milk. In Western Australia, a strawberry grower stopped picking half his farm. In Canberra, minister Tony Burke is asking people not to hoard. Now follow the money. Woolworths admits a hundred and eighty million Australian dollars of lost sales. JP Morgan puts it nearer eight hundred and fifty million. And investors have wiped seven point six billion off the company. Here is what I see. The worst hacks don't steal your money. They stop it moving. Britain learned that last year, when Co-op shelves emptied and Marks and Spencer lost hundreds of millions in profit. Every day Woolworths stays dark, families shop at Coles instead, and I think plenty won't come back. Citi has already told investors to sell. And if one company's computers can empty a country's shelves at Christmas, your own supermarket, and your grocery bill, is one break-in away. So would you switch supermarkets, or stay loyal to Woolworths?",
+ "intro": {
+  "top": "Woolworths hack",
+  "big": [
+   [
+    "EMPTY",
+    "red"
+   ],
+   [
+    "SHELVES",
+    "white"
+   ]
+  ],
+  "sub": "Australia's Christmas",
+  "face": "Anthony Albanese",
+  "face_label": "Australia's PM"
+ },
+ "punch": [
+  {
+   "at": "gone",
+   "text": "14 MILLION"
+  },
+  {
+   "at": "moving",
+   "text": "STOP IT MOVING"
+  },
+  {
+   "at": "Coles",
+   "text": "TO COLES"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    134,
+    -26,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "face": "Anthony Albanese"
+  },
+  {
+   "at": "criminals",
+   "cam": [
+    150.95,
+    -33.73,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      150.95,
+      -33.73
+     ],
+     "label": "Woolworths HQ",
+     "sub": "Sydney"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "18 Dec 2026",
+    "headline": "How cyber hackers stole Australia’s Christmas",
+    "number": "HACKED",
+    "number_sub": "4 December",
+    "label": "Biggest supermarket"
+   }
+  },
+  {
+   "at": "Fourteen",
+   "cam": [
+    150.95,
+    -33.73,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      150.95,
+      -33.73
+     ],
+     "label": "Woolworths",
+     "sub": "Hit twice"
+    }
+   ],
+   "card": {
+    "source": "AAP",
+    "date": "18 Dec 2026",
+    "headline": "“Just killing us”: Farmers count the cost of Woolworths cyber attack",
+    "number": "14 MILLION",
+    "number_sub": "records stolen",
+    "label": "Two heists"
+   }
+  },
+  {
+   "at": "dark",
+   "cam": [
+    145,
+    -31,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "The Nightly",
+    "date": "17 Dec 2026",
+    "headline": "Woolworths cyber attack: Food shortages, hoarding warning and online shopping outage could last until Easter",
+    "number": "OFFLINE",
+    "number_sub": "ordering and delivery",
+    "label": "Systems shut"
+   }
+  },
+  {
+   "at": "bare",
+   "cam": [
+    145,
+    -32,
+    2.9
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      153.03,
+      -27.47
+     ],
+     "label": "Brisbane",
+     "sub": "SE Queensland"
+    },
+    {
+     "ll": [
+      144.96,
+      -37.81
+     ],
+     "label": "Melbourne",
+     "side": "left"
+    },
+    {
+     "ll": [
+      138.6,
+      -34.93
+     ],
+     "label": "Adelaide",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "The Senior",
+    "date": "Dec 2026",
+    "headline": "Woolworths cyber attack leaves shelves bare before Christmas",
+    "number": "EMPTY",
+    "number_sub": "before Christmas",
+    "label": "Worst hit"
+   }
+  },
+  {
+   "at": "dairy",
+   "cam": [
+    150.07,
+    -36.3,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      150.07,
+      -36.3
+     ],
+     "label": "Tilba",
+     "sub": "NSW coast dairy"
+    }
+   ],
+   "card": {
+    "source": "ZeroHedge",
+    "date": "18 Dec 2026",
+    "headline": "Australian Supermarket Cyberattack Sparks Food Supply Chain Meltdown As Shelves Empty & Farmers Dump Food",
+    "number": "10,000 L",
+    "number_sub": "of milk dumped",
+    "label": "Farmers"
+   }
+  },
+  {
+   "at": "strawberry",
+   "cam": [
+    115.86,
+    -31.95,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      115.86,
+      -31.95
+     ],
+     "label": "Western Australia",
+     "sub": "Strawberry farm"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      150.95,
+      -33.73
+     ],
+     "to": [
+      115.86,
+      -31.95
+     ]
+    }
+   ],
+   "card": {
+    "source": "AAP",
+    "date": "18 Dec 2026",
+    "headline": "“Just killing us”: Farmers count the cost of Woolworths cyber attack",
+    "number": "HALF",
+    "number_sub": "the farm unpicked",
+    "label": "Orders cancelled"
+   }
+  },
+  {
+   "at": "Canberra",
+   "cam": [
+    149.13,
+    -35.28,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      149.13,
+      -35.28
+     ],
+     "label": "Canberra",
+     "sub": "Tony Burke"
+    }
+   ],
+   "face": "Anthony Albanese",
+   "card": {
+    "source": "The Nightly",
+    "date": "17 Dec 2026",
+    "headline": "Woolworths cyber attack: Food shortages, hoarding warning and online shopping outage could last until Easter",
+    "number": "DON'T HOARD",
+    "number_sub": "says the minister",
+    "label": "Government"
+   }
+  },
+  {
+   "at": "hundred",
+   "cam": [
+    150.95,
+    -33.73,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      150.95,
+      -33.73
+     ],
+     "label": "Woolworths",
+     "sub": "Lost sales"
+    }
+   ],
+   "card": {
+    "source": "The Nightly",
+    "date": "17 Dec 2026",
+    "headline": "Woolworths cyber attack: Food shortages, hoarding warning and online shopping outage could last until Easter",
+    "number": "A$180M",
+    "number_sub": "Woolworths admits",
+    "label": "Lost sales"
+   }
+  },
+  {
+   "at": "JP",
+   "cam": [
+    150.95,
+    -33.73,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "The Nightly",
+    "date": "17 Dec 2026",
+    "headline": "Woolworths cyber attack: Food shortages, hoarding warning and online shopping outage could last until Easter",
+    "number": "A$849M",
+    "number_sub": "JP Morgan estimate",
+    "label": "The real bill?"
+   }
+  },
+  {
+   "at": "wiped",
+   "cam": [
+    151.21,
+    -33.87,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      151.21,
+      -33.87
+     ],
+     "label": "Sydney exchange",
+     "sub": "Woolworths shares"
+    }
+   ],
+   "card": {
+    "source": "The Nightly",
+    "date": "17 Dec 2026",
+    "headline": "Woolworths cyber attack: Food shortages, hoarding warning and online shopping outage could last until Easter",
+    "number": "A$7.6BN",
+    "number_sub": "wiped off its value",
+    "label": "Investors"
+   }
+  },
+  {
+   "at": "see.",
+   "cam": [
+    134,
+    -26,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "face": "Anthony Albanese",
+   "view": "The worst hacks stop money moving."
+  },
+  {
+   "at": "Britain",
+   "cam": [
+    -1.5,
+    53,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "arcs": [
+    {
+     "from": [
+      150.95,
+      -33.73
+     ],
+     "to": [
+      -0.13,
+      51.51
+     ]
+    }
+   ],
+   "card": {
+    "source": "Yahoo News",
+    "date": "2025",
+    "headline": "Co-op left with empty shelves as it battles cyber attack",
+    "number": "BEEN HERE",
+    "number_sub": "Britain, last year",
+    "label": "History"
+   }
+  },
+  {
+   "at": "Coles",
+   "cam": [
+    145,
+    -33,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "face": "Anthony Albanese",
+   "view": "Shoppers who switch don't come back."
+  },
+  {
+   "at": "own",
+   "cam": [
+    134,
+    -26,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "view": "Your supermarket is one break-in away."
+  },
+  {
+   "at": "switch",
+   "cam": [
+    134,
+    -26,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "red"
+    }
+   ],
+   "face": "Anthony Albanese",
+   "question": "Switch supermarkets, or stay loyal?"
+  }
+ ],
+ "yt_title": "Hackers emptied Australia's shelves at Christmas. You next?",
+ "caption": "Woolworths cyber attack empties Australia's shelves at Christmas. Farmers dumping milk, A$7.6bn wiped. Would you switch?",
+ "description": "Woolworths, Australia's biggest supermarket, was hacked on 4 December and again days later. 14 million loyalty records were stolen, ordering and delivery went offline, and shelves are bare in Queensland, Melbourne and Adelaide while farmers dump produce. Woolworths admits A$180m of lost sales; JP Morgan estimates A$849m.\nSources: FT, The Nightly, AAP, Bloomberg.\nWould you switch supermarkets, or stay loyal to Woolworths?",
+ "hashtags": [
+  "woolworths",
+  "australia",
+  "cyberattack",
+  "hack",
+  "christmas",
+  "worldnews"
+ ]
+}
