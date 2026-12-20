@@ -1,0 +1,497 @@
+{
+ "id": "uaambdc20dec",
+ "source": "FT",
+ "headline": "Who wants to be Ukraine’s ambassador to Washington?",
+ "summary": "Trump’s behaviour means Zelenskyy is struggling to fill one of his most important diplomatic posts",
+ "url": "https://www.ft.com/",
+ "format": "newsglobe",
+ "slot_date": "2026-12-20",
+ "slot": 20,
+ "extra_headlines": [
+  "Zelenskyy struggles to fill key ambassador post in Washington",
+  "Bloomberg: Zelenskyy tried to dissuade Zaluzhnyi from running in presidential election",
+  "Valerii Zaluzhnyi resigns as Ukraine's ambassador to the United Kingdom",
+  "Zelenskyy eyes new Ukrainian ambassadors with US envoy still undecided"
+ ],
+ "figures_source": [
+  "FT 19-20 Dec 2026 (Kieron's screenshot, Christopher Miller in Kyiv and Amy Mackinnon in Washington): 'Who wants to be Ukraine's ambassador to Washington?' Trump's behaviour means Zelenskyy is struggling to fill one of his most important diplomatic posts",
+  "Wikipedia list of ambassadors of Ukraine to the US https://en.wikipedia.org/wiki/List_of_ambassadors_of_Ukraine_to_the_United_States : Stefanishyna ambassador 27 Aug 2025 to 3 Aug 2026, dismissed amid investigation into failure to disclose assets; vacant since",
+  "Dagens (citing POLITICO) https://www.dagens.com/politics/zelenskyy-struggles-to-fill-key-ambassador-post-in-washington : Svyrydenko turned down the offer; candidates hesitate over the president's trust and an unpredictable White House; White House reportedly reversed a promise to let Ukraine manufacture Patriot systems",
+  "APA citing Bloomberg 19 Dec 2026 https://en.apa.az/europe/bloomberg-zelenskyy-tried-to-dissuade-zaluzhnyi-from-running-in-presidential-election-543254 : Zaluzhnyi stepped down as UK ambassador, sought the US post (vacant since August), Zelenskyy rejected it; regular contact with US envoy Steve Witkoff; plans to run for president",
+  "tafs.uz / UNN 19 Dec 2026: resignation 18 Dec 2026, media adviser confirmed it",
+  "Ukrainska Pravda 18 Dec 2026 https://www.pravda.com.ua/eng/news/2026/12/18/8068404/ : Zelenskyy has not decided on the US ambassador, new diplomatic appointments next week, meeting ambassadors 22 December",
+  "Background: US-Ukraine minerals deal signed April 2025"
+ ],
+ "title_card": "Why will nobody take Zelenskyy's job in Washington?",
+ "hook_type": "question",
+ "analysis_type": "prediction",
+ "script": "Why will nobody take Volodymyr Zelenskyy's job in Washington? And the one man who wanted it just quit. Ukraine has had no ambassador in America since August third, when Zelenskyy fired Olha Stefanishyna during an asset probe. His first choice, Yulia Svyrydenko, said no. Other candidates are reportedly in no hurry. The reported reason is Donald Trump's behaviour. An unpredictable White House can end a diplomat's career. Then on Friday, Valerii Zaluzhnyi resigned as ambassador in London. Bloomberg reports he asked for Washington, and Zelenskyy refused. Sources say he now plans to run for president. Here is why an empty desk matters. That ambassador fights for weapons, aid and the minerals deal Kyiv signed with America. Without one, the White House has reportedly gone back on letting Ukraine build Patriot missiles. And every gap America leaves, Europe fills, with your taxes and its defence budgets. Meanwhile Zaluzhnyi is reportedly in regular contact with Trump's envoy, Steve Witkoff. That tells me the real power in Kyiv's American relationship is moving away from Zelenskyy's circle. My prediction: Zelenskyy names a trusted insider, not a star, by the end of January. He is meeting his ambassadors on Tuesday, so we'll know soon. If he hands Washington to a rival instead, I'm wrong, and Trump's push for Ukrainian elections is working. So who should get the hardest job in diplomacy: a loyalist, or Zaluzhnyi?",
+ "photos": {
+  "Volodymyr Zelenskyy": [
+   "Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg"
+  ],
+  "Valerii Zaluzhnyi": [
+   "Lieutenant_General_Valerii_Zaluzhnyi_(3x4_cropped).jpg"
+  ]
+ },
+ "intro": {
+  "top": "Ukraine in Washington",
+  "big": [
+   [
+    "NOBODY",
+    "red"
+   ],
+   [
+    "WANTS IT",
+    "white"
+   ]
+  ],
+  "sub": "Zelenskyy's empty desk",
+  "face": "Volodymyr Zelenskyy",
+  "face_label": "Ukraine's president"
+ },
+ "punch": [
+  {
+   "at": "quit.",
+   "text": "QUIT"
+  },
+  {
+   "at": "career.",
+   "text": "CAREER RISK"
+  },
+  {
+   "at": "wrong,",
+   "text": "OR I'M WRONG"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    -25,
+    45,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "face": "Volodymyr Zelenskyy"
+  },
+  {
+   "at": "Washington?",
+   "cam": [
+    -77.04,
+    38.9,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Ukraine's embassy",
+     "sub": "Washington DC"
+    }
+   ],
+   "flags": [
+    "ua",
+    "us"
+   ]
+  },
+  {
+   "at": "August",
+   "cam": [
+    -77.04,
+    38.9,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "No ambassador",
+     "sub": "Since August"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "Dec 2026",
+    "headline": "Who wants to be Ukraine’s ambassador to Washington?",
+    "number": "VACANT",
+    "number_sub": "since 3 August",
+    "label": "Top post"
+   }
+  },
+  {
+   "at": "Svyrydenko,",
+   "cam": [
+    30.52,
+    50.45,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "First pick"
+    }
+   ],
+   "card": {
+    "source": "Dagens",
+    "date": "Dec 2026",
+    "headline": "Zelenskyy struggles to fill key ambassador post in Washington",
+    "number": "SAID NO",
+    "number_sub": "first choice",
+    "label": "Turned down"
+   }
+  },
+  {
+   "at": "Trump's",
+   "cam": [
+    -77.04,
+    38.9,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "FT",
+    "date": "Dec 2026",
+    "headline": "Who wants to be Ukraine’s ambassador to Washington?",
+    "photo": "Donald Trump",
+    "label": "The reason"
+   }
+  },
+  {
+   "at": "London.",
+   "cam": [
+    -0.13,
+    51.5,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "London",
+     "sub": "Ukraine's embassy"
+    }
+   ],
+   "face": "Valerii Zaluzhnyi",
+   "card": {
+    "source": "TAFS",
+    "date": "19 Dec 2026",
+    "headline": "Valerii Zaluzhnyi resigns as Ukraine's ambassador to the United Kingdom",
+    "photo": "Valerii Zaluzhnyi",
+    "label": "Resigned"
+   }
+  },
+  {
+   "at": "refused.",
+   "cam": [
+    -40,
+    48,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.13,
+      51.5
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ]
+    }
+   ],
+   "card": {
+    "source": "APA",
+    "date": "19 Dec 2026",
+    "headline": "Bloomberg: Zelenskyy tried to dissuade Zaluzhnyi from running in presidential election",
+    "number": "REFUSED",
+    "number_sub": "the Washington job",
+    "label": "Bloomberg"
+   }
+  },
+  {
+   "at": "president.",
+   "cam": [
+    30.52,
+    50.45,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "A rival?"
+    }
+   ],
+   "face": "Valerii Zaluzhnyi"
+  },
+  {
+   "at": "weapons,",
+   "cam": [
+    -25,
+    45,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      30.52,
+      50.45
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ]
+    }
+   ],
+   "view": "An empty desk costs Kyiv money."
+  },
+  {
+   "at": "Patriot",
+   "cam": [
+    -77.04,
+    38.9,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "card": {
+    "source": "Dagens",
+    "date": "Dec 2026",
+    "headline": "Zelenskyy struggles to fill key ambassador post in Washington",
+    "number": "PATRIOTS",
+    "number_sub": "promise reversed",
+    "label": "Air defence"
+   }
+  },
+  {
+   "at": "Europe",
+   "cam": [
+    15,
+    50,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "view": "When America steps back, Europe pays."
+  },
+  {
+   "at": "Witkoff.",
+   "cam": [
+    -25,
+    45,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.13,
+      51.5
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ]
+    }
+   ],
+   "card": {
+    "source": "APA",
+    "date": "19 Dec 2026",
+    "headline": "Bloomberg: Zelenskyy tried to dissuade Zaluzhnyi from running in presidential election",
+    "number": "WITKOFF",
+    "number_sub": "regular contact",
+    "label": "Trump's envoy"
+   }
+  },
+  {
+   "at": "prediction:",
+   "cam": [
+    30.52,
+    50.45,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "view": "My call: an insider by end of January."
+  },
+  {
+   "at": "Tuesday,",
+   "cam": [
+    30.52,
+    50.45,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "card": {
+    "source": "Ukrainska Pravda",
+    "date": "18 Dec 2026",
+    "headline": "Zelenskyy eyes new Ukrainian ambassadors with US envoy still undecided",
+    "number": "22 DEC",
+    "number_sub": "ambassadors meet",
+    "label": "Decision soon"
+   }
+  },
+  {
+   "at": "So",
+   "cam": [
+    -25,
+    45,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "face": "Volodymyr Zelenskyy",
+   "question": "Loyalist or Zaluzhnyi: who gets it?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Volodymyr Zelenskyy",
+   "type": "person",
+   "at": "Volodymyr"
+  },
+  {
+   "q": "Donald Trump",
+   "type": "person",
+   "at": "Trump's"
+  },
+  {
+   "q": "Valerii Zaluzhnyi",
+   "type": "person",
+   "at": "Zaluzhnyi"
+  }
+ ],
+ "yt_title": "Nobody wants to be Ukraine's man in Trump's Washington",
+ "caption": "Ukraine ambassador to the US still empty since August, and Zaluzhnyi just quit London after Zelenskyy said no to him",
+ "description": "Ukraine hasn't had an ambassador in Washington since August. Svyrydenko turned it down and now Zaluzhnyi has quit London after reportedly being refused the job.\nThat seat handles weapons, aid and the minerals deal, so an empty one costs Kyiv. Who would you send, a loyalist or Zaluzhnyi?",
+ "hashtags": [
+  "zelensky",
+  "ukraine",
+  "zaluzhnyi",
+  "trump",
+  "witkoff",
+  "worldnews",
+  "geopolitics",
+  "politics"
+ ]
+}
