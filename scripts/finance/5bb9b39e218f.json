@@ -1,0 +1,473 @@
+{
+ "id": "5bb9b39e218f",
+ "source": "FT",
+ "headline": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
+ "summary": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid",
+ "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
+ "slot_date": "2026-12-20",
+ "slot": 17,
+ "format": "newsglobe",
+ "opener": "statement",
+ "title_card": "Maduro's capture made a US soldier $400,000",
+ "hook_type": "name_number",
+ "analysis_type": "follow_money",
+ "script": "Maduro's capture made one US soldier four hundred thousand dollars. Then a jury convicted him. Gannon Ken Van Dyke is a special forces operative. He traded on the Venezuela raid through Polymarket, a prediction market. Those bets made him more than four hundred thousand dollars. A jury found him guilty of wire fraud. But he was acquitted on four other charges. One was using confidential information unlawfully to bet on the capture. So follow the money. The soldier won big, then lost in court. Polymarket gets a flood of attention, and a spotlight it never wanted. The real losers sat on the other side of his bets. Every dollar he won came out of someone's pocket. Someone who bet the raid wouldn't happen. That's where you sit when you use these apps. You think you're forecasting the news. Sometimes you're paying a person who already knows it. Honestly, the scariest part is the acquittal. The secret information charge didn't stick. So the next insider might not even be breaking the law. My guess is that war and government bets get their own rules before the next big raid. If they don't, the sharpest money on these apps will be wearing a uniform. Would you bet on a war against someone who might be planning it?",
+ "intro": {
+  "top": "Nicolás Maduro",
+  "big": [
+   [
+    "$400K",
+    "red"
+   ],
+   [
+    "BET",
+    "white"
+   ]
+  ],
+  "sub": "A US soldier bet on his fall",
+  "face": "Nicolás Maduro",
+  "face_label": "Captured in a US raid"
+ },
+ "punch": [
+  {
+   "at": "convicted",
+   "text": "CONVICTED"
+  },
+  {
+   "at": "pocket",
+   "text": "YOUR POCKET?"
+  },
+  {
+   "at": "uniform",
+   "text": "INSIDE JOB?"
+  }
+ ],
+ "data": [
+  {
+   "at": "Those",
+   "kind": "big",
+   "title": "Polymarket winnings",
+   "items": [
+    {
+     "label": "more than",
+     "display": "$400,000"
+    }
+   ]
+  }
+ ],
+ "extra_headlines": [],
+ "beats": [
+  {
+   "cam": [
+    -66.9,
+    8.0,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Venezuela",
+     "fill": "red"
+    }
+   ],
+   "face": "Nicolás Maduro"
+  },
+  {
+   "at": "soldier",
+   "cam": [
+    -80,
+    25,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Venezuela",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -66.9,
+      10.5
+     ]
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "18 Dec 2026",
+    "headline": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+    "photo": "Nicolás Maduro",
+    "label": "Verdict"
+   }
+  },
+  {
+   "at": "Gannon",
+   "cam": [
+    -77,
+    38.9,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "US special forces",
+     "sub": "Operative on trial"
+    }
+   ]
+  },
+  {
+   "at": "Venezuela",
+   "cam": [
+    -66.9,
+    8.0,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Venezuela",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -66.9,
+      10.5
+     ],
+     "label": "Venezuela raid",
+     "sub": "Maduro captured"
+    }
+   ],
+   "face": "Nicolás Maduro",
+   "card": {
+    "source": "FT",
+    "date": "18 Dec 2026",
+    "headline": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
+    "logo": "Polymarket",
+    "label": "Prediction market"
+   }
+  },
+  {
+   "at": "Those",
+   "cam": [
+    -66.9,
+    8.0,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Venezuela",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -66.9,
+      10.5
+     ],
+     "label": "Venezuela raid",
+     "sub": "Bets paid out"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "18 Dec 2026",
+    "headline": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
+    "number": "$400,000",
+    "number_sub": "made from the trades",
+    "label": "More than"
+   }
+  },
+  {
+   "at": "guilty",
+   "cam": [
+    -74.0,
+    40.7,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "New York",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.0,
+      40.71
+     ],
+     "label": "Manhattan",
+     "sub": "Federal court"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "19 Dec 2026",
+    "headline": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+    "number": "GUILTY",
+    "number_sub": "of wire fraud",
+    "label": "Verdict"
+   }
+  },
+  {
+   "at": "acquitted",
+   "cam": [
+    -74.0,
+    40.7,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "New York",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "18 Dec 2026",
+    "headline": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+    "number": "CLEARED",
+    "number_sub": "on four other charges",
+    "label": "Not guilty"
+   }
+  },
+  {
+   "at": "follow",
+   "cam": [
+    -75,
+    20,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Venezuela",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -66.9,
+      10.5
+     ]
+    }
+   ],
+   "view": "Follow the money: who really lost?"
+  },
+  {
+   "at": "Polymarket",
+   "cam": [
+    -74.0,
+    40.7,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "New York",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "18 Dec 2026",
+    "headline": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
+    "logo": "Polymarket",
+    "label": "Attention, and a spotlight"
+   }
+  },
+  {
+   "at": "losers",
+   "cam": [
+    -40,
+    30,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "view": "His winnings came out of other bettors' pockets"
+  },
+  {
+   "at": "where",
+   "cam": [
+    -40,
+    30,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "view": "Sometimes you're paying someone who already knows"
+  },
+  {
+   "at": "Honestly",
+   "cam": [
+    -66.9,
+    8.0,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Venezuela",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -66.9,
+      10.5
+     ],
+     "label": "Raid",
+     "sub": "Who knew first?"
+    }
+   ],
+   "face": "Nicolás Maduro",
+   "card": {
+    "source": "BBC",
+    "date": "19 Dec 2026",
+    "headline": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+    "number": "NOT GUILTY",
+    "number_sub": "on secret info charge",
+    "label": "The acquittal"
+   }
+  },
+  {
+   "at": "guess",
+   "cam": [
+    -77,
+    38.9,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "Rules coming?"
+    }
+   ],
+   "view": "My guess: war bets get their own rules soon"
+  },
+  {
+   "at": "Would",
+   "cam": [
+    -70,
+    15,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Venezuela",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -66.9,
+      10.5
+     ]
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Nicolás Maduro",
+   "question": "Would you bet against an insider?"
+  }
+ ],
+ "yt_title": "A US soldier made $400,000 betting on Maduro's capture",
+ "caption": "Maduro Polymarket bet: a US special forces soldier made over $400k on the Venezuela raid, then a jury convicted him",
+ "description": "A special forces soldier made over $400k on Polymarket betting on the Maduro raid. Convicted of wire fraud, cleared of using secret info.\nSo who paid for his winnings? Would you bet against someone who might know the answer?",
+ "hashtags": [
+  "maduro",
+  "polymarket",
+  "venezuela",
+  "insidertrading",
+  "predictionmarkets",
+  "usarmy",
+  "worldnews",
+  "breakingnews"
+ ]
+}
