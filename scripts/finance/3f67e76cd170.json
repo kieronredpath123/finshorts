@@ -1,0 +1,588 @@
+{
+ "id": "3f67e76cd170",
+ "source": "BBC",
+ "headline": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+ "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
+ "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "title_card": "Trump renamed Lake Ontario. Who pays for it?",
+ "hook_type": "consequence",
+ "analysis_type": "follow_money",
+ "script": "Donald Trump renamed Lake Ontario. Now an American city wants it undone. And the real fight isn't over a name. On his version of the map, it's Lake America. The city of Rochester and Monroe County, in New York, are challenging that. They say it was done without authority. They say it has hit their Canadian tourism. Trump has waged a trade war with Canada throughout his second term. So follow the money. Toronto is just across the water. When a family there skips the trip, who loses first? Hotels, marinas and restaurants. Then the council, because visitors pay sales tax. Then residents, who fill the gap through higher bills or fewer services. The winners? Lawyers, mostly. We've seen a version of this before. In twenty twenty five, Trump renamed the Gulf of Mexico. Mexico never accepted it. But a lakeside town needs its neighbours. It reaches you too. Your pension tracker probably owns American hotels and airlines. They need foreign visitors. Honestly, I think the court case matters less than the mood. A judge can restore a name in one ruling. No judge can make somebody book a holiday. My bet is Canadian bookings stay weak next summer, whoever wins. A trade deal by spring would prove me wrong. Changing the name was cheap. Losing the neighbours isn't. Would you still visit, or spend it somewhere else?",
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "LAKE",
+    "white"
+   ],
+   [
+    "AMERICA?",
+    "red"
+   ]
+  ],
+  "sub": "Lake Ontario name fight",
+  "face": "Donald Trump",
+  "face_label": "US President"
+ },
+ "beats": [
+  {
+   "cam": [
+    -85,
+    42,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "American",
+   "cam": [
+    -77.9,
+    43.6,
+    8.5
+   ],
+   "areas": [
+    {
+     "name": "New York",
+     "fill": "gold"
+    },
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.9,
+      43.65
+     ],
+     "label": "Lake Ontario",
+     "sub": "or Lake America?"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "21 Dec 2026",
+    "headline": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+    "photo": "Donald Trump",
+    "label": "Renaming challenged"
+   }
+  },
+  {
+   "at": "version",
+   "cam": [
+    -77.04,
+    38.9,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "White House",
+     "sub": "Washington DC"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -77.9,
+      43.65
+     ]
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "Rochester",
+   "cam": [
+    -77.9,
+    43.6,
+    8.5
+   ],
+   "areas": [
+    {
+     "name": "New York",
+     "fill": "gold"
+    },
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.61,
+      43.16
+     ],
+     "label": "Rochester",
+     "sub": "New York"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "21 Dec 2026",
+    "headline": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+    "number": "NO AUTHORITY",
+    "number_sub": "say city and county",
+    "label": "Legal challenge"
+   }
+  },
+  {
+   "at": "tourism",
+   "cam": [
+    -77.9,
+    43.6,
+    8.5
+   ],
+   "areas": [
+    {
+     "name": "New York",
+     "fill": "gold"
+    },
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.61,
+      43.16
+     ],
+     "label": "Rochester",
+     "sub": "New York"
+    },
+    {
+     "ll": [
+      -79.38,
+      43.65
+     ],
+     "label": "Toronto",
+     "sub": "Canada",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -79.38,
+      43.65
+     ],
+     "to": [
+      -77.61,
+      43.16
+     ]
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "21 Dec 2026",
+    "headline": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+    "number": "TOURISM",
+    "number_sub": "hit, says Rochester",
+    "label": "Canadian visitors"
+   }
+  },
+  {
+   "at": "waged",
+   "cam": [
+    -90,
+    48,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington"
+    },
+    {
+     "ll": [
+      -75.7,
+      45.42
+     ],
+     "label": "Ottawa",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -75.7,
+      45.42
+     ]
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "18 Dec 2026",
+    "headline": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+    "photo": "Donald Trump",
+    "label": "Trade war backdrop"
+   }
+  },
+  {
+   "at": "Toronto",
+   "cam": [
+    -78.6,
+    43.6,
+    9.5
+   ],
+   "areas": [
+    {
+     "name": "New York",
+     "fill": "gold"
+    },
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -79.38,
+      43.65
+     ],
+     "label": "Toronto",
+     "sub": "Canada",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -77.61,
+      43.16
+     ],
+     "label": "Rochester",
+     "sub": "New York"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -79.38,
+      43.65
+     ],
+     "to": [
+      -77.61,
+      43.16
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Hotels,",
+   "cam": [
+    -77.61,
+    43.2,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "New York",
+     "fill": "gold"
+    }
+   ],
+   "view": "First loser: the hotel by the lake."
+  },
+  {
+   "at": "residents,",
+   "cam": [
+    -77.61,
+    43.2,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "New York",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.61,
+      43.16
+     ],
+     "label": "Local taxpayers",
+     "sub": "Fill the gap"
+    }
+   ]
+  },
+  {
+   "at": "Gulf",
+   "cam": [
+    -90,
+    25.5,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    },
+    {
+     "name": "Mexico",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -90,
+      25.3
+     ],
+     "label": "Gulf of Mexico",
+     "sub": "Renamed in 2025"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "lakeside",
+   "cam": [
+    -77.9,
+    43.6,
+    8.5
+   ],
+   "areas": [
+    {
+     "name": "New York",
+     "fill": "gold"
+    },
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.61,
+      43.16
+     ],
+     "label": "Rochester",
+     "sub": "New York"
+    },
+    {
+     "ll": [
+      -79.38,
+      43.65
+     ],
+     "label": "Toronto",
+     "sub": "Canada",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -79.38,
+      43.65
+     ],
+     "to": [
+      -77.61,
+      43.16
+     ]
+    }
+   ]
+  },
+  {
+   "at": "pension",
+   "cam": [
+    -60,
+    42,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk",
+    "us"
+   ],
+   "view": "Your pension owns US hotels too."
+  },
+  {
+   "at": "judge",
+   "cam": [
+    -77.61,
+    43.16,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "New York",
+     "fill": "gold"
+    }
+   ],
+   "view": "A judge can't book you a holiday."
+  },
+  {
+   "at": "bookings",
+   "cam": [
+    -85,
+    45,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "view": "My call: bookings stay weak in 2027."
+  },
+  {
+   "at": "Would",
+   "cam": [
+    -85,
+    42,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "question": "Still visit, or spend it elsewhere?"
+  }
+ ],
+ "extra_headlines": [
+  "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'"
+ ],
+ "punch": [
+  {
+   "at": "authority.",
+   "text": "NO AUTHORITY"
+  },
+  {
+   "at": "mostly.",
+   "text": "LAWYERS WIN"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "Lake Ontario",
+   "type": "place",
+   "at": "Ontario."
+  },
+  {
+   "q": "Rochester New York skyline",
+   "type": "place",
+   "at": "Rochester"
+  },
+  {
+   "q": "Toronto skyline",
+   "type": "place",
+   "at": "Toronto"
+  },
+  {
+   "q": "hotel building",
+   "type": "thing",
+   "at": "Hotels,"
+  },
+  {
+   "q": "Gulf of Mexico",
+   "type": "place",
+   "at": "Gulf"
+  }
+ ],
+ "yt_title": "Trump renamed Lake Ontario. Now it's heading to court",
+ "caption": "Lake Ontario renamed Lake America by Trump, and now Rochester is fighting it. They say it has hit Canadian tourism",
+ "description": "Rochester and Monroe County say Trump had no authority to turn Lake Ontario into Lake America, and that it has hit their Canadian tourism.\nA name is cheap to change. Getting your neighbours to come back isn't. Would you still visit?",
+ "hashtags": [
+  "lakeontario",
+  "lakeamerica",
+  "trump",
+  "canada",
+  "rochester",
+  "tourism",
+  "worldnews"
+ ]
+}
