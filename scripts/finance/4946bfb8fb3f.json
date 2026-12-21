@@ -1,0 +1,420 @@
+{
+ "id": "4946bfb8fb3f",
+ "source": "CNBC",
+ "headline": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+ "summary": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
+ "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+ "format": "newsglobe",
+ "title_card": "Rubio says the Iran war isn't ending. Who pays for it?",
+ "hook_type": "you",
+ "analysis_type": "ripple",
+ "script": "Marco Rubio just told you the Iran war isn't ending soon. And the bill lands somewhere you wouldn't expect. Asked on Fox News if America was any closer to a deal, the Secretary of State gave one word. No. Meanwhile the attacks around the Strait of Hormuz keep coming. Earlier this month, Iran said three tankers hit mines there, despite American escorts. About a fifth of the world's oil sails through that strait. Back in Washington, the yearly defence bill just failed for the first time in over six decades, with the Iran stand-off tangled in it. Here's how that reaches you. Step one: a war with no end date keeps oil and shipping risk high. Step two: energy risk feeds inflation fears. Step three: lenders demand more to hold government debt. This week the ten-year Treasury yield climbed back above five percent. That number quietly steers fixed mortgage rates and the borrowing costs inside your pension. The odd twist? European gas has fallen by a third since late October, thanks to mild weather. So your heating bill might ease while your mortgage doesn't. Honestly, I think markets are still pricing in a quick ending. Rubio's answer says they're wrong, and I'd expect yields to stay high into the new year. A real ceasefire would prove me wrong fast. So which cracks first: Iran, or Washington's patience?",
+ "photos": {
+  "Marco Rubio": [
+   "Official_portrait_of_Secretary_Marco_Rubio_(cropped)(2).jpg"
+  ]
+ },
+ "intro": {
+  "top": "Marco Rubio",
+  "big": [
+   [
+    "NO",
+    "red"
+   ],
+   [
+    "END YET",
+    "white"
+   ]
+  ],
+  "sub": "Iran war, Hormuz attacks",
+  "face": "Marco Rubio",
+  "face_label": "US Secretary of State"
+ },
+ "punch": [
+  {
+   "at": "No.",
+   "text": "NO."
+  },
+  {
+   "at": "debt.",
+   "text": "PAY MORE"
+  },
+  {
+   "at": "doesn't.",
+   "text": "MORTGAGE PAIN"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    10,
+    35,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "face": "Marco Rubio"
+  },
+  {
+   "at": "Fox",
+   "cam": [
+    -77.04,
+    38.9,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "State Department",
+     "sub": "Washington DC"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "21 Dec 2026",
+    "headline": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+    "photo": "Marco Rubio",
+    "label": "Fox News interview"
+   }
+  },
+  {
+   "at": "Strait",
+   "cam": [
+    56.3,
+    26.6,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.3,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "Attacks continue"
+    }
+   ]
+  },
+  {
+   "at": "three",
+   "cam": [
+    56.3,
+    26.6,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.3,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "Mined tankers"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "Dec 2026",
+    "headline": "Iran says three tankers hit mines in Hormuz despite U.S. escort, as Treasury widens sanctions",
+    "number": "MINES",
+    "number_sub": "three tankers hit",
+    "label": "Despite US escort"
+   }
+  },
+  {
+   "at": "fifth",
+   "cam": [
+    75,
+    30,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.3,
+      26.6
+     ],
+     "label": "Hormuz",
+     "sub": "Oil chokepoint"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      56.3,
+      26.6
+     ],
+     "to": [
+      121.5,
+      31.2
+     ]
+    },
+    {
+     "from": [
+      56.3,
+      26.6
+     ],
+     "to": [
+      4.5,
+      51.9
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Washington,",
+   "cam": [
+    -77.04,
+    38.9,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "US Senate",
+     "sub": "Defence bill vote"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "20 Dec 2026",
+    "headline": "Annual defense bill fails for first time in over six decades",
+    "number": "FAILED",
+    "number_sub": "first in six decades",
+    "label": "Senate vote"
+   }
+  },
+  {
+   "at": "reaches",
+   "cam": [
+    -20,
+    35,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "view": "No end date. No cheap money."
+  },
+  {
+   "at": "Treasury",
+   "cam": [
+    -74.01,
+    40.71,
+    6.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.01,
+      40.71
+     ],
+     "label": "Wall Street",
+     "sub": "Bond market"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "21 Dec 2026",
+    "headline": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+    "number": "5%",
+    "number_sub": "10-year yield",
+    "label": "Borrowing costs"
+   }
+  },
+  {
+   "at": "mortgage",
+   "cam": [
+    -74.01,
+    40.71,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "view": "That 5% ends up in your mortgage."
+  },
+  {
+   "at": "European",
+   "cam": [
+    10,
+    50,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "21 Dec 2026",
+    "headline": "European gas prices tumble as mild weather eases fears of supply crunch",
+    "number": "A THIRD",
+    "number_sub": "gas price fall",
+    "label": "Since late October"
+   }
+  },
+  {
+   "at": "Honestly,",
+   "cam": [
+    56.3,
+    26.6,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "view": "Markets still price a quick end."
+  },
+  {
+   "at": "yields",
+   "cam": [
+    -74.01,
+    40.71,
+    5.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "view": "My call: yields stay high into 2027."
+  },
+  {
+   "at": "cracks",
+   "cam": [
+    10,
+    35,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "face": "Marco Rubio",
+   "question": "Iran or Washington: who cracks first?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Marco Rubio",
+   "type": "person",
+   "at": "Marco"
+  },
+  {
+   "q": "Strait of Hormuz",
+   "type": "place",
+   "at": "Hormuz"
+  },
+  {
+   "q": "oil tanker",
+   "type": "thing",
+   "at": "tankers"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Washington,"
+  },
+  {
+   "q": "Wall Street sign New York",
+   "type": "place",
+   "at": "Treasury"
+  }
+ ],
+ "yt_title": "Rubio says the Iran war isn't ending. Your mortgage noticed",
+ "caption": "Iran war not ending says Marco Rubio, Hormuz attacks still going and the 10 year yield is back over 5%",
+ "description": "Asked on Fox News if the US is any closer to ending the Iran war, Rubio just said no. Hormuz attacks are still happening and the 10 year yield is back over 5%.\nGas in Europe is cheaper but borrowing isn't. Which gives first, Iran or Washington?",
+ "hashtags": [
+  "iran",
+  "hormuz",
+  "marcorubio",
+  "oil",
+  "mortgage",
+  "worldnews",
+  "geopolitics"
+ ]
+}
