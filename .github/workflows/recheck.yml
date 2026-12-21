@@ -2,7 +2,7 @@ name: recheck
 # Hourly: look up what actually happened to recent posts (a scheduled post can still be refused by the
 # platform at publish time) and re-post transient failures, e.g. YouTube "rate limit exceeded".
 on:
-  schedule:
+  schedule:   # re-registered after the move to the public repo (21 Dec 2026)
     - cron: "50 5-23 * * *"
   workflow_dispatch:
 permissions:

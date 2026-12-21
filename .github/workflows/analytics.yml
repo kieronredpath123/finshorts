@@ -1,7 +1,7 @@
 name: analytics
 # Pulls channel + per-video stats from Upload-Post (same key as posting) and refreshes reports/<channel>/latest.md.
 on:
-  schedule:
+  schedule:   # re-registered after the move to the public repo (21 Dec 2026)
     - cron: "40 4 * * *"    # 04:40 UTC, before the first script run of the day
     - cron: "40 16 * * *"   # 16:40 UTC, fresh numbers for the evening picks
   workflow_dispatch:

@@ -1,6 +1,6 @@
 name: ingest
 on:
-  schedule:
+  schedule:   # re-registered after the move to the public repo (21 Dec 2026)
     - cron: "15 */2 * * *"   # every 2 hours
   workflow_dispatch:
 permissions:
