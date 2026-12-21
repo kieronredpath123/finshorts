@@ -3,6 +3,7 @@
 Env: UPLOAD_POST_API_KEY (required), POST_VISIBILITY = private | public (default private).
 """
 import os
+import re
 import time
 import random
 from datetime import datetime, timedelta, timezone
@@ -112,10 +113,23 @@ def post(vid, channel_name, visibility=None, platforms=None):
     return status
 
 
+
+_EMAIL = re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+")
+
+
+def _redact(obj):
+    """Logs are public: drop account emails from anything Upload-Post sends back before printing it."""
+    if isinstance(obj, dict):
+        return {k: _redact(v) for k, v in obj.items() if k != "user_email"}
+    if isinstance(obj, list):
+        return [_redact(v) for v in obj]
+    return _EMAIL.sub("<email>", obj) if isinstance(obj, str) else obj
+
+
 def cancel(job_id):
     """Cancel a scheduled (not yet published) Upload-Post job."""
     r = requests.delete(f"{API}/uploadposts/schedule/{job_id}", headers=_headers(), timeout=30)
-    print(f"  cancel {job_id}: HTTP {r.status_code} {r.text[:300]}")
+    print(f"  cancel {job_id}: HTTP {r.status_code} {_redact(r.text[:300])}")
     if r.status_code >= 400:
         raise RuntimeError(f"cancel failed for {job_id}")
 
@@ -130,5 +144,5 @@ def wait(request_id, timeout=900):
         if st in ("completed", "failed"):
             break
         time.sleep(10)
-    print(f"  status: {last}")
+    print(f"  status: {_redact(last)}")
     return last
