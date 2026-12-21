@@ -1,0 +1,713 @@
+{
+ "id": "8b8a49163bfe",
+ "source": "BBC",
+ "headline": "Greenland's PM says plan made in case he was seized by US",
+ "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
+ "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "opener": "statement",
+ "title_card": "Greenland's leader planned for a US capture",
+ "hook_type": "contrarian",
+ "analysis_type": "history",
+ "script": "Greenland's leader made a plan in case America seized him. It sounds like a film. But the last Greenland scare nearly hit your shopping bill. Jens-Frederik Nielsen is the prime minister. He says the plan followed the US capture of Venezuela's leader. That was Nicolás Maduro, in January. Greenland feared a similar operation. A US official reportedly called that idea absurd. So why does an icy island matter this much? Look at a map. It sits between America and Russia. The US already has a space base there. And under the rock are rare earths, the metals inside phones and fighter jets. Now the part people forget. That same month, Washington threatened ten percent tariffs on eight European countries over Greenland. Britain was one of them. Markets dropped. Days later, in Davos, the threat was withdrawn, and shares jumped back. So one island moved your pension twice in a week. Honestly, I think the seizure was never the likeliest risk. The tariff was. Soldiers make headlines. Tariffs quietly make things dearer, and cost exporters jobs. My bet is Greenland comes back as a trade threat in twenty twenty seven, not a raid. If next year stays quiet, I called it badly. But when a friendly country's leader plans for his own capture, trust is already gone. And trust is what keeps trade cheap. So was he being sensible, or paranoid?",
+ "intro": {
+  "top": "Greenland's PM",
+  "big": [
+   [
+    "SEIZED",
+    "red"
+   ],
+   [
+    "BY THE US?",
+    "white"
+   ]
+  ],
+  "sub": "He had a plan ready",
+  "face": "Jens-Frederik Nielsen",
+  "face_label": "Prime Minister"
+ },
+ "beats": [
+  {
+   "cam": [
+    -45,
+    62,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "Greenland",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -51.72,
+      64.18
+     ],
+     "label": "Nuuk",
+     "sub": "Greenland's capital"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Jens-Frederik Nielsen"
+  },
+  {
+   "at": "America",
+   "cam": [
+    -62,
+    55,
+    2.1
+   ],
+   "areas": [
+    {
+     "name": "Greenland",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -51.72,
+      64.18
+     ],
+     "label": "Nuuk",
+     "sub": "Greenland's capital"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -51.72,
+      64.18
+     ]
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "21 Dec 2026",
+    "headline": "Greenland's PM says plan made in case he was seized by US",
+    "number": "SEIZED",
+    "number_sub": "the fear he planned for",
+    "label": "Greenland's PM"
+   }
+  },
+  {
+   "at": "Jens-Frederik",
+   "cam": [
+    -45,
+    68,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Greenland",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -51.72,
+      64.18
+     ],
+     "label": "Nuuk",
+     "sub": "Greenland's capital"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "21 Dec 2026",
+    "headline": "Greenland's PM says plan made in case he was seized by US",
+    "photo": "Jens-Frederik Nielsen",
+    "label": "Jens-Frederik Nielsen"
+   }
+  },
+  {
+   "at": "Venezuela's",
+   "cam": [
+    -66,
+    8,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Venezuela",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -66.9,
+      10.5
+     ],
+     "label": "Caracas",
+     "sub": "Venezuela"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -66.9,
+      10.5
+     ]
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "21 Dec 2026",
+    "headline": "Greenland's PM says plan made in case he was seized by US",
+    "photo": "Nicolás Maduro",
+    "label": "Captured by the US"
+   }
+  },
+  {
+   "at": "similar",
+   "cam": [
+    -55,
+    40,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "Greenland",
+     "fill": "red"
+    },
+    {
+     "name": "Venezuela",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -66.9,
+      10.5
+     ],
+     "label": "Caracas"
+    },
+    {
+     "ll": [
+      -51.72,
+      64.18
+     ],
+     "label": "Nuuk",
+     "sub": "Greenland's capital"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -66.9,
+      10.5
+     ]
+    },
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -51.72,
+      64.18
+     ]
+    }
+   ],
+   "flags": [
+    "us"
+   ]
+  },
+  {
+   "at": "map.",
+   "cam": [
+    -40,
+    78,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "Greenland",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "us",
+    "ru"
+   ],
+   "view": "It sits between America and Russia."
+  },
+  {
+   "at": "base",
+   "cam": [
+    -55,
+    74,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Greenland",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -68.7,
+      76.53
+     ],
+     "label": "Pituffik",
+     "sub": "US space base",
+     "side": "right"
+    }
+   ],
+   "flags": [
+    "us"
+   ]
+  },
+  {
+   "at": "rare",
+   "cam": [
+    -46,
+    62,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Greenland",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -46.0,
+      60.92
+     ],
+     "label": "Rare earths",
+     "sub": "Southern Greenland"
+    }
+   ]
+  },
+  {
+   "at": "tariffs",
+   "cam": [
+    -35,
+    50,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Greenland",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "London"
+    },
+    {
+     "ll": [
+      12.57,
+      55.68
+     ],
+     "label": "Copenhagen"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    },
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      12.57,
+      55.68
+     ]
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ]
+  },
+  {
+   "at": "Britain",
+   "cam": [
+    -2,
+    54,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "Britain",
+     "sub": "On the tariff list"
+    }
+   ],
+   "flags": [
+    "uk",
+    "us"
+   ]
+  },
+  {
+   "at": "Davos,",
+   "cam": [
+    9.84,
+    46.8,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Switzerland",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      9.84,
+      46.8
+     ],
+     "label": "Davos",
+     "sub": "Threat withdrawn"
+    }
+   ]
+  },
+  {
+   "at": "pension",
+   "cam": [
+    -10,
+    52,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Greenland",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "Your pension"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -51.72,
+      64.18
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "One island moved your pension twice."
+  },
+  {
+   "at": "seizure",
+   "cam": [
+    -45,
+    68,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Greenland",
+     "fill": "red"
+    }
+   ],
+   "view": "The raid was never the likeliest risk."
+  },
+  {
+   "at": "Soldiers",
+   "cam": [
+    -35,
+    50,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "view": "The tariff was."
+  },
+  {
+   "at": "raid.",
+   "cam": [
+    -45,
+    65,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Greenland",
+     "fill": "red"
+    }
+   ],
+   "view": "My call: a trade threat in 2027."
+  },
+  {
+   "at": "trust",
+   "cam": [
+    -40,
+    55,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "Greenland",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -51.72,
+      64.18
+     ]
+    },
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    }
+   ],
+   "view": "Trust is what keeps trade cheap."
+  },
+  {
+   "at": "sensible,",
+   "cam": [
+    -45,
+    62,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "Greenland",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -51.72,
+      64.18
+     ],
+     "label": "Nuuk",
+     "sub": "Greenland's capital"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Jens-Frederik Nielsen",
+   "question": "Sensible, or paranoid?"
+  }
+ ],
+ "figures_source": [
+  "https://thehill.com/policy/international/6295363-greenland-prime-minister-jens-frederik-nielsen-trump-push-worry/",
+  "https://www.irishexaminer.com/world/arid-41780150.html",
+  "https://m.washingtontimes.com/news/2026/jan/21/trump-drops-tariff-threats-promising-continued-negotiations-acquire/"
+ ],
+ "photos": {
+  "Jens-Frederik Nielsen": [
+   "Jens-Frederik Nielsen by Christian Ursilva.jpg"
+  ]
+ },
+ "punch": [
+  {
+   "at": "absurd.",
+   "text": "ABSURD?"
+  },
+  {
+   "at": "withdrawn,",
+   "text": "WITHDRAWN"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Jens-Frederik Nielsen",
+   "type": "person",
+   "at": "leader"
+  },
+  {
+   "q": "Nuuk Greenland",
+   "type": "place",
+   "at": "Greenland"
+  },
+  {
+   "q": "Nicolás Maduro",
+   "type": "person",
+   "at": "Maduro,"
+  },
+  {
+   "q": "Pituffik Space Base",
+   "type": "gov",
+   "at": "base"
+  },
+  {
+   "q": "rare earth ore",
+   "type": "thing",
+   "at": "rare"
+  },
+  {
+   "q": "container ship port",
+   "type": "thing",
+   "at": "tariffs"
+  },
+  {
+   "q": "Davos Switzerland",
+   "type": "place",
+   "at": "Davos,"
+  },
+  {
+   "q": "London Stock Exchange",
+   "type": "entity",
+   "at": "pension"
+  }
+ ],
+ "yt_title": "Greenland's leader had a plan in case the US took him",
+ "caption": "Greenland's prime minister says a plan was made in case the US seized him. The bigger risk was the tariffs that nearly hit Britain",
+ "description": "Greenland's PM says they made a plan in case he was taken like Venezuela's leader was.\nI reckon the raid was never the likely bit. The tariff threat was, and Britain was on that list. Was he being sensible or paranoid?",
+ "hashtags": [
+  "greenland",
+  "jensfrederiknielsen",
+  "maduro",
+  "tariffs",
+  "usa",
+  "worldnews",
+  "breakingnews"
+ ]
+}
