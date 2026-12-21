@@ -6038,19 +6038,19 @@
     "results": []
   },
   "abramova7k21": {
-    "at": "2026-12-21T17:31:53+00:00",
+    "at": "2026-12-21T18:12:57+00:00",
     "visibility": "public",
     "platforms": [
-      "tiktok"
+      "youtube"
     ],
-    "request_id": "42c591a1d0bb481ea10caaa9c7ec3f0f",
-    "status": "completed",
+    "request_id": "2f69796b8a11420ea1fb623bbc360875",
+    "status": "retryable",
     "results": [
       {
-        "platform": "tiktok",
-        "success": true,
-        "platform_post_id": "7721811029771980065",
-        "post_url": "https://www.tiktok.com/@finshorts60/video/7721811029771980065",
+        "platform": "youtube",
+        "success": false,
+        "platform_post_id": null,
+        "post_url": null,
         "error_message": null
       }
     ]
