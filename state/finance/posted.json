@@ -6036,5 +6036,23 @@
     "request_id": "312e99d60c704984ba9e6cd762074796",
     "status": "scheduled",
     "results": []
+  },
+  "abramova7k21": {
+    "at": "2026-12-21T17:31:53+00:00",
+    "visibility": "public",
+    "platforms": [
+      "tiktok"
+    ],
+    "request_id": "42c591a1d0bb481ea10caaa9c7ec3f0f",
+    "status": "completed",
+    "results": [
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7721811029771980065",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7721811029771980065",
+        "error_message": null
+      }
+    ]
   }
 }
