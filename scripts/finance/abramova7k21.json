@@ -1,0 +1,526 @@
+{
+ "source": "FT",
+ "headline": "Abramovich helped Kremlin build sanctions-busting network, say insiders",
+ "summary": "Oligarch and former owner of Chelsea FC played crucial role in rise of A7, a money-laundering enterprise that is Russia's main foreign payments channel",
+ "url": "https://www.ft.com/investigations",
+ "format": "newsglobe",
+ "extra_headlines": [
+  "Abramovich helped Kremlin build sanctions-busting network, say insiders",
+  "Report: Abramovich tied to Russian payment platform created to evade sanctions, serving drone makers",
+  "A7's $6.9bn forgery route into global banks using front companies. Fake invoices.",
+  "A7 fintech moved $10 billion in USDT through 169 wallets despite sanctions",
+  "FT: Russian Fintech Firm A7 Ran Major Sanctions-Evasion and Money-Laundering Scheme"
+ ],
+ "figures_source": [
+  "FT Investigations, 20 Dec 2026: Abramovich helped Kremlin build sanctions-busting network, say insiders (Kieron's screenshot; standfirst: Oligarch and former owner of Chelsea FC played crucial role in rise of A7, a money-laundering enterprise that is Russia's main foreign payments channel)",
+  "LB.ua 4 Dec 2026 citing FT (https://en.lb.ua/news/2026/12/04/52760_ft_russian_fintech_firm_a7_ran.html): more than $6.9bn through the international banking system late 2024 to Aug 2025, mostly to suppliers in China and the UAE; shell companies and forged invoices; Italian gearboxes disguised as essential oils; shell accounts at First Abu Dhabi Bank paid Keter's account at HypoVereinsbank (UniCredit), both banks declined to comment; UK/EU sanctioned A7 in 2025, US designated it Oct 2026; run by Ilan Shor",
+  "Comsure (https://www.comsuregroup.com/news/a7-s-69bn-forgery-route-into-global-banks-using-front-companies-fake-invoices/)",
+  "Coin-Turk citing FT (https://en.coin-turk.com/a7-fintech-moved-10-billion-in-usdt-through-169-wallets-despite-sanctions/): $10bn in USDT through 169 wallets in six months of 2025",
+  "Meduza/Proekt 29 Apr 2026 (https://meduza.io/en/news/2026/04/29/report-abramovich-tied-to-russian-payment-platform-created-to-evade-sanctions-serving-drone-makers): clients include five combat drone makers; Abramovich's representative: no connection to A7, not a beneficiary, no stake",
+  "General knowledge: UK sanctioned Abramovich in March 2022 after Russia invaded Ukraine; Chelsea sold May 2022; about £2.5bn of sale proceeds frozen, pledged to Ukraine's war victims"
+ ],
+ "photos": {
+  "Roman Abramovich": [
+   "Roman_Abramovich_(cropped).png"
+  ],
+  "Vladimir Putin": [
+   "Vladimir Putin 17-11-2021 (cropped).jpg",
+   "Vladimir Putin (2020-02-20).jpg"
+  ]
+ },
+ "id": "abramova7k21",
+ "title_card": "Did Abramovich help build Putin's sanctions escape route?",
+ "yt_title": "Abramovich lost Chelsea. Now he's tied to Putin's money",
+ "hook_type": "contrarian",
+ "analysis_type": "myth",
+ "script": "Roman Abramovich lost Chelsea over Vladimir Putin's war. Everyone thought that was the end of him. Insiders say he helped build Putin's money machine instead. And the bill lands closer to home. The machine is called A7. Insiders say Abramovich played a crucial role in its rise. Today it's Russia's main channel for paying the outside world. His team has denied any link to A7 before. Over six point nine billion dollars went through ordinary banks, mostly to suppliers in China and the UAE. Shell companies, forged invoices, Italian gearboxes passed off as essential oils. Over ten billion dollars in Tether's crypto in six months. Earlier reporting says its clients include Russian combat drone makers. Most people assumed he was finished in twenty twenty two. Sanctions forced the Chelsea sale. The numbers say otherwise. About two and a half billion pounds from that sale was frozen for Ukraine's victims. This pipe moves more than that in a few months. Honestly? Sanctioning one man was always theatre. The money just changed shape. Payments ran through accounts at big banks, like First Abu Dhabi Bank and UniCredit's German arm. Your pension probably owns banks like these. If regulators fine them, that comes out of profits you own. My bet is the next sanctions round goes after the banks, not the oligarchs. So who should pay for this, Abramovich or the banks?",
+ "caption": "Abramovich and Putin's A7 sanctions network: insiders say the ex-Chelsea owner helped build it. Who should pay, him or the banks?",
+ "description": "Insiders told the FT that Roman Abramovich played a crucial role in the rise of A7, the network Russia now uses to pay the outside world. His team has denied any link before.\nI reckon the banks that moved the money get hit next. Who should pay for this, him or them?",
+ "hashtags": [
+  "abramovich",
+  "putin",
+  "russia",
+  "sanctions",
+  "chelsea",
+  "worldnews",
+  "crypto"
+ ],
+ "intro": {
+  "top": "Abramovich & Putin",
+  "big": [
+   [
+    "PUTIN'S",
+    "white"
+   ],
+   [
+    "MONEY MAN?",
+    "red"
+   ]
+  ],
+  "sub": "Insiders on A7",
+  "face": "Roman Abramovich",
+  "face_label": "Ex-Chelsea owner"
+ },
+ "beats": [
+  {
+   "cam": [
+    -0.19,
+    51.48,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "face": "Roman Abramovich"
+  },
+  {
+   "at": "Putin's",
+   "cam": [
+    37.62,
+    55.75,
+    3.5
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "Insiders",
+   "cam": [
+    37.62,
+    55.75,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "card": {
+    "source": "Meduza",
+    "date": "29 Apr 2026",
+    "headline": "Report: Abramovich tied to Russian payment platform created to evade sanctions, serving drone makers",
+    "photo": "Roman Abramovich",
+    "label": "He denies any link"
+   }
+  },
+  {
+   "at": "A7.",
+   "cam": [
+    37.62,
+    55.75,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "A7",
+     "sub": "Russia's payments channel"
+    }
+   ]
+  },
+  {
+   "at": "channel",
+   "cam": [
+    75,
+    45,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "ru",
+    "cn"
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    },
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      54.37,
+      24.47
+     ]
+    }
+   ]
+  },
+  {
+   "at": "ordinary",
+   "cam": [
+    75,
+    35,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "ru",
+    "cn"
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    },
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      54.37,
+      24.47
+     ]
+    }
+   ],
+   "card": {
+    "source": "Comsure",
+    "date": "Dec 2026",
+    "headline": "A7's $6.9bn forgery route into global banks using front companies. Fake invoices.",
+    "number": "$6.9BN",
+    "number_sub": "through banks",
+    "label": "Late 2024 to Aug 2025"
+   }
+  },
+  {
+   "at": "gearboxes",
+   "cam": [
+    12.5,
+    42.5,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "Italy",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      12.5,
+      42.5
+     ],
+     "label": "Gearboxes",
+     "sub": "Invoiced as oils"
+    }
+   ]
+  },
+  {
+   "at": "Tether's",
+   "cam": [
+    85,
+    40,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "ru",
+    "cn"
+   ],
+   "arcs": [
+    {
+     "from": [
+      114.17,
+      22.32
+     ],
+     "to": [
+      37.62,
+      55.75
+     ]
+    }
+   ],
+   "card": {
+    "source": "Coin-Turk",
+    "date": "13 Dec 2026",
+    "headline": "A7 fintech moved $10 billion in USDT through 169 wallets despite sanctions",
+    "number": "$10BN",
+    "number_sub": "in crypto",
+    "label": "Six months of 2025"
+   }
+  },
+  {
+   "at": "drone",
+   "cam": [
+    37.62,
+    55.75,
+    3.5
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Drone makers",
+     "sub": "Among A7 clients"
+    }
+   ]
+  },
+  {
+   "at": "assumed",
+   "cam": [
+    -0.19,
+    51.48,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "face": "Roman Abramovich",
+   "pins": [
+    {
+     "ll": [
+      -0.19,
+      51.48
+     ],
+     "label": "Chelsea FC",
+     "sub": "Sold in 2022"
+    }
+   ]
+  },
+  {
+   "at": "frozen",
+   "cam": [
+    -0.19,
+    51.48,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk",
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.19,
+      51.48
+     ],
+     "label": "£2.5bn frozen",
+     "sub": "Meant for Ukraine"
+    }
+   ]
+  },
+  {
+   "at": "theatre.",
+   "cam": [
+    20,
+    52,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk",
+    "ru"
+   ],
+   "view": "Sanctioning one man was theatre"
+  },
+  {
+   "at": "Payments",
+   "cam": [
+    33,
+    38,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      54.37,
+      24.47
+     ],
+     "to": [
+      11.58,
+      48.14
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      54.37,
+      24.47
+     ],
+     "label": "First Abu Dhabi Bank",
+     "sub": "Shell accounts"
+    },
+    {
+     "ll": [
+      11.58,
+      48.14
+     ],
+     "label": "UniCredit",
+     "sub": "German arm",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "pension",
+   "cam": [
+    10,
+    50,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "view": "Fines hit profits you own"
+  },
+  {
+   "at": "bet",
+   "cam": [
+    10,
+    50,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "view": "Next target: the banks"
+  },
+  {
+   "at": "who",
+   "cam": [
+    37.62,
+    55.75,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Roman Abramovich",
+   "question": "Who should pay: Abramovich or the banks?"
+  }
+ ]
+}
