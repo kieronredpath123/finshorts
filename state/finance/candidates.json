@@ -1,5 +1,15 @@
 [
   {
+    "id": "e596376480ce",
+    "source": "BBC",
+    "headline": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+    "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
+    "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T03:30+00:00",
+    "score": 17,
+    "first_seen": "2026-12-22T14:19+00:00"
+  },
+  {
     "id": "ce1caf3b02ad",
     "source": "CNBC",
     "headline": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
@@ -20,6 +30,16 @@
     "first_seen": "2026-12-22T00:36+00:00"
   },
   {
+    "id": "624f11c50b49",
+    "source": "FT",
+    "headline": "European bank stocks set for worst year since 2022",
+    "summary": "Concerns over rising public debt and AI cyber risk weigh on sector",
+    "url": "https://www.ft.com/content/7151c063-5106-466a-b450-fb6e15bdf00f?syn-25a6b1a6=1",
+    "published": "2026-12-22T11:00+00:00",
+    "score": 16,
+    "first_seen": "2026-12-22T14:19+00:00"
+  },
+  {
     "id": "590a5bff973c",
     "source": "The Verge",
     "headline": "When we look at AI all we see is ourselves",
@@ -38,6 +58,16 @@
     "published": "2026-12-21T17:51+00:00",
     "score": 15,
     "first_seen": "2026-12-21T19:19+00:00"
+  },
+  {
+    "id": "553711fcf4ff",
+    "source": "FT",
+    "headline": "SAP targets French AI start-up in biggest deal for 8 years",
+    "summary": "Proposed acquisition of Pigment comes as German software giant works to defend its central role in clients’ operations",
+    "url": "https://www.ft.com/content/5c462534-0ad9-49cf-95c3-39d7362f2186?syn-25a6b1a6=1",
+    "published": "2026-12-22T11:26+00:00",
+    "score": 12,
+    "first_seen": "2026-12-22T14:19+00:00"
   },
   {
     "id": "dbf4e46564c3",
@@ -70,16 +100,6 @@
     "first_seen": "2026-12-21T19:19+00:00"
   },
   {
-    "id": "94ac4f93b603",
-    "source": "BBC",
-    "headline": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-    "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-22T06:54+00:00",
-    "score": 11,
-    "first_seen": "2026-12-22T00:36+00:00"
-  },
-  {
     "id": "db8840d9bd8b",
     "source": "CNBC",
     "headline": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
@@ -88,6 +108,16 @@
     "published": "2026-12-21T15:16+00:00",
     "score": 11,
     "first_seen": "2026-12-21T19:19+00:00"
+  },
+  {
+    "id": "cdf16b51bf20",
+    "source": "CNBC",
+    "headline": "Chip stocks fall after House passes bill tightening AI export controls",
+    "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+    "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+    "published": "2026-12-22T12:26+00:00",
+    "score": 10,
+    "first_seen": "2026-12-22T09:01+00:00"
   },
   {
     "id": "b09918d89a4d",
@@ -118,26 +148,6 @@
     "published": "2026-12-21T13:15+00:00",
     "score": 10,
     "first_seen": "2026-12-21T19:19+00:00"
-  },
-  {
-    "id": "305e0e084d57",
-    "source": "The Verge",
-    "headline": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-    "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-    "published": "2026-12-21T02:03+00:00",
-    "score": 10,
-    "first_seen": "2026-12-21T19:19+00:00"
-  },
-  {
-    "id": "cdf16b51bf20",
-    "source": "CNBC",
-    "headline": "ASML shares fall 3% after House passes bill tightening AI export controls",
-    "summary": "ASML says U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-    "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-    "published": "2026-12-22T08:39+00:00",
-    "score": 9,
-    "first_seen": "2026-12-22T09:01+00:00"
   },
   {
     "id": "6fd435539b5c",
@@ -190,6 +200,16 @@
     "first_seen": "2026-12-21T19:19+00:00"
   },
   {
+    "id": "5ea2b5edf09c",
+    "source": "TechCrunch",
+    "headline": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+    "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+    "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+    "published": "2026-12-22T13:33+00:00",
+    "score": 8,
+    "first_seen": "2026-12-22T14:19+00:00"
+  },
+  {
     "id": "a3ff7a6befe3",
     "source": "FT",
     "headline": "Euro set for biggest yearly drop in more than a decade",
@@ -240,6 +260,36 @@
     "first_seen": "2026-12-21T19:19+00:00"
   },
   {
+    "id": "706e67654d4f",
+    "source": "CNBC",
+    "headline": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+    "summary": "Semis are getting rocked after the House on Monday passed a package of AI export bills.",
+    "url": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+    "published": "2026-12-22T14:06+00:00",
+    "score": 7,
+    "first_seen": "2026-12-22T14:19+00:00"
+  },
+  {
+    "id": "1a3660bfdea6",
+    "source": "FT",
+    "headline": "Shareholders have a chance to prevent the next Nvidia-style scandal",
+    "summary": "Real investor oversight rather than mere stern words is needed to shake Corporate America’s traditional reverence for all-powerful CEOs",
+    "url": "https://www.ft.com/content/b928b896-15cd-481e-b0c7-b13ecb2e5e30?syn-25a6b1a6=1",
+    "published": "2026-12-22T13:18+00:00",
+    "score": 7,
+    "first_seen": "2026-12-22T14:19+00:00"
+  },
+  {
+    "id": "42a324c8f334",
+    "source": "FT",
+    "headline": "Reckitt shares slide on China social media advertising warning",
+    "summary": "London-listed maker of Durex and Strepsils says tighter restrictions dented revenues in the country",
+    "url": "https://www.ft.com/content/ffdf4ef8-e13f-4deb-9bd4-d649ab12cce2?syn-25a6b1a6=1",
+    "published": "2026-12-22T10:05+00:00",
+    "score": 7,
+    "first_seen": "2026-12-22T14:19+00:00"
+  },
+  {
     "id": "2816ef876618",
     "source": "FT",
     "headline": "The sell-off in bank stocks",
@@ -256,16 +306,6 @@
     "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
     "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
     "published": "2026-12-21T23:05+00:00",
-    "score": 7,
-    "first_seen": "2026-12-22T00:36+00:00"
-  },
-  {
-    "id": "0212fc8afda1",
-    "source": "The Guardian",
-    "headline": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
-    "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence technology in a move fueled by the backlash to the recent Nvidia scandal. The House of Representatives unani",
-    "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
-    "published": "2026-12-21T21:56+00:00",
     "score": 7,
     "first_seen": "2026-12-22T00:36+00:00"
   },
@@ -295,9 +335,39 @@
     "headline": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
     "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
     "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-    "published": "2026-12-22T08:42+00:00",
+    "published": "2026-12-22T14:08+00:00",
     "score": 6,
     "first_seen": "2026-12-22T09:01+00:00"
+  },
+  {
+    "id": "3252de1c237f",
+    "source": "CNBC",
+    "headline": "AI export curbs hit global chip stocks, spark diplomatic pushback",
+    "summary": "Wall Street looks set for a mixed open on Tuesday, with Nasdaq-100 futures unwinding gains as chip stocks come under pressure.",
+    "url": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html",
+    "published": "2026-12-22T11:13+00:00",
+    "score": 6,
+    "first_seen": "2026-12-22T14:19+00:00"
+  },
+  {
+    "id": "05da491ce6b9",
+    "source": "FT",
+    "headline": "China summons its chipmakers over threat from new US controls",
+    "summary": "CXMT and YMTC called in to report on stocks of key chipmaking equipment targeted by legislation",
+    "url": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1",
+    "published": "2026-12-22T08:56+00:00",
+    "score": 6,
+    "first_seen": "2026-12-22T09:01+00:00"
+  },
+  {
+    "id": "f8583bed32a6",
+    "source": "The Guardian",
+    "headline": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+    "summary": "Watchdog reprimands tax office after millions of names and addresses were accessed by a ‘threat actor’ in 2023 How long can organisations keep your data, and should you be concerned? Business live –latest updates The UK’s tax office failed to inform 8.5 million people that their data had been stolen by hackers after they exploited a “high risk” vulnerability in the system. Millions of names and ad",
+    "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+    "published": "2026-12-22T08:35+00:00",
+    "score": 6,
+    "first_seen": "2026-12-22T14:19+00:00"
   },
   {
     "id": "dfbd13412c74",
@@ -306,16 +376,6 @@
     "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
     "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
     "published": "2026-12-22T05:53+00:00",
-    "score": 6,
-    "first_seen": "2026-12-22T09:01+00:00"
-  },
-  {
-    "id": "05da491ce6b9",
-    "source": "FT",
-    "headline": "China summons its chipmakers over threat from new US controls",
-    "summary": "CXMT and YMTC called in to report on stocks of key chipmaking equipment targeted by legislation",
-    "url": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1",
-    "published": "2026-12-22T05:12+00:00",
     "score": 6,
     "first_seen": "2026-12-22T09:01+00:00"
   },
@@ -400,14 +460,24 @@
     "first_seen": "2026-12-21T19:19+00:00"
   },
   {
-    "id": "fcedd58368ca",
-    "source": "The Guardian",
-    "headline": "US Senate passes export-control bill amid Nvidia concerns",
-    "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill – which is expected to be considered by the US Hous",
-    "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-    "published": "2026-12-21T00:19+00:00",
-    "score": 6,
-    "first_seen": "2026-12-21T19:19+00:00"
+    "id": "c27b7333cc09",
+    "source": "BBC",
+    "headline": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
+    "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
+    "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T12:42+00:00",
+    "score": 5,
+    "first_seen": "2026-12-22T14:19+00:00"
+  },
+  {
+    "id": "859a1eef131e",
+    "source": "FT",
+    "headline": "Chip stocks fall on US export curbs",
+    "summary": "Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing",
+    "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
+    "published": "2026-12-22T12:34+00:00",
+    "score": 5,
+    "first_seen": "2026-12-22T14:19+00:00"
   },
   {
     "id": "028f34093a84",
@@ -415,7 +485,7 @@
     "headline": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
     "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
     "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-22T07:54+00:00",
+    "published": "2026-12-22T10:12+00:00",
     "score": 5,
     "first_seen": "2026-12-22T09:01+00:00"
   },
@@ -520,14 +590,24 @@
     "first_seen": "2026-12-21T19:19+00:00"
   },
   {
-    "id": "2e4d11b1e796",
-    "source": "FT",
-    "headline": "The age of the luxury super-fake",
-    "summary": "As prices soar and counterfeits grow more convincing, more shoppers are willing to buy them — while brands are fighting a trade they cannot eradicate",
-    "url": "https://www.ft.com/content/875f9e9e-29fd-4c92-921d-8ea18ccd655f?syn-25a6b1a6=1",
-    "published": "2026-12-22T05:00+00:00",
+    "id": "94ac4f93b603",
+    "source": "BBC",
+    "headline": "China and EU criticise US move to restrict AI chip exports",
+    "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T14:04+00:00",
     "score": 4,
-    "first_seen": "2026-12-22T09:01+00:00"
+    "first_seen": "2026-12-22T00:36+00:00"
+  },
+  {
+    "id": "ebc48cc9bf58",
+    "source": "CNBC",
+    "headline": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+    "summary": "Following a barrage of cyber scares late in the year, the two leading AI model companies stepped up their pace of model releases.",
+    "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
+    "published": "2026-12-22T12:54+00:00",
+    "score": 4,
+    "first_seen": "2026-12-22T14:19+00:00"
   },
   {
     "id": "a9745093752a",
@@ -535,6 +615,16 @@
     "headline": "Anthropic expects self-improving AI to arrive by next summer",
     "summary": "Company believes systems will be able to build and upgrade themselves without human input within the next six months",
     "url": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1",
+    "published": "2026-12-22T10:29+00:00",
+    "score": 4,
+    "first_seen": "2026-12-22T09:01+00:00"
+  },
+  {
+    "id": "2e4d11b1e796",
+    "source": "FT",
+    "headline": "The age of the luxury superfake",
+    "summary": "As prices soar and counterfeits grow more convincing, more shoppers are willing to buy them — while brands are fighting a trade they cannot eradicate",
+    "url": "https://www.ft.com/content/875f9e9e-29fd-4c92-921d-8ea18ccd655f?syn-25a6b1a6=1",
     "published": "2026-12-22T05:00+00:00",
     "score": 4,
     "first_seen": "2026-12-22T09:01+00:00"
@@ -548,6 +638,16 @@
     "published": "2026-12-22T05:00+00:00",
     "score": 4,
     "first_seen": "2026-12-22T09:01+00:00"
+  },
+  {
+    "id": "d67985c77bf8",
+    "source": "The Guardian",
+    "headline": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
+    "summary": "Export controls bill passed through Congress with overwhelming support in the House but has riled Beijing and allies in Europe The US Congress has voted overwhelmingly to approve legislation aimed at tightening US semiconductor export controls amid pressure to crack down on China’s access to sensitive American technology. It is unclear if President Donald Trump will sign the bill into law, given l",
+    "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+    "published": "2026-12-22T03:55+00:00",
+    "score": 4,
+    "first_seen": "2026-12-22T14:19+00:00"
   },
   {
     "id": "867f00ba408c",
@@ -618,6 +718,16 @@
     "published": "2026-12-21T05:00+00:00",
     "score": 4,
     "first_seen": "2026-12-21T19:19+00:00"
+  },
+  {
+    "id": "c244b57e84c9",
+    "source": "BBC",
+    "headline": "Roblox sued for 'empty promises' over child safety",
+    "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+    "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T11:56+00:00",
+    "score": 3,
+    "first_seen": "2026-12-22T14:19+00:00"
   },
   {
     "id": "ac4a81b12381",
@@ -700,14 +810,44 @@
     "first_seen": "2026-12-21T19:19+00:00"
   },
   {
-    "id": "9de37dbeb218",
+    "id": "b6036830fc8a",
+    "source": "BBC",
+    "headline": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+    "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+    "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T14:07+00:00",
+    "score": 2,
+    "first_seen": "2026-12-22T14:19+00:00"
+  },
+  {
+    "id": "f3b022f01b91",
     "source": "CNBC",
-    "headline": "SpaceX aborts Starship test flight due to fuel leak",
-    "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
-    "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-    "published": "2026-12-20T22:39+00:00",
-    "score": 3,
-    "first_seen": "2026-12-21T19:19+00:00"
+    "headline": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
+    "summary": "Two decades, 78 surveys and more than 64,000 interviews. Here’s the story they tell about the country.",
+    "url": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
+    "published": "2026-12-22T13:12+00:00",
+    "score": 2,
+    "first_seen": "2026-12-22T14:19+00:00"
+  },
+  {
+    "id": "5ba450c45cd1",
+    "source": "The Verge",
+    "headline": "The smart home in 2026 was all talk",
+    "summary": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of arms and a coffee maker,\" or shows me an AI-generated image of a coffee grinder. That's the […]",
+    "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+    "published": "2026-12-22T12:00+00:00",
+    "score": 2,
+    "first_seen": "2026-12-22T14:19+00:00"
+  },
+  {
+    "id": "ea13722bb676",
+    "source": "The Verge",
+    "headline": "Meta Muses can now talk to each other",
+    "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page […]",
+    "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+    "published": "2026-12-22T10:41+00:00",
+    "score": 2,
+    "first_seen": "2026-12-22T14:19+00:00"
   },
   {
     "id": "111073869b87",
@@ -715,7 +855,7 @@
     "headline": "UK government borrows less than expected in November",
     "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
     "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-22T08:59+00:00",
+    "published": "2026-12-22T10:32+00:00",
     "score": 2,
     "first_seen": "2026-12-22T09:01+00:00"
   },
@@ -840,24 +980,14 @@
     "first_seen": "2026-12-21T19:19+00:00"
   },
   {
-    "id": "53b50c02e22b",
-    "source": "TechCrunch",
-    "headline": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-    "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-    "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-    "published": "2026-12-21T01:00+00:00",
-    "score": 2,
-    "first_seen": "2026-12-21T19:19+00:00"
-  },
-  {
-    "id": "adbac87d7d0d",
-    "source": "BBC",
-    "headline": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-    "summary": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would demonstrate that Canada is a reliable economic partner.",
-    "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-21T00:28+00:00",
-    "score": 2,
-    "first_seen": "2026-12-21T19:19+00:00"
+    "id": "040fc71a7766",
+    "source": "The Guardian",
+    "headline": "US hospitals are pushing AI. Nurses say it makes everything worse",
+    "summary": "Software that promised to streamline has delivered confusion, pressure and privacy concerns When a hospital in Fort Walton, Florida, introduced a new AI tool to set schedules for nurses, it wreaked havoc. The tool assigned nurses to cover up to 15 patients and work as many as six 12-hour days in a row. Continue reading...",
+    "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+    "published": "2026-12-22T11:00+00:00",
+    "score": 1,
+    "first_seen": "2026-12-22T14:19+00:00"
   },
   {
     "id": "783eb25133eb",
@@ -1020,14 +1150,44 @@
     "first_seen": "2026-12-21T19:19+00:00"
   },
   {
-    "id": "3b229f6c7384",
-    "source": "CNBC",
-    "headline": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
-    "summary": "There are meaningless technical indicators, and there are meaningful ones.",
-    "url": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
-    "published": "2026-12-20T23:45+00:00",
-    "score": 1,
-    "first_seen": "2026-12-21T19:19+00:00"
+    "id": "67dc47954c5b",
+    "source": "The Verge",
+    "headline": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+    "summary": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: today the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and the […]",
+    "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+    "published": "2026-12-22T14:09+00:00",
+    "score": 0,
+    "first_seen": "2026-12-22T14:19+00:00"
+  },
+  {
+    "id": "b1a0907a3086",
+    "source": "The Verge",
+    "headline": "The Arc browser is dead. It’s also everywhere",
+    "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company who made […]",
+    "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+    "published": "2026-12-22T13:00+00:00",
+    "score": 0,
+    "first_seen": "2026-12-22T14:19+00:00"
+  },
+  {
+    "id": "3da54b248daa",
+    "source": "BBC",
+    "headline": "Iran blames US for deadly drone strike in Iraq",
+    "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
+    "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T12:47+00:00",
+    "score": 0,
+    "first_seen": "2026-12-22T14:19+00:00"
+  },
+  {
+    "id": "3b2a80ee2e91",
+    "source": "BBC",
+    "headline": "Hydropower project threatens one of India's richest biodiversity hotspots",
+    "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+    "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T12:25+00:00",
+    "score": 0,
+    "first_seen": "2026-12-22T00:36+00:00"
   },
   {
     "id": "23cc1021b8d4",
@@ -1038,16 +1198,6 @@
     "published": "2026-12-22T07:46+00:00",
     "score": 0,
     "first_seen": "2026-12-22T09:01+00:00"
-  },
-  {
-    "id": "3b2a80ee2e91",
-    "source": "BBC",
-    "headline": "Hydropower project threatens one of India's richest biodiversity hotspots",
-    "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-    "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-21T23:06+00:00",
-    "score": 0,
-    "first_seen": "2026-12-22T00:36+00:00"
   },
   {
     "id": "28eeadd25a8b",
@@ -1170,24 +1320,14 @@
     "first_seen": "2026-12-21T19:19+00:00"
   },
   {
-    "id": "4a5866232e7e",
-    "source": "BBC",
-    "headline": "We're optimistic about the new Spanish government",
-    "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
-    "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-21T00:27+00:00",
-    "score": 0,
-    "first_seen": "2026-12-21T19:19+00:00"
-  },
-  {
-    "id": "62177fdd3168",
-    "source": "The Guardian",
-    "headline": "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan",
-    "summary": "Imagine how much it’s worth to hold an entire country’s food supply hostage. Can you see where this is going? They’re calling it the “Vulnpocalypse”. Driven by AI, designed to find and exploit vulnerabilities, it’s an unpronounceable word that’s here to take your morning coffee and your Sunday roast. This sounds like a joke and it is, but only because if I don’t make one I will have a panic attack",
-    "url": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks",
-    "published": "2026-12-20T22:03+00:00",
-    "score": 0,
-    "first_seen": "2026-12-21T19:19+00:00"
+    "id": "4f1781f0ccba",
+    "source": "The Verge",
+    "headline": "Google admits AI search is making ‘far fewer people’ visit websites",
+    "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources […]",
+    "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+    "published": "2026-12-22T13:27+00:00",
+    "score": -1,
+    "first_seen": "2026-12-22T14:19+00:00"
   },
   {
     "id": "4af370a0e8e0",
@@ -1238,6 +1378,16 @@
     "published": "2026-12-21T07:25+00:00",
     "score": -1,
     "first_seen": "2026-12-21T19:19+00:00"
+  },
+  {
+    "id": "f484db650355",
+    "source": "FT",
+    "headline": "The genius of being human",
+    "summary": "AI can outcompute us, but it cannot match our moral wisdom",
+    "url": "https://www.ft.com/content/8c1acb10-939b-471f-b482-449c331efdc6?syn-25a6b1a6=1",
+    "published": "2026-12-22T12:13+00:00",
+    "score": -2,
+    "first_seen": "2026-12-22T14:19+00:00"
   },
   {
     "id": "dadd4364090f",
@@ -1310,14 +1460,44 @@
     "first_seen": "2026-12-21T19:19+00:00"
   },
   {
-    "id": "b58f6db9e047",
-    "source": "TechCrunch",
-    "headline": "US Senate passes new chip export controls",
-    "summary": "The House could take up the bill on Monday.",
-    "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-    "published": "2026-12-20T21:05+00:00",
-    "score": -2,
+    "id": "51c6ab65aca7",
+    "source": "The Verge",
+    "headline": "Xbox is down, stopping users from signing in and playing games",
+    "summary": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting users globally. According to Xbox's most recent update, engineers are currently […]",
+    "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+    "published": "2026-12-22T13:07+00:00",
+    "score": -3,
+    "first_seen": "2026-12-22T14:19+00:00"
+  },
+  {
+    "id": "9b5734e94614",
+    "source": "BBC",
+    "headline": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+    "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+    "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T12:57+00:00",
+    "score": -3,
+    "first_seen": "2026-12-22T14:19+00:00"
+  },
+  {
+    "id": "97722fd83e82",
+    "source": "CNBC",
+    "headline": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
+    "summary": "Timothée Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out.",
+    "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+    "published": "2026-12-22T12:36+00:00",
+    "score": -3,
     "first_seen": "2026-12-21T19:19+00:00"
+  },
+  {
+    "id": "344eceb69d10",
+    "source": "The Guardian",
+    "headline": "The 20 best video games of 2026",
+    "summary": "Racing through a galaxy far, far away, taking a delightful daily challenge to rival Wordle … along with a couple of decade-defining releases. Our critics on the year’s best games Share your top five games of the year​ on socials with our handy template More on the best culture of 2026 “Twin Peaks meets Resident Evil” is not a wildly unexpected pitch for an indie horror game, but Silver Pines devel",
+    "url": "https://www.theguardian.com/games/2026/dec/22/20-best-video-games-of-2026",
+    "published": "2026-12-22T10:00+00:00",
+    "score": -3,
+    "first_seen": "2026-12-22T14:19+00:00"
   },
   {
     "id": "945401394558",
@@ -1338,16 +1518,6 @@
     "published": "2026-12-21T22:26+00:00",
     "score": -3,
     "first_seen": "2026-12-22T00:36+00:00"
-  },
-  {
-    "id": "97722fd83e82",
-    "source": "CNBC",
-    "headline": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
-    "summary": "Timothée Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out.",
-    "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
-    "published": "2026-12-21T18:45+00:00",
-    "score": -3,
-    "first_seen": "2026-12-21T19:19+00:00"
   },
   {
     "id": "bce64b8335ce",
@@ -1380,14 +1550,34 @@
     "first_seen": "2026-12-21T19:19+00:00"
   },
   {
-    "id": "a7de0e012d46",
-    "source": "TechCrunch",
-    "headline": "‘Dune’ director says ‘there’s no AI in the film’",
-    "summary": "\"If it replaces human creativity, then there's a problem.\"",
-    "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-    "published": "2026-12-20T21:48+00:00",
-    "score": -3,
+    "id": "33fa2bed941a",
+    "source": "CNBC",
+    "headline": "Christmas tree indicator points to cautious consumer spending",
+    "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
+    "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+    "published": "2026-12-22T13:02+00:00",
+    "score": -4,
     "first_seen": "2026-12-21T19:19+00:00"
+  },
+  {
+    "id": "70fb287aa9bc",
+    "source": "The Verge",
+    "headline": "The danger in Surprise",
+    "summary": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the news broke. The Department of Homeland Security was planning […]",
+    "url": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
+    "published": "2026-12-22T12:30+00:00",
+    "score": -4,
+    "first_seen": "2026-12-22T14:19+00:00"
+  },
+  {
+    "id": "b29b0dfed862",
+    "source": "BBC",
+    "headline": "Inside the fight to stop Ebola spreading in DR Congo",
+    "summary": "Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.",
+    "url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T07:35+00:00",
+    "score": -4,
+    "first_seen": "2026-12-22T14:19+00:00"
   },
   {
     "id": "41845bd8f7c2",
@@ -1398,16 +1588,6 @@
     "published": "2026-12-22T00:01+00:00",
     "score": -4,
     "first_seen": "2026-12-22T09:01+00:00"
-  },
-  {
-    "id": "33fa2bed941a",
-    "source": "CNBC",
-    "headline": "Christmas tree indicator points to cautious consumer spending",
-    "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
-    "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-    "published": "2026-12-21T21:47+00:00",
-    "score": -4,
-    "first_seen": "2026-12-21T19:19+00:00"
   },
   {
     "id": "146c98eb1850",
@@ -1450,14 +1630,34 @@
     "first_seen": "2026-12-21T19:19+00:00"
   },
   {
-    "id": "5220941cb49a",
+    "id": "2211e9137ef7",
     "source": "BBC",
-    "headline": "Families to miss out on free Christmas holiday clubs",
-    "summary": "Children will also have their first Christmas since the Covid-19 pandemic without holiday free school meal vouchers.",
-    "url": "https://www.bbc.co.uk/news/articles/cr3wg95qg53eo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-22T06:16+00:00",
+    "headline": "Major Xbox outage stops some gamers from logging in and playing games",
+    "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+    "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T12:44+00:00",
     "score": -5,
-    "first_seen": "2026-12-22T09:01+00:00"
+    "first_seen": "2026-12-22T14:19+00:00"
+  },
+  {
+    "id": "a087c1da312d",
+    "source": "FT",
+    "headline": "Gucci staff vent anger over Demna’s Los Angeles move",
+    "summary": "Employees hit out at creative director’s expensive relocation as struggling Italian fashion house slashes costs at home",
+    "url": "https://www.ft.com/content/ffb5afb3-c4b5-4b2f-9b0a-76632dc89c6e?syn-25a6b1a6=1",
+    "published": "2026-12-22T11:44+00:00",
+    "score": -5,
+    "first_seen": "2026-12-22T14:19+00:00"
+  },
+  {
+    "id": "32aa3718b606",
+    "source": "BBC",
+    "headline": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+    "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+    "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T11:40+00:00",
+    "score": -5,
+    "first_seen": "2026-12-22T14:19+00:00"
   },
   {
     "id": "5e52510a4d42",
@@ -1465,7 +1665,27 @@
     "headline": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
     "summary": "Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience, and long-term preparation.",
     "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
-    "published": "2026-12-22T06:00+00:00",
+    "published": "2026-12-22T09:23+00:00",
+    "score": -5,
+    "first_seen": "2026-12-22T09:01+00:00"
+  },
+  {
+    "id": "3a4d8d9e6473",
+    "source": "BBC",
+    "headline": "Singapore jails man who punched passenger for reclining seat on flight",
+    "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
+    "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T09:11+00:00",
+    "score": -5,
+    "first_seen": "2026-12-22T14:19+00:00"
+  },
+  {
+    "id": "5220941cb49a",
+    "source": "BBC",
+    "headline": "Families to miss out on free Christmas holiday clubs",
+    "summary": "Children will also have their first Christmas since the Covid-19 pandemic without holiday free school meal vouchers.",
+    "url": "https://www.bbc.co.uk/news/articles/cr3wg95qg53eo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T06:16+00:00",
     "score": -5,
     "first_seen": "2026-12-22T09:01+00:00"
   },
@@ -1640,26 +1860,6 @@
     "first_seen": "2026-12-21T19:19+00:00"
   },
   {
-    "id": "ed9b0a7e943e",
-    "source": "BBC",
-    "headline": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-    "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-    "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-21T00:43+00:00",
-    "score": -5,
-    "first_seen": "2026-12-21T19:19+00:00"
-  },
-  {
-    "id": "884e5dc1a8d5",
-    "source": "BBC",
-    "headline": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-    "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-    "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-21T00:12+00:00",
-    "score": -5,
-    "first_seen": "2026-12-21T19:19+00:00"
-  },
-  {
     "id": "8481b3d3b8da",
     "source": "FT",
     "headline": "Sports venture founded by Woods and McIlroy hits $1.2bn valuation",
@@ -1672,10 +1872,10 @@
   {
     "id": "e2df44b4c3cb",
     "source": "FT",
-    "headline": "FirstFT: US lawmakers back curbs on AI chip exports to China",
-    "summary": "Also in today’s newsletter: euro depreciation and self-improving AI",
+    "headline": "FirstFT: US Congress passes strong curbs on AI chip exports to China",
+    "summary": "Also in today’s newsletter: self-improving AI",
     "url": "https://www.ft.com/content/c419f155-3b5d-4a5e-a077-75ac55567643?syn-25a6b1a6=1",
-    "published": "2026-12-22T05:30+00:00",
+    "published": "2026-12-22T10:46+00:00",
     "score": -9,
     "first_seen": "2026-12-22T09:01+00:00"
   },
