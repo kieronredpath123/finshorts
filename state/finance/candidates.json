@@ -1,5 +1,15 @@
 [
   {
+    "id": "ce1caf3b02ad",
+    "source": "CNBC",
+    "headline": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+    "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+    "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+    "published": "2026-12-22T17:04+00:00",
+    "score": 17,
+    "first_seen": "2026-12-22T00:36+00:00"
+  },
+  {
     "id": "e596376480ce",
     "source": "BBC",
     "headline": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
@@ -8,16 +18,6 @@
     "published": "2026-12-22T03:30+00:00",
     "score": 17,
     "first_seen": "2026-12-22T14:19+00:00"
-  },
-  {
-    "id": "ce1caf3b02ad",
-    "source": "CNBC",
-    "headline": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-    "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
-    "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-    "published": "2026-12-21T22:08+00:00",
-    "score": 17,
-    "first_seen": "2026-12-22T00:36+00:00"
   },
   {
     "id": "d75cc67bc056",
@@ -115,9 +115,19 @@
     "headline": "Chip stocks fall after House passes bill tightening AI export controls",
     "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
     "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-    "published": "2026-12-22T12:26+00:00",
+    "published": "2026-12-22T17:37+00:00",
     "score": 10,
     "first_seen": "2026-12-22T09:01+00:00"
+  },
+  {
+    "id": "4fb46d0e9ded",
+    "source": "FT",
+    "headline": "Leonard Blavatnik buys Comcast chief’s stake in CNBC owner Versant",
+    "summary": "Billionaire to acquire shares with a third of the voting power in $5bn cable business spun out of Comcast",
+    "url": "https://www.ft.com/content/45c392a7-ef15-435b-a452-db8ef099d3dc?syn-25a6b1a6=1",
+    "published": "2026-12-22T16:07+00:00",
+    "score": 10,
+    "first_seen": "2026-12-22T17:39+00:00"
   },
   {
     "id": "b09918d89a4d",
@@ -150,12 +160,22 @@
     "first_seen": "2026-12-21T19:19+00:00"
   },
   {
+    "id": "0d16b0fff012",
+    "source": "CNBC",
+    "headline": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
+    "summary": "Here's how to compare Trump Accounts vs. 529 college savings plans vs. custodial accounts for year-end gifts.",
+    "url": "https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html",
+    "published": "2026-12-22T16:46+00:00",
+    "score": 9,
+    "first_seen": "2026-12-22T17:39+00:00"
+  },
+  {
     "id": "6fd435539b5c",
     "source": "CNBC",
     "headline": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
     "summary": "After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role in AI.",
     "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
-    "published": "2026-12-22T08:03+00:00",
+    "published": "2026-12-22T16:32+00:00",
     "score": 9,
     "first_seen": "2026-12-22T09:01+00:00"
   },
@@ -190,14 +210,34 @@
     "first_seen": "2026-12-22T00:36+00:00"
   },
   {
-    "id": "0d32d0233d52",
+    "id": "4dfc33d5a25d",
+    "source": "CNBC",
+    "headline": "Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market",
+    "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+    "url": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramer-says-these-5-stocks-are-buys-as-china-chip-curbs-rattle-the-market.html",
+    "published": "2026-12-22T16:49+00:00",
+    "score": 8,
+    "first_seen": "2026-12-22T17:39+00:00"
+  },
+  {
+    "id": "a3ff7a6befe3",
     "source": "FT",
-    "headline": "Nscale’s $45bn data centre suffered partial collapse days before work halt",
-    "summary": "Development for Anthropic in West Virginia has been held up amid financing and environmental troubles",
-    "url": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509?syn-25a6b1a6=1",
-    "published": "2026-12-21T05:00+00:00",
-    "score": 9,
-    "first_seen": "2026-12-21T19:19+00:00"
+    "headline": "Euro set for biggest yearly drop in more than a decade",
+    "summary": "France’s bond market sell-off and high energy prices help reverse most of last year’s gains for the single currency",
+    "url": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1",
+    "published": "2026-12-22T16:20+00:00",
+    "score": 8,
+    "first_seen": "2026-12-22T09:01+00:00"
+  },
+  {
+    "id": "bb7d1ad33bac",
+    "source": "The Guardian",
+    "headline": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
+    "summary": "Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. The youngest of five siblings living in Rabieh near Beirut, Lebanon, Mathias’s family and friends say they were floored by the actions of the teenager they knew as academic, creative and",
+    "url": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
+    "published": "2026-12-22T14:00+00:00",
+    "score": 8,
+    "first_seen": "2026-12-22T17:39+00:00"
   },
   {
     "id": "5ea2b5edf09c",
@@ -208,16 +248,6 @@
     "published": "2026-12-22T13:33+00:00",
     "score": 8,
     "first_seen": "2026-12-22T14:19+00:00"
-  },
-  {
-    "id": "a3ff7a6befe3",
-    "source": "FT",
-    "headline": "Euro set for biggest yearly drop in more than a decade",
-    "summary": "France’s bond market sell-off and high energy prices help reverse most of last year’s gains for the single currency",
-    "url": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1",
-    "published": "2026-12-22T05:00+00:00",
-    "score": 8,
-    "first_seen": "2026-12-22T09:01+00:00"
   },
   {
     "id": "8b80ee81f123",
@@ -258,6 +288,36 @@
     "published": "2026-12-21T10:29+00:00",
     "score": 8,
     "first_seen": "2026-12-21T19:19+00:00"
+  },
+  {
+    "id": "d6eafcc0c5c8",
+    "source": "The Verge",
+    "headline": "FTC sues Roblox for allegedly misleading parents about child safety",
+    "summary": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters reports. The lawsuit says Roblox's advertised safety protections, like chat filters and COPPA compliance, […]",
+    "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+    "published": "2026-12-22T15:19+00:00",
+    "score": 7,
+    "first_seen": "2026-12-22T17:39+00:00"
+  },
+  {
+    "id": "4c599c594ce1",
+    "source": "CNBC",
+    "headline": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+    "summary": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
+    "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+    "published": "2026-12-22T14:56+00:00",
+    "score": 7,
+    "first_seen": "2026-12-21T19:19+00:00"
+  },
+  {
+    "id": "32d085039316",
+    "source": "The Guardian",
+    "headline": "AI changed work in 2026 – just not how most predicted",
+    "summary": "Despite rapid development and immense changes, AI’s impact on jobs was less sweeping than expected this year Hello, TechScape readers! Danielle Abril here, editor of the Guardian’s Reworked series on AI and the future of work. This week, I’m taking over the newsletter to look back at what 2026 meant for AI’s impact on work – the benefits, the consequences and the uncertainty that remains. Keep an ",
+    "url": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
+    "published": "2026-12-22T14:33+00:00",
+    "score": 7,
+    "first_seen": "2026-12-22T17:39+00:00"
   },
   {
     "id": "706e67654d4f",
@@ -310,16 +370,6 @@
     "first_seen": "2026-12-22T00:36+00:00"
   },
   {
-    "id": "4c599c594ce1",
-    "source": "CNBC",
-    "headline": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-    "summary": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
-    "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-    "published": "2026-12-21T21:04+00:00",
-    "score": 7,
-    "first_seen": "2026-12-21T19:19+00:00"
-  },
-  {
     "id": "c2329524f19e",
     "source": "CNBC",
     "headline": "Job seekers are tired of hearing your bad advice: It’s ‘oblivious to the realities of the current market’",
@@ -330,14 +380,34 @@
     "first_seen": "2026-12-21T19:19+00:00"
   },
   {
+    "id": "34233339fa07",
+    "source": "BBC",
+    "headline": "Houthis and Yemen government trade blame after strike kills 17",
+    "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+    "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T17:11+00:00",
+    "score": 6,
+    "first_seen": "2026-12-22T17:39+00:00"
+  },
+  {
     "id": "6ece87378fe6",
     "source": "CNBC",
     "headline": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
     "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
     "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-    "published": "2026-12-22T14:08+00:00",
+    "published": "2026-12-22T16:30+00:00",
     "score": 6,
     "first_seen": "2026-12-22T09:01+00:00"
+  },
+  {
+    "id": "ba946c985842",
+    "source": "The Guardian",
+    "headline": "US bans Chinese cars for 15 years despite global shift to electric vehicles",
+    "summary": "While intended to protect US automakers from competition, critics say it leaves Americans paying more for cars while undermining efforts to tackle the climate crisis The US is to bar Chinese cars from the country for the next 15 years, to the relief of domestic carmakers who fear imports of cheap electric vehicles will wipe them out. But experts warn the move will leave the US trailing a world tha",
+    "url": "https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts",
+    "published": "2026-12-22T13:00+00:00",
+    "score": 6,
+    "first_seen": "2026-12-22T17:39+00:00"
   },
   {
     "id": "3252de1c237f",
@@ -462,10 +532,10 @@
   {
     "id": "c27b7333cc09",
     "source": "BBC",
-    "headline": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
+    "headline": "Democrats vow to block sale of American Red Cross HQ to Trump library foundation",
     "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
     "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-22T12:42+00:00",
+    "published": "2026-12-22T17:17+00:00",
     "score": 5,
     "first_seen": "2026-12-22T14:19+00:00"
   },
@@ -475,19 +545,19 @@
     "headline": "Chip stocks fall on US export curbs",
     "summary": "Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing",
     "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
-    "published": "2026-12-22T12:34+00:00",
+    "published": "2026-12-22T17:11+00:00",
     "score": 5,
     "first_seen": "2026-12-22T14:19+00:00"
   },
   {
-    "id": "028f34093a84",
-    "source": "BBC",
-    "headline": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-    "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
-    "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-22T10:12+00:00",
+    "id": "29bfbbd036cf",
+    "source": "The Verge",
+    "headline": "Amazon is now knocking more than 80 percent off select streaming services",
+    "summary": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now through January 2nd, Amazon is taking up to 82 percent off Prime Video add-on subscriptions, with many available for just $1.99 a month for two […]",
+    "url": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+    "published": "2026-12-22T16:00+00:00",
     "score": 5,
-    "first_seen": "2026-12-22T09:01+00:00"
+    "first_seen": "2026-12-22T17:39+00:00"
   },
   {
     "id": "5c290cf4247d",
@@ -580,14 +650,24 @@
     "first_seen": "2026-12-21T19:19+00:00"
   },
   {
-    "id": "80bfa62f07a1",
+    "id": "bb3d20785a0c",
     "source": "CNBC",
-    "headline": "Nvidia customer Megaspeed could face further action in Singapore",
-    "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
-    "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-    "published": "2026-12-21T03:38+00:00",
-    "score": 5,
-    "first_seen": "2026-12-21T19:19+00:00"
+    "headline": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
+    "summary": "Len Blavatnik's AI Media Investments will own a 33.3% share of voting power in the media company.",
+    "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+    "published": "2026-12-22T15:46+00:00",
+    "score": 4,
+    "first_seen": "2026-12-22T17:39+00:00"
+  },
+  {
+    "id": "bb5b5535dff8",
+    "source": "TechCrunch",
+    "headline": "Are we in the middle of the next crypto war?",
+    "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+    "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+    "published": "2026-12-22T15:00+00:00",
+    "score": 4,
+    "first_seen": "2026-12-22T17:39+00:00"
   },
   {
     "id": "94ac4f93b603",
@@ -595,7 +675,7 @@
     "headline": "China and EU criticise US move to restrict AI chip exports",
     "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-22T14:04+00:00",
+    "published": "2026-12-22T14:38+00:00",
     "score": 4,
     "first_seen": "2026-12-22T00:36+00:00"
   },
@@ -710,14 +790,44 @@
     "first_seen": "2026-12-21T19:19+00:00"
   },
   {
-    "id": "090094d7cd62",
+    "id": "2fc5174af20c",
     "source": "FT",
-    "headline": "Christmas style under the sun",
-    "summary": "Luxury markets in warmer climates are challenging fashion to rethink its approach to festive dressing",
-    "url": "https://www.ft.com/content/7ceb57e0-041a-4e8f-88df-3a20eda22eec",
-    "published": "2026-12-21T05:00+00:00",
-    "score": 4,
-    "first_seen": "2026-12-21T19:19+00:00"
+    "headline": "Spanish court upholds Andrea Orcel’s Santander payout claim",
+    "summary": "Lender ordered to pay Italian banker €41mn in ruling that concludes seven-year legal battle",
+    "url": "https://www.ft.com/content/fed7d6e2-1430-43e2-ad55-8d33a3ba6c0a?syn-25a6b1a6=1",
+    "published": "2026-12-22T15:08+00:00",
+    "score": 3,
+    "first_seen": "2026-12-22T17:39+00:00"
+  },
+  {
+    "id": "508aebefa251",
+    "source": "BBC",
+    "headline": "Festive 1p supermarket veg sale causes farmer fury",
+    "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+    "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T15:02+00:00",
+    "score": 3,
+    "first_seen": "2026-12-22T17:39+00:00"
+  },
+  {
+    "id": "ac4a81b12381",
+    "source": "CNBC",
+    "headline": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+    "summary": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
+    "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+    "published": "2026-12-22T14:59+00:00",
+    "score": 3,
+    "first_seen": "2026-12-22T09:01+00:00"
+  },
+  {
+    "id": "139dd43c12c9",
+    "source": "The Verge",
+    "headline": "Cheap stuff that doesn’t suck, take 4",
+    "summary": "We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic. While we don’t deliberately seek out cheap stuff here at The Verge, it often finds us because of our various needs and hobbies. Enough time […]",
+    "url": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
+    "published": "2026-12-22T14:44+00:00",
+    "score": 3,
+    "first_seen": "2026-12-22T17:39+00:00"
   },
   {
     "id": "c244b57e84c9",
@@ -728,16 +838,6 @@
     "published": "2026-12-22T11:56+00:00",
     "score": 3,
     "first_seen": "2026-12-22T14:19+00:00"
-  },
-  {
-    "id": "ac4a81b12381",
-    "source": "CNBC",
-    "headline": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-    "summary": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
-    "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-    "published": "2026-12-22T04:04+00:00",
-    "score": 3,
-    "first_seen": "2026-12-22T09:01+00:00"
   },
   {
     "id": "50fbc366eaa0",
@@ -810,14 +910,44 @@
     "first_seen": "2026-12-21T19:19+00:00"
   },
   {
-    "id": "b6036830fc8a",
+    "id": "da3e258522ae",
     "source": "BBC",
-    "headline": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-    "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-    "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-22T14:07+00:00",
+    "headline": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+    "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
+    "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T17:24+00:00",
     "score": 2,
-    "first_seen": "2026-12-22T14:19+00:00"
+    "first_seen": "2026-12-22T17:39+00:00"
+  },
+  {
+    "id": "d141bbc34ad4",
+    "source": "CNBC",
+    "headline": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+    "summary": "The Trump administration restricted access to four refundable tax credits, including the child tax credit and earned income tax credit.",
+    "url": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+    "published": "2026-12-22T17:02+00:00",
+    "score": 2,
+    "first_seen": "2026-12-22T17:39+00:00"
+  },
+  {
+    "id": "0005ae7e395b",
+    "source": "CNBC",
+    "headline": "30-year-old helped grow his father’s Mexican ice pop company into a $2 million-a-year business",
+    "summary": "Eduardo Garcia helped grow Helados La Azteca, a Mexican ice pop company started by his father, into a five-location business that brings in millions of dollars per year.",
+    "url": "https://www.cnbc.com/make-it/2026/12/22/father-and-son-ice-pop-company-brings-in-over-2-million-annually.html",
+    "published": "2026-12-22T16:54+00:00",
+    "score": 2,
+    "first_seen": "2026-12-22T17:39+00:00"
+  },
+  {
+    "id": "b61cd1e1d681",
+    "source": "FT",
+    "headline": "Grid operator likely to need more cash amid electricity strains",
+    "summary": "Neso issues financial warning as cost of country’s strained managing power system soars",
+    "url": "https://www.ft.com/content/fc7767dd-7542-4e63-a154-b8c18dcee5a9?syn-25a6b1a6=1",
+    "published": "2026-12-22T16:13+00:00",
+    "score": 2,
+    "first_seen": "2026-12-22T17:39+00:00"
   },
   {
     "id": "f3b022f01b91",
@@ -960,24 +1090,24 @@
     "first_seen": "2026-12-21T19:19+00:00"
   },
   {
-    "id": "b480e258e4b7",
-    "source": "FT",
-    "headline": "MoD in talks to salvage UK’s £200mn battery facility with drone orders",
-    "summary": "Move to support Coventry hub comes as government aims to shift production of homegrown battery cells away from use in EVs",
-    "url": "https://www.ft.com/content/1c6fe6b7-ab5d-4ce8-82ef-cb3a158e39a1?syn-25a6b1a6=1",
-    "published": "2026-12-21T05:00+00:00",
-    "score": 2,
-    "first_seen": "2026-12-21T19:19+00:00"
+    "id": "13702514411a",
+    "source": "CNBC",
+    "headline": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
+    "summary": "Nike did not give a reason for ending Kevin Durant's deal. Durant attributed the decision to his investment in the Futures Basketball League, a Nike competitor.",
+    "url": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
+    "published": "2026-12-22T17:03+00:00",
+    "score": 1,
+    "first_seen": "2026-12-22T17:39+00:00"
   },
   {
-    "id": "e0906dde6a37",
-    "source": "FT",
-    "headline": "Act now to avoid an AI sudden stop to the economy",
-    "summary": "There are as yet no credible ‘circuit breakers’ ready to deploy if crisis management becomes necessary",
-    "url": "https://www.ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9?syn-25a6b1a6=1",
-    "published": "2026-12-21T05:00+00:00",
-    "score": 2,
-    "first_seen": "2026-12-21T19:19+00:00"
+    "id": "ca4d8b62436b",
+    "source": "TechCrunch",
+    "headline": "FTC sues Roblox for allegedly deceiving parents about child safety",
+    "summary": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
+    "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+    "published": "2026-12-22T16:36+00:00",
+    "score": 1,
+    "first_seen": "2026-12-22T17:39+00:00"
   },
   {
     "id": "040fc71a7766",
@@ -1140,22 +1270,62 @@
     "first_seen": "2026-12-21T19:19+00:00"
   },
   {
-    "id": "8cbf1734bb23",
-    "source": "FT",
-    "headline": "Influencers under pressure to attract older fans ahead of UK social media ban",
-    "summary": "Content creators’ incomes are likely to be hit when new rules blocking under-16s come into force",
-    "url": "https://www.ft.com/content/f995e02f-9c65-4cf4-b52c-24e92d183c83",
-    "published": "2026-12-21T05:00+00:00",
-    "score": 1,
-    "first_seen": "2026-12-21T19:19+00:00"
+    "id": "a92018f00087",
+    "source": "CNBC",
+    "headline": "Nvidia credit rating cut by S&P because of ‘potential export-control violations’ and ‘executive oversight’",
+    "summary": "\"NVIDIA's business and financial fundamentals remain strong but potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said in the report.",
+    "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+    "published": "2026-12-22T17:24+00:00",
+    "score": 0,
+    "first_seen": "2026-12-22T17:39+00:00"
+  },
+  {
+    "id": "761f9a4335bf",
+    "source": "CNBC",
+    "headline": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+    "summary": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
+    "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+    "published": "2026-12-22T16:46+00:00",
+    "score": 0,
+    "first_seen": "2026-12-22T17:39+00:00"
+  },
+  {
+    "id": "b2c6af96c787",
+    "source": "BBC",
+    "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+    "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+    "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T15:18+00:00",
+    "score": 0,
+    "first_seen": "2026-12-22T17:39+00:00"
+  },
+  {
+    "id": "7a618cea468d",
+    "source": "The Guardian",
+    "headline": "First trailer for The Legend of Zelda movie released",
+    "summary": "The initial trailer for the new live-action adaptation of much-loved video game series confirms Uli Latukefu will play Ganondorf The first trailer for Sony and Columbia Pictures’ adaptation of Nintendo’s The Legend of Zelda was broadcast today in a live stream, introduced by the games’ creator, Shigeru Miyamoto. Starring Benjamin Evan Ainsworth as a young-looking Link and Bo Bragason as Princess Z",
+    "url": "https://www.theguardian.com/games/2026/dec/22/first-trailer-for-the-legend-of-zelda-movie-released",
+    "published": "2026-12-22T15:02+00:00",
+    "score": 0,
+    "first_seen": "2026-12-22T17:39+00:00"
   },
   {
     "id": "67dc47954c5b",
     "source": "The Verge",
     "headline": "Hyrule comes to life in the first Legend of Zelda movie trailer",
-    "summary": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: today the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and the […]",
+    "summary": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and the […]",
     "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
     "published": "2026-12-22T14:09+00:00",
+    "score": 0,
+    "first_seen": "2026-12-22T14:19+00:00"
+  },
+  {
+    "id": "51c6ab65aca7",
+    "source": "The Verge",
+    "headline": "Xbox is down, stopping users from signing in and playing games",
+    "summary": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting users globally. \"We're aware some players may be having trouble with […]",
+    "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+    "published": "2026-12-22T13:07+00:00",
     "score": 0,
     "first_seen": "2026-12-22T14:19+00:00"
   },
@@ -1270,54 +1440,14 @@
     "first_seen": "2026-12-21T19:19+00:00"
   },
   {
-    "id": "fe906aadae8e",
-    "source": "BBC",
-    "headline": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
-    "summary": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
-    "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-21T05:29+00:00",
-    "score": 0,
-    "first_seen": "2026-12-21T19:19+00:00"
-  },
-  {
-    "id": "4779fcb48a9e",
-    "source": "BBC",
-    "headline": "China detains 60 people in diseased pork scandal",
-    "summary": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
-    "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-21T05:06+00:00",
-    "score": 0,
-    "first_seen": "2026-12-21T19:19+00:00"
-  },
-  {
-    "id": "1d82a5cf9dbe",
-    "source": "BBC",
-    "headline": "Thai police launch trafficking probe as 240 foreigners found on islands",
-    "summary": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
-    "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-21T04:56+00:00",
-    "score": 0,
-    "first_seen": "2026-12-21T19:19+00:00"
-  },
-  {
-    "id": "3519db96542d",
-    "source": "FT",
-    "headline": "Singapore auctions Hermès handbags, jewellery and supercars seized from money launderers",
-    "summary": "More than 200 properties, dozens of cars and cash recovered from international gang that funnelled $2.3bn through city-state",
-    "url": "https://www.ft.com/content/9e4a959c-3067-44ae-a41c-13abfbbbb9a0?syn-25a6b1a6=1",
-    "published": "2026-12-21T03:31+00:00",
-    "score": 0,
-    "first_seen": "2026-12-21T19:19+00:00"
-  },
-  {
-    "id": "062ede49f815",
-    "source": "BBC",
-    "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-    "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-    "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-21T03:20+00:00",
-    "score": 0,
-    "first_seen": "2026-12-21T19:19+00:00"
+    "id": "d06ce4079344",
+    "source": "TechCrunch",
+    "headline": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+    "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+    "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+    "published": "2026-12-22T15:45+00:00",
+    "score": -1,
+    "first_seen": "2026-12-22T17:39+00:00"
   },
   {
     "id": "4f1781f0ccba",
@@ -1378,6 +1508,16 @@
     "published": "2026-12-21T07:25+00:00",
     "score": -1,
     "first_seen": "2026-12-21T19:19+00:00"
+  },
+  {
+    "id": "b460ca1da0d5",
+    "source": "CNBC",
+    "headline": "Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation",
+    "summary": "Congress passed a bill to tighten chip export controls. Limits on chipmaking tools could spur China to retaliate beyond tech in 2027.",
+    "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+    "published": "2026-12-22T17:36+00:00",
+    "score": -2,
+    "first_seen": "2026-12-22T17:39+00:00"
   },
   {
     "id": "f484db650355",
@@ -1450,26 +1590,6 @@
     "first_seen": "2026-12-21T19:19+00:00"
   },
   {
-    "id": "63bb5ea7c63c",
-    "source": "FT",
-    "headline": "Abramovich helped Kremlin build sanctions-busting network, say insiders",
-    "summary": "Oligarch and former owner of Chelsea FC played crucial role in rise of A7, a money-laundering enterprise that is Russia’s main foreign payments channel",
-    "url": "https://www.ft.com/content/81145e9f-60c9-48e9-9015-5d350969cbbc?syn-25a6b1a6=1",
-    "published": "2026-12-21T05:00+00:00",
-    "score": -2,
-    "first_seen": "2026-12-21T19:19+00:00"
-  },
-  {
-    "id": "51c6ab65aca7",
-    "source": "The Verge",
-    "headline": "Xbox is down, stopping users from signing in and playing games",
-    "summary": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting users globally. According to Xbox's most recent update, engineers are currently […]",
-    "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-    "published": "2026-12-22T13:07+00:00",
-    "score": -3,
-    "first_seen": "2026-12-22T14:19+00:00"
-  },
-  {
     "id": "9b5734e94614",
     "source": "BBC",
     "headline": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
@@ -1498,6 +1618,16 @@
     "published": "2026-12-22T10:00+00:00",
     "score": -3,
     "first_seen": "2026-12-22T14:19+00:00"
+  },
+  {
+    "id": "eb18a2f9b7d8",
+    "source": "FT",
+    "headline": "Consumers cut savings to spend on cars and computers",
+    "summary": "",
+    "url": "https://www.ft.com/content/aa4fef74-3f1b-4d76-b2ba-b9b99f574492?syn-25a6b1a6=1",
+    "published": "2026-12-22T08:20+00:00",
+    "score": -3,
+    "first_seen": "2026-12-22T17:39+00:00"
   },
   {
     "id": "945401394558",
@@ -1550,12 +1680,22 @@
     "first_seen": "2026-12-21T19:19+00:00"
   },
   {
+    "id": "9085bec2ae90",
+    "source": "TechCrunch",
+    "headline": "Uber and WeRide expand self-driving vehicle partnership to London",
+    "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
+    "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+    "published": "2026-12-22T17:21+00:00",
+    "score": -4,
+    "first_seen": "2026-12-22T17:39+00:00"
+  },
+  {
     "id": "33fa2bed941a",
     "source": "CNBC",
     "headline": "Christmas tree indicator points to cautious consumer spending",
     "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
     "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-    "published": "2026-12-22T13:02+00:00",
+    "published": "2026-12-22T15:27+00:00",
     "score": -4,
     "first_seen": "2026-12-21T19:19+00:00"
   },
@@ -1620,24 +1760,54 @@
     "first_seen": "2026-12-21T19:19+00:00"
   },
   {
-    "id": "37462a42a1dc",
+    "id": "32aa3718b606",
     "source": "BBC",
-    "headline": "Many at Stanford want to know why a student charged with rape returned to class",
-    "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
-    "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-21T02:48+00:00",
-    "score": -4,
-    "first_seen": "2026-12-21T19:19+00:00"
+    "headline": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+    "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+    "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T17:38+00:00",
+    "score": -5,
+    "first_seen": "2026-12-22T14:19+00:00"
+  },
+  {
+    "id": "5e52510a4d42",
+    "source": "CNBC",
+    "headline": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
+    "summary": "Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience and long-term preparation.",
+    "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+    "published": "2026-12-22T17:22+00:00",
+    "score": -5,
+    "first_seen": "2026-12-22T09:01+00:00"
   },
   {
     "id": "2211e9137ef7",
     "source": "BBC",
-    "headline": "Major Xbox outage stops some gamers from logging in and playing games",
+    "headline": "Major Xbox outage resolved after gamers were unable to log in and play games",
     "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
     "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-22T12:44+00:00",
+    "published": "2026-12-22T17:21+00:00",
     "score": -5,
     "first_seen": "2026-12-22T14:19+00:00"
+  },
+  {
+    "id": "7d0e09c06d78",
+    "source": "BBC",
+    "headline": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+    "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+    "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T16:41+00:00",
+    "score": -5,
+    "first_seen": "2026-12-22T17:39+00:00"
+  },
+  {
+    "id": "9ec785bfe159",
+    "source": "FT",
+    "headline": "Chile files criminal complaint against Anglo staff over water pollution crisis",
+    "summary": "Spills from Los Bronces mine have stirred public anger in the capital city of the world’s largest copper producer",
+    "url": "https://www.ft.com/content/5d6399e7-f6b4-470f-8e94-94e1d90380b3?syn-25a6b1a6=1",
+    "published": "2026-12-22T16:19+00:00",
+    "score": -5,
+    "first_seen": "2026-12-22T17:39+00:00"
   },
   {
     "id": "a087c1da312d",
@@ -1648,26 +1818,6 @@
     "published": "2026-12-22T11:44+00:00",
     "score": -5,
     "first_seen": "2026-12-22T14:19+00:00"
-  },
-  {
-    "id": "32aa3718b606",
-    "source": "BBC",
-    "headline": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-    "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-    "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-22T11:40+00:00",
-    "score": -5,
-    "first_seen": "2026-12-22T14:19+00:00"
-  },
-  {
-    "id": "5e52510a4d42",
-    "source": "CNBC",
-    "headline": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
-    "summary": "Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience, and long-term preparation.",
-    "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
-    "published": "2026-12-22T09:23+00:00",
-    "score": -5,
-    "first_seen": "2026-12-22T09:01+00:00"
   },
   {
     "id": "3a4d8d9e6473",
@@ -1690,16 +1840,6 @@
     "first_seen": "2026-12-22T09:01+00:00"
   },
   {
-    "id": "9d9afea1361d",
-    "source": "FT",
-    "headline": "Why we need more negative space in our lives",
-    "summary": "Choosing intentional emptiness over multitasking can give shape to otherwise overly busy days",
-    "url": "https://www.ft.com/content/e2937bb8-d420-4d01-9fd6-b000006926cc?syn-25a6b1a6=1",
-    "published": "2026-12-22T05:00+00:00",
-    "score": -5,
-    "first_seen": "2026-12-22T09:01+00:00"
-  },
-  {
     "id": "9d3bf2c5124a",
     "source": "FT",
     "headline": "Winter Wonderland is lost in translation",
@@ -1715,6 +1855,16 @@
     "headline": "Year in a word: Maxxing",
     "summary": "We live in an age of relentless optimisation",
     "url": "https://www.ft.com/content/d8b55a34-4a6b-4fa2-bda4-a8205f1fb9be?syn-25a6b1a6=1",
+    "published": "2026-12-22T05:00+00:00",
+    "score": -5,
+    "first_seen": "2026-12-22T09:01+00:00"
+  },
+  {
+    "id": "9d9afea1361d",
+    "source": "FT",
+    "headline": "Why we need more negative space in our lives",
+    "summary": "Choosing intentional emptiness over multitasking can give shape to otherwise overly busy days",
+    "url": "https://www.ft.com/content/e2937bb8-d420-4d01-9fd6-b000006926cc?syn-25a6b1a6=1",
     "published": "2026-12-22T05:00+00:00",
     "score": -5,
     "first_seen": "2026-12-22T09:01+00:00"
@@ -1840,34 +1990,14 @@
     "first_seen": "2026-12-21T19:19+00:00"
   },
   {
-    "id": "4c306716386b",
+    "id": "fecfb8976848",
     "source": "FT",
-    "headline": "The perils of not being a superpower",
-    "summary": "Force, not argument, counts in today’s opaque G2 world",
-    "url": "https://www.ft.com/content/89f2b611-a420-43ae-9972-32396f5e834e?syn-25a6b1a6=1",
-    "published": "2026-12-21T05:00+00:00",
-    "score": -5,
-    "first_seen": "2026-12-21T19:19+00:00"
-  },
-  {
-    "id": "e813bf366661",
-    "source": "FT",
-    "headline": "One-share-one-vote is a luxury EU airlines can’t easily afford",
-    "summary": "Limiting who can provide capital raises the industry’s costs at a time when business is already tough",
-    "url": "https://www.ft.com/content/347c47dd-63f1-4bab-bee3-36730f9a55a6?syn-25a6b1a6=1",
-    "published": "2026-12-21T05:00+00:00",
-    "score": -5,
-    "first_seen": "2026-12-21T19:19+00:00"
-  },
-  {
-    "id": "8481b3d3b8da",
-    "source": "FT",
-    "headline": "Sports venture founded by Woods and McIlroy hits $1.2bn valuation",
-    "summary": "TMRW Sports closes fresh funding round as it pushes new-format golf and American football leagues",
-    "url": "https://www.ft.com/content/1b3dd071-ba29-4c85-953f-14eb67cf6485?syn-25a6b1a6=1",
-    "published": "2026-12-21T05:00+00:00",
-    "score": -8,
-    "first_seen": "2026-12-21T19:19+00:00"
+    "headline": "The twilight of a secretary-general — and the UN?",
+    "summary": "A dire failure of the succession process to lead the world body has highlighted its weakness",
+    "url": "https://www.ft.com/content/fb80eca0-df0d-4c52-9c37-a49ae3ea37ab?syn-25a6b1a6=1",
+    "published": "2026-12-22T14:05+00:00",
+    "score": -6,
+    "first_seen": "2026-12-22T17:39+00:00"
   },
   {
     "id": "e2df44b4c3cb",
@@ -1938,6 +2068,26 @@
     "published": "2026-12-21T10:40+00:00",
     "score": -12,
     "first_seen": "2026-12-21T19:19+00:00"
+  },
+  {
+    "id": "f12cc8b76ba9",
+    "source": "BBC",
+    "headline": "Six members of Maradona's medical team guilty of contributing to his death",
+    "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+    "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-22T16:48+00:00",
+    "score": -13,
+    "first_seen": "2026-12-22T17:39+00:00"
+  },
+  {
+    "id": "8100670d07e3",
+    "source": "TechCrunch",
+    "headline": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "published": "2026-12-22T16:41+00:00",
+    "score": -13,
+    "first_seen": "2026-12-22T17:39+00:00"
   },
   {
     "id": "056e465b9546",
