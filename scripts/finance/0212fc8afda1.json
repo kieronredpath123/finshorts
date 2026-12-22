@@ -1,0 +1,633 @@
+{
+  "id": "0212fc8afda1",
+  "source": "The Guardian",
+  "headline": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+  "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+  "format": "newsglobe",
+  "title_card": "Will Trump sign the chip ban China is threatening over?",
+  "hook_type": "name_number",
+  "analysis_type": "prediction",
+  "script": "Donald Trump just got rebuked, three hundred and thirty-one to nil. And Beijing is already promising to hit back. On Monday the House voted to choke off China's access to advanced AI chips. Not one member voted against. Three bills are now heading for Trump's desk. What lit the fuse? A massive security scandal at Nvidia. Then China answered. Its Commerce Ministry warned of countermeasures if America presses ahead. Two Chinese chipmakers were called in to report their stocks of key equipment. That's what you do before a siege. Even Brussels criticised the bill, and Europe is already feeling it. ASML, the Dutch firm that builds chipmaking machines, fell three percent. It says the law could worsen chip shortages. Now bring that home. Fewer chips could mean dearer phones, laptops and cars. In twenty twenty-one, missing chips stopped car factories. And your pension? A global tracker is stuffed with chip companies. So does he sign? I think he does, within weeks. A veto looks pointless when nobody voted no. Then I'd expect Beijing to squeeze rare earths, the metals it dominates. It pulled that lever in twenty twenty-five. If all we get is angry statements, I got this wrong. Honestly, the vote isn't the scary part. The reply is. So in Trump's chair, would you sign it, or protect the China truce?",
+  "intro": {
+    "top": "Donald Trump",
+    "big": [
+      [
+        "331-0",
+        "red"
+      ],
+      [
+        "REBUKE",
+        "white"
+      ]
+    ],
+    "sub": "Congress votes on China's chips",
+    "face": "Donald Trump",
+    "face_label": "His move next"
+  },
+  "beats": [
+    {
+      "cam": [
+        -95,
+        38,
+        1.7
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "flag:us"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            -77.04,
+            38.9
+          ],
+          "label": "Washington",
+          "side": "left"
+        }
+      ],
+      "flags": [
+        "us"
+      ],
+      "face": "Donald Trump"
+    },
+    {
+      "at": "Beijing",
+      "cam": [
+        110,
+        36,
+        2.2
+      ],
+      "areas": [
+        {
+          "name": "China",
+          "fill": "flag:cn"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            116.4,
+            39.9
+          ],
+          "label": "Beijing"
+        }
+      ],
+      "flags": [
+        "us",
+        "cn"
+      ],
+      "card": {
+        "source": "BBC",
+        "date": "21 Dec 2026",
+        "headline": "China vows measures against US laws to restrict AI chip exports",
+        "number": "CHINA",
+        "number_sub": "vows measures"
+      }
+    },
+    {
+      "at": "House",
+      "cam": [
+        -77,
+        39,
+        5
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "flag:us"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            -77.04,
+            38.9
+          ],
+          "label": "US House",
+          "sub": "Washington"
+        }
+      ],
+      "flags": [
+        "us"
+      ],
+      "card": {
+        "source": "The Guardian",
+        "date": "21 Dec 2026",
+        "headline": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+        "number": "331-0",
+        "number_sub": "House vote on Monday"
+      }
+    },
+    {
+      "at": "desk.",
+      "cam": [
+        -77,
+        39,
+        5
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "flag:us"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            -77.04,
+            38.9
+          ],
+          "label": "White House",
+          "sub": "Three bills incoming"
+        }
+      ],
+      "flags": [
+        "us"
+      ],
+      "card": {
+        "source": "The Guardian",
+        "date": "21 Dec 2026",
+        "headline": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+        "photo": "Donald Trump",
+        "label": "Donald Trump"
+      }
+    },
+    {
+      "at": "Nvidia.",
+      "cam": [
+        -120,
+        37.3,
+        6
+      ],
+      "areas": [
+        {
+          "name": "California",
+          "fill": "blue"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            -121.96,
+            37.37
+          ],
+          "label": "Nvidia HQ",
+          "sub": "Santa Clara"
+        }
+      ],
+      "flags": [
+        "us"
+      ],
+      "card": {
+        "source": "The Verge",
+        "date": "21 Dec 2026",
+        "headline": "Nvidia scandal propels Congress to crack down on chip exports",
+        "logo": "Nvidia"
+      }
+    },
+    {
+      "at": "Commerce",
+      "cam": [
+        112,
+        37,
+        2.6
+      ],
+      "areas": [
+        {
+          "name": "China",
+          "fill": "flag:cn"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            116.4,
+            39.9
+          ],
+          "label": "Commerce Ministry",
+          "sub": "Beijing"
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            116.4,
+            39.9
+          ],
+          "to": [
+            -77.04,
+            38.9
+          ]
+        }
+      ],
+      "flags": [
+        "cn",
+        "us"
+      ],
+      "card": {
+        "source": "BBC",
+        "date": "21 Dec 2026",
+        "headline": "China vows measures against US laws to restrict AI chip exports",
+        "number": "WARNING",
+        "number_sub": "of countermeasures"
+      }
+    },
+    {
+      "at": "chipmakers",
+      "cam": [
+        115,
+        34,
+        3.2
+      ],
+      "areas": [
+        {
+          "name": "China",
+          "fill": "flag:cn"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            117.28,
+            31.86
+          ],
+          "label": "CXMT",
+          "sub": "Hefei"
+        },
+        {
+          "ll": [
+            114.3,
+            30.6
+          ],
+          "label": "YMTC",
+          "sub": "Wuhan",
+          "side": "left"
+        }
+      ],
+      "flags": [
+        "cn"
+      ],
+      "card": {
+        "source": "FT",
+        "date": "22 Dec 2026",
+        "headline": "China summons its chipmakers over threat from new US controls",
+        "number": "SUMMONED",
+        "number_sub": "CXMT and YMTC"
+      }
+    },
+    {
+      "at": "Brussels",
+      "cam": [
+        6,
+        50,
+        4
+      ],
+      "areas": [
+        {
+          "name": "Belgium",
+          "fill": "blue"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            4.35,
+            50.85
+          ],
+          "label": "Brussels",
+          "sub": "European Commission",
+          "side": "left"
+        }
+      ],
+      "flags": [
+        "us"
+      ]
+    },
+    {
+      "at": "ASML,",
+      "cam": [
+        5.4,
+        51.8,
+        7
+      ],
+      "areas": [
+        {
+          "name": "Netherlands",
+          "fill": "gold"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            5.4,
+            51.42
+          ],
+          "label": "ASML HQ",
+          "sub": "Veldhoven"
+        }
+      ],
+      "card": {
+        "source": "CNBC",
+        "date": "22 Dec 2026",
+        "headline": "ASML shares fall 3% after House passes bill tightening AI export controls",
+        "logo": "ASML"
+      }
+    },
+    {
+      "at": "three",
+      "cam": [
+        5.4,
+        51.8,
+        7
+      ],
+      "areas": [
+        {
+          "name": "Netherlands",
+          "fill": "gold"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            5.4,
+            51.42
+          ],
+          "label": "ASML HQ",
+          "sub": "Veldhoven"
+        }
+      ],
+      "card": {
+        "source": "CNBC",
+        "date": "22 Dec 2026",
+        "headline": "ASML shares fall 3% after House passes bill tightening AI export controls",
+        "number": "-3%",
+        "number_sub": "ASML shares"
+      }
+    },
+    {
+      "at": "phones,",
+      "cam": [
+        -2,
+        53,
+        3.4
+      ],
+      "areas": [
+        {
+          "name": "United Kingdom",
+          "fill": "flag:uk"
+        },
+        {
+          "name": "Netherlands",
+          "fill": "gold"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            -0.13,
+            51.5
+          ],
+          "label": "Your next phone",
+          "side": "left"
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            5.4,
+            51.42
+          ],
+          "to": [
+            -0.13,
+            51.5
+          ]
+        }
+      ],
+      "flags": [
+        "uk"
+      ],
+      "view": "Fewer chips, dearer phones and cars."
+    },
+    {
+      "at": "pension?",
+      "cam": [
+        -2,
+        54,
+        4
+      ],
+      "areas": [
+        {
+          "name": "United Kingdom",
+          "fill": "flag:uk"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            -0.13,
+            51.5
+          ],
+          "label": "Your pension"
+        }
+      ],
+      "flags": [
+        "uk"
+      ],
+      "view": "Your tracker is stuffed with chips."
+    },
+    {
+      "at": "weeks.",
+      "cam": [
+        -90,
+        39,
+        2.2
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "flag:us"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            -77.04,
+            38.9
+          ],
+          "label": "Washington",
+          "side": "left"
+        }
+      ],
+      "flags": [
+        "us"
+      ],
+      "view": "My call: Trump signs it."
+    },
+    {
+      "at": "rare",
+      "cam": [
+        109.9,
+        38,
+        3
+      ],
+      "areas": [
+        {
+          "name": "China",
+          "fill": "flag:cn"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            109.97,
+            41.78
+          ],
+          "label": "Bayan Obo",
+          "sub": "Rare earth mine"
+        }
+      ],
+      "flags": [
+        "cn"
+      ],
+      "view": "Then China squeezes rare earths."
+    },
+    {
+      "at": "scary",
+      "cam": [
+        180,
+        55,
+        1.3
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "flag:us"
+        },
+        {
+          "name": "China",
+          "fill": "flag:cn"
+        }
+      ],
+      "arcs": [
+        {
+          "from": [
+            116.4,
+            39.9
+          ],
+          "to": [
+            -77.04,
+            38.9
+          ]
+        }
+      ],
+      "flags": [
+        "cn",
+        "us"
+      ],
+      "view": "The vote isn't scary. The reply is."
+    },
+    {
+      "at": "chair,",
+      "cam": [
+        -95,
+        38,
+        1.7
+      ],
+      "areas": [
+        {
+          "name": "United States of America",
+          "fill": "flag:us"
+        }
+      ],
+      "pins": [
+        {
+          "ll": [
+            -77.04,
+            38.9
+          ],
+          "label": "Washington",
+          "side": "left"
+        }
+      ],
+      "flags": [
+        "us",
+        "cn"
+      ],
+      "face": "Donald Trump",
+      "question": "Sign it, or protect the truce?"
+    }
+  ],
+  "figures_source": [
+    "The Verge, 21 Dec 2026: three chip export control bills sent to Trump's desk; House voted 331-0 on Monday. https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "BBC, 22 Dec 2026: China and the European Commission criticised the bill; Commerce Ministry warned of countermeasures. https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+    "CNBC, 22 Dec 2026: ASML shares fall 3%; ASML says it could worsen chip shortages. https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+    "FT, 22 Dec 2026: China summons CXMT and YMTC to report on stocks of key chipmaking equipment. https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2"
+  ],
+  "punch": [
+    {
+      "at": "siege.",
+      "text": "SIEGE MODE"
+    },
+    {
+      "at": "pointless",
+      "text": "POINTLESS"
+    }
+  ],
+  "visuals": [
+    {
+      "q": "Donald Trump",
+      "type": "gov",
+      "at": "Trump"
+    },
+    {
+      "q": "Beijing skyline",
+      "type": "place",
+      "at": "Beijing"
+    },
+    {
+      "q": "United States Capitol",
+      "type": "gov",
+      "at": "House"
+    },
+    {
+      "q": "Nvidia headquarters",
+      "type": "entity",
+      "at": "Nvidia."
+    },
+    {
+      "q": "silicon wafer",
+      "type": "thing",
+      "at": "chipmakers"
+    },
+    {
+      "q": "ASML",
+      "type": "entity",
+      "at": "ASML,"
+    },
+    {
+      "q": "car factory line",
+      "type": "thing",
+      "at": "factories."
+    },
+    {
+      "q": "rare earth ore",
+      "type": "thing",
+      "at": "rare"
+    }
+  ],
+  "yt_title": "Trump rebuked 331-0. Now China is threatening to hit back",
+  "caption": "Trump China chip ban: Congress voted 331-0 and Beijing is warning of countermeasures. Your phone and your pension are both in the way",
+  "description": "The House voted 331-0 to cut China off from advanced AI chips, and Beijing says it'll respond.\nI reckon Trump signs it and rare earths are where China bites back. Would you sign it, or keep the truce alive?",
+  "hashtags": [
+    "trump",
+    "china",
+    "chipban",
+    "asml",
+    "congress",
+    "ai",
+    "worldnews",
+    "breakingnews"
+  ]
+}
