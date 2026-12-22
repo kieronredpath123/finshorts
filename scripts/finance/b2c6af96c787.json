@@ -1,0 +1,534 @@
+{
+ "id": "b2c6af96c787",
+ "source": "BBC",
+ "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+ "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "title_card": "Why should Putin worry about Ukraine's new missile?",
+ "hook_type": "question",
+ "analysis_type": "history",
+ "script": "Why should Vladimir Putin worry about this new missile? Because Ukraine says it built this one itself. And the reason that matters goes back more than thirty years. Kyiv says it has successfully launched a new homemade ballistic missile. It lands right before the first Christmas ceasefire. Instead of winding down, both sides are hitting bridges harder. Ukraine says its strikes halted trains on Putin's Crimean Bridge. Now rewind. In Soviet times, some of Moscow's most feared missiles were built in Dnipro. That's a Ukrainian city. Then in nineteen ninety-four, Ukraine agreed to give up its nuclear weapons. In return, Russia promised to respect its borders. You know how that went. Since the invasion, Kyiv has leaned on borrowed missiles. Borrowed missiles come with rules. Washington and London had a say in where they landed. A homemade one needs nobody's permission. I think that's what stings Moscow most. But one launch isn't a stockpile. Factories need cash, parts and time. That's where you come in. British and European taxes already help fund Ukraine's defence. And if these ever reach Russian oil sites, your petrol gets dearer too. My bet? Both sides use the ceasefire to restock, and Kyiv shows off more launches by spring. If it goes quiet instead, scrap that theory. So does this missile end the war sooner, or drag it out?",
+ "yt_title": "Putin has a new problem: Ukraine built its own missile",
+ "caption": "Ukraine new ballistic missile launched just before the Christmas ceasefire with Russia. Here's why homemade changes things for Putin",
+ "description": "Ukraine says it has launched its own ballistic missile, right as both sides hammer each other's bridges before the Christmas ceasefire.\nBorrowed missiles come with rules. Homemade ones don't. Does this end the war sooner or drag it out?",
+ "hashtags": [
+  "putin",
+  "ukraine",
+  "russia",
+  "ballisticmissile",
+  "ceasefire",
+  "ukrainewar",
+  "worldnews",
+  "breakingnews"
+ ],
+ "intro": {
+  "top": "Vladimir Putin",
+  "big": [
+   [
+    "NEW",
+    "white"
+   ],
+   [
+    "MISSILE",
+    "red"
+   ]
+  ],
+  "sub": "Ukraine says it built its own",
+  "face": "Vladimir Putin",
+  "face_label": "Russia's president"
+ },
+ "punch": [
+  {
+   "at": "rewind.",
+   "text": "REWIND"
+  },
+  {
+   "at": "permission.",
+   "text": "NO PERMISSION"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Vladimir Putin official portrait",
+   "type": "person",
+   "at": "Putin"
+  },
+  {
+   "q": "Volodymyr Zelenskyy official portrait",
+   "type": "person",
+   "at": "Kyiv"
+  },
+  {
+   "q": "Crimean Bridge",
+   "type": "place",
+   "at": "Bridge."
+  },
+  {
+   "q": "Dnipro city Ukraine",
+   "type": "place",
+   "at": "Dnipro."
+  },
+  {
+   "q": "Kremlin Moscow",
+   "type": "place",
+   "at": "Russia"
+  },
+  {
+   "q": "petrol pump",
+   "type": "thing",
+   "at": "petrol"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    36,
+    52,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "Ukraine",
+   "cam": [
+    31.5,
+    48.8,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Ukraine",
+     "sub": "Says it built its own"
+    }
+   ]
+  },
+  {
+   "at": "successfully",
+   "cam": [
+    31.5,
+    48.8,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "22 Dec 2026",
+    "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+    "photo": "Volodymyr Zelenskyy",
+    "label": "New homemade missile"
+   }
+  },
+  {
+   "at": "ceasefire.",
+   "cam": [
+    36,
+    52,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      30.52,
+      50.45
+     ],
+     "to": [
+      37.62,
+      55.75
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "side": "left"
+    },
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Moscow"
+    }
+   ]
+  },
+  {
+   "at": "halted",
+   "cam": [
+    36,
+    45.6,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "face": "Vladimir Putin",
+   "pins": [
+    {
+     "ll": [
+      36.5,
+      45.3
+     ],
+     "label": "Crimean Bridge",
+     "sub": "Trains stopped"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "21 Dec 2026",
+    "headline": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+    "number": "HALTED",
+    "number_sub": "trains, says Ukraine",
+    "label": "The bridge"
+   }
+  },
+  {
+   "at": "Soviet",
+   "cam": [
+    35,
+    48.5,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      35.05,
+      48.46
+     ],
+     "label": "Dnipro",
+     "sub": "Soviet missile city"
+    }
+   ]
+  },
+  {
+   "at": "ninety-four,",
+   "cam": [
+    36,
+    52,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Ukraine, 1994",
+     "sub": "Gives up its nukes",
+     "side": "left"
+    },
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Russia, 1994",
+     "sub": "Promises to respect borders"
+    }
+   ]
+  },
+  {
+   "at": "borrowed",
+   "cam": [
+    -20,
+    48,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    },
+    {
+     "from": [
+      -0.13,
+      51.5
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "London",
+     "side": "left"
+    },
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv"
+    }
+   ]
+  },
+  {
+   "at": "nobody's",
+   "cam": [
+    33,
+    49.5,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "view": "Homemade means no permission slip."
+  },
+  {
+   "at": "stockpile.",
+   "cam": [
+    31.5,
+    48.8,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "view": "One launch isn't a stockpile."
+  },
+  {
+   "at": "British",
+   "cam": [
+    12,
+    51,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "uk",
+    "ua"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.13,
+      51.5
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "Your taxes",
+     "sub": "Help fund the defence",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "petrol",
+   "cam": [
+    -2.5,
+    53.5,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "Your petrol",
+     "sub": "Dearer if oil sites are hit"
+    }
+   ]
+  },
+  {
+   "at": "bet?",
+   "cam": [
+    36,
+    52,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "face": "Vladimir Putin",
+   "view": "A ceasefire is time to restock."
+  },
+  {
+   "at": "So",
+   "cam": [
+    36,
+    52,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "question": "Ends the war sooner, or drags it out?"
+  }
+ ]
+}
