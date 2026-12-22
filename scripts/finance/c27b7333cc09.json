@@ -1,0 +1,595 @@
+{
+ "id": "c27b7333cc09",
+ "source": "BBC",
+ "headline": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
+ "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
+ "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "title_card": "Why is Trump's library getting the Red Cross HQ so cheap?",
+ "hook_type": "name_number",
+ "analysis_type": "scale",
+ "script": "Donald Trump's library foundation is reportedly buying the Red Cross headquarters. The price? About a quarter of what it's worth. And a law from nineteen thirteen could explain the discount, or kill the deal. The building sits in Washington, a short walk from the White House. The reported price is twenty-five million dollars. It was assessed at over a hundred million. The Red Cross says there's no legal basis for a sale. The government agency selling it says it followed every law. Democrats have vowed to block it. Seventy-five million, shared across America, is about twenty-two cents each. You'd lose more down the sofa. But price isn't just about size. Back in nineteen thirteen, Congress made this the Red Cross's permanent home. The agency says that law still applies. Picture buying a house with a tenant you can never move out. You'd want a discount too. Here's my problem with that. When public property goes cheap, taxpayers cover the difference. That's true in Washington, and it's true of your council. An open auction would settle the argument overnight. Without one, nobody can prove the price was fair. My bet is this lands in court before the money moves. If it closes quietly within ninety days, I'm wrong. So is it a bargain, or a fair price for a building you can't empty?",
+ "intro": {
+  "top": "Donald Trump's library",
+  "big": [
+   [
+    "1/4",
+    "red"
+   ],
+   [
+    "PRICE",
+    "white"
+   ]
+  ],
+  "sub": "The Red Cross HQ deal",
+  "face": "Donald Trump",
+  "face_label": "His foundation, reportedly"
+ },
+ "beats": [
+  {
+   "cam": [
+    -95,
+    38,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.894
+     ],
+     "label": "Red Cross HQ",
+     "sub": "Washington",
+     "side": "left"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "price?",
+   "cam": [
+    -77.04,
+    38.9,
+    5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.894
+     ],
+     "label": "Red Cross HQ",
+     "sub": "Washington"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "22 Dec 2026",
+    "headline": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
+    "number": "1/4",
+    "number_sub": "of its value, reportedly",
+    "label": "The price"
+   }
+  },
+  {
+   "at": "law",
+   "cam": [
+    -77.04,
+    38.9,
+    5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.894
+     ],
+     "label": "Red Cross HQ",
+     "sub": "Washington"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "One old law could decide this."
+  },
+  {
+   "at": "Washington,",
+   "cam": [
+    -77.04,
+    38.9,
+    11
+   ],
+   "areas": [
+    {
+     "name": "District of Columbia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.894
+     ],
+     "label": "Red Cross HQ",
+     "sub": "Washington"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "NBC Washington",
+    "date": "22 Dec 2026",
+    "headline": "Red Cross says it will meet with White House after report its headquarters will be sold",
+    "photo": "Donald Trump",
+    "label": "Library foundation"
+   }
+  },
+  {
+   "at": "twenty-five",
+   "cam": [
+    -77.04,
+    38.9,
+    11
+   ],
+   "areas": [
+    {
+     "name": "District of Columbia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.894
+     ],
+     "label": "Red Cross HQ",
+     "sub": "Washington"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "NBC Washington",
+    "date": "22 Dec 2026",
+    "headline": "Red Cross says it will meet with White House after report its headquarters will be sold",
+    "number": "$25M",
+    "number_sub": "reported sale price",
+    "label": "Three buildings"
+   }
+  },
+  {
+   "at": "assessed",
+   "cam": [
+    -77.04,
+    38.9,
+    11
+   ],
+   "areas": [
+    {
+     "name": "District of Columbia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.894
+     ],
+     "label": "Red Cross HQ",
+     "sub": "Washington"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "22 Dec 2026",
+    "headline": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
+    "number": "$100M+",
+    "number_sub": "assessed value",
+    "label": "What it's worth"
+   }
+  },
+  {
+   "at": "Red",
+   "cam": [
+    -77.5,
+    39,
+    7
+   ],
+   "areas": [
+    {
+     "name": "District of Columbia",
+     "fill": "red"
+    },
+    {
+     "name": "Virginia",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.894
+     ],
+     "label": "Red Cross HQ",
+     "sub": "Washington"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "NBC Washington",
+    "date": "22 Dec 2026",
+    "headline": "Red Cross says it will meet with White House after report its headquarters will be sold",
+    "logo": "American Red Cross",
+    "label": "No legal basis"
+   }
+  },
+  {
+   "at": "Democrats",
+   "cam": [
+    -77,
+    38.9,
+    8
+   ],
+   "areas": [
+    {
+     "name": "District of Columbia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.009,
+      38.89
+     ],
+     "label": "US Congress",
+     "sub": "Democrats vow to block it"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "22 Dec 2026",
+    "headline": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
+    "number": "BLOCK IT",
+    "number_sub": "Democrats vow",
+    "label": "Congress"
+   }
+  },
+  {
+   "at": "Seventy-five",
+   "cam": [
+    -98,
+    39,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -98,
+      39
+     ],
+     "label": "22 cents each",
+     "sub": "$75M shared across America"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "$75M gap = 22 cents each."
+  },
+  {
+   "at": "permanent",
+   "cam": [
+    -77.04,
+    38.9,
+    9
+   ],
+   "areas": [
+    {
+     "name": "District of Columbia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.894
+     ],
+     "label": "Red Cross HQ",
+     "sub": "Permanent home since 1913"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "22 Dec 2026",
+    "headline": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
+    "number": "1913",
+    "number_sub": "law made it permanent",
+    "label": "The catch"
+   }
+  },
+  {
+   "at": "tenant",
+   "cam": [
+    -77.04,
+    38.9,
+    6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.894
+     ],
+     "label": "Red Cross HQ",
+     "sub": "Washington"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "A tenant you can never move out."
+  },
+  {
+   "at": "cheap,",
+   "cam": [
+    -90,
+    39,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.894
+     ],
+     "label": "Red Cross HQ",
+     "sub": "Washington",
+     "side": "left"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Sold cheap? Taxpayers cover it."
+  },
+  {
+   "at": "council.",
+   "cam": [
+    -2.5,
+    53.5,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "Your council",
+     "sub": "Sells buildings too"
+    }
+   ],
+   "flags": [
+    "uk"
+   ]
+  },
+  {
+   "at": "auction",
+   "cam": [
+    -40,
+    45,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "view": "An auction would settle it."
+  },
+  {
+   "at": "court",
+   "cam": [
+    -77.04,
+    38.9,
+    7
+   ],
+   "areas": [
+    {
+     "name": "District of Columbia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.894
+     ],
+     "label": "Red Cross HQ",
+     "sub": "Washington"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "My bet: court before cash."
+  },
+  {
+   "at": "bargain,",
+   "cam": [
+    -95,
+    38,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.894
+     ],
+     "label": "Red Cross HQ",
+     "sub": "Washington",
+     "side": "left"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "question": "Bargain, or fair price?"
+  }
+ ],
+ "extra_headlines": [
+  "Red Cross says it will meet with White House after report its headquarters will be sold"
+ ],
+ "figures_source": [
+  "The Hill, 21 Dec 2026, citing the Washington Post: sale to Trump's library foundation. https://thehill.com/homenews/administration/6296171-trump-library-buys-red-cross-hq/",
+  "Yahoo News, Dec 2026: $25m price, assessed value over $100m, closing within 90 days, 1913 statute, GSA statement, Democrats vow to stop it. https://www.yahoo.com/news/politics/articles/trump-administration-sells-red-cross-001746551.html",
+  "NBC Washington, Dec 2026: Red Cross to meet White House; Red Cross president says no legal basis for a sale; $25m, a quarter of estimated value; 1913 designation. https://www.nbcwashington.com/news/national-international/red-cross-trump-foundation-white-house/4198980/",
+  "Simple maths: $75m gap / about 340m Americans = about 22 cents each."
+ ],
+ "punch": [
+  {
+   "at": "discount",
+   "text": "CHEAP"
+  },
+  {
+   "at": "court",
+   "text": "COURT"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Trump's"
+  },
+  {
+   "q": "American Red Cross National Headquarters",
+   "type": "entity",
+   "at": "headquarters."
+  },
+  {
+   "q": "White House",
+   "type": "gov",
+   "at": "White"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Congress"
+  },
+  {
+   "q": "dollar bills stack",
+   "type": "thing",
+   "at": "Seventy-five"
+  },
+  {
+   "q": "house keys",
+   "type": "thing",
+   "at": "house"
+  },
+  {
+   "q": "auction gavel",
+   "type": "thing",
+   "at": "auction"
+  }
+ ],
+ "yt_title": "Trump's library gets the Red Cross HQ at a quarter price",
+ "caption": "Trump library Red Cross headquarters deal: $25m for a building assessed at over $100m. One law from 1913 could explain it",
+ "description": "Trump's library foundation is reportedly buying the Red Cross headquarters for $25m, when it was assessed at over $100m. Democrats want it stopped.\nThere's a 1913 law that might justify the discount, or sink the whole sale. Bargain, or a fair price for a building you can't empty?",
+ "hashtags": [
+  "trump",
+  "redcross",
+  "trumplibrary",
+  "washington",
+  "property",
+  "congress",
+  "worldnews",
+  "breakingnews"
+ ]
+}
