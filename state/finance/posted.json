@@ -6038,19 +6038,19 @@
     "results": []
   },
   "abramova7k21": {
-    "at": "2026-12-21T18:12:57+00:00",
+    "at": "2026-12-22T09:00:45+00:00",
     "visibility": "public",
     "platforms": [
       "youtube"
     ],
-    "request_id": "2f69796b8a11420ea1fb623bbc360875",
-    "status": "retryable",
+    "request_id": "19a55b18288649ebbb1ef5ce6cba20b3",
+    "status": "completed",
     "results": [
       {
         "platform": "youtube",
-        "success": false,
-        "platform_post_id": null,
-        "post_url": null,
+        "success": true,
+        "platform_post_id": "xN6x7-HF_5E",
+        "post_url": "https://www.youtube.com/watch?v=xN6x7-HF_5E",
         "error_message": null
       }
     ]
