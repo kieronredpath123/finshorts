@@ -1,0 +1,610 @@
+{
+ "id": "028f34093a84",
+ "source": "BBC",
+ "headline": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+ "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
+ "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "opener": "statement",
+ "title_card": "HMRC got hacked and 8.5 million weren't told",
+ "hook_type": "you",
+ "analysis_type": "myth",
+ "script": "HMRC got hacked. Over eight million people were never told. And the stolen list is worth more to scammers than you'd think. It happened in September twenty twenty-three. Hackers got into Britain's tax office and took names, addresses and the dates people got in touch. The flaw they used had a fix. It had sat there almost six years. HMRC only found out the next January, when Britain's cyber security centre flagged it. Robert Jenrick, from Reform UK, says it looks covered up. HMRC denies that. It says no tax accounts were accessed, and it's found no fraud. The watchdog told it off, but called staying quiet reasonable. Panic over? Not quite. Most people will check their bank balance. Wrong place. Check your letterbox. That list is roughly one in eight people in Britain. Picture a letter with your real name, your real address, and the month you actually rang the taxman. You'd believe it. I would. And online tax returns are due on January thirty-first. My bet is fake HMRC letters and texts jump before then. If not, I'm happily wrong. Honestly, I think low sensitivity was the wrong test. A phone book is harmless. A phone book of people who deal with the taxman isn't. If HMRC writes to you, look the number up yourself. Should they have told everyone, or would that just cause panic?",
+ "intro": {
+  "top": "HMRC hacked",
+  "big": [
+   [
+    "8.5M",
+    "red"
+   ],
+   [
+    "NOT TOLD",
+    "white"
+   ]
+  ],
+  "sub": "Your letterbox is the risk",
+  "face": "Robert Jenrick",
+  "face_label": "Demands answers"
+ },
+ "beats": [
+  {
+   "cam": [
+    -2.5,
+    54.2,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.126,
+      51.502
+     ],
+     "label": "HMRC",
+     "sub": "London"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "face": "Robert Jenrick"
+  },
+  {
+   "at": "eight",
+   "cam": [
+    -2.5,
+    54.2,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.126,
+      51.502
+     ],
+     "label": "HMRC",
+     "sub": "London"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "22 Dec 2026",
+    "headline": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+    "number": "8.5M",
+    "number_sub": "people not told",
+    "label": "HMRC hack"
+   }
+  },
+  {
+   "at": "September",
+   "cam": [
+    -1.0,
+    52.3,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.126,
+      51.502
+     ],
+     "label": "HMRC",
+     "sub": "Breached Sept 2023"
+    }
+   ],
+   "flags": [
+    "uk"
+   ]
+  },
+  {
+   "at": "names,",
+   "cam": [
+    -1.0,
+    52.3,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.126,
+      51.502
+     ],
+     "label": "HMRC",
+     "sub": "London"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "22 Dec 2026",
+    "headline": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+    "number": "8.5M",
+    "number_sub": "names and addresses",
+    "label": "What was taken"
+   }
+  },
+  {
+   "at": "fix.",
+   "cam": [
+    -0.126,
+    51.502,
+    9
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.126,
+      51.502
+     ],
+     "label": "HMRC",
+     "sub": "London"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "22 Dec 2026",
+    "headline": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+    "number": "6 YEARS",
+    "number_sub": "the fix sat there, almost",
+    "label": "Unpatched flaw"
+   }
+  },
+  {
+   "at": "January,",
+   "cam": [
+    -0.8,
+    51.9,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.14,
+      51.497
+     ],
+     "label": "Cyber security centre",
+     "sub": "Spotted it, Jan 2024"
+    }
+   ],
+   "flags": [
+    "uk"
+   ]
+  },
+  {
+   "at": "Robert",
+   "cam": [
+    -2.5,
+    54.2,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.126,
+      51.502
+     ],
+     "label": "Westminster"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "22 Dec 2026",
+    "headline": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+    "photo": "Robert Jenrick",
+    "label": "Robert Jenrick, Reform UK"
+   }
+  },
+  {
+   "at": "accounts",
+   "cam": [
+    -1.0,
+    52.3,
+    6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.126,
+      51.502
+     ],
+     "label": "HMRC",
+     "sub": "London"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "22 Dec 2026",
+    "headline": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+    "number": "NO FRAUD",
+    "number_sub": "found, says HMRC",
+    "label": "HMRC's answer"
+   }
+  },
+  {
+   "at": "watchdog",
+   "cam": [
+    -2.23,
+    53.33,
+    8
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -2.23,
+      53.33
+     ],
+     "label": "Data watchdog",
+     "sub": "Wilmslow, Cheshire"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -2.23,
+      53.33
+     ],
+     "to": [
+      -0.126,
+      51.502
+     ]
+    }
+   ],
+   "flags": [
+    "uk"
+   ]
+  },
+  {
+   "at": "bank",
+   "cam": [
+    -2.5,
+    54.2,
+    3
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Don't check your bank. Check your letterbox."
+  },
+  {
+   "at": "roughly",
+   "cam": [
+    -2.5,
+    54.2,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.126,
+      51.502
+     ],
+     "label": "London"
+    },
+    {
+     "ll": [
+      -2.24,
+      53.48
+     ],
+     "label": "Manchester",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -3.19,
+      55.95
+     ],
+     "label": "Edinburgh"
+    },
+    {
+     "ll": [
+      -3.18,
+      51.48
+     ],
+     "label": "Cardiff",
+     "side": "left"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "About 1 in 8 people in Britain."
+  },
+  {
+   "at": "Picture",
+   "cam": [
+    -1.9,
+    52.5,
+    7
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.126,
+      51.502
+     ],
+     "to": [
+      -1.9,
+      52.48
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -1.9,
+      52.48
+     ],
+     "label": "Your letterbox"
+    }
+   ],
+   "flags": [
+    "uk"
+   ]
+  },
+  {
+   "at": "returns",
+   "cam": [
+    -0.126,
+    51.502,
+    6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.126,
+      51.502
+     ],
+     "label": "31 January",
+     "sub": "Online tax return deadline"
+    }
+   ],
+   "flags": [
+    "uk"
+   ]
+  },
+  {
+   "at": "fake",
+   "cam": [
+    -2.5,
+    54.2,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "My bet: fake HMRC letters jump before then."
+  },
+  {
+   "at": "sensitivity",
+   "cam": [
+    -2.5,
+    54.2,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "\"Low sensitivity\" was the wrong test."
+  },
+  {
+   "at": "writes",
+   "cam": [
+    -1.0,
+    52.3,
+    5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.126,
+      51.502
+     ],
+     "label": "HMRC",
+     "sub": "London"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Look the number up yourself."
+  },
+  {
+   "at": "everyone,",
+   "cam": [
+    -2.5,
+    54.2,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.126,
+      51.502
+     ],
+     "label": "HMRC",
+     "sub": "London"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "face": "Robert Jenrick",
+   "question": "Tell everyone, or avoid panic?"
+  }
+ ],
+ "figures_source": [
+  "https://www.lbc.co.uk/article/hmrc-hack-8m-data-slammed-ico-tax-5HjdpmZ_2/",
+  "https://uk.news.yahoo.com/hmrc-denies-cover-hackers-stole-105153969.html",
+  "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office"
+ ],
+ "punch": [
+  {
+   "at": "quite.",
+   "text": "NOT QUITE"
+  },
+  {
+   "at": "letterbox.",
+   "text": "LETTERBOX"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "HM Revenue and Customs building London",
+   "type": "entity",
+   "at": "HMRC"
+  },
+  {
+   "q": "computer code screen",
+   "type": "thing",
+   "at": "Hackers"
+  },
+  {
+   "q": "National Cyber Security Centre",
+   "type": "entity",
+   "at": "cyber"
+  },
+  {
+   "q": "Robert Jenrick official portrait",
+   "type": "person",
+   "at": "Robert"
+  },
+  {
+   "q": "letterbox front door",
+   "type": "thing",
+   "at": "letterbox."
+  },
+  {
+   "q": "envelope letter",
+   "type": "thing",
+   "at": "letter"
+  },
+  {
+   "q": "tax return form",
+   "type": "thing",
+   "at": "returns"
+  },
+  {
+   "q": "phone book",
+   "type": "thing",
+   "at": "phone"
+  }
+ ],
+ "yt_title": "HMRC got hacked and 8.5 million people weren't told",
+ "caption": "HMRC data breach: hackers took 8.5 million names and addresses. Your tax account is fine. Your letterbox is the problem",
+ "description": "Hackers got 8.5 million names and addresses out of HMRC in 2023, and most of those people are only hearing about it now.\nHMRC says no tax accounts were touched and denies hiding it. I'm more worried about the fake letters. Should they have told everyone?",
+ "hashtags": [
+  "hmrc",
+  "databreach",
+  "hmrcscam",
+  "robertjenrick",
+  "tax",
+  "uknews",
+  "breakingnews"
+ ]
+}
