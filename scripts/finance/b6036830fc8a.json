@@ -1,0 +1,539 @@
+{
+ "id": "b6036830fc8a",
+ "source": "BBC",
+ "headline": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+ "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "title_card": "Could Israel's new leader cool the Iran war?",
+ "hook_type": "consequence",
+ "analysis_type": "bull_bear",
+ "script": "Israel's new leader is flying out to meet Donald Trump. And your petrol bill is riding on how it goes. Gadi Eisenkot has never met Trump as prime minister. Now he lands in Florida, with Iran high on the agenda. The timing is awful. On Monday, a drone hit a car in southern Iraq. Three Iranians and an Iraqi were killed. Iran blames America. Washington hasn't commented yet. Meanwhile, the Senate just fell four votes short on its yearly defence bill. Democrats want limits on new strikes against Iran. So what's the best case? The two men agree on a way to calm things down. Oil has already shown you what that's worth. Prices slid when traders first smelled peace after political shifts in Israel and America. The worst case? They agree on more strikes instead. Then tankers near the Strait of Hormuz get even riskier to insure. Before the war, about a fifth of the world's oil passed through there. Dearer oil means dearer petrol, flights and food deliveries. It also keeps inflation sticky, so your mortgage stays expensive. I lean towards the calmer version, just. Eisenkot used to run Israel's army, so he knows what a long war costs. But I don't expect a peace deal from one trip. If fresh strikes follow within weeks, I got this wrong. So who blinks first, Iran or America?",
+ "yt_title": "Israel's new PM meets Trump. Your fuel bill is on the line",
+ "caption": "Israel's new prime minister Eisenkot meets Trump with Iran on the agenda. Best case and worst case for your petrol bill",
+ "description": "Gadi Eisenkot is heading to Florida for his first meeting with Trump as Israel's prime minister, right after a drone strike in Iraq that Iran blames on the US.\nCalm it down and oil gets cheaper. Go the other way and you'll see it at the pump. Who blinks first, Iran or America?",
+ "hashtags": [
+  "israel",
+  "iran",
+  "eisenkot",
+  "trump",
+  "oilprice",
+  "iranwar",
+  "worldnews",
+  "breakingnews"
+ ],
+ "intro": {
+  "top": "Israel's new leader",
+  "big": [
+   [
+    "IRAN",
+    "red"
+   ],
+   [
+    "ON THE TABLE",
+    "white"
+   ]
+  ],
+  "sub": "First meeting with Trump",
+  "face": "Gadi Eisenkot",
+  "face_label": "Israel's prime minister"
+ },
+ "punch": [
+  {
+   "at": "awful.",
+   "text": "BAD TIMING"
+  },
+  {
+   "at": "mortgage",
+   "text": "YOU PAY"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Gadi Eisenkot",
+   "type": "person",
+   "at": "Israel's"
+  },
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Trump"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Senate"
+  },
+  {
+   "q": "oil tanker",
+   "type": "thing",
+   "at": "tankers"
+  },
+  {
+   "q": "Strait of Hormuz",
+   "type": "place",
+   "at": "Hormuz"
+  },
+  {
+   "q": "petrol pump",
+   "type": "thing",
+   "at": "petrol,"
+  }
+ ],
+ "beats": [
+  {
+   "cam": [
+    38,
+    31,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "blue"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "face": "Gadi Eisenkot"
+  },
+  {
+   "at": "Trump.",
+   "cam": [
+    -25,
+    36,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "blue"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      35.2,
+      31.78
+     ],
+     "to": [
+      -81.5,
+      28.2
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      35.2,
+      31.78
+     ],
+     "label": "Israel",
+     "sub": "New prime minister"
+    },
+    {
+     "ll": [
+      -81.5,
+      28.2
+     ],
+     "label": "Florida",
+     "sub": "The meeting",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Gadi",
+   "cam": [
+    35,
+    31.5,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      35.2,
+      31.78
+     ],
+     "label": "Gadi Eisenkot",
+     "sub": "Israel's new PM"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "22 Dec 2026",
+    "headline": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+    "photo": "Gadi Eisenkot",
+    "label": "First meeting as PM"
+   }
+  },
+  {
+   "at": "Florida,",
+   "cam": [
+    -82,
+    28.5,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Florida",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -81.5,
+      28.2
+     ],
+     "label": "Florida",
+     "sub": "Iran on the agenda"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "22 Dec 2026",
+    "headline": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+    "photo": "Donald Trump",
+    "label": "The host"
+   }
+  },
+  {
+   "at": "drone",
+   "cam": [
+    46,
+    31,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Iraq",
+     "fill": "gold"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      47.0,
+      31.0
+     ],
+     "label": "Southern Iraq",
+     "sub": "Car hit on Monday",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "22 Dec 2026",
+    "headline": "Iran blames US for deadly drone strike in Iraq",
+    "number": "FOUR",
+    "number_sub": "killed: 3 Iranians, 1 Iraqi",
+    "label": "Drone strike"
+   }
+  },
+  {
+   "at": "blames",
+   "cam": [
+    50,
+    33,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Iraq",
+     "fill": "gold"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      51.39,
+      35.69
+     ],
+     "label": "Tehran",
+     "sub": "Blames America"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      51.39,
+      35.69
+     ],
+     "to": [
+      47.0,
+      31.0
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Senate",
+   "cam": [
+    -77,
+    38.9,
+    5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "US Senate",
+     "sub": "Defence bill stuck"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "22 Dec 2026",
+    "headline": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+    "number": "FOUR",
+    "number_sub": "votes short",
+    "label": "Defence bill"
+   }
+  },
+  {
+   "at": "best",
+   "cam": [
+    44,
+    31,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "blue"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "view": "Best case: they cool it down."
+  },
+  {
+   "at": "slid",
+   "cam": [
+    50,
+    28,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "2026",
+    "headline": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+    "number": "SLIDING",
+    "number_sub": "oil on peace hopes",
+    "label": "What calm is worth"
+   }
+  },
+  {
+   "at": "worst",
+   "cam": [
+    48,
+    31,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "blue"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "view": "Worst case: more strikes."
+  },
+  {
+   "at": "Strait",
+   "cam": [
+    56.4,
+    26.5,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.4,
+      26.5
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "The oil choke point"
+    }
+   ]
+  },
+  {
+   "at": "petrol,",
+   "cam": [
+    -2.5,
+    53.5,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "arcs": [
+    {
+     "from": [
+      56.4,
+      26.5
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "Your bills",
+     "sub": "Petrol, flights, food"
+    }
+   ]
+  },
+  {
+   "at": "mortgage",
+   "cam": [
+    -2.5,
+    53.5,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Dear oil keeps mortgages dear."
+  },
+  {
+   "at": "lean",
+   "cam": [
+    35,
+    31.5,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "face": "Gadi Eisenkot",
+   "view": "I lean calmer. Just."
+  },
+  {
+   "at": "deal",
+   "cam": [
+    10,
+    34,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "blue"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "view": "One trip won't end a war."
+  },
+  {
+   "at": "So",
+   "cam": [
+    45,
+    32,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "face": "Gadi Eisenkot",
+   "question": "Who blinks first?"
+  }
+ ]
+}
