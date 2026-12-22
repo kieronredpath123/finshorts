@@ -1,0 +1,580 @@
+{
+ "id": "1d0b3932261f",
+ "source": "BBC",
+ "headline": "Why Canada is asking citizens to keep cash on hand",
+ "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+ "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "opener": "statement",
+ "title_card": "Mark Carney's Canada wants you to keep cash",
+ "hook_type": "you",
+ "analysis_type": "myth",
+ "script": "Mark Carney's government just told Canadians to stash cash. Not for a recession. For a cyberattack. And the danger isn't hackers emptying your account. The advice is about seventy two hours of cash, in small bills. Print your bank statements too. Canada's central bank boss says AI gives attackers powerful new capabilities. The government's own threat assessment points at China and Russia. So most people hear this and think their savings are about to vanish. I think that's the wrong fear. Cyber experts say the bank accounts themselves are pretty safe. The weak spot is the till. Canada has already had a taste. In July twenty twenty two, one phone network crashed. Debit cards stopped working across the whole country. That wasn't even an attack. It was a mistake. Your money was still there. You just couldn't spend it. Sweden saw the same problem. Its central bank now suggests a thousand kronor per adult. That's roughly eighty pounds. Now check your own wallet. If your card and phone died tonight, could you buy food until Friday? Honestly, I couldn't. My bet is Britain gives blunter cash advice before the end of twenty twenty seven. If it doesn't, I called it wrong. But cash isn't an investment here. It's a spare tyre. Boring, until the road goes dark. So do you keep cash at home, or trust your card?",
+ "intro": {
+  "top": "Canada's warning",
+  "big": [
+   [
+    "KEEP",
+    "white"
+   ],
+   [
+    "CASH",
+    "red"
+   ]
+  ],
+  "sub": "In case of a cyberattack",
+  "face": "Mark Carney",
+  "face_label": "Prime Minister"
+ },
+ "beats": [
+  {
+   "cam": [
+    -90,
+    56,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -75.7,
+      45.42
+     ],
+     "label": "Ottawa",
+     "sub": "Canada's capital"
+    }
+   ],
+   "face": "Mark Carney"
+  },
+  {
+   "at": "Canadians",
+   "cam": [
+    -88,
+    54,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -75.7,
+      45.42
+     ],
+     "label": "Ottawa",
+     "sub": "Canada's capital"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "22 Dec 2026",
+    "headline": "Why Canada is asking citizens to keep cash on hand",
+    "number": "CASH",
+    "number_sub": "keep some on hand",
+    "label": "Canada's advice"
+   }
+  },
+  {
+   "at": "danger",
+   "cam": [
+    -78,
+    46,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -75.7,
+      45.42
+     ],
+     "label": "Ottawa"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "22 Dec 2026",
+    "headline": "Why Canada is asking citizens to keep cash on hand",
+    "photo": "Mark Carney",
+    "label": "Canada's prime minister"
+   }
+  },
+  {
+   "at": "seventy",
+   "cam": [
+    -78,
+    46,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -75.7,
+      45.42
+     ],
+     "label": "Ottawa"
+    }
+   ],
+   "card": {
+    "source": "CTV News",
+    "date": "15 Dec 2026",
+    "headline": "Feds urge Canadians to keep emergency cash amid rise in cyberattacks",
+    "number": "72 HOURS",
+    "number_sub": "of cash, in small bills",
+    "label": "The checklist"
+   }
+  },
+  {
+   "at": "central",
+   "cam": [
+    -75.7,
+    45.4,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -75.7,
+      45.42
+     ],
+     "label": "Bank of Canada",
+     "sub": "Ottawa"
+    }
+   ],
+   "card": {
+    "source": "CTV News",
+    "date": "15 Dec 2026",
+    "headline": "Feds urge Canadians to keep emergency cash amid rise in cyberattacks",
+    "photo": "Tiff Macklem",
+    "label": "Bank of Canada governor"
+   }
+  },
+  {
+   "at": "China",
+   "cam": [
+    90,
+    55,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Beijing"
+    },
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Moscow",
+     "side": "left"
+    }
+   ],
+   "flags": [
+    "cn",
+    "ru"
+   ]
+  },
+  {
+   "at": "savings",
+   "cam": [
+    -90,
+    54,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "view": "Vanishing savings is the wrong fear."
+  },
+  {
+   "at": "experts",
+   "cam": [
+    -79.4,
+    43.7,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -79.38,
+      43.65
+     ],
+     "label": "Toronto",
+     "sub": "Canada's banking hub"
+    }
+   ],
+   "card": {
+    "source": "CBC News",
+    "date": "Dec 2026",
+    "headline": "Despite 'unusual government messaging,' cybersecurity experts say your bank accounts are pretty safe",
+    "number": "PRETTY SAFE",
+    "number_sub": "the accounts themselves",
+    "label": "What experts say"
+   }
+  },
+  {
+   "at": "taste.",
+   "cam": [
+    -90,
+    55,
+    2.1
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -79.38,
+      43.65
+     ],
+     "label": "Toronto",
+     "sub": "Rogers network, July 2022"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -79.38,
+      43.65
+     ],
+     "to": [
+      -123.1,
+      49.28
+     ]
+    },
+    {
+     "from": [
+      -79.38,
+      43.65
+     ],
+     "to": [
+      -63.57,
+      44.65
+     ]
+    },
+    {
+     "from": [
+      -79.38,
+      43.65
+     ],
+     "to": [
+      -114.07,
+      51.05
+     ]
+    }
+   ]
+  },
+  {
+   "at": "mistake.",
+   "cam": [
+    -90,
+    55,
+    2.1
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "view": "Money still there. Can't spend it."
+  },
+  {
+   "at": "Sweden",
+   "cam": [
+    17,
+    62,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Sweden",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      18.07,
+      59.33
+     ],
+     "label": "Riksbank",
+     "sub": "Stockholm"
+    }
+   ],
+   "card": {
+    "source": "Riksbank",
+    "date": "4 Mar 2026",
+    "headline": "New recommendations for public payment preparedness",
+    "number": "1,000 kr",
+    "number_sub": "cash per adult",
+    "label": "Sweden's advice"
+   }
+  },
+  {
+   "at": "wallet.",
+   "cam": [
+    -2.5,
+    54,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "London"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "No card, no phone. Could you eat?"
+  },
+  {
+   "at": "Britain",
+   "cam": [
+    -2.5,
+    54,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "London"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      18.07,
+      59.33
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "My call: the UK is next, by 2027."
+  },
+  {
+   "at": "investment",
+   "cam": [
+    -45,
+    55,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "red"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Sweden",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -75.7,
+      45.42
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    },
+    {
+     "from": [
+      18.07,
+      59.33
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    }
+   ],
+   "view": "Cash is a spare tyre."
+  },
+  {
+   "at": "home,",
+   "cam": [
+    -90,
+    56,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -75.7,
+      45.42
+     ],
+     "label": "Ottawa"
+    }
+   ],
+   "face": "Mark Carney",
+   "question": "Cash at home, or trust your card?"
+  }
+ ],
+ "extra_headlines": [
+  "Feds urge Canadians to keep emergency cash amid rise in cyberattacks",
+  "Despite 'unusual government messaging,' cybersecurity experts say your bank accounts are pretty safe",
+  "New recommendations for public payment preparedness"
+ ],
+ "figures_source": [
+  "https://www.ctvnews.ca/sci-tech/article/feds-urge-canadians-to-keep-emergency-cash-amid-rise-in-cyberattacks/",
+  "https://www.cbc.ca/news/world/cyberattacks-cash-canada-government-emergency-9.7463787",
+  "https://www.cbc.ca/news/business/canada-bank-account-safety-9.7464941",
+  "https://www.riksbank.se/en-gb/press-and-published/notices-and-press-releases/press-releases/2026/new-recommendations-for-public-payment-preparedness/",
+  "https://en.wikipedia.org/wiki/2022_Rogers_Communications_outage"
+ ],
+ "punch": [
+  {
+   "at": "till.",
+   "text": "THE TILL"
+  },
+  {
+   "at": "mistake.",
+   "text": "A MISTAKE"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Mark Carney",
+   "type": "person",
+   "at": "Carney's"
+  },
+  {
+   "q": "Canadian dollar banknotes",
+   "type": "thing",
+   "at": "cash."
+  },
+  {
+   "q": "Bank of Canada building Ottawa",
+   "type": "entity",
+   "at": "central"
+  },
+  {
+   "q": "Tiff Macklem",
+   "type": "person",
+   "at": "boss"
+  },
+  {
+   "q": "card payment terminal",
+   "type": "thing",
+   "at": "till."
+  },
+  {
+   "q": "Rogers Communications",
+   "type": "entity",
+   "at": "network"
+  },
+  {
+   "q": "Sveriges Riksbank building",
+   "type": "entity",
+   "at": "Sweden"
+  },
+  {
+   "q": "wallet cash",
+   "type": "thing",
+   "at": "wallet."
+  }
+ ],
+ "yt_title": "Canada just told everyone to keep cash. Here's the reason",
+ "caption": "Canada tells people to keep cash at home in case of a cyberattack. Your savings aren't the weak spot, the card machine is",
+ "description": "Canada's telling people to keep about three days of cash in case a cyberattack knocks payments out.\nI don't think your savings are the bit at risk, it's the card machine at the shop. Do you keep any cash at home or is it all on your phone?",
+ "hashtags": [
+  "canada",
+  "markcarney",
+  "cyberattack",
+  "cash",
+  "ai",
+  "worldnews",
+  "breakingnews"
+ ]
+}
