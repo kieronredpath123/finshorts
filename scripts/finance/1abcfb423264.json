@@ -1,0 +1,606 @@
+{
+ "id": "1abcfb423264",
+ "source": "BBC",
+ "headline": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+ "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+ "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "title_card": "Why did Putin hit Kyiv hours before the truce?",
+ "hook_type": "name_number",
+ "analysis_type": "prediction",
+ "script": "Vladimir Putin's army just pounded Kyiv, hours before a Christmas truce. And the targets hint at what Moscow wants next. Ukraine says around thirty ballistic missiles came in overnight. At least fourteen people were killed across the country. Nine of them were in Zaporizhzhia. In Kyiv, over three hundred and thirty thousand people lost power. Moscow says it hit military, energy and port sites. It also says Ukraine launched more than eight hundred drones. Both sides have still promised forty-eight hours of quiet. So why strike now? Look at the bridges. Kyiv's mayor says one was targeted in the morning rush. Zelenskyy says Russia wants to split Zaporizhzhia in two. Bridges carry troops, food and fuel. And nobody rebuilds one in two days. I think that's the logic: do the damage before the clock stops. Shaky truces aren't new here. Putin called one for Easter twenty twenty-five. Each side accused the other of breaking it. Now, your heating. When Ukraine's energy sites get hit, it leans harder on European gas. More buyers in winter can push prices up. Heat a home in Britain or Europe? That reaches you eventually. My prediction? The big missiles mostly pause, but the accusations start by Boxing Day. Then heavy strikes return before the New Year truce. If they don't, I called it wrong. So will this Christmas truce hold, yes or no?",
+ "intro": {
+  "top": "Vladimir Putin",
+  "big": [
+   [
+    "30 MISSILES",
+    "red"
+   ],
+   [
+    "THEN A TRUCE?",
+    "white"
+   ]
+  ],
+  "sub": "Hours before the Christmas ceasefire",
+  "face": "Vladimir Putin",
+  "face_label": "Russia's president"
+ },
+ "beats": [
+  {
+   "cam": [
+    34,
+    51.5,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "side": "left"
+    }
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "targets",
+   "cam": [
+    31.5,
+    50,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "Hit overnight",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "thirty",
+   "cam": [
+    33,
+    51,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      36.5,
+      53.5
+     ],
+     "to": [
+      30.52,
+      50.45
+     ],
+     "missile": true
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "NBC News",
+    "date": "23 Dec 2026",
+    "headline": "Russia launches deadly missile barrage on Ukraine hours before Christmas ceasefire",
+    "number": "30",
+    "number_sub": "ballistic missiles, says Ukraine",
+    "label": "Overnight"
+   }
+  },
+  {
+   "at": "fourteen",
+   "cam": [
+    32,
+    49,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "card": {
+    "source": "Al Jazeera",
+    "date": "23 Dec 2026",
+    "headline": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+    "number": "14",
+    "number_sub": "killed across Ukraine, at least",
+    "label": "The toll"
+   }
+  },
+  {
+   "at": "Zaporizhzhia.",
+   "cam": [
+    35,
+    47.9,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      35.14,
+      47.84
+     ],
+     "label": "Zaporizhzhia",
+     "sub": "Nine killed"
+    }
+   ]
+  },
+  {
+   "at": "thousand",
+   "cam": [
+    30.6,
+    50.4,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "Power cut"
+    }
+   ],
+   "card": {
+    "source": "AFP",
+    "date": "23 Dec 2026",
+    "headline": "Russia pummels Kyiv hours before Christmas truce",
+    "number": "330,000",
+    "number_sub": "people without power in Kyiv",
+    "label": "Lights out"
+   }
+  },
+  {
+   "at": "Moscow",
+   "cam": [
+    37,
+    55,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Moscow",
+     "sub": "Says 800+ Ukrainian drones"
+    }
+   ]
+  },
+  {
+   "at": "promised",
+   "cam": [
+    34,
+    51.5,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "side": "left"
+    },
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Moscow"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "23 Dec 2026",
+    "headline": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+    "number": "48 HOURS",
+    "number_sub": "first of three truces",
+    "label": "The Christmas pause"
+   }
+  },
+  {
+   "at": "mayor",
+   "cam": [
+    30.6,
+    50.4,
+    8
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv bridge",
+     "sub": "Targeted in rush hour"
+    }
+   ]
+  },
+  {
+   "at": "Zelenskyy",
+   "cam": [
+    35,
+    47.9,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      35.14,
+      47.84
+     ],
+     "label": "Zaporizhzhia",
+     "sub": "Split in two?"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "23 Dec 2026",
+    "headline": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+    "photo": "Volodymyr Zelenskyy",
+    "label": "Ukraine's president"
+   }
+  },
+  {
+   "at": "think",
+   "cam": [
+    33,
+    49.5,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "view": "Do the damage before the clock stops."
+  },
+  {
+   "at": "Easter",
+   "cam": [
+    36,
+    53,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Easter truce, 2025",
+     "sub": "Both sides cried foul"
+    }
+   ]
+  },
+  {
+   "at": "heating.",
+   "cam": [
+    12,
+    51,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "uk",
+    "ua"
+   ],
+   "arcs": [
+    {
+     "from": [
+      30.52,
+      50.45
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "Your heating",
+     "side": "left"
+    },
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Energy sites hit"
+    }
+   ]
+  },
+  {
+   "at": "winter",
+   "cam": [
+    -2.5,
+    53.5,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "More winter buyers, pricier gas."
+  },
+  {
+   "at": "prediction?",
+   "cam": [
+    34,
+    51,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "view": "Blame by Boxing Day. Strikes before New Year."
+  },
+  {
+   "at": "So",
+   "cam": [
+    34,
+    51.5,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "question": "Will this truce hold? Yes or no?"
+  }
+ ],
+ "extra_headlines": [
+  "Russia launches deadly missile barrage on Ukraine hours before Christmas ceasefire",
+  "Russia pummels Kyiv hours before Christmas truce",
+  "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire"
+ ],
+ "figures_source": [
+  "https://www.nbcnews.com/world/ukraine/russia-deadly-missile-barrage-ukraine-christmas-ceasefire-rcna616099 (Reuters/NBC 23 Dec: 14 killed, nine in Zaporizhzhia; about 30 ballistic missiles per Zelenskyy; Russia says military, energy and port sites; both sides pledged the 48-hour truce; Klitschko: bridge hit)",
+  "https://www.yahoo.com/news/world/articles/russian-attacks-kill-seven-ukraine-004816728.html (AFP 23 Dec: 330,000+ in Kyiv without power; bridge targeted in rush hour; Zelensky: split Zaporizhzhia in two; Moscow says 800+ Ukrainian drones)",
+  "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire (14 killed; truces for Christmas, New Year, 6-8 January)",
+  "Background: Putin's 30-hour Easter truce, April 2025, both sides alleged violations"
+ ],
+ "punch": [
+  {
+   "at": "bridges.",
+   "text": "THE BRIDGES"
+  },
+  {
+   "at": "wrong.",
+   "text": "HOLD ME TO IT"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Vladimir Putin",
+   "type": "person",
+   "at": "Putin's"
+  },
+  {
+   "q": "Kyiv skyline",
+   "type": "place",
+   "at": "Kyiv,"
+  },
+  {
+   "q": "ballistic missile launcher",
+   "type": "thing",
+   "at": "missiles"
+  },
+  {
+   "q": "Zaporizhzhia",
+   "type": "place",
+   "at": "Zaporizhzhia."
+  },
+  {
+   "q": "Kyiv bridge Dnipro",
+   "type": "place",
+   "at": "bridges."
+  },
+  {
+   "q": "Volodymyr Zelenskyy",
+   "type": "person",
+   "at": "Zelenskyy"
+  },
+  {
+   "q": "gas boiler",
+   "type": "thing",
+   "at": "heating."
+  }
+ ],
+ "yt_title": "Putin hit Kyiv hours before the Christmas truce. Why now?",
+ "caption": "Russia hit Kyiv hours before the Christmas ceasefire with Ukraine. The bridges tell you why, and your gas bill is in this too",
+ "description": "Around 30 ballistic missiles overnight, by Ukraine's count, and then both sides are meant to go quiet for 48 hours.\nI think the bridges explain the timing. I also reckon the blame starts by Boxing Day. Do you think this truce holds?",
+ "hashtags": [
+  "putin",
+  "ukraine",
+  "ceasefire",
+  "kyiv",
+  "russia",
+  "zelensky",
+  "worldnews",
+  "breakingnews"
+ ]
+}
