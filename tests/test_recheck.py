@@ -1,0 +1,89 @@
+import json
+import tempfile
+import unittest
+from datetime import datetime, timezone
+from pathlib import Path
+from unittest import mock
+
+from finshorts import recheck
+
+LIMIT = "youtube_project_daily_upload_limit"
+AFTER_RESET = datetime(2026, 12, 23, 8, 50, tzinfo=timezone.utc)
+BEFORE_RESET = datetime(2026, 12, 23, 7, 50, tzinfo=timezone.utc)
+
+
+class Recheck(unittest.TestCase):
+    def setUp(self):
+        self.dir = Path(tempfile.mkdtemp())
+        (self.dir / "v1.json").write_text(json.dumps({"youtube_title": "Trump's library & the Red Cross"}))
+        self.titles = ["something else 5 views play short"]
+        self.failed = {"platform": "youtube", "success": False, "error_code": LIMIT, "error_message": "limit reached",
+                       "upload_timestamp": "2026-12-22T17:46:02Z"}
+        self.replies = {"req1": (200, {"status": "failed", "results": [self.failed]})}
+        for name, value in {"state_dir": lambda ch: self.dir, "OUT": self.dir,
+                            "channel": lambda ch: {"youtube_handle": "x"},
+                            "live_titles": lambda handle: self.titles,
+                            "_status": lambda rid: self.replies.get(rid, (404, {}))}.items():
+            p = mock.patch.object(recheck, name, value)
+            p.start()
+            self.addCleanup(p.stop)
+        self.save(status="scheduled", results=[])
+
+    def save(self, **kw):
+        rec = {"at": "2026-12-22T17:38:51+00:00", "visibility": "public", "request_id": "req1", **kw}
+        (self.dir / "posted.json").write_text(json.dumps({"v1": rec}))
+
+    def record(self):
+        return json.loads((self.dir / "posted.json").read_text())["v1"]
+
+    def run_check(self, now=AFTER_RESET):
+        return recheck.check("finance", now)
+
+    def test_retries_shared_limit_only_after_reset(self):
+        self.assertEqual(self.run_check(BEFORE_RESET), [])
+        self.assertEqual(self.run_check(), [("v1", ["youtube"])])
+
+    def test_only_the_failed_platform_is_retried(self):
+        ok = {"platform": "tiktok", "success": True}
+        self.replies["req1"] = (200, {"status": "completed", "results": [ok, self.failed]})
+        self.assertEqual(self.run_check(), [("v1", ["youtube"])])
+
+    def test_leaves_upload_posts_own_reschedule_alone(self):
+        for extra in ({"retry_at": "2026-12-23T08:30:00Z"}, {"retried_in": "req2"}):
+            self.replies["req1"] = (200, {"status": "failed", "results": [{**self.failed, **extra}]})
+            self.assertEqual(self.run_check(), [])
+
+    def test_stored_failure_that_has_since_gone_up(self):
+        self.save(status="failed", results=[recheck.outcome(self.failed)])
+        self.replies["req1"] = (200, {"status": "completed", "results": [{"platform": "youtube", "success": True}]})
+        self.assertEqual(self.run_check(), [])
+        self.assertEqual(self.record()["status"], "completed")
+
+    def test_not_retried_when_already_on_the_channel(self):
+        self.titles = [recheck._plain("Trump's library & the Red Cross, 12 views - play Short")]
+        self.assertEqual(self.run_check(), [])
+        self.assertTrue(self.record()["retried_ok"])
+
+    def test_not_retried_when_the_channel_cannot_be_read(self):
+        self.titles = None
+        self.assertEqual(self.run_check(), [])
+
+    def test_lost_retry_is_followed_not_sent_again(self):
+        self.replies["finance-v1-retry1"] = (200, {"status": "processing"})
+        self.assertEqual(self.run_check(), [])
+        self.assertEqual((self.record()["request_id"], self.record()["retries"]), ("finance-v1-retry1", 1))
+        self.assertEqual(self.run_check(), [])
+
+    def test_not_retried_when_the_status_lookup_fails(self):
+        self.replies["finance-v1-retry1"] = (500, {})
+        self.assertEqual(self.run_check(), [])
+        self.replies["req1"] = (500, {})
+        self.assertEqual(self.run_check(), [])
+
+    def test_gives_up_after_two_retries(self):
+        self.save(status="scheduled", results=[], retries=2)
+        self.assertEqual(self.run_check(), [])
+
+
+if __name__ == "__main__":
+    unittest.main()

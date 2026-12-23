@@ -78,7 +78,7 @@ def main():
             print(f"retry: {todo or 'nothing'}")
             if todo and "dry" not in a.args:
                 from finshorts.post import post
-                from finshorts.recheck import mark_retry
+                from finshorts.recheck import mark_retry, retry_id
                 from finshorts.render import render
                 os.environ["POST_JITTER"] = "false"  # the slot has passed: post straight away
                 for vid, plats in todo:
@@ -86,7 +86,7 @@ def main():
                     try:
                         if not (OUT / f"{vid}.mp4").exists():
                             render(scripts_dir(ch) / f"{vid}.json", ch)
-                        res = post(vid, ch, "public", plats)
+                        res = post(vid, ch, "public", plats, request_id=retry_id(ch, vid, old))
                     except Exception as e:
                         print(f"!! retry {vid}: {e}")
                         res = None
