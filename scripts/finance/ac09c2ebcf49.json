@@ -1,0 +1,615 @@
+{
+ "id": "ac09c2ebcf49",
+ "source": "FT",
+ "headline": "Trump says he will discuss US military aid to Israel with Gadi Eisenkot",
+ "summary": "US president’s comments raise questions about plan to end $3.8bn annual subsidy by the end of the year",
+ "url": "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "title_card": "Who really loses if Trump ends Israel's $3.8bn?",
+ "hook_type": "contrarian",
+ "analysis_type": "follow_money",
+ "script": "Donald Trump says Israel doesn't need America's money anymore. That's three point eight billion dollars a year. And the first loser might not be Israel. He'd just met its new prime minister, Gadi Eisenkot, in Florida. Eisenkot's office said he'd ask to keep the cash flowing. Trump told reporters they don't expect it anymore. He says Benjamin Netanyahu suggested ending it himself. So follow the money. The deal was signed in twenty sixteen and runs until twenty twenty-eight. Most of that cash gets spent on American weapons. So it's really an order book for American factories. Cancel it, and they lose a guaranteed customer. Who wins? Possibly Israel's own arms makers, if it buys at home instead. Now your slice. Own a global tracker fund? You probably own those American weapons makers too. Does this hurt you? Barely, I think. It works out around eleven dollars a year per American. And those factories are already swamped. One Patriot interceptor takes thirty-six months to build. The Iran war drained the shelves. So somebody else takes Israel's place in the queue. My bet is the money won't stop dead on New Year's Eve. Even Trump's own ambassador isn't certain it will. I'd expect a slow fade, dressed up as joint projects. If it hits zero in January, I got this wrong. So should America stop paying now, or honour the deal?",
+ "intro": {
+  "top": "Trump on Israel's aid",
+  "big": [
+   [
+    "$3.8BN",
+    "red"
+   ],
+   [
+    "OVER?",
+    "white"
+   ]
+  ],
+  "sub": "Every year, from America",
+  "face": "Donald Trump",
+  "face_label": "US President"
+ },
+ "beats": [
+  {
+   "cam": [
+    -25,
+    36,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      35.2,
+      31.78
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      35.2,
+      31.78
+     ],
+     "label": "Israel"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "three",
+   "cam": [
+    -25,
+    36,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      35.2,
+      31.78
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington"
+    },
+    {
+     "ll": [
+      35.2,
+      31.78
+     ],
+     "label": "Israel"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "22 Dec 2026",
+    "headline": "Trump says he will discuss US military aid to Israel with Gadi Eisenkot",
+    "number": "$3.8BN",
+    "number_sub": "a year",
+    "label": "US military aid"
+   }
+  },
+  {
+   "at": "Gadi",
+   "cam": [
+    -81.5,
+    28,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Florida",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -80.04,
+      26.68
+     ],
+     "label": "Mar-a-Lago",
+     "sub": "Palm Beach, Florida"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CBS News",
+    "date": "22 Dec 2026",
+    "headline": "Israel's new prime minister holds first face-to-face meeting with Trump",
+    "photo": "Gadi Eisenkot",
+    "label": "Israel's new PM"
+   }
+  },
+  {
+   "at": "reporters",
+   "cam": [
+    -81.5,
+    28,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Florida",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -80.04,
+      26.68
+     ],
+     "label": "Mar-a-Lago",
+     "sub": "Palm Beach, Florida"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "Open Magazine",
+    "date": "23 Dec 2026",
+    "headline": "Trump says Israel no longer needs US military aid, warns Iran to 'virtually surrender' after Eisenkot talks",
+    "photo": "Donald Trump",
+    "label": "Donald Trump"
+   }
+  },
+  {
+   "at": "Netanyahu",
+   "cam": [
+    35,
+    31.5,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      35.2,
+      31.78
+     ],
+     "label": "Israel",
+     "sub": "Netanyahu's idea, says Trump"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "22 Dec 2026",
+    "headline": "Trump says he will discuss US military aid to Israel with Gadi Eisenkot",
+    "photo": "Benjamin Netanyahu",
+    "label": "Former prime minister"
+   }
+  },
+  {
+   "at": "signed",
+   "cam": [
+    -77,
+    39,
+    5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "Deal signed 2016"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "22 Dec 2026",
+    "headline": "Trump says he will discuss US military aid to Israel with Gadi Eisenkot",
+    "number": "2028",
+    "number_sub": "when the deal runs out",
+    "label": "Signed in 2016"
+   }
+  },
+  {
+   "at": "weapons.",
+   "cam": [
+    -95,
+    38,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      35.2,
+      31.78
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "The money",
+     "sub": "comes back here"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "It's an order book for US factories."
+  },
+  {
+   "at": "wins?",
+   "cam": [
+    35,
+    31.5,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      35.2,
+      31.78
+     ],
+     "label": "Israel",
+     "sub": "Its own arms makers?"
+    }
+   ],
+   "view": "Possible winner: Israel's own arms makers."
+  },
+  {
+   "at": "slice.",
+   "cam": [
+    -2.5,
+    54,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "Your tracker fund"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Your fund probably owns the weapons makers."
+  },
+  {
+   "at": "eleven",
+   "cam": [
+    -95,
+    38,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "22 Dec 2026",
+    "headline": "Trump says he will discuss US military aid to Israel with Gadi Eisenkot",
+    "number": "$11",
+    "number_sub": "a year per American",
+    "label": "$3.8bn shared out"
+   }
+  },
+  {
+   "at": "Patriot",
+   "cam": [
+    -97,
+    33,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.0,
+      32.75
+     ],
+     "label": "Lockheed Martin",
+     "sub": "Missiles unit, Texas"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "23 Dec 2026",
+    "headline": "Why it takes 36 months to build a Patriot interceptor",
+    "number": "36 MONTHS",
+    "number_sub": "to build one interceptor",
+    "label": "The queue"
+   }
+  },
+  {
+   "at": "Iran",
+   "cam": [
+    53,
+    32,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      51.39,
+      35.69
+     ],
+     "label": "Iran",
+     "sub": "War drained the stocks"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "23 Dec 2026",
+    "headline": "Why it takes 36 months to build a Patriot interceptor",
+    "logo": "Lockheed Martin",
+    "label": "On a war footing"
+   }
+  },
+  {
+   "at": "bet",
+   "cam": [
+    -25,
+    36,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      35.2,
+      31.78
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington"
+    },
+    {
+     "ll": [
+      35.2,
+      31.78
+     ],
+     "label": "Israel"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "My call: a slow fade, not a hard stop."
+  },
+  {
+   "at": "America",
+   "cam": [
+    -25,
+    36,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      35.2,
+      31.78
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      35.2,
+      31.78
+     ],
+     "label": "Israel"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "question": "Stop paying now, or honour the deal?"
+  }
+ ],
+ "extra_headlines": [
+  "Israel's new prime minister holds first face-to-face meeting with Trump",
+  "Trump says Israel no longer needs US military aid, warns Iran to 'virtually surrender' after Eisenkot talks",
+  "Why it takes 36 months to build a Patriot interceptor"
+ ],
+ "figures_source": [
+  "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/",
+  "https://openthemagazine.com/world/trump-says-israel-no-longer-needs-us-military-aid-warns-iran-to-virtually-surrender-after-eisenkot-talks",
+  "https://www.ft.com/content/eb962b8c-4aff-4a61-b6ba-38376061ff4d",
+  "https://en.wikipedia.org/wiki/Next_U.S.-Israel_Memorandum_of_Understanding"
+ ],
+ "punch": [
+  {
+   "at": "customer.",
+   "text": "ORDER GONE"
+  },
+  {
+   "at": "swamped.",
+   "text": "SWAMPED"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump",
+   "type": "gov",
+   "at": "Trump"
+  },
+  {
+   "q": "Gadi Eisenkot",
+   "type": "person",
+   "at": "Gadi"
+  },
+  {
+   "q": "Mar-a-Lago",
+   "type": "place",
+   "at": "Florida."
+  },
+  {
+   "q": "Benjamin Netanyahu",
+   "type": "person",
+   "at": "Benjamin"
+  },
+  {
+   "q": "F-35 fighter jet",
+   "type": "thing",
+   "at": "weapons."
+  },
+  {
+   "q": "Lockheed Martin",
+   "type": "entity",
+   "at": "factories."
+  },
+  {
+   "q": "Patriot missile launcher",
+   "type": "thing",
+   "at": "Patriot"
+  },
+  {
+   "q": "White House",
+   "type": "gov",
+   "at": "ambassador"
+  }
+ ],
+ "yt_title": "Trump says Israel doesn't need US money. Who really loses?",
+ "caption": "Trump says Israel no longer needs US military aid. That's $3.8bn a year, and most of it gets spent in America",
+ "description": "Trump met Israel's new PM in Florida and says the $3.8bn a year isn't needed anymore.\nThing is, most of that money goes straight back to American weapons factories. I reckon it fades out slowly instead of stopping on New Year's Eve. Should the US stop now or see the deal out to 2028?",
+ "hashtags": [
+  "trump",
+  "israel",
+  "militaryaid",
+  "eisenkot",
+  "netanyahu",
+  "worldnews",
+  "breakingnews"
+ ]
+}
