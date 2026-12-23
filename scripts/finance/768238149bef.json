@@ -1,0 +1,704 @@
+{
+ "id": "768238149bef",
+ "source": "FT",
+ "headline": "Why it takes 36 months to build a Patriot interceptor",
+ "summary": "Lockheed is ‘on a war footing’ to boost missile supplies after Iran war depletes stocks",
+ "url": "https://www.ft.com/content/eb962b8c-4aff-4a61-b6ba-38376061ff4d?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "opener": "statement",
+ "title_card": "Zelenskyy is running out of Patriot missiles",
+ "hook_type": "contrarian",
+ "analysis_type": "scale",
+ "script": "Zelenskyy is running out of missiles that protect Kyiv. And a new one ordered today could land around Christmas twenty twenty-nine. One Patriot interceptor takes thirty-six months to build. So a blank cheque buys you a place in line. Last night, Ukraine says, Russia fired around thirty ballistic missiles at Kyiv. Its air force says it has far too few Patriots. Earlier this month, Zelenskyy said America had sent none since September. Donald Trump now says a small package has arrived. Ukraine's military hasn't confirmed it. Here's the brutal maths. Lockheed Martin delivered six hundred and twenty last year. That's about twelve a week, worldwide. Defenders often fire two at each incoming missile. So one night like that could burn five weeks of output. And the Iran war already drained the shelves. Lockheed says it's on a war footing. It wants two thousand a year. But I think everyone's watching the wrong number. Factories don't sprint. They queue. Now your side of it. European governments are buying these for Ukraine, and restocking themselves. That's your taxes, competing with hospitals and roads. If your pension tracks American shares, you probably own a sliver of Lockheed too. My bet? Europe spends next year paying more to wait longer. If deliveries to Kyiv double by summer, I got it wrong. So who should get the next Patriot: Ukraine, or America's own stockpile?",
+ "intro": {
+  "top": "Zelenskyy's Patriots",
+  "big": [
+   [
+    "36 MONTHS",
+    "red"
+   ],
+   [
+    "FOR ONE",
+    "white"
+   ]
+  ],
+  "sub": "Kyiv is running short",
+  "face": "Volodymyr Zelenskyy",
+  "face_label": "Ukraine's president"
+ },
+ "beats": [
+  {
+   "cam": [
+    32,
+    49.5,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "side": "left"
+    }
+   ],
+   "face": "Volodymyr Zelenskyy"
+  },
+  {
+   "at": "protect",
+   "cam": [
+    31,
+    50,
+    4.4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      36.5,
+      53.5
+     ],
+     "to": [
+      30.52,
+      50.45
+     ],
+     "missile": true
+    }
+   ]
+  },
+  {
+   "at": "Patriot",
+   "cam": [
+    -92,
+    35,
+    5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -92.83,
+      33.58
+     ],
+     "label": "Lockheed plant",
+     "sub": "Camden, Arkansas"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "23 Dec 2026",
+    "headline": "Why it takes 36 months to build a Patriot interceptor",
+    "number": "36 MONTHS",
+    "number_sub": "to build one interceptor",
+    "label": "The wait"
+   }
+  },
+  {
+   "at": "thirty",
+   "cam": [
+    33,
+    51,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      36.5,
+      53.5
+     ],
+     "to": [
+      30.52,
+      50.45
+     ],
+     "missile": true
+    },
+    {
+     "from": [
+      34.5,
+      53
+     ],
+     "to": [
+      30.52,
+      50.45
+     ],
+     "missile": true
+    }
+   ],
+   "card": {
+    "source": "UNITED24 Media",
+    "date": "23 Dec 2026",
+    "headline": "Russia Targets Kyiv With Around 30 Ballistic Missiles as Ukraine Faces Patriot Interceptor Shortage",
+    "number": "30",
+    "number_sub": "ballistic missiles, says Ukraine",
+    "label": "Overnight"
+   }
+  },
+  {
+   "at": "Earlier",
+   "cam": [
+    31,
+    49,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua",
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "UNITED24 Media",
+    "date": "8 Dec 2026",
+    "headline": "Ukraine Has Received No US Patriot Interceptors Since September Amid Russian Strikes, Zelenskyy Says",
+    "photo": "Volodymyr Zelenskyy",
+    "label": "Ukraine's president"
+   }
+  },
+  {
+   "at": "Trump",
+   "cam": [
+    -25,
+    48,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "us",
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington"
+    },
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "card": {
+    "source": "h.ua",
+    "date": "23 Dec 2026",
+    "headline": "Trump Promises Ukraine Small Package of Interceptor Missiles",
+    "photo": "Donald Trump",
+    "label": "His claim, unconfirmed by Kyiv"
+   }
+  },
+  {
+   "at": "Lockheed",
+   "cam": [
+    -92.8,
+    33.6,
+    7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -92.83,
+      33.58
+     ],
+     "label": "Lockheed plant",
+     "sub": "Camden, Arkansas"
+    }
+   ],
+   "card": {
+    "source": "Lockheed Martin",
+    "date": "6 Jan 2026",
+    "headline": "Lockheed Martin and Department of War Advance Landmark Acquisition Transformation to Accelerate PAC-3® MSE Production",
+    "number": "620",
+    "number_sub": "PAC-3 MSE delivered in 2025",
+    "label": "Whole year's output"
+   }
+  },
+  {
+   "at": "Defenders",
+   "cam": [
+    31,
+    50,
+    4.4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      36.5,
+      53.5
+     ],
+     "to": [
+      30.52,
+      50.45
+     ],
+     "missile": true
+    }
+   ],
+   "view": "One night could burn 5 weeks of output."
+  },
+  {
+   "at": "Iran",
+   "cam": [
+    52,
+    33,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      51.4,
+      35.7
+     ],
+     "label": "Tehran"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "23 Dec 2026",
+    "headline": "Why it takes 36 months to build a Patriot interceptor",
+    "logo": "Lockheed Martin",
+    "label": "Iran war depleted stocks"
+   }
+  },
+  {
+   "at": "thousand",
+   "cam": [
+    -92,
+    35,
+    5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -92.83,
+      33.58
+     ],
+     "label": "Lockheed plant",
+     "sub": "Camden, Arkansas"
+    }
+   ],
+   "card": {
+    "source": "Lockheed Martin",
+    "date": "6 Jan 2026",
+    "headline": "Lockheed Martin and Department of War Advance Landmark Acquisition Transformation to Accelerate PAC-3® MSE Production",
+    "number": "2,000",
+    "number_sub": "a year is the target",
+    "label": "Up from about 600"
+   }
+  },
+  {
+   "at": "wrong",
+   "cam": [
+    -60,
+    42,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "view": "Factories don't sprint. They queue."
+  },
+  {
+   "at": "European",
+   "cam": [
+    10,
+    51,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "uk",
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.13,
+      51.5
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    },
+    {
+     "from": [
+      13.4,
+      52.5
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "view": "Your taxes are in this queue too."
+  },
+  {
+   "at": "pension",
+   "cam": [
+    -74,
+    40.7,
+    6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74,
+      40.7
+     ],
+     "label": "Wall Street",
+     "sub": "New York"
+    }
+   ],
+   "view": "Your pension may own the factory."
+  },
+  {
+   "at": "Europe",
+   "cam": [
+    14,
+    51,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "view": "My bet: pay more, wait longer."
+  },
+  {
+   "at": "should",
+   "cam": [
+    -20,
+    48,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua",
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -92.83,
+      33.58
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "face": "Volodymyr Zelenskyy",
+   "question": "Next Patriot: Ukraine, or US stockpile?"
+  }
+ ],
+ "extra_headlines": [
+  "Russia Targets Kyiv With Around 30 Ballistic Missiles as Ukraine Faces Patriot Interceptor Shortage",
+  "Ukraine Has Received No US Patriot Interceptors Since September Amid Russian Strikes, Zelenskyy Says",
+  "Trump Promises Ukraine Small Package of Interceptor Missiles",
+  "Lockheed Martin and Department of War Advance Landmark Acquisition Transformation to Accelerate PAC-3® MSE Production"
+ ],
+ "figures_source": [
+  "https://united24media.com/war-in-ukraine/russia-targets-kyiv-with-around-30-ballistic-missiles-as-ukraine-faces-patriot-interceptor-shortage-25496",
+  "https://united24media.com/war-in-ukraine/ukraine-has-received-no-us-patriot-interceptors-since-september-amid-russian-strikes-zelenskyy-says-25043",
+  "https://en.h.ua/index.php/2026/12/23/trump-small-interceptor-package-ukraine",
+  "https://news.lockheedmartin.com/2026-01-06-Lockheed-Martin-and-Department-of-War-Advance-Landmark-Acquisition-Transformation-to-Accelerate-PAC-3-R-MSE-Production"
+ ],
+ "punch": [
+  {
+   "at": "none",
+   "text": "NONE"
+  },
+  {
+   "at": "queue.",
+   "text": "THEY QUEUE"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Volodymyr Zelenskyy",
+   "type": "person",
+   "at": "Zelenskyy"
+  },
+  {
+   "q": "Patriot missile launcher",
+   "type": "thing",
+   "at": "Patriot"
+  },
+  {
+   "q": "Kyiv skyline",
+   "type": "place",
+   "at": "Kyiv."
+  },
+  {
+   "q": "Donald Trump",
+   "type": "person",
+   "at": "Trump"
+  },
+  {
+   "q": "Lockheed Martin",
+   "type": "entity",
+   "at": "Lockheed"
+  },
+  {
+   "q": "PAC-3 missile launch",
+   "type": "thing",
+   "at": "Defenders"
+  },
+  {
+   "q": "New York Stock Exchange",
+   "type": "place",
+   "at": "pension"
+  }
+ ],
+ "yt_title": "Zelenskyy is running out of Patriot missiles",
+ "caption": "Ukraine is running out of Patriot missiles, and a new one takes 36 months to build. Who should be first in the queue?",
+ "description": "A single Patriot interceptor takes 36 months to build, and Kyiv says it's short of them right now.\nEven a blank cheque doesn't get you one faster. Should Ukraine get the next one or should America refill its own shelves first?",
+ "hashtags": [
+  "ukraine",
+  "zelensky",
+  "patriotmissile",
+  "lockheedmartin",
+  "russia",
+  "worldnews",
+  "breakingnews"
+ ]
+}
