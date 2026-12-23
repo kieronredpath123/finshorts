@@ -1,0 +1,717 @@
+{
+ "id": "d8a8995b11ce",
+ "source": "CNBC",
+ "headline": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
+ "summary": "The IMF approved $1.6 billion for Ukraine and warned that its debt remains unsustainable without further restructuring as Russian attacks strain the economy.",
+ "url": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
+ "format": "newsglobe",
+ "title_card": "Can Putin bankrupt Ukraine before he beats it?",
+ "hook_type": "consequence",
+ "analysis_type": "follow_money",
+ "script": "Vladimir Putin could bankrupt Ukraine before he beats it. And if he does, the bill lands a long way from Kyiv. The IMF just called Ukraine's debt unsustainable. Then it approved another one point six billion dollars anyway. Why lend to a country you think can't pay? Because walking away would cost more. By twenty twenty-eight, that debt is forecast to pass one hundred and thirty percent of Ukraine's economy. The funding it needs has grown by twenty-five billion dollars since July. Russian strikes on power and transport are a big reason. So follow the cash. First, Brussels. The EU sent nearly ten billion euros on Tuesday, mostly for defence. It's part of a ninety billion euro loan, backed by shared borrowing. That's roughly two hundred euros for every person in the EU. Next, the bondholders. They already took heavy losses in twenty twenty-four. I think they'll be asked again. Then, your shopping. The IMF expects Black Sea export closures to last until June. Ukraine sells the world wheat, corn and sunflower oil. Less of that can mean dearer food. Who comes out ahead? Putin, if the lenders get tired first. Personally, I doubt they quit in twenty twenty-seven. Fifty billion dollars is already lined up. The year after worries me more. Should Europe keep paying, or make Russia's frozen money cover it?",
+ "intro": {
+  "top": "Vladimir Putin",
+  "big": [
+   [
+    "BANKRUPT",
+    "red"
+   ],
+   [
+    "UKRAINE?",
+    "white"
+   ]
+  ],
+  "sub": "The IMF just sounded the alarm",
+  "face": "Vladimir Putin",
+  "face_label": "Russia's president"
+ },
+ "beats": [
+  {
+   "cam": [
+    34,
+    51.5,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "side": "left"
+    }
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "bill",
+   "cam": [
+    18,
+    50,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "Where the bill starts"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      30.52,
+      50.45
+     ],
+     "to": [
+      4.35,
+      50.85
+     ]
+    }
+   ]
+  },
+  {
+   "at": "IMF",
+   "cam": [
+    -77,
+    39,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us",
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "IMF",
+     "sub": "Washington"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "headline": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
+    "date": "23 Dec 2026",
+    "number": "$1.6B",
+    "number_sub": "approved anyway",
+    "label": "The new loan"
+   }
+  },
+  {
+   "at": "lend",
+   "cam": [
+    -22,
+    50,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "view": "Walking away would cost more."
+  },
+  {
+   "at": "forecast",
+   "cam": [
+    31.5,
+    49,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "card": {
+    "source": "Reuters",
+    "headline": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on",
+    "date": "22 Dec 2026",
+    "number": "131.7%",
+    "number_sub": "of GDP by 2028, IMF forecast",
+    "label": "Ukraine's debt"
+   }
+  },
+  {
+   "at": "funding",
+   "cam": [
+    33,
+    49,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "card": {
+    "source": "Kyiv Post",
+    "headline": "IMF Clears $1.6 Billion for Ukraine, Greenlighting Second, Third Reviews",
+    "date": "23 Dec 2026",
+    "number": "$165.5B",
+    "number_sub": "needed 2026-29, was $140.3B in July",
+    "label": "The bill"
+   }
+  },
+  {
+   "at": "strikes",
+   "cam": [
+    34,
+    50.5,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "face": "Vladimir Putin",
+   "arcs": [
+    {
+     "from": [
+      36.5,
+      53.5
+     ],
+     "to": [
+      30.52,
+      50.45
+     ],
+     "missile": true
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Power and transport",
+     "sub": "Under attack",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Brussels.",
+   "cam": [
+    14,
+    50.5,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "arcs": [
+    {
+     "from": [
+      4.35,
+      50.85
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      4.35,
+      50.85
+     ],
+     "label": "Brussels",
+     "sub": "Nearly €10B on Tuesday",
+     "side": "left"
+    },
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv"
+    }
+   ]
+  },
+  {
+   "at": "ninety",
+   "cam": [
+    9,
+    49.5,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "headline": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
+    "date": "23 Dec 2026",
+    "number": "€90B",
+    "number_sub": "EU support loan",
+    "label": "Shared borrowing"
+   }
+  },
+  {
+   "at": "roughly",
+   "cam": [
+    9,
+    49.5,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    }
+   ],
+   "view": "About €200 for every person in the EU."
+  },
+  {
+   "at": "bondholders.",
+   "cam": [
+    -0.13,
+    51.5,
+    5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk",
+    "ua"
+   ],
+   "view": "Bondholders lost out in 2024. They'll be asked again."
+  },
+  {
+   "at": "Black",
+   "cam": [
+    32,
+    45.5,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.73,
+      46.48
+     ],
+     "label": "Odesa",
+     "sub": "Closures to June 2027"
+    }
+   ]
+  },
+  {
+   "at": "wheat,",
+   "cam": [
+    20,
+    38,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "arcs": [
+    {
+     "from": [
+      30.73,
+      46.48
+     ],
+     "to": [
+      31.2,
+      30
+     ]
+    },
+    {
+     "from": [
+      30.73,
+      46.48
+     ],
+     "to": [
+      -3.7,
+      40.4
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.73,
+      46.48
+     ],
+     "label": "Wheat, corn, sunflower oil"
+    }
+   ]
+  },
+  {
+   "at": "Putin,",
+   "cam": [
+    37,
+    55,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Moscow",
+     "sub": "Wins if lenders tire"
+    }
+   ]
+  },
+  {
+   "at": "doubt",
+   "cam": [
+    18,
+    51,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "card": {
+    "source": "CNBC",
+    "headline": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
+    "date": "23 Dec 2026",
+    "number": "$50.8B",
+    "number_sub": "lined up for 2027",
+    "label": "Already promised"
+   }
+  },
+  {
+   "at": "worries",
+   "cam": [
+    25,
+    51,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "view": "2027 looks covered. 2028 is the danger."
+  },
+  {
+   "at": "Should",
+   "cam": [
+    22,
+    51.5,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "question": "Europe pays? Or Russia's frozen money?"
+  }
+ ],
+ "extra_headlines": [
+  "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on",
+  "IMF Clears $1.6 Billion for Ukraine, Greenlighting Second, Third Reviews"
+ ],
+ "figures_source": [
+  "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html (IMF: debt 131.7% of GDP in 2028; needs $165.5B vs $140.3B in July; $50.8B assured for 2027; Black Sea corridor closures to June 2027; EU sent nearly EUR10B Tuesday, EUR8.37B for defence, under its EUR90B loan)",
+  "https://www.thestar.com.my/news/world/2026/12/23/imf-warns-on-ukraine-debt-despite-16-billion-funding-as-war-drags-on",
+  "https://www.kyivpost.com/post/93732",
+  "Maths: 165.5 - 140.3 = 25.2; EUR90B / about 450m EU residents = about EUR200. Background: Ukraine's 2024 bond restructuring; EU joint borrowing for the loan agreed December 2025"
+ ],
+ "punch": [
+  {
+   "at": "anyway.",
+   "text": "ANYWAY"
+  },
+  {
+   "at": "tired",
+   "text": "WHO BLINKS?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Vladimir Putin",
+   "type": "person",
+   "at": "Putin"
+  },
+  {
+   "q": "Kyiv skyline",
+   "type": "place",
+   "at": "Kyiv."
+  },
+  {
+   "q": "International Monetary Fund headquarters",
+   "type": "entity",
+   "at": "IMF"
+  },
+  {
+   "q": "Ukraine power station",
+   "type": "thing",
+   "at": "power"
+  },
+  {
+   "q": "European Commission Berlaymont building",
+   "type": "place",
+   "at": "Brussels."
+  },
+  {
+   "q": "Port of Odesa",
+   "type": "place",
+   "at": "Black"
+  },
+  {
+   "q": "wheat harvest",
+   "type": "thing",
+   "at": "wheat,"
+  }
+ ],
+ "yt_title": "Putin could bankrupt Ukraine. Here's who pays",
+ "caption": "Ukraine debt is unsustainable, says the IMF, as Putin's war drags on. Follow who actually pays the bill",
+ "description": "The IMF says Ukraine can't sustain its debt, then signed off another $1.6bn. That sounds mad until you look at the alternative.\nI reckon 2027 is covered and 2028 is where it gets ugly. Should Europe keep paying, or should Russia's frozen money cover it?",
+ "hashtags": [
+  "putin",
+  "ukraine",
+  "imf",
+  "russia",
+  "debt",
+  "europe",
+  "worldnews",
+  "breakingnews"
+ ]
+}
