@@ -1,0 +1,549 @@
+{
+ "id": "cb8529f90c9a",
+ "source": "The Guardian",
+ "headline": "China reportedly considering rare earth export ban after US curbs on AI chips",
+ "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chines",
+ "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+ "format": "newsglobe",
+ "title_card": "Could Xi Jinping cut off the metals in your phone?",
+ "hook_type": "consequence",
+ "analysis_type": "history",
+ "script": "Xi Jinping's China could cut off the metals inside your phone. Not with a tariff. With an outright ban. Beijing is reportedly weighing new limits on rare earth exports. A total ban is one of the options. It's payback for Washington's new AI chip curbs. The bill just needs Donald Trump. He's reportedly warned it could start a large-scale trade war. So why does this threat bite? China refines about ninety-two percent of the world's rare earths. They go into the magnets in phones, electric cars and fighter jets. And Beijing has done this before. In twenty ten, Japan detained a Chinese ship's captain. China quietly stopped the shipments for about two months. Japan's car industry panicked. Back then, over ninety percent of Japan's supply came from China. Now it's closer to two thirds. Fifteen years of effort, and still hooked. Nobody replaces this in one Christmas. A real ban would hit factories first, then prices. Your next car or phone could cost more, or just turn up late. And if your pension tracks global shares, it owns the companies stuck in that queue. But I doubt Xi goes all the way. A total ban pushes every customer to find another supplier. I'd expect slower permits and a longer list instead. If he bans the lot, I misjudged him. So who blinks first, Xi or Trump?",
+ "intro": {
+  "top": "Xi Jinping",
+  "big": [
+   [
+    "TOTAL",
+    "white"
+   ],
+   [
+    "BAN?",
+    "red"
+   ]
+  ],
+  "sub": "The metals inside your phone",
+  "face": "Xi Jinping",
+  "face_label": "China's president"
+ },
+ "beats": [
+  {
+   "cam": [
+    104,
+    33,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Beijing"
+    }
+   ],
+   "face": "Xi Jinping"
+  },
+  {
+   "at": "tariff.",
+   "cam": [
+    108,
+    36,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Beijing",
+     "sub": "Weighing an outright ban"
+    }
+   ]
+  },
+  {
+   "at": "reportedly",
+   "cam": [
+    108,
+    36,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "face": "Xi Jinping",
+   "card": {
+    "source": "The Guardian",
+    "date": "23 Dec 2026",
+    "headline": "China reportedly considering rare earth export ban after US curbs on AI chips",
+    "photo": "Xi Jinping",
+    "label": "China's president"
+   }
+  },
+  {
+   "at": "Washington's",
+   "cam": [
+    -90,
+    39,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "Curbs on AI chips"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Trump.",
+   "cam": [
+    -78,
+    39,
+    5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "23 Dec 2026",
+    "headline": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
+    "photo": "Donald Trump",
+    "label": "His decision next"
+   }
+  },
+  {
+   "at": "refines",
+   "cam": [
+    104,
+    33,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "23 Dec 2026",
+    "headline": "China reportedly considering rare earth export ban after US curbs on AI chips",
+    "number": "92%",
+    "number_sub": "of refined rare earths (IEA)",
+    "label": "China's grip"
+   }
+  },
+  {
+   "at": "magnets",
+   "cam": [
+    60,
+    35,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      116.4,
+      39.9
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ]
+    },
+    {
+     "from": [
+      116.4,
+      39.9
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    },
+    {
+     "from": [
+      116.4,
+      39.9
+     ],
+     "to": [
+      139.7,
+      35.7
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Magnets start here"
+    }
+   ]
+  },
+  {
+   "at": "captain.",
+   "cam": [
+    130,
+    34,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    },
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    }
+   ],
+   "flags": [
+    "jp",
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      139.7,
+      35.7
+     ],
+     "label": "Japan, 2010",
+     "sub": "Captain detained"
+    },
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Beijing",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "stopped",
+   "cam": [
+    128,
+    36,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    },
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    }
+   ],
+   "flags": [
+    "jp",
+    "cn"
+   ],
+   "arcs": [
+    {
+     "from": [
+      116.4,
+      39.9
+     ],
+     "to": [
+      139.7,
+      35.7
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      139.7,
+      35.7
+     ],
+     "label": "Shipments stopped",
+     "sub": "About two months"
+    }
+   ]
+  },
+  {
+   "at": "ninety",
+   "cam": [
+    138,
+    37,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    }
+   ],
+   "flags": [
+    "jp"
+   ],
+   "pins": [
+    {
+     "ll": [
+      139.7,
+      35.7
+     ],
+     "label": "Then: over 90% from China",
+     "sub": "Now: about two thirds"
+    }
+   ]
+  },
+  {
+   "at": "hooked.",
+   "cam": [
+    138,
+    37,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    },
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "view": "Fifteen years on, Japan still can't quit."
+  },
+  {
+   "at": "factories",
+   "cam": [
+    -3,
+    54,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk",
+    "cn"
+   ],
+   "arcs": [
+    {
+     "from": [
+      116.4,
+      39.9
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "Your next car or phone",
+     "sub": "Dearer, or late"
+    }
+   ]
+  },
+  {
+   "at": "doubt",
+   "cam": [
+    104,
+    34,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "view": "A total ban teaches customers to leave."
+  },
+  {
+   "at": "permits",
+   "cam": [
+    108,
+    36,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "view": "My bet: slower permits, longer list."
+  },
+  {
+   "at": "blinks",
+   "cam": [
+    170,
+    40,
+    1.1
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "cn",
+    "us"
+   ],
+   "face": "Xi Jinping",
+   "question": "Who blinks first? Xi or Trump?"
+  }
+ ],
+ "figures_source": [
+  "https://www.spacedaily.com/reports/Auto_sector_reels_from_Chinas_rare_earth_restrictions_999.html (AFP, citing the IEA: China has 92% of global refined rare earth output)",
+  "https://www.khaleejtimes.com/business/how-japan-built-a-rare-earth-supply-chain-without-china (NYT: 2010 captain detained, unannounced two-month embargo, car industry alarm; Japan's reliance 90%+ then, 60-70% now)",
+  "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html (Trump reportedly warns of a large-scale trade war)"
+ ],
+ "punch": [
+  {
+   "at": "hooked.",
+   "text": "STILL HOOKED"
+  },
+  {
+   "at": "late.",
+   "text": "OR LATE"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Xi Jinping",
+   "type": "person",
+   "at": "Xi"
+  },
+  {
+   "q": "rare earth mine",
+   "type": "thing",
+   "at": "rare"
+  },
+  {
+   "q": "semiconductor chip wafer",
+   "type": "thing",
+   "at": "chips."
+  },
+  {
+   "q": "Donald Trump",
+   "type": "person",
+   "at": "Trump."
+  },
+  {
+   "q": "neodymium magnets",
+   "type": "thing",
+   "at": "magnets"
+  },
+  {
+   "q": "Tokyo skyline",
+   "type": "place",
+   "at": "Japan"
+  },
+  {
+   "q": "car factory assembly line",
+   "type": "thing",
+   "at": "factories"
+  }
+ ],
+ "yt_title": "Xi Jinping may ban the metals inside your phone",
+ "caption": "China rare earth export ban: Xi's possible reply to US chip curbs, and why your next phone or car could cost more",
+ "description": "China is reportedly thinking about banning rare earth exports to get back at the US over AI chips.\nJapan got the same treatment in 2010 and it still buys most of its supply from China. I don't think Xi goes for the full ban, but who do you think blinks first?",
+ "hashtags": [
+  "xijinping",
+  "china",
+  "rareearths",
+  "tradewar",
+  "trump",
+  "chips",
+  "worldnews",
+  "breakingnews"
+ ]
+}
