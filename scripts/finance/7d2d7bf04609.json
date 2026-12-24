@@ -1,0 +1,504 @@
+{
+ "id": "7d2d7bf04609",
+ "source": "TechCrunch",
+ "headline": "Tesla delivers its first Cybercab to a private customer",
+ "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+ "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+ "format": "newsglobe",
+ "opener": "statement",
+ "title_card": "Elon Musk just sold a car you can't steer",
+ "hook_type": "you",
+ "analysis_type": "scale",
+ "script": "Elon Musk just sold a car you can't steer. And the priciest part might not be the car. Tesla has handed its first Cybercab to a private customer. Two seats. No steering wheel. No pedals. It costs just under thirty thousand dollars. Cheap, for a robot. But owners also pay two hundred and ninety-nine dollars a month to use it. Add that up. It's about three thousand six hundred a year. Keep it five years, and that's eighteen thousand on top. More than half the car again. And it only works in three places: Austin, Dallas and Miami. Fancy a trip to New York? Take a plane. Then there's Washington. Federal officials are still investigating whether it meets safety standards. Those standards expect a brake pedal. Remember when software came in a box? You paid once. Then everything went monthly. I think cars are next. You buy the metal. Musk rents you the driver. And with an American index fund in your pension, you probably own some Tesla. That monthly rent is the dream its investors are paying for. My bet? Within five years, rival carmakers copy the subscription, not the missing wheel. If Tesla scraps the fee, I got it wrong. So would you rent a robot driver, or keep your steering wheel?",
+ "intro": {
+  "top": "Elon Musk's Cybercab",
+  "big": [
+   [
+    "NO WHEEL",
+    "red"
+   ],
+   [
+    "NO PEDALS",
+    "white"
+   ]
+  ],
+  "sub": "And somebody just bought one",
+  "face": "Elon Musk",
+  "face_label": "Tesla's boss"
+ },
+ "beats": [
+  {
+   "cam": [
+    -97,
+    36,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Elon Musk"
+  },
+  {
+   "at": "car",
+   "cam": [
+    -97.74,
+    30.27,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.74,
+      30.27
+     ],
+     "label": "Austin",
+     "sub": "Texas",
+     "side": "left"
+    }
+   ],
+   "face": "Elon Musk"
+  },
+  {
+   "at": "Tesla",
+   "cam": [
+    -97.74,
+    30.27,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.74,
+      30.27
+     ],
+     "label": "Austin",
+     "sub": "Texas",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "TechCrunch",
+    "date": "23 Dec 2026",
+    "headline": "Tesla delivers its first Cybercab to a private customer",
+    "logo": "Tesla",
+    "label": "First private sale"
+   }
+  },
+  {
+   "at": "thirty",
+   "cam": [
+    -99,
+    31.5,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.74,
+      30.27
+     ],
+     "label": "Austin",
+     "sub": "Texas",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "TechCrunch",
+    "date": "23 Dec 2026",
+    "headline": "Tesla delivers its first Cybercab to a private customer",
+    "number": "$29,990",
+    "number_sub": "starting price",
+    "label": "The car"
+   }
+  },
+  {
+   "at": "ninety",
+   "cam": [
+    -99,
+    31.5,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.74,
+      30.27
+     ],
+     "label": "Austin",
+     "sub": "Texas",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "TechCrunch",
+    "date": "23 Dec 2026",
+    "headline": "Tesla delivers its first Cybercab to a private customer",
+    "number": "$299",
+    "number_sub": "every month, to use it",
+    "label": "The subscription"
+   }
+  },
+  {
+   "at": "Keep",
+   "cam": [
+    -97,
+    37,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "view": "5 years of fees: about $18,000."
+  },
+  {
+   "at": "three",
+   "cam": [
+    -90,
+    30,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "red"
+    },
+    {
+     "name": "Florida",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.74,
+      30.27
+     ],
+     "label": "Austin",
+     "sub": "Texas",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -96.8,
+      32.78
+     ],
+     "label": "Dallas"
+    },
+    {
+     "ll": [
+      -80.19,
+      25.76
+     ],
+     "label": "Miami"
+    }
+   ]
+  },
+  {
+   "at": "Fancy",
+   "cam": [
+    -86,
+    35,
+    3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.74,
+      30.27
+     ],
+     "label": "Austin",
+     "sub": "Texas",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -74.0,
+      40.71
+     ],
+     "label": "New York",
+     "sub": "Not covered",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -97.74,
+      30.27
+     ],
+     "to": [
+      -74.0,
+      40.71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Washington",
+   "cam": [
+    -77.04,
+    38.9,
+    7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington DC",
+     "sub": "Safety investigation"
+    }
+   ],
+   "card": {
+    "source": "Capital Digest",
+    "date": "23 Dec 2026",
+    "headline": "Tesla delivers first private Cybercab as robotaxi push moves ahead under NHTSA review",
+    "photo": "Elon Musk",
+    "label": "Still under investigation"
+   }
+  },
+  {
+   "at": "software",
+   "cam": [
+    -119.5,
+    37.3,
+    5
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "gold"
+    }
+   ],
+   "view": "Software went monthly. Cars are next."
+  },
+  {
+   "at": "metal",
+   "cam": [
+    -97,
+    36,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "view": "You buy the metal. Musk rents you the driver."
+  },
+  {
+   "at": "pension",
+   "cam": [
+    -74.0,
+    40.71,
+    6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.0,
+      40.71
+     ],
+     "label": "Wall Street",
+     "sub": "New York"
+    }
+   ],
+   "view": "Your pension may own some Tesla."
+  },
+  {
+   "at": "bet",
+   "cam": [
+    -20,
+    42,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Japan",
+     "fill": "blue"
+    },
+    {
+     "name": "China",
+     "fill": "blue"
+    }
+   ],
+   "view": "My bet: rivals copy the fee, not the car."
+  },
+  {
+   "at": "would",
+   "cam": [
+    -97.74,
+    30.27,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Texas",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.74,
+      30.27
+     ],
+     "label": "Austin",
+     "sub": "Texas",
+     "side": "left"
+    }
+   ],
+   "face": "Elon Musk",
+   "question": "Rent a robot driver, or keep the wheel?"
+  }
+ ],
+ "extra_headlines": [
+  "Tesla delivers first private Cybercab as robotaxi push moves ahead under NHTSA review"
+ ],
+ "figures_source": [
+  "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+  "https://capitaldigest.com/tesla-delivers-first-private-cybercab-as-robotaxi-push-moves-ahead-under-nhtsa-review/"
+ ],
+ "punch": [
+  {
+   "at": "pedals",
+   "text": "NO PEDALS"
+  },
+  {
+   "at": "monthly",
+   "text": "MONTHLY"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Elon Musk",
+   "type": "person",
+   "at": "Elon"
+  },
+  {
+   "q": "Tesla Cybercab",
+   "type": "thing",
+   "at": "car"
+  },
+  {
+   "q": "Tesla",
+   "type": "entity",
+   "at": "Tesla"
+  },
+  {
+   "q": "Austin Texas skyline",
+   "type": "place",
+   "at": "Austin"
+  },
+  {
+   "q": "Miami skyline",
+   "type": "place",
+   "at": "Miami"
+  },
+  {
+   "q": "US Department of Transportation headquarters",
+   "type": "gov",
+   "at": "Washington"
+  },
+  {
+   "q": "New York Stock Exchange",
+   "type": "place",
+   "at": "pension"
+  }
+ ],
+ "yt_title": "Elon Musk just sold a car you can't steer",
+ "caption": "Tesla Cybercab just went to its first private buyer. No steering wheel, no pedals, and $299 a month to use it. Would you?",
+ "description": "Tesla just handed over its first Cybercab to a private customer. No wheel, no pedals, and a monthly bill to make it move.\nFive years of that fee adds up to about $18,000. Would you rent a robot driver or keep your steering wheel?",
+ "hashtags": [
+  "elonmusk",
+  "tesla",
+  "cybercab",
+  "robotaxi",
+  "selfdrivingcars",
+  "tech",
+  "worldnews"
+ ]
+}

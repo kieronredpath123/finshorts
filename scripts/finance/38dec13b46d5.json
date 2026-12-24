@@ -1,0 +1,699 @@
+{
+ "id": "38dec13b46d5",
+ "source": "CNBC",
+ "headline": "Trump says 'no immediate plan' for new military action against Iran",
+ "summary": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
+ "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+ "format": "newsglobe",
+ "title_card": "Will Netanyahu get the Iran strikes he wants?",
+ "hook_type": "question",
+ "analysis_type": "ripple",
+ "script": "Why does Benjamin Netanyahu want new strikes on Iran? He isn't even prime minister anymore. And Donald Trump's reply could decide what you pay for petrol. Hours before Trump met Israel's new leader, Netanyahu went on Fox News. He called for action to help bring down Iran's regime. Then Trump sat down with Gadi Eisenkot in Florida. His line on Iran? No immediate plan. Sounds calm. But look at the water. That same day, American forces disabled a cargo ship in the Gulf of Oman. The US military says it tried to break the naval blockade. They've turned back a hundred and seventy-five ships since July. So the bombs can wait. The squeeze hasn't stopped. And the squeeze travels. First, ships near Iran cost more to insure. Next, that leaks into crude. Before the war, a fifth of the world's oil squeezed through Hormuz. Finally it's your petrol, your flights, your weekly shop. Now, Wall Street banks expect cheaper oil next year. Honestly, I think they're trusting two words too much. Immediate isn't never. Traders can price a war. They can price a peace. Maybe is what keeps every barrel expensive. My bet? Trump holds off into January and lets the blockade do the work. American strikes before New Year would prove me wrong. So who's right on Iran: Netanyahu, or Trump?",
+ "intro": {
+  "top": "Netanyahu vs Trump",
+  "big": [
+   [
+    "NEW STRIKES",
+    "red"
+   ],
+   [
+    "ON IRAN?",
+    "white"
+   ]
+  ],
+  "sub": "Trump just gave his answer",
+  "face": "Benjamin Netanyahu",
+  "face_label": "Israel's former PM"
+ },
+ "beats": [
+  {
+   "cam": [
+    44,
+    32,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      51.4,
+      35.7
+     ],
+     "label": "Tehran"
+    },
+    {
+     "ll": [
+      35.2,
+      31.8
+     ],
+     "label": "Jerusalem",
+     "side": "left"
+    }
+   ],
+   "face": "Benjamin Netanyahu"
+  },
+  {
+   "at": "strikes",
+   "cam": [
+    44,
+    32.5,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      51.4,
+      35.7
+     ],
+     "label": "Tehran"
+    },
+    {
+     "ll": [
+      35.2,
+      31.8
+     ],
+     "label": "Jerusalem",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      35.2,
+      31.8
+     ],
+     "to": [
+      51.4,
+      35.7
+     ],
+     "missile": true
+    }
+   ]
+  },
+  {
+   "at": "Trump's",
+   "cam": [
+    -15,
+    36,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -80.04,
+      26.68
+     ],
+     "label": "Mar-a-Lago",
+     "sub": "Palm Beach, Florida"
+    },
+    {
+     "ll": [
+      51.4,
+      35.7
+     ],
+     "label": "Tehran"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -80.04,
+      26.68
+     ],
+     "to": [
+      51.4,
+      35.7
+     ]
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "23 Dec 2026",
+    "headline": "Trump says 'no immediate plan' for new military action against Iran",
+    "photo": "Donald Trump",
+    "label": "His reply"
+   }
+  },
+  {
+   "at": "Fox",
+   "cam": [
+    38,
+    32,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "blue"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      35.2,
+      31.8
+     ],
+     "label": "Jerusalem",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "23 Dec 2026",
+    "headline": "Trump says 'no immediate plan' for new military action against Iran",
+    "photo": "Benjamin Netanyahu",
+    "label": "Urged new strikes"
+   }
+  },
+  {
+   "at": "Eisenkot",
+   "cam": [
+    -81.5,
+    28,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Florida",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -80.04,
+      26.68
+     ],
+     "label": "Mar-a-Lago",
+     "sub": "Palm Beach, Florida"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "22 Dec 2026",
+    "headline": "Israel's Eisenkot lands in Florida for first meeting with Trump",
+    "photo": "Gadi Eisenkot",
+    "label": "Israel's new PM"
+   }
+  },
+  {
+   "at": "immediate",
+   "cam": [
+    53,
+    32,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      51.4,
+      35.7
+     ],
+     "label": "Tehran"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "23 Dec 2026",
+    "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "photo": "Donald Trump",
+    "label": "After the meeting"
+   }
+  },
+  {
+   "at": "water",
+   "cam": [
+    58,
+    25,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Oman",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      58.8,
+      24.8
+     ],
+     "label": "Gulf of Oman"
+    }
+   ],
+   "view": "Watch the water, not the words."
+  },
+  {
+   "at": "seventy-five",
+   "cam": [
+    58.5,
+    25,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Oman",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      58.8,
+      24.8
+     ],
+     "label": "Gulf of Oman"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "23 Dec 2026",
+    "headline": "Trump says 'no immediate plan' for new military action against Iran",
+    "number": "175",
+    "number_sub": "ships turned back since July",
+    "label": "US blockade"
+   }
+  },
+  {
+   "at": "squeeze",
+   "cam": [
+    55,
+    28,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      51.4,
+      35.7
+     ],
+     "label": "Tehran"
+    }
+   ],
+   "view": "Bombs can wait. The squeeze hasn't stopped."
+  },
+  {
+   "at": "insure",
+   "cam": [
+    56.4,
+    26.4,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Oman",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.4,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      51.5,
+      27.5
+     ],
+     "to": [
+      56.4,
+      26.6
+     ]
+    },
+    {
+     "from": [
+      56.4,
+      26.6
+     ],
+     "to": [
+      59.5,
+      24.5
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "23 Dec 2026",
+    "headline": "Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA",
+    "number": "1 IN 5",
+    "number_sub": "barrels used Hormuz before the war",
+    "label": "Why it matters"
+   }
+  },
+  {
+   "at": "petrol",
+   "cam": [
+    25,
+    40,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "Your petrol"
+    },
+    {
+     "ll": [
+      56.4,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "side": "right"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      56.4,
+      26.6
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    }
+   ],
+   "view": "Petrol, flights, food: you pay too."
+  },
+  {
+   "at": "Wall",
+   "cam": [
+    -74,
+    40.7,
+    6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74,
+      40.7
+     ],
+     "label": "Wall Street",
+     "sub": "New York"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "23 Dec 2026",
+    "headline": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
+    "number": "2027",
+    "number_sub": "banks see cheaper oil",
+    "label": "The forecast"
+   }
+  },
+  {
+   "at": "never",
+   "cam": [
+    54,
+    31,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      51.4,
+      35.7
+     ],
+     "label": "Tehran"
+    }
+   ],
+   "view": "'Immediate' isn't 'never'."
+  },
+  {
+   "at": "Maybe",
+   "cam": [
+    52,
+    27,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.4,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "side": "left"
+    }
+   ],
+   "view": "Maybe keeps oil expensive."
+  },
+  {
+   "at": "January",
+   "cam": [
+    58,
+    25,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Oman",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      58.8,
+      24.8
+     ],
+     "label": "Gulf of Oman"
+    }
+   ],
+   "view": "My bet: no US strikes before New Year."
+  },
+  {
+   "at": "right",
+   "cam": [
+    5,
+    34,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Israel",
+     "fill": "blue"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      35.2,
+      31.8
+     ],
+     "label": "Jerusalem",
+     "side": "left"
+    },
+    {
+     "ll": [
+      51.4,
+      35.7
+     ],
+     "label": "Tehran"
+    }
+   ],
+   "face": "Benjamin Netanyahu",
+   "question": "Right on Iran: Netanyahu or Trump?"
+  }
+ ],
+ "figures_source": [
+  "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html"
+ ],
+ "punch": [
+  {
+   "at": "squeeze",
+   "text": "THE SQUEEZE"
+  },
+  {
+   "at": "never",
+   "text": "NOT NEVER"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Benjamin Netanyahu",
+   "type": "person",
+   "at": "Netanyahu"
+  },
+  {
+   "q": "Donald Trump",
+   "type": "person",
+   "at": "Trump's"
+  },
+  {
+   "q": "Gadi Eisenkot",
+   "type": "person",
+   "at": "Eisenkot"
+  },
+  {
+   "q": "cargo ship at sea",
+   "type": "thing",
+   "at": "cargo"
+  },
+  {
+   "q": "Strait of Hormuz oil tanker",
+   "type": "thing",
+   "at": "Hormuz"
+  },
+  {
+   "q": "petrol pump",
+   "type": "thing",
+   "at": "petrol"
+  },
+  {
+   "q": "Wall Street sign New York",
+   "type": "place",
+   "at": "Wall"
+  }
+ ],
+ "yt_title": "Netanyahu wants new strikes on Iran. Trump just answered",
+ "caption": "Netanyahu wants new strikes on Iran and Trump says there's no immediate plan. Your petrol price is stuck in the middle.",
+ "description": "Netanyahu isn't even prime minister anymore and he's still pushing for new strikes on Iran. Trump says there's no immediate plan.\nMeanwhile the US blockade carries on, and that's the bit that ends up at the petrol pump. Who's right on this one, Netanyahu or Trump?",
+ "hashtags": [
+  "netanyahu",
+  "iran",
+  "trump",
+  "israel",
+  "oilprice",
+  "worldnews",
+  "breakingnews"
+ ]
+}

@@ -1,0 +1,509 @@
+{
+ "id": "a19878df73cf",
+ "source": "CNBC",
+ "headline": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+ "summary": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
+ "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+ "format": "newsglobe",
+ "title_card": "Why did the Spy Sheikh quit Trump's crypto firm?",
+ "hook_type": "contrarian",
+ "analysis_type": "myth",
+ "script": "Donald Trump's crypto firm just lost its Spy Sheikh. He didn't cash out. He gave his stake away. And a date in January may explain the rush. Sheikh Tahnoon runs national security for the United Arab Emirates. Investors he backs held forty nine percent of World Liberty Financial. That's the Trump family's crypto company. They agreed to pay five hundred million dollars for it, four days before Trump returned to office. Now that stake reportedly sits with an American charitable trust. Easy answer: crypto scared him off. World Liberty's token has crashed more than ninety seven percent from its peak. A thousand pounds at the top would be under thirty now. But I don't think price explains this. Investors who lose faith usually sell. They don't hand over nearly half a company. Look at Washington. Democrats get subpoena power in under two weeks. One senator wants World Liberty's records by January the fourth. The sheikh also controls an AI firm cleared for advanced American chips. The administration denies wrongdoing, and there's no evidence his money influenced that. My bet? He's protecting the chips, not the crypto. Abu Dhabi can replace a token. Those chips are harder. If you own any coin, take the lesson. The biggest backer can leave overnight, and you'll hear about it last. So was this a clean exit, or a nervous one?",
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "SPY SHEIKH",
+    "red"
+   ],
+   [
+    "QUITS",
+    "white"
+   ]
+  ],
+  "sub": "He gave away 49% of the family crypto firm",
+  "face": "Donald Trump",
+  "face_label": "US president"
+ },
+ "beats": [
+  {
+   "cam": [
+    -60,
+    34,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Trump's crypto firm",
+     "side": "left"
+    }
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "Sheikh.",
+   "cam": [
+    53,
+    25,
+    3
+   ],
+   "areas": [
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      54.37,
+      24.45
+     ],
+     "label": "The Spy Sheikh",
+     "sub": "Abu Dhabi"
+    }
+   ]
+  },
+  {
+   "at": "gave",
+   "cam": [
+    -15,
+    36,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      54.37,
+      24.45
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ]
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "headline": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+    "date": "23 Dec 2026",
+    "number": "49%",
+    "number_sub": "of World Liberty Financial",
+    "label": "Given away"
+   }
+  },
+  {
+   "at": "Tahnoon",
+   "cam": [
+    54,
+    24.3,
+    5
+   ],
+   "areas": [
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      54.37,
+      24.45
+     ],
+     "label": "Sheikh Tahnoon",
+     "sub": "UAE national security adviser"
+    }
+   ]
+  },
+  {
+   "at": "Trump",
+   "cam": [
+    -90,
+    38,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "CNBC",
+    "headline": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+    "date": "23 Dec 2026",
+    "photo": "Donald Trump",
+    "label": "The family's crypto company"
+   }
+  },
+  {
+   "at": "five",
+   "cam": [
+    -12,
+    38,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      54.37,
+      24.45
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ]
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "headline": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+    "date": "23 Dec 2026",
+    "number": "$500M",
+    "number_sub": "agreed 4 days before he took office",
+    "label": "The price"
+   }
+  },
+  {
+   "at": "charitable",
+   "cam": [
+    -88,
+    39,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "US charitable trust",
+     "sub": "Now holds the 49%",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "crashed",
+   "cam": [
+    -95,
+    39,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "headline": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+    "date": "23 Dec 2026",
+    "number": "-97%",
+    "number_sub": "from its peak",
+    "label": "World Liberty's token"
+   }
+  },
+  {
+   "at": "thousand",
+   "cam": [
+    -2,
+    54,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "£1,000 at the top. Under £30 now."
+  },
+  {
+   "at": "price",
+   "cam": [
+    53,
+    25,
+    3
+   ],
+   "areas": [
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "view": "Investors who lose faith sell. They don't give it away."
+  },
+  {
+   "at": "Washington",
+   "cam": [
+    -77,
+    38.9,
+    6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "US Congress",
+     "sub": "New majority, subpoena power"
+    }
+   ]
+  },
+  {
+   "at": "records",
+   "cam": [
+    -77,
+    38.9,
+    6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "headline": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+    "date": "23 Dec 2026",
+    "number": "4 Jan",
+    "number_sub": "deadline to hand over records",
+    "label": "The date that matters"
+   }
+  },
+  {
+   "at": "chips.",
+   "cam": [
+    20,
+    34,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      54.37,
+      24.45
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      54.37,
+      24.45
+     ],
+     "label": "G42",
+     "sub": "Tahnoon's AI firm"
+    }
+   ]
+  },
+  {
+   "at": "protecting",
+   "cam": [
+    54,
+    24.3,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "view": "He's protecting the chips, not the crypto."
+  },
+  {
+   "at": "lesson.",
+   "cam": [
+    10,
+    45,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "view": "Big backers leave first. You hear last."
+  },
+  {
+   "at": "clean",
+   "cam": [
+    -20,
+    36,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "question": "Clean exit? Or a nervous one?"
+  }
+ ],
+ "figures_source": [
+  "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html (49% stake given to a US charitable trust, per WSJ; $500M agreed four days before inauguration; WLF token down more than 97% from peak; Democrats gain subpoena power in under two weeks; Sen. Blumenthal's 4 Jan records deadline; G42 chip access; administration denies wrongdoing, no evidence of influence)",
+  "Maths: 97% off 1,000 leaves 30"
+ ],
+ "punch": [
+  {
+   "at": "away.",
+   "text": "GAVE IT AWAY"
+  },
+  {
+   "at": "overnight,",
+   "text": "OVERNIGHT"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump",
+   "type": "person",
+   "at": "Trump's"
+  },
+  {
+   "q": "Abu Dhabi skyline",
+   "type": "place",
+   "at": "Emirates."
+  },
+  {
+   "q": "bitcoin coin",
+   "type": "thing",
+   "at": "token"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Washington"
+  },
+  {
+   "q": "computer chip",
+   "type": "thing",
+   "at": "chips."
+  }
+ ],
+ "yt_title": "Trump's crypto firm just lost its Spy Sheikh. Why now?",
+ "caption": "Trump crypto firm World Liberty just lost its UAE Spy Sheikh backer. He gave the 49% stake away",
+ "description": "A UAE sheikh's investors agreed to pay $500m for nearly half of the Trump family's crypto firm. Now they've handed the stake to a charitable trust.\nI don't buy that it's about the token crashing. The timing looks more interesting to me. Clean exit or a nervous one?",
+ "hashtags": [
+  "trump",
+  "worldlibertyfinancial",
+  "crypto",
+  "uae",
+  "sheikhtahnoon",
+  "bitcoin",
+  "worldnews",
+  "breakingnews"
+ ]
+}

@@ -1,0 +1,644 @@
+{
+ "id": "26538d01f9f0",
+ "source": "CNBC",
+ "headline": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+ "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+ "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+ "format": "newsglobe",
+ "title_card": "Why did Elon Musk's SpaceX slow Ukraine down?",
+ "hook_type": "name_number",
+ "analysis_type": "history",
+ "script": "Elon Musk's company put a speed limit on Ukraine's war. Eighty miles an hour. And a gadget blamed for it is sold in ordinary shops. SpaceX has now admitted it slowed Starlink across Ukraine on purpose. Go faster than eighty, and the connection was restricted. That's fine for a truck. It's useless for a fast attack drone. SpaceX says it found extensive drone use it never agreed to. Kyiv's embassy says nobody warned them about any misuse first. The cap has been lifted in most places. In Russian-held areas, it's still on. We've seen a version of this before. In twenty twenty-two, Musk refused to switch on Starlink near Crimea. Back then, it was one request, for one raid. This time, it covered a whole country. So who pays for that? If you're in Europe, probably you. The EU is already building its own satellite network. The budget is about ten billion euros of public and private money. I think this admission makes that bill grow. SpaceX shareholders carry a risk too. Governments hate depending on a supplier who can slow them down. I'd change my mind if Europe signs another big Starlink deal in twenty twenty-seven. And that gadget? Often a Starlink Mini, the small dish sold to campers. A camping gadget ended up flying in a war. Was Musk right to slow it, or should Ukraine decide?",
+ "intro": {
+  "top": "Elon Musk",
+  "big": [
+   [
+    "80 MPH",
+    "red"
+   ],
+   [
+    "LIMIT",
+    "white"
+   ]
+  ],
+  "sub": "On Ukraine's Starlink",
+  "face": "Elon Musk",
+  "face_label": "SpaceX boss"
+ },
+ "beats": [
+  {
+   "cam": [
+    33,
+    49,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "side": "left"
+    }
+   ],
+   "face": "Elon Musk"
+  },
+  {
+   "at": "Eighty",
+   "cam": [
+    32,
+    48.8,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "face": "Elon Musk",
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "80 mph limit",
+     "sub": "On every Starlink link"
+    }
+   ]
+  },
+  {
+   "at": "admitted",
+   "cam": [
+    -97,
+    31,
+    3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us",
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.16,
+      25.99
+     ],
+     "label": "SpaceX",
+     "sub": "Starbase, Texas"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "headline": "SpaceX confirms it slowed satellite communication system in Ukraine",
+    "date": "23 Dec 2026",
+    "photo": "Elon Musk",
+    "label": "The admission"
+   }
+  },
+  {
+   "at": "faster",
+   "cam": [
+    -30,
+    45,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us",
+    "ua"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -97.16,
+      25.99
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "card": {
+    "source": "The Verge",
+    "headline": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+    "date": "23 Dec 2026",
+    "number": "80 mph",
+    "number_sub": "the Starlink cap",
+    "label": "The limit"
+   }
+  },
+  {
+   "at": "drone.",
+   "cam": [
+    36,
+    49,
+    4.6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      35.05,
+      48.46
+     ],
+     "to": [
+      39.3,
+      48.57
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.18,
+      48.28
+     ],
+     "label": "The front line",
+     "sub": "Too slow for attack drones",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "extensive",
+   "cam": [
+    32,
+    49,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "card": {
+    "source": "CNBC",
+    "headline": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+    "date": "23 Dec 2026",
+    "logo": "SpaceX",
+    "label": "SpaceX's reason"
+   }
+  },
+  {
+   "at": "embassy",
+   "cam": [
+    -77,
+    39,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "ua",
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Ukraine's embassy",
+     "sub": "Says nobody warned them"
+    }
+   ]
+  },
+  {
+   "at": "lifted",
+   "cam": [
+    36,
+    48,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Cap lifted",
+     "side": "left"
+    },
+    {
+     "ll": [
+      38,
+      47.9
+     ],
+     "label": "Still capped",
+     "sub": "Russian-held areas"
+    }
+   ]
+  },
+  {
+   "at": "Crimea.",
+   "cam": [
+    34.2,
+    45.6,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "face": "Elon Musk",
+   "pins": [
+    {
+     "ll": [
+      34.1,
+      45.2
+     ],
+     "label": "Crimea",
+     "sub": "2022: Musk said no"
+    }
+   ]
+  },
+  {
+   "at": "whole",
+   "cam": [
+    32,
+    48.8,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "view": "2022: one raid. 2026: a whole country."
+  },
+  {
+   "at": "Europe,",
+   "cam": [
+    9,
+    49.5,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      4.35,
+      50.85
+     ],
+     "label": "Brussels",
+     "sub": "Building its own Starlink",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "admission",
+   "cam": [
+    9,
+    49.5,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    }
+   ],
+   "view": "Europe's satellite bill is going up."
+  },
+  {
+   "at": "shareholders",
+   "cam": [
+    -97,
+    33,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "BBC",
+    "headline": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+    "date": "23 Dec 2026",
+    "logo": "SpaceX",
+    "label": "The risk for shareholders"
+   }
+  },
+  {
+   "at": "depending",
+   "cam": [
+    -35,
+    45,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -97.16,
+      25.99
+     ],
+     "to": [
+      4.35,
+      50.85
+     ]
+    },
+    {
+     "from": [
+      -97.16,
+      25.99
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "view": "Nobody wants a supplier who can slow them down."
+  },
+  {
+   "at": "gadget?",
+   "cam": [
+    31,
+    49,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Starlink Mini",
+     "sub": "Bought in ordinary shops"
+    }
+   ]
+  },
+  {
+   "at": "Was",
+   "cam": [
+    31,
+    49.5,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "face": "Elon Musk",
+   "question": "Musk was right? Or Ukraine decides?"
+  }
+ ],
+ "figures_source": [
+  "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html (80 mph cap on all Starlink in Ukraine after mid-October; still on in Russian-controlled areas, lifted elsewhere; extensive unauthorised use, much of it on retail Starlink minis; SpaceX 'never agreed to support that activity'; embassy: no advance notice of misuse)",
+  "Background: Musk confirmed in Sept 2023 that he refused a 2022 request to activate Starlink near Crimea; EU IRIS2 constellation, about EUR10.6bn public-private budget, contract signed Dec 2024"
+ ],
+ "punch": [
+  {
+   "at": "purpose.",
+   "text": "ON PURPOSE"
+  },
+  {
+   "at": "probably",
+   "text": "YOU PAY"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Elon Musk",
+   "type": "person",
+   "at": "Musk's"
+  },
+  {
+   "q": "SpaceX Starbase",
+   "type": "entity",
+   "at": "SpaceX"
+  },
+  {
+   "q": "Starlink dish",
+   "type": "thing",
+   "at": "Starlink"
+  },
+  {
+   "q": "military drone",
+   "type": "thing",
+   "at": "drone."
+  },
+  {
+   "q": "Kyiv skyline",
+   "type": "place",
+   "at": "Kyiv's"
+  },
+  {
+   "q": "Crimea coast",
+   "type": "place",
+   "at": "Crimea."
+  },
+  {
+   "q": "European Commission Berlaymont building",
+   "type": "place",
+   "at": "EU"
+  },
+  {
+   "q": "Starlink Mini",
+   "type": "thing",
+   "at": "Mini,"
+  }
+ ],
+ "yt_title": "Elon Musk's SpaceX admits it slowed Ukraine's Starlink",
+ "caption": "Starlink in Ukraine was slowed on purpose, SpaceX admits. Elon Musk's company set an 80 mph limit",
+ "description": "SpaceX has finally said it: Starlink in Ukraine was capped at 80 mph on purpose, because of drones.\nMusk's side says the rules were broken, Kyiv says nobody warned them. I reckon Europe ends up paying for its own version faster now.\nWas he right to slow it, or should that be Ukraine's call?",
+ "hashtags": [
+  "elonmusk",
+  "starlink",
+  "ukraine",
+  "spacex",
+  "russia",
+  "drones",
+  "worldnews",
+  "breakingnews"
+ ]
+}
