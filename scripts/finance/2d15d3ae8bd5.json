@@ -1,0 +1,616 @@
+{
+ "id": "2d15d3ae8bd5",
+ "source": "BBC",
+ "headline": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+ "summary": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
+ "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "title_card": "Why won't Putin extend the Christmas truce?",
+ "hook_type": "consequence",
+ "analysis_type": "prediction",
+ "script": "Vladimir Putin's Kremlin just brushed off a longer Christmas truce. And the clue is hiding in the days between. Russia and Ukraine are in a forty-eight hour ceasefire. Both sides already report violations. Zelenskyy wants the quiet to run into January. Britain and France are backing him. Moscow's reply? Three short truces were agreed, and that's it. Christmas. New Year. Orthodox Christmas. Donald Trump brokered them, and he calls it an important step toward peace. But look at the calendar. Between each truce, there's a gap. In those gaps, the missiles can fly again. Zelenskyy wants the gaps closed. The Kremlin seems happy leaving them open. I think that tells you more than any speech. A short pause costs Putin very little. A long one gets awkward to end. It happened in twenty twenty-five. His Easter truce lasted thirty hours. The Kremlin wouldn't extend that either. Your money comes in through one door. Energy. That same November, oil fell two percent on talk of a Ukraine deal. Real quiet could take pressure off petrol and heating. Three stop-start truces won't do that. Traders can't price a peace with an expiry date. My bet: the Christmas truce ends Friday night, with no extension. Big strikes return before New Year's Eve. If Moscow stays quiet through that first gap, I'm wrong, and happily. So is Putin testing peace, or just reloading?",
+ "intro": {
+  "top": "Vladimir Putin",
+  "big": [
+   [
+    "48 HOURS",
+    "red"
+   ],
+   [
+    "THEN WHAT?",
+    "white"
+   ]
+  ],
+  "sub": "The Kremlin won't extend the truce",
+  "face": "Vladimir Putin",
+  "face_label": "Russia's president"
+ },
+ "beats": [
+  {
+   "cam": [
+    45,
+    54,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "Christmas",
+   "cam": [
+    37.6,
+    55.7,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "The Kremlin",
+     "sub": "Moscow"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "24 Dec 2026",
+    "headline": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+    "photo": "Vladimir Putin",
+    "label": "Russia's president"
+   }
+  },
+  {
+   "at": "forty",
+   "cam": [
+    33,
+    49,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "24 Dec 2026",
+    "headline": "Russia and Ukraine largely observe holiday ceasefire",
+    "number": "48",
+    "number_sub": "hours of quiet",
+    "label": "The Christmas truce"
+   }
+  },
+  {
+   "at": "Zelenskyy",
+   "cam": [
+    30.5,
+    50.2,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "Wants it to run into January"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "24 Dec 2026",
+    "headline": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+    "photo": "Volodymyr Zelenskyy",
+    "label": "Ukraine's president"
+   }
+  },
+  {
+   "at": "Britain",
+   "cam": [
+    12,
+    50,
+    2.5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "uk",
+    "ua"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.13,
+      51.5
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    },
+    {
+     "from": [
+      2.35,
+      48.86
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "London",
+     "side": "left"
+    },
+    {
+     "ll": [
+      2.35,
+      48.86
+     ],
+     "label": "Paris"
+    }
+   ]
+  },
+  {
+   "at": "Moscow's",
+   "cam": [
+    40,
+    55.7,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Moscow",
+     "sub": "No extension discussed"
+    }
+   ],
+   "card": {
+    "source": "Yeni Safak",
+    "date": "24 Dec 2026",
+    "headline": "Kremlin says no discussions held on extending Christmas ceasefire",
+    "number": "3",
+    "number_sub": "short truces agreed",
+    "label": "What Moscow signed up to"
+   }
+  },
+  {
+   "at": "Trump",
+   "cam": [
+    -60,
+    45,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    },
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      37.62,
+      55.75
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "Brokered the truces",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "calendar.",
+   "cam": [
+    34,
+    49.5,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "view": "Look at the gaps between truces."
+  },
+  {
+   "at": "missiles",
+   "cam": [
+    36,
+    52,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "arcs": [
+    {
+     "from": [
+      39.2,
+      51.67
+     ],
+     "to": [
+      30.52,
+      50.45
+     ],
+     "missile": true
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "Exposed again in the gaps",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "closed.",
+   "cam": [
+    31,
+    49.5,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "card": {
+    "source": "Euronews",
+    "date": "24 Dec 2026",
+    "headline": "Ukraine and allies call on Russia to extend Christmas truce into January",
+    "photo": "Volodymyr Zelenskyy",
+    "label": "Wants the gaps closed"
+   }
+  },
+  {
+   "at": "short",
+   "cam": [
+    60,
+    57,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "view": "A short pause costs Putin little."
+  },
+  {
+   "at": "Easter",
+   "cam": [
+    36,
+    50.5,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      34.0,
+      48.6
+     ],
+     "label": "Easter 2025",
+     "sub": "A 30-hour truce, then war again"
+    }
+   ]
+  },
+  {
+   "at": "Energy.",
+   "cam": [
+    -2,
+    54,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Real quiet could ease your bills."
+  },
+  {
+   "at": "Traders",
+   "cam": [
+    -0.1,
+    51.5,
+    7
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.1,
+      51.51
+     ],
+     "label": "London",
+     "sub": "Where Brent oil trades"
+    }
+   ]
+  },
+  {
+   "at": "bet:",
+   "cam": [
+    34,
+    50,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "view": "No extension. Strikes back by New Year."
+  },
+  {
+   "at": "testing",
+   "cam": [
+    45,
+    54,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "face": "Vladimir Putin",
+   "question": "Testing peace? Or just reloading?"
+  }
+ ],
+ "extra_headlines": [
+  "Ukraine and allies call on Russia to extend Christmas truce into January",
+  "Kremlin says no discussions held on extending Christmas ceasefire"
+ ],
+ "figures_source": [
+  "https://en.yenisafak.com/world/kremlin-says-no-discussions-held-on-extending-christmas-ceasefire-3727133 (48-hour truce to 2101 GMT Friday; 3 ceasefires agreed; Trump: important step forward toward peace)",
+  "https://newswav.com/article/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january-A2612_31eHne (Euronews: UK, France and others back extension; New Year and Orthodox Christmas truces; both sides report violations)",
+  "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c (truce brokered by Trump; violations on both sides)",
+  "https://www.dawn.com/news/1905595 (Putin's 30-hour Easter 2025 truce; Peskov: not extended)",
+  "https://www.rte.ie/news/business/2025/1125/1545798-oil-prices-fall-amid-ukraine-peace-deal-reports (Nov 2025: Brent -1.9%, WTI -2.1% on Ukraine peace deal reports)"
+ ],
+ "punch": [
+  {
+   "at": "gap.",
+   "text": "THE GAP"
+  },
+  {
+   "at": "Energy.",
+   "text": "YOUR BILLS"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Vladimir Putin",
+   "type": "person",
+   "at": "Putin's"
+  },
+  {
+   "q": "Moscow Kremlin",
+   "type": "place",
+   "at": "Kremlin"
+  },
+  {
+   "q": "Volodymyr Zelenskyy",
+   "type": "person",
+   "at": "Zelenskyy"
+  },
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Trump"
+  },
+  {
+   "q": "Kyiv skyline",
+   "type": "place",
+   "at": "missiles"
+  },
+  {
+   "q": "oil pump jack",
+   "type": "thing",
+   "at": "oil"
+  },
+  {
+   "q": "petrol pump",
+   "type": "thing",
+   "at": "petrol"
+  }
+ ],
+ "yt_title": "Putin's Kremlin won't extend the Christmas truce. Here's why",
+ "caption": "Putin Ukraine Christmas truce: the Kremlin won't stretch it into January, and the gaps between the truces tell you why",
+ "description": "Zelensky wants the Christmas truce to run into January. The Kremlin says three short ones were agreed and that's that.\nI keep looking at the days in between, and at what a stop-start war does to energy bills.\nIs Putin testing peace or just reloading?",
+ "hashtags": [
+  "putin",
+  "ukraine",
+  "russia",
+  "ceasefire",
+  "zelensky",
+  "trump",
+  "worldnews",
+  "breakingnews"
+ ]
+}
