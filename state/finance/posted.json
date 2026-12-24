@@ -6701,8 +6701,19 @@
       "youtube"
     ],
     "request_id": "a595d985ae9d46f48e35b2c766225a1b",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "SKwvIdlRZK0",
+        "post_url": "https://www.youtube.com/watch?v=SKwvIdlRZK0",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-24T18:08:05.481Z"
+      }
+    ],
+    "checked_at": "2026-12-24T22:13:05+00:00"
   },
   "9caf21e986ac": {
     "at": "2026-12-24T19:39:08+00:00",
