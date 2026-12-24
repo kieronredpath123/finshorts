@@ -59,6 +59,14 @@ def _num(v):
 
 # ---------------------------------------------------------------- collect
 
+def _uploads(info):
+    """Every upload that put this video online, oldest first. A re-post of the platform that failed replaces the
+    posted.json record, so the platforms that worked the first time are only in its "previous" uploads."""
+    earlier = [u for u in info.get("previous") or [] if u.get("request_id")
+               and (not u.get("results") or any(x.get("success") for x in u["results"]))]
+    return [u for u in earlier if u["request_id"] != info["request_id"]] + [info]
+
+
 def collect(ch_name):
     ch = channel(ch_name)
     user = ch["upload_post_user"]
@@ -108,35 +116,45 @@ def collect(ch_name):
         last = rec.get("fetched_at")
         if age > FRESH_DAYS and last and (now - datetime.fromisoformat(last)).days < 7:
             continue
-        if calls:
-            time.sleep(PACE)
-        calls += 1
-        try:
-            body = _get(f"/uploadposts/post-analytics/{info['request_id']}")
-        except Exception as e:
-            errors.append(f"{vid}: {e}")
-            print(f"!! {vid}: {e}")
-            continue
-        up = (body.get("post") or {}).get("upload_timestamp")
-        try:
-            if up:
-                t = datetime.fromisoformat(str(up).replace("Z", "+00:00"))
-                rec["posted_at"] = (t if t.tzinfo else t.replace(tzinfo=timezone.utc)).isoformat(timespec="seconds")
-        except ValueError:
-            pass
-        for p, pm in (body.get("platforms") or {}).items():
-            if not isinstance(pm, dict) or not (pm.get("success") or pm.get("post_metrics") or pm.get("platform_post_id")):
+        done = False
+        for n, up in enumerate(_uploads(info)):
+            if calls:
+                time.sleep(PACE)
+            calls += 1
+            try:
+                body = _get(f"/uploadposts/post-analytics/{up['request_id']}")
+            except Exception as e:
+                errors.append(f"{vid}: {e}")
+                print(f"!! {vid}: {e}")
                 continue
-            metrics = pm.get("post_metrics") or {}
-            prec = rec["platforms"].setdefault(p, {"history": {}})
-            prec["post_id"] = pm.get("platform_post_id") or prec.get("post_id")
-            prec["url"] = pm.get("post_url") or prec.get("url")
-            if pm.get("post_metrics_error"):
-                prec["error"] = str(pm["post_metrics_error"])[:200]
-            if metrics:
-                prec["metrics"] = metrics
-                prec.pop("error", None)
-                prec["history"][today] = {k: metrics[k] for k in HISTORY_KEYS if k in metrics}
+            live = up["at"]
+            ts = (body.get("post") or {}).get("upload_timestamp")
+            try:
+                if ts:
+                    t = datetime.fromisoformat(str(ts).replace("Z", "+00:00"))
+                    live = (t if t.tzinfo else t.replace(tzinfo=timezone.utc)).isoformat(timespec="seconds")
+            except ValueError:
+                pass
+            if n == 0:
+                rec["posted_at"] = live   # when the video first went up
+            for p, pm in (body.get("platforms") or {}).items():
+                if not isinstance(pm, dict) or not (pm.get("success") or pm.get("post_metrics") or pm.get("platform_post_id")):
+                    continue
+                metrics = pm.get("post_metrics") or {}
+                prec = rec["platforms"].setdefault(p, {"history": {}})
+                if n:
+                    prec["posted_at"] = live   # this platform only got it in a later re-post
+                prec["post_id"] = pm.get("platform_post_id") or prec.get("post_id")
+                prec["url"] = pm.get("post_url") or prec.get("url")
+                if pm.get("post_metrics_error"):
+                    prec["error"] = str(pm["post_metrics_error"])[:200]
+                if metrics:
+                    prec["metrics"] = metrics
+                    prec.pop("error", None)
+                    prec["history"][today] = {k: metrics[k] for k in HISTORY_KEYS if k in metrics}
+            done = True
+        if not done:
+            continue
         rec["fetched_at"] = now.isoformat(timespec="seconds")
     write_json(ad / "posts.json", store)
     print(f"posts: refreshed {calls}, {len(errors)} errors")
@@ -217,7 +235,7 @@ def monetisation(ch_name):
         chan_views = sum(window.values()) if window else None
         # channel-level daily views lag 2-3 days (YouTube especially), so also sum this window's videos
         vs = [_num(((r["platforms"].get(p) or {}).get("metrics") or {}).get("views")) for r in posts.values()
-              if datetime.fromisoformat(r["posted_at"]).date() > start]
+              if datetime.fromisoformat((r["platforms"].get(p) or {}).get("posted_at", r["posted_at"])).date() > start]
         vs = [v for v in vs if v is not None]
         vid_views = sum(vs) if vs else None
         if chan_views is not None and chan_views >= (vid_views or 0):
@@ -264,12 +282,12 @@ def report(ch_name):
     for vid, rec in posts.items():
         sc = read_json(sdir / f"{vid}.json", {})
         meta = read_json(ROOT / "out" / f"{vid}.json", {})
-        posted_at = datetime.fromisoformat(rec["posted_at"])
-        age_h = (now - posted_at).total_seconds() / 3600
         for p, prec in rec.get("platforms", {}).items():
             m = prec.get("metrics") or {}
             if not m:
                 continue
+            posted_at = datetime.fromisoformat(prec.get("posted_at", rec["posted_at"]))
+            age_h = (now - posted_at).total_seconds() / 3600
             score = _views_at_48h(prec, posted_at)
             fy = next((x.get("percentage") for x in m.get("impression_sources") or []
                        if x.get("impression_source") == "For You"), None)
