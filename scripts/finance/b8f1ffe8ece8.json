@@ -1,0 +1,681 @@
+{
+ "id": "b8f1ffe8ece8",
+ "source": "FT",
+ "headline": "China’s export curbs on mini jet engines punish Ukraine’s war effort",
+ "summary": "Kyiv officials and defence manufacturers say Chinese trade regime is harder on Ukraine than on Russian companies",
+ "url": "https://www.ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "opener": "statement",
+ "title_card": "Xi Jinping's rules are choking Ukraine's drones",
+ "hook_type": "contrarian",
+ "analysis_type": "myth",
+ "script": "Xi Jinping's export rules are choking Ukraine's drone makers. And Kyiv welcomed those rules. It's all about a mini jet engine, first designed for model aircraft. Now it pushes attack drones to around five hundred kilometres an hour. In November, China tightened exports of nearly all of them. Sounds even-handed. One rule, both armies. Ukrainian drone makers say otherwise. TAF Industries reportedly gets batches of three to twenty. Its founder says orders for a thousand get stopped at customs. Russia, he claims, still buys huge quantities. Beijing says it strictly controls anything with a military use. Kyiv had handed over evidence of Chinese parts inside Russian drones. The crackdown was meant to hurt Moscow. I think that's the trap. A rule only bites whoever can't sneak round it. Russia shares a giant border with China. Ukraine doesn't. Now look at the price. These engines reportedly cost up to ten thousand dollars. A thousand of them is ten million. A single Patriot missile costs millions. Ukraine wants jet drones that can hunt other drones, and save those missiles. Fewer engines means leaning on the pricey option. If you pay tax in Europe, part of that lands on you. My bet? Europe is building its own engines within a year, and paying more for them. If China reopens the tap by summer, I'm wrong. Should Europe build its own, or pressure Xi instead?",
+ "intro": {
+  "top": "Xi Jinping",
+  "big": [
+   [
+    "ENGINES",
+    "white"
+   ],
+   [
+    "BLOCKED",
+    "red"
+   ]
+  ],
+  "sub": "Ukraine's drone makers squeezed",
+  "face": "Xi Jinping",
+  "face_label": "China's president"
+ },
+ "beats": [
+  {
+   "cam": [
+    80,
+    42,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "face": "Xi Jinping"
+  },
+  {
+   "at": "choking",
+   "cam": [
+    33,
+    49,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn",
+    "ua"
+   ],
+   "face": "Xi Jinping",
+   "arcs": [
+    {
+     "from": [
+      116.4,
+      39.9
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Engines held back",
+     "sub": "Ukraine's drone makers",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "mini",
+   "cam": [
+    31,
+    49,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "cn",
+    "ua"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "24 Dec 2026",
+    "headline": "China’s export curbs on mini jet engines punish Ukraine’s war effort",
+    "photo": "Xi Jinping",
+    "label": "China's president"
+   }
+  },
+  {
+   "at": "attack",
+   "cam": [
+    36,
+    50,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "400-600 km/h",
+     "sub": "Jet-powered drones"
+    }
+   ]
+  },
+  {
+   "at": "November,",
+   "cam": [
+    105,
+    36,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Beijing",
+     "sub": "Export rules tightened in November"
+    }
+   ]
+  },
+  {
+   "at": "Ukrainian",
+   "cam": [
+    31,
+    49,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "cn",
+    "ua"
+   ],
+   "card": {
+    "source": "LIGA.net",
+    "date": "24 Dec 2026",
+    "headline": "FT: Chinese restrictions on small jet engine exports hit Ukraine harder than Russia",
+    "number": "3-20",
+    "number_sub": "engines per batch",
+    "label": "What TAF reportedly gets"
+   }
+  },
+  {
+   "at": "huge",
+   "cam": [
+    75,
+    50,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "cn",
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      116.4,
+      39.9
+     ],
+     "to": [
+      37.62,
+      55.75
+     ]
+    }
+   ],
+   "card": {
+    "source": "Reflect",
+    "date": "24 Dec 2026",
+    "headline": "FT: China's engine export curbs hit Ukraine harder than Russia",
+    "photo": "Vladimir Putin",
+    "label": "Russia's president"
+   }
+  },
+  {
+   "at": "Beijing",
+   "cam": [
+    112,
+    38,
+    3
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "face": "Xi Jinping",
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Beijing's answer",
+     "sub": "Dual-use goods strictly controlled",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "evidence",
+   "cam": [
+    34,
+    52,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      30.52,
+      50.45
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv's evidence",
+     "sub": "Chinese parts in Russian drones",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "trap.",
+   "cam": [
+    60,
+    48,
+    2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "cn",
+    "ru"
+   ],
+   "view": "A rule only bites whoever can't dodge it."
+  },
+  {
+   "at": "border",
+   "cam": [
+    108,
+    48,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "cn",
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      127.5,
+      50.2
+     ],
+     "label": "Russia-China border",
+     "sub": "Ukraine has no such link",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "price.",
+   "cam": [
+    31,
+    49,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "24 Dec 2026",
+    "headline": "China’s export curbs on mini jet engines punish Ukraine’s war effort",
+    "number": "$10,000",
+    "number_sub": "top reported price per engine",
+    "label": "1,000 engines = $10m"
+   }
+  },
+  {
+   "at": "Patriot",
+   "cam": [
+    31,
+    49.5,
+    4.6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Patriots cost millions",
+     "sub": "Each missile",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "tax",
+   "cam": [
+    14,
+    52,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Denmark",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Norway",
+     "fill": "blue"
+    },
+    {
+     "name": "Finland",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "view": "Fewer cheap engines. A bigger bill for you."
+  },
+  {
+   "at": "bet?",
+   "cam": [
+    11,
+    51,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Denmark",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Norway",
+     "fill": "blue"
+    },
+    {
+     "name": "Finland",
+     "fill": "blue"
+    }
+   ],
+   "view": "My bet: Europe builds its own, and pays more."
+  },
+  {
+   "at": "Should",
+   "cam": [
+    70,
+    45,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Denmark",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Norway",
+     "fill": "blue"
+    },
+    {
+     "name": "Finland",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "cn",
+    "ua"
+   ],
+   "face": "Xi Jinping",
+   "question": "Build our own? Or pressure Xi?"
+  }
+ ],
+ "extra_headlines": [
+  "FT: China's engine export curbs hit Ukraine harder than Russia",
+  "FT: Chinese restrictions on small jet engine exports hit Ukraine harder than Russia"
+ ],
+ "figures_source": [
+  "https://en.reflect.ee/article/ft-chinas-engine-export-curbs-hit-ukraine-harder-than-russia-509378 (November curbs, model aircraft origin, 1,000-piece customs quote, Russia's huge quantities, Kyiv welcomed the rules after sharing data, Beijing's reply)",
+  "https://biz.liga.net/en/it/news/ft-chinese-restrictions-on-small-jet-engine-exports-hit-ukraine-harder-than-russia (strike and interceptor drone makers affected)",
+  "https://dealroom.co/news/other-1bnmf09-chinas-export-curbs-on-mini-jet-engines-punish-ukraines-war-effort/ (summary of the FT story: batches of 3 to 20, $7,500-$10,000 per engine, 400-600 kph, all but the smallest engines)"
+ ],
+ "punch": [
+  {
+   "at": "trap.",
+   "text": "THE TRAP"
+  },
+  {
+   "at": "tax",
+   "text": "YOU PAY"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Xi Jinping",
+   "type": "person",
+   "at": "Xi"
+  },
+  {
+   "q": "Kyiv skyline",
+   "type": "place",
+   "at": "Kyiv"
+  },
+  {
+   "q": "model jet engine turbine",
+   "type": "thing",
+   "at": "engine,"
+  },
+  {
+   "q": "military drone",
+   "type": "thing",
+   "at": "drones"
+  },
+  {
+   "q": "Beijing Great Hall of the People",
+   "type": "place",
+   "at": "Beijing"
+  },
+  {
+   "q": "Patriot missile launcher",
+   "type": "thing",
+   "at": "Patriot"
+  }
+ ],
+ "yt_title": "Xi Jinping's engine rules are choking Ukraine's drones",
+ "caption": "China drone engine export curbs: Ukraine says it gets a handful of mini jet engines while Russia still buys in bulk",
+ "description": "China tightened exports of mini jet engines in November, and Ukrainian drone makers say they're the ones going without.\nKyiv had actually welcomed the rules. Cheap engines are how you save very expensive missiles, so this ends up on a tax bill somewhere.\nShould Europe build its own or lean on Beijing?",
+ "hashtags": [
+  "china",
+  "ukraine",
+  "xijinping",
+  "drones",
+  "russia",
+  "worldnews",
+  "breakingnews"
+ ]
+}
