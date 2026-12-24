@@ -1,0 +1,694 @@
+{
+ "id": "66067415ff6c",
+ "source": "BBC",
+ "headline": "Finland says unmanned object shot down after crossing eastern border with Russia",
+ "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+ "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro",
+ "format": "newsglobe",
+ "title_card": "What crossed Putin's border before Finland shot it down?",
+ "hook_type": "consequence",
+ "analysis_type": "bull_bear",
+ "script": "Vladimir Putin's border with NATO just got crossed. Finland opened fire. And the owner may not be who you're picturing. On Wednesday, an unmanned object flew in from the Russian side. Finnish jets tracked it for about half an hour. Then, over a quiet forest, they shot it down. Nobody was hurt. Finland's air force believes it hasn't done that since World War Two. Drone or missile? They can't say yet. And they won't say who fired it. Take the worst case. Russia was testing how fast NATO reacts. That leaves Finland guarding thirteen hundred kilometres of very nervous border. Now the calmer case. In March, drones crashed in Finland, and at least one was Ukrainian. Kyiv apologised, and blamed Russian jamming. I think this is another stray. If the wreckage is a Russian missile, I'm wrong. Your money moves either way. Finland is already heading for three point two percent of its economy on defence. It's cutting healthcare at the same time. NATO's target is even higher, three and a half percent by twenty thirty-five. So if you pay tax in a NATO country, you're helping fund this. Defence companies win. Hospitals and schools compete for what's left. One lost drone can push that bill up, even if nobody meant it. Should Finland shoot first, or work out what it is first?",
+ "intro": {
+  "top": "Vladimir Putin",
+  "big": [
+   [
+    "SHOT",
+    "red"
+   ],
+   [
+    "DOWN",
+    "white"
+   ]
+  ],
+  "sub": "Over Finland, inside NATO",
+  "face": "Vladimir Putin",
+  "face_label": "Russia's president"
+ },
+ "beats": [
+  {
+   "cam": [
+    30,
+    63,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "Finland",
+   "cam": [
+    26.5,
+    64,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "pins": [
+    {
+     "ll": [
+      25.9,
+      63.5
+     ],
+     "label": "Shot down here",
+     "sub": "Central Finland",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "unmanned",
+   "cam": [
+    28,
+    63.8,
+    4.4
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "23 Dec 2026",
+    "headline": "Finland says unmanned object shot down after crossing eastern border with Russia",
+    "photo": "Alexander Stubb",
+    "label": "Finland's president"
+   }
+  },
+  {
+   "at": "tracked",
+   "cam": [
+    26.5,
+    63.5,
+    5.6
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      25.9,
+      63.5
+     ],
+     "label": "F/A-18 Hornets",
+     "sub": "Tracked it for 30+ minutes",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "forest,",
+   "cam": [
+    25.9,
+    63.5,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      25.9,
+      63.5
+     ],
+     "label": "Near Pihtipudas",
+     "sub": "No injuries"
+    }
+   ]
+  },
+  {
+   "at": "believes",
+   "cam": [
+    26,
+    64,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    }
+   ],
+   "card": {
+    "source": "Al Jazeera",
+    "date": "24 Dec 2026",
+    "headline": "Finland shoots down flying object, probes suspected airspace violation",
+    "number": "WW2",
+    "number_sub": "the last time, says the air force",
+    "label": "A first in decades"
+   }
+  },
+  {
+   "at": "missile?",
+   "cam": [
+    30,
+    62.5,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "card": {
+    "source": "Kyiv Independent",
+    "date": "23 Dec 2026",
+    "headline": "Finland shoots down unidentified aerial object that entered airspace from Russia",
+    "number": "?",
+    "number_sub": "drone or missile",
+    "label": "Still unknown"
+   }
+  },
+  {
+   "at": "worst",
+   "cam": [
+    36,
+    60,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "view": "Worst case: a test of NATO."
+  },
+  {
+   "at": "guarding",
+   "cam": [
+    29,
+    65,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      29.8,
+      64.6
+     ],
+     "label": "1,340 km",
+     "sub": "Finland's border with Russia",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "March,",
+   "cam": [
+    27.5,
+    61.3,
+    5.6
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      27.3,
+      61
+     ],
+     "label": "March 2026",
+     "sub": "Drones crashed in the southeast",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Kyiv",
+   "cam": [
+    31,
+    52,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv apologised",
+     "sub": "Blamed Russian jamming",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "another",
+   "cam": [
+    28,
+    58,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Finland",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "view": "My bet: a stray, not an attack."
+  },
+  {
+   "at": "heading",
+   "cam": [
+    25.5,
+    62.5,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    }
+   ],
+   "card": {
+    "source": "Reuters",
+    "date": "23 Apr 2026",
+    "headline": "Finland to spend 3.2% of GDP on defence by 2030 despite austerity",
+    "number": "3.2%",
+    "number_sub": "of GDP by 2030",
+    "label": "Finland's defence bill"
+   }
+  },
+  {
+   "at": "NATO's",
+   "cam": [
+    13,
+    54,
+    2.5
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Norway",
+     "fill": "blue"
+    },
+    {
+     "name": "Estonia",
+     "fill": "blue"
+    },
+    {
+     "name": "Latvia",
+     "fill": "blue"
+    },
+    {
+     "name": "Lithuania",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Denmark",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      24.94,
+      60.17
+     ],
+     "to": [
+      4.35,
+      50.85
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      4.35,
+      50.85
+     ],
+     "label": "NATO target: 3.5%",
+     "sub": "Of GDP by 2035",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "companies",
+   "cam": [
+    13,
+    54,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Norway",
+     "fill": "blue"
+    },
+    {
+     "name": "Estonia",
+     "fill": "blue"
+    },
+    {
+     "name": "Latvia",
+     "fill": "blue"
+    },
+    {
+     "name": "Lithuania",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Denmark",
+     "fill": "blue"
+    }
+   ],
+   "view": "Defence wins. Hospitals and schools compete."
+  },
+  {
+   "at": "lost",
+   "cam": [
+    22,
+    59,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Norway",
+     "fill": "blue"
+    },
+    {
+     "name": "Estonia",
+     "fill": "blue"
+    },
+    {
+     "name": "Latvia",
+     "fill": "blue"
+    },
+    {
+     "name": "Lithuania",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Denmark",
+     "fill": "blue"
+    }
+   ],
+   "view": "One stray drone can still raise your bill."
+  },
+  {
+   "at": "Should",
+   "cam": [
+    28,
+    63,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "question": "Shoot first? Or identify it first?"
+  }
+ ],
+ "extra_headlines": [
+  "Finland shoots down flying object, probes suspected airspace violation",
+  "Finland shoots down unidentified aerial object that entered airspace from Russia",
+  "Finland to spend 3.2% of GDP on defence by 2030 despite austerity"
+ ],
+ "figures_source": [
+  "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation (tracked over 30 minutes, shot down 11:55 local 23 Dec near Pihtipudas, no injuries, 1,340 km border, believed first since WW2, origin not stated)",
+  "https://kyivindependent.com/finland-shoots-down-unidentified-aerial-object-that-entered-airspace-from-russia/ (March drones, at least one Ukrainian; Kyiv apologised and blamed Russian electronic warfare)",
+  "https://www.internazionale.it/ultime-notizie-reuters/2026/04/23/finland-to-spend-3-2-of-gdp-on-defence-by-2030-despite-austerity (Reuters: 3.2% of GDP by 2030, NATO target 3.5% by 2035, cuts to healthcare and social services)"
+ ],
+ "punch": [
+  {
+   "at": "wrong.",
+   "text": "I'M WRONG"
+  },
+  {
+   "at": "tax",
+   "text": "YOU PAY"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Vladimir Putin",
+   "type": "person",
+   "at": "Putin's"
+  },
+  {
+   "q": "Finnish Air Force F/A-18 Hornet",
+   "type": "thing",
+   "at": "jets"
+  },
+  {
+   "q": "Finland forest winter",
+   "type": "place",
+   "at": "forest,"
+  },
+  {
+   "q": "Finland Russia border",
+   "type": "place",
+   "at": "border."
+  },
+  {
+   "q": "military drone",
+   "type": "thing",
+   "at": "drones"
+  },
+  {
+   "q": "Kyiv skyline",
+   "type": "place",
+   "at": "Kyiv"
+  },
+  {
+   "q": "NATO headquarters Brussels",
+   "type": "place",
+   "at": "NATO's"
+  }
+ ],
+ "yt_title": "Something crossed Putin's border. Finland shot it down",
+ "caption": "Finland shot down an object that crossed from Russia, and nobody will say yet if it was a drone or a missile",
+ "description": "Finland's jets shot down something that came over the Russian border, and the air force thinks it's the first time since the Second World War.\nCould be a test, could be a drone that got lost. I lean towards lost, but the defence bill goes up in both versions.\nShoot first, or identify it first?",
+ "hashtags": [
+  "finland",
+  "putin",
+  "russia",
+  "nato",
+  "ukraine",
+  "drones",
+  "worldnews",
+  "breakingnews"
+ ]
+}
