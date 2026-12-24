@@ -1,0 +1,595 @@
+{
+ "id": "2adf69a11fc3",
+ "source": "BBC",
+ "headline": "US and China agree to extend trade truce by six months",
+ "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+ "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "title_card": "What did Xi Jinping really win from Washington?",
+ "hook_type": "name_number",
+ "analysis_type": "bull_bear",
+ "script": "Xi Jinping just got six more months from Washington. And he may be about to lose something bigger. The trade truce was due to die on January tenth. Now it runs to July tenth. Beijing confirmed it on Christmas Eve. So tariffs stay frozen, and the rare earths keep moving. Chinese data says shipments to America are back to early twenty twenty-five levels. Sounds friendly. But look at Congress. Both chambers just passed sweeping new chip controls, unanimously. They'd stop America and its allies selling China many of the machines that make chips. Beijing has threatened to retaliate. And one signature is missing. Donald Trump's. Best case, he stalls, the truce holds, and shelves stay full. Your next phone or laptop skips a price jump. Worst case, he signs. China squeezes rare earths again. Factories slow down, and the chip shares inside your pension take the hit. We've seen that film. In twenty twenty-five, tariffs shot past one hundred percent before both sides backed down. Honestly? I lean towards the best case, but only just. Neither leader wants empty shelves. Still, count the extensions. Two months, then six. That's not peace. It's a rented ceasefire, and the rent keeps going up. If Trump signs that bill in January, I got this wrong. So who needs this truce more, Xi or Trump?",
+ "intro": {
+  "top": "Xi Jinping",
+  "big": [
+   [
+    "6 MORE",
+    "red"
+   ],
+   [
+    "MONTHS",
+    "white"
+   ]
+  ],
+  "sub": "One signature could wreck it",
+  "face": "Xi Jinping",
+  "face_label": "China's president"
+ },
+ "beats": [
+  {
+   "cam": [
+    108,
+    34,
+    1.9
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "face": "Xi Jinping"
+  },
+  {
+   "at": "Washington.",
+   "cam": [
+    -80,
+    38,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "cn",
+    "us"
+   ],
+   "face": "Xi Jinping",
+   "arcs": [
+    {
+     "from": [
+      116.4,
+      39.9
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "Six more months"
+    }
+   ]
+  },
+  {
+   "at": "truce",
+   "cam": [
+    -90,
+    40,
+    2.1
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "24 Dec 2026",
+    "headline": "US and China agree to extend trade truce by six months",
+    "photo": "Scott Bessent",
+    "label": "US Treasury secretary"
+   }
+  },
+  {
+   "at": "Beijing",
+   "cam": [
+    112,
+    37,
+    3
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Beijing",
+     "sub": "Confirmed on 24 December"
+    }
+   ],
+   "card": {
+    "source": "AP",
+    "date": "24 Dec 2026",
+    "headline": "China’s Commerce Ministry confirms China-US trade truce will extend for 6 months until July",
+    "photo": "Xi Jinping",
+    "label": "China's president"
+   }
+  },
+  {
+   "at": "rare",
+   "cam": [
+    109.9,
+    41,
+    5
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      109.97,
+      41.8
+     ],
+     "label": "Bayan Obo",
+     "sub": "Giant rare earth mine",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "shipments",
+   "cam": [
+    170,
+    42,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "cn",
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      121.5,
+      31.2
+     ],
+     "to": [
+      -118.2,
+      33.7
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      121.5,
+      31.2
+     ],
+     "label": "Shanghai",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -118.2,
+      33.7
+     ],
+     "label": "Los Angeles"
+    }
+   ]
+  },
+  {
+   "at": "Congress.",
+   "cam": [
+    -77.5,
+    38.5,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "US Congress",
+     "sub": "Both chambers said yes"
+    }
+   ],
+   "card": {
+    "source": "Fortune",
+    "date": "24 Dec 2026",
+    "headline": "Trump, Xi extend U.S.-China trade truce, even as Congress passes sweeping chip controls",
+    "photo": "United States Capitol",
+    "label": "Passed unanimously"
+   }
+  },
+  {
+   "at": "machines",
+   "cam": [
+    5.4,
+    51.4,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      5.4,
+      51.4
+     ],
+     "label": "Veldhoven",
+     "sub": "Home of chip machine maker ASML"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "23 Dec 2026",
+    "headline": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+    "logo": "ASML",
+    "label": "Sells machines to China"
+   }
+  },
+  {
+   "at": "retaliate.",
+   "cam": [
+    112,
+    36,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "arcs": [
+    {
+     "from": [
+      116.4,
+      39.9
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ]
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "23 Dec 2026",
+    "headline": "AI chip curbs await Trump’s call as China reportedly weighs retaliation",
+    "photo": "Wang Yi",
+    "label": "China's foreign minister"
+   }
+  },
+  {
+   "at": "signature",
+   "cam": [
+    -77.5,
+    38.5,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "23 Dec 2026",
+    "headline": "Trump leaves open whether he’ll sign AI chip export control bill",
+    "photo": "Donald Trump",
+    "label": "Said \"we'll see\""
+   }
+  },
+  {
+   "at": "Best",
+   "cam": [
+    -95,
+    38,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "view": "Best case: he stalls, prices hold."
+  },
+  {
+   "at": "Worst",
+   "cam": [
+    108,
+    34,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "view": "Worst case: he signs, metals stop."
+  },
+  {
+   "at": "film.",
+   "cam": [
+    -170,
+    40,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "2025 tariff war",
+     "sub": "Rates passed 100%"
+    }
+   ]
+  },
+  {
+   "at": "Honestly?",
+   "cam": [
+    127.5,
+    36,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "South Korea",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      129.08,
+      35.18
+     ],
+     "label": "Busan",
+     "sub": "Truce struck here, Oct 2025"
+    }
+   ]
+  },
+  {
+   "at": "extensions.",
+   "cam": [
+    127.5,
+    36,
+    4
+   ],
+   "areas": [
+    {
+     "name": "South Korea",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "NBC News",
+    "date": "23 Dec 2026",
+    "headline": "U.S. and China extend trade truce by 6 months in surprise announcement",
+    "number": "6 months",
+    "number_sub": "new deadline: July 10",
+    "label": "The last one was two months"
+   }
+  },
+  {
+   "at": "rented",
+   "cam": [
+    150,
+    38,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "view": "Not peace. A rented ceasefire."
+  },
+  {
+   "at": "needs",
+   "cam": [
+    -170,
+    40,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "cn",
+    "us"
+   ],
+   "face": "Xi Jinping",
+   "question": "Who needs it more? Xi or Trump?"
+  }
+ ],
+ "extra_headlines": [
+  "U.S. and China extend trade truce by 6 months in surprise announcement",
+  "China’s Commerce Ministry confirms China-US trade truce will extend for 6 months until July",
+  "Trump, Xi extend U.S.-China trade truce, even as Congress passes sweeping chip controls"
+ ],
+ "figures_source": [
+  "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200 (to July 10 2027; rare earth exports to US back to early 2025 levels; both chambers passed bill unanimously, covers US and allies' chipmaking equipment; China threatened to retaliate)",
+  "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/ (previous extension was two months, expiring in January)",
+  "https://www.local10.com/news/politics/2026/12/23/trump-administration-says-the-us-and-china-agree-to-extend-their-trade-truce-for-6-months/ (AP: China's Commerce Ministry confirmed on Thursday 24 Dec)",
+  "https://fortune.com/2026/12/24/us-china-trade-truce-extended-july-2027-congress-chip-bills (headline)",
+  "https://www.freemalaysiatoday.com/category/highlight/2026/12/24/us-china-extend-trade-truce-until-july-10-says-bessent (AFP: tariff levels frozen through July 10)"
+ ],
+ "punch": [
+  {
+   "at": "missing.",
+   "text": "NOT SIGNED"
+  },
+  {
+   "at": "rented",
+   "text": "RENTED"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Xi Jinping official portrait",
+   "type": "person",
+   "at": "Xi"
+  },
+  {
+   "q": "Great Hall of the People Beijing",
+   "type": "place",
+   "at": "Beijing"
+  },
+  {
+   "q": "container ship port",
+   "type": "thing",
+   "at": "shipments"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Congress."
+  },
+  {
+   "q": "ASML headquarters",
+   "type": "entity",
+   "at": "machines"
+  },
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "laptop computer",
+   "type": "thing",
+   "at": "phone"
+  },
+  {
+   "q": "circuit board chip",
+   "type": "thing",
+   "at": "chip"
+  }
+ ],
+ "yt_title": "Xi Jinping just got 6 more months. Trump could wreck it",
+ "caption": "China US trade truce extended to July, but a chip bill on Trump's desk could blow it up. Here's what that does to your next phone",
+ "description": "The US and China just gave their truce another six months, right as Congress passed a chip bill Beijing hates.\nSo tariffs stay frozen for now, and everything hangs on whether Trump signs.\nWho needs this truce more, Xi or Trump?",
+ "hashtags": [
+  "xijinping",
+  "china",
+  "tradewar",
+  "trump",
+  "chips",
+  "rareearths",
+  "worldnews",
+  "breakingnews"
+ ]
+}
