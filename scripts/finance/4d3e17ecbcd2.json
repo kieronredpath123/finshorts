@@ -1,0 +1,627 @@
+{
+ "id": "4d3e17ecbcd2",
+ "source": "The Guardian",
+ "headline": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+ "summary": "Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’ A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. Meta said it fundamentally disagreed with the findings and would appeal",
+ "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+ "format": "newsglobe",
+ "opener": "statement",
+ "title_card": "Mark Zuckerberg's smart glasses just got banned",
+ "hook_type": "consequence",
+ "analysis_type": "history",
+ "script": "Mark Zuckerberg's smart glasses just got banned by a court. Pulled from sale, across an entire country. The Netherlands ordered Meta to stop selling them immediately. The judge's problem is the camera on your face. The ruling warns of large-scale and structural privacy breaches. One headline called them pervert glasses. The people being filmed never got to say no. Meta fundamentally disagrees, and says it will appeal. We've seen this film before. In twenty thirteen, Google put a camera on people's faces too. Google Glass cost fifteen hundred dollars. Bars banned it. Two years later, Google stopped selling it to the public. But no court killed Google Glass. Embarrassment did. This time a judge moved first, and I think that's far more dangerous for Meta. The Dutch court leaned on Europe's privacy law. That same law covers twenty-seven countries. One small market is a rounding error. Copycat cases in Germany or France are not. And Italy already hit Meta with an eight hundred and eighty-seven million dollar fine over people's photos and videos. Got a pension in a global tracker? You almost certainly own a slice of Meta. So part of this bet is yours. My guess is Meta adds a louder recording warning, and the glasses return by next Christmas. If a second country bans them first, I'm wrong. Would you ban them, or wear them?",
+ "intro": {
+  "top": "Mark Zuckerberg",
+  "big": [
+   [
+    "GLASSES",
+    "white"
+   ],
+   [
+    "BANNED",
+    "red"
+   ]
+  ],
+  "sub": "Pulled from sale in a whole country",
+  "face": "Mark Zuckerberg",
+  "face_label": "Meta's boss"
+ },
+ "beats": [
+  {
+   "cam": [
+    -20,
+    48,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "Netherlands",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Mark Zuckerberg"
+  },
+  {
+   "at": "banned",
+   "cam": [
+    5.3,
+    52.2,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Netherlands",
+     "fill": "red"
+    }
+   ],
+   "face": "Mark Zuckerberg",
+   "pins": [
+    {
+     "ll": [
+      4.9,
+      52.37
+     ],
+     "label": "SALES BANNED",
+     "sub": "Netherlands",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Netherlands",
+   "cam": [
+    5.3,
+    52.2,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Netherlands",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "24 Dec 2026",
+    "headline": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+    "photo": "Mark Zuckerberg",
+    "label": "Meta's boss"
+   }
+  },
+  {
+   "at": "camera",
+   "cam": [
+    6,
+    51.5,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Netherlands",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "The Verge",
+    "date": "24 Dec 2026",
+    "headline": "Meta ordered to stop selling smart glasses in the Netherlands",
+    "logo": "Meta Platforms",
+    "label": "Told to stop selling"
+   }
+  },
+  {
+   "at": "pervert",
+   "cam": [
+    5.3,
+    52.2,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Netherlands",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "TechCrunch",
+    "date": "24 Dec 2026",
+    "headline": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+    "logo": "Meta Platforms",
+    "label": "No way to opt out"
+   }
+  },
+  {
+   "at": "disagrees,",
+   "cam": [
+    -60,
+    45,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Mark Zuckerberg",
+   "arcs": [
+    {
+     "from": [
+      -122.15,
+      37.48
+     ],
+     "to": [
+      4.9,
+      52.37
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.15,
+      37.48
+     ],
+     "label": "Meta HQ",
+     "sub": "Says it will appeal"
+    }
+   ]
+  },
+  {
+   "at": "thirteen,",
+   "cam": [
+    -119.5,
+    37.3,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.08,
+      37.42
+     ],
+     "label": "Google Glass, 2013",
+     "sub": "$1,500 a pair"
+    }
+   ]
+  },
+  {
+   "at": "Two",
+   "cam": [
+    -100,
+    39,
+    2.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.08,
+      37.42
+     ],
+     "label": "Off sale by 2015",
+     "sub": "To the public"
+    }
+   ]
+  },
+  {
+   "at": "Embarrassment",
+   "cam": [
+    -40,
+    45,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "red"
+    }
+   ],
+   "view": "Embarrassment killed Google Glass. A judge got here first."
+  },
+  {
+   "at": "law",
+   "cam": [
+    10,
+    50,
+    2.7
+   ],
+   "areas": [
+    {
+     "name": "Netherlands",
+     "fill": "red"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Denmark",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      4.9,
+      52.37
+     ],
+     "label": "One ruling",
+     "sub": "Same privacy law in 27 countries",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Copycat",
+   "cam": [
+    6,
+    49.5,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Netherlands",
+     "fill": "red"
+    },
+    {
+     "name": "Germany",
+     "fill": "gold"
+    },
+    {
+     "name": "France",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      4.9,
+      52.37
+     ],
+     "to": [
+      13.4,
+      52.52
+     ]
+    },
+    {
+     "from": [
+      4.9,
+      52.37
+     ],
+     "to": [
+      2.35,
+      48.86
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      13.4,
+      52.52
+     ],
+     "label": "Germany next?"
+    },
+    {
+     "ll": [
+      2.35,
+      48.86
+     ],
+     "label": "France next?",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Italy",
+   "cam": [
+    12.5,
+    42.5,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Italy",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "15 Nov 2026",
+    "headline": "Italy fines Meta $887m for accessing Android users’ photos and videos",
+    "number": "$887m",
+    "number_sub": "Italian fine",
+    "label": "Meta plans to appeal"
+   }
+  },
+  {
+   "at": "pension",
+   "cam": [
+    -30,
+    45,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "red"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk",
+    "us"
+   ],
+   "view": "Own a global tracker? You own a slice of Meta."
+  },
+  {
+   "at": "guess",
+   "cam": [
+    5.3,
+    52.2,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Netherlands",
+     "fill": "red"
+    }
+   ],
+   "view": "My guess: a louder warning, then back on sale."
+  },
+  {
+   "at": "second",
+   "cam": [
+    10,
+    50,
+    2.7
+   ],
+   "areas": [
+    {
+     "name": "Netherlands",
+     "fill": "red"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Denmark",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    }
+   ],
+   "view": "A second ban would prove me wrong."
+  },
+  {
+   "at": "Would",
+   "cam": [
+    5,
+    50,
+    2
+   ],
+   "areas": [
+    {
+     "name": "Netherlands",
+     "fill": "red"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Denmark",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Ireland",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    }
+   ],
+   "face": "Mark Zuckerberg",
+   "question": "Ban them? Or wear them?"
+  }
+ ],
+ "punch": [
+  {
+   "at": "Pulled",
+   "text": "PULLED"
+  },
+  {
+   "at": "Embarrassment",
+   "text": "EMBARRASSING"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Mark Zuckerberg",
+   "type": "person",
+   "at": "Zuckerberg's"
+  },
+  {
+   "q": "Amsterdam canal",
+   "type": "place",
+   "at": "Netherlands"
+  },
+  {
+   "q": "Meta Platforms headquarters",
+   "type": "entity",
+   "at": "Meta"
+  },
+  {
+   "q": "smart glasses",
+   "type": "thing",
+   "at": "glasses"
+  },
+  {
+   "q": "Google Glass",
+   "type": "thing",
+   "at": "Google"
+  },
+  {
+   "q": "European Union flags Brussels",
+   "type": "place",
+   "at": "Europe's"
+  },
+  {
+   "q": "Rome Colosseum",
+   "type": "place",
+   "at": "Italy"
+  }
+ ],
+ "yt_title": "Mark Zuckerberg's smart glasses just got banned",
+ "caption": "Meta smart glasses banned in the Netherlands: a Dutch court pulled them from sale over privacy. Would you wear them?",
+ "description": "A Dutch court has ordered Meta to stop selling its smart glasses over privacy, and Meta says it'll appeal.\nGoogle Glass died of embarrassment. This one has a judge involved, and the same privacy law runs right across Europe.\nBan them or wear them?",
+ "hashtags": [
+  "metaglasses",
+  "markzuckerberg",
+  "meta",
+  "netherlands",
+  "privacy",
+  "tech",
+  "worldnews"
+ ]
+}
