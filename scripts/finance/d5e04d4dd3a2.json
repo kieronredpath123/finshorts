@@ -1,0 +1,1021 @@
+{
+ "id": "d5e04d4dd3a2",
+ "source": "FT",
+ "headline": "US eyes $45bn windfall from EU ban on Russian LNG",
+ "summary": "US ambassador to Belgium Bill White tells the FT that there is a ‘huge gap’ that America is going to fill",
+ "url": "https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "title_card": "Can Trump replace Putin's gas in Europe?",
+ "hook_type": "question",
+ "analysis_type": "follow_money",
+ "script": "Can Donald Trump's America take Putin's gas customers? There's forty five billion dollars in it. And one thing nobody controls decides who gets hurt. From January first, Europe bans Russian shipped gas. Washington already has its hand up. Trump's ambassador to Belgium says America can fill almost the entire gap. He's also backing a US bid at a terminal in Zeebrugge. That's where a Russian company has been moving its Arctic gas. So follow the cash. Forty five billion over thirteen years is about three and a half billion a year. American exporters would win first. Belgium's port stays busy. Putin loses a rich buyer next door, and China is a much longer trip. Then there's you. Russian shipments still cover roughly seven percent of Europe's gas. And Europe is burning through its winter storage quickly. A freezing January could push up your heating bill, even in Britain. That's the thing nobody controls. The weather. Here's what bothers me. Europe leaned on one giant supplier before the war, and it ended badly. This year, America sent sixty three percent of its shipped gas. I think Europe is swapping one dependency for another. A friendlier one, sure. But somebody else still holds the tap. If prices stay calm until spring, I worried for nothing. So what's the safer bet: American gas, or fewer gas boilers?",
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "$45bn",
+    "red"
+   ],
+   [
+    "GAS GRAB",
+    "white"
+   ]
+  ],
+  "sub": "Putin's gas is about to be banned",
+  "face": "Donald Trump",
+  "face_label": "US president"
+ },
+ "beats": [
+  {
+   "cam": [
+    -20,
+    45,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "us",
+    "ru"
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "forty",
+   "cam": [
+    -45,
+    42,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Denmark",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Czechia",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "arcs": [
+    {
+     "from": [
+      -93.3,
+      29.8
+     ],
+     "to": [
+      3.2,
+      51.33
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "24 Dec 2026",
+    "headline": "US eyes $45bn windfall from EU ban on Russian LNG",
+    "number": "$45bn",
+    "number_sub": "over 13 years",
+    "label": "What the US hopes to sell"
+   }
+  },
+  {
+   "at": "January",
+   "cam": [
+    35,
+    58,
+    1.9
+   ],
+   "areas": [
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Denmark",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Czechia",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      72.1,
+      71.26
+     ],
+     "to": [
+      3.2,
+      51.33
+     ]
+    }
+   ],
+   "card": {
+    "source": "Montel",
+    "date": "11 Dec 2026",
+    "headline": "EU imports of Russian LNG hit 5-month high ahead of ban",
+    "photo": "Vladimir Putin",
+    "label": "Russia's president"
+   }
+  },
+  {
+   "at": "ambassador",
+   "cam": [
+    4.6,
+    50.7,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Belgium",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "pins": [
+    {
+     "ll": [
+      4.35,
+      50.85
+     ],
+     "label": "US ambassador",
+     "sub": "Bill White, Brussels"
+    }
+   ]
+  },
+  {
+   "at": "Zeebrugge.",
+   "cam": [
+    3.6,
+    51.2,
+    8
+   ],
+   "areas": [
+    {
+     "name": "Belgium",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      3.2,
+      51.33
+     ],
+     "label": "Zeebrugge",
+     "sub": "The gas terminal",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Russian",
+   "cam": [
+    42,
+    62,
+    1.9
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Belgium",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      72.1,
+      71.26
+     ],
+     "to": [
+      3.2,
+      51.33
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      72.1,
+      71.26
+     ],
+     "label": "Yamal",
+     "sub": "Russia's Arctic gas"
+    },
+    {
+     "ll": [
+      3.2,
+      51.33
+     ],
+     "label": "Zeebrugge",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "thirteen",
+   "cam": [
+    -45,
+    42,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Belgium",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -93.3,
+      29.8
+     ],
+     "to": [
+      3.2,
+      51.33
+     ]
+    }
+   ],
+   "card": {
+    "source": "The Edge Malaysia",
+    "date": "24 Dec 2026",
+    "headline": "US to sell US$45 bil worth of LNG to Europe over 13 years — FT",
+    "number": "$3.5bn",
+    "number_sub": "a year, roughly",
+    "label": "$45bn spread over 13 years"
+   }
+  },
+  {
+   "at": "exporters",
+   "cam": [
+    -93,
+    33,
+    3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -93.3,
+      29.8
+     ],
+     "label": "US Gulf Coast",
+     "sub": "Gas export terminals"
+    }
+   ],
+   "card": {
+    "source": "Reuters",
+    "date": "24 Dec 2026",
+    "headline": "US Eyes $45B LNG Sales to Europe as Russian Supply Ban Looms",
+    "logo": "ExxonMobil",
+    "label": "Among firms to be asked to bid"
+   }
+  },
+  {
+   "at": "Putin",
+   "cam": [
+    90,
+    52,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "ru",
+    "cn"
+   ],
+   "face": "Vladimir Putin",
+   "arcs": [
+    {
+     "from": [
+      72.1,
+      71.26
+     ],
+     "to": [
+      121.5,
+      31.2
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      121.5,
+      31.2
+     ],
+     "label": "China",
+     "sub": "The longer trip"
+    }
+   ]
+  },
+  {
+   "at": "seven",
+   "cam": [
+    12,
+    50,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Denmark",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Czechia",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      10,
+      50
+     ],
+     "label": "About 7%",
+     "sub": "Of EU gas is shipped Russian gas"
+    }
+   ]
+  },
+  {
+   "at": "heating",
+   "cam": [
+    -2,
+    54,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "A cold January could hit your bill."
+  },
+  {
+   "at": "weather.",
+   "cam": [
+    8,
+    54,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Denmark",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Czechia",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "view": "Nobody controls the weather."
+  },
+  {
+   "at": "sixty",
+   "cam": [
+    -40,
+    44,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Denmark",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Czechia",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -93.3,
+      29.8
+     ],
+     "to": [
+      3.2,
+      51.33
+     ]
+    }
+   ],
+   "card": {
+    "source": "BigGo Finance",
+    "date": "24 Dec 2026",
+    "headline": "As EU's Russian Gas Ban Counts Down, US Pitches $45 Billion in LNG Sales Over 13 Years and Bids for Zeebrugge Terminal",
+    "number": "63%",
+    "number_sub": "of EU shipped gas, Jan-Nov",
+    "label": "America's share this year"
+   }
+  },
+  {
+   "at": "swapping",
+   "cam": [
+    -5,
+    48,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Denmark",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Czechia",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us",
+    "ru"
+   ],
+   "view": "One dependency swapped for another."
+  },
+  {
+   "at": "tap.",
+   "cam": [
+    8,
+    50,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Denmark",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Czechia",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    }
+   ],
+   "view": "Somebody else still holds the tap."
+  },
+  {
+   "at": "safer",
+   "cam": [
+    0,
+    50,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Spain",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Denmark",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Austria",
+     "fill": "blue"
+    },
+    {
+     "name": "Czechia",
+     "fill": "blue"
+    },
+    {
+     "name": "Greece",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "question": "American gas? Or fewer gas boilers?"
+  }
+ ],
+ "extra_headlines": [
+  "US to sell US$45 bil worth of LNG to Europe over 13 years — FT",
+  "US Eyes $45B LNG Sales to Europe as Russian Supply Ban Looms",
+  "EU imports of Russian LNG hit 5-month high ahead of ban",
+  "As EU's Russian Gas Ban Counts Down, US Pitches $45 Billion in LNG Sales Over 13 Years and Bids for Zeebrugge Terminal"
+ ],
+ "figures_source": [
+  "https://theedgemalaysia.com/node/830966 (FT report: about $45bn over 13 years, so roughly $3.5bn a year; ban from 1 Jan; Russian LNG about 7% of EU gas needs; reserves drawn down rapidly this winter; $750bn energy pledge)",
+  "https://www.oedigital.com/news/545330-us-eyes-45b-lng-sales-to-europe-as-russian-supply-ban-looms (Reuters: Chevron, ExxonMobil, ConocoPhillips to be asked to bid; Novatek to redirect mainly to China; energy pledge under trade deal with President Trump)",
+  "https://finance.biggo.com/news/31e2b559-8d3c-4dc4-87e9-f1f8c1d4e926 (US share of EU LNG imports 63% Jan-Nov 2026, Russia about 15%; Novatek transships Yamal LNG at Zeebrugge)",
+  "https://www.montelnews.com/news/eu-imports-of-russian-lng-hit-5-month-high-ahead-of-ban/3527141"
+ ],
+ "punch": [
+  {
+   "at": "cash.",
+   "text": "THE CASH"
+  },
+  {
+   "at": "weather.",
+   "text": "THE WEATHER"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Trump's"
+  },
+  {
+   "q": "Vladimir Putin",
+   "type": "person",
+   "at": "Putin's"
+  },
+  {
+   "q": "LNG tanker ship",
+   "type": "thing",
+   "at": "shipped"
+  },
+  {
+   "q": "Zeebrugge port",
+   "type": "place",
+   "at": "Zeebrugge."
+  },
+  {
+   "q": "ExxonMobil",
+   "type": "entity",
+   "at": "exporters"
+  },
+  {
+   "q": "gas storage tanks",
+   "type": "thing",
+   "at": "storage"
+  },
+  {
+   "q": "gas boiler",
+   "type": "thing",
+   "at": "heating"
+  },
+  {
+   "q": "LNG terminal",
+   "type": "thing",
+   "at": "tap."
+  }
+ ],
+ "yt_title": "Trump's team wants Putin's gas customers. It's worth $45bn",
+ "caption": "Europe's Russian gas ban starts January 1, and Trump's ambassador says America can fill almost the entire gap",
+ "description": "Europe stops buying shipped Russian gas on January 1 and the US reckons it can sell $45bn of its own over 13 years.\nGood news for American exporters. I'm less sure about anyone with a gas boiler if January turns nasty.\nIs American gas the safer bet, or should Europe just burn less of it?",
+ "hashtags": [
+  "trump",
+  "putin",
+  "russia",
+  "gasprices",
+  "europe",
+  "energy",
+  "worldnews",
+  "breakingnews"
+ ]
+}
