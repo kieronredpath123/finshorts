@@ -78,7 +78,7 @@ def main():
             print(f"retry: {todo or 'nothing'}")
             if todo and "dry" not in a.args:
                 from finshorts.post import post
-                from finshorts.recheck import mark_retry
+                from finshorts.recheck import mark_retry, retry_id
                 from finshorts.render import render
                 os.environ["POST_JITTER"] = "false"  # the slot has passed: post straight away
                 for vid, plats in todo:
@@ -86,7 +86,7 @@ def main():
                     try:
                         if not (OUT / f"{vid}.mp4").exists():
                             render(scripts_dir(ch) / f"{vid}.json", ch)
-                        res = post(vid, ch, "public", plats)
+                        res = post(vid, ch, "public", plats, request_id=retry_id(ch, vid, old))
                     except Exception as e:
                         print(f"!! retry {vid}: {e}")
                         res = None
@@ -125,10 +125,15 @@ def main():
             # re-render an existing script and post it to specific platforms (e.g. TikTok-only catch-up)
             from finshorts.render import render
             from finshorts.post import post
+            from finshorts.recheck import mark_retry, retry_id
             vid = os.environ["REPOST_ID"]
+            old = read_json(state_dir(ch) / "posted.json", {}).get(vid)
+            late = old and not os.environ.get("CANCEL_JOB")  # a missed post going out late, not a booked one replaced
             plats = [p.strip() for p in os.environ.get("REPOST_PLATFORMS", "").split(",") if p.strip()] or None
             render(scripts_dir(ch) / f"{vid}.json", ch)
-            res = post(vid, ch, a.visibility, plats)
+            res = post(vid, ch, a.visibility, plats, request_id=retry_id(ch, vid, old) if late else None)
+            if late and res is not None:
+                mark_retry(ch, vid, old)
             ok = res and (res.get("status") == "scheduled"
                           or (res.get("status") == "completed" and all(r.get("success") for r in res.get("results", []))))
             if not ok:

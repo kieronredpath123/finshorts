@@ -237,6 +237,8 @@ def filled_by(channel_name, now=None):
         if d.get("slot_date") == today and d.get("slot") == slot:
             return p.stem
     for vid, rec in read_json(state_dir(channel_name) / "posted.json", {}).items():
+        if rec.get("retries"):
+            continue   # a late re-post of an older slot's video, not this slot's own
         try:
             at = datetime.fromisoformat(rec.get("at", "")).astimezone(LONDON)
         except (TypeError, ValueError):

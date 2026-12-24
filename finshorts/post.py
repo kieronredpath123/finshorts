@@ -28,7 +28,16 @@ def _headers():
     return {"Authorization": f"Apikey {key}"}
 
 
-def post(vid, channel_name, visibility=None, platforms=None):
+def outcome(res):
+    """The parts of one platform's Upload-Post result that we keep in posted.json."""
+    ts = res.get("upload_timestamp")
+    return {**{k: res.get(k) for k in ("platform", "success", "platform_post_id", "post_url",
+                                       "error_message", "error_code")},
+            "upload_at": ts.get("$date") if isinstance(ts, dict) else ts}
+
+
+def post(vid, channel_name, visibility=None, platforms=None, request_id=None):
+    """request_id: our own id for this upload, so a retry can be looked up even if its record was lost."""
     ch = channel(channel_name)
     visibility = visibility or os.environ.get("POST_VISIBILITY", "public")
     platforms = platforms or platforms_for(ch)
@@ -84,7 +93,8 @@ def post(vid, channel_name, visibility=None, platforms=None):
         files = {"video": (mp4.name, f, "video/mp4")}
         if cover.exists() and "youtube" in platforms:
             files["thumbnail"] = (cover.name, open(cover, "rb"), "image/jpeg")
-        r = requests.post(f"{API}/upload", headers={**_headers(), "Idempotency-Key": f"{channel_name}-{vid}-{visibility}-{int(mp4.stat().st_mtime)}"},
+        own_id = {"X-Request-Id": request_id} if request_id else {}
+        r = requests.post(f"{API}/upload", headers={**_headers(), **own_id, "Idempotency-Key": f"{channel_name}-{vid}-{visibility}-{int(mp4.stat().st_mtime)}"},
                           data=data, files=files, timeout=600)
     body = r.json() if r.headers.get("content-type", "").startswith("application/json") else {"text": r.text}
     if r.status_code == 429:
@@ -104,8 +114,7 @@ def post(vid, channel_name, visibility=None, platforms=None):
               else wait(req) if req else ({"status": "scheduled", "job_id": job} if job else body))
     sd = state_dir(channel_name)
     posted = read_json(sd / "posted.json", {})
-    results = [{k: r.get(k) for k in ("platform", "success", "platform_post_id", "post_url", "error_message")}
-               for r in (status or {}).get("results", [])]
+    results = [outcome(x) for x in (status or {}).get("results", [])]
     posted[vid] = {"at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "visibility": visibility,
                    "platforms": platforms, "request_id": req, "status": (status or {}).get("status"),
                    "results": results}

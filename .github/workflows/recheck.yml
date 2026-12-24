@@ -20,6 +20,7 @@ jobs:
       PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
     steps:
       - uses: actions/checkout@v5
+        with: { ref: "${{ github.ref }}" }  # newest state, not the commit that queued this run
       - name: Check recent posts (cheap)
         id: chk
         run: |
