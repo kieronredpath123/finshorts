@@ -5,7 +5,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from unittest import mock
 
-from finshorts import recheck
+from finshorts import recheck, schedule
 
 LIMIT = "youtube_project_daily_upload_limit"
 AFTER_RESET = datetime(2026, 12, 23, 8, 50, tzinfo=timezone.utc)
@@ -83,6 +83,15 @@ class Recheck(unittest.TestCase):
     def test_gives_up_after_two_retries(self):
         self.save(status="scheduled", results=[], retries=2)
         self.assertEqual(self.run_check(), [])
+
+    def test_a_late_repost_does_not_fill_todays_slot(self):
+        now = datetime(2026, 12, 24, 11, 17, tzinfo=schedule.LONDON)
+        with mock.patch.multiple(schedule, state_dir=lambda ch: self.dir, scripts_dir=lambda ch: self.dir / "none",
+                                 channel=lambda ch: {"slots": [12]}):
+            self.save(at="2026-12-24T10:45:00+00:00")
+            self.assertEqual(schedule.filled_by("finance", now), "v1")
+            self.save(at="2026-12-24T10:45:00+00:00", retries=1)
+            self.assertIsNone(schedule.filled_by("finance", now))
 
 
 if __name__ == "__main__":
