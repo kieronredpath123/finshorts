@@ -1,0 +1,639 @@
+{
+ "id": "9caf21e986ac",
+ "source": "FT",
+ "headline": "Democrats say they will oppose any US military action in Cuba",
+ "summary": "Donald Trump has escalated the rhetoric against the communist island and weighed launching strikes",
+ "url": "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "title_card": "Is Trump about to strike Cuba?",
+ "hook_type": "question",
+ "analysis_type": "ripple",
+ "script": "Is Donald Trump about to strike Cuba? One word he used this week could decide it. Weapons. Trump says there's no immediate situation that needs force. Then he drew a line. If Cuba has weapons of any kind, he'd probably do something. The Pentagon is reportedly weighing strike options already. Democrats say they'll oppose any attack. Havana says its people are ready to defend the island. And the island sits less than a hundred miles from Florida. Washington has been here before. Nineteen sixty-two. Soviet missiles in Cuba. Kennedy chose a blockade and a deal over bombs. Now follow the shockwave to you. First, the water. Cruise ships and cargo pass Cuba constantly. After a strike, insurers would charge more for that trip. Next, the sky. Flights detour, and detours burn fuel. That lands on your holiday price. Then, your phone. Cuba holds some of the world's biggest cobalt reserves, a metal used in batteries. Its nickel and cobalt mining has already stopped. No strike needed. I think that's the real story. The squeeze is doing the damage. Cuba's economy is set to shrink twelve percent this year. Nearly three in four hotels are closed. So I don't expect a strike this winter. Pressure is cheaper than war. If proof of weapons turns up, I'm wrong, and quickly. So what comes first, a deal or a strike?",
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "STRIKE",
+    "red"
+   ],
+   [
+    "CUBA?",
+    "white"
+   ]
+  ],
+  "sub": "One word could decide it",
+  "face": "Donald Trump",
+  "face_label": "US president"
+ },
+ "beats": [
+  {
+   "cam": [
+    -80,
+    30,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "Cuba?",
+   "cam": [
+    -79.5,
+    22.3,
+    4.6
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "pins": [
+    {
+     "ll": [
+      -82.37,
+      23.13
+     ],
+     "label": "Havana",
+     "sub": "Cuba's capital",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "immediate",
+   "cam": [
+    -78,
+    33,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -82.37,
+      23.13
+     ]
+    }
+   ],
+   "card": {
+    "source": "WSVN",
+    "date": "23 Dec 2026",
+    "headline": "Trump downplays immediate military action in Cuba, says diplomatic talks already underway",
+    "photo": "Donald Trump",
+    "label": "US president"
+   }
+  },
+  {
+   "at": "line.",
+   "cam": [
+    -79.5,
+    22.3,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "pins": [
+    {
+     "ll": [
+      -82.37,
+      23.13
+     ],
+     "label": "Trump's red line",
+     "sub": "Weapons of any kind",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Pentagon",
+   "cam": [
+    -77.5,
+    37,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.06,
+      38.87
+     ],
+     "label": "The Pentagon",
+     "sub": "Arlington, Virginia"
+    }
+   ],
+   "card": {
+    "source": "IBTimes UK",
+    "date": "23 Dec 2026",
+    "headline": "Trump Says Cuba Faces No Immediate US Action, but Pentagon Strike Planning Is Underway",
+    "photo": "Pete Hegseth",
+    "label": "Runs the Pentagon"
+   }
+  },
+  {
+   "at": "Democrats",
+   "cam": [
+    -77.5,
+    37,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "24 Dec 2026",
+    "headline": "Democrats say they will oppose any US military action in Cuba",
+    "photo": "Donald Trump",
+    "label": "Weighed launching strikes"
+   }
+  },
+  {
+   "at": "Havana",
+   "cam": [
+    -80.5,
+    22.5,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -82.37,
+      23.13
+     ],
+     "label": "Havana's warning",
+     "sub": "Ready to defend the island",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "24 Dec 2026",
+    "headline": "Why talk of US military action against Cuba is growing",
+    "photo": "Miguel Díaz-Canel",
+    "label": "Cuba's president"
+   }
+  },
+  {
+   "at": "hundred",
+   "cam": [
+    -81,
+    24.4,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "Florida",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -81.78,
+      24.56
+     ],
+     "to": [
+      -82.37,
+      23.13
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -81.78,
+      24.56
+     ],
+     "label": "Key West",
+     "sub": "Florida"
+    },
+    {
+     "ll": [
+      -82.37,
+      23.13
+     ],
+     "label": "Havana",
+     "sub": "Under 100 miles",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Nineteen",
+   "cam": [
+    -30,
+    42,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us",
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      -82.37,
+      23.13
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -82.37,
+      23.13
+     ],
+     "label": "October 1962",
+     "sub": "Cuban Missile Crisis",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "water.",
+   "cam": [
+    -80,
+    24.2,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "Florida",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -80.19,
+      25.76
+     ],
+     "to": [
+      -85.5,
+      21.8
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -80.19,
+      25.76
+     ],
+     "label": "Miami",
+     "sub": "Cruise ship hub"
+    },
+    {
+     "ll": [
+      -83.5,
+      24
+     ],
+     "label": "Florida Straits",
+     "sub": "Ships pass here daily",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "sky.",
+   "cam": [
+    -79,
+    25,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -80.19,
+      25.76
+     ],
+     "to": [
+      -76.8,
+      18
+     ]
+    },
+    {
+     "from": [
+      -80.19,
+      25.76
+     ],
+     "to": [
+      -86.85,
+      21.16
+     ]
+    }
+   ],
+   "view": "Longer routes. Pricier holidays."
+  },
+  {
+   "at": "phone.",
+   "cam": [
+    -75.5,
+    20.8,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.94,
+      20.66
+     ],
+     "label": "Moa",
+     "sub": "Nickel and cobalt mines",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "stopped.",
+   "cam": [
+    -75.5,
+    20.8,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "view": "The mines stopped. No strike needed."
+  },
+  {
+   "at": "economy",
+   "cam": [
+    -79.5,
+    22,
+    4.8
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "AFP",
+    "date": "18 Dec 2026",
+    "headline": "Cuban economy buckles as US piles on pressure",
+    "number": "-12%",
+    "number_sub": "Cuba's economy this year",
+    "label": "Government forecast"
+   }
+  },
+  {
+   "at": "hotels",
+   "cam": [
+    -81.2,
+    23,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -81.25,
+      23.15
+     ],
+     "label": "Varadero",
+     "sub": "Cuba's big beach resort"
+    }
+   ],
+   "card": {
+    "source": "AFP",
+    "date": "18 Dec 2026",
+    "headline": "Cuban economy buckles as US piles on pressure",
+    "number": "73%",
+    "number_sub": "of hotels closed",
+    "label": "Tourism has collapsed"
+   }
+  },
+  {
+   "at": "expect",
+   "cam": [
+    -79,
+    27,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "My bet: no strike this winter."
+  },
+  {
+   "at": "comes",
+   "cam": [
+    -80,
+    30,
+    1.9
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "question": "A deal first? Or a strike?"
+  }
+ ],
+ "extra_headlines": [
+  "Cuban economy buckles as US piles on pressure",
+  "Trump Says Cuba Faces No Immediate US Action, but Pentagon Strike Planning Is Underway",
+  "Trump downplays immediate military action in Cuba, says diplomatic talks already underway"
+ ],
+ "figures_source": [
+  "https://wsvn.com/news/politics/trump-downplays-cuba-military-action/ (no immediate need for force, talks, less than 100 miles; Cuban UN ambassador: ready to defend our sovereignty)",
+  "https://nationalsecurityjournal.org/donald-trump-just-drew-his-red-line-on-cuba-if-it-has-weapons-of-any-kind-the-us-would-probably-do-something/ (Politico quote: weapons of any kind, we'd probably do something)",
+  "https://www.yahoo.com/news/us/articles/cuban-gdp-collapses-us-piles-185413848.html (AFP 18 Dec: GDP -12%, 73% of hotels closed, nickel and cobalt mining stopped)",
+  "https://www.ibtimes.co.uk/trump-cuba-military-strike-planning-tensions-1840518 (Pentagon strike planning)"
+ ],
+ "punch": [
+  {
+   "at": "Weapons.",
+   "text": "WEAPONS"
+  },
+  {
+   "at": "stopped.",
+   "text": "ALREADY STOPPED"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Trump"
+  },
+  {
+   "q": "Pentagon building",
+   "type": "gov",
+   "at": "Pentagon"
+  },
+  {
+   "q": "Miguel Díaz-Canel",
+   "type": "person",
+   "at": "Havana"
+  },
+  {
+   "q": "John F. Kennedy",
+   "type": "person",
+   "at": "Kennedy"
+  },
+  {
+   "q": "cruise ship sea",
+   "type": "thing",
+   "at": "Cruise"
+  },
+  {
+   "q": "phone battery",
+   "type": "thing",
+   "at": "phone."
+  },
+  {
+   "q": "Havana skyline",
+   "type": "place",
+   "at": "economy"
+  }
+ ],
+ "yt_title": "Is Trump about to strike Cuba? One word decides it",
+ "caption": "Trump Cuba strike: he says nothing immediate, unless Cuba has weapons. Here's what it would do to your holiday and your phone",
+ "description": "Trump says there's no immediate need for force in Cuba, then said weapons of any kind would probably change that.\nThe island's economy is already falling apart without a shot, and its cobalt mines have gone quiet.\nWhat do you think comes first, a deal or a strike?",
+ "hashtags": [
+  "trump",
+  "cuba",
+  "uspolitics",
+  "cobalt",
+  "pentagon",
+  "worldnews",
+  "breakingnews"
+ ]
+}
