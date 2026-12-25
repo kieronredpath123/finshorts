@@ -1,0 +1,452 @@
+{
+ "id": "fea9e323a99b",
+ "source": "FT",
+ "headline": "Buying a castle — the ultimate ‘Irish dream’",
+ "summary": "Mark Zuckerberg becomes latest billionaire to snap up a country pile in a nation with a severe housing crisis",
+ "url": "https://www.ft.com/content/11bfc3a2-ef4f-4993-8c77-193d358d7aa3?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "opener": "statement",
+ "title_card": "Mark Zuckerberg's castle cost the same as 127 homes",
+ "hook_type": "name_number",
+ "analysis_type": "scale",
+ "script": "Mark Zuckerberg paid fifty-one million euros for an Irish castle. That's roughly double what the papers guessed. And it sits in a country that can't house its own people. The place is in County Waterford, on four hundred and forty acres. He isn't moving in full time. Reports say it's his base for visits. Now put that price next to a normal front door. The typical Irish home costs four hundred and three thousand euros. So one castle equals about a hundred and twenty-seven family homes. Meanwhile, more than eighteen thousand people there are in emergency accommodation. That's a record. Nearly six thousand of them are children. Angry yet? Here's the awkward sum. Share his fifty-one million between all of them. Each person gets about two thousand eight hundred euros. That's no front door. So I think the castle is the wrong villain. Nobody on a normal wage was bidding for it. The real problem is too few ordinary homes. And that one follows you anywhere. When homes are scarce, your rent climbs faster than your pay. In Ireland, a ten percent deposit now means forty thousand euros saved. Prices there still rose over four percent in a year. My bet is they rise again next year, only slower. If they fall, I'm wrong. Should billionaires pay extra tax on castles, or should governments just build more?",
+ "intro": {
+  "top": "Mark Zuckerberg",
+  "big": [
+   [
+    "€51M",
+    "red"
+   ],
+   [
+    "CASTLE",
+    "white"
+   ]
+  ],
+  "sub": "In the middle of a housing crisis",
+  "face": "Mark Zuckerberg",
+  "face_label": "Meta's boss"
+ },
+ "beats": [
+  {
+   "cam": [
+    -45,
+    45,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Ireland",
+     "fill": "gold"
+    }
+   ],
+   "face": "Mark Zuckerberg"
+  },
+  {
+   "at": "Irish",
+   "cam": [
+    -7.9,
+    53.1,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Ireland",
+     "fill": "gold"
+    }
+   ],
+   "face": "Mark Zuckerberg",
+   "arcs": [
+    {
+     "from": [
+      -122.15,
+      37.45
+     ],
+     "to": [
+      -7.87,
+      52.1
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -7.87,
+      52.1
+     ],
+     "label": "The castle",
+     "sub": "County Waterford"
+    }
+   ]
+  },
+  {
+   "at": "double",
+   "cam": [
+    -7.9,
+    53.1,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Ireland",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "RTÉ",
+    "date": "7 Oct 2026",
+    "headline": "Zuckerberg bought Waterford castle for more than €51m",
+    "number": "€51m",
+    "number_sub": "guesses were €20m to €30m",
+    "label": "The real price"
+   }
+  },
+  {
+   "at": "country",
+   "cam": [
+    -7.9,
+    53.3,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Ireland",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "24 Dec 2026",
+    "headline": "Buying a castle — the ultimate ‘Irish dream’",
+    "photo": "Mark Zuckerberg",
+    "label": "Meta's boss"
+   }
+  },
+  {
+   "at": "Waterford,",
+   "cam": [
+    -7.7,
+    52.3,
+    9
+   ],
+   "areas": [
+    {
+     "name": "Ireland",
+     "fill": "gold"
+    }
+   ],
+   "face": "Mark Zuckerberg",
+   "pins": [
+    {
+     "ll": [
+      -7.87,
+      52.1
+     ],
+     "label": "440 acres",
+     "sub": "County Waterford"
+    }
+   ]
+  },
+  {
+   "at": "base",
+   "cam": [
+    -60,
+    48,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "Ireland",
+     "fill": "gold"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Mark Zuckerberg",
+   "flags": [
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.15,
+      37.45
+     ],
+     "to": [
+      -7.87,
+      52.1
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.15,
+      37.45
+     ],
+     "label": "Meta HQ",
+     "sub": "California"
+    },
+    {
+     "ll": [
+      -7.87,
+      52.1
+     ],
+     "label": "Base for visits",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "typical",
+   "cam": [
+    -7.9,
+    53.3,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Ireland",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "RTÉ",
+    "date": "16 Dec 2026",
+    "headline": "Residential property price inflation slows to 4.4% in October - CSO",
+    "number": "€403,000",
+    "number_sub": "median Irish home",
+    "label": "A normal front door"
+   }
+  },
+  {
+   "at": "equals",
+   "cam": [
+    -7.9,
+    53.3,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Ireland",
+     "fill": "gold"
+    }
+   ],
+   "face": "Mark Zuckerberg",
+   "view": "1 castle = about 127 homes"
+  },
+  {
+   "at": "eighteen",
+   "cam": [
+    -6.8,
+    53.3,
+    8
+   ],
+   "areas": [
+    {
+     "name": "Ireland",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "RTÉ",
+    "date": "27 Nov 2026",
+    "headline": "Nearly 6,000 children living in emergency accommodation",
+    "number": "18,185",
+    "number_sub": "people in emergency housing",
+    "label": "A record"
+   }
+  },
+  {
+   "at": "Share",
+   "cam": [
+    -7.9,
+    53.3,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Ireland",
+     "fill": "gold"
+    }
+   ],
+   "face": "Mark Zuckerberg",
+   "view": "Split it between them: about €2,800 each"
+  },
+  {
+   "at": "villain.",
+   "cam": [
+    -7.7,
+    52.5,
+    8
+   ],
+   "areas": [
+    {
+     "name": "Ireland",
+     "fill": "gold"
+    }
+   ],
+   "face": "Mark Zuckerberg",
+   "view": "The castle is the wrong villain."
+  },
+  {
+   "at": "ordinary",
+   "cam": [
+    -6.4,
+    53.35,
+    9
+   ],
+   "areas": [
+    {
+     "name": "Ireland",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -6.26,
+      53.35
+     ],
+     "label": "Dublin",
+     "sub": "Needs more homes",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "scarce,",
+   "cam": [
+    -4.5,
+    54,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Ireland",
+     "fill": "gold"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Too few homes. Your rent climbs."
+  },
+  {
+   "at": "ten",
+   "cam": [
+    -7.9,
+    53.3,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Ireland",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -8,
+      53.3
+     ],
+     "label": "10% deposit",
+     "sub": "About €40,000"
+    }
+   ]
+  },
+  {
+   "at": "bet",
+   "cam": [
+    -7.9,
+    53.3,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Ireland",
+     "fill": "gold"
+    }
+   ],
+   "view": "My bet: prices rise again, only slower."
+  },
+  {
+   "at": "billionaires",
+   "cam": [
+    -20,
+    50,
+    2
+   ],
+   "areas": [
+    {
+     "name": "Ireland",
+     "fill": "gold"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "face": "Mark Zuckerberg",
+   "question": "Tax the castles? Or build more homes?"
+  }
+ ],
+ "extra_headlines": [
+  "Zuckerberg bought Waterford castle for more than €51m",
+  "Nearly 6,000 children living in emergency accommodation",
+  "Residential property price inflation slows to 4.4% in October - CSO"
+ ],
+ "figures_source": [
+  "RTE 7 Oct 2026 (price register EUR 51,171,155, estimates EUR 20m-30m, 440 acres): https://www.rte.ie/news/munster/2026/1007/1594475-strancally-castle-waterford/ ; RTE 27 Nov 2026 (18,185 people, 5,929 children): https://www.rte.ie/news/ireland/2026/1127/1600919-homeless-figures-ireland/ ; RTE/CSO 16 Dec 2026 (median EUR 403,000, +4.4%): https://www.rte.ie/news/business/2026/1216/1603106-cso-residential-property-figures/ . Maths: 51,171,155/403,000 = 127; 51,171,155/18,185 = 2,814."
+ ],
+ "punch": [
+  {
+   "at": "record.",
+   "text": "A RECORD"
+  },
+  {
+   "at": "yet?",
+   "text": "ANGRY YET?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Mark Zuckerberg",
+   "type": "person",
+   "at": "Zuckerberg"
+  },
+  {
+   "q": "County Waterford Ireland",
+   "type": "place",
+   "at": "Waterford,"
+  },
+  {
+   "q": "Dublin houses",
+   "type": "place",
+   "at": "typical"
+  },
+  {
+   "q": "house keys",
+   "type": "thing",
+   "at": "deposit"
+  }
+ ],
+ "yt_title": "Mark Zuckerberg's castle cost the same as 127 homes",
+ "caption": "Mark Zuckerberg bought a castle in Ireland for €51m, the price of about 127 normal homes. Tax it, or build more?",
+ "description": "Mark Zuckerberg paid about €51m for a castle in Waterford while Ireland has record numbers in emergency housing.\nI did the sums and the castle isn't really the villain here.\nWould you tax it harder or just build more homes?",
+ "hashtags": [
+  "markzuckerberg",
+  "ireland",
+  "housingcrisis",
+  "castle",
+  "meta",
+  "billionaire",
+  "worldnews"
+ ]
+}
