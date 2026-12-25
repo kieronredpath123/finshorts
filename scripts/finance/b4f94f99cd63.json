@@ -1,0 +1,566 @@
+{
+ "id": "b4f94f99cd63",
+ "source": "BBC",
+ "headline": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+ "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+ "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "title_card": "Why is Sheikh Hasina walking into a death sentence?",
+ "hook_type": "question",
+ "analysis_type": "ripple",
+ "script": "Sheikh Hasina is sentenced to death at home. So why is she going back on Monday? The answer could reach your wardrobe. She ran Bangladesh for fifteen years. Then in twenty twenty-four, a student uprising threw her out. She fled to Narendra Modi's India. The UN says up to fourteen hundred people may have died in the crackdown. A court convicted her over it. She denies wrongdoing. Now her party has named a border crossing, Benapole. The government says extradition is the only legal way. Clashes last week reportedly killed at least nine. Now check the label on your jumper. Clothes are about four fifths of Bangladesh's exports. More than a fifth of Europe's imported clothing comes from there. We've seen this film. When she fell, curfews shut factories supplying Zara and H&M. They reopened within days, but months of unrest cost about four hundred million dollars. So picture the ripple. Roads close, shifts stop, containers miss their ship. Shops pay for air freight, or run short. I don't think you'd see higher prices in January. Retailers swallow small delays. My worry is a standoff lasting weeks. If the factories stay open through New Year, I'm wrong. So why risk it? She says she'll surrender in court. But her thirty-day appeal window has reportedly shut. Is that courage, or a gamble with a whole country?",
+ "intro": {
+  "top": "Sheikh Hasina",
+  "big": [
+   [
+    "DEATH",
+    "red"
+   ],
+   [
+    "SENTENCE",
+    "white"
+   ]
+  ],
+  "sub": "She says she's going back anyway",
+  "face": "Sheikh Hasina",
+  "face_label": "Bangladesh's ousted leader"
+ },
+ "beats": [
+  {
+   "cam": [
+    86,
+    24,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Bangladesh",
+     "fill": "red"
+    },
+    {
+     "name": "India",
+     "fill": "gold"
+    }
+   ],
+   "face": "Sheikh Hasina"
+  },
+  {
+   "at": "going",
+   "cam": [
+    89.6,
+    23.6,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Bangladesh",
+     "fill": "red"
+    }
+   ],
+   "face": "Sheikh Hasina",
+   "pins": [
+    {
+     "ll": [
+      88.9,
+      23.04
+     ],
+     "label": "Monday 28 December",
+     "sub": "Her planned return",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "fifteen",
+   "cam": [
+    90.3,
+    23.8,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Bangladesh",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      90.41,
+      23.81
+     ],
+     "label": "Dhaka",
+     "sub": "In power for 15 years"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "24 Dec 2026",
+    "headline": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+    "photo": "Sheikh Hasina",
+    "label": "Ousted in 2024"
+   }
+  },
+  {
+   "at": "fled",
+   "cam": [
+    83.5,
+    26,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "India",
+     "fill": "gold"
+    },
+    {
+     "name": "Bangladesh",
+     "fill": "red"
+    }
+   ],
+   "face": "Narendra Modi",
+   "arcs": [
+    {
+     "from": [
+      90.41,
+      23.81
+     ],
+     "to": [
+      77.21,
+      28.61
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      77.21,
+      28.61
+     ],
+     "label": "New Delhi",
+     "sub": "In exile since August 2024"
+    }
+   ]
+  },
+  {
+   "at": "UN",
+   "cam": [
+    90.3,
+    23.8,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Bangladesh",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "25 Dec 2026",
+    "headline": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+    "number": "1,400",
+    "number_sub": "deaths, UN's upper estimate",
+    "label": "2024 protest crackdown"
+   }
+  },
+  {
+   "at": "party",
+   "cam": [
+    88.9,
+    23.1,
+    9
+   ],
+   "areas": [
+    {
+     "name": "Bangladesh",
+     "fill": "red"
+    },
+    {
+     "name": "India",
+     "fill": "gold"
+    }
+   ],
+   "face": "Sheikh Hasina",
+   "pins": [
+    {
+     "ll": [
+      88.9,
+      23.04
+     ],
+     "label": "Benapole",
+     "sub": "India-Bangladesh border"
+    }
+   ]
+  },
+  {
+   "at": "Clashes",
+   "cam": [
+    89.9,
+    23.1,
+    8
+   ],
+   "areas": [
+    {
+     "name": "Bangladesh",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      89.83,
+      23.01
+     ],
+     "label": "Gopalganj",
+     "sub": "At least 9 reported killed"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "25 Dec 2026",
+    "headline": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+    "number": "9",
+    "number_sub": "reported killed last week",
+    "label": "Before she's even back"
+   }
+  },
+  {
+   "at": "label",
+   "cam": [
+    -2,
+    54,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Check the label on your jumper."
+  },
+  {
+   "at": "fifth",
+   "cam": [
+    50,
+    36,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Bangladesh",
+     "fill": "red"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Germany",
+     "fill": "gold"
+    },
+    {
+     "name": "France",
+     "fill": "gold"
+    },
+    {
+     "name": "Spain",
+     "fill": "gold"
+    },
+    {
+     "name": "Italy",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      91.8,
+      22.3
+     ],
+     "to": [
+      10,
+      53.5
+     ]
+    },
+    {
+     "from": [
+      91.8,
+      22.3
+     ],
+     "to": [
+      -3.7,
+      40.4
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      91.8,
+      22.3
+     ],
+     "label": "Chittagong port",
+     "sub": "Where the clothes ship out"
+    }
+   ]
+  },
+  {
+   "at": "curfews",
+   "cam": [
+    90.4,
+    23.9,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "Bangladesh",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      90.41,
+      24.0
+     ],
+     "label": "August 2024",
+     "sub": "Zara and H&M suppliers shut"
+    }
+   ]
+  },
+  {
+   "at": "four",
+   "cam": [
+    90.4,
+    23.9,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Bangladesh",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "24 Dec 2026",
+    "headline": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+    "number": "$400M",
+    "number_sub": "industry losses, its own estimate",
+    "label": "After the 2024 unrest"
+   }
+  },
+  {
+   "at": "ripple.",
+   "cam": [
+    88,
+    18,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Bangladesh",
+     "fill": "red"
+    }
+   ],
+   "view": "Roads close. Shifts stop. Ships leave."
+  },
+  {
+   "at": "Shops",
+   "cam": [
+    -1.5,
+    52.5,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.12,
+      51.5
+     ],
+     "label": "UK high street",
+     "sub": "The risk: thin rails by spring"
+    }
+   ]
+  },
+  {
+   "at": "January.",
+   "cam": [
+    -2.5,
+    54,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "A short delay won't move prices."
+  },
+  {
+   "at": "standoff",
+   "cam": [
+    89,
+    23.2,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Bangladesh",
+     "fill": "red"
+    },
+    {
+     "name": "India",
+     "fill": "gold"
+    }
+   ],
+   "face": "Sheikh Hasina",
+   "view": "A standoff lasting weeks could."
+  },
+  {
+   "at": "surrender",
+   "cam": [
+    83.5,
+    26,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Bangladesh",
+     "fill": "red"
+    },
+    {
+     "name": "India",
+     "fill": "gold"
+    }
+   ],
+   "face": "Sheikh Hasina",
+   "arcs": [
+    {
+     "from": [
+      77.21,
+      28.61
+     ],
+     "to": [
+      88.9,
+      23.04
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      88.9,
+      23.04
+     ],
+     "label": "Why go back?",
+     "sub": "She says she will surrender"
+    }
+   ]
+  },
+  {
+   "at": "courage,",
+   "cam": [
+    86,
+    24,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Bangladesh",
+     "fill": "red"
+    },
+    {
+     "name": "India",
+     "fill": "gold"
+    }
+   ],
+   "face": "Sheikh Hasina",
+   "question": "Courage? Or a gamble with a country?"
+  }
+ ],
+ "figures_source": [
+  "https://www.theweek.in/news/world/2026/12/25/sheikh-hasina-to-be-executed-upon-return-bangladesh-govt-defiant-despite-security-concerns.html (28 Dec via Benapole; UN estimate up to 1,400 killed; death sentence Nov 2025)",
+  "https://sg.news.yahoo.com/ousted-pm-sheikh-hasina-plans-094212126.html (France 24/Reuters, 25 Dec: 15-year rule, denies accusations, extradition the only route per government, at least 9 killed in Gopalganj)",
+  "https://en.prothomalo.com/bangladesh/rgajs71xy0 (appeal must be filed within 30 days of the November 2025 verdict)",
+  "https://today.thefinancialexpress.com.bd/print/rmg-exports-to-eu-fall-194pc-yoy-in-jan-apr-2026-1781632370 (21.9% of EU apparel imports, Jan-Apr 2026; garments about 81% of exports in FY2025-26)",
+  "https://www.dailysabah.com/business/economy/bangladesh-unrest-leads-to-400m-in-losses-for-garment-industry and https://www.rte.ie/news/business/2024/0807/1463868-bangladesh-garment-factories (2024: factories supplying H&M and Zara shut under curfew, reopened within days; BGMEA $400m losses)"
+ ],
+ "punch": [
+  {
+   "at": "label",
+   "text": "CHECK THE LABEL"
+  },
+  {
+   "at": "wrong.",
+   "text": "THE TEST"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Sheikh Hasina",
+   "type": "person",
+   "at": "Hasina"
+  },
+  {
+   "q": "Narendra Modi official portrait",
+   "type": "person",
+   "at": "Modi's"
+  },
+  {
+   "q": "Supreme Court of Bangladesh",
+   "type": "place",
+   "at": "court"
+  },
+  {
+   "q": "Benapole border crossing",
+   "type": "place",
+   "at": "Benapole."
+  },
+  {
+   "q": "clothing label",
+   "type": "thing",
+   "at": "label"
+  },
+  {
+   "q": "Zara store",
+   "type": "entity",
+   "at": "Zara"
+  },
+  {
+   "q": "container ship",
+   "type": "thing",
+   "at": "containers"
+  }
+ ],
+ "yt_title": "Sheikh Hasina faces death at home. She's going back Monday",
+ "caption": "Sheikh Hasina return to Bangladesh: she's been sentenced to death there and says she's going back Monday. Your clothes are part of this",
+ "description": "Bangladesh's ousted leader has a death sentence waiting for her and her party says she'll cross the border on Monday.\nA lot of what's in your wardrobe is made there, and the factories shut last time it kicked off.\nBrave or reckless?",
+ "hashtags": [
+  "sheikhhasina",
+  "bangladesh",
+  "india",
+  "fastfashion",
+  "modi",
+  "worldnews",
+  "breakingnews"
+ ]
+}
