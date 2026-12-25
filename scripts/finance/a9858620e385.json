@@ -1,0 +1,521 @@
+{
+ "id": "a9858620e385",
+ "source": "BBC",
+ "headline": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+ "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+ "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "title_card": "What if Putin's Christmas truce never ended?",
+ "hook_type": "question",
+ "analysis_type": "bull_bear",
+ "script": "Vladimir Putin's Christmas truce dies on Friday night. But what if it never ended? Your petrol money is riding on the answer. Putin says both sides are holding fire. Zelenskyy says most of the front is calm. It isn't clean. A Ukrainian governor reports two people killed in Donetsk. Moscow claims more than three thousand five hundred Ukrainian breaches. Still, compare it with the hours before. Russia launched seventy-six missiles and over two hundred and forty drones. Then, near quiet. Now stretch that quiet into spring. The best case starts at Russia's oil refineries. Ukraine's drones stop hitting them. Those attacks helped push up the world's fuel bill this year. So your tank could get cheaper, and so could every delivery van. Defence shares would probably sink, and your pension may own a few. The worst case looks like Christmas nineteen fourteen. Soldiers climbed out of the trenches and shook hands. The war ran almost four more years. A pause can simply be time to reload. Honestly, I lean towards the gloomy one. Putin still wants sweeping concessions, and the talks are stuck. Oil traders won't trust a quiet weekend. What would change my mind? The gap before New Year's Eve, when the next truce is due. If the refineries stay untouched, this silence is worth real money. So would you trust Putin's quiet, or expect the missiles back?",
+ "intro": {
+  "top": "Vladimir Putin",
+  "big": [
+   [
+    "WHAT IF",
+    "white"
+   ],
+   [
+    "IT LASTS?",
+    "red"
+   ]
+  ],
+  "sub": "The truce runs out Friday night",
+  "face": "Vladimir Putin",
+  "face_label": "Russia's president"
+ },
+ "beats": [
+  {
+   "cam": [
+    45,
+    54,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "never",
+   "cam": [
+    34,
+    50,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "face": "Vladimir Putin",
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Truce ends 11:01pm",
+     "sub": "Friday, Kyiv time",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Putin",
+   "cam": [
+    37.6,
+    55.7,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Moscow"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "24 Dec 2026",
+    "headline": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+    "photo": "Vladimir Putin",
+    "label": "Says both sides are holding"
+   }
+  },
+  {
+   "at": "Zelenskyy",
+   "cam": [
+    30.5,
+    50.2,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "face": "Volodymyr Zelenskyy",
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "\"Calm in most sectors\""
+    }
+   ]
+  },
+  {
+   "at": "governor",
+   "cam": [
+    37.4,
+    48.6,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.6,
+      48.85
+     ],
+     "label": "Donetsk region",
+     "sub": "Two reported killed"
+    }
+   ]
+  },
+  {
+   "at": "Moscow",
+   "cam": [
+    38,
+    53,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "card": {
+    "source": "AFP",
+    "date": "25 Dec 2026",
+    "headline": "Ukraine and Russia report violations as Christmas truce nears end",
+    "number": "3,556",
+    "number_sub": "breaches claimed by Moscow",
+    "label": "Russia's count, not verified"
+   }
+  },
+  {
+   "at": "seventy-six",
+   "cam": [
+    35,
+    51,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "arcs": [
+    {
+     "from": [
+      39.2,
+      51.67
+     ],
+     "to": [
+      30.52,
+      50.45
+     ],
+     "missile": true
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "24 Dec 2026",
+    "headline": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+    "number": "76",
+    "number_sub": "missiles just before the truce",
+    "label": "Plus 240+ drones"
+   }
+  },
+  {
+   "at": "stretch",
+   "cam": [
+    40,
+    52,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "view": "What if the quiet lasts to spring?"
+  },
+  {
+   "at": "refineries.",
+   "cam": [
+    41,
+    54.5,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      39.75,
+      54.6
+     ],
+     "label": "Ryazan",
+     "sub": "Oil refinery city"
+    }
+   ]
+  },
+  {
+   "at": "attacks",
+   "cam": [
+    25,
+    45,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "25 Dec 2026",
+    "headline": "Energy-importing countries paid $680bn extra for fuel in 2026",
+    "number": "$680B",
+    "number_sub": "extra fuel cost in 2026",
+    "label": "Iran war and refinery strikes"
+   }
+  },
+  {
+   "at": "tank",
+   "cam": [
+    -2,
+    54,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Best case: cheaper petrol."
+  },
+  {
+   "at": "worst",
+   "cam": [
+    3,
+    50.5,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Belgium",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      2.88,
+      50.85
+     ],
+     "label": "Ypres, 1914",
+     "sub": "The Christmas truce"
+    }
+   ]
+  },
+  {
+   "at": "reload.",
+   "cam": [
+    60,
+    57,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "view": "Worst case: time to reload."
+  },
+  {
+   "at": "traders",
+   "cam": [
+    -0.1,
+    51.5,
+    7
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.1,
+      51.51
+     ],
+     "label": "London",
+     "sub": "Where Brent oil trades"
+    }
+   ]
+  },
+  {
+   "at": "gap",
+   "cam": [
+    36,
+    51,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "view": "The test: the days before New Year's Eve."
+  },
+  {
+   "at": "trust",
+   "cam": [
+    45,
+    54,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "face": "Vladimir Putin",
+   "question": "Trust the quiet? Or missiles back?"
+  }
+ ],
+ "extra_headlines": [
+  "Ukraine and Russia report violations as Christmas truce nears end"
+ ],
+ "figures_source": [
+  "https://uk.news.yahoo.com/ukraine-russia-report-violations-christmas-104642721.html (AFP, 25 Dec: 3,556 breaches claimed by Russia; Donetsk governor reports two killed; next truces New Year's Eve and Orthodox Christmas; talks deadlocked, sweeping concessions)",
+  "https://uk.news.yahoo.com/ukraine-russia-war-latest-christmas-045630945.html (Independent, 25 Dec: truce expires 11:01pm on Christmas Day; 240+ drones and 76 missiles before the truce; Ukrainian drone strikes on Russian refineries)",
+  "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723 ($680bn extra fuel cost; Iran war and Ukrainian attacks on Russian oil infrastructure)"
+ ],
+ "punch": [
+  {
+   "at": "refineries.",
+   "text": "THE REFINERIES"
+  },
+  {
+   "at": "reload.",
+   "text": "RELOAD?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Vladimir Putin",
+   "type": "person",
+   "at": "Putin's"
+  },
+  {
+   "q": "Volodymyr Zelenskyy",
+   "type": "person",
+   "at": "Zelenskyy"
+  },
+  {
+   "q": "Moscow Kremlin",
+   "type": "place",
+   "at": "Moscow"
+  },
+  {
+   "q": "oil refinery",
+   "type": "thing",
+   "at": "refineries"
+  },
+  {
+   "q": "petrol pump",
+   "type": "thing",
+   "at": "tank"
+  },
+  {
+   "q": "Christmas truce 1914 memorial",
+   "type": "place",
+   "at": "fourteen"
+  }
+ ],
+ "yt_title": "What if Putin's Christmas truce never ended?",
+ "caption": "Putin Ukraine Christmas truce ends Friday night. If the quiet somehow lasted, you'd notice it at the petrol pump",
+ "description": "The Christmas truce between Russia and Ukraine runs out on Friday night, with both sides already accusing each other of breaking it.\nI wanted to work out what a longer quiet would do to fuel prices, and why 1914 makes me doubt it.\nWould you trust it?",
+ "hashtags": [
+  "putin",
+  "ukraine",
+  "russia",
+  "ceasefire",
+  "zelensky",
+  "oil",
+  "worldnews",
+  "breakingnews"
+ ]
+}
