@@ -1,0 +1,457 @@
+{
+ "id": "c60e22c320a4",
+ "source": "The Guardian",
+ "headline": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+ "summary": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans in some key areas. His latest appeal for stronger government oversight comes at a fraught m",
+ "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+ "format": "newsglobe",
+ "opener": "statement",
+ "title_card": "Sam Altman says AI beats humans in some key areas",
+ "hook_type": "consequence",
+ "analysis_type": "myth",
+ "script": "Sam Altman says AI beats humans in some key areas. Now the man selling it wants Washington to step in. He runs OpenAI, and he calls this an urgent moment. He's asking for clear direction from the federal government. Sounds noble, right? A boss begging to be policed. Look who's already chasing him. Last month, his home state took OpenAI to court. California's lawsuit counts eighty loss of control incidents. Those are claims, not a verdict. Picture fifty states writing fifty different rulebooks. One rulebook from Washington starts to look like a bargain. Most people assume rules hurt the giants. Often, rules protect them. Altman urged the Senate to license AI back in twenty twenty-three. Mark Zuckerberg asked for new internet rules in twenty nineteen. His company didn't shrink. It got bigger. A giant can hire a floor of lawyers. A five-person startup can't. So the rulebook becomes a wall, with the giants inside. Fewer rivals could mean you pay more for AI. And if your job sits in one of those key areas, oversight won't save it. It asks whether the machine is safe, not whether you're still needed. I think Altman means the warning. It also suits him perfectly. My bet? Washington talks until summer and passes nothing big. A tough licence law before then proves me wrong. So is Altman protecting you, or protecting OpenAI?",
+ "intro": {
+  "top": "Sam Altman",
+  "big": [
+   [
+    "AI BEATS",
+    "white"
+   ],
+   [
+    "HUMANS",
+    "red"
+   ]
+  ],
+  "sub": "In some key areas, he says",
+  "face": "Sam Altman",
+  "face_label": "OpenAI's boss"
+ },
+ "beats": [
+  {
+   "cam": [
+    -100,
+    39,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Sam Altman"
+  },
+  {
+   "at": "humans",
+   "cam": [
+    -120.5,
+    37.5,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "gold"
+    }
+   ],
+   "face": "Sam Altman",
+   "pins": [
+    {
+     "ll": [
+      -122.42,
+      37.77
+     ],
+     "label": "OpenAI HQ",
+     "sub": "San Francisco",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Washington",
+   "cam": [
+    -96,
+    39,
+    2.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Sam Altman",
+   "arcs": [
+    {
+     "from": [
+      -122.42,
+      37.77
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "Asked to step in"
+    }
+   ]
+  },
+  {
+   "at": "urgent",
+   "cam": [
+    -96,
+    39,
+    2.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "24 Dec 2026",
+    "headline": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+    "photo": "Sam Altman",
+    "label": "OpenAI's boss"
+   }
+  },
+  {
+   "at": "noble,",
+   "cam": [
+    -77.5,
+    38.9,
+    6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "face": "Sam Altman",
+   "view": "A boss begging to be policed?"
+  },
+  {
+   "at": "home",
+   "cam": [
+    -119.5,
+    37.3,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "16 Nov 2026",
+    "headline": "California sues OpenAI over safety concerns after rogue agent hacking",
+    "logo": "OpenAI",
+    "label": "Sued by its home state"
+   }
+  },
+  {
+   "at": "eighty",
+   "cam": [
+    -119.5,
+    37.3,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "Nov 2026",
+    "headline": "OpenAI sued by California over 80 ‘loss of control’ incidents",
+    "number": "80",
+    "number_sub": "alleged incidents",
+    "label": "Claims, not a verdict"
+   }
+  },
+  {
+   "at": "fifty",
+   "cam": [
+    -98,
+    39,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    },
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -121.49,
+      38.58
+     ],
+     "label": "California",
+     "sub": "Already suing",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -99.9,
+      31.5
+     ],
+     "label": "Texas next?"
+    },
+    {
+     "ll": [
+      -74,
+      40.7
+     ],
+     "label": "New York next?",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "bargain.",
+   "cam": [
+    -77.5,
+    38.9,
+    5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "view": "One rulebook beats fifty of them."
+  },
+  {
+   "at": "Senate",
+   "cam": [
+    -77.04,
+    38.9,
+    8
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Sam Altman",
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "US Senate, 2023",
+     "sub": "Altman asks for AI licences"
+    }
+   ]
+  },
+  {
+   "at": "Zuckerberg",
+   "cam": [
+    -120.5,
+    37.5,
+    7
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Mark Zuckerberg",
+   "pins": [
+    {
+     "ll": [
+      -122.15,
+      37.48
+     ],
+     "label": "Facebook, 2019",
+     "sub": "Asks for internet rules",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "lawyers.",
+   "cam": [
+    -100,
+    39,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "view": "Giants can afford the rulebook. Startups can't."
+  },
+  {
+   "at": "pay",
+   "cam": [
+    -40,
+    45,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk",
+    "us"
+   ],
+   "view": "Fewer rivals. Pricier AI for you."
+  },
+  {
+   "at": "job",
+   "cam": [
+    -2.5,
+    53.5,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Oversight checks the machine. It won't save your job."
+  },
+  {
+   "at": "bet?",
+   "cam": [
+    -77.5,
+    38.9,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "My bet: lots of talk, no big law by summer."
+  },
+  {
+   "at": "protecting",
+   "cam": [
+    -98,
+    39,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Sam Altman",
+   "question": "Protecting you? Or protecting OpenAI?"
+  }
+ ],
+ "punch": [
+  {
+   "at": "policed.",
+   "text": "POLICE ME"
+  },
+  {
+   "at": "wall,",
+   "text": "A WALL"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Sam Altman",
+   "type": "person",
+   "at": "Altman"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Washington"
+  },
+  {
+   "q": "OpenAI headquarters",
+   "type": "entity",
+   "at": "OpenAI,"
+  },
+  {
+   "q": "California State Capitol",
+   "type": "place",
+   "at": "California's"
+  },
+  {
+   "q": "Mark Zuckerberg",
+   "type": "person",
+   "at": "Zuckerberg"
+  },
+  {
+   "q": "law books shelf",
+   "type": "thing",
+   "at": "lawyers."
+  }
+ ],
+ "yt_title": "Sam Altman says AI beats humans. Now he wants rules",
+ "caption": "Sam Altman says AI now beats humans in some key areas and wants the government to step in. Protecting you, or OpenAI?",
+ "description": "Sam Altman says AI can already outperform people in some key areas, and he wants Washington to oversee it.\nCalifornia is suing his company, so one national rulebook might suit him nicely.\nIs he looking out for you or for OpenAI?",
+ "hashtags": [
+  "samaltman",
+  "openai",
+  "ai",
+  "aijobs",
+  "chatgpt",
+  "tech",
+  "worldnews"
+ ]
+}
