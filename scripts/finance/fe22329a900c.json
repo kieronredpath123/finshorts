@@ -1,0 +1,497 @@
+{
+ "id": "fe22329a900c",
+ "source": "The Guardian",
+ "headline": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+ "summary": "Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House",
+ "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+ "format": "newsglobe",
+ "title_card": "What is King Charles really warning us about AI?",
+ "hook_type": "consequence",
+ "analysis_type": "history",
+ "script": "King Charles just used his Christmas speech to warn about AI. And his words echo a promise Britain has heard before. He said AI could do tremendous good, and also great harm. Then he warned against its white heat eclipsing the light of humanity. He recorded it at Highgrove, his Gloucestershire home. In nineteen sixty-three, Harold Wilson took the stage in Scarborough. He promised a Britain forged in the white heat of a scientific revolution. The pitch included ten million new jobs by the mid seventies. Instead, by early nineteen seventy-two, unemployment had passed a million. Robots weren't the main culprit, but the promise fell flat. Now look at today. This summer, a survey asked a thousand British firms about hiring. Thirty-six percent had cut entry-level jobs, partly because of AI. So the harm starts quietly. It's your kid's first job, never advertised. But your pension probably wins. Most global trackers are stuffed with American AI giants. I think the King is only half right. Compassion matters, but it doesn't train anyone. My bet is first jobs keep shrinking through next year. If youth hiring bounces back by next Christmas, I'm wrong. So what is the real warning? The technology always turns up. A fair share of it doesn't. Who should pay to retrain workers, the AI giants or the taxpayer?",
+ "intro": {
+  "top": "King Charles",
+  "big": [
+   [
+    "AI",
+    "red"
+   ],
+   [
+    "WARNING",
+    "white"
+   ]
+  ],
+  "sub": "In his Christmas speech",
+  "face": "King Charles III",
+  "face_label": "Christmas Day 2026"
+ },
+ "beats": [
+  {
+   "cam": [
+    -3,
+    54,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "face": "King Charles III"
+  },
+  {
+   "at": "echo",
+   "cam": [
+    -2.5,
+    54,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "face": "King Charles III"
+  },
+  {
+   "at": "tremendous",
+   "cam": [
+    -1.5,
+    52.5,
+    6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "25 Dec 2026",
+    "headline": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+    "photo": "King Charles III",
+    "label": "\"Tremendous good\" and \"great harm\""
+   }
+  },
+  {
+   "at": "Highgrove,",
+   "cam": [
+    -2.2,
+    51.8,
+    9
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "face": "King Charles III",
+   "pins": [
+    {
+     "ll": [
+      -2.18,
+      51.62
+     ],
+     "label": "Highgrove House",
+     "sub": "Gloucestershire"
+    }
+   ]
+  },
+  {
+   "at": "Harold",
+   "cam": [
+    -0.9,
+    54.1,
+    8
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -2.18,
+      51.62
+     ],
+     "to": [
+      -0.4,
+      54.28
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.4,
+      54.28
+     ],
+     "label": "Scarborough",
+     "sub": "1 October 1963",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "forged",
+   "cam": [
+    -0.9,
+    54.1,
+    8
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "card": {
+    "source": "British Library",
+    "date": "1963 speech",
+    "headline": "Recording of the week: Harold Wilson's 1963 pledge to harness the white heat of a scientific revolution",
+    "photo": "Harold Wilson",
+    "label": "Labour leader, 1963"
+   }
+  },
+  {
+   "at": "ten",
+   "cam": [
+    -2,
+    53.5,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "card": {
+    "source": "British Library",
+    "date": "1963 speech",
+    "headline": "Recording of the week: Harold Wilson's 1963 pledge to harness the white heat of a scientific revolution",
+    "number": "10M",
+    "number_sub": "new jobs by the mid 1970s",
+    "label": "The promise"
+   }
+  },
+  {
+   "at": "unemployment",
+   "cam": [
+    -3,
+    54.5,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "1972: over a million out of work."
+  },
+  {
+   "at": "survey",
+   "cam": [
+    -2.8,
+    54.05,
+    8
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -2.79,
+      54.01
+     ],
+     "label": "Lancaster University",
+     "sub": "1,001 firms surveyed"
+    }
+   ]
+  },
+  {
+   "at": "Thirty-six",
+   "cam": [
+    -2,
+    53,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "card": {
+    "source": "Reuters",
+    "date": "26 Aug 2026",
+    "headline": "One in three UK employers have cut entry-level jobs, survey shows",
+    "number": "36%",
+    "number_sub": "of firms cut entry-level jobs",
+    "label": "Partly because of AI"
+   }
+  },
+  {
+   "at": "kid's",
+   "cam": [
+    -1,
+    52.5,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "The first job that never gets advertised."
+  },
+  {
+   "at": "pension",
+   "cam": [
+    -60,
+    45,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.12,
+      51.5
+     ],
+     "to": [
+      -122.1,
+      37.4
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.1,
+      37.4
+     ],
+     "label": "AI giants",
+     "sub": "In most global trackers"
+    }
+   ]
+  },
+  {
+   "at": "half",
+   "cam": [
+    -3,
+    54,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "face": "King Charles III",
+   "card": {
+    "source": "CBC",
+    "date": "25 Dec 2026",
+    "headline": "King Charles contrasts 'white heat of technology' and 'light of humanity within us' in holiday message",
+    "photo": "King Charles III",
+    "label": "The Christmas message"
+   }
+  },
+  {
+   "at": "bet",
+   "cam": [
+    -1.5,
+    53,
+    5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "My bet: first jobs keep shrinking in 2027."
+  },
+  {
+   "at": "technology",
+   "cam": [
+    -20,
+    45,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "The tech always turns up. The fair share doesn't."
+  },
+  {
+   "at": "retrain",
+   "cam": [
+    -3,
+    54,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "face": "King Charles III",
+   "question": "Who pays to retrain workers? AI giants or taxpayers?"
+  }
+ ],
+ "photos": {
+  "King Charles III": [
+   "King_Charles_III_(July_2023).jpg"
+  ],
+  "Harold Wilson": [
+   "President_Gerald_Ford_and_British_Prime_Minister_Harold_Wilson_(crop).jpg"
+  ]
+ },
+ "extra_headlines": [
+  "King Charles contrasts 'white heat of technology' and 'light of humanity within us' in holiday message",
+  "One in three UK employers have cut entry-level jobs, survey shows",
+  "Recording of the week: Harold Wilson's 1963 pledge to harness the white heat of a scientific revolution"
+ ],
+ "figures_source": [
+  "https://www.zawya.com/en/world/global/one-in-three-uk-employers-have-cut-entry-level-jobs-survey-shows-467391 (Reuters, 26 Aug 2026: 36% of 1,001 UK firms cut entry-level jobs, partly AI/automation; Survation for Lancaster University's Work Foundation)",
+  "https://www.gresham.ac.uk/sites/default/files/transcript/Leadership%20and%20Change%20Prime%20Ministers%20in%20the%20Post-War%20World%20-%20Harold%20Wilson.pdf (ten million new jobs by the mid 1970s)",
+  "https://www.bl.uk/stories/blogs/posts/recording-of-the-week-harold-wilson-s-1963-pledge-to-harness-the-white-heat-of-a-scientific-revolution (Scarborough, 1 October 1963)",
+  "https://www.cbc.ca/news/world/king-charles-christmas-message-2026-humanity-ai-9.7474207",
+  "UK unemployment passed one million in January 1972 (plain history)"
+ ],
+ "punch": [
+  {
+   "at": "Instead,",
+   "text": "INSTEAD"
+  },
+  {
+   "at": "wrong.",
+   "text": "I'M WRONG"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "King Charles III",
+   "type": "person",
+   "at": "Charles"
+  },
+  {
+   "q": "Highgrove House",
+   "type": "place",
+   "at": "Highgrove,"
+  },
+  {
+   "q": "Harold Wilson",
+   "type": "person",
+   "at": "Harold"
+  },
+  {
+   "q": "Scarborough seafront",
+   "type": "place",
+   "at": "Scarborough."
+  },
+  {
+   "q": "job centre sign",
+   "type": "thing",
+   "at": "unemployment"
+  },
+  {
+   "q": "pound coins stack",
+   "type": "thing",
+   "at": "pension"
+  }
+ ],
+ "yt_title": "King Charles just used Christmas to warn Britain about AI",
+ "caption": "King Charles Christmas speech AI warning: his words echo a 1963 promise of ten million jobs. It didn't go to plan",
+ "description": "The King used his Christmas message to say AI could do tremendous good and great harm. The 'white heat' bit sounded familiar, because Harold Wilson used it in 1963.\nBack then the pitch was millions of new jobs. This year over a third of UK firms in one survey cut entry-level roles.\nWho should pay to retrain people, the AI companies or all of us?",
+ "hashtags": [
+  "kingcharles",
+  "kingsspeech",
+  "ai",
+  "ukjobs",
+  "haroldwilson",
+  "christmas",
+  "worldnews",
+  "breakingnews"
+ ]
+}
