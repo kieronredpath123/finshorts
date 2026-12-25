@@ -1,0 +1,507 @@
+{
+ "id": "6b2f25790700",
+ "source": "BBC",
+ "headline": "China threatens reprisals as Trump says he'll sign chip controls law",
+ "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+ "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "title_card": "Who pays for Trump's China chip ban?",
+ "hook_type": "contrarian",
+ "analysis_type": "ripple",
+ "script": "Donald Trump says this law could start a trade war. He says he'll sign it anyway. And the bill might land on your doorstep, not Beijing's. The law would lock China out of America's best AI chips. Trump admits it would likely cause a large-scale trade war, and worse. But the House passed it three hundred and thirty-one to nil. Beijing is promising resolute countermeasures. Now follow the shockwave. It starts in California. Applied Materials builds chipmaking machines there. China is twenty-seven percent of its sales. Next, the Netherlands. American allies get a hundred and fifty days to copy the limits. That drags in ASML, Europe's chip machine giant. The Dutch prime minister reportedly told Trump it's a bad, bad bill. Then it reaches China. A rare earth ban is reportedly on the table there. The last ripple is you. Think dearer gadgets, and a dent in your pension's tech shares. This week I bet Trump would stall. Wrong. So here's a new bet, and it isn't about Beijing. I think the Dutch grumble, then give in before the deadline. They've bent to Washington on chip machines before. The price? China races to build its own, and Europe loses a customer for good. If the Dutch refuse, I'm wrong twice. So should Europe copy Trump's limits, or tell him no?",
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "TRADE",
+    "white"
+   ],
+   [
+    "WAR?",
+    "red"
+   ]
+  ],
+  "sub": "He says he'll sign it anyway",
+  "face": "Donald Trump",
+  "face_label": "US president"
+ },
+ "beats": [
+  {
+   "cam": [
+    -100,
+    38,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "sign",
+   "cam": [
+    -80,
+    30,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "pins": [
+    {
+     "ll": [
+      -80.04,
+      26.68
+     ],
+     "label": "Mar-a-Lago",
+     "sub": "\"You know I'll sign it\"",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "lock",
+   "cam": [
+    104,
+    35,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "24 Dec 2026",
+    "headline": "Trump set to impose export controls on AI chips to China",
+    "photo": "Donald Trump",
+    "label": "Says he won't veto it"
+   }
+  },
+  {
+   "at": "admits",
+   "cam": [
+    -77,
+    38.9,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "25 Dec 2026",
+    "headline": "China threatens reprisals as Trump says he'll sign chip controls law",
+    "photo": "Donald Trump",
+    "label": "\"Trade war, and worse\""
+   }
+  },
+  {
+   "at": "House",
+   "cam": [
+    -77,
+    38.9,
+    7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "Stock Analysis",
+    "date": "24 Dec 2026",
+    "headline": "Trump rules out veto of chip export bill with billions in chipmakers' China sales at stake",
+    "number": "331-0",
+    "number_sub": "House vote for the bill",
+    "label": "Senate: unanimous too"
+   }
+  },
+  {
+   "at": "Beijing",
+   "cam": [
+    116.4,
+    39.9,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Beijing",
+     "sub": "\"Resolute countermeasures\""
+    }
+   ]
+  },
+  {
+   "at": "California.",
+   "cam": [
+    -120,
+    37.2,
+    7
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -121.95,
+      37.35
+     ],
+     "label": "Applied Materials",
+     "sub": "Santa Clara"
+    }
+   ]
+  },
+  {
+   "at": "twenty-seven",
+   "cam": [
+    -120,
+    37.2,
+    7
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "Stock Analysis",
+    "date": "24 Dec 2026",
+    "headline": "Trump rules out veto of chip export bill with billions in chipmakers' China sales at stake",
+    "number": "27%",
+    "number_sub": "of its sales come from China",
+    "label": "Applied Materials"
+   }
+  },
+  {
+   "at": "Netherlands.",
+   "cam": [
+    5.4,
+    51.8,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Netherlands",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      5.4,
+      51.41
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      5.4,
+      51.41
+     ],
+     "label": "ASML",
+     "sub": "150 days to fall in line",
+     "at": "ASML"
+    }
+   ]
+  },
+  {
+   "at": "Dutch",
+   "cam": [
+    4.9,
+    52.1,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "Netherlands",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      4.31,
+      52.08
+     ],
+     "label": "The Hague",
+     "sub": "\"Bad, bad bill\"",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "reaches",
+   "cam": [
+    108,
+    38,
+    3
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      109.97,
+      41.77
+     ],
+     "label": "Bayan Obo",
+     "sub": "Rare earth mine"
+    }
+   ]
+  },
+  {
+   "at": "ripple",
+   "cam": [
+    -2,
+    54,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "The last ripple hits your wallet."
+  },
+  {
+   "at": "Wrong.",
+   "cam": [
+    -77,
+    38.9,
+    3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "view": "I bet he'd stall. I was wrong."
+  },
+  {
+   "at": "grumble,",
+   "cam": [
+    5.4,
+    51.8,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Netherlands",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      4.31,
+      52.08
+     ]
+    }
+   ],
+   "view": "My bet: the Dutch grumble, then give in."
+  },
+  {
+   "at": "races",
+   "cam": [
+    110,
+    34,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "card": {
+    "source": "Al Jazeera",
+    "date": "25 Dec 2026",
+    "headline": "China accuses US of 'weaponising' trade as Trump to sign chip export bill",
+    "logo": "ASML",
+    "label": "Could lose a customer for good"
+   }
+  },
+  {
+   "at": "copy",
+   "cam": [
+    -20,
+    45,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "question": "Copy Trump's limits? Or tell him no?"
+  }
+ ],
+ "extra_headlines": [
+  "Trump rules out veto of chip export bill with billions in chipmakers' China sales at stake",
+  "China accuses US of 'weaponising' trade as Trump to sign chip export bill"
+ ],
+ "figures_source": [
+  "https://stockanalysis.com/news/trump-will-sign-chip-export-bill/ (331-0 House vote; Dutch PM Jetten 'bad, bad bill'; Applied Materials 27% of fiscal 2026 revenue from China; allies get 150 days; Mar-a-Lago quote; rare earth ban being weighed per Reuters)",
+  "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill (resolute countermeasures; truce to July 10; Senate unanimous)",
+  "https://www.koreatimes.co.kr/world/20261225/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation (Reuters: ASML exposure, rare earth ban considered)"
+ ],
+ "punch": [
+  {
+   "at": "anyway.",
+   "text": "ANYWAY"
+  },
+  {
+   "at": "Wrong.",
+   "text": "WRONG."
+  }
+ ],
+ "quotes": [
+  {
+   "at": "admits",
+   "name": "Donald Trump",
+   "platform": "statement",
+   "text": "likely cause a large-scale trade war, and worse"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Trump"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "House"
+  },
+  {
+   "q": "Beijing Great Hall of the People",
+   "type": "place",
+   "at": "Beijing"
+  },
+  {
+   "q": "Applied Materials",
+   "type": "entity",
+   "at": "Applied"
+  },
+  {
+   "q": "ASML",
+   "type": "entity",
+   "at": "ASML"
+  },
+  {
+   "q": "rare earth mine",
+   "type": "thing",
+   "at": "rare"
+  }
+ ],
+ "yt_title": "Trump says it could start a trade war. He's signing anyway",
+ "caption": "Trump China chip ban: he says the law could start a trade war and he'll sign it anyway. Europe is next in line",
+ "description": "Trump says he'll sign the China chip law, even though he reckons it could set off a big trade war. Beijing is already threatening to hit back.\nI said this week he'd probably stall, so I got that one wrong. The bit I'm watching now is the Dutch.\nShould Europe go along with it or say no?",
+ "hashtags": [
+  "trump",
+  "china",
+  "tradewar",
+  "aichips",
+  "asml",
+  "rareearths",
+  "worldnews",
+  "breakingnews"
+ ]
+}
