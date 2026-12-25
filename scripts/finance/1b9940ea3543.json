@@ -1,0 +1,562 @@
+{
+ "id": "1b9940ea3543",
+ "source": "FT",
+ "headline": "How the Gulf conflict reshaped the global airline map",
+ "summary": "Airspace closures and rerouted flights have led to carriers adding millions of extra miles and billions to their costs",
+ "url": "https://www.ft.com/content/c2af9c85-6309-4352-8c4b-81d9dcb165a7?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "title_card": "Why is Putin's closed sky raising your air fare?",
+ "hook_type": "you",
+ "analysis_type": "follow_money",
+ "script": "Vladimir Putin's closed sky is making your flight to Asia dearer. And one country's airlines are quietly cashing in. Look at the map. After Putin invaded Ukraine, Russia banned most European airlines. So planes heading east dropped south, near Iran. Then war shut that route too. Now many squeeze through a thin strip over Georgia and Azerbaijan. Trouble above them, trouble below them. Airlines have flown millions of extra miles this year, and it cost them billions. One industry estimate says seventy-three million extra kilometres by October. That's over eighteen hundred laps of the Earth. Split between every affected flight, though, it's only about nine minutes each. And the detours were shrinking by autumn. So will your ticket get cheaper? I doubt it. Fuel jumped as well, and airlines rarely rush to hand money back. We've seen this map before. In the Cold War, Moscow kept most Western jets out. London to Tokyo often meant a stop in Alaska. Politics drew that route, and it's drawing yours now. So who's cashing in? China. Its airlines can still fly straight over Russia. They hold about eighty-three percent of seats between China and Europe. My bet is that share keeps climbing while Putin's sky stays shut. If Europe's airlines win seats back by next winter, I'm wrong. Would you fly over Russia for a cheaper ticket, or pay extra to avoid it?",
+ "intro": {
+  "top": "Vladimir Putin",
+  "big": [
+   [
+    "SKY",
+    "white"
+   ],
+   [
+    "CLOSED",
+    "red"
+   ]
+  ],
+  "sub": "And your ticket pays for it",
+  "face": "Vladimir Putin",
+  "face_label": "Russia's president"
+ },
+ "beats": [
+  {
+   "cam": [
+    70,
+    52,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "map.",
+   "cam": [
+    60,
+    48,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "arcs": [
+    {
+     "from": [
+      -0.45,
+      51.47
+     ],
+     "to": [
+      139.8,
+      35.6
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.45,
+      51.47
+     ],
+     "label": "London",
+     "side": "left"
+    },
+    {
+     "ll": [
+      139.8,
+      35.6
+     ],
+     "label": "Tokyo"
+    }
+   ]
+  },
+  {
+   "at": "banned",
+   "cam": [
+    45,
+    55,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.6,
+      55.75
+     ],
+     "label": "Closed since 2022",
+     "sub": "To most European airlines"
+    }
+   ]
+  },
+  {
+   "at": "south,",
+   "cam": [
+    50,
+    35,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      51.4,
+      35.7
+     ],
+     "label": "Iran",
+     "sub": "The way round, until the war"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "25 Dec 2026",
+    "headline": "How the Gulf conflict reshaped the global airline map",
+    "number": "BILLIONS",
+    "number_sub": "added to airline costs",
+    "label": "The southern route shut too"
+   }
+  },
+  {
+   "at": "strip",
+   "cam": [
+    46.5,
+    41,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Georgia",
+     "fill": "gold"
+    },
+    {
+     "name": "Azerbaijan",
+     "fill": "gold"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      44.8,
+      41.7
+     ],
+     "label": "Georgia",
+     "side": "left"
+    },
+    {
+     "ll": [
+      49.9,
+      40.4
+     ],
+     "label": "Azerbaijan"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      38,
+      42
+     ],
+     "to": [
+      56,
+      41
+     ]
+    }
+   ]
+  },
+  {
+   "at": "estimate",
+   "cam": [
+    45,
+    30,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "Arabian Business",
+    "headline": "Middle East airspace restrictions forced airlines to fly extra 73.3 million kilometres in 2026",
+    "number": "73.3M km",
+    "number_sub": "extra flown, March to October",
+    "label": "IATA estimate"
+   }
+  },
+  {
+   "at": "laps",
+   "cam": [
+    10,
+    20,
+    1.0
+   ],
+   "view": "1,800+ laps of the Earth."
+  },
+  {
+   "at": "nine",
+   "cam": [
+    48,
+    30,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "Arabian Business",
+    "headline": "Middle East airspace restrictions forced airlines to fly extra 73.3 million kilometres in 2026",
+    "number": "9 MIN",
+    "number_sub": "extra per flight, on average",
+    "label": "Smaller than it sounds"
+   }
+  },
+  {
+   "at": "doubt",
+   "cam": [
+    -1.5,
+    53,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Cheaper tickets? I doubt it."
+  },
+  {
+   "at": "Cold",
+   "cam": [
+    60,
+    58,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.6,
+      55.75
+     ],
+     "label": "Moscow",
+     "sub": "Cold War: keep out"
+    }
+   ]
+  },
+  {
+   "at": "Tokyo",
+   "cam": [
+    -150,
+    60,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Alaska",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -150,
+      61.2
+     ],
+     "label": "Anchorage",
+     "sub": "The old fuel stop"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.45,
+      51.47
+     ],
+     "to": [
+      -150,
+      61.2
+     ]
+    },
+    {
+     "from": [
+      -150,
+      61.2
+     ],
+     "to": [
+      139.8,
+      35.6
+     ]
+    }
+   ]
+  },
+  {
+   "at": "China.",
+   "cam": [
+    104,
+    36,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Beijing"
+    }
+   ]
+  },
+  {
+   "at": "straight",
+   "cam": [
+    65,
+    54,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "cn",
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      116.4,
+      39.9
+     ],
+     "to": [
+      2.55,
+      49.0
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Beijing"
+    },
+    {
+     "ll": [
+      2.55,
+      49.0
+     ],
+     "label": "Paris",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "eighty-three",
+   "cam": [
+    80,
+    42,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "card": {
+    "source": "Aviation Week",
+    "date": "18 Mar 2026",
+    "headline": "China-Europe Routes Grow As Chinese Carriers Gain Edge",
+    "number": "83%",
+    "number_sub": "of China-Europe seats",
+    "label": "Flown by Chinese airlines"
+   }
+  },
+  {
+   "at": "climbing",
+   "cam": [
+    95,
+    48,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "cn",
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "view": "China wins while Putin's sky is shut."
+  },
+  {
+   "at": "fly",
+   "cam": [
+    70,
+    52,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "question": "Fly over Russia? Or pay extra?"
+  }
+ ],
+ "extra_headlines": [
+  "Middle East airspace restrictions forced airlines to fly extra 73.3 million kilometres in 2026",
+  "China-Europe Routes Grow As Chinese Carriers Gain Edge"
+ ],
+ "figures_source": [
+  "https://www.arabianbusiness.com/business/transport/middle-east-airspace-restrictions-forced-airlines-to-fly-extra-73-3-million-kilometres-in-2026 (IATA: 73.3m extra km March-October 2026 versus benchmark, nearly 9 minutes a flight on average; gap down to 19 km by October)",
+  "https://aviationweek.com/air-transport/airports-networks/china-europe-routes-grow-chinese-carriers-gain-edge (OAG: Chinese carriers about 83% of China-Europe capacity excluding Russia; European airlines still barred from Russian airspace)",
+  "https://www.swissinfo.ch/eng/the-iran-war-is-reshaping-global-aviation/91208671 (Bloomberg: routes through narrow strips over Georgia, Azerbaijan and central Asia; Western airlines dodging Russia since 2022)",
+  "Simple maths: 73.3m km / 40,075 km round the Earth = about 1,829 laps"
+ ],
+ "punch": [
+  {
+   "at": "billions.",
+   "text": "BILLIONS"
+  },
+  {
+   "at": "doubt",
+   "text": "NOT LIKELY"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Vladimir Putin",
+   "type": "person",
+   "at": "Putin's"
+  },
+  {
+   "q": "Moscow Kremlin",
+   "type": "place",
+   "at": "Russia"
+  },
+  {
+   "q": "airliner in flight",
+   "type": "thing",
+   "at": "planes"
+  },
+  {
+   "q": "Baku skyline",
+   "type": "place",
+   "at": "Azerbaijan"
+  },
+  {
+   "q": "jet fuel truck airport",
+   "type": "thing",
+   "at": "Fuel"
+  },
+  {
+   "q": "Anchorage airport",
+   "type": "place",
+   "at": "Alaska"
+  },
+  {
+   "q": "Air China",
+   "type": "entity",
+   "at": "China"
+  }
+ ],
+ "yt_title": "Putin shut the sky over Russia. Your air fare is paying",
+ "caption": "Putin Russia airspace ban plus the Iran war means longer flights to Asia, and Chinese airlines are the ones doing well out of it",
+ "description": "European airlines can't fly over Russia, and the Iran war messed up the way round it. Chinese airlines don't have the first problem.\nI had a look at who ends up paying for the long way round (it's mostly whoever buys the ticket).\nWould you fly over Russia if it was cheaper?",
+ "hashtags": [
+  "putin",
+  "russia",
+  "airlines",
+  "flights",
+  "china",
+  "iran",
+  "worldnews",
+  "travel"
+ ]
+}
