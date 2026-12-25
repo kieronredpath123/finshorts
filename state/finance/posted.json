@@ -6744,7 +6744,18 @@
       "tiktok"
     ],
     "request_id": "c64524a23c32432fba2e353cb2d8c608",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7723004371889392935",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7723004371889392935",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-24T22:42:35.842Z"
+      }
+    ],
+    "checked_at": "2026-12-25T02:47:30+00:00"
   }
 }
