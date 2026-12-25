@@ -1,0 +1,626 @@
+{
+ "id": "5371601402ce",
+ "source": "The Guardian",
+ "headline": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
+ "summary": "Eight big companies expected to make more than double last year’s total after huge rises in oil and gas prices Western oil companies are expected to amass profits of more than $200bn (£155bn) this year as a result of soaring prices triggered by Donald Trump’s war on Iran. Eight listed oil companies – including Shell and the US giant ExxonMobil – are likely to report profits of $218bn for 2026, mor",
+ "url": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
+ "format": "newsglobe",
+ "title_card": "Who got rich from Trump's war on Iran?",
+ "hook_type": "you",
+ "analysis_type": "follow_money",
+ "script": "Donald Trump's Iran war just sent you a bill. And someone else is cashing it. Eight Western oil giants are on course for two hundred and eighteen billion dollars this year. That's more than double last year's profit. Shell, in London. ExxonMobil, in Texas. They didn't strike some giant new field. The war squeezed supply, and prices soared. Now shrink that number down. It's roughly twenty-five million dollars an hour. Every hour, Christmas Day included. Someone had to lose it. Countries that import energy paid six hundred and eighty billion dollars extra for fuel. Ukraine's strikes on Vladimir Putin's oil sites added to the cost. That money comes out of your petrol, your heating, and the lorry that delivered your turkey. Twenty twenty-two looked just like this. Putin invaded Ukraine, Exxon made a record profit, and Britain rushed out a windfall tax. I think that fight is coming back. Annual results land early next year. Picture those profits next to your heating bill. But there's an awkward twist. Open your pension. A typical British tracker fund owns Shell. So a slice of that windfall is quietly yours. Don't celebrate yet. For most households, I'd bet the pump takes more than the pension gives back. If oil slides before spring, the anger fades and I'm wrong. So would you tax the oil giants harder, or leave them alone?",
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "$218BN",
+    "red"
+   ],
+   [
+    "WAR BILL",
+    "white"
+   ]
+  ],
+  "sub": "Someone is cashing in",
+  "face": "Donald Trump",
+  "face_label": "US president"
+ },
+ "beats": [
+  {
+   "cam": [
+    53,
+    31,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "someone",
+   "cam": [
+    54.5,
+    28.5,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "pins": [
+    {
+     "ll": [
+      56.4,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "The Gulf's oil exit"
+    }
+   ]
+  },
+  {
+   "at": "Eight",
+   "cam": [
+    -45,
+    42,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "24 Dec 2026",
+    "headline": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
+    "number": "$218B",
+    "number_sub": "likely 2026 profit",
+    "label": "Eight oil companies"
+   }
+  },
+  {
+   "at": "Shell,",
+   "cam": [
+    -2.5,
+    53.5,
+    5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.12,
+      51.5
+     ],
+     "label": "Shell HQ",
+     "sub": "London"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "24 Dec 2026",
+    "headline": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
+    "logo": "Shell",
+    "label": "One of the eight"
+   }
+  },
+  {
+   "at": "ExxonMobil,",
+   "cam": [
+    -98,
+    31.5,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -95.4,
+      30.1
+     ],
+     "label": "ExxonMobil HQ",
+     "sub": "Near Houston, Texas"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "24 Dec 2026",
+    "headline": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
+    "logo": "ExxonMobil",
+    "label": "The US giant"
+   }
+  },
+  {
+   "at": "squeezed",
+   "cam": [
+    54.5,
+    27.5,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.4,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "Supply squeezed",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      50.5,
+      28.5
+     ],
+     "to": [
+      60,
+      24.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "shrink",
+   "cam": [
+    -45,
+    40,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "view": "About $25 million. Every hour."
+  },
+  {
+   "at": "Countries",
+   "cam": [
+    75,
+    30,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "India",
+     "fill": "gold"
+    },
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    },
+    {
+     "name": "South Korea",
+     "fill": "gold"
+    },
+    {
+     "name": "Germany",
+     "fill": "gold"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "jp"
+   ],
+   "arcs": [
+    {
+     "from": [
+      56.4,
+      26.6
+     ],
+     "to": [
+      139.7,
+      35.7
+     ]
+    },
+    {
+     "from": [
+      56.4,
+      26.6
+     ],
+     "to": [
+      72.8,
+      19
+     ]
+    },
+    {
+     "from": [
+      56.4,
+      26.6
+     ],
+     "to": [
+      8.7,
+      50.1
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "25 Dec 2026",
+    "headline": "Energy-importing countries paid $680bn extra for fuel in 2026",
+    "number": "$680B",
+    "number_sub": "extra for fuel in 2026",
+    "label": "Paid by importers"
+   }
+  },
+  {
+   "at": "strikes",
+   "cam": [
+    42,
+    52,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "arcs": [
+    {
+     "from": [
+      30.5,
+      50.45
+     ],
+     "to": [
+      50.1,
+      53.2
+     ]
+    },
+    {
+     "from": [
+      30.5,
+      50.45
+     ],
+     "to": [
+      37.8,
+      44.7
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "25 Dec 2026",
+    "headline": "Energy-importing countries paid $680bn extra for fuel in 2026",
+    "photo": "Vladimir Putin",
+    "label": "Russia's president"
+   }
+  },
+  {
+   "at": "petrol,",
+   "cam": [
+    -2.5,
+    53.5,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Petrol. Heating. Even the turkey."
+  },
+  {
+   "at": "Twenty",
+   "cam": [
+    33,
+    49,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      30.5,
+      50.45
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.5,
+      50.45
+     ],
+     "label": "2022",
+     "sub": "Russia invades Ukraine",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Britain",
+   "cam": [
+    -1.5,
+    52.5,
+    6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.12,
+      51.5
+     ],
+     "label": "Windfall tax",
+     "sub": "Britain, 2022"
+    }
+   ]
+  },
+  {
+   "at": "fight",
+   "cam": [
+    -1.5,
+    52.5,
+    6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "The windfall tax fight is coming back."
+  },
+  {
+   "at": "pension.",
+   "cam": [
+    -2.5,
+    54,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.12,
+      51.5
+     ],
+     "label": "Your pension",
+     "sub": "Probably owns some Shell"
+    }
+   ]
+  },
+  {
+   "at": "celebrate",
+   "cam": [
+    -3,
+    54,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "The pump takes more than the pension gives."
+  },
+  {
+   "at": "slides",
+   "cam": [
+    54,
+    29,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.4,
+      26.6
+     ],
+     "label": "What would calm it",
+     "sub": "Cheaper oil by spring"
+    }
+   ]
+  },
+  {
+   "at": "tax",
+   "cam": [
+    -40,
+    42,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "face": "Donald Trump",
+   "question": "Tax them harder? Or leave them alone?"
+  }
+ ],
+ "figures_source": [
+  "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices ($218bn for 2026, eight companies, more than double last year)",
+  "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723 ($680bn extra for fuel, Iran war and Ukrainian attacks on Russian oil infrastructure)",
+  "Simple maths: $218bn / 365 days / 24 hours = about $24.9m an hour"
+ ],
+ "punch": [
+  {
+   "at": "hour.",
+   "text": "EVERY HOUR"
+  },
+  {
+   "at": "yours.",
+   "text": "PARTLY YOURS"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Trump's"
+  },
+  {
+   "q": "Shell Centre London",
+   "type": "entity",
+   "at": "Shell,"
+  },
+  {
+   "q": "ExxonMobil headquarters",
+   "type": "entity",
+   "at": "ExxonMobil,"
+  },
+  {
+   "q": "oil tanker ship",
+   "type": "thing",
+   "at": "supply,"
+  },
+  {
+   "q": "Vladimir Putin official portrait",
+   "type": "person",
+   "at": "Putin's"
+  },
+  {
+   "q": "petrol pump",
+   "type": "thing",
+   "at": "petrol,"
+  },
+  {
+   "q": "Houses of Parliament London",
+   "type": "place",
+   "at": "Britain"
+  },
+  {
+   "q": "oil refinery",
+   "type": "thing",
+   "at": "oil"
+  }
+ ],
+ "yt_title": "Trump's Iran war is making Big Oil $218bn. You're paying",
+ "caption": "Iran war oil profits: Shell, Exxon and six others are heading for $218bn this year. Guess who's paying",
+ "description": "Eight oil companies are heading for $218bn in profit this year, more than double last year, because of the Iran war.\nCountries that buy their energy in paid $680bn extra. Awkward part is your pension probably owns a bit of Shell.\nWould you tax them harder or leave them alone?",
+ "hashtags": [
+  "trump",
+  "iran",
+  "oilprices",
+  "shell",
+  "exxonmobil",
+  "putin",
+  "worldnews",
+  "business"
+ ]
+}
