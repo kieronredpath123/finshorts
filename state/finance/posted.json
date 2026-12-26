@@ -7153,7 +7153,18 @@
       "youtube"
     ],
     "request_id": "b0db819fc2e044bebd54317f683ffe9a",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "IjGRQ29xFvs",
+        "post_url": "https://www.youtube.com/watch?v=IjGRQ29xFvs",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-26T17:50:06.873Z"
+      }
+    ],
+    "checked_at": "2026-12-26T17:51:15+00:00"
   }
 }
