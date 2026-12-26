@@ -7013,8 +7013,18 @@
       "youtube"
     ],
     "request_id": "finance-a64f9e333fe7-retry1",
-    "status": "scheduled",
-    "results": [],
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "8y9mWkOFrpk",
+        "post_url": "https://www.youtube.com/watch?v=8y9mWkOFrpk",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-26T08:20:08.503Z"
+      }
+    ],
     "retries": 1,
     "previous": [
       {
@@ -7041,7 +7051,8 @@
           }
         ]
       }
-    ]
+    ],
+    "checked_at": "2026-12-26T11:57:29+00:00"
   },
   "c7cf782982a4": {
     "at": "2026-12-26T07:40:48+00:00",
@@ -7050,8 +7061,19 @@
       "youtube"
     ],
     "request_id": "06d779acd3874e28b219bc7f518c6e6d",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "POiFJGADyGo",
+        "post_url": "https://www.youtube.com/watch?v=POiFJGADyGo",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-26T08:06:05.933Z"
+      }
+    ],
+    "checked_at": "2026-12-26T11:57:29+00:00"
   },
   "106f5d895f76": {
     "at": "2026-12-26T11:46:29+00:00",
@@ -7061,7 +7083,27 @@
       "tiktok"
     ],
     "request_id": "9f8a651f2ca5400ca43b541237551f05",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "jotyeClCb3Q",
+        "post_url": "https://www.youtube.com/watch?v=jotyeClCb3Q",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-26T11:53:03.507Z"
+      },
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7723579521328319783",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7723579521328319783",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-26T11:54:24.269Z"
+      }
+    ],
+    "checked_at": "2026-12-26T11:57:29+00:00"
   }
 }
