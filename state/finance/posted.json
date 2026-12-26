@@ -7105,5 +7105,45 @@
       }
     ],
     "checked_at": "2026-12-26T11:57:29+00:00"
+  },
+  "32170e86948b": {
+    "at": "2026-12-26T16:54:00+00:00",
+    "visibility": "public",
+    "platforms": [
+      "tiktok"
+    ],
+    "request_id": "25fda38feeb24dfd867f8a60b99f8d5e",
+    "status": "completed",
+    "results": [
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7723656661398768935",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7723656661398768935",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-26T16:53:50.489Z"
+      }
+    ]
+  },
+  "3df213b55e96": {
+    "at": "2026-12-26T16:55:51+00:00",
+    "visibility": "public",
+    "platforms": [
+      "tiktok"
+    ],
+    "request_id": "38a6b88517914535837801a0a0cf94a1",
+    "status": "completed",
+    "results": [
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7723657186517257505",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7723657186517257505",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-26T16:55:42.241Z"
+      }
+    ]
   }
 }
