@@ -1,0 +1,518 @@
+{
+ "id": "32170e86948b",
+ "source": "The Guardian",
+ "headline": "Could an exit tax end Italy’s position as a haven for the super-rich?",
+ "summary": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash",
+ "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+ "format": "newsglobe",
+ "title_card": "Is Giorgia Meloni really taxing the super-rich?",
+ "hook_type": "contrarian",
+ "analysis_type": "myth",
+ "script": "Giorgia Meloni is coming for Italy's super-rich. But one number says they can relax. Italy's leader is preparing an exit tax. Pack up, leave the country, and pay on your way out. The plan is twenty-six percent, on profits you haven't even cashed in. Sounds brutal, right? Now read the small print. After a backlash, the latest draft only bites above two million euros of gains. And only if you move to a listed tax haven. Monaco counts. Dubai counts. Paris and Lisbon don't. So how much would it raise? About six million euros a year. Meanwhile, Italy sells the rich a deal to move in. New arrivals pay a flat three hundred thousand euros on foreign income. Do the maths. Twenty of those newcomers bring in as much as the entire exit tax. So I think it's a scarecrow, not a tax grab. She fights an election in twenty twenty-seven, and Europeans are protesting over living costs. France launched an exit tax in twenty eleven. Emmanuel Macron later softened it. Governments fear scaring the money away. And that fear costs you. When the richest can leave, the bill stays with people who can't. That's your wages and your weekly shop. My bet? It passes by New Year, and almost nobody pays it. Should the rich pay to leave, or be left alone?",
+ "intro": {
+  "top": "Giorgia Meloni",
+  "big": [
+   [
+    "EXIT TAX",
+    "red"
+   ],
+   [
+    "FOR THE RICH",
+    "white"
+   ]
+  ],
+  "sub": "Read the small print",
+  "face": "Giorgia Meloni",
+  "face_label": "Italy's prime minister"
+ },
+ "beats": [
+  {
+   "cam": [
+    12.5,
+    42.5,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Italy",
+     "fill": "red"
+    }
+   ],
+   "face": "Giorgia Meloni"
+  },
+  {
+   "at": "relax",
+   "cam": [
+    12.5,
+    42.3,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Italy",
+     "fill": "red"
+    }
+   ],
+   "face": "Giorgia Meloni",
+   "card": {
+    "source": "The Guardian",
+    "date": "25 Dec 2026",
+    "headline": "Could an exit tax end Italy’s position as a haven for the super-rich?",
+    "photo": "Giorgia Meloni",
+    "label": "Italy's prime minister"
+   }
+  },
+  {
+   "at": "leave",
+   "cam": [
+    11,
+    43,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Italy",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      12.5,
+      41.9
+     ],
+     "label": "Exit tax",
+     "sub": "Pay on your way out"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      12.5,
+      41.9
+     ],
+     "to": [
+      2.35,
+      48.86
+     ]
+    },
+    {
+     "from": [
+      12.5,
+      41.9
+     ],
+     "to": [
+      55.3,
+      25.2
+     ]
+    }
+   ]
+  },
+  {
+   "at": "twenty-six",
+   "cam": [
+    12.5,
+    42.3,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Italy",
+     "fill": "red"
+    }
+   ],
+   "face": "Giorgia Meloni",
+   "card": {
+    "source": "IMI Daily",
+    "date": "31 Oct 2026",
+    "headline": "Italy Budget Bill Proposes 26% Exit Tax on Residents Leaving With €800,000 or More",
+    "number": "26%",
+    "number_sub": "on gains not yet cashed in",
+    "label": "The first draft"
+   }
+  },
+  {
+   "at": "backlash",
+   "cam": [
+    12.5,
+    42.3,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Italy",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "Devdiscourse",
+    "date": "5 Nov 2026",
+    "headline": "Italy open to changing planned 'exit tax' on the rich, after criticism",
+    "number": "€2M",
+    "number_sub": "in gains before it bites",
+    "label": "Softened in December"
+   }
+  },
+  {
+   "at": "Monaco",
+   "cam": [
+    7.4,
+    43.7,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Italy",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      7.42,
+      43.74
+     ],
+     "label": "Monaco",
+     "sub": "Taxed if you move here",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      12.5,
+      41.9
+     ],
+     "to": [
+      7.42,
+      43.74
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Dubai",
+   "cam": [
+    36,
+    33,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Italy",
+     "fill": "red"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      55.3,
+      25.2
+     ],
+     "label": "Dubai",
+     "sub": "Taxed too",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      12.5,
+      41.9
+     ],
+     "to": [
+      55.3,
+      25.2
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Paris",
+   "cam": [
+    1,
+    44,
+    3
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Portugal",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      2.35,
+      48.86
+     ],
+     "label": "Paris",
+     "sub": "No exit tax"
+    },
+    {
+     "ll": [
+      -9.14,
+      38.72
+     ],
+     "label": "Lisbon",
+     "sub": "No exit tax"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      12.5,
+      41.9
+     ],
+     "to": [
+      2.35,
+      48.86
+     ]
+    },
+    {
+     "from": [
+      12.5,
+      41.9
+     ],
+     "to": [
+      -9.14,
+      38.72
+     ]
+    }
+   ]
+  },
+  {
+   "at": "six",
+   "cam": [
+    12.5,
+    42.3,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Italy",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "25 Dec 2026",
+    "headline": "Could an exit tax end Italy’s position as a haven for the super-rich?",
+    "number": "€6M",
+    "number_sub": "expected a year",
+    "label": "For a whole country"
+   }
+  },
+  {
+   "at": "arrivals",
+   "cam": [
+    10.5,
+    45,
+    4.6
+   ],
+   "areas": [
+    {
+     "name": "Italy",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      9.19,
+      45.46
+     ],
+     "label": "€300,000 a year",
+     "sub": "Flat tax for rich newcomers"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.13,
+      51.5
+     ],
+     "to": [
+      9.19,
+      45.46
+     ]
+    }
+   ]
+  },
+  {
+   "at": "maths",
+   "cam": [
+    12.5,
+    42.3,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Italy",
+     "fill": "gold"
+    }
+   ],
+   "view": "20 newcomers = the whole exit tax."
+  },
+  {
+   "at": "scarecrow,",
+   "cam": [
+    12.5,
+    42.3,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Italy",
+     "fill": "red"
+    }
+   ],
+   "face": "Giorgia Meloni",
+   "view": "A scarecrow, not a tax grab."
+  },
+  {
+   "at": "France",
+   "cam": [
+    2.5,
+    46.8,
+    4
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    }
+   ],
+   "face": "Emmanuel Macron",
+   "pins": [
+    {
+     "ll": [
+      2.35,
+      48.86
+     ],
+     "label": "France's exit tax",
+     "sub": "2011, later softened"
+    }
+   ]
+  },
+  {
+   "at": "fear",
+   "cam": [
+    10,
+    47,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "Italy",
+     "fill": "red"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    }
+   ],
+   "view": "They can leave. You get the bill."
+  },
+  {
+   "at": "bet?",
+   "cam": [
+    12.5,
+    42.3,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Italy",
+     "fill": "red"
+    }
+   ],
+   "face": "Giorgia Meloni",
+   "view": "My bet: it passes. Almost nobody pays."
+  },
+  {
+   "at": "Should",
+   "cam": [
+    14,
+    42,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "Italy",
+     "fill": "red"
+    }
+   ],
+   "face": "Giorgia Meloni",
+   "question": "Pay to leave? Or leave them alone?"
+  }
+ ],
+ "extra_headlines": [
+  "Italy Budget Bill Proposes 26% Exit Tax on Residents Leaving With €800,000 or More",
+  "Italy open to changing planned 'exit tax' on the rich, after criticism"
+ ],
+ "figures_source": [
+  "https://www.imidaily.com/europe/italy-budget-bill-proposes-26-exit-tax-on-residents-leaving-with-e800000-or-more/ (26% on unrealised gains; flat tax EUR 300,000 a year for new residents from 1 Jan 2026)",
+  "https://tg24.sky.it/economia/2026/12/19/manovra-2027-exit-tax-cosa-e (committee-approved version: above EUR 2 million of gains, blacklisted havens only incl. Monaco and UAE, EEA excluded, about EUR 6 million a year)",
+  "https://www.sbircialanotizia.it/articoli/2026/12/18/manovra-2027-exit-tax-2-milioni-paradisi-fiscali-black-list-m7p3w/ (not yet law; Senate vote due by 31 December)",
+  "Simple maths: 6,000,000 / 300,000 = 20 newcomers",
+  "France exit tax: brought in 2011, eased in 2019 under Macron (plain history)"
+ ],
+ "punch": [
+  {
+   "at": "brutal,",
+   "text": "BRUTAL?"
+  },
+  {
+   "at": "nobody",
+   "text": "NOBODY"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Giorgia Meloni",
+   "type": "person",
+   "at": "Giorgia"
+  },
+  {
+   "q": "Monaco harbour",
+   "type": "place",
+   "at": "Monaco"
+  },
+  {
+   "q": "Dubai skyline",
+   "type": "place",
+   "at": "Dubai"
+  },
+  {
+   "q": "Emmanuel Macron",
+   "type": "person",
+   "at": "Emmanuel"
+  }
+ ],
+ "yt_title": "Giorgia Meloni's tax on the super-rich has a catch",
+ "caption": "Italy exit tax explained: Meloni wants the super-rich to pay when they leave. The small print says almost none of them will",
+ "description": "Italy wants rich people to pay a tax on their way out of the country, but the latest version is expected to bring in only about €6m a year.\nTwenty wealthy newcomers on Italy's flat tax pay the same amount between them, which tells you a lot.\nWould you make the rich pay to leave, or let them go?",
+ "hashtags": [
+  "giorgiameloni",
+  "italy",
+  "exittax",
+  "superrich",
+  "tax",
+  "europe",
+  "worldnews",
+  "breakingnews"
+ ]
+}
