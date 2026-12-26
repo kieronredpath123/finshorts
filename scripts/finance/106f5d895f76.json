@@ -1,0 +1,484 @@
+{
+ "id": "106f5d895f76",
+ "source": "FT",
+ "headline": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit",
+ "summary": "Manufacturer Victorinox is struggling with US import tariffs of almost 30% on its Swiss-made knives",
+ "url": "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "title_card": "Who is really paying Trump's Swiss Army knife tax?",
+ "hook_type": "name_number",
+ "analysis_type": "history",
+ "script": "Donald Trump put almost thirty percent on Swiss Army knives. And someone is quietly paying it for you. They're made in the Alps by a family firm, Victorinox. Every single one gets taxed at the American border. Say a knife lands at fifty dollars. That's nearly fifteen dollars to Washington. So the price jumped, right? Reportedly, it didn't move. The company is covering it with savings built up over generations. And North American sales are reportedly up almost thirteen percent. This family has survived worse. After nine eleven, pocket knives were banned from planes. Airport shops stopped selling them. Victorinox leaned on watches, luggage and kitchen knives instead. Now it's trying that trick again. New ideas include a knife for mushroom pickers. Another is designed for 3D printing. But this part makes me nervous. A family firm can swallow a tax for years. A listed company answers to shareholders every quarter. So big brands usually pick one of two exits. They raise your prices, or they shrink the profits inside your pension. Honestly, I think Victorinox blinks too. I reckon its American prices rise before the end of twenty twenty-seven. If they're still frozen by then, I called it wrong. Savings run out. Tariffs don't have to. Would you pay thirty percent more for Swiss made, or buy the cheap copy?",
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "30%",
+    "red"
+   ],
+   [
+    "KNIFE TAX",
+    "white"
+   ]
+  ],
+  "sub": "Who is really paying it?",
+  "face": "Donald Trump",
+  "face_label": "US president"
+ },
+ "beats": [
+  {
+   "cam": [
+    -60,
+    40,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Switzerland",
+     "fill": "red"
+    }
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "Alps",
+   "cam": [
+    8.4,
+    46.6,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Switzerland",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      8.65,
+      47.01
+     ],
+     "label": "Victorinox",
+     "sub": "Ibach, Switzerland",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "25 Dec 2026",
+    "headline": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit",
+    "logo": "Victorinox",
+    "label": "Swiss Army knife maker"
+   }
+  },
+  {
+   "at": "taxed",
+   "cam": [
+    -35,
+    40,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Switzerland",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "arcs": [
+    {
+     "from": [
+      8.65,
+      47.01
+     ],
+     "to": [
+      -74,
+      40.7
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "25 Dec 2026",
+    "headline": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit",
+    "number": "30%",
+    "number_sub": "almost, on Swiss-made knives",
+    "label": "US import tariff"
+   }
+  },
+  {
+   "at": "fifty",
+   "cam": [
+    -77,
+    38.9,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Nearly $15 in tax",
+     "sub": "On a $50 knife",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Reportedly,",
+   "cam": [
+    -96,
+    36,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "The price tag didn't move."
+  },
+  {
+   "at": "savings",
+   "cam": [
+    8.4,
+    46.6,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Switzerland",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      8.65,
+      47.01
+     ],
+     "label": "Family savings",
+     "sub": "Built over generations",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "North",
+   "cam": [
+    -98,
+    44,
+    1.9
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Canada",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "Time News",
+    "date": "26 Dec 2026",
+    "headline": "Victorinox Seeks New Designs for Signature Pocket Knife After US Tariff Hit",
+    "number": "+12.8%",
+    "number_sub": "North American sales this year",
+    "label": "Despite the tariff"
+   }
+  },
+  {
+   "at": "nine",
+   "cam": [
+    -74,
+    40.7,
+    5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74,
+      40.7
+     ],
+     "label": "After 9/11",
+     "sub": "Knives banned on planes",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Airport",
+   "cam": [
+    -20,
+    42,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Switzerland",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -74,
+      40.7
+     ],
+     "to": [
+      8.65,
+      47.01
+     ]
+    },
+    {
+     "from": [
+      -118.4,
+      33.9
+     ],
+     "to": [
+      8.65,
+      47.01
+     ]
+    }
+   ],
+   "view": "It lost the airports. It survived."
+  },
+  {
+   "at": "watches,",
+   "cam": [
+    8.4,
+    46.6,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Switzerland",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "Reuters",
+    "date": "16 Oct 2025",
+    "headline": "Swiss Army Knife maker tries new tools to blunt Trump tariff blow",
+    "number": "1884",
+    "number_sub": "the year it was founded",
+    "label": "Knives, watches, luggage"
+   }
+  },
+  {
+   "at": "mushroom",
+   "cam": [
+    9.5,
+    48.5,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Switzerland",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "Time News",
+    "date": "26 Dec 2026",
+    "headline": "Victorinox Seeks New Designs for Signature Pocket Knife After US Tariff Hit",
+    "logo": "Victorinox",
+    "label": "Mushroom knife, 3D printed knife"
+   }
+  },
+  {
+   "at": "nervous.",
+   "cam": [
+    -30,
+    42,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Switzerland",
+     "fill": "red"
+    }
+   ],
+   "view": "A family can absorb a tax. Big brands won't."
+  },
+  {
+   "at": "raise",
+   "cam": [
+    -96,
+    36,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Your prices go up, or your pension takes it."
+  },
+  {
+   "at": "Honestly,",
+   "cam": [
+    8.4,
+    46.6,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Switzerland",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      8.65,
+      47.01
+     ],
+     "label": "Will it blink?",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "American",
+   "cam": [
+    -96,
+    36,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "view": "I say US prices rise before 2028."
+  },
+  {
+   "at": "Would",
+   "cam": [
+    -40,
+    40,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Switzerland",
+     "fill": "red"
+    }
+   ],
+   "face": "Donald Trump",
+   "question": "Pay 30% more for Swiss? Or buy the copy?"
+  }
+ ],
+ "extra_headlines": [
+  "Swiss Army Knife maker tries new tools to blunt Trump tariff blow",
+  "Victorinox Seeks New Designs for Signature Pocket Knife After US Tariff Hit"
+ ],
+ "figures_source": [
+  "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872 (almost 30% tariff; mushroom and 3D printing ideas)",
+  "https://time.news/victorinox-seeks-designs-signature-pocket-knife-tariff-hit/ (citing FT: prices unchanged using reserves built over generations; North American sales +12.8%)",
+  "https://www.rte.ie/news/business/2025/1016/1538859-swiss-army-knives-maker/ (Reuters: founded 1884, factory in Ibach, family run)",
+  "$15 on a $50 knife is an illustration: just under 30% of 50. Knives banned from aircraft cabins after 9/11 is plain history."
+ ],
+ "punch": [
+  {
+   "at": "move.",
+   "text": "FROZEN"
+  },
+  {
+   "at": "blinks",
+   "text": "IT BLINKS"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "Victorinox",
+   "type": "entity",
+   "at": "Victorinox"
+  },
+  {
+   "q": "Swiss Army knife",
+   "type": "thing",
+   "at": "knife"
+  }
+ ],
+ "yt_title": "Trump taxed the Swiss Army knife 30%. Guess who's paying",
+ "caption": "Trump tariffs hit the Swiss Army knife with almost 30% tax, and the price reportedly hasn't moved. Someone is eating that bill",
+ "description": "Trump's tariffs add almost 30% to a Swiss Army knife at the US border, and the family firm behind it is reportedly covering the bill from its own savings.\nI don't think that lasts, and most big brands won't even try it.\nWould you pay more for the real Swiss one or just grab a copy?",
+ "hashtags": [
+  "trump",
+  "tariffs",
+  "swissarmyknife",
+  "victorinox",
+  "switzerland",
+  "business",
+  "worldnews",
+  "breakingnews"
+ ]
+}
