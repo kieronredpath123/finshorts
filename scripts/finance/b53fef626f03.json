@@ -1,0 +1,549 @@
+{
+ "id": "b53fef626f03",
+ "source": "The Verge",
+ "headline": "One company says Congress just gave it a green light for deep-sea mining",
+ "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]",
+ "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+ "format": "newsglobe",
+ "title_card": "What if Trump mines the ocean floor nobody owns?",
+ "hook_type": "consequence",
+ "analysis_type": "prediction",
+ "script": "Donald Trump wants to mine an ocean floor nobody owns. China says he can't. If he does it anyway, he may not be the last. The spot is out here, between Hawaii and Mexico, in international waters. About four kilometres down, the seabed is covered in lumps like potatoes. They hold nickel, cobalt, copper and manganese. This month Trump's officials certified one company's plan to collect them. It isn't a final permit. But the patch is sixty-five thousand square kilometres. That's three times the size of Wales. Now the fight. A global body in Jamaica is supposed to write the rules. America never joined. So Trump is leaning on an American law from nineteen eighty. Beijing has said that breaks international law. More than forty countries want a pause. Imagine he goes first. China already has its own seabed patches to explore. Why keep waiting? The ocean floor becomes first come, first served. For you, the prize is cheaper metal, in batteries, maybe your next car. The cost is damage scientists don't fully understand yet. The company's shares jumped almost twelve percent. It still lost twenty-eight million dollars last quarter. It wants its kit ready by late next year. I think that slips into twenty twenty-eight, because the lawyers arrive before the ships. Metal on deck next Christmas proves me wrong. Would you let him dig, or leave it alone?",
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "OCEAN",
+    "white"
+   ],
+   [
+    "GRAB",
+    "red"
+   ]
+  ],
+  "sub": "Who owns the sea floor?",
+  "face": "Donald Trump",
+  "face_label": "US president"
+ },
+ "beats": [
+  {
+   "cam": [
+    -115,
+    22,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "China",
+   "cam": [
+    -175,
+    25,
+    1.1
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "face": "Donald Trump",
+   "arcs": [
+    {
+     "from": [
+      116.4,
+      39.9
+     ],
+     "to": [
+      -125,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Hawaii",
+   "cam": [
+    -128,
+    17,
+    2.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Mexico",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -157.8,
+      21.3
+     ],
+     "label": "Hawaii"
+    },
+    {
+     "ll": [
+      -105,
+      20.6
+     ],
+     "label": "Mexico"
+    },
+    {
+     "ll": [
+      -125,
+      13
+     ],
+     "label": "The mining patch",
+     "sub": "International waters",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "four",
+   "cam": [
+    -125,
+    13,
+    4
+   ],
+   "pins": [
+    {
+     "ll": [
+      -125,
+      13
+     ],
+     "label": "About 4km down",
+     "sub": "Lumps like potatoes"
+    }
+   ]
+  },
+  {
+   "at": "nickel,",
+   "cam": [
+    -125,
+    13,
+    4
+   ],
+   "card": {
+    "source": "gCaptain",
+    "date": "15 Dec 2026",
+    "headline": "The Metals Company Says Deep-Sea Mining Bid Clears NOAA Certification",
+    "number": "619M tonnes",
+    "number_sub": "of nodules, company estimate",
+    "label": "Nickel, cobalt, copper, manganese"
+   }
+  },
+  {
+   "at": "certified",
+   "cam": [
+    -100,
+    28,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -125,
+      13
+     ]
+    }
+   ],
+   "card": {
+    "source": "The Verge",
+    "date": "26 Dec 2026",
+    "headline": "One company says Congress just gave it a green light for deep-sea mining",
+    "photo": "Donald Trump",
+    "label": "Not a final permit yet"
+   }
+  },
+  {
+   "at": "sixty-five",
+   "cam": [
+    -125,
+    13,
+    3
+   ],
+   "card": {
+    "source": "gCaptain",
+    "date": "15 Dec 2026",
+    "headline": "The Metals Company Says Deep-Sea Mining Bid Clears NOAA Certification",
+    "number": "65,000 km²",
+    "number_sub": "of Pacific sea floor",
+    "label": "About three times Wales"
+   }
+  },
+  {
+   "at": "Jamaica",
+   "cam": [
+    -77.3,
+    18.1,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Jamaica",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -76.8,
+      17.97
+     ],
+     "label": "Seabed Authority",
+     "sub": "Kingston, Jamaica"
+    }
+   ]
+  },
+  {
+   "at": "American",
+   "cam": [
+    -90,
+    36,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "1980 US law",
+     "sub": "Trump's route around it",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -125,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Beijing",
+   "cam": [
+    108,
+    34,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Beijing"
+    }
+   ],
+   "card": {
+    "source": "Dawn / AFP",
+    "date": "26 Apr 2025",
+    "headline": "Trump signs order to ramp up deep-sea mining, angers China",
+    "photo": "Xi Jinping",
+    "label": "China's president"
+   }
+  },
+  {
+   "at": "Imagine",
+   "cam": [
+    -150,
+    15,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Donald Trump",
+   "view": "What if he just goes first?"
+  },
+  {
+   "at": "patches",
+   "cam": [
+    -170,
+    20,
+    1.1
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "arcs": [
+    {
+     "from": [
+      116.4,
+      39.9
+     ],
+     "to": [
+      -150,
+      10
+     ]
+    },
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -125,
+      13
+     ]
+    }
+   ],
+   "view": "First come, first served."
+  },
+  {
+   "at": "cheaper",
+   "cam": [
+    -125,
+    13,
+    2
+   ],
+   "pins": [
+    {
+     "ll": [
+      -125,
+      13
+     ],
+     "label": "The mining patch",
+     "sub": "International waters"
+    }
+   ],
+   "view": "Cheaper batteries. Unknown damage."
+  },
+  {
+   "at": "shares",
+   "cam": [
+    -100,
+    30,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "Benzinga",
+    "date": "16 Dec 2026",
+    "headline": "TMC Metals Moves Closer To Deep-Sea Mining After Major NOAA Milestone",
+    "number": "+11.7%",
+    "number_sub": "premarket, after the news",
+    "label": "The Metals Company"
+   }
+  },
+  {
+   "at": "lost",
+   "cam": [
+    -100,
+    30,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "Benzinga",
+    "date": "16 Dec 2026",
+    "headline": "TMC Metals Moves Closer To Deep-Sea Mining After Major NOAA Milestone",
+    "number": "-$28.4M",
+    "number_sub": "net loss last quarter",
+    "label": "The Metals Company"
+   }
+  },
+  {
+   "at": "think",
+   "cam": [
+    -118,
+    20,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Donald Trump",
+   "view": "I think it slips to 2028."
+  },
+  {
+   "at": "lawyers",
+   "cam": [
+    -125,
+    13,
+    3
+   ],
+   "pins": [
+    {
+     "ll": [
+      -125,
+      13
+     ],
+     "label": "The mining patch",
+     "sub": "International waters"
+    }
+   ],
+   "view": "Lawyers arrive before the ships."
+  },
+  {
+   "at": "dig,",
+   "cam": [
+    -130,
+    15,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Donald Trump",
+   "question": "Let him dig? Or leave it alone?"
+  }
+ ],
+ "extra_headlines": [
+  "The Metals Company Says Deep-Sea Mining Bid Clears NOAA Certification",
+  "TMC Metals Moves Closer To Deep-Sea Mining After Major NOAA Milestone",
+  "Trump signs order to ramp up deep-sea mining, angers China"
+ ],
+ "figures_source": [
+  "https://gcaptain.com/the-metals-company-says-deep-sea-mining-bid-clears-noaa-certification/ (15 Dec 2026: 65,000 sq km between Hawaii and Mexico; 619M wet tonnes, company estimate; certification is not authorisation; collection system commissioning targeted Q4 2027; GAO: effects on marine life not fully understood)",
+  "https://finance.yahoo.com/energy/articles/tmc-metals-moves-closer-deep-112006746.html (Benzinga 16 Dec 2026: shares +11.70% premarket; Q3 net loss $28.4M)",
+  "https://www.dawn.com/news/1906654 (AFP, 26 Apr 2025: Beijing says Trump's order violates international law)",
+  "https://www.nrdc.org/press-releases/trump-administration-certifies-metals-companys-deep-sea-mining-application (16 Dec 2026: groups prepared to go to court)",
+  "https://enb.iisd.org/international-seabed-authority-isa-council-31-2-28jul2026 (45 countries opposing the start of commercial deep-sea mining)",
+  "Background: China holds International Seabed Authority exploration contracts; US Deep Seabed Hard Mineral Resources Act 1980; the US is not a member of the International Seabed Authority (Kingston); Clarion-Clipperton nodules lie roughly 4-5.5km deep; Wales is about 20,800 sq km"
+ ],
+ "punch": [
+  {
+   "at": "potatoes.",
+   "text": "POTATOES"
+  },
+  {
+   "at": "served.",
+   "text": "FREE FOR ALL"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "polymetallic nodule",
+   "type": "thing",
+   "at": "lumps"
+  },
+  {
+   "q": "Kingston Jamaica",
+   "type": "place",
+   "at": "Jamaica"
+  },
+  {
+   "q": "Xi Jinping",
+   "type": "person",
+   "at": "Beijing"
+  }
+ ],
+ "yt_title": "Trump wants to mine the ocean floor. China says he can't",
+ "caption": "Trump deep sea mining plan: the US just moved a step closer to digging up the Pacific floor, and China says it breaks the law",
+ "description": "Trump's officials just certified one company's plan to pick metal off the Pacific sea floor, in waters no country owns.\nIt's not a final permit, but if the US goes first I can't see China sitting still.\nWould you let them dig for cheaper batteries, or leave the ocean alone?",
+ "hashtags": [
+  "trump",
+  "deepseamining",
+  "china",
+  "ocean",
+  "cobalt",
+  "geopolitics",
+  "worldnews",
+  "breakingnews"
+ ]
+}
