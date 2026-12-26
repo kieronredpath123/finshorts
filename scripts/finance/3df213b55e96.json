@@ -1,0 +1,613 @@
+{
+ "id": "3df213b55e96",
+ "source": "FT",
+ "headline": "Russia launches missile strikes on Ukraine as ceasefire ends",
+ "summary": "At least one person killed and 13 injured as parts of Kyiv were left without power and water",
+ "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
+ "format": "newsglobe",
+ "opener": "statement",
+ "title_card": "Putin waited one hour to hit Kyiv again",
+ "hook_type": "consequence",
+ "analysis_type": "ripple",
+ "script": "Vladimir Putin's missiles hit Kyiv an hour after the truce. And Zelenskyy says something bigger is days away. At least three people were killed across Ukraine. Seventy-three drones came too, and most were shot down. Look at what got hit, though. Power plants, power lines, and a pumping station. Parts of the capital lost their water. At least three thousand apartment blocks have no heating. In late December. Moscow says one plant was supplying Ukraine's military. Now trace that damage outwards. Ring one is Ukraine's grid. It has stopped selling electricity abroad for weeks now. Ring two is the neighbours. Kyiv buys emergency power from Europe instead. That's one more bidder on the coldest nights. Ring three is gas. Europe burns it to make electricity when demand jumps. Britain buys gas in that same market. So ring four is your energy bill. One night won't move it. A whole winter of this could. Yesterday I said Putin's pause looked like time to reload. I hate being right about that. Kyiv asked to stretch the truce into January. Moscow said no. Now Zelenskyy's spies warn of a massive strike before New Year. The next truce starts Wednesday. I think the power stations get hit first. If they don't, I'm happily wrong. So is a two-day truce worth having, or is it just a countdown?",
+ "intro": {
+  "top": "Vladimir Putin",
+  "big": [
+   [
+    "1 HOUR",
+    "red"
+   ],
+   [
+    "LATER",
+    "white"
+   ]
+  ],
+  "sub": "The truce ended. Then this.",
+  "face": "Vladimir Putin",
+  "face_label": "Russia's president"
+ },
+ "beats": [
+  {
+   "cam": [
+    36,
+    53,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "Kyiv",
+   "cam": [
+    31,
+    50,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "face": "Vladimir Putin",
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "Missiles after midnight",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      36.6,
+      52.6
+     ],
+     "to": [
+      30.52,
+      50.45
+     ],
+     "missile": true
+    }
+   ]
+  },
+  {
+   "at": "killed.",
+   "cam": [
+    31,
+    50,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "26 Dec 2026",
+    "headline": "Russia launches missile strikes on Ukraine as ceasefire ends",
+    "number": "3",
+    "number_sub": "killed across Ukraine, at least",
+    "label": "After the truce"
+   }
+  },
+  {
+   "at": "drones",
+   "cam": [
+    33,
+    50,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "card": {
+    "source": "AFP",
+    "date": "26 Dec 2026",
+    "headline": "Russia hits Kyiv with missiles as Christmas ceasefire ends",
+    "number": "73",
+    "number_sub": "drones, 56 shot down",
+    "label": "Ukraine's air force count"
+   }
+  },
+  {
+   "at": "Power",
+   "cam": [
+    30,
+    49.6,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      25.33,
+      50.75
+     ],
+     "label": "Volyn",
+     "sub": "Power cut",
+     "side": "left"
+    },
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "Power cut"
+    },
+    {
+     "ll": [
+      35.14,
+      47.84
+     ],
+     "label": "Zaporizhzhia",
+     "sub": "Power cut",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "water.",
+   "cam": [
+    30.5,
+    50.4,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "card": {
+    "source": "CBS News",
+    "date": "26 Dec 2026",
+    "headline": "Russian attacks leave parts of Kyiv without water after Christmas ceasefire ends, mayor says",
+    "photo": "Vitali Klitschko",
+    "label": "Kyiv's mayor"
+   }
+  },
+  {
+   "at": "three",
+   "cam": [
+    30.5,
+    50.4,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "face": "Volodymyr Zelenskyy",
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "3,000 blocks",
+     "sub": "No heating",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Moscow",
+   "cam": [
+    37.6,
+    55.7,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Moscow",
+     "sub": "Says it fed the military",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Ring",
+   "cam": [
+    31,
+    49,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "red"
+    }
+   ],
+   "view": "Ring 1: Ukraine's own grid."
+  },
+  {
+   "at": "neighbours.",
+   "cam": [
+    22,
+    50,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "red"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Slovakia",
+     "fill": "blue"
+    },
+    {
+     "name": "Hungary",
+     "fill": "blue"
+    },
+    {
+     "name": "Romania",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      19.1,
+      52.1
+     ],
+     "label": "Europe's power",
+     "sub": "Kyiv has to buy it",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      21,
+      52.2
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    },
+    {
+     "from": [
+      19,
+      47.5
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    },
+    {
+     "from": [
+      26.1,
+      44.4
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ]
+  },
+  {
+   "at": "gas.",
+   "cam": [
+    8,
+    51,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "gold"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "gold"
+    },
+    {
+     "name": "Italy",
+     "fill": "gold"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "red"
+    }
+   ],
+   "view": "Ring 3: more gas burned for power."
+  },
+  {
+   "at": "Britain",
+   "cam": [
+    -2,
+    53.5,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "Your energy bill",
+     "sub": "Ring 4",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      4.5,
+      52
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Yesterday",
+   "cam": [
+    40,
+    54,
+    2
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "face": "Vladimir Putin",
+   "view": "A pause can be time to reload."
+  },
+  {
+   "at": "January.",
+   "cam": [
+    35,
+    52,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "face": "Vladimir Putin",
+   "card": {
+    "source": "AFP",
+    "date": "26 Dec 2026",
+    "headline": "Russia hits Kyiv with missiles as Christmas ceasefire ends",
+    "photo": "Vladimir Putin",
+    "label": "Moscow refused to extend"
+   }
+  },
+  {
+   "at": "massive",
+   "cam": [
+    33,
+    50,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "face": "Volodymyr Zelenskyy",
+   "view": "Zelenskyy: a massive strike could come."
+  },
+  {
+   "at": "Wednesday.",
+   "cam": [
+    31,
+    49.5,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Next truce",
+     "sub": "30 Dec, 48 hours",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "power",
+   "cam": [
+    31,
+    49.5,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "red"
+    }
+   ],
+   "face": "Vladimir Putin",
+   "view": "I think the lights get hit first."
+  },
+  {
+   "at": "two-day",
+   "cam": [
+    34,
+    52,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "face": "Vladimir Putin",
+   "question": "Worth having? Or just a countdown?"
+  }
+ ],
+ "extra_headlines": [
+  "Russia hits Kyiv with missiles as Christmas ceasefire ends",
+  "Russian attacks leave parts of Kyiv without water after Christmas ceasefire ends, mayor says"
+ ],
+ "figures_source": [
+  "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor (about an hour after expiry; 73 drones, 56 shot down; power cut in Kyiv, Volyn, Zhytomyr, Zaporizhzhia; Russia says heat and power plant supplied the military; Moscow refused extension to 8 Jan; next truce from 30 Dec)",
+  "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/ (water cut on both sides of the Dnipro)",
+  "https://www.yahoo.com/news/world/articles/ukraine-russia-report-violations-christmas-104642149.html (AFP: at least three killed across Ukraine; 3,000 blocks without heating; Zelenskyy: intelligence of a possible massive strike a few days before New Year)",
+  "https://www.euronews.com/2026/12/26/russian-missiles-target-kyiv-after-christmas-truce-ends (power plants, transmission system and a pumping station hit; no heating from this attack and the previous one)",
+  "https://dixigroup.org/en/electricity-exports-absent-for-the-fourth-week-in-a-row-imports-down-14-2-energy-map/ (no Ukrainian electricity exports for four weeks to 20 Dec; imports continue)"
+ ],
+ "punch": [
+  {
+   "at": "heating.",
+   "text": "NO HEAT"
+  },
+  {
+   "at": "no.",
+   "text": "REFUSED"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Vladimir Putin",
+   "type": "person",
+   "at": "Vladimir"
+  },
+  {
+   "q": "Volodymyr Zelenskyy",
+   "type": "person",
+   "at": "Zelenskyy"
+  },
+  {
+   "q": "Kyiv power plant",
+   "type": "thing",
+   "at": "Power"
+  }
+ ],
+ "yt_title": "Putin's missiles hit Kyiv an hour after the truce",
+ "caption": "Russia missile attack on Kyiv after the Christmas truce ended: Putin hit the power supply, and your energy bill isn't as far away as it looks",
+ "description": "The Christmas truce ran out and about an hour later missiles were landing on Kyiv. Parts of the city lost water, and Zelenskyy says a bigger strike could come before New Year.\nI reckon the power stations are the real target this winter, and that's how it creeps towards energy bills here.\nIs a two-day truce worth having, or just a countdown?",
+ "hashtags": [
+  "putin",
+  "ukraine",
+  "kyiv",
+  "russia",
+  "energybills",
+  "ceasefire",
+  "worldnews",
+  "breakingnews"
+ ]
+}
