@@ -1,0 +1,482 @@
+{
+ "id": "c7cf782982a4",
+ "source": "FT",
+ "headline": "China on course for $300bn tax record after crackdown on wealthy",
+ "summary": "Beijing has stepped up enforcement in 2026 to boost central government revenues",
+ "url": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "title_card": "Why is Xi Jinping going after China's rich?",
+ "hook_type": "consequence",
+ "analysis_type": "follow_money",
+ "script": "Xi Jinping's taxmen are coming for China's rich. And the reason is buried in the ground. China is heading for a three hundred billion dollar tax record. It follows a crackdown on the wealthy. Some cases reportedly go back twenty-five years. Some bank accounts are frozen until the bill gets paid. In July, Beijing put a twenty percent tax on offshore trusts. Over half of China's super-rich reportedly use them. So why now? Follow the money. Local governments used to live off selling land. Then the property market sank. Land income has more than halved since twenty twenty-one. That's the hole in the ground. Somebody had to fill it. First to lose: fortunes parked in Hong Kong and Singapore. One lawyer there says clients are selling Chinese shares to pay up. Your pension may own a slice of those. Next, think luxury handbags and expensive London flats. Rich Chinese buyers help hold those prices up. The winner? Beijing, for now. But I think it gets harder. Squeeze the rich, and some simply leave. France tried a seventy-five percent top tax. It was gone by twenty fifteen. China still has no inheritance tax. My bet? Beijing floats one before the end of twenty twenty-seven. If not, I'm wrong. And your own government needs cash too. Should your country chase its rich this hard, or would they just leave?",
+ "intro": {
+  "top": "Xi Jinping",
+  "big": [
+   [
+    "$300BN",
+    "red"
+   ],
+   [
+    "TAX GRAB",
+    "white"
+   ]
+  ],
+  "sub": "China's rich are paying",
+  "face": "Xi Jinping",
+  "face_label": "China's president"
+ },
+ "photos": {
+  "Xi Jinping": [
+   "Xi Jinping - 2026 (55063342986) (cropped).jpg"
+  ]
+ },
+ "beats": [
+  {
+   "cam": [
+    105,
+    34,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "face": "Xi Jinping"
+  },
+  {
+   "at": "heading",
+   "cam": [
+    108,
+    34,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "face": "Xi Jinping",
+   "card": {
+    "source": "FT",
+    "date": "26 Dec 2026",
+    "headline": "China on course for $300bn tax record after crackdown on wealthy",
+    "number": "$300bn",
+    "number_sub": "tax record in sight",
+    "label": "China, 2026"
+   }
+  },
+  {
+   "at": "cases",
+   "cam": [
+    114.06,
+    24,
+    5
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "card": {
+    "source": "Seoul Economic Daily",
+    "date": "9 Aug 2026",
+    "headline": "China Chases Overseas Investment Income Dating Back 25 Years to Boost Tax Revenue",
+    "number": "25 YEARS",
+    "number_sub": "how far back some cases go",
+    "label": "Old money, new bill"
+   }
+  },
+  {
+   "at": "frozen",
+   "cam": [
+    114.06,
+    24,
+    5
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      114.06,
+      22.7
+     ],
+     "label": "Accounts frozen",
+     "sub": "Until the tax is paid",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "July,",
+   "cam": [
+    116.4,
+    38,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "card": {
+    "source": "Taipei Times",
+    "date": "21 Aug 2026",
+    "headline": "China tax crackdown forces wealthy investors to assess their offshore trusts",
+    "number": "20%",
+    "number_sub": "tax on offshore trusts",
+    "label": "New since July"
+   }
+  },
+  {
+   "at": "Follow",
+   "cam": [
+    108,
+    34,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "face": "Xi Jinping",
+   "view": "Follow the money. Start with land."
+  },
+  {
+   "at": "selling",
+   "cam": [
+    112,
+    32,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      114.3,
+      30.6
+     ],
+     "label": "Land sales",
+     "sub": "Paid for local government",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "halved",
+   "cam": [
+    112,
+    32,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "card": {
+    "source": "Seoul Economic Daily",
+    "date": "9 Aug 2026",
+    "headline": "China Chases Overseas Investment Income Dating Back 25 Years to Boost Tax Revenue",
+    "number": "-52%",
+    "number_sub": "land income, 2021 to 2025",
+    "label": "8.7tn to 4.15tn yuan"
+   }
+  },
+  {
+   "at": "Hong",
+   "cam": [
+    110,
+    14,
+    3
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "arcs": [
+    {
+     "from": [
+      116.4,
+      39.9
+     ],
+     "to": [
+      114.17,
+      22.32
+     ]
+    },
+    {
+     "from": [
+      116.4,
+      39.9
+     ],
+     "to": [
+      103.82,
+      1.35
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      114.17,
+      22.32
+     ],
+     "label": "Hong Kong",
+     "sub": "Offshore money"
+    },
+    {
+     "ll": [
+      103.82,
+      1.35
+     ],
+     "label": "Singapore",
+     "sub": "Offshore money",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "pension",
+   "cam": [
+    108,
+    32,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "view": "They sell shares. Your pension may hold them."
+  },
+  {
+   "at": "London",
+   "cam": [
+    -1.5,
+    52.5,
+    4.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "London flats",
+     "sub": "Fewer rich buyers?",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "winner?",
+   "cam": [
+    116.4,
+    37,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "11 Sep 2026",
+    "headline": "China's wealthy brace for a widening tax net as Beijing closes in",
+    "photo": "Xi Jinping",
+    "label": "Beijing wins, for now"
+   }
+  },
+  {
+   "at": "Squeeze",
+   "cam": [
+    70,
+    35,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "view": "Squeeze the rich, and some leave."
+  },
+  {
+   "at": "France",
+   "cam": [
+    2.5,
+    46.8,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      2.35,
+      48.86
+     ],
+     "label": "75% top tax",
+     "sub": "Gone by 2015"
+    }
+   ]
+  },
+  {
+   "at": "bet?",
+   "cam": [
+    108,
+    34,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "face": "Xi Jinping",
+   "view": "My bet: inheritance tax is next."
+  },
+  {
+   "at": "Should",
+   "cam": [
+    60,
+    38,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    }
+   ],
+   "face": "Xi Jinping",
+   "question": "Chase the rich? Or watch them leave?"
+  }
+ ],
+ "extra_headlines": [
+  "China Chases Overseas Investment Income Dating Back 25 Years to Boost Tax Revenue",
+  "China tax crackdown forces wealthy investors to assess their offshore trusts",
+  "China's wealthy brace for a widening tax net as Beijing closes in"
+ ],
+ "figures_source": [
+  "https://en.sedaily.com/world/2026/08/09/china-chases-overseas-investment-income-dating-back-25 (cases back to 2000, over 25 YEARS; accounts frozen until paid; land-use revenue 8.7tn yuan in 2021 to 4.1518tn in 2025, which is -52%)",
+  "https://www.taipeitimes.com/News/biz/archives/2026/08/21/2003862848 (Reuters: 20% tax on offshore trusts, over half of super-rich use them, clients selling A-shares)",
+  "https://www.cnbc.com/2026/09/11/china-rich-wealth-overseas-trust-tax-income-estate-inheritances-.html (no inheritance tax in China; Hong Kong and Singapore favoured havens)",
+  "France 75% tax on top salaries: applied to 2013 and 2014 pay, expired at the start of 2015 (plain history)"
+ ],
+ "punch": [
+  {
+   "at": "frozen",
+   "text": "FROZEN"
+  },
+  {
+   "at": "leave.",
+   "text": "GONE"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Xi Jinping",
+   "type": "person",
+   "at": "Xi"
+  },
+  {
+   "q": "Hong Kong skyline",
+   "type": "place",
+   "at": "Hong"
+  },
+  {
+   "q": "London skyline",
+   "type": "place",
+   "at": "London"
+  }
+ ],
+ "yt_title": "Xi Jinping is coming for China's rich. Who's next?",
+ "caption": "China is taxing its rich like never before. Xi's government is heading for a $300bn record, and your pension is closer to it than you think",
+ "description": "China's on course for a $300bn tax record after a year of chasing its wealthiest people, some of them over money from 25 years ago.\nI think the real story is the land money that dried up, and other broke governments will be watching how this goes.\nWould you want your country to go this hard on the rich?",
+ "hashtags": [
+  "xijinping",
+  "china",
+  "tax",
+  "billionaires",
+  "chinaeconomy",
+  "money",
+  "worldnews",
+  "breakingnews"
+ ]
+}
