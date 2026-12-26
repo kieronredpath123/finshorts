@@ -1,0 +1,563 @@
+{
+ "id": "219f7678c64e",
+ "source": "CNBC",
+ "headline": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+ "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+ "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+ "format": "newsglobe",
+ "title_card": "Why is a US warship off Cuba while Rubio talks?",
+ "hook_type": "contrarian",
+ "analysis_type": "bull_bear",
+ "script": "Marco Rubio is talking to Cuba. The warship offshore isn't. And the last time it went this way, stock markets did something strange. On Christmas Eve, cruise passengers filmed a US Navy ship near a Cuban beach. It was about seven and a half miles out. Then came the planes. Sixteen refuelling tankers reportedly landed in Florida by Saturday. The military says its Caribbean drills are routine training. But Donald Trump is reportedly weighing options, including capturing Cuba's leaders. Havana says it's no threat, and wants dialogue. In January, US forces seized Venezuela's Nicolás Maduro. The next trading day, the Dow hit a record. Chevron jumped five percent. Picture the calm version. The talks work, the ship sails home, and your pension never notices. Now the ugly version. Cuba isn't Venezuela. There's no giant oil prize for Wall Street to cheer. What it has is geography. It sits beside the shipping lanes out of the Gulf of Mexico. American fuel leaves that way, and plenty goes to Europe. Trouble there could reach your petrol and your gas bill. Flights to Cancun or Jamaica might need detours. Earlier this week I said no strike this winter. Honestly? I'm less sure now. I still lean towards a deal, because the two sides are still talking. If those tankers fly home by mid-January, calm wins. So is this a bluff, or a countdown?",
+ "intro": {
+  "top": "Marco Rubio",
+  "big": [
+   [
+    "WARSHIP",
+    "red"
+   ],
+   [
+    "OFF CUBA",
+    "white"
+   ]
+  ],
+  "sub": "Talks or a strike?",
+  "face": "Marco Rubio",
+  "face_label": "US secretary of state"
+ },
+ "beats": [
+  {
+   "cam": [
+    -79,
+    23,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "face": "Marco Rubio"
+  },
+  {
+   "at": "warship",
+   "cam": [
+    -78.5,
+    22,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "face": "Marco Rubio",
+   "card": {
+    "source": "Al Jazeera",
+    "date": "25 Dec 2026",
+    "headline": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+    "photo": "Marco Rubio",
+    "label": "US secretary of state"
+   }
+  },
+  {
+   "at": "Eve,",
+   "cam": [
+    -77,
+    21.6,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -76.75,
+      21.35
+     ],
+     "label": "US Navy ship",
+     "sub": "Filmed from a cruise ship"
+    }
+   ]
+  },
+  {
+   "at": "seven",
+   "cam": [
+    -77,
+    21.6,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "26 Dec 2026",
+    "headline": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+    "number": "7.5 miles",
+    "number_sub": "from a Cuban beach",
+    "label": "Christmas Eve"
+   }
+  },
+  {
+   "at": "planes.",
+   "cam": [
+    -81.5,
+    26.5,
+    4.6
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "Florida",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -82.52,
+      27.85
+     ],
+     "label": "8 tankers",
+     "sub": "MacDill, Tampa",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -81.88,
+      30.22
+     ],
+     "label": "8 tankers",
+     "sub": "Jacksonville"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -82.52,
+      27.85
+     ],
+     "to": [
+      -82.37,
+      23.13
+     ]
+    },
+    {
+     "from": [
+      -81.88,
+      30.22
+     ],
+     "to": [
+      -76.75,
+      21.35
+     ]
+    }
+   ]
+  },
+  {
+   "at": "military",
+   "cam": [
+    -78.5,
+    22,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "ABC News",
+    "date": "26 Dec 2026",
+    "headline": "US Navy warship spotted near Cuba amid mounting tensions",
+    "number": "16",
+    "number_sub": "refuelling tankers sent to Florida",
+    "label": "Reported"
+   }
+  },
+  {
+   "at": "Donald",
+   "cam": [
+    -79,
+    29,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "face": "Donald Trump",
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "Weighing options"
+    },
+    {
+     "ll": [
+      -82.37,
+      23.13
+     ],
+     "label": "Havana",
+     "sub": "\"Not a threat\"",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -82.37,
+      23.13
+     ]
+    }
+   ]
+  },
+  {
+   "at": "January,",
+   "cam": [
+    -67,
+    8,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Venezuela",
+     "fill": "red"
+    }
+   ],
+   "face": "Nicolás Maduro",
+   "pins": [
+    {
+     "ll": [
+      -66.9,
+      10.5
+     ],
+     "label": "Caracas",
+     "sub": "Maduro seized, January"
+    }
+   ]
+  },
+  {
+   "at": "Dow",
+   "cam": [
+    -74,
+    40.7,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "Finviz",
+    "date": "5 Jan 2026",
+    "headline": "Dow Notches Record Close With Help from Chevron",
+    "number": "+5%",
+    "number_sub": "Chevron shares in a day",
+    "label": "After Maduro's capture"
+   }
+  },
+  {
+   "at": "calm",
+   "cam": [
+    -79,
+    23,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "gold"
+    }
+   ],
+   "view": "Calm: talks work. Your pension shrugs."
+  },
+  {
+   "at": "ugly",
+   "cam": [
+    -73,
+    16,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "Venezuela",
+     "fill": "gold"
+    }
+   ],
+   "view": "Ugly: no oil prize to cheer."
+  },
+  {
+   "at": "lanes",
+   "cam": [
+    -86,
+    25.5,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -93.8,
+      29.7
+     ],
+     "label": "US Gulf coast",
+     "sub": "Fuel export ports",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -93.8,
+      29.7
+     ],
+     "to": [
+      -80.5,
+      24.2
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Europe.",
+   "cam": [
+    -45,
+    38,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      4.1,
+      51.95
+     ],
+     "label": "Europe",
+     "sub": "Buys US fuel"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -93.8,
+      29.7
+     ],
+     "to": [
+      4.1,
+      51.95
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Cancun",
+   "cam": [
+    -81.5,
+    20.5,
+    4.4
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "Jamaica",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -86.85,
+      21.16
+     ],
+     "label": "Cancun",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -77.9,
+      18.45
+     ],
+     "label": "Jamaica"
+    }
+   ]
+  },
+  {
+   "at": "Honestly?",
+   "cam": [
+    -79,
+    23,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "face": "Marco Rubio",
+   "view": "I said no strike. I'm less sure now."
+  },
+  {
+   "at": "tankers",
+   "cam": [
+    -81,
+    25.5,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "Florida",
+     "fill": "blue"
+    }
+   ],
+   "view": "Tankers fly home? Calm wins."
+  },
+  {
+   "at": "bluff,",
+   "cam": [
+    -79,
+    23,
+    2
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "face": "Marco Rubio",
+   "question": "A bluff? Or a countdown?"
+  }
+ ],
+ "extra_headlines": [
+  "US Navy warship spotted near Cuba amid mounting tensions",
+  "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+  "Dow Notches Record Close With Help from Chevron"
+ ],
+ "figures_source": [
+  "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html (USS Hershel Woody Williams about 7.5 miles off Playa Covarrubias on 24 Dec; 8 KC-135s at MacDill + 8 KC-46s at Cecil Airport = 16, per Miami Herald; WSJ: options include killing or capturing leaders)",
+  "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986 (SOUTHCOM: maritime and amphibious training events; DoD: training movements routine; Cuban UN ambassador calls for dialogue)",
+  "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation (Trump: Rubio speaking to Cuba a lot; Cuban envoy: not a threat, open to dialogue)",
+  "https://www.cbsnews.com/news/venezuela-maduro-trump-oil-stock-prices-chevron-cvx (5 Jan 2026: Dow record close; Chevron +5.1%, about 5%)",
+  "https://finviz.com/news/267578/dow-notches-record-close-with-help-from-chevron"
+ ],
+ "punch": [
+  {
+   "at": "strange.",
+   "text": "STRANGE"
+  },
+  {
+   "at": "record.",
+   "text": "RECORD"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Marco Rubio",
+   "type": "person",
+   "at": "Marco"
+  },
+  {
+   "q": "USS Hershel Woody Williams",
+   "type": "thing",
+   "at": "warship"
+  },
+  {
+   "q": "Havana skyline",
+   "type": "place",
+   "at": "Havana"
+  },
+  {
+   "q": "Nicolás Maduro",
+   "type": "person",
+   "at": "Nicolás"
+  },
+  {
+   "q": "Chevron",
+   "type": "entity",
+   "at": "Chevron"
+  },
+  {
+   "q": "Cancun beach",
+   "type": "place",
+   "at": "Cancun"
+  }
+ ],
+ "yt_title": "Rubio is talking to Cuba. A US warship just showed up",
+ "caption": "US warship off Cuba while Marco Rubio talks to Havana. What a strike could do to your petrol, your holiday and your pension",
+ "description": "A US Navy ship was filmed about 7.5 miles off a Cuban beach on Christmas Eve, and refuelling planes have been landing in Florida.\nWhen US forces took Maduro in January the Dow hit a record, but I don't think Cuba would play out the same way.\nBluff or countdown, what's your call?",
+ "hashtags": [
+  "marcorubio",
+  "cuba",
+  "usnavy",
+  "warship",
+  "trump",
+  "geopolitics",
+  "worldnews",
+  "breakingnews"
+ ]
+}
