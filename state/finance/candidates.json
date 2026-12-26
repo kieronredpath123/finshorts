@@ -40,16 +40,6 @@
     "first_seen": "2026-12-25T19:49+00:00"
   },
   {
-    "id": "1581c2f817df",
-    "source": "FT",
-    "headline": "Amazon opens door to AI shopping assistants despite ad revenue threat",
-    "summary": "The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI",
-    "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
-    "published": "2026-12-25T11:00+00:00",
-    "score": 9,
-    "first_seen": "2026-12-25T13:43+00:00"
-  },
-  {
     "id": "2a643b6bc63a",
     "source": "CNBC",
     "headline": "Buffett's children remain in control at Berkshire... for now",
@@ -68,6 +58,16 @@
     "published": "2026-12-26T11:00+00:00",
     "score": 8,
     "first_seen": "2026-12-26T12:59+00:00"
+  },
+  {
+    "id": "1088c21ad796",
+    "source": "TechCrunch",
+    "headline": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "published": "2026-12-26T21:30+00:00",
+    "score": 7,
+    "first_seen": "2026-12-26T23:40+00:00"
   },
   {
     "id": "dddc224234cb",
@@ -108,16 +108,6 @@
     "published": "2026-12-26T05:00+00:00",
     "score": 5,
     "first_seen": "2026-12-26T12:59+00:00"
-  },
-  {
-    "id": "b53fef626f03",
-    "source": "The Verge",
-    "headline": "One company says Congress just gave it a green light for deep-sea mining",
-    "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]",
-    "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
-    "published": "2026-12-26T13:00+00:00",
-    "score": 4,
-    "first_seen": "2026-12-26T18:51+00:00"
   },
   {
     "id": "b7d6679d6076",
@@ -230,16 +220,6 @@
     "first_seen": "2026-12-26T18:51+00:00"
   },
   {
-    "id": "219f7678c64e",
-    "source": "CNBC",
-    "headline": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-    "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
-    "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-    "published": "2026-12-26T17:15+00:00",
-    "score": 0,
-    "first_seen": "2026-12-26T18:51+00:00"
-  },
-  {
     "id": "a6d23fba1bf4",
     "source": "FT",
     "headline": "The evolution of music mogul Lyor Cohen",
@@ -248,16 +228,6 @@
     "published": "2026-12-26T11:00+00:00",
     "score": 0,
     "first_seen": "2026-12-26T12:59+00:00"
-  },
-  {
-    "id": "778537d55180",
-    "source": "FT",
-    "headline": "Amazon falls further behind Starlink in satellite internet race",
-    "summary": "Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos’s Blue Origin",
-    "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
-    "published": "2026-12-26T05:00+00:00",
-    "score": 0,
-    "first_seen": "2026-12-26T05:51+00:00"
   },
   {
     "id": "058e5c266bf8",
@@ -370,14 +340,34 @@
     "first_seen": "2026-12-25T23:58+00:00"
   },
   {
+    "id": "84320a422a52",
+    "source": "BBC",
+    "headline": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+    "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+    "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-26T23:19+00:00",
+    "score": -3,
+    "first_seen": "2026-12-26T23:40+00:00"
+  },
+  {
     "id": "28c784b0fdba",
     "source": "BBC",
-    "headline": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-    "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+    "headline": "Beirut suspends all flights as protests block roads again after Christmas pause",
+    "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-26T18:27+00:00",
+    "published": "2026-12-26T23:03+00:00",
     "score": -3,
     "first_seen": "2026-12-26T18:51+00:00"
+  },
+  {
+    "id": "e0673e17422f",
+    "source": "BBC",
+    "headline": "Hezbollah's top military commander targeted in air strike, Israel says",
+    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-26T21:38+00:00",
+    "score": -3,
+    "first_seen": "2026-12-26T23:40+00:00"
   },
   {
     "id": "66f30a4bb19f",
@@ -438,6 +428,16 @@
     "published": "2026-12-25T16:09+00:00",
     "score": -3,
     "first_seen": "2026-12-25T19:49+00:00"
+  },
+  {
+    "id": "be8d989410f2",
+    "source": "BBC",
+    "headline": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+    "summary": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
+    "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-26T23:06+00:00",
+    "score": -4,
+    "first_seen": "2026-12-26T23:40+00:00"
   },
   {
     "id": "8880e91fd7ac",
@@ -510,14 +510,44 @@
     "first_seen": "2026-12-25T13:43+00:00"
   },
   {
-    "id": "7af4faf54ad9",
-    "source": "The Guardian",
-    "headline": "Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026",
-    "summary": "Dominik and family run down their year in video games, from time-sapping phone roguelikes to GTA VI, via the imminent thread of AI-accelerated creative collapse It’s been strange writing this year’s Diamond Family Review of the Year. For much of 2026 I have felt like we’re teetering on the edge of a gaming abyss, with AI poised to ruin everything that EA, shouty YouTubers and microtransactions had",
-    "url": "https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026",
-    "published": "2026-12-25T10:00+00:00",
-    "score": -4,
-    "first_seen": "2026-12-25T13:43+00:00"
+    "id": "cc772d566720",
+    "source": "BBC",
+    "headline": "Korean food is having a global moment - but is struggling at home",
+    "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
+    "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-26T23:05+00:00",
+    "score": -5,
+    "first_seen": "2026-12-26T23:40+00:00"
+  },
+  {
+    "id": "dd7a0d337166",
+    "source": "TechCrunch",
+    "headline": "It’s a tough time for influencers",
+    "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+    "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+    "published": "2026-12-26T20:56+00:00",
+    "score": -5,
+    "first_seen": "2026-12-26T23:40+00:00"
+  },
+  {
+    "id": "b770b7b10bb2",
+    "source": "BBC",
+    "headline": "Watch: Landslide captured on CCTV in Indonesia",
+    "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
+    "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-26T20:33+00:00",
+    "score": -5,
+    "first_seen": "2026-12-26T23:40+00:00"
+  },
+  {
+    "id": "6f31c0b8c437",
+    "source": "BBC",
+    "headline": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+    "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+    "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-26T19:03+00:00",
+    "score": -5,
+    "first_seen": "2026-12-26T23:40+00:00"
   },
   {
     "id": "ed9b0a7e943e",
@@ -590,16 +620,6 @@
     "first_seen": "2026-12-26T12:59+00:00"
   },
   {
-    "id": "11914017e8cf",
-    "source": "BBC",
-    "headline": "Christmas shows 'our fears can be met with hope beyond measure'",
-    "summary": "Isle of Man bishop Tricia Hillas says a message of hope for the future is at the heart of Christmas.",
-    "url": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-25T07:52+00:00",
-    "score": -5,
-    "first_seen": "2026-12-25T13:43+00:00"
-  },
-  {
     "id": "eed303663640",
     "source": "The Verge",
     "headline": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
@@ -633,9 +653,9 @@
     "id": "b58b822137a0",
     "source": "BBC",
     "headline": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-    "summary": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+    "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
     "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-26T18:18+00:00",
+    "published": "2026-12-26T20:45+00:00",
     "score": -13,
     "first_seen": "2026-12-26T18:51+00:00"
   },
@@ -668,15 +688,5 @@
     "published": "2026-12-26T02:46+00:00",
     "score": -13,
     "first_seen": "2026-12-26T05:51+00:00"
-  },
-  {
-    "id": "e348cad5505e",
-    "source": "BBC",
-    "headline": "No turkey and a dip in the hot tub - living off-grid over the festive season",
-    "summary": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
-    "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-25T08:19+00:00",
-    "score": -15,
-    "first_seen": "2026-12-25T05:57+00:00"
   }
 ]
