@@ -1,0 +1,580 @@
+{
+ "id": "778537d55180",
+ "source": "FT",
+ "headline": "Amazon falls further behind Starlink in satellite internet race",
+ "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "opener": "statement",
+ "title_card": "Jeff Bezos's Amazon is paying Elon Musk to catch him",
+ "hook_type": "name_number",
+ "analysis_type": "follow_money",
+ "script": "Jeff Bezos's Amazon is paying Elon Musk to catch him. Bezos has his own rocket company. It just can't fly right now. In May, its giant New Glenn rocket exploded on the pad in Florida. Forty-eight Amazon satellites were due to ride on it days later. The next flight has slipped to February at the earliest. So Amazon hires the enemy. Last Saturday a SpaceX rocket carried up twenty-four Amazon satellites. Nine more trips are booked. Look at the gap. Musk's Starlink has over eleven thousand satellites. Amazon has launched a little over four hundred. That's roughly twenty-six to one. American regulators want over three thousand up by the summer of twenty twenty-nine. Now follow the cash. Amazon pays SpaceX for the launch. SpaceX can spend that on Starlink. Then Starlink goes after the same customers. Musk gets paid whether Amazon wins or loses. Where are you in this? If you live somewhere with awful broadband, you need two companies fighting over you. One company in the sky sets whatever price it likes. And if your pension tracks big American shares, you probably own a slice of Amazon's bill. I think Amazon still gets there, but late, and mostly on other people's rockets. If New Glenn flies twice by spring, I'm too gloomy. Whose internet would you trust on your roof, Bezos or Musk?",
+ "intro": {
+  "top": "Jeff Bezos",
+  "big": [
+   [
+    "PAYING",
+    "white"
+   ],
+   [
+    "MUSK",
+    "red"
+   ]
+  ],
+  "sub": "26 satellites to 1. And losing.",
+  "face": "Jeff Bezos",
+  "face_label": "Amazon founder"
+ },
+ "beats": [
+  {
+   "cam": [
+    -95,
+    34,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Jeff Bezos"
+  },
+  {
+   "at": "Elon",
+   "cam": [
+    -100,
+    36,
+    2.1
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Elon Musk",
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.3,
+      47.6
+     ],
+     "label": "Amazon",
+     "sub": "Seattle",
+     "side": "right"
+    },
+    {
+     "ll": [
+      -97.2,
+      26.0
+     ],
+     "label": "SpaceX",
+     "sub": "Texas",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.3,
+      47.6
+     ],
+     "to": [
+      -97.2,
+      26.0
+     ]
+    }
+   ]
+  },
+  {
+   "at": "rocket",
+   "cam": [
+    -81,
+    28.3,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Florida",
+     "fill": "gold"
+    }
+   ],
+   "face": "Jeff Bezos",
+   "pins": [
+    {
+     "ll": [
+      -80.6,
+      28.5
+     ],
+     "label": "Blue Origin's pad",
+     "sub": "Cape Canaveral",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "exploded",
+   "cam": [
+    -81,
+    28.3,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "Florida",
+     "fill": "red"
+    }
+   ],
+   "face": "Jeff Bezos",
+   "pins": [
+    {
+     "ll": [
+      -80.6,
+      28.5
+     ],
+     "label": "New Glenn exploded",
+     "sub": "May 2026",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Forty-eight",
+   "cam": [
+    -81,
+    28.3,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "Florida",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "TNW",
+    "date": "Nov 2026",
+    "headline": "Blue Origin delays New Glenn’s return to flight until January",
+    "number": "48",
+    "number_sub": "Amazon satellites were due to fly",
+    "label": "Next flight: February at the earliest"
+   }
+  },
+  {
+   "at": "enemy.",
+   "cam": [
+    -88,
+    30,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "Space.com",
+    "date": "19 Dec 2026",
+    "headline": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
+    "photo": "Elon Musk",
+    "label": "SpaceX's boss"
+   }
+  },
+  {
+   "at": "twenty-four",
+   "cam": [
+    -70,
+    30,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Elon Musk",
+   "pins": [
+    {
+     "ll": [
+      -80.6,
+      28.5
+     ],
+     "label": "24 Amazon satellites",
+     "sub": "On a SpaceX rocket",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -80.6,
+      28.5
+     ],
+     "to": [
+      -35,
+      42
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Nine",
+   "cam": [
+    -70,
+    30,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Elon Musk",
+   "card": {
+    "source": "Space.com",
+    "date": "19 Dec 2026",
+    "headline": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
+    "number": "9 more",
+    "number_sub": "SpaceX launches still to come",
+    "label": "4 done so far"
+   }
+  },
+  {
+   "at": "eleven",
+   "cam": [
+    -30,
+    25,
+    1
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Elon Musk",
+   "card": {
+    "source": "FT",
+    "date": "26 Dec 2026",
+    "headline": "Amazon falls further behind Starlink in satellite internet race",
+    "number": "11,164",
+    "number_sub": "Starlink satellites in orbit",
+    "label": "Tracker count, 26 Dec"
+   }
+  },
+  {
+   "at": "twenty-six",
+   "cam": [
+    -60,
+    30,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Jeff Bezos",
+   "card": {
+    "source": "FT",
+    "date": "26 Dec 2026",
+    "headline": "Amazon falls further behind Starlink in satellite internet race",
+    "number": "26 to 1",
+    "number_sub": "Starlink v Amazon satellites",
+    "label": "Roughly 11,164 v 427"
+   }
+  },
+  {
+   "at": "regulators",
+   "cam": [
+    -77,
+    38.9,
+    5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "US regulator",
+     "sub": "Washington DC",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "TNW",
+    "date": "8 Jun 2026",
+    "headline": "FCC gives Amazon Leo more time on satellite deployment but strips its spectrum priority",
+    "number": "3,232",
+    "number_sub": "satellites due by July 2029",
+    "label": "Amazon's target"
+   }
+  },
+  {
+   "at": "follow",
+   "cam": [
+    -103,
+    36,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.3,
+      47.6
+     ],
+     "label": "Amazon",
+     "sub": "Pays for the launch"
+    },
+    {
+     "ll": [
+      -97.2,
+      26.0
+     ],
+     "label": "SpaceX",
+     "sub": "Gets the money",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.3,
+      47.6
+     ],
+     "to": [
+      -97.2,
+      26.0
+     ]
+    }
+   ]
+  },
+  {
+   "at": "customers.",
+   "cam": [
+    -50,
+    30,
+    1.1
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Elon Musk",
+   "view": "Musk gets paid either way."
+  },
+  {
+   "at": "broadband,",
+   "cam": [
+    -2.5,
+    54,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Two rivals. Better prices for you."
+  },
+  {
+   "at": "pension",
+   "cam": [
+    -2.5,
+    54,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "Your pension",
+     "sub": "Probably owns some Amazon",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.13,
+      51.5
+     ],
+     "to": [
+      -74,
+      40.7
+     ]
+    }
+   ]
+  },
+  {
+   "at": "think",
+   "cam": [
+    -85,
+    32,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Jeff Bezos",
+   "view": "Amazon gets there. But late."
+  },
+  {
+   "at": "spring,",
+   "cam": [
+    -81,
+    28.3,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Florida",
+     "fill": "gold"
+    }
+   ],
+   "face": "Jeff Bezos",
+   "pins": [
+    {
+     "ll": [
+      -80.6,
+      28.5
+     ],
+     "label": "New Glenn",
+     "sub": "Two flights by spring?",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Whose",
+   "cam": [
+    -60,
+    30,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Elon Musk",
+   "question": "On your roof: Bezos or Musk?"
+  }
+ ],
+ "extra_headlines": [
+  "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
+  "Blue Origin delays New Glenn’s return to flight until January",
+  "FCC gives Amazon Leo more time on satellite deployment but strips its spectrum priority"
+ ],
+ "figures_source": [
+  "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch (19 Dec 2026: 24 satellites; fourth SpaceX mission for Amazon Leo, 9 more to go)",
+  "https://thenextweb.com/news/fcc-amazon-leo-satellite-deadline-waiver (8 Jun 2026: 3,232 due by July 2029; New Glenn exploded in a static fire test, was to carry 48 Amazon satellites)",
+  "https://thenextweb.com/news/blue-origin-new-glenn-return-to-flight-delayed-january (Nov 2026)",
+  "https://www.advanced-television.com/2026/12/21/blue-origins-catastrophic-delay/ (21 Dec 2026: next New Glenn flight 10 February at the earliest)",
+  "https://tsm-electronique.fr/en/2026/12/03/amazon-leo-3232-satellites-july-2029-fcc-deadline/ (403 placed by early Dec, plus 24 on 19 Dec = 427; 40 lost on a ULA Vulcan on 15 Nov)",
+  "https://keeptrack.space/starlink-satellite-count (11,164 Starlink in orbit, 26 Dec 2026; 11,164 / 427 = about 26 to 1)"
+ ],
+ "punch": [
+  {
+   "at": "enemy.",
+   "text": "THE ENEMY"
+  },
+  {
+   "at": "loses.",
+   "text": "PAID ANYWAY"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Jeff Bezos",
+   "type": "person",
+   "at": "Jeff"
+  },
+  {
+   "q": "Elon Musk",
+   "type": "person",
+   "at": "Elon"
+  },
+  {
+   "q": "New Glenn rocket",
+   "type": "thing",
+   "at": "rocket"
+  },
+  {
+   "q": "SpaceX",
+   "type": "entity",
+   "at": "SpaceX"
+  },
+  {
+   "q": "Starlink",
+   "type": "entity",
+   "at": "Starlink"
+  },
+  {
+   "q": "Amazon",
+   "type": "entity",
+   "at": "pays"
+  }
+ ],
+ "yt_title": "Jeff Bezos's Amazon is paying Elon Musk to catch him",
+ "caption": "Amazon vs Starlink satellite internet: Jeff Bezos's rocket is grounded, so Amazon is paying Elon Musk's SpaceX for the ride",
+ "description": "Blue Origin's big rocket blew up in May and still hasn't flown again, so Amazon's internet satellites are going up on SpaceX rockets.\nMusk gets paid by the company trying to beat him, which is a pretty good spot to be in.\nWould you have Bezos or Musk on your roof?",
+ "hashtags": [
+  "jeffbezos",
+  "elonmusk",
+  "starlink",
+  "amazon",
+  "spacex",
+  "space",
+  "tech",
+  "worldnews"
+ ]
+}
