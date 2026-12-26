@@ -1,0 +1,631 @@
+{
+ "id": "a64f9e333fe7",
+ "source": "FT",
+ "headline": "Finland says downed object was probably a Russian cruise missile",
+ "summary": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
+ "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6",
+ "format": "newsglobe",
+ "title_card": "Did Putin's missile just attack NATO?",
+ "hook_type": "contrarian",
+ "analysis_type": "myth",
+ "script": "Vladimir Putin probably just lost a missile over NATO. Finland shot it down. And the warning came from the last place you'd expect. On Christmas Eve, I called this one a stray drone. I said a Russian missile would prove me wrong. Now Finland's president says that's highly likely. A cruise missile, carrying explosives. It flew inside Finland for about thirty-five minutes. It came down roughly thirty kilometres from an ammunition depot. So Putin attacked NATO, right? I don't buy it. The president says nothing so far suggests Finland was the target. And that warning? It came from Russian air traffic control, near St Petersburg. You don't call ahead before a secret attack. Call me cynical, but an accident is scarier. An attack is a choice. A stray missile can happen any night. On Friday evening, Finland reported another scare. A suspected Russian military plane crossed its sea border. That same night, the Christmas truce ran out. About an hour later, missiles hit Kyiv. Now follow it to your wallet. More missiles mean more strays, so NATO countries buy more air defence. Your taxes pay for that. If Ukraine hits Russian refineries again, petrol feels it too. My bet? NATO shoots down something else before spring. If the New Year truce holds, I could be wrong twice. Should NATO hit Russian missiles before they cross the border?",
+ "intro": {
+  "top": "Vladimir Putin",
+  "big": [
+   [
+    "MISSILE",
+    "red"
+   ],
+   [
+    "IN NATO",
+    "white"
+   ]
+  ],
+  "sub": "Shot down over Finland",
+  "face": "Vladimir Putin",
+  "face_label": "Russia's president"
+ },
+ "photos": {
+  "Vladimir Putin": [
+   "Vladimir Putin 17-11-2021 (cropped).jpg",
+   "Vladimir Putin (2020-02-20).jpg"
+  ],
+  "Alexander Stubb": [
+   "Finnish President Alexander Stubb arrives to the South Portico of the White House for a meeting with President Donald Trump (cropped 2).jpg"
+  ]
+ },
+ "beats": [
+  {
+   "cam": [
+    32,
+    62,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "Finland",
+   "cam": [
+    26.5,
+    64,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "pins": [
+    {
+     "ll": [
+      25.9,
+      63.5
+     ],
+     "label": "Shot down here",
+     "sub": "Central Finland",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Christmas",
+   "cam": [
+    29,
+    63,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "23 Dec 2026",
+    "headline": "Finland says unmanned object shot down after crossing eastern border with Russia",
+    "number": "STRAY?",
+    "number_sub": "my call on Christmas Eve",
+    "label": "What I said then"
+   }
+  },
+  {
+   "at": "president",
+   "cam": [
+    24.94,
+    60.6,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    }
+   ],
+   "card": {
+    "source": "Al Jazeera",
+    "date": "25 Dec 2026",
+    "headline": "Finland says it likely shot down an armed Russian cruise missile",
+    "photo": "Alexander Stubb",
+    "label": "Finland's president"
+   }
+  },
+  {
+   "at": "explosives.",
+   "cam": [
+    27.5,
+    62.8,
+    4.6
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "card": {
+    "source": "CBS News",
+    "date": "25 Dec 2026",
+    "headline": "Finnish president says downed object was \"highly likely\" a Russian cruise missile",
+    "number": "450 kg",
+    "number_sub": "warhead it can carry",
+    "label": "Kh-101 cruise missile"
+   }
+  },
+  {
+   "at": "flew",
+   "cam": [
+    27.5,
+    63,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      25.9,
+      63.5
+     ],
+     "label": "35 minutes",
+     "sub": "Inside Finland's airspace",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "down",
+   "cam": [
+    25.6,
+    63.6,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      25.3,
+      63.75
+     ],
+     "label": "Haapajärvi depot",
+     "sub": "About 30 km away"
+    }
+   ]
+  },
+  {
+   "at": "attacked",
+   "cam": [
+    34,
+    60,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "view": "Did Putin attack NATO? I don't buy it."
+  },
+  {
+   "at": "suggests",
+   "cam": [
+    26,
+    63.5,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    }
+   ],
+   "face": "Alexander Stubb",
+   "pins": [
+    {
+     "ll": [
+      24.94,
+      60.17
+     ],
+     "label": "Helsinki",
+     "sub": "No sign it was deliberate",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "traffic",
+   "cam": [
+    28.5,
+    61,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      30.31,
+      59.94
+     ],
+     "to": [
+      24.94,
+      60.17
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.31,
+      59.94
+     ],
+     "label": "St Petersburg",
+     "sub": "Warned Finland first"
+    }
+   ]
+  },
+  {
+   "at": "cynical,",
+   "cam": [
+    33,
+    61,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "view": "An accident is scarier than an attack."
+  },
+  {
+   "at": "Friday",
+   "cam": [
+    25.7,
+    60.1,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      25.67,
+      60.05
+     ],
+     "label": "Off Porvoo",
+     "sub": "Suspected Russian plane"
+    }
+   ]
+  },
+  {
+   "at": "truce",
+   "cam": [
+    31,
+    50.2,
+    4.4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "25 Dec 2026",
+    "headline": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+    "number": "1 HOUR",
+    "number_sub": "after the truce ended",
+    "label": "Back to missiles"
+   }
+  },
+  {
+   "at": "wallet.",
+   "cam": [
+    13,
+    54,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Norway",
+     "fill": "blue"
+    },
+    {
+     "name": "Estonia",
+     "fill": "blue"
+    },
+    {
+     "name": "Latvia",
+     "fill": "blue"
+    },
+    {
+     "name": "Lithuania",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Denmark",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    }
+   ],
+   "view": "More strays. More air defence. Your taxes."
+  },
+  {
+   "at": "refineries,",
+   "cam": [
+    41,
+    54.5,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      39.75,
+      54.6
+     ],
+     "label": "Ryazan",
+     "sub": "Oil refinery city"
+    }
+   ]
+  },
+  {
+   "at": "bet?",
+   "cam": [
+    20,
+    58,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Norway",
+     "fill": "blue"
+    },
+    {
+     "name": "Estonia",
+     "fill": "blue"
+    },
+    {
+     "name": "Latvia",
+     "fill": "blue"
+    },
+    {
+     "name": "Lithuania",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Denmark",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    }
+   ],
+   "view": "My bet: it happens again before spring."
+  },
+  {
+   "at": "Should",
+   "cam": [
+    32,
+    62,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "question": "Hit them early? Or wait for the border?"
+  }
+ ],
+ "extra_headlines": [
+  "Finland says it likely shot down an armed Russian cruise missile",
+  "Finnish president says downed object was \"highly likely\" a Russian cruise missile"
+ ],
+ "figures_source": [
+  "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile (Kh-101, 450 kg warhead, about 35 minutes, St Petersburg controllers' warning, no sign of deliberate targeting)",
+  "https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/ (Stubb: no reason to believe it was deliberate)",
+  "https://www.yahoo.com/news/articles/finlands-president-says-object-shot-105840901.html (Reuters: Haapajarvi ammunition depot, Friday evening suspected Russian military aircraft over the maritime border)",
+  "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor (attack about an hour after the truce expired, infrastructure hit, next truce from 30 December)"
+ ],
+ "punch": [
+  {
+   "at": "explosives.",
+   "text": "ARMED"
+  },
+  {
+   "at": "scarier.",
+   "text": "SCARIER"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Vladimir Putin",
+   "type": "person",
+   "at": "Putin"
+  },
+  {
+   "q": "Alexander Stubb",
+   "type": "person",
+   "at": "president"
+  },
+  {
+   "q": "Kyiv skyline",
+   "type": "place",
+   "at": "Kyiv."
+  }
+ ],
+ "yt_title": "Putin's missile was probably shot down inside NATO",
+ "caption": "Finland says the object it shot down was probably a Russian cruise missile. I called it a stray drone, so I owe you an update",
+ "description": "Finland's president says the object its jets shot down this week was highly likely a Russian cruise missile with explosives on board.\nI said on Christmas Eve it was probably a lost drone, so this is me correcting that. The bit that surprised me is who warned Finland it was coming.\nShould NATO hit these before they cross the border?",
+ "hashtags": [
+  "finland",
+  "putin",
+  "russia",
+  "nato",
+  "ukraine",
+  "missile",
+  "worldnews",
+  "breakingnews"
+ ]
+}
