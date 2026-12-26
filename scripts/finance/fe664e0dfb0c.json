@@ -1,0 +1,559 @@
+{
+ "id": "fe664e0dfb0c",
+ "source": "FT",
+ "headline": "China dominates DR Congo mining despite US drive for share of spoils",
+ "summary": "A year after a deal was reached by Trump, America has made scant progress in securing minerals from central Africa",
+ "url": "https://www.ft.com/content/394c81c5-5f26-4f86-a682-5a9c3c519cee?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "title_card": "Why is China beating Trump to Congo's metals?",
+ "hook_type": "question",
+ "analysis_type": "follow_money",
+ "script": "Donald Trump wanted Congo's metals. So why does China still have them? It starts with who got there first. A year ago Trump hosted a peace deal in Washington. Congo and Rwanda signed. America would get a better shot at the minerals. Twelve months on, progress is reportedly scant. China still dominates the mines. And this isn't some niche metal. Congo digs up about three quarters of the world's cobalt. That goes into phone and electric car batteries. So follow the money. First winner, China. Its companies run huge pits, and dig most of Congo's copper. Second, Congo itself. It now has two superpowers bidding for the same rock. America has landed one copper and cobalt miner. But officials met in Paris last month, and announced no new financing. Then there's the war. Rebels are pushing towards the city of Uvira again. Rwanda denies backing them. The big copper mines are far to the south. Still, would you lend billions next door to that? I wouldn't. And the loser could be you. Last year Congo stopped exporting cobalt, and prices shot up. One country can do that to your next battery. I think America stays behind through next year. A signature takes an afternoon. A mine takes years. If real money lands by summer, I'm wrong. So can Trump still catch China, or is it already over?",
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "CHINA",
+    "red"
+   ],
+   [
+    "AHEAD",
+    "white"
+   ]
+  ],
+  "sub": "The fight for Congo's metals",
+  "face": "Donald Trump",
+  "face_label": "US president"
+ },
+ "beats": [
+  {
+   "cam": [
+    10,
+    5,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Dem. Rep. Congo",
+     "fill": "gold"
+    }
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "China",
+   "cam": [
+    65,
+    12,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "Dem. Rep. Congo",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "face": "Donald Trump",
+   "arcs": [
+    {
+     "from": [
+      25.9,
+      -10.8
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Washington.",
+   "cam": [
+    -77,
+    38,
+    3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "Deal signed, Dec 2025"
+    }
+   ]
+  },
+  {
+   "at": "Rwanda",
+   "cam": [
+    26,
+    -3,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Dem. Rep. Congo",
+     "fill": "blue"
+    },
+    {
+     "name": "Rwanda",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      15.3,
+      -4.3
+     ],
+     "label": "DR Congo",
+     "side": "left"
+    },
+    {
+     "ll": [
+      30.06,
+      -1.95
+     ],
+     "label": "Rwanda"
+    }
+   ]
+  },
+  {
+   "at": "scant.",
+   "cam": [
+    24,
+    -6,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Dem. Rep. Congo",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "26 Dec 2026",
+    "headline": "China dominates DR Congo mining despite US drive for share of spoils",
+    "photo": "Donald Trump",
+    "label": "One year after his deal"
+   }
+  },
+  {
+   "at": "quarters",
+   "cam": [
+    25,
+    -9,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Dem. Rep. Congo",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "26 Dec 2026",
+    "headline": "China dominates DR Congo mining despite US drive for share of spoils",
+    "number": "3/4",
+    "number_sub": "of the world's cobalt, roughly",
+    "label": "Mined in DR Congo"
+   }
+  },
+  {
+   "at": "winner,",
+   "cam": [
+    70,
+    14,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "Dem. Rep. Congo",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "arcs": [
+    {
+     "from": [
+      25.9,
+      -10.8
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      25.9,
+      -10.8
+     ],
+     "label": "Copper and cobalt belt",
+     "sub": "Chinese firms dig most copper",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "superpowers",
+   "cam": [
+    20,
+    8,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "Dem. Rep. Congo",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      25.9,
+      -10.8
+     ]
+    },
+    {
+     "from": [
+      116.4,
+      39.9
+     ],
+     "to": [
+      25.9,
+      -10.8
+     ]
+    }
+   ],
+   "view": "Winner two: Congo. Two bidders, one rock."
+  },
+  {
+   "at": "Paris",
+   "cam": [
+    2.35,
+    47.5,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "France",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      2.35,
+      48.86
+     ],
+     "label": "Paris",
+     "sub": "5 November"
+    }
+   ],
+   "card": {
+    "source": "IntelliNews",
+    "date": "4 Dec 2026",
+    "headline": "DR Congo says it has kept Washington Accords pledges and drawn US investment, accuses Rwanda of new offensive",
+    "number": "$0",
+    "number_sub": "new financing announced",
+    "label": "US and Congo met in Paris"
+   }
+  },
+  {
+   "at": "Rebels",
+   "cam": [
+    28,
+    -4,
+    4.6
+   ],
+   "areas": [
+    {
+     "name": "Dem. Rep. Congo",
+     "fill": "red"
+    },
+    {
+     "name": "Rwanda",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      29.14,
+      -3.4
+     ],
+     "label": "Uvira",
+     "sub": "Rebels advancing",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "Reuters",
+    "date": "21 Dec 2026",
+    "headline": "Rwanda-Backed Rebels Renew Push Towards Strategic City in Eastern Congo",
+    "number": "30km",
+    "number_sub": "or less from Uvira",
+    "label": "Rebels reported closing in"
+   }
+  },
+  {
+   "at": "south.",
+   "cam": [
+    26.5,
+    -7,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Dem. Rep. Congo",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      29.14,
+      -3.4
+     ],
+     "label": "Uvira",
+     "sub": "The fighting"
+    },
+    {
+     "ll": [
+      25.9,
+      -10.8
+     ],
+     "label": "The big mines",
+     "sub": "Far to the south",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "billions",
+   "cam": [
+    26.5,
+    -7,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Dem. Rep. Congo",
+     "fill": "red"
+    }
+   ],
+   "view": "Would you lend billions next door to a war?"
+  },
+  {
+   "at": "exporting",
+   "cam": [
+    24,
+    -8,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Dem. Rep. Congo",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      25.9,
+      -10.8
+     ],
+     "label": "Cobalt exports stopped",
+     "sub": "2025, prices jumped",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      25.9,
+      -10.8
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    }
+   ]
+  },
+  {
+   "at": "think",
+   "cam": [
+    0,
+    15,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Dem. Rep. Congo",
+     "fill": "gold"
+    }
+   ],
+   "face": "Donald Trump",
+   "view": "I think America stays behind through 2027."
+  },
+  {
+   "at": "mine",
+   "cam": [
+    25.9,
+    -10,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Dem. Rep. Congo",
+     "fill": "gold"
+    }
+   ],
+   "view": "Signing takes an afternoon. A mine takes years."
+  },
+  {
+   "at": "catch",
+   "cam": [
+    40,
+    12,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "Dem. Rep. Congo",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "face": "Donald Trump",
+   "question": "Can he catch China? Or is it over?"
+  }
+ ],
+ "extra_headlines": [
+  "DR Congo says it has kept Washington Accords pledges and drawn US investment, accuses Rwanda of new offensive",
+  "Rwanda-Backed Rebels Renew Push Towards Strategic City in Eastern Congo"
+ ],
+ "figures_source": [
+  "https://www.yahoo.com/news/world/articles/dr-congo-says-kept-washington-155121770.html (IntelliNews 4 Dec 2026: Paris steering committee 5 Nov announced no new financing, i.e. $0; Virtus Minerals bought copper and cobalt miner Chemaf in March)",
+  "https://www.usnews.com/news/world/articles/2026-12-21/rwanda-backed-rebels-renew-push-towards-strategic-city-in-eastern-congo (Reuters 21 Dec 2026: rebels less than 30km / 30 km from Uvira; Rwanda denies support)",
+  "https://www.mining.com/web/congo-copper-exports-rose-10-last-year-as-china-drives-output (Chinese firms produce most of Congo's copper; Congo about three-quarters, 3/4, of world cobalt)",
+  "Background: Congo suspended cobalt exports in February 2025 and prices rose sharply; quotas replaced the ban in October 2025"
+ ],
+ "punch": [
+  {
+   "at": "scant.",
+   "text": "STALLED"
+  },
+  {
+   "at": "wouldn't.",
+   "text": "NO CHANCE"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "cobalt ore",
+   "type": "thing",
+   "at": "metals"
+  },
+  {
+   "q": "Kolwezi copper mine",
+   "type": "place",
+   "at": "mines."
+  }
+ ],
+ "yt_title": "Trump wanted Congo's metals. China still has them",
+ "caption": "Trump Congo minerals deal, one year on: China still dominates the mines behind your phone battery",
+ "description": "A year after Trump's Congo deal, the US has made scant progress and China still runs most of the big mines.\nThis is the cobalt and copper inside phones and electric cars, so whoever controls it has a say in what you pay.\nCan the US still catch up, or has China already won this one?",
+ "hashtags": [
+  "trump",
+  "congo",
+  "china",
+  "cobalt",
+  "minerals",
+  "mining",
+  "worldnews",
+  "breakingnews"
+ ]
+}
