@@ -1,0 +1,565 @@
+{
+ "id": "6f31c0b8c437",
+ "source": "BBC",
+ "headline": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+ "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "title_card": "Is Erdogan's Turkey hiding the Hamas chief?",
+ "hook_type": "question",
+ "analysis_type": "ripple",
+ "script": "Is Erdogan's Turkey hiding the Hamas chief? Reportedly yes, because it thought Israel was coming for him. In Istanbul. Inside a NATO country. The man is Khalil al-Hayya. A Palestinian official told the BBC he was moved to a fortified site. His electronics were cut off. Turkey had allegedly tracked secret messages about a plot to kill Hamas leaders there. That's one source, and it isn't confirmed. But Israel has crossed borders like this before. In September last year it bombed Hamas leaders in Qatar, a close American ally. Al-Hayya survived that one. And this weekend it killed Hezbollah's top commander. Now play it forward. Say a strike lands in Istanbul. Erdogan could go straight to NATO. America would be stuck between two friends. Then look at the water. Istanbul sits on the only way out of the Black Sea. Forty thousand ships used Turkey's straits in six months. Russian oil goes through. So does Ukrainian grain. Nobody has to close it. Nervous insurers just charge more. That lands on your petrol first, then your bread. I think this one stays in the shadows. Netanyahu has gone, and Israel's new leader has enough fronts already. If Turkey pulls its diplomats or stops ships, I'm wrong. Markets barely price a fight between Turkey and Israel. I'd be nervous about that. So should NATO defend Turkey if Israel strikes a Hamas leader there?",
+ "intro": {
+  "top": "Erdogan's Turkey",
+  "big": [
+   [
+    "HIDING",
+    "white"
+   ],
+   [
+    "HAMAS",
+    "red"
+   ]
+  ],
+  "sub": "From Israel. Inside NATO.",
+  "face": "Recep Tayyip Erdoğan",
+  "face_label": "Turkey's president"
+ },
+ "beats": [
+  {
+   "cam": [
+    33,
+    38,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "Turkey",
+     "fill": "red"
+    }
+   ],
+   "face": "Recep Tayyip Erdoğan"
+  },
+  {
+   "at": "Reportedly",
+   "cam": [
+    33,
+    36.5,
+    2.9
+   ],
+   "areas": [
+    {
+     "name": "Turkey",
+     "fill": "gold"
+    },
+    {
+     "name": "Israel",
+     "fill": "red"
+    }
+   ],
+   "face": "Recep Tayyip Erdoğan",
+   "arcs": [
+    {
+     "from": [
+      34.8,
+      32.1
+     ],
+     "to": [
+      28.98,
+      41.01
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      34.8,
+      32.1
+     ],
+     "label": "Israel",
+     "sub": "Alleged plot",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "Istanbul.",
+   "cam": [
+    29.5,
+    40.8,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Turkey",
+     "fill": "gold"
+    }
+   ],
+   "face": "Recep Tayyip Erdoğan",
+   "pins": [
+    {
+     "ll": [
+      28.98,
+      41.01
+     ],
+     "label": "Istanbul",
+     "sub": "Inside NATO",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "Palestinian",
+   "cam": [
+    29.5,
+    40.8,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Turkey",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "26 Dec 2026",
+    "headline": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+    "photo": "Recep Tayyip Erdoğan",
+    "label": "Turkey's president"
+   }
+  },
+  {
+   "at": "tracked",
+   "cam": [
+    33,
+    36.5,
+    2.9
+   ],
+   "areas": [
+    {
+     "name": "Turkey",
+     "fill": "gold"
+    },
+    {
+     "name": "Israel",
+     "fill": "red"
+    }
+   ],
+   "face": "Recep Tayyip Erdoğan",
+   "pins": [
+    {
+     "ll": [
+      28.98,
+      41.01
+     ],
+     "label": "Hamas chief moved",
+     "sub": "Fortified site, one source says",
+     "side": "right"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      34.8,
+      32.1
+     ],
+     "to": [
+      28.98,
+      41.01
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Qatar,",
+   "cam": [
+    45,
+    29,
+    2.7
+   ],
+   "areas": [
+    {
+     "name": "Qatar",
+     "fill": "red"
+    },
+    {
+     "name": "Israel",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      51.5,
+      25.3
+     ],
+     "label": "Doha, Qatar",
+     "sub": "Israeli strike, Sept 2025",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      34.8,
+      32.1
+     ],
+     "to": [
+      51.5,
+      25.3
+     ],
+     "missile": true
+    }
+   ]
+  },
+  {
+   "at": "weekend",
+   "cam": [
+    35.6,
+    33.3,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Lebanon",
+     "fill": "red"
+    },
+    {
+     "name": "Israel",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "27 Dec 2026",
+    "headline": "Hezbollah's top military commander killed in Israeli air strike",
+    "photo": "Gadi Eisenkot",
+    "label": "Israel's new prime minister"
+   }
+  },
+  {
+   "at": "forward.",
+   "cam": [
+    33,
+    36.5,
+    2.9
+   ],
+   "areas": [
+    {
+     "name": "Turkey",
+     "fill": "red"
+    },
+    {
+     "name": "Israel",
+     "fill": "gold"
+    }
+   ],
+   "face": "Recep Tayyip Erdoğan",
+   "view": "What if the next one is Istanbul?"
+  },
+  {
+   "at": "straight",
+   "cam": [
+    10,
+    46,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "Turkey",
+     "fill": "gold"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "face": "Recep Tayyip Erdoğan",
+   "pins": [
+    {
+     "ll": [
+      4.35,
+      50.85
+     ],
+     "label": "NATO HQ",
+     "sub": "Brussels",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      32.85,
+      39.93
+     ],
+     "to": [
+      4.35,
+      50.85
+     ]
+    }
+   ]
+  },
+  {
+   "at": "water.",
+   "cam": [
+    31,
+    42.5,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Turkey",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      29.05,
+      41.15
+     ],
+     "label": "The Bosphorus",
+     "sub": "Only way out of the Black Sea",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "Forty",
+   "cam": [
+    31,
+    42.5,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Turkey",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "Daily Sabah",
+    "date": "2026",
+    "headline": "Over 40,000 ships transit Turkish Straits in 1st half of 2026",
+    "number": "40,218",
+    "number_sub": "ships in six months",
+    "label": "Turkey's two straits"
+   }
+  },
+  {
+   "at": "Russian",
+   "cam": [
+    33,
+    44,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Turkey",
+     "fill": "gold"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.8,
+      44.7
+     ],
+     "label": "Russian oil",
+     "sub": "Novorossiysk",
+     "side": "right"
+    },
+    {
+     "ll": [
+      30.7,
+      46.5
+     ],
+     "label": "Ukrainian grain",
+     "sub": "Odesa",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.8,
+      44.7
+     ],
+     "to": [
+      29.1,
+      41.2
+     ]
+    },
+    {
+     "from": [
+      30.7,
+      46.5
+     ],
+     "to": [
+      29.1,
+      41.2
+     ]
+    }
+   ]
+  },
+  {
+   "at": "insurers",
+   "cam": [
+    -2.5,
+    54,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "You'd pay at the pump, then at the till."
+  },
+  {
+   "at": "think",
+   "cam": [
+    33,
+    36.5,
+    2.9
+   ],
+   "areas": [
+    {
+     "name": "Turkey",
+     "fill": "gold"
+    },
+    {
+     "name": "Israel",
+     "fill": "gold"
+    }
+   ],
+   "face": "Recep Tayyip Erdoğan",
+   "view": "My bet: it stays in the shadows."
+  },
+  {
+   "at": "diplomats",
+   "cam": [
+    33,
+    38.5,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Turkey",
+     "fill": "red"
+    }
+   ],
+   "face": "Recep Tayyip Erdoğan",
+   "pins": [
+    {
+     "ll": [
+      32.85,
+      39.93
+     ],
+     "label": "Ankara",
+     "sub": "Pulls diplomats? Then I'm wrong",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "defend",
+   "cam": [
+    25,
+    42,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "Turkey",
+     "fill": "red"
+    },
+    {
+     "name": "Israel",
+     "fill": "gold"
+    }
+   ],
+   "face": "Recep Tayyip Erdoğan",
+   "question": "Should NATO defend Turkey?"
+  }
+ ],
+ "extra_headlines": [
+  "Over 40,000 ships transit Turkish Straits in 1st half of 2026"
+ ],
+ "figures_source": [
+  "https://www.dailysabah.com/business/transportation/over-40000-ships-transit-turkish-straits-in-1st-half-of-2026/amp (40,218 vessels through the Istanbul and Canakkale straits in H1 2026)",
+  "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report (protection began in Netanyahu's final weeks)",
+  "https://www.socialnews.xyz/2026/12/26/turkey-put-hamas-chief-under-tight-protection-over-israeli-assassination-fears-palestinian-official-tells-bbc/ (BBC single source: fortified Istanbul facility, electronics cut off; al-Hayya survived the September 2025 Doha strike)"
+ ],
+ "punch": [
+  {
+   "at": "NATO",
+   "text": "INSIDE NATO"
+  },
+  {
+   "at": "shadows.",
+   "text": "SHADOW WAR"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Recep Tayyip Erdoğan",
+   "type": "person",
+   "at": "Erdogan's"
+  },
+  {
+   "q": "Istanbul",
+   "type": "place",
+   "at": "Istanbul."
+  },
+  {
+   "q": "Doha",
+   "type": "place",
+   "at": "Qatar,"
+  },
+  {
+   "q": "Bosphorus",
+   "type": "place",
+   "at": "water."
+  },
+  {
+   "q": "oil tanker",
+   "type": "thing",
+   "at": "oil"
+  },
+  {
+   "q": "Benjamin Netanyahu",
+   "type": "person",
+   "at": "Netanyahu"
+  }
+ ],
+ "yt_title": "Did Erdogan's Turkey hide the Hamas chief from Israel?",
+ "caption": "Turkey reportedly hid Hamas chief Khalil al-Hayya in Istanbul over fears of an Israeli plot. Here's what it could do to your petrol",
+ "description": "A Palestinian official says Turkey moved the Hamas leader to a fortified site in Istanbul because it feared Israel would kill him there. It's one source and nobody has confirmed it.\nIstanbul also sits on the way out of the Black Sea, so any trouble there ends up in fuel and food prices.\nShould NATO step in if Israel ever strikes inside Turkey?",
+ "hashtags": [
+  "erdogan",
+  "turkey",
+  "israel",
+  "hamas",
+  "nato",
+  "oil",
+  "worldnews",
+  "breakingnews"
+ ]
+}
