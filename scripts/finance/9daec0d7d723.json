@@ -1,0 +1,595 @@
+{
+ "id": "9daec0d7d723",
+ "source": "BBC",
+ "headline": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+ "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "opener": "statement",
+ "title_card": "Mohammed bin Salman blocked a missile. Two still died",
+ "hook_type": "contrarian",
+ "analysis_type": "prediction",
+ "script": "Mohammed bin Salman's army blocked a missile. Two women died anyway. On Saturday, Saudi Arabia says, Yemen's Houthi rebels fired at Riyadh. Air defences hit the cruise missile. Then the wreckage fell on the people below. Twenty-four more were injured. The Houthis say they were aiming at two power stations. Nobody has verified that. These are the capital's first deaths from this war since October. Back then, thirteen people died at Riyadh's main airport. You'd assume oil went wild this week. It didn't. On Thursday the Houthis claimed hits on two Saudi refineries. Oil sat near eighty-eight dollars a barrel and barely moved. I think that calm is fragile. The number that matters is four million barrels a day. That's roughly what Yanbu, on the Red Sea, was loading earlier this year. It's the Saudi way around the Strait of Hormuz. Drones already shut its pipeline once, in September. Picture one garden hose feeding a whole street. Pinch it, and every tap slows. You'd feel that at the petrol pump first. Then in your food shop, because lorries run on diesel. My bet is oil stays calm until Yanbu stops loading. Then it jumps within hours. If tankers sail normally through January, I was too nervous. Blocking a missile isn't the same as being safe. Should the Saudis cut a deal with the Houthis, or hit back harder?",
+ "intro": {
+  "top": "Mohammed bin Salman",
+  "big": [
+   [
+    "BLOCKED.",
+    "white"
+   ],
+   [
+    "2 DEAD",
+    "red"
+   ]
+  ],
+  "sub": "The missile was stopped. The debris wasn't.",
+  "face": "Mohammed bin Salman",
+  "face_label": "Saudi crown prince"
+ },
+ "beats": [
+  {
+   "cam": [
+    45,
+    23,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    }
+   ],
+   "face": "Mohammed bin Salman"
+  },
+  {
+   "at": "missile.",
+   "cam": [
+    46.5,
+    24,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "red"
+    }
+   ],
+   "face": "Mohammed bin Salman",
+   "pins": [
+    {
+     "ll": [
+      46.7,
+      24.7
+     ],
+     "label": "Riyadh",
+     "sub": "Two women killed",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "Yemen's",
+   "cam": [
+    45.5,
+    20,
+    2.9
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "Yemen",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      44.2,
+      15.35
+     ],
+     "label": "Houthi rebels",
+     "sub": "Yemen",
+     "side": "left"
+    },
+    {
+     "ll": [
+      46.7,
+      24.7
+     ],
+     "label": "Riyadh",
+     "sub": "Saudi capital",
+     "side": "right"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      44.2,
+      15.35
+     ],
+     "to": [
+      46.7,
+      24.7
+     ]
+    }
+   ]
+  },
+  {
+   "at": "wreckage",
+   "cam": [
+    46.7,
+    24.7,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "27 Dec 2026",
+    "headline": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+    "photo": "Mohammed bin Salman",
+    "label": "Saudi crown prince"
+   }
+  },
+  {
+   "at": "Twenty-four",
+   "cam": [
+    46.7,
+    24.7,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "The Defense Post",
+    "date": "27 Dec 2026",
+    "headline": "Saudi Arabia Says Houthi Missile Debris Killed 2 Women in Riyadh",
+    "number": "24",
+    "number_sub": "people injured",
+    "label": "Riyadh, Saturday"
+   }
+  },
+  {
+   "at": "aiming",
+   "cam": [
+    46.7,
+    24.7,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    }
+   ],
+   "face": "Mohammed bin Salman",
+   "pins": [
+    {
+     "ll": [
+      46.7,
+      24.7
+     ],
+     "label": "Two power stations",
+     "sub": "Houthi claim, not verified",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "October.",
+   "cam": [
+    46.7,
+    24.9,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "The Defense Post",
+    "date": "27 Dec 2026",
+    "headline": "Saudi Arabia Says Houthi Missile Debris Killed 2 Women in Riyadh",
+    "number": "13",
+    "number_sub": "killed at Riyadh's airport",
+    "label": "October attack"
+   }
+  },
+  {
+   "at": "Thursday",
+   "cam": [
+    42.5,
+    24.3,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      38.06,
+      24.09
+     ],
+     "label": "Yanbu refinery",
+     "sub": "Hit, say the Houthis",
+     "side": "left"
+    },
+    {
+     "ll": [
+      46.7,
+      24.7
+     ],
+     "label": "Riyadh refinery",
+     "sub": "Hit, say the Houthis",
+     "side": "right"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      44.2,
+      15.35
+     ],
+     "to": [
+      38.06,
+      24.09
+     ]
+    },
+    {
+     "from": [
+      44.2,
+      15.35
+     ],
+     "to": [
+      46.7,
+      24.7
+     ]
+    }
+   ]
+  },
+  {
+   "at": "eighty-eight",
+   "cam": [
+    42.5,
+    24.3,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "investingLive",
+    "date": "24 Dec 2026",
+    "headline": "Houthis claim hits on two Saudi oil refineries, but Brent barely moves",
+    "number": "$88",
+    "number_sub": "a barrel, barely moved",
+    "label": "Brent crude, Thursday"
+   }
+  },
+  {
+   "at": "calm",
+   "cam": [
+    45,
+    23,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    }
+   ],
+   "face": "Mohammed bin Salman",
+   "view": "That calm is fragile."
+  },
+  {
+   "at": "four",
+   "cam": [
+    39,
+    23.5,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "investingLive",
+    "date": "24 Dec 2026",
+    "headline": "Houthis claim hits on two Saudi oil refineries, but Brent barely moves",
+    "number": "4m",
+    "number_sub": "barrels a day, roughly",
+    "label": "Yanbu, earlier this year"
+   }
+  },
+  {
+   "at": "Hormuz.",
+   "cam": [
+    48,
+    24.5,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      38.06,
+      24.09
+     ],
+     "label": "Yanbu",
+     "sub": "The way around",
+     "side": "left"
+    },
+    {
+     "ll": [
+      56.4,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "The risky way",
+     "side": "right"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      49.7,
+      25.9
+     ],
+     "to": [
+      38.06,
+      24.09
+     ]
+    }
+   ]
+  },
+  {
+   "at": "pipeline",
+   "cam": [
+    44,
+    24.5,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "OilPrice.com",
+    "date": "16 Nov 2026",
+    "headline": "Houthi Advance Puts Saudi Crude Exports at Risk",
+    "logo": "Saudi Aramco",
+    "label": "Pipeline shut in September"
+   }
+  },
+  {
+   "at": "hose",
+   "cam": [
+    44,
+    24.5,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      49.7,
+      25.9
+     ],
+     "to": [
+      38.06,
+      24.09
+     ]
+    }
+   ],
+   "view": "One hose. A whole street."
+  },
+  {
+   "at": "petrol",
+   "cam": [
+    -2.5,
+    54,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "Your petrol",
+     "sub": "Then your food shop",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "bet",
+   "cam": [
+    38.5,
+    24,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    }
+   ],
+   "face": "Mohammed bin Salman",
+   "view": "Calm. Until Yanbu stops."
+  },
+  {
+   "at": "January,",
+   "cam": [
+    39,
+    20,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "Yemen",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      38.06,
+      24.09
+     ],
+     "label": "Watch Yanbu",
+     "sub": "Are tankers sailing?",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      38.06,
+      24.09
+     ],
+     "to": [
+      43.3,
+      12.6
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Should",
+   "cam": [
+    45,
+    21,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "Yemen",
+     "fill": "red"
+    }
+   ],
+   "face": "Mohammed bin Salman",
+   "question": "Cut a deal, or hit back harder?"
+  }
+ ],
+ "extra_headlines": [
+  "Saudi Arabia Says Houthi Missile Debris Killed 2 Women in Riyadh",
+  "Houthis claim hits on two Saudi oil refineries, but Brent barely moves",
+  "Houthi Advance Puts Saudi Crude Exports at Risk"
+ ],
+ "figures_source": [
+  "https://thedefensepost.com/2026/12/27/saudi-arabia-says-houthi-missile-debris-killed-2-women-in-riyadh/ (24 injured; Houthis say two Riyadh power stations targeted, unverified; 13 killed at King Khalid International Airport in October)",
+  "https://investinglive.com/commodities/houthis-claim-hits-on-two-saudi-oil-refineries-but-brent-barely-moves/ (24 Dec 2026: Brent near $88, almost unchanged; claimed hits on Yanbu and Riyadh refineries; Yanbu loaded roughly 4m barrels a day earlier this year; drones shut the pipeline in September)",
+  "https://oilprice.com/Energy/Energy-General/Houthi-Advance-Puts-Saudi-Crude-Exports-at-Risk.html (16 Nov 2026: East-West Pipeline to Yanbu, shut until 22 Sept)"
+ ],
+ "punch": [
+  {
+   "at": "didn't.",
+   "text": "NOT A FLINCH"
+  },
+  {
+   "at": "hours.",
+   "text": "THEN IT JUMPS"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Mohammed bin Salman",
+   "type": "person",
+   "at": "Mohammed"
+  },
+  {
+   "q": "Riyadh skyline",
+   "type": "place",
+   "at": "Riyadh."
+  },
+  {
+   "q": "King Khalid International Airport",
+   "type": "place",
+   "at": "airport."
+  },
+  {
+   "q": "Oil refinery Saudi Arabia",
+   "type": "thing",
+   "at": "refineries."
+  },
+  {
+   "q": "Yanbu port",
+   "type": "place",
+   "at": "Yanbu,"
+  },
+  {
+   "q": "Oil tanker",
+   "type": "thing",
+   "at": "tankers"
+  }
+ ],
+ "yt_title": "Mohammed bin Salman blocked a missile. Two still died",
+ "caption": "Saudi Arabia missile attack: two women killed in Riyadh by Houthi debris, and oil has barely moved. I don't trust that calm",
+ "description": "Saudi air defences stopped a Houthi missile over Riyadh, but the falling debris killed two women and injured 24 people.\nOil hardly reacted to this week's refinery claims. I think the port of Yanbu is the bit to worry about.\nShould the Saudis do a deal or hit back?",
+ "hashtags": [
+  "saudiarabia",
+  "houthi",
+  "riyadh",
+  "mohammedbinsalman",
+  "yemen",
+  "oil",
+  "worldnews",
+  "breakingnews"
+ ]
+}
