@@ -1,0 +1,500 @@
+{
+ "id": "cc8b0e2217c8",
+ "source": "FT",
+ "headline": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
+ "summary": "Bilal Abu Issa targeted in air strike near Beirut while more than 120 are injured in clashes in Tel Aviv",
+ "url": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
+ "format": "newsglobe",
+ "title_card": "Did Israel's new leader just restart a war?",
+ "hook_type": "question",
+ "analysis_type": "history",
+ "script": "Did Gadi Eisenkot just restart a war? On Wednesday, Israel's new prime minister met Donald Trump at Mar-a-Lago. By Saturday night, Hezbollah's top military commander was dead. His name was Bilal Abu Issa. Israel hit his hideout apartment just south of Beirut. It's the closest strike to the capital since June's ceasefire. Eisenkot only took office this month. And Washington was told before the strike. Told, not asked. On Sunday, Israeli jets hit the Bekaa Valley too. Lebanon's president calls it a dangerous escalation. So does this end in war? Abu Issa is the third Hezbollah military chief Israel has killed since twenty twenty-three. Look at what followed the other two. Fuad Shukr died in July twenty twenty-four. Two months later, Lebanon was in full war. Haytham Tabatabai died last November. That time, full war took months. It came when Hezbollah opened fire to back Iran. So I think the trigger sits in Tehran, not Beirut. And that's where your money comes in. Oil was near ninety-one dollars before the strike. If Iran answers around Hormuz, you pay at the pump. Then on food, flights and your mortgage. If Hezbollah stays quiet, your bills barely notice. My bet is quiet, for now. A big rocket attack on Israel this week would prove me wrong. So did this make Israel safer, or bring the next war closer?",
+ "photos": {
+  "Donald Trump": [
+   "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
+  ],
+  "Gadi Eisenkot": [
+   "Gadi Eisenkot 2 (cropped2).jpg"
+  ]
+ },
+ "intro": {
+  "top": "Israel's new leader",
+  "big": [
+   [
+    "NEW",
+    "white"
+   ],
+   [
+    "WAR?",
+    "red"
+   ]
+  ],
+  "sub": "Hezbollah's commander is dead",
+  "face": "Gadi Eisenkot",
+  "face_label": "Met Trump days earlier"
+ },
+ "beats": [
+  {
+   "cam": [
+    35.5,
+    33,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Lebanon",
+     "fill": "red"
+    },
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "face": "Gadi Eisenkot"
+  },
+  {
+   "at": "Donald",
+   "cam": [
+    -79,
+    28,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "pins": [
+    {
+     "ll": [
+      -80.04,
+      26.68
+     ],
+     "label": "Mar-a-Lago",
+     "sub": "Trump met Eisenkot, 23 Dec",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Hezbollah's",
+   "cam": [
+    35.6,
+    33.8,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Lebanon",
+     "fill": "red"
+    },
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "27 Dec 2026",
+    "headline": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
+    "number": "KILLED",
+    "number_sub": "Bilal Abu Issa",
+    "label": "Hezbollah chief of staff"
+   }
+  },
+  {
+   "at": "hideout",
+   "cam": [
+    35.6,
+    33.8,
+    8.5
+   ],
+   "areas": [
+    {
+     "name": "Lebanon",
+     "fill": "red"
+    },
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      35.47,
+      33.76
+     ],
+     "label": "Dohat al-Hoss",
+     "sub": "Just south of Beirut",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Eisenkot",
+   "cam": [
+    35.2,
+    31.8,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "blue"
+    },
+    {
+     "name": "Lebanon",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "The Jerusalem Post",
+    "date": "27 Dec 2026",
+    "headline": "IDF strike near Beirut puts Eisenkot's freedom of military action to the test - analysis",
+    "photo": "Gadi Eisenkot",
+    "label": "Israel's new prime minister"
+   }
+  },
+  {
+   "at": "Washington",
+   "cam": [
+    -20,
+    42,
+    1.1
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "arcs": [
+    {
+     "from": [
+      35.2,
+      31.78
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ]
+    }
+   ],
+   "card": {
+    "source": "The Jerusalem Post",
+    "date": "27 Dec 2026",
+    "headline": "IDF kills Hezbollah chief of staff near Beirut, notified US in advance, official tells 'Post'",
+    "number": "TOLD",
+    "number_sub": "not asked",
+    "label": "Washington"
+   }
+  },
+  {
+   "at": "jets",
+   "cam": [
+    35.9,
+    33.9,
+    8.5
+   ],
+   "areas": [
+    {
+     "name": "Lebanon",
+     "fill": "red"
+    },
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      36.1,
+      34.0
+     ],
+     "label": "Bekaa Valley",
+     "sub": "Hit on Sunday",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "third",
+   "cam": [
+    35.6,
+    33.6,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Lebanon",
+     "fill": "red"
+    },
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "card": {
+    "source": "The Defense Post",
+    "date": "27 Dec 2026",
+    "headline": "Hezbollah Confirms Its Military Chief Was Killed in Israeli Strike Near Beirut",
+    "number": "THIRD",
+    "number_sub": "chief killed since 2023",
+    "label": "Hezbollah's military chiefs"
+   }
+  },
+  {
+   "at": "Fuad",
+   "cam": [
+    35.6,
+    33.8,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Lebanon",
+     "fill": "red"
+    },
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      35.5,
+      33.89
+     ],
+     "label": "Fuad Shukr",
+     "sub": "July 2024: war in 2 months",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Haytham",
+   "cam": [
+    35.6,
+    33.8,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Lebanon",
+     "fill": "red"
+    },
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      35.5,
+      33.89
+     ],
+     "label": "Haytham Tabatabai",
+     "sub": "Nov 2025: war took months",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Iran.",
+   "cam": [
+    45,
+    33.5,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Lebanon",
+     "fill": "red"
+    },
+    {
+     "name": "Israel",
+     "fill": "blue"
+    },
+    {
+     "name": "Iran",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      51.4,
+      35.7
+     ],
+     "to": [
+      35.5,
+      33.89
+     ]
+    }
+   ],
+   "view": "The trigger sits in Tehran, not Beirut."
+  },
+  {
+   "at": "Oil",
+   "cam": [
+    54,
+    28,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.4,
+      26.6
+     ],
+     "label": "Brent: $90.80",
+     "sub": "Last close before the strike",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "pump.",
+   "cam": [
+    -2.5,
+    54,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Pump first. Then food and your mortgage."
+  },
+  {
+   "at": "bet",
+   "cam": [
+    35.6,
+    33.4,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Lebanon",
+     "fill": "red"
+    },
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "face": "Gadi Eisenkot",
+   "view": "My bet: quiet, for now."
+  },
+  {
+   "at": "make",
+   "cam": [
+    37,
+    33,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "blue"
+    },
+    {
+     "name": "Lebanon",
+     "fill": "red"
+    },
+    {
+     "name": "Iran",
+     "fill": "gold"
+    }
+   ],
+   "face": "Gadi Eisenkot",
+   "question": "Israel safer, or the next war closer?"
+  }
+ ],
+ "extra_headlines": [
+  "IDF strike near Beirut puts Eisenkot's freedom of military action to the test - analysis",
+  "IDF kills Hezbollah chief of staff near Beirut, notified US in advance, official tells 'Post'",
+  "Hezbollah Confirms Its Military Chief Was Killed in Israeli Strike Near Beirut"
+ ],
+ "figures_source": [
+  "Kieron's FT screenshot, 27 Dec 2026",
+  "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/ (hideout apartment in Dohat al-Hoss; third military chief killed since Oct 2023: Shukr July 2024, Tabatabai Nov 2025; fighting again in March 2026 in support of Tehran)",
+  "http://www.jpost.com/israel-news/defense-news/article-919434 (Eisenkot met Trump at Mar-a-Lago 23 Dec; closest strike to Beirut since the June ceasefire)",
+  "https://www.jpost.com/israel-news/defense-news/article-919420 (US notified in advance, permission not requested; Bekaa strikes Sunday; Aoun: 'a dangerous escalation')",
+  "https://thedefensepost.com/2026/12/27/hezbollah-confirms-its-military-chief-was-killed-in-israeli-strike-near-beirut/",
+  "https://edgeconsultancykw.com/oil-update-24-december-2026/ (Brent settled at $90.80 on 24 Dec)"
+ ],
+ "visuals": [
+  {
+   "q": "Gadi Eisenkot",
+   "type": "person",
+   "at": "Gadi"
+  },
+  {
+   "q": "Donald Trump",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "Mar-a-Lago",
+   "type": "place",
+   "at": "Mar-a-Lago."
+  },
+  {
+   "q": "Beirut skyline",
+   "type": "place",
+   "at": "Beirut."
+  },
+  {
+   "q": "oil tanker",
+   "type": "thing",
+   "at": "Oil"
+  },
+  {
+   "q": "petrol pump",
+   "type": "thing",
+   "at": "pump."
+  }
+ ],
+ "yt_title": "Israel just killed Hezbollah's top commander. War next?",
+ "caption": "Israel kills Hezbollah commander Abu Issa near Beirut, days after its new PM met Trump. Here's what happened the last two times",
+ "description": "Israel's new prime minister met Trump on Wednesday. By Saturday night Hezbollah's military chief was dead, and Washington had been told first.\nHe's the third one killed since 2023. One of the last two was followed by full war within two months, so oil is the thing to keep an eye on.\nDoes this make Israel safer, or bring the next war closer?",
+ "hashtags": [
+  "hezbollah",
+  "israel",
+  "trump",
+  "lebanon",
+  "beirut",
+  "eisenkot",
+  "worldnews",
+  "breakingnews"
+ ]
+}
