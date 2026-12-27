@@ -1,0 +1,548 @@
+{
+ "id": "050a6402e03a",
+ "source": "FT",
+ "headline": "Kremlin’s war against Ukraine spills across borders",
+ "summary": "Poland and Moldova report drone crashes in their territory after Finland shoots down suspected Russian cruise missile",
+ "url": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42",
+ "format": "newsglobe",
+ "title_card": "What if Putin's next drone kills someone in NATO?",
+ "hook_type": "question",
+ "analysis_type": "bull_bear",
+ "script": "What if Vladimir Putin's next stray drone kills someone in NATO? This week, it got uncomfortably close. On Wednesday, Finland shot down what was probably a Russian cruise missile. Its president says it likely carried explosives. Next, Poland. A drone, likely Russian, spent two and a half minutes inside the country. It fell clear of the buildings in a border village. Warsaw says Ukraine's military had knocked it off course. On Sunday, another blew up in Moldova, which isn't even in NATO. Police say the nearest home was two hundred and fifty metres away. So picture one landing on a bedroom. Poland knows that fear. In November twenty twenty-two, a missile killed two people in a Polish village. NATO said it was probably a stray Ukrainian defence missile. No war followed. That's the calm version. Urgent meetings, extra jets, markets shrug. The ugly version is a direct hit, clearly ordered by Moscow. Oil jumps, shares drop, and your pension feels it by lunchtime. I think calm wins. NATO's Article Five isn't a tripwire, because each ally picks its own response. But calm still sends you an invoice. Nearly every NATO country promised five percent of its economy for security by twenty thirty-five. That's one pound in every twenty. Expect higher taxes, or thinner services. So should NATO shoot drones down before they cross the border, or wait?",
+ "intro": {
+  "top": "Vladimir Putin",
+  "big": [
+   [
+    "WHAT",
+    "white"
+   ],
+   [
+    "IF?",
+    "red"
+   ]
+  ],
+  "sub": "His next stray drone hits NATO",
+  "face": "Vladimir Putin",
+  "face_label": "Russia's president"
+ },
+ "beats": [
+  {
+   "cam": [
+    30,
+    54,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Finland",
+     "fill": "blue"
+    }
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "close.",
+   "cam": [
+    28,
+    55,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Moldova",
+     "fill": "gold"
+    }
+   ],
+   "face": "Vladimir Putin",
+   "flags": [
+    "ru"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "27 Dec 2026",
+    "headline": "Kremlin’s war against Ukraine spills across borders",
+    "number": "3 COUNTRIES",
+    "number_sub": "one week",
+    "label": "Finland, Poland, Moldova"
+   }
+  },
+  {
+   "at": "Finland",
+   "cam": [
+    26,
+    63.5,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "face": "Vladimir Putin",
+   "pins": [
+    {
+     "ll": [
+      25.85,
+      63.5
+     ],
+     "label": "Shot down here",
+     "sub": "Central Finland",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "president",
+   "cam": [
+    26,
+    63.5,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "The Jerusalem Post",
+    "date": "25 Dec 2026",
+    "headline": "NATO backs Finland after air force downs suspected Russian cruise missile",
+    "photo": "Alexander Stubb",
+    "label": "Finland's president"
+   }
+  },
+  {
+   "at": "Poland.",
+   "cam": [
+    22,
+    51.5,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      23.9,
+      50.6
+     ],
+     "label": "Drone came down",
+     "sub": "Mietkie-Kolonia, Poland",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "two",
+   "cam": [
+    23.5,
+    50.8,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "card": {
+    "source": "STV News",
+    "date": "27 Dec 2026",
+    "headline": "Russian attacks kill 12 in Ukraine as European nations report drone crashes",
+    "number": "2.5 MIN",
+    "number_sub": "inside Polish airspace",
+    "label": "Likely Russian, says Warsaw"
+   }
+  },
+  {
+   "at": "Moldova,",
+   "cam": [
+    28.3,
+    47.6,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Moldova",
+     "fill": "gold"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      27.0,
+      48.25
+     ],
+     "label": "Mihaileni",
+     "sub": "Drone exploded, Sunday",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "nearest",
+   "cam": [
+    27.6,
+    48,
+    8
+   ],
+   "areas": [
+    {
+     "name": "Moldova",
+     "fill": "gold"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "card": {
+    "source": "The Kyiv Independent",
+    "date": "27 Dec 2026",
+    "headline": "Suspected Russian drone crashes, explodes in Moldova near border with Ukraine amid overnight attack",
+    "number": "250 M",
+    "number_sub": "from the nearest home",
+    "label": "Northern Moldova"
+   }
+  },
+  {
+   "at": "bedroom.",
+   "cam": [
+    27,
+    52,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Finland",
+     "fill": "blue"
+    }
+   ],
+   "face": "Vladimir Putin",
+   "view": "What if one hits a bedroom?"
+  },
+  {
+   "at": "November",
+   "cam": [
+    23,
+    50.8,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      23.93,
+      50.47
+     ],
+     "label": "Przewodów",
+     "sub": "Nov 2022: two killed",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "calm",
+   "cam": [
+    12,
+    51.5,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      4.42,
+      50.88
+     ],
+     "label": "NATO HQ",
+     "sub": "Brussels",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      4.42,
+      50.88
+     ],
+     "to": [
+      23.93,
+      50.47
+     ]
+    }
+   ]
+  },
+  {
+   "at": "ugly",
+   "cam": [
+    40,
+    54,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Moscow",
+     "sub": "A deliberate order?",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "Oil",
+   "cam": [
+    -1,
+    53,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Oil jumps. Your pension drops."
+  },
+  {
+   "at": "tripwire,",
+   "cam": [
+    8,
+    51,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "view": "Article 5 is a choice, not a tripwire."
+  },
+  {
+   "at": "five",
+   "cam": [
+    4.4,
+    50.9,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Belgium",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      4.42,
+      50.88
+     ],
+     "label": "NATO HQ",
+     "sub": "Brussels",
+     "side": "left"
+    }
+   ],
+   "view": "5% of the economy, by 2035."
+  },
+  {
+   "at": "taxes,",
+   "cam": [
+    -2,
+    54,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "£1 in every £20. You pay either way."
+  },
+  {
+   "at": "shoot",
+   "cam": [
+    27,
+    53,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Moldova",
+     "fill": "gold"
+    }
+   ],
+   "face": "Vladimir Putin",
+   "question": "Shoot drones down early, or wait?"
+  }
+ ],
+ "extra_headlines": [
+  "NATO backs Finland after air force downs suspected Russian cruise missile",
+  "Russian attacks kill 12 in Ukraine as European nations report drone crashes",
+  "Suspected Russian drone crashes, explodes in Moldova near border with Ukraine amid overnight attack"
+ ],
+ "figures_source": [
+  "https://www.jpost.com/international/article-919357 (Finland: likely Kh-101 with explosives, shot down Wed 23 Dec)",
+  "https://news.stv.tv/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes (Poland: 2.5 minutes, likely Russian, sent off course by Ukraine's military)",
+  "https://kyivindependent.com/suspected-russian-drone-crashes-explodes-in-moldova-near-border-with-ukraine-amid-overnight-attack/ (250 m from nearest home)",
+  "https://en.wikipedia.org/wiki/Agreement_on_5%25_NATO_defence_spending_by_2035 (5% of GDP by 2035, all members except Spain)"
+ ],
+ "visuals": [
+  {
+   "q": "Vladimir Putin",
+   "type": "person",
+   "at": "Vladimir"
+  },
+  {
+   "q": "Alexander Stubb",
+   "type": "person",
+   "at": "president"
+  },
+  {
+   "q": "NATO headquarters",
+   "type": "place",
+   "at": "NATO"
+  }
+ ],
+ "yt_title": "What if Putin's next drone kills someone in NATO?",
+ "caption": "Russian drones crash in Poland and Moldova days after Finland shot down a missile. What happens if one kills someone in NATO?",
+ "description": "Finland, Poland and Moldova all had something fall out of the sky this week, and most of it looks Russian.\nPoland went through a version of this in 2022 and it didn't end in war. The bill for staying calm is still coming though.\nShould NATO shoot these down before they cross, or wait?",
+ "hashtags": [
+  "putin",
+  "nato",
+  "poland",
+  "russia",
+  "moldova",
+  "finland",
+  "worldnews",
+  "breakingnews"
+ ]
+}
