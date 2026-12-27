@@ -1,0 +1,495 @@
+{
+ "id": "84320a422a52",
+ "source": "BBC",
+ "headline": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+ "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "title_card": "What happens to oil if Netanyahu comes back?",
+ "hook_type": "you",
+ "analysis_type": "prediction",
+ "script": "Benjamin Netanyahu wants his job back. And your petrol bill has a stake in it. On Saturday night his supporters stormed Tel Aviv's main highway. They broke through barricades. Police fired stun grenades. More than a hundred and twenty people were hurt. He lost power this month, after nineteen years in total. He's told supporters to keep marching until the new government falls. So what if it does? Look at what happened when he left. Oil dropped as much as seven percent. A Washington vote against the Iran war helped. Traders smelled peace. Now run that backwards. He returns, and they price in a longer war with Iran. Oil already sits near ninety-one dollars a barrel. Put seven percent on top, and it's about ninety-seven. You'd feel that at the pump within weeks. Then in flights, food and your mortgage rate. Can he actually do it? Toppling the government takes sixty-one votes. Last Monday, two attempts got forty and forty-one. So I doubt the street brings him back. The calendar might. The new leader, Gadi Eisenkot, runs a minority government. He must pass a budget by the ninth of May. Miss it, and parliament dissolves. A missed budget forced Israel's twenty twenty-one election. My bet is Eisenkot scrapes through. If his allies walk out before spring, I'm wrong. So would Netanyahu's return push oil up, or change nothing?",
+ "intro": {
+  "top": "Benjamin Netanyahu",
+  "big": [
+   [
+    "COMING",
+    "white"
+   ],
+   [
+    "BACK?",
+    "red"
+   ]
+  ],
+  "sub": "Your petrol bill has a stake in it",
+  "face": "Benjamin Netanyahu",
+  "face_label": "Ousted this month"
+ },
+ "beats": [
+  {
+   "cam": [
+    35,
+    31.6,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "red"
+    }
+   ],
+   "face": "Benjamin Netanyahu"
+  },
+  {
+   "at": "petrol",
+   "cam": [
+    20,
+    42,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "red"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "face": "Benjamin Netanyahu",
+   "arcs": [
+    {
+     "from": [
+      35.2,
+      31.78
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Saturday",
+   "cam": [
+    34.9,
+    32,
+    8
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "27 Dec 2026",
+    "headline": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+    "photo": "Benjamin Netanyahu",
+    "label": "Former prime minister"
+   }
+  },
+  {
+   "at": "hundred",
+   "cam": [
+    34.9,
+    32,
+    8
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "gold"
+    }
+   ],
+   "face": "Benjamin Netanyahu",
+   "pins": [
+    {
+     "ll": [
+      34.8,
+      32.08
+     ],
+     "label": "Ayalon Highway",
+     "sub": "More than 120 hurt",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "nineteen",
+   "cam": [
+    35,
+    31.6,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "gold"
+    }
+   ],
+   "face": "Benjamin Netanyahu",
+   "pins": [
+    {
+     "ll": [
+      35.2,
+      31.78
+     ],
+     "label": "Jerusalem",
+     "sub": "19 years in power, now out",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "left.",
+   "cam": [
+    46,
+    30,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "gold"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "Dec 2026",
+    "headline": "Oil tumbles to four-month low over Iran peace hopes",
+    "number": "-7.1%",
+    "number_sub": "Brent crude, at its lowest point",
+    "label": "The week he was ousted"
+   }
+  },
+  {
+   "at": "Washington",
+   "cam": [
+    -77,
+    38.9,
+    3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "US House",
+     "sub": "Voted against the Iran war",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "backwards.",
+   "cam": [
+    46,
+    30,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "gold"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "face": "Benjamin Netanyahu",
+   "arcs": [
+    {
+     "from": [
+      35.2,
+      31.78
+     ],
+     "to": [
+      51.4,
+      35.7
+     ]
+    }
+   ],
+   "view": "Run it backwards: war risk returns."
+  },
+  {
+   "at": "ninety-one",
+   "cam": [
+    55,
+    27,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.4,
+      26.6
+     ],
+     "label": "Brent: $90.80",
+     "sub": "Christmas Eve close",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "ninety-seven.",
+   "cam": [
+    55,
+    27,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.4,
+      26.6
+     ],
+     "label": "About $97",
+     "sub": "If 7% goes back on",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "pump",
+   "cam": [
+    -2.5,
+    54,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Pump first. Then food and your mortgage."
+  },
+  {
+   "at": "Toppling",
+   "cam": [
+    35,
+    31.6,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "JFeed",
+    "date": "21 Dec 2026",
+    "headline": "Opposition Moves to Topple Eisenkot Government: How the Knesset Voted",
+    "number": "41 of 61",
+    "number_sub": "votes needed to topple it",
+    "label": "Best attempt so far"
+   }
+  },
+  {
+   "at": "calendar",
+   "cam": [
+    35,
+    31.6,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "red"
+    }
+   ],
+   "face": "Benjamin Netanyahu",
+   "view": "Not the street. The calendar."
+  },
+  {
+   "at": "Gadi",
+   "cam": [
+    35.2,
+    31.8,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "27 Dec 2026",
+    "headline": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
+    "photo": "Gadi Eisenkot",
+    "label": "Israel's new prime minister"
+   }
+  },
+  {
+   "at": "budget",
+   "cam": [
+    35.2,
+    31.8,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "gold"
+    }
+   ],
+   "face": "Gadi Eisenkot",
+   "pins": [
+    {
+     "ll": [
+      35.2,
+      31.78
+     ],
+     "label": "Budget deadline",
+     "sub": "9 May 2027",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "bet",
+   "cam": [
+    35,
+    31.6,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "face": "Gadi Eisenkot",
+   "view": "My bet: Eisenkot scrapes through."
+  },
+  {
+   "at": "return",
+   "cam": [
+    44,
+    30,
+    2
+   ],
+   "areas": [
+    {
+     "name": "Israel",
+     "fill": "red"
+    },
+    {
+     "name": "Iran",
+     "fill": "gold"
+    }
+   ],
+   "face": "Benjamin Netanyahu",
+   "question": "Netanyahu back: oil up, or no change?"
+  }
+ ],
+ "extra_headlines": [
+  "Oil tumbles to four-month low over Iran peace hopes",
+  "Opposition Moves to Topple Eisenkot Government: How the Knesset Voted"
+ ],
+ "figures_source": [
+  "https://www.upi.com/Top_News/World-News/2026/12/26/right-wing-protests-netanyahu-eisenkot/3181798334645/ (Netanyahu urged supporters to demonstrate until the government falls)",
+  "FT candidate cc8b0e2217c8 (more than 120 injured in Tel Aviv clashes)",
+  "scripts/finance/d521a103401f.json (Brent fell as much as 7.1% the week he was ousted; House resolution on the Iran war)",
+  "https://edgeconsultancykw.com/oil-update-24-december-2026/ (Brent settled at $90.80 on 24 Dec; 90.80 x 1.07 = 97.2)",
+  "https://www.jfeed.com/news-israel/eisenkot-government-no-confidence-votes (motions got 40 and 41 votes, 61 needed)",
+  "https://www.nacionale.com/en/articles/can-netanyahu-topple-eisenkot-government-no-confidence-61-votes-explained (61 votes or a failed budget)",
+  "https://polymarkets.co.il/en/news/eisenkot-minority-government-budget-may-9-polymarket/ (2027 budget due by 9 May or the Knesset dissolves)"
+ ],
+ "punch": [
+  {
+   "at": "backwards.",
+   "text": "IN REVERSE"
+  },
+  {
+   "at": "calendar",
+   "text": "9 MAY"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Benjamin Netanyahu",
+   "type": "person",
+   "at": "Netanyahu"
+  },
+  {
+   "q": "petrol pump",
+   "type": "thing",
+   "at": "petrol"
+  },
+  {
+   "q": "Tel Aviv Ayalon Highway",
+   "type": "place",
+   "at": "highway."
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Washington"
+  },
+  {
+   "q": "oil tanker",
+   "type": "thing",
+   "at": "Oil"
+  },
+  {
+   "q": "Knesset building",
+   "type": "place",
+   "at": "votes."
+  },
+  {
+   "q": "Gadi Eisenkot",
+   "type": "person",
+   "at": "Gadi"
+  }
+ ],
+ "yt_title": "Netanyahu wants back in. Your petrol bill is on the line",
+ "caption": "Netanyahu supporters clash with police in Tel Aviv. If he gets back in, oil could jump. Here's the date that decides it",
+ "description": "Netanyahu's supporters broke onto Tel Aviv's main highway on Saturday night and more than 120 people were hurt. He wants the new government gone.\nOil fell as much as 7% the week he lost power, so a comeback matters to anyone who fills up a car.\nWould his return push oil up, or is the price all about Iran now?",
+ "hashtags": [
+  "netanyahu",
+  "israel",
+  "eisenkot",
+  "oilprice",
+  "telaviv",
+  "iran",
+  "worldnews",
+  "breakingnews"
+ ]
+}
