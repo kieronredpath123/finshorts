@@ -1,0 +1,557 @@
+{
+ "id": "wk2652geo",
+ "series": "week_in_review",
+ "source": "FT",
+ "headline": "Finland says downed object was probably a Russian cruise missile",
+ "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6",
+ "format": "newsglobe",
+ "slot_date": "2026-12-27",
+ "slot": 12,
+ "title_card": "Putin's missiles or Trump's pen: which costs you more?",
+ "yt_title": "Putin's week: a missile in NATO and a bigger bill for you",
+ "hook_type": "consequence",
+ "analysis_type": "myth",
+ "caption": "Putin missile shot down over Finland, Kyiv, Hezbollah, Cuba and Trump's China chip law: the week in world news on one map, and what it costs you.",
+ "description": "Finland shot down what was probably a Russian cruise missile, the Christmas truce ended in Kyiv, Israel killed Hezbollah's military chief and a US warship turned up off Cuba.\nI still reckon the China chip law is the one that reaches your wallet. Missiles or microchips, which costs you more next year?",
+ "hashtags": [
+  "putin",
+  "finland",
+  "ukraine",
+  "trump",
+  "geopolitics",
+  "worldnews",
+  "china"
+ ],
+ "script": "Vladimir Putin's missile probably just fell inside NATO. Yet this week's biggest bill could come from a pen. The whole week, one map. Start in Finland. On Wednesday it shot down an object from Russia. Officials now say it was probably a cruise missile. In Kyiv, the Christmas truce ran out, and missiles landed within hours. Near Beirut, Israel killed Hezbollah's top military commander. In Istanbul, Turkey reportedly hid the Hamas chief, fearing he was next. Off Cuba, a US Navy warship appeared on Christmas Eve. Then Washington. Donald Trump says he'll sign a law choking China's access to AI chips. He admits it would likely cause a trade war. Beijing is threatening reprisals. Most people will remember the explosions. I think your wallet remembers the law. War reaches you through oil, and you've already been paying. Energy importers spent six hundred and eighty billion dollars extra this year. That's nearly two billion a day. But oil shocks can fade. In nineteen ninety, Iraq invaded Kuwait and oil doubled. Within a year, it dropped back. Trade walls stick. Trump's first China tariffs came in twenty eighteen. Biden kept most of them. So picture dearer laptops, and a wobble in your pension's tech shares. My bet is China hits back before spring. If Beijing shrugs, I'm wrong. So what costs you more next year, Putin's missiles or Trump's pen?",
+ "intro": {
+  "top": "Vladimir Putin",
+  "big": [
+   [
+    "WEEK",
+    "red"
+   ],
+   [
+    "IN REVIEW",
+    "white"
+   ]
+  ],
+  "sub": "Geopolitics, 21 - 27 Dec",
+  "face": "Vladimir Putin",
+  "face_label": "Six stops, one bill"
+ },
+ "beats": [
+  {
+   "cam": [
+    40,
+    58,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "whole",
+   "cam": [
+    0,
+    42,
+    1.0
+   ],
+   "pins": [
+    {
+     "ll": [
+      25.58,
+      63.37
+     ],
+     "label": "Finland"
+    },
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv"
+    },
+    {
+     "ll": [
+      35.47,
+      33.76
+     ],
+     "label": "Beirut"
+    },
+    {
+     "ll": [
+      28.98,
+      41.01
+     ],
+     "label": "Istanbul",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -76.6,
+      21.35
+     ],
+     "label": "Cuba"
+    },
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington"
+    }
+   ]
+  },
+  {
+   "at": "Finland.",
+   "cam": [
+    27,
+    63.5,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      25.58,
+      63.37
+     ],
+     "label": "Shot down here",
+     "sub": "Central Finland",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "25 Dec 2026",
+    "headline": "Finland says downed object was probably a Russian cruise missile",
+    "photo": "Alexander Stubb",
+    "label": "Finland's president"
+   }
+  },
+  {
+   "at": "Kyiv,",
+   "cam": [
+    31,
+    49.5,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "Truce over"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "26 Dec 2026",
+    "headline": "Russia launches missile strikes on Ukraine as ceasefire ends",
+    "photo": "Volodymyr Zelensky",
+    "label": "Warns of more strikes"
+   }
+  },
+  {
+   "at": "Beirut,",
+   "cam": [
+    35.5,
+    33,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Lebanon",
+     "fill": "red"
+    },
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      35.47,
+      33.76
+     ],
+     "label": "Near Beirut",
+     "sub": "Commander killed",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "27 Dec 2026",
+    "headline": "Hezbollah's top military commander killed in Israeli air strike",
+    "photo": "Gadi Eisenkot",
+    "label": "Israel's new prime minister"
+   }
+  },
+  {
+   "at": "Istanbul,",
+   "cam": [
+    32,
+    39.5,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Turkey",
+     "fill": "red"
+    },
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      28.98,
+      41.01
+     ],
+     "label": "Istanbul",
+     "sub": "Hamas chief guarded",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      34.8,
+      32.1
+     ],
+     "to": [
+      28.98,
+      41.01
+     ]
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "26 Dec 2026",
+    "headline": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+    "photo": "Recep Tayyip Erdoğan",
+    "label": "Turkey's president"
+   }
+  },
+  {
+   "at": "Cuba,",
+   "cam": [
+    -78,
+    22.5,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -76.6,
+      21.35
+     ],
+     "label": "US warship seen",
+     "sub": "Christmas Eve"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "26 Dec 2026",
+    "headline": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+    "number": "7.5 miles",
+    "number_sub": "from a Cuban beach",
+    "label": "Seen by cruise passengers"
+   }
+  },
+  {
+   "at": "Washington.",
+   "cam": [
+    -95,
+    39,
+    1.9
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "Chip law"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "24 Dec 2026",
+    "headline": "Trump set to impose export controls on AI chips to China",
+    "photo": "Donald Trump",
+    "label": "Says he won't veto it"
+   }
+  },
+  {
+   "at": "Beijing",
+   "cam": [
+    108,
+    35,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn",
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Beijing",
+     "sub": "Threatens reprisals"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "25 Dec 2026",
+    "headline": "China threatens reprisals as Trump says he'll sign chip controls law",
+    "photo": "Xi Jinping",
+    "label": "China's president"
+   }
+  },
+  {
+   "at": "remember",
+   "cam": [
+    30,
+    40,
+    1.1
+   ],
+   "view": "Missiles make the news. The law makes the bill."
+  },
+  {
+   "at": "Energy",
+   "cam": [
+    52,
+    27,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.25,
+      26.57
+     ],
+     "label": "Strait of Hormuz"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "25 Dec 2026",
+    "headline": "Energy-importing countries paid $680bn extra for fuel in 2026",
+    "number": "$680B",
+    "number_sub": "extra, nearly $2B a day",
+    "label": "The bill you already paid"
+   }
+  },
+  {
+   "at": "ninety,",
+   "cam": [
+    46,
+    30.5,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Iraq",
+     "fill": "red"
+    },
+    {
+     "name": "Kuwait",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      47.98,
+      29.37
+     ],
+     "label": "Kuwait",
+     "sub": "Invaded August 1990"
+    }
+   ]
+  },
+  {
+   "at": "walls",
+   "cam": [
+    -170,
+    50,
+    1.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    }
+   ],
+   "view": "Oil shocks fade. Trade walls stick."
+  },
+  {
+   "at": "bet",
+   "cam": [
+    110,
+    34,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "view": "My bet: China hits back before spring."
+  },
+  {
+   "at": "costs",
+   "cam": [
+    30,
+    42,
+    1.0
+   ],
+   "question": "Putin's missiles or Trump's pen?"
+  }
+ ],
+ "extra_headlines": [
+  "Finland says downed object was probably a Russian cruise missile",
+  "Trump set to impose export controls on AI chips to China",
+  "China threatens reprisals as Trump says he'll sign chip controls law",
+  "Energy-importing countries paid $680bn extra for fuel in 2026"
+ ],
+ "figures_source": [
+  "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6 (FT 25 Dec: downed object probably a Russian cruise missile; shot down Wed 23 Dec, scripts/finance/66067415ff6c.json)",
+  "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e (FT 26 Dec: missile strikes as ceasefire ends)",
+  "https://www.bbc.co.uk/news/articles/cw5yy4l24873o (BBC 27 Dec: Hezbollah's top military commander killed)",
+  "https://www.rte.ie/news/2026/1227/1604090-israel-hezbollah-commander-strike/ (strike south of Beirut, Hezbollah confirms)",
+  "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo (BBC 26 Dec: Turkey protected Hamas chief, one Palestinian official)",
+  "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html (CNBC 26 Dec: warship about 7.5 miles off Playa Covarrubias on 24 Dec)",
+  "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2 (FT 24 Dec: Trump won't veto chip curbs)",
+  "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno (BBC 25 Dec: 'likely cause a large-scale trade war, and worse'; reprisals)",
+  "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723 (FT 25 Dec: $680bn extra for fuel; 680/365 = $1.86bn a day)"
+ ],
+ "photos": {
+  "Vladimir Putin": [
+   "Vladimir Putin 17-11-2021 (cropped).jpg",
+   "Vladimir Putin (2020-02-20).jpg"
+  ],
+  "Alexander Stubb": [
+   "Finnish President Alexander Stubb arrives to the South Portico of the White House for a meeting with President Donald Trump (cropped 2).jpg"
+  ],
+  "Volodymyr Zelensky": [
+   "Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg"
+  ],
+  "Gadi Eisenkot": [
+   "Gadi Eisenkot 2 (cropped2).jpg"
+  ],
+  "Donald Trump": [
+   "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
+  ],
+  "Xi Jinping": [
+   "Xi Jinping - 2026 (55063342986) (cropped).jpg"
+  ]
+ },
+ "visuals": []
+}
