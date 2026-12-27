@@ -1,0 +1,421 @@
+{
+ "id": "1088c21ad796",
+ "source": "TechCrunch",
+ "headline": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+ "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+ "format": "newsglobe",
+ "opener": "statement",
+ "title_card": "Kim Jong Un's hackers are stealing people's faces",
+ "hook_type": "consequence",
+ "analysis_type": "myth",
+ "script": "Kim Jong Un's hackers are stealing people's faces. Literally. The FBI calls the operation FaceStealer. One crypto founder joined a video meeting. His computer was hacked, and his face was recorded. Then his contacts took video calls with him. They got hacked too, and lost crypto. That's more than fourteen hundred victims, reportedly. Over four hundred million dollars gone, says the FBI. You'd assume this takes genius coders in Pyongyang. It doesn't. The hackers reportedly used ChatGPT, Gemini, Claude and Grok. Ordinary chatbots, like the one on your phone. And they aimed high. At least five Binance workers reportedly had their computers broken into. Binance says it knew, and dealt with it. Later came the biggest crypto heist in history. Six point three billion dollars. The FBI blames North Korea for that too. The report does not link the two. So what's the real weak spot? Honestly, I think it's trust, not technology. Banks spent decades teaching us to guard a password. Nobody taught us to doubt a face. That's your problem even if you've never touched crypto. Picture your boss on video, asking for an urgent payment. My bet is banks slow down big transfers next year. Annoying, yes. Cheaper than being robbed. Until then, hang up and ring back on a number you know. Would you accept a one-day delay on big payments, or take the risk?",
+ "intro": {
+  "top": "Kim Jong Un",
+  "big": [
+   [
+    "STOLEN",
+    "red"
+   ],
+   [
+    "FACES",
+    "white"
+   ]
+  ],
+  "sub": "1,400+ victims. $400M gone.",
+  "face": "Kim Jong Un",
+  "face_label": "North Korea's leader"
+ },
+ "beats": [
+  {
+   "cam": [
+    127,
+    38,
+    2
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "face": "Kim Jong Un"
+  },
+  {
+   "at": "stealing",
+   "cam": [
+    127,
+    39.5,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "face": "Kim Jong Un",
+   "pins": [
+    {
+     "ll": [
+      125.75,
+      39.02
+     ],
+     "label": "Kim's hackers",
+     "sub": "Pyongyang",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "FBI",
+   "cam": [
+    -77,
+    38.9,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "FBI",
+     "sub": "Washington DC",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "TechCrunch",
+    "date": "26 Dec 2026",
+    "headline": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "number": "FACESTEALER",
+    "number_sub": "the FBI's name for it",
+    "label": "North Korean operation"
+   }
+  },
+  {
+   "at": "founder",
+   "cam": [
+    -150,
+    45,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Kim Jong Un",
+   "arcs": [
+    {
+     "from": [
+      125.75,
+      39.02
+     ],
+     "to": [
+      -122.4,
+      37.8
+     ]
+    }
+   ],
+   "view": "One video call. Face recorded."
+  },
+  {
+   "at": "fourteen",
+   "cam": [
+    127,
+    39.5,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "face": "Kim Jong Un",
+   "card": {
+    "source": "TechCrunch",
+    "date": "26 Dec 2026",
+    "headline": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "number": "1,400+",
+    "number_sub": "victims, reportedly",
+    "label": "Data from the hackers' servers"
+   }
+  },
+  {
+   "at": "four",
+   "cam": [
+    127,
+    39.5,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "face": "Kim Jong Un",
+   "card": {
+    "source": "TechCrunch",
+    "date": "26 Dec 2026",
+    "headline": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "number": "$400M+",
+    "number_sub": "crypto stolen, says the FBI",
+    "label": "FaceStealer alone"
+   }
+  },
+  {
+   "at": "genius",
+   "cam": [
+    125.75,
+    39.02,
+    6
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "face": "Kim Jong Un",
+   "pins": [
+    {
+     "ll": [
+      125.75,
+      39.02
+     ],
+     "label": "Genius coders?",
+     "sub": "Pyongyang",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "ChatGPT",
+   "cam": [
+    -120,
+    38,
+    4
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.4,
+      37.8
+     ],
+     "label": "AI chatbots",
+     "sub": "San Francisco",
+     "side": "right"
+    }
+   ],
+   "card": {
+    "source": "TechCrunch",
+    "date": "26 Dec 2026",
+    "headline": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "logo": "OpenAI",
+    "label": "ChatGPT, Gemini, Claude, Grok"
+   }
+  },
+  {
+   "at": "Binance",
+   "cam": [
+    100,
+    30,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "face": "Kim Jong Un",
+   "card": {
+    "source": "TechCrunch",
+    "date": "26 Dec 2026",
+    "headline": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "logo": "Binance",
+    "label": "At least 5 workers' computers"
+   }
+  },
+  {
+   "at": "biggest",
+   "cam": [
+    127,
+    39.5,
+    3
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "face": "Kim Jong Un",
+   "card": {
+    "source": "Latin Times",
+    "date": "28 Nov 2026",
+    "headline": "Four Weeks After History's Largest Crypto Heist, Binance Fully Reopens Withdrawals",
+    "number": "$6.3B",
+    "number_sub": "stolen from Binance",
+    "label": "FBI blames North Korea"
+   }
+  },
+  {
+   "at": "weak",
+   "cam": [
+    60,
+    40,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "view": "The weak spot is trust, not technology."
+  },
+  {
+   "at": "password",
+   "cam": [
+    -2,
+    54,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "We guard passwords. Nobody doubts a face."
+  },
+  {
+   "at": "boss",
+   "cam": [
+    -0.5,
+    52,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.12,
+      51.5
+     ],
+     "label": "Your boss, on video?",
+     "sub": "London",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "slow",
+   "cam": [
+    -0.5,
+    52,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "My bet: banks slow big transfers in 2027."
+  },
+  {
+   "at": "accept",
+   "cam": [
+    20,
+    40,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "face": "Kim Jong Un",
+   "question": "One-day delay on big payments, or take the risk?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Kim Jong Un",
+   "type": "person",
+   "at": "Kim"
+  },
+  {
+   "q": "FBI headquarters",
+   "type": "gov",
+   "at": "FBI"
+  },
+  {
+   "q": "Binance",
+   "type": "entity",
+   "at": "Binance"
+  }
+ ],
+ "extra_headlines": [
+  "Four Weeks After History's Largest Crypto Heist, Binance Fully Reopens Withdrawals"
+ ],
+ "figures_source": [
+  "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+  "https://www.latintimes.com/binance-lifts-withdrawal-suspension-after-record-hack-601958"
+ ],
+ "yt_title": "Kim Jong Un's hackers are stealing people's faces",
+ "caption": "North Korea hackers record your face on a video call, then use it to rob your contacts. The FBI calls it FaceStealer.",
+ "description": "The FBI has a name for this North Korean operation: FaceStealer. One video call and a crypto founder's own contacts got robbed.\nThe tools were ordinary AI chatbots, reportedly. Would you wait a day for big payments to clear if it stopped this?",
+ "hashtags": [
+  "northkorea",
+  "kimjongun",
+  "hackers",
+  "binance",
+  "crypto",
+  "ai",
+  "worldnews"
+ ]
+}
