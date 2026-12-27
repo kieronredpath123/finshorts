@@ -1,0 +1,563 @@
+{
+ "id": "8a0179e7a19e",
+ "source": "FT",
+ "headline": "Inside Ukraine’s $12bn scam call centre industry",
+ "url": "https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b",
+ "format": "newsglobe",
+ "title_card": "Who gets rich from Zelenskyy's $12bn scam problem?",
+ "hook_type": "name_number",
+ "analysis_type": "follow_money",
+ "script": "Volodymyr Zelenskyy is fighting a second enemy. And it may already have your phone number. Scam call centres. In Ukraine, they reportedly make up to twelve billion dollars a year. Around sixty thousand people work in them. So who's getting rich? Start at the desk. One worker in Lviv describes a normal office job. Top callers there reportedly earn a thousand dollars a month. Now split twelve billion between sixty thousand workers. That's two hundred thousand dollars each. The caller keeps about twelve. The rest heads upstairs. Investigators allege centres paid officials seven thousand dollars a month for protection. The security officers charged deny it. Russians were the first targets. Then the callers turned west. Victims now span at least twenty-nine countries. Zelenskyy hit back in September. He signed a law carrying up to twelve years in prison. On Christmas Eve, police said no large centres remain in sight. Victory? Money this easy rarely retires. I think it splits into smaller rooms and keeps dialling. And you pay even if you never pick up. British banks must refund most tricked customers. Banks don't swallow that for free. It leaks into fees and stingier savings rates. My bet is more scam calls in twenty twenty-seven, not fewer. If fraud losses fall by summer, I'm wrong. So should banks refund every scam victim, or only the careful ones?",
+ "intro": {
+  "top": "Volodymyr Zelenskyy",
+  "big": [
+   [
+    "$12BN",
+    "red"
+   ],
+   [
+    "SCAM",
+    "white"
+   ]
+  ],
+  "sub": "The enemy that has your number",
+  "face": "Volodymyr Zelenskyy",
+  "face_label": "Ukraine's president"
+ },
+ "beats": [
+  {
+   "cam": [
+    31,
+    48.8,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "face": "Volodymyr Zelenskyy"
+  },
+  {
+   "at": "second",
+   "cam": [
+    31,
+    48.8,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "face": "Volodymyr Zelenskyy",
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Zelenskyy's other war",
+     "sub": "Kyiv",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "phone",
+   "cam": [
+    14,
+    50,
+    2.1
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "red"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "face": "Volodymyr Zelenskyy",
+   "arcs": [
+    {
+     "from": [
+      35.05,
+      48.46
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "twelve",
+   "cam": [
+    31,
+    48.8,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "gold"
+    }
+   ],
+   "face": "Volodymyr Zelenskyy",
+   "flags": [
+    "ua"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "27 Dec 2026",
+    "headline": "Inside Ukraine’s $12bn scam call centre industry",
+    "number": "$12B",
+    "number_sub": "a year, at the top estimate",
+    "label": "Ukraine's scam call centres"
+   }
+  },
+  {
+   "at": "sixty",
+   "cam": [
+    33,
+    48.6,
+    4.4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "red"
+    }
+   ],
+   "face": "Volodymyr Zelenskyy",
+   "pins": [
+    {
+     "ll": [
+      35.05,
+      48.46
+     ],
+     "label": "60,000 workers",
+     "sub": "Dnipro is a major hub",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "Lviv",
+   "cam": [
+    24.5,
+    49.6,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      24.03,
+      49.84
+     ],
+     "label": "A normal office",
+     "sub": "Lviv, western Ukraine",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "thousand",
+   "cam": [
+    24.5,
+    49.6,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "27 Dec 2026",
+    "headline": "Inside Ukraine’s $12bn scam call centre industry",
+    "number": "$1,000",
+    "number_sub": "a month, at most, for the caller",
+    "label": "What one worker describes"
+   }
+  },
+  {
+   "at": "split",
+   "cam": [
+    31,
+    48.8,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "red"
+    }
+   ],
+   "view": "$200,000 made per worker. They keep $12,000."
+  },
+  {
+   "at": "upstairs",
+   "cam": [
+    30.5,
+    50.3,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "card": {
+    "source": "Kyiv Independent",
+    "date": "16 Nov 2026",
+    "headline": "The strange rise of Ukraine's multibillion-dollar fraud industry",
+    "number": "$7,000",
+    "number_sub": "a month per centre, alleged",
+    "label": "Protection money, say investigators"
+   }
+  },
+  {
+   "at": "Russians",
+   "cam": [
+    45,
+    53,
+    2
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "gold"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      35.05,
+      48.46
+     ],
+     "to": [
+      37.6,
+      55.75
+     ]
+    }
+   ]
+  },
+  {
+   "at": "west",
+   "cam": [
+    8,
+    49,
+    2
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "red"
+    },
+    {
+     "name": "Poland",
+     "fill": "gold"
+    },
+    {
+     "name": "Latvia",
+     "fill": "gold"
+    },
+    {
+     "name": "Romania",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      35.05,
+      48.46
+     ],
+     "to": [
+      21,
+      52.2
+     ]
+    },
+    {
+     "from": [
+      35.05,
+      48.46
+     ],
+     "to": [
+      24.1,
+      56.95
+     ]
+    },
+    {
+     "from": [
+      35.05,
+      48.46
+     ],
+     "to": [
+      26.1,
+      44.4
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      21,
+      52.2
+     ],
+     "label": "29+ countries hit",
+     "sub": "Most of them in Europe",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "September",
+   "cam": [
+    30.5,
+    50.3,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "card": {
+    "source": "Kyiv Post",
+    "date": "Sep 2026",
+    "headline": "Zelensky Signs New Scam Call Center Law Carrying Up to 12 Years in Prison",
+    "photo": "Volodymyr Zelenskyy",
+    "label": "Ukraine's president"
+   }
+  },
+  {
+   "at": "Christmas",
+   "cam": [
+    30.5,
+    50.3,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "face": "Volodymyr Zelenskyy",
+   "flags": [
+    "ua"
+   ],
+   "card": {
+    "source": "LB.ua",
+    "date": "24 Dec 2026",
+    "headline": "No Large Fraudulent Call Centres Currently Detected in Ukraine Police Chief Says",
+    "number": "ALL GONE?",
+    "number_sub": "no large centres being found",
+    "label": "The official line"
+   }
+  },
+  {
+   "at": "retires",
+   "cam": [
+    31,
+    48.8,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "red"
+    }
+   ],
+   "face": "Volodymyr Zelenskyy",
+   "view": "Not gone. Just smaller rooms."
+  },
+  {
+   "at": "British",
+   "cam": [
+    -2.5,
+    54,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "Banks refund most victims",
+     "sub": "London",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "leaks",
+   "cam": [
+    -2.5,
+    54,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "You pay in fees and savings rates."
+  },
+  {
+   "at": "bet",
+   "cam": [
+    14,
+    50,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "red"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "face": "Volodymyr Zelenskyy",
+   "view": "My bet: more scam calls in 2027."
+  },
+  {
+   "at": "refund",
+   "cam": [
+    14,
+    48,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "gold"
+    }
+   ],
+   "face": "Volodymyr Zelenskyy",
+   "question": "Refund every scam victim, or only the careful ones?"
+  }
+ ],
+ "extra_headlines": [
+  "The strange rise of Ukraine's multibillion-dollar fraud industry",
+  "Zelensky Signs New Scam Call Center Law Carrying Up to 12 Years in Prison",
+  "No Large Fraudulent Call Centres Currently Detected in Ukraine Police Chief Says"
+ ],
+ "figures_source": [
+  "https://szinas.com/en/kriminalzinas/ft-ukraine-scam-call-centre-industry-12bn-dollars-60000-people/ (FT 27 Dec: up to $12bn a year, about 60,000 people; Dmytro in Lviv, up to $1,000 a month; numbers from data leaks; shift towards the EU and US; charged SBU officers deny it)",
+  "https://kyivindependent.com/the-rise-and-fall-of-ukraines-scam-call-center-industry/ (NABU: protection racket paid $7,000 a month per call centre)",
+  "https://en.wikipedia.org/wiki/Scam_call_centers_in_Ukraine (victims in at least 29 countries; Russia first target; Dnipro hub; law signed 16 Sep)",
+  "https://www.kyivpost.com/post/84682 (law, up to 12 years)",
+  "https://en.lb.ua/news/2026/12/24/55992_large_fraudulent_call_centres.html (police chief, 24 Dec)",
+  "Maths: 12bn / 60,000 = $200,000 a year; $1,000 x 12 = $12,000 a year",
+  "https://thepaypers.com/fraud-and-fincrime/news/lenders-reimburse-gbp-173-million-in-app-fraud-claims-under-new-regime (UK banks must reimburse transfer scams since Oct 2024; 88% of eligible claims paid)"
+ ],
+ "punch": [
+  {
+   "at": "upstairs",
+   "text": "FOLLOW IT"
+  },
+  {
+   "at": "Victory",
+   "text": "NOT YET"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Volodymyr Zelenskyy",
+   "type": "person",
+   "at": "Zelenskyy"
+  },
+  {
+   "q": "Lviv",
+   "type": "place",
+   "at": "Lviv"
+  },
+  {
+   "q": "call centre",
+   "type": "thing",
+   "at": "office"
+  },
+  {
+   "q": "Verkhovna Rada building",
+   "type": "gov",
+   "at": "law"
+  },
+  {
+   "q": "Bank of England",
+   "type": "place",
+   "at": "British"
+  }
+ ],
+ "yt_title": "Zelenskyy's other war: a $12bn scam with your number",
+ "caption": "Ukraine scam call centres reportedly make up to $12bn a year. Zelenskyy signed a law to stop them. Here's who keeps the money",
+ "description": "About 60,000 people reportedly work in Ukraine's scam call centres, and the person who rings you keeps very little of it.\nZelenskyy signed a tough law in September and police say the big centres are gone. I'm not convinced.\nShould banks refund every victim, or only the careful ones?",
+ "hashtags": [
+  "zelenskyy",
+  "ukraine",
+  "scamcalls",
+  "bankfraud",
+  "scam",
+  "kyiv",
+  "worldnews",
+  "breakingnews"
+ ]
+}
