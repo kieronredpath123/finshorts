@@ -1,0 +1,539 @@
+{
+ "id": "254497205c6f",
+ "source": "CNBC",
+ "headline": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+ "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+ "format": "newsglobe",
+ "opener": "statement",
+ "title_card": "Jensen Huang's old customer just got charged",
+ "hook_type": "contrarian",
+ "analysis_type": "myth",
+ "script": "Jensen Huang isn't charged. His old customer just was. Singapore has hit Megaspeed with two criminal charges over Nvidia-powered servers. And the bit that reaches your pension isn't the bit making headlines. There are five hundred and seventy-six servers in this case. Prosecutors value them at one hundred and sixty-two million dollars. So each box costs about two hundred and eighty thousand. That's house money, for one computer. Singapore alleges they were the proceeds of crime. Megaspeed denies wrongdoing. No other country has charged the company. You've probably heard the scandal part. Huang admitted an affair with a former Megaspeed executive. US officials reportedly suspect she's a Chinese spy. Beijing denies it. So it's easy to assume this case sinks Nvidia. I don't buy that. Nvidia hasn't been charged in Singapore. Any fine lands on Megaspeed, at up to double the servers' value. For a company worth trillions, that's a rounding error. The real danger sits in Washington. A tougher chip export bill is about to become law. Every courtroom headline makes strict enforcement easier to sell. Strict enforcement means fewer buyers. And if you have a workplace pension, you probably own some Nvidia. I think those rules cost you more than this trial ever will. If Nvidia's sales shrug them off by spring, I'm wrong. Should Nvidia answer for where its chips end up, or only the buyer?",
+ "intro": {
+  "top": "Jensen Huang",
+  "big": [
+   [
+    "$162M",
+    "red"
+   ],
+   [
+    "CHARGES",
+    "white"
+   ]
+  ],
+  "sub": "Nvidia's old customer is in the dock",
+  "face": "Jensen Huang",
+  "face_label": "Nvidia CEO"
+ },
+ "beats": [
+  {
+   "cam": [
+    110,
+    12,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "Singapore",
+     "fill": "red"
+    }
+   ],
+   "face": "Jensen Huang"
+  },
+  {
+   "at": "customer",
+   "cam": [
+    103.8,
+    2.5,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Singapore",
+     "fill": "red"
+    }
+   ],
+   "face": "Jensen Huang",
+   "pins": [
+    {
+     "ll": [
+      103.82,
+      1.35
+     ],
+     "label": "Megaspeed",
+     "sub": "Charged in Singapore",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "two",
+   "cam": [
+    103.8,
+    2.5,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Singapore",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "28 Dec 2026",
+    "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+    "logo": "Nvidia",
+    "label": "Megaspeed's chip supplier"
+   }
+  },
+  {
+   "at": "pension",
+   "cam": [
+    -2.5,
+    54,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "Your pension",
+     "sub": "Probably owns Nvidia",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "five",
+   "cam": [
+    103.8,
+    1.8,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Singapore",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "28 Dec 2026",
+    "headline": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+    "number": "576",
+    "number_sub": "Nvidia-powered servers",
+    "label": "Singapore case"
+   }
+  },
+  {
+   "at": "sixty-two",
+   "cam": [
+    103.8,
+    1.8,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Singapore",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "28 Dec 2026",
+    "headline": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+    "number": "$162m",
+    "number_sub": "alleged criminal proceeds",
+    "label": "Singapore case"
+   }
+  },
+  {
+   "at": "eighty",
+   "cam": [
+    104.5,
+    3,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Singapore",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "28 Dec 2026",
+    "headline": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+    "number": "$280K",
+    "number_sub": "per server, roughly",
+    "label": "$162m split 576 ways"
+   }
+  },
+  {
+   "at": "denies",
+   "cam": [
+    103.8,
+    2.5,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Singapore",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      103.82,
+      1.35
+     ],
+     "label": "Megaspeed",
+     "sub": "Denies wrongdoing",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "country",
+   "cam": [
+    106,
+    8,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Singapore",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "28 Dec 2026",
+    "headline": "Singapore charges Megaspeed over Nvidia chip transfers",
+    "logo": "Nvidia",
+    "label": "First criminal action"
+   }
+  },
+  {
+   "at": "Huang",
+   "cam": [
+    -119,
+    37.5,
+    6
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "28 Dec 2026",
+    "headline": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+    "photo": "Jensen Huang",
+    "label": "Nvidia CEO"
+   }
+  },
+  {
+   "at": "spy.",
+   "cam": [
+    110,
+    28,
+    2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "face": "Jensen Huang",
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Beijing",
+     "sub": "Denies the spy claim",
+     "side": "right"
+    },
+    {
+     "ll": [
+      103.82,
+      1.35
+     ],
+     "label": "Megaspeed",
+     "sub": "Singapore",
+     "side": "right"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      103.82,
+      1.35
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    }
+   ]
+  },
+  {
+   "at": "buy",
+   "cam": [
+    -119,
+    37.5,
+    3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Jensen Huang",
+   "view": "This case won't sink Nvidia."
+  },
+  {
+   "at": "fine",
+   "cam": [
+    103.8,
+    2.5,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Singapore",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      103.82,
+      1.35
+     ],
+     "label": "Megaspeed pays",
+     "sub": "Up to double, if convicted",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "Washington.",
+   "cam": [
+    -77,
+    38.9,
+    5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "28 Dec 2026",
+    "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "photo": "Donald Trump",
+    "label": "US president"
+   }
+  },
+  {
+   "at": "courtroom",
+   "cam": [
+    -160,
+    30,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -121.96,
+      37.37
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    }
+   ],
+   "view": "Tougher rules. Fewer buyers."
+  },
+  {
+   "at": "workplace",
+   "cam": [
+    -2.5,
+    54,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "Your pension",
+     "sub": "Holds Nvidia, probably",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -121.96,
+      37.37
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "cost",
+   "cam": [
+    -98,
+    39,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Jensen Huang",
+   "view": "The rules cost more than the trial."
+  },
+  {
+   "at": "Should",
+   "cam": [
+    -119,
+    37.5,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Jensen Huang",
+   "question": "Blame Nvidia, or only the buyer?"
+  }
+ ],
+ "figures_source": [
+  "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html (two charges; 576 servers, $161.84m; fine up to twice the proceeds; Jensen Huang acknowledged affair in November; Beijing denies spy claim)",
+  "https://qz.com/singapore-megaspeed-charges-nvidia-servers-122826 and other 28 Dec coverage (Nvidia not charged in Singapore; Megaspeed denies wrongdoing)",
+  "Simple maths: $161.84m / 576 = about $281,000 a server"
+ ],
+ "punch": [
+  {
+   "at": "house",
+   "text": "HOUSE MONEY"
+  },
+  {
+   "at": "trillions,",
+   "text": "ROUNDING ERROR"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Jensen Huang",
+   "type": "person",
+   "at": "Jensen"
+  },
+  {
+   "q": "Singapore skyline",
+   "type": "place",
+   "at": "Singapore"
+  },
+  {
+   "q": "Nvidia",
+   "type": "entity",
+   "at": "Nvidia-powered"
+  },
+  {
+   "q": "server rack data center",
+   "type": "thing",
+   "at": "servers"
+  },
+  {
+   "q": "Nvidia headquarters",
+   "type": "entity",
+   "at": "Nvidia"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Washington."
+  },
+  {
+   "q": "computer chip",
+   "type": "thing",
+   "at": "chip"
+  }
+ ],
+ "yt_title": "Jensen Huang's old customer just got charged",
+ "caption": "Nvidia Megaspeed charges: Singapore goes after Jensen Huang's old customer over $162m of servers. The trial isn't what worries me",
+ "description": "Singapore has charged Megaspeed, a former Nvidia customer, over 576 servers worth about $162m. Megaspeed denies wrongdoing and Nvidia hasn't been charged there.\nI think the new US export rules matter more for your pension than this case does.\nShould Nvidia answer for where its chips end up?",
+ "hashtags": [
+  "jensenhuang",
+  "nvidia",
+  "megaspeed",
+  "singapore",
+  "aichips",
+  "tech",
+  "worldnews",
+  "breakingnews"
+ ]
+}
