@@ -7607,8 +7607,19 @@
       "youtube"
     ],
     "request_id": "c1b7b27f1ecf4fad85437065b38e7907",
-    "status": "scheduled",
-    "results": []
+    "status": "failed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": false,
+        "platform_post_id": null,
+        "post_url": null,
+        "error_message": "YouTube's daily upload limit for Upload-Post's Google Cloud project has been reached. It's a temporary YouTube limit on our side, not a limit of your channel or account. It resets at midnight Pacific Time (2026-12-29 08:00 UTC). All Upload-Post customers share it and raising it depends on YouTube: we are already asking them. Details: https://docs.upload-post.com/guides/youtube-upload-limit - Retrying before then fails again: send the post again after that time. Learn more: https://docs.upload-post.com/resources/common-errors.",
+        "error_code": "youtube_project_daily_upload_limit",
+        "upload_at": "2026-12-28T22:06:01.201Z"
+      }
+    ],
+    "checked_at": "2026-12-28T22:53:35+00:00"
   },
   "254497205c6f": {
     "at": "2026-12-28T22:30:27+00:00",
