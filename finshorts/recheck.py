@@ -128,7 +128,11 @@ def check(channel_name, now=None):
                 print(f"  {vid}: status HTTP {code}")
                 continue
             if body.get("status") not in ("completed", "failed"):
-                continue  # not published yet
+                # not finished yet: say what each platform has reported so far (codes only, Actions logs are public)
+                parts = [f"{x.get('platform')}: success={x.get('success')} code={x.get('error_code')} "
+                         f"retry_at={x.get('retry_at') or x.get('retried_in')}" for x in body.get("results") or []]
+                print(f"  {vid}: Upload-Post status {body.get('status')} ({'; '.join(parts) or 'no results yet'})")
+                continue
             raw = body.get("results", [])
             if body.get("retries") or any(x.get("retry_at") or x.get("retried_in") for x in raw if not x.get("success")):
                 print(f"  {vid}: Upload-Post is retrying this one itself, leaving it alone")
