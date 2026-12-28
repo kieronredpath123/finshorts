@@ -29,7 +29,7 @@ Week 21-27 Dec: YouTube avg 513 vs 251 per video at ~2 days, subs +16 (62). TikT
 ## Experiments this week
 - YouTube "famous leader + just happened": judge Mon 4 Jan on avg views at ~2 days vs 513.
 - TikTok-only slot picks: median 77 (n=13) vs 210 for shared videos (n=24); level the week before. Judge Mon 4 Jan.
-- TikTok volume: schedule still 6 a day; 5 a day awaits Kieron. Follow `run.py plan`.
+- TikTok volume: 4 a day (12, 17, 20, 23) since 28 Dec, Kieron's choice. Judge on median For You views (84 at ~5 a day).
   Never add hand-made TikToks on top of the scheduled slots.
 - Sunday week in review: 231 and 230 on YouTube; judge after the third (3 Jan). Vary the face and angle from Putin/missiles.
 - Every video is newsglobe (Kieron); split screen, explainer, whiteboard and ASMR are STOPPED.
