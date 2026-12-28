@@ -1,37 +1,35 @@
-# Strategy notes (rewritten 21 Dec 2026 from the 19 Dec 20:14 UTC data; next rewrite Monday 28 Dec)
-Week 14-20 Dec: YouTube avg 251 vs 340 per video (-26%), subs +2. TikTok median 109 vs 194; For You views per video fell to a third.
+# Strategy notes (rewritten 28 Dec 2026 from the 27 Dec 21:20 UTC data; next rewrite Monday 4 Jan)
+Week 21-27 Dec: YouTube avg 513 vs 251 per video at ~2 days, subs +16 (62). TikTok median 164 vs 109, nothing over 500.
 
 ## YouTube slots: lean into
-- FIRST CHOICE: a mega name in a political or war fight with a money angle, when a real candidate carries it.
-  Best this week: Trump Epstein veto 1,076, Trump tells Zelensky to step down 791, Putin ceasefire 616.
-- War/geopolitics averaged 262 (n=22) vs 100 for business/tech (n=11); 4 weeks running the gap is ~2.5x.
-- Putin-led 349 avg (n=4), Trump-led 429 avg (n=7, but median 238: the drama stories win, oil/Iran updates 86-210).
-  Trump anchor rules unchanged (about 1 in 3, never two in a row, max 3 in any 8, neutral, about money).
+- FIRST CHOICE: a leader everyone knows + one concrete thing that just happened (missile, warship, border, refusal),
+  with a money angle. Best: Putin/Ukraine missile 1,190, Trump-Israel money 1,030, Finland shootdown 1,013, Rubio-Cuba 1,000.
+- Putin-titled 537 avg (n=12), Trump-titled 453 avg (n=15). Trump anchor rules unchanged
+  (about 1 in 3, never two in a row, max 3 in any 8, neutral, about money).
+- Contrarian hooks 627 avg (n=6), consequence 519 (n=11), name_number 315 (n=7). Keep rotating.
 - yt_title = mega name first + what happened + the fight or consequence.
 
 ## YouTube slots: avoid
-- ANY business/tech story without a head of state in the fight: SpaceX kids' shares 44, Bezos shareholder 43,
-  Tesla Europe vote 50, Zuckerberg/Anthropic 58, Thiel estate 63. Send those to TikTok-only slots or skip.
-- Nvidia/Jensen Huang: still off (Nvidia halved 52, Lutnick chips 51 this week; the ban was broken twice).
-- Second-tier faces: Takaichi 137, Kim summit 71, Lutnick 51, Burnham 59. Skip unless a mega name leads.
-- Iran/oil incremental updates (tankers 210, Iran offensive 195, Hormuz 86): only with a new big turn.
+- ANY business/tech story without a head of state in the fight (100 avg last week; dropping them came with a doubled average).
+- Nvidia/Jensen Huang: still off YouTube (52 and 51 the last two times).
+- Famous but no live power fight: King Charles on AI 98, Sheikh Hasina 105, Abramovich 12, Xi metals ban 198.
+- Second-tier faces (Takaichi 137, Lutnick 51, Burnham 59 the week before) unless a mega name leads.
 - Repeats: a second video on a posted story, or a topic rerun within 2 weeks.
 
 ## TikTok: lean into
-- Keep search captions (SCRIPT_GUIDE): median search share 47% (was 12%), the only steady TikTok traffic now.
-- Best this week: Putin ceasefire 360, Bukele vs Haiti gangs 358 (19s watch, +1 follower), Nvidia halved 274.
-  Country + army/gangs/attack/ceasefire still beats money mechanics.
-- Most dramatic fact first, a number by second 3; 2-second hold is ~50-65% and not the problem this week.
+- TikTok-only slots (17, 23): a very famous face + a threat to ordinary people. King Charles on AI 489,
+  Altman on AI 323, Hasina 309, Finland shootdown 357. (Leads from single videos, not proven.)
+- Keep search captions (SCRIPT_GUIDE): median search share 34%, still the main traffic on videos For You skips.
+- Most dramatic fact first, a number by second 3: only 40% still watching at second 3 (was 46%).
 
 ## TikTok: avoid
-- Second-tier or unknown faces: Daniela Amodei 3, Meg O'Neill/BP 24, Google schools fine 26, Lutnick 15.
-- Stories about TikTok itself (EU TikTok fine 10) and abstract policy (Modi EU deal 21, Takaichi 4).
-- Rich-family/wealth stories did ~110 (Buffett kids, Thiel estate): low priority.
+- Dry war-supply and official-body stories: HMRC hack 3, Patriot shortage 8, Xi engine rules 12.
+- Slow trade or legal process: Xi 6 more months 8, ocean-floor mining 11, trade-war law 16.
 
 ## Experiments this week
-- YouTube zero business/tech: judge Mon 28 Dec on avg views per video vs 251.
-- TikTok volume: 6-7 a day coincided with For You collapse (median 56 vs 175). Kieron to decide 5 (PR #51) or 4.
-  Never add hand-made TikToks on top of the scheduled slots. Judge on median For You views.
-- 40s vs 60s+ test ended 19 Dec (medians level 193 vs 192); follow `run.py plan` until Kieron chooses.
-- Sunday week in review: judge after 3 (2 posted; week 3 held while Actions are down).
+- YouTube "famous leader + just happened": judge Mon 4 Jan on avg views at ~2 days vs 513.
+- TikTok-only slot picks: median 77 (n=13) vs 210 for shared videos (n=24); level the week before. Judge Mon 4 Jan.
+- TikTok volume: schedule still 6 a day; 5 a day awaits Kieron. Follow `run.py plan`.
+  Never add hand-made TikToks on top of the scheduled slots.
+- Sunday week in review: 231 and 230 on YouTube; judge after the third (3 Jan). Vary the face and angle from Putin/missiles.
 - Every video is newsglobe (Kieron); split screen, explainer, whiteboard and ASMR are STOPPED.
