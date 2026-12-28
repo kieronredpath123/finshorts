@@ -1,0 +1,570 @@
+{
+ "id": "b6a0d45a729f",
+ "source": "BBC",
+ "headline": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+ "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+ "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
+ "format": "newsglobe",
+ "title_card": "Why should Putin fear Ukraine's factories?",
+ "hook_type": "contrarian",
+ "analysis_type": "ripple",
+ "script": "Vladimir Putin should fear the factory, not the missile. Ukraine just showed him why, and part of the bill is yours. On Sunday, Volodymyr Zelenskyy said Ukraine had hit a plant inside Russia. Every weapon was Ukrainian. No American missiles. No British ones. He calls it a first. The target sits in Karachev, about seventy-five miles from the border. It reportedly makes electronics for Russia's Iskander and Kinzhal missiles. Those are the ones Moscow fires at Ukrainian cities. The local governor says three men were hurt. He didn't mention the plant. Satellite analysts spotted one damaged building there. So this was no knockout. The ripples matter more. Start with permission. Western missiles came with limits on where they could land. Homemade ones don't. Next, targets. Kyiv can choose the next plant, depot or refinery alone. Then it reaches you. If refineries get hit, diesel tightens and lorries cost more to run. That lands in your food shop. Your taxes are in this too, because Britain helps fund Ukraine's defence. Last week I bet on more launches by spring. It took days. Here's a bolder call. I think Putin drags more air defence back home by March. That leaves something else exposed. If Ukraine's launches dry up, I'm wrong. They might, because nobody outside knows how many it can build. Would you rather fund Ukraine's factories, or send finished missiles?",
+ "intro": {
+  "top": "Vladimir Putin",
+  "big": [
+   [
+    "HIT",
+    "red"
+   ],
+   [
+    "AT HOME",
+    "white"
+   ]
+  ],
+  "sub": "With Ukraine's own missiles",
+  "face": "Vladimir Putin",
+  "face_label": "Russia's president"
+ },
+ "beats": [
+  {
+   "cam": [
+    40,
+    54,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "showed",
+   "cam": [
+    34,
+    52,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "face": "Vladimir Putin",
+   "arcs": [
+    {
+     "from": [
+      30.52,
+      50.45
+     ],
+     "to": [
+      35.0,
+      53.12
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Sunday,",
+   "cam": [
+    33,
+    51.5,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "27 Dec 2026",
+    "headline": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+    "photo": "Volodymyr Zelenskyy",
+    "label": "Ukraine's president"
+   }
+  },
+  {
+   "at": "weapon",
+   "cam": [
+    33,
+    51.5,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "card": {
+    "source": "Kyiv Post",
+    "date": "27 Dec 2026",
+    "headline": "Zelensky: Ukraine Uses 4 Homegrown Missile Types in First Strike on Russian Military Plant",
+    "number": "4 TYPES",
+    "number_sub": "all built in Ukraine",
+    "label": "No Western missiles"
+   }
+  },
+  {
+   "at": "Karachev,",
+   "cam": [
+    34.2,
+    52.6,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      35.0,
+      53.12
+     ],
+     "label": "Karachev",
+     "sub": "Missile parts plant",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "electronics",
+   "cam": [
+    34.2,
+    52.6,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "card": {
+    "source": "Defence Blog",
+    "date": "27 Dec 2026",
+    "headline": "Ukraine says its own ballistic missiles hit plant in Russia",
+    "number": "PARTS",
+    "number_sub": "for Iskander and Kinzhal",
+    "label": "Elektrodetal plant"
+   }
+  },
+  {
+   "at": "Moscow",
+   "cam": [
+    34,
+    53,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ]
+  },
+  {
+   "at": "governor",
+   "cam": [
+    34.2,
+    52.8,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "card": {
+    "source": "Militarnyi",
+    "date": "28 Dec 2026",
+    "headline": "At Least One Missile Strikes Elektroda Factory in Karachev",
+    "number": "ONE",
+    "number_sub": "damaged building spotted",
+    "label": "No knockout"
+   }
+  },
+  {
+   "at": "knockout.",
+   "cam": [
+    36,
+    53,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "face": "Vladimir Putin",
+   "view": "One factory hit. Three ripples."
+  },
+  {
+   "at": "permission.",
+   "cam": [
+    -30,
+    50,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    },
+    {
+     "from": [
+      -0.12,
+      51.5
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "view": "Homemade missiles need no permission."
+  },
+  {
+   "at": "targets.",
+   "cam": [
+    40,
+    53,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "Picks the next target",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      30.52,
+      50.45
+     ],
+     "to": [
+      35.0,
+      53.12
+     ]
+    }
+   ]
+  },
+  {
+   "at": "reaches",
+   "cam": [
+    -2,
+    54,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Refinery hit. Dearer diesel. Dearer food."
+  },
+  {
+   "at": "taxes",
+   "cam": [
+    14,
+    52,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.12,
+      51.5
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "view": "Your taxes are already in this."
+  },
+  {
+   "at": "bet",
+   "cam": [
+    31,
+    49.5,
+    4.4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "view": "I said spring. It took days."
+  },
+  {
+   "at": "bolder",
+   "cam": [
+    42,
+    54,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Moscow",
+     "sub": "Air defence comes home?",
+     "side": "left"
+    }
+   ],
+   "view": "By March, Putin guards his own factories."
+  },
+  {
+   "at": "dry",
+   "cam": [
+    31,
+    49.5,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "card": {
+    "source": "CNN",
+    "date": "27 Dec 2026",
+    "headline": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says",
+    "number": "HOW MANY?",
+    "number_sub": "output still unknown",
+    "label": "The big unknown"
+   }
+  },
+  {
+   "at": "rather",
+   "cam": [
+    36,
+    52,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "face": "Vladimir Putin",
+   "question": "Fund factories, or send missiles?"
+  }
+ ],
+ "photos": {
+  "Volodymyr Zelenskyy": [
+   "Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg"
+  ]
+ },
+ "extra_headlines": [
+  "Zelensky: Ukraine Uses 4 Homegrown Missile Types in First Strike on Russian Military Plant",
+  "Ukraine says its own ballistic missiles hit plant in Russia",
+  "At Least One Missile Strikes Elektroda Factory in Karachev",
+  "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says"
+ ],
+ "figures_source": [
+  "https://www.kyivpost.com/post/94061 (FP-5, Neptune, Sapsan and FP-7 used)",
+  "https://defence-blog.com/ukraine-says-its-own-ballistic-missiles-hit-plant-in-russia/",
+  "https://militarnyi.com/en/news/at-least-one-missile-strikes-elektroda-factory-in-karachev/ (satellite analysts: one production building damaged)",
+  "https://wsvn.com/news/us-world/ukraine-strikes-russia-ballistic-missile/ (CNN: three men injured, governor didn't mention the plant, output unclear)",
+  "https://www.spokesman.com/stories/2026/dec/27/ukraine-strikes-russia-using-only-domestic-missile/ (USA Today: Elektrodetal makes electronics for Kinzhal and Iskander)"
+ ],
+ "visuals": [
+  {
+   "q": "Vladimir Putin",
+   "type": "person",
+   "at": "Vladimir"
+  },
+  {
+   "q": "Volodymyr Zelenskyy",
+   "type": "person",
+   "at": "Volodymyr"
+  },
+  {
+   "q": "Kyiv skyline",
+   "type": "place",
+   "at": "Kyiv"
+  },
+  {
+   "q": "oil refinery",
+   "type": "thing",
+   "at": "refinery"
+  },
+  {
+   "q": "diesel fuel pump",
+   "type": "thing",
+   "at": "diesel"
+  },
+  {
+   "q": "Moscow Kremlin",
+   "type": "place",
+   "at": "home"
+  }
+ ],
+ "yt_title": "Putin's missile parts plant hit by Ukraine's own missiles",
+ "caption": "Ukraine missile strike on Russia used only its own weapons, says Zelenskyy. Why that worries Putin, and how it could reach your food shop.",
+ "description": "Zelenskyy says Ukraine hit a missile parts plant in Russia without a single Western missile.\nThe damage looks limited so far. I think who gets to pick the next target matters more, especially if it's a refinery.\nWould you rather pay for Ukraine's factories or send finished missiles?",
+ "hashtags": [
+  "putin",
+  "ukraine",
+  "zelenskyy",
+  "russia",
+  "missiles",
+  "diesel",
+  "worldnews",
+  "breakingnews"
+ ]
+}
