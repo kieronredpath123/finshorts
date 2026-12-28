@@ -1,0 +1,695 @@
+{
+ "id": "fe683f71edd2",
+ "source": "FT",
+ "headline": "Putin admits Russian missile strayed into Finnish airspace",
+ "summary": "Projectile supposedly bound for Ukraine entered deep into Finland and Nato territory on December 23",
+ "url": "https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "title_card": "Why did Putin just admit his missile flew into NATO?",
+ "hook_type": "name_number",
+ "analysis_type": "history",
+ "script": "Vladimir Putin just admitted it. The missile was his. Moscow has done this to Finland before, and last time, it paid the bill. On Monday, Putin rang Finland's president, Alexander Stubb. He blamed a technical malfunction. His cruise missile had flown into NATO airspace five days earlier. Finnish jets shot it down over a forest. Putin says the order went out to destroy it first. His military ran out of time. Now rewind forty-two years, to the same date. December twenty-eighth, nineteen eighty-four. A Soviet missile strayed off a drill and fell into Lake Inari. That's Finland too. It carried no explosives. The Soviets covered the search costs. Locals sold missile doughnuts. This one had a live warhead. So why confess? I think it's the cheap option. A mistake costs Putin far less than NATO calling it an attack. It suits your pension too, because markets fear a mystery more than an accident. But sorry doesn't guard a border. Finland's runs over thirteen hundred kilometres. Watching it takes jets, radar and interceptors. NATO countries buy those with tax, and that includes yours. My prediction? By March, NATO sends more air defence to that border, and Russia pays for none of it. If Moscow posts a cheque, I was wrong. Back then, the Kremlin paid. This time, I reckon you do. Would you accept Putin's explanation, or send him the invoice?",
+ "intro": {
+  "top": "Vladimir Putin",
+  "big": [
+   [
+    "HE",
+    "white"
+   ],
+   [
+    "ADMITS IT",
+    "red"
+   ]
+  ],
+  "sub": "His missile flew into NATO",
+  "face": "Vladimir Putin",
+  "face_label": "Russia's president"
+ },
+ "beats": [
+  {
+   "cam": [
+    32,
+    61,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "missile",
+   "cam": [
+    28,
+    63,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "arcs": [
+    {
+     "from": [
+      31.5,
+      61.0
+     ],
+     "to": [
+      25.9,
+      63.6
+     ],
+     "missile": true
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      25.9,
+      63.6
+     ],
+     "label": "Shot down here",
+     "sub": "Pyhäjärvi, Finland",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "before,",
+   "cam": [
+    30,
+    64,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "view": "Last time, Moscow paid."
+  },
+  {
+   "at": "Monday,",
+   "cam": [
+    31,
+    58.5,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      24.94,
+      60.17
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "28 Dec 2026",
+    "headline": "Putin admits Russian missile strayed into Finnish airspace",
+    "photo": "Alexander Stubb",
+    "label": "Finland's president"
+   }
+  },
+  {
+   "at": "technical",
+   "cam": [
+    31,
+    58.5,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "card": {
+    "source": "Euronews",
+    "date": "28 Dec 2026",
+    "headline": "Putin blames Finland missile incursion on 'technical malfunction,' Finnish president says",
+    "number": "A FAULT",
+    "number_sub": "Putin's explanation",
+    "label": "Kh-101 cruise missile"
+   }
+  },
+  {
+   "at": "jets",
+   "cam": [
+    26,
+    63.5,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      25.9,
+      63.6
+     ],
+     "label": "Pyhäjärvi",
+     "sub": "Finnish jets fired here",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "order",
+   "cam": [
+    30.5,
+    61.3,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      31.5,
+      60.9
+     ],
+     "label": "Lake Ladoga",
+     "sub": "Russia ran out of time"
+    }
+   ],
+   "card": {
+    "source": "AP",
+    "date": "28 Dec 2026",
+    "headline": "Putin admits Russian missile crossed into Finland last week, says it was an 'unintentional' incident",
+    "number": "TOO LATE",
+    "number_sub": "to stop its own missile",
+    "label": "Putin's account"
+   }
+  },
+  {
+   "at": "rewind",
+   "cam": [
+    29,
+    67.5,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    }
+   ],
+   "view": "Same date. 1984."
+  },
+  {
+   "at": "Soviet",
+   "cam": [
+    28,
+    68.8,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      27.8,
+      69.0
+     ],
+     "label": "Lake Inari",
+     "sub": "28 December 1984",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      36,
+      71
+     ],
+     "to": [
+      27.8,
+      69.0
+     ],
+     "missile": true
+    }
+   ]
+  },
+  {
+   "at": "explosives.",
+   "cam": [
+    28,
+    68.8,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "card": {
+    "source": "The Barents Observer",
+    "date": "Jan 2019",
+    "headline": "The story about how a Soviet missile strayed into Lake Inari, Finland, in 1984, causing a media circus",
+    "number": "1984",
+    "number_sub": "Moscow paid for the search",
+    "label": "No explosives on board"
+   }
+  },
+  {
+   "at": "warhead.",
+   "cam": [
+    27,
+    63.5,
+    4.4
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "card": {
+    "source": "Kyiv Independent",
+    "date": "28 Dec 2026",
+    "headline": "Putin tells Finnish president Russian missile entered its airspace by mistake",
+    "number": "LIVE",
+    "number_sub": "high-explosive warhead",
+    "label": "The big difference"
+   }
+  },
+  {
+   "at": "confess?",
+   "cam": [
+    36,
+    58,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Moscow",
+     "sub": "Why own up now?"
+    }
+   ],
+   "view": "A mistake is cheaper than an attack."
+  },
+  {
+   "at": "pension",
+   "cam": [
+    -1,
+    53,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Markets fear mystery more than mistakes."
+  },
+  {
+   "at": "border.",
+   "cam": [
+    30,
+    64.5,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.0,
+      63.7
+     ],
+     "label": "1,340 km",
+     "sub": "Finland's border with Russia"
+    }
+   ]
+  },
+  {
+   "at": "tax,",
+   "cam": [
+    13,
+    55,
+    2.5
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Norway",
+     "fill": "blue"
+    },
+    {
+     "name": "Estonia",
+     "fill": "blue"
+    },
+    {
+     "name": "Latvia",
+     "fill": "blue"
+    },
+    {
+     "name": "Lithuania",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Denmark",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    }
+   ],
+   "view": "Jets. Radar. Interceptors. Your tax."
+  },
+  {
+   "at": "March,",
+   "cam": [
+    24,
+    61,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Sweden",
+     "fill": "blue"
+    },
+    {
+     "name": "Norway",
+     "fill": "blue"
+    },
+    {
+     "name": "Estonia",
+     "fill": "blue"
+    },
+    {
+     "name": "Latvia",
+     "fill": "blue"
+    },
+    {
+     "name": "Lithuania",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "blue"
+    },
+    {
+     "name": "Denmark",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    }
+   ],
+   "view": "By March: more defence, no Russian cheque."
+  },
+  {
+   "at": "Kremlin",
+   "cam": [
+    36,
+    58,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "view": "1984: they paid. 2026: you do."
+  },
+  {
+   "at": "accept",
+   "cam": [
+    32,
+    61,
+    2.3
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "face": "Vladimir Putin",
+   "question": "Believe Putin, or bill him?"
+  }
+ ],
+ "photos": {
+  "Vladimir Putin": [
+   "Vladimir Putin 17-11-2021 (cropped).jpg",
+   "Vladimir Putin (2020-02-20).jpg"
+  ],
+  "Alexander Stubb": [
+   "Finnish President Alexander Stubb arrives to the South Portico of the White House for a meeting with President Donald Trump (cropped 2).jpg"
+  ]
+ },
+ "extra_headlines": [
+  "Putin tells Finnish president Russian missile entered its airspace by mistake",
+  "Putin blames Finland missile incursion on 'technical malfunction,' Finnish president says",
+  "Putin admits Russian missile crossed into Finland last week, says it was an 'unintentional' incident",
+  "The story about how a Soviet missile strayed into Lake Inari, Finland, in 1984, causing a media circus"
+ ],
+ "figures_source": [
+  "https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/ (28 Dec call, high-explosive warhead, 1,340 km border)",
+  "https://www.euronews.com/2026/12/28/putin-blames-finland-missile-incursion-on-technical-malfunction-finnish-president-says (Pyhäjärvi, Kh-101)",
+  "https://www.yahoo.com/news/world/articles/putin-confirms-russian-missile-crossed-170426118.html (AP: order to shoot it down, no time to act, forest)",
+  "https://thebarentsobserver.com/en/life-and-public/2019/01/story-about-how-soviet-missile-strayed-lake-inari-finland-1984-causing-media (28 Dec 1984, no explosives, Soviets paid search costs, missile doughnuts)"
+ ],
+ "visuals": [
+  {
+   "q": "Vladimir Putin",
+   "type": "person",
+   "at": "Vladimir"
+  },
+  {
+   "q": "Alexander Stubb",
+   "type": "person",
+   "at": "Alexander"
+  },
+  {
+   "q": "Finnish Air Force F/A-18 Hornet",
+   "type": "thing",
+   "at": "jets"
+  },
+  {
+   "q": "Lake Inari",
+   "type": "place",
+   "at": "Inari."
+  },
+  {
+   "q": "Moscow Kremlin",
+   "type": "place",
+   "at": "confess?"
+  },
+  {
+   "q": "air defence radar",
+   "type": "thing",
+   "at": "radar"
+  },
+  {
+   "q": "Kremlin",
+   "type": "place",
+   "at": "Kremlin"
+  }
+ ],
+ "yt_title": "Putin admits it: his missile flew into NATO",
+ "caption": "Putin admits Russian missile entered Finland. Moscow did the same in 1984 and paid for the search. This time I think the bill is yours.",
+ "description": "Putin rang Finland's president and said the missile shot down last week was Russian, blaming a technical fault.\nWeirdly, a Soviet missile landed in a Finnish lake on the same date in 1984, and Moscow paid for the search.\nDo you believe him this time, or should he get the bill?",
+ "hashtags": [
+  "putin",
+  "finland",
+  "nato",
+  "russia",
+  "missile",
+  "ukraine",
+  "worldnews",
+  "breakingnews"
+ ]
+}
