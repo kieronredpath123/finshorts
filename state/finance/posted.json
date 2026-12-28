@@ -7568,5 +7568,25 @@
         "upload_at": "2026-12-28T14:12:53.409Z"
       }
     ]
+  },
+  "b6a0d45a729f": {
+    "at": "2026-12-28T17:37:44+00:00",
+    "visibility": "public",
+    "platforms": [
+      "youtube"
+    ],
+    "request_id": "de0f4a40e50e484c8a8fc40ea6000dcf",
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "DSI1W_Q2SjY",
+        "post_url": "https://www.youtube.com/watch?v=DSI1W_Q2SjY",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-28T17:37:39.575Z"
+      }
+    ]
   }
 }
