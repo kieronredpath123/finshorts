@@ -7477,5 +7477,35 @@
     "request_id": "efbe31b6677842d8a200bb40e66a74b9",
     "status": "scheduled",
     "results": []
+  },
+  "9c96e181c491": {
+    "at": "2026-12-28T11:37:56+00:00",
+    "visibility": "public",
+    "platforms": [
+      "youtube",
+      "tiktok"
+    ],
+    "request_id": "08ce02c1550f4d4c9cea9ab9b59263b0",
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "Dr-hk8baev0",
+        "post_url": "https://www.youtube.com/watch?v=Dr-hk8baev0",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-28T11:36:28.466Z"
+      },
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7724317412312567079",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7724317412312567079",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-28T11:37:49.359Z"
+      }
+    ]
   }
 }
