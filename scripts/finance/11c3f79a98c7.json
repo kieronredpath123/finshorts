@@ -1,0 +1,636 @@
+{
+ "id": "11c3f79a98c7",
+ "source": "CNBC",
+ "headline": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+ "summary": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
+ "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+ "format": "newsglobe",
+ "title_card": "Who pays if Trump doubles his car tax on Friday?",
+ "hook_type": "consequence",
+ "analysis_type": "scale",
+ "script": "Donald Trump could double his car tax on New Year's Day. And the biggest losers might not even be Canadian. The target is cars and parts built in Canada. Right now they're taxed at twenty-five percent. His deadline takes that to fifty. He set it in August, after trade talks collapsed. He still hadn't signed it on Monday. So who actually builds cars up there? Mostly Japan. Toyota and Honda made one point two three million last year, about three in four. A Honda executive said fifty percent would be catastrophic. Now put that on a driveway. Picture thirty thousand dollars of taxable car. Today's bill is seven and a half thousand. On Friday, it could be fifteen. That's a decent used car, handed to customs. The buyer pays, or the shareholders do. If your pension tracks global shares, you're a shareholder. Parts can cross the border several times before a car is finished. Mark Carney has promised to match it, dollar for dollar. We've seen Trump blink. In February twenty twenty-five, he paused his Canada tariffs last minute. The car tax still landed that April. His own ambassador says this one could be delayed too. I think Friday slips, but the threat doesn't. A signed order by the weekend proves me wrong. If you ran Toyota, would you move the factory to America, or wait Trump out?",
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "50%",
+    "red"
+   ],
+   [
+    "CAR TAX",
+    "white"
+   ]
+  ],
+  "sub": "Canada's New Year deadline",
+  "face": "Donald Trump",
+  "face_label": "US president"
+ },
+ "beats": [
+  {
+   "cam": [
+    -90,
+    45,
+    1.9
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Donald Trump",
+   "flags": [
+    "us"
+   ]
+  },
+  {
+   "at": "Canadian.",
+   "cam": [
+    -95,
+    54,
+    2.1
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "face": "Donald Trump",
+   "flags": [
+    "us"
+   ]
+  },
+  {
+   "at": "target",
+   "cam": [
+    -81,
+    44.5,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "face": "Donald Trump",
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -80.3,
+      43.4
+     ],
+     "label": "Toyota plant",
+     "sub": "Cambridge, Ontario",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -79.87,
+      44.15
+     ],
+     "label": "Honda plant",
+     "sub": "Alliston, Ontario",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "twenty-five",
+   "cam": [
+    -81,
+    44.5,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "face": "Donald Trump",
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "28 Dec 2026",
+    "headline": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+    "number": "50%",
+    "number_sub": "up from 25% today",
+    "label": "Deadline: 1 January"
+   }
+  },
+  {
+   "at": "August,",
+   "cam": [
+    -77,
+    41.5,
+    4.6
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "face": "Donald Trump",
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "Trade talks collapsed",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -75.7,
+      45.42
+     ]
+    }
+   ],
+   "card": {
+    "source": "Euronews",
+    "date": "24 Aug 2026",
+    "headline": "Trump threatens to double tariffs on Canadian vehicles to 50% after trade talks collapse",
+    "photo": "Donald Trump",
+    "label": "US president"
+   }
+  },
+  {
+   "at": "Japan.",
+   "cam": [
+    138,
+    37,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    }
+   ],
+   "flags": [
+    "jp"
+   ],
+   "pins": [
+    {
+     "ll": [
+      139.7,
+      35.7
+     ],
+     "label": "Honda HQ",
+     "sub": "Tokyo",
+     "side": "right"
+    },
+    {
+     "ll": [
+      137.15,
+      35.05
+     ],
+     "label": "Toyota HQ",
+     "sub": "Toyota City",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "one",
+   "cam": [
+    -165,
+    48,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "flag:jp"
+    },
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "jp"
+   ],
+   "arcs": [
+    {
+     "from": [
+      139.7,
+      35.7
+     ],
+     "to": [
+      -80.3,
+      43.4
+     ]
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "28 Dec 2026",
+    "headline": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+    "number": "1.23M",
+    "number_sub": "cars Toyota + Honda built in Canada",
+    "label": "Last year"
+   }
+  },
+  {
+   "at": "Honda",
+   "cam": [
+    -79.9,
+    44.1,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "jp"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -79.87,
+      44.15
+     ],
+     "label": "Honda plant",
+     "sub": "Alliston, Ontario",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "28 Dec 2026",
+    "headline": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+    "logo": "Honda",
+    "label": "\"Would be catastrophic\""
+   }
+  },
+  {
+   "at": "driveway.",
+   "cam": [
+    -96,
+    39,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "$30,000 of car. Who pays the tax?"
+  },
+  {
+   "at": "seven",
+   "cam": [
+    -83,
+    42.6,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -83.05,
+      42.33
+     ],
+     "label": "Detroit crossing",
+     "sub": "Tax today: $7,500",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "fifteen.",
+   "cam": [
+    -83,
+    42.6,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -83.05,
+      42.33
+     ],
+     "label": "Detroit crossing",
+     "sub": "From Friday? $15,000",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "pension",
+   "cam": [
+    -2,
+    54,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Your pension may own the carmakers."
+  },
+  {
+   "at": "Parts",
+   "cam": [
+    -81.5,
+    42.9,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -83.05,
+      42.33
+     ],
+     "label": "Detroit",
+     "sub": "US side",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -80.3,
+      43.4
+     ],
+     "label": "Ontario",
+     "sub": "Canadian side",
+     "side": "right"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -83.05,
+      42.33
+     ],
+     "to": [
+      -80.3,
+      43.4
+     ]
+    },
+    {
+     "from": [
+      -80.3,
+      43.4
+     ],
+     "to": [
+      -83.05,
+      42.33
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Mark",
+   "cam": [
+    -76,
+    45,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -75.7,
+      45.42
+     ],
+     "label": "Ottawa",
+     "sub": "\"Dollar for dollar\"",
+     "side": "right"
+    }
+   ],
+   "card": {
+    "source": "Euronews",
+    "date": "24 Aug 2026",
+    "headline": "Trump threatens to double tariffs on Canadian vehicles to 50% after trade talks collapse",
+    "photo": "Mark Carney",
+    "label": "Canada's prime minister"
+   }
+  },
+  {
+   "at": "February",
+   "cam": [
+    -77,
+    41,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "face": "Donald Trump",
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "White House",
+     "sub": "Feb 2025: paused",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "think",
+   "cam": [
+    -92,
+    46,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "face": "Donald Trump",
+   "flags": [
+    "us"
+   ],
+   "view": "Friday slips. The threat doesn't."
+  },
+  {
+   "at": "Toyota,",
+   "cam": [
+    -88,
+    44,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Donald Trump",
+   "flags": [
+    "us",
+    "jp"
+   ],
+   "question": "Move to America, or wait Trump out?"
+  }
+ ],
+ "extra_headlines": [
+  "Trump threatens to double tariffs on Canadian vehicles to 50% after trade talks collapse"
+ ],
+ "figures_source": [
+  "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html (25% now, 50% threatened from 1 Jan, no order yet, Toyota + Honda 1.23m vehicles = 76.5% of Canadian output, Honda 'catastrophic', ambassador Hoekstra on delay)",
+  "https://euronews.com/2026/08/24/us-to-double-tariffs-on-canadian-vehicles-after-trade-talks-break-down-trump-says (talks collapse, Carney 'dollar for dollar')",
+  "Simple maths: 25% and 50% of an illustrative $30,000 taxable value = $7,500 and $15,000"
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "Toyota",
+   "type": "entity",
+   "at": "Toyota"
+  },
+  {
+   "q": "Honda",
+   "type": "entity",
+   "at": "Honda"
+  },
+  {
+   "q": "Mark Carney",
+   "type": "person",
+   "at": "Mark"
+  }
+ ],
+ "yt_title": "Trump could double the tax on Canadian cars this Friday",
+ "caption": "Trump Canada car tariffs could jump to 50% on January 1. Toyota and Honda have the most to lose, and drivers could end up paying.",
+ "description": "Trump's deadline to take the tax on Canadian-built cars from 25% to 50% is New Year's Day, and nobody seems sure he'll go through with it.\nMost cars made in Canada are actually Toyotas and Hondas, which makes this a strange fight.\nIf you were running Toyota, would you move the factory or wait him out?",
+ "hashtags": [
+  "trump",
+  "canada",
+  "tariffs",
+  "toyota",
+  "honda",
+  "markcarney",
+  "cars",
+  "worldnews"
+ ]
+}
