@@ -1,1 +1,518 @@
-{"slot_date": "2026-12-28", "slot": 15}
+{
+ "id": "cubastrike28",
+ "source": "FT",
+ "headline": "Cuba says US attack ‘violates’ international law",
+ "summary": "US said overnight strike destroyed military facility and naval shipyard in Havana",
+ "url": "https://www.ft.com/",
+ "slot_date": "2026-12-28",
+ "slot": 15,
+ "format": "newsglobe",
+ "title_card": "Did Trump just start a war with Cuba?",
+ "hook_type": "name_number",
+ "analysis_type": "follow_money",
+ "script": "Donald Trump just bombed Cuba. And the shares sinking belong to ships that don't even go there. At two this morning, Washington time, American F-35 jets struck Havana's port. They reportedly used thirty-two precision weapons. Trump says a naval shipyard and a military facility were destroyed. He claims Cuba was building attack drones there. Cuba denies having any offensive weapons. It says one person was injured, and that the attack violates international law. Now follow the money. Royal Caribbean and Carnival fell as much as four percent before Wall Street opened. But American cruise lines stopped calling at Cuba in twenty nineteen. So why sell? Because their ships still sail right past it. Airlines slipped too. America halted its flights to Cuba for hours. Oil, though, barely moved. That's the giveaway. Traders see a travel scare, not an energy crisis. So your petrol looks safe for now. Your winter sun trip is less safe. Detours and dearer insurance end up in your fare. Now, a confession. Days ago I said no strike this winter. I was wrong. Here's my new call. I think it stops at one. US officials say no more strikes are planned. Havana says it wants to avoid escalation. But Trump promises a far more severe attack if Cuba hits back. One Cuban drone, and I'm wrong twice. So is this over, or just starting?",
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "CUBA",
+    "red"
+   ],
+   [
+    "BOMBED",
+    "white"
+   ]
+  ],
+  "sub": "Is this now a war?",
+  "face": "Donald Trump",
+  "face_label": "US president"
+ },
+ "beats": [
+  {
+   "cam": [
+    -81,
+    25,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "shares",
+   "cam": [
+    -80,
+    23,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "FT",
+    "date": "28 Dec 2026",
+    "headline": "Cuba says US attack ‘violates’ international law",
+    "photo": "Donald Trump",
+    "label": "Strike announced by Trump"
+   }
+  },
+  {
+   "at": "two",
+   "cam": [
+    -82.3,
+    23,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "face": "Donald Trump",
+   "pins": [
+    {
+     "ll": [
+      -82.35,
+      23.14
+     ],
+     "label": "Port of Havana",
+     "sub": "Struck 2am Washington time",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "thirty-two",
+   "cam": [
+    -82.3,
+    23,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "NBC News",
+    "date": "28 Dec 2026",
+    "headline": "Live updates: U.S. launches 'precision' strike against Cuba",
+    "number": "32",
+    "number_sub": "precision weapons, reported",
+    "label": "US F-35 jets, per AFP"
+   }
+  },
+  {
+   "at": "shipyard",
+   "cam": [
+    -81.5,
+    22.8,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "face": "Donald Trump",
+   "pins": [
+    {
+     "ll": [
+      -82.35,
+      23.14
+     ],
+     "label": "Naval shipyard",
+     "sub": "Destroyed, says Trump",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "denies",
+   "cam": [
+    -79.5,
+    22,
+    4.4
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "Al Jazeera",
+    "date": "28 Dec 2026",
+    "headline": "Cuba warns it will respond forcefully to any further US attacks",
+    "number": "1 HURT",
+    "number_sub": "according to Cuba",
+    "label": "Cuba's response"
+   }
+  },
+  {
+   "at": "money.",
+   "cam": [
+    -76,
+    36,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "Investing.com",
+    "date": "28 Dec 2026",
+    "headline": "Airline, cruise stocks fall premarket after U.S. attacks Cuba",
+    "number": "-4%",
+    "number_sub": "at worst, before the open",
+    "label": "Royal Caribbean, Carnival"
+   }
+  },
+  {
+   "at": "stopped",
+   "cam": [
+    -80.5,
+    24,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "The Company Chronicle",
+    "date": "28 Dec 2026",
+    "headline": "Royal Caribbean and Carnival sink 4% on Cuba strike, though US cruises stopped calling in 2019",
+    "number": "2019",
+    "number_sub": "last US cruise calls",
+    "label": "Cuba was already off the map"
+   }
+  },
+  {
+   "at": "past",
+   "cam": [
+    -81.5,
+    22.5,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -80.17,
+      25.77
+     ],
+     "label": "Miami",
+     "sub": "Cruise hub",
+     "side": "right"
+    },
+    {
+     "ll": [
+      -86.95,
+      20.5
+     ],
+     "label": "Cozumel",
+     "sub": "Example route",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -80.17,
+      25.77
+     ],
+     "to": [
+      -86.95,
+      20.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "halted",
+   "cam": [
+    -80.5,
+    27,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "NBC News",
+    "date": "28 Dec 2026",
+    "headline": "Live updates: U.S. launches 'precision' strike against Cuba",
+    "number": "HALTED",
+    "number_sub": "US flights to Cuba",
+    "label": "Until 2pm Washington time"
+   }
+  },
+  {
+   "at": "Oil,",
+   "cam": [
+    -88,
+    26,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "view": "Oil barely moved. That's the giveaway."
+  },
+  {
+   "at": "petrol",
+   "cam": [
+    -40,
+    40,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.12,
+      51.5
+     ],
+     "to": [
+      -77.3,
+      21
+     ]
+    }
+   ],
+   "view": "Petrol looks safe. Holiday fares don't."
+  },
+  {
+   "at": "confession.",
+   "cam": [
+    -79.5,
+    22.3,
+    4.6
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "face": "Donald Trump",
+   "view": "I said no strike this winter. I was wrong."
+  },
+  {
+   "at": "stops",
+   "cam": [
+    -80,
+    24,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "view": "My new call: it stops at one."
+  },
+  {
+   "at": "Havana",
+   "cam": [
+    -81.5,
+    22.8,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -82.35,
+      23.14
+     ],
+     "label": "Havana",
+     "sub": "Wants to avoid escalation",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "promises",
+   "cam": [
+    -77,
+    40,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "Warns of a more severe attack",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "twice.",
+   "cam": [
+    -80,
+    24,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Donald Trump",
+   "question": "Over, or just starting?"
+  }
+ ],
+ "extra_headlines": [
+  "Live updates: U.S. launches 'precision' strike against Cuba",
+  "Airline, cruise stocks fall premarket after U.S. attacks Cuba",
+  "Cuba warns it will respond forcefully to any further US attacks",
+  "Royal Caribbean and Carnival sink 4% on Cuba strike, though US cruises stopped calling in 2019"
+ ],
+ "figures_source": [
+  "Kieron's FT screenshot, 28 Dec 2026 13:45 (headline and standfirst)",
+  "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709 (F-35s, 2am ET, Trump warning, FAA halt to 2pm ET, no further strikes planned, Havana to avoid escalation)",
+  "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba (32 precision-guided munitions, citing AFP)",
+  "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks (one injured, denies offensive weapons, UN charter)",
+  "https://www.investing.com/news/stock-market-news/airline-cruise-stocks-fall-premarket-after-us-attacks-cuba-5104302 (airlines and cruise lines down premarket)",
+  "https://thecompanychronicle.com/story/cruise-stocks-fall-cuba-strike-december-28-2026 (RCL -4.3%, CCL -4.1% premarket; Brent +0.3%; US cruise calls ended June 2019)"
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "Havana harbour",
+   "type": "place",
+   "at": "Havana's"
+  },
+  {
+   "q": "F-35 fighter jet",
+   "type": "thing",
+   "at": "F-35"
+  },
+  {
+   "q": "Royal Caribbean",
+   "type": "entity",
+   "at": "Royal"
+  },
+  {
+   "q": "cruise ship",
+   "type": "thing",
+   "at": "cruise"
+  },
+  {
+   "q": "oil tanker",
+   "type": "thing",
+   "at": "Oil,"
+  }
+ ],
+ "yt_title": "Trump just bombed Cuba. Is this now a war?",
+ "caption": "US strikes Cuba: Trump says Havana's naval shipyard is destroyed. Why cruise shares sank, oil didn't, and what it means for your trip.",
+ "description": "The US hit Havana's port overnight and Cuba says it broke international law.\nCruise and airline shares dropped before the open while oil barely moved. I said days ago there'd be no strike this winter, so I got that one wrong.\nIs this over, or just starting?",
+ "hashtags": [
+  "cuba",
+  "trump",
+  "havana",
+  "cubastrike",
+  "royalcaribbean",
+  "carnival",
+  "worldnews",
+  "breakingnews"
+ ]
+}
