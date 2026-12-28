@@ -381,7 +381,7 @@ Optional but expected in most videos: `data`, `punch`. Add `quotes` whenever the
 
 ## Statement opener (TikTok-only videos, Kieron 20 Nov 2026)
 `python run.py plan` prints `opener=statement` when only TikTok gets this video (the 17:00 and 23:00 slots; the 07:00 TikTok was
-stopped on 3 Dec; 12, 15, 20 and 22 are shared with YouTube). TikTok loses about half its viewers by second 2 with the question title, so these videos open on a claim:
+stopped on 3 Dec; 12, 15 and 20 are shared with YouTube). TikTok loses about half its viewers by second 2 with the question title, so these videos open on a claim:
 - Add `"opener": "statement"` to the script.
 - `title_card` = the boldest true claim in the story as a short statement, ≤60 chars, **no question mark**:
   "Elon Musk just called himself foolish", "Trump is buying Nvidia with your pension's money" (only if the facts say so).

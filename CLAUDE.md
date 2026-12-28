@@ -7,7 +7,7 @@ Automated finance-news shorts for TikTok and YouTube Shorts.
    `state/<channel>/candidates.json` (ranked, deduped against `state/<channel>/used.json`).
 2. **A scheduled Claude session** (9×/day at :17 past 06, 07, 11, 14, 16, 17, 19, 21, 22 London; each video is then published at a random
    time within ±25 min of the next slot in `channels.json`: YouTube gets 08:30, 12, 15, 18, 20, 22 (08:30, not 07, so all six land inside one YouTube upload day, which resets at 08:00 UK); TikTok follows its own
-   date ramp in `platform_schedule` (6 a day since 9 Dec: 12, 15, 17, 20, 22, 23; 15, 20 and 22 reuse that slot's YouTube video; the 07:00 TikTok was stopped by Kieron on 3 Dec), so 17 and 23 are TikTok-only videos) picks one candidate and writes `scripts/<channel>/<id>.json`
+   date ramp in `platform_schedule` (5 a day: 12, 15, 17, 20, 23; 12, 15 and 20 reuse that slot's YouTube video; the 22:00 TikTok was dropped by Kieron's 13 Dec choice; the 07:00 TikTok was stopped by Kieron on 3 Dec), so 17 and 23 are TikTok-only videos) picks one candidate and writes `scripts/<channel>/<id>.json`
    following `SCRIPT_GUIDE.md`, then commits and pushes to `main`. This is the only step that needs an LLM.
 3. **GitHub Actions `produce`** fires on that push: edge-tts narration with word timings, the news globe
    (`finshorts/newsglobe.py`: satellite globe flying between places, pins, arcs, real headline cards, real Commons photos
