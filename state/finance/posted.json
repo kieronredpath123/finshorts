@@ -7507,5 +7507,35 @@
         "upload_at": "2026-12-28T11:37:49.359Z"
       }
     ]
+  },
+  "cubastrike28": {
+    "at": "2026-12-28T14:13:02+00:00",
+    "visibility": "public",
+    "platforms": [
+      "youtube",
+      "tiktok"
+    ],
+    "request_id": "9c77874e629a4e0ab0053d6827fac60c",
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "DyzbM79oG9o",
+        "post_url": "https://www.youtube.com/watch?v=DyzbM79oG9o",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-28T14:11:32.712Z"
+      },
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7724357381978688807",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7724357381978688807",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-28T14:12:53.409Z"
+      }
+    ]
   }
 }
