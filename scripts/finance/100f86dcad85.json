@@ -1,0 +1,618 @@
+{
+ "id": "100f86dcad85",
+ "source": "FT",
+ "headline": "Russia and China condemn US strikes on Cuba",
+ "summary": "Putin expresses solidarity with Cuban leader during call as UN Security Council holds emergency session",
+ "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "title_card": "Would Putin really fight Trump over Cuba?",
+ "hook_type": "consequence",
+ "analysis_type": "history",
+ "script": "Vladimir Putin just picked a side on Cuba. And it isn't Donald Trump's. But look at what he's actually sent. On Tuesday, Putin phoned Cuba's president. The Kremlin calls Monday's American strike on Havana illegal. It promised firm solidarity. It also says Trump never warned Putin it was coming. So is this nineteen sixty-two again? Back then, Moscow put nuclear missiles on that island. The world came close to war. This time, Moscow sent a phone call. Cuba can't burn sympathy. America has choked off its fuel since January. In all that time, one Russian oil tanker has reached the island. It carried seven hundred and thirty thousand barrels. By one estimate, that's about twelve days of diesel. A second tanker turned back near Brazil. Cuba barely moves the oil price. Brent crude still sits around ninety dollars. The danger is a Russian tanker meeting an American warship. Then traders panic, and your petrol jumps. I doubt Putin risks it. Trump's envoys are mediating his Ukraine talks. Those matter more than Havana. And Cuba has been dropped before. When the Soviet Union collapsed, the cheap oil dried up and Cuba's economy crashed. I'm calling it: more speeches, no Russian warships, before February. If his navy escorts a tanker in, I'm wrong. A phone call won't keep the lights on. So would Putin ever fight Trump over Cuba?",
+ "intro": {
+  "top": "Vladimir Putin",
+  "big": [
+   [
+    "PUTIN",
+    "white"
+   ],
+   [
+    "BACKS CUBA",
+    "red"
+   ]
+  ],
+  "sub": "But would he fight Trump for it?",
+  "face": "Vladimir Putin",
+  "face_label": "Phoned Havana on Tuesday"
+ },
+ "beats": [
+  {
+   "cam": [
+    -20,
+    45,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "Donald",
+   "cam": [
+    -82,
+    29,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Vladimir Putin",
+   "pins": [
+    {
+     "ll": [
+      -82.37,
+      23.13
+     ],
+     "label": "Havana",
+     "sub": "Hit by the US on Monday"
+    }
+   ]
+  },
+  {
+   "at": "phoned",
+   "cam": [
+    -25,
+    48,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.6,
+      55.75
+     ],
+     "to": [
+      -82.37,
+      23.13
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.6,
+      55.75
+     ],
+     "label": "Moscow",
+     "sub": "Putin calls"
+    },
+    {
+     "ll": [
+      -82.37,
+      23.13
+     ],
+     "label": "Havana",
+     "sub": "Díaz-Canel answers",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "illegal.",
+   "cam": [
+    -79.5,
+    22,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "29 Dec 2026",
+    "headline": "Russia and China condemn US strikes on Cuba",
+    "photo": "Vladimir Putin",
+    "label": "Promises \"firm solidarity\""
+   }
+  },
+  {
+   "at": "warned",
+   "cam": [
+    -82,
+    29,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us",
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -82.37,
+      23.13
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "No warning to Putin, says Kremlin"
+    }
+   ]
+  },
+  {
+   "at": "nineteen",
+   "cam": [
+    -79.5,
+    22,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "view": "Is this 1962 again?"
+  },
+  {
+   "at": "missiles",
+   "cam": [
+    -25,
+    48,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.6,
+      55.75
+     ],
+     "to": [
+      -82.37,
+      23.13
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -82.37,
+      23.13
+     ],
+     "label": "Cuba, 1962",
+     "sub": "Soviet nuclear missiles",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "sent",
+   "cam": [
+    -25,
+    48,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "card": {
+    "source": "Reuters",
+    "date": "29 Dec 2026",
+    "headline": "Putin Phones Cuban President to Express Solidarity Over 'Illegal' US Strike",
+    "photo": "Miguel Díaz-Canel",
+    "label": "This time: a phone call"
+   }
+  },
+  {
+   "at": "choked",
+   "cam": [
+    -82,
+    29,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "OilPrice.com",
+    "date": "28 Dec 2026",
+    "headline": "Trump Attacks Cuba After Nearly a Year of Oil Blockade",
+    "number": "1",
+    "number_sub": "Russian oil tanker got through",
+    "label": "Since January"
+   }
+  },
+  {
+   "at": "thirty",
+   "cam": [
+    -79.5,
+    22,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -82.37,
+      23.13
+     ],
+     "label": "730,000 barrels",
+     "sub": "About 12 days of diesel"
+    }
+   ]
+  },
+  {
+   "at": "Brazil.",
+   "cam": [
+    -50,
+    0,
+    1.9
+   ],
+   "areas": [
+    {
+     "name": "Brazil",
+     "fill": "gold"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -34,
+      -4
+     ],
+     "label": "Second tanker",
+     "sub": "Turned back in May",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "moves",
+   "cam": [
+    -82,
+    29,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "29 Dec 2026",
+    "headline": "Markets shrug off U.S. strike on Cuba",
+    "number": "$90",
+    "number_sub": "Brent crude, roughly",
+    "label": "Oil barely moved"
+   }
+  },
+  {
+   "at": "warship.",
+   "cam": [
+    -72,
+    26,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us",
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -45,
+      36
+     ],
+     "to": [
+      -82.37,
+      23.13
+     ]
+    }
+   ],
+   "view": "Tanker meets warship: your petrol jumps."
+  },
+  {
+   "at": "mediating",
+   "cam": [
+    33,
+    50,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "face": "Vladimir Putin",
+   "view": "Ukraine matters more to him than Havana."
+  },
+  {
+   "at": "collapsed,",
+   "cam": [
+    -25,
+    48,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.6,
+      55.75
+     ],
+     "label": "Moscow, 1991",
+     "sub": "Soviet Union collapses"
+    },
+    {
+     "ll": [
+      -82.37,
+      23.13
+     ],
+     "label": "Cuba",
+     "sub": "Cheap oil dries up",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "speeches,",
+   "cam": [
+    -20,
+    45,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "view": "My call: speeches, not warships."
+  },
+  {
+   "at": "lights",
+   "cam": [
+    -79.5,
+    22,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "view": "A phone call won't keep the lights on."
+  },
+  {
+   "at": "fight",
+   "cam": [
+    -40,
+    45,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru",
+    "us"
+   ],
+   "face": "Vladimir Putin",
+   "question": "Would Putin ever fight Trump over Cuba?"
+  }
+ ],
+ "extra_headlines": [
+  "Putin Phones Cuban President to Express Solidarity Over 'Illegal' US Strike",
+  "Trump Attacks Cuba After Nearly a Year of Oil Blockade"
+ ],
+ "figures_source": [
+  "https://gvwire.com/2026/12/29/putin-phones-cuban-president-to-express-solidarity-over-illegal-us-strike/ (Reuters: call, firm solidarity, no advance notice, Ukraine mediation)",
+  "https://oilprice.com/Latest-Energy-News/World-News/Trump-Attacks-Cuba-After-Nearly-a-Year-of-Oil-Blockade.html (one Russian oil tanker since the January blockade)",
+  "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba (730,000 barrels, about 12.5 days of diesel; Universal turned back off Brazil in May)",
+  "https://kalkine.com/news/energy/how-brent-settled-at-9015-dollars-as-geopolitical-risk-failed-to-lift-oil (Brent about $90)"
+ ],
+ "visuals": [
+  {
+   "q": "Vladimir Putin",
+   "type": "person",
+   "at": "Vladimir"
+  },
+  {
+   "q": "Donald Trump official portrait",
+   "type": "gov",
+   "at": "Donald"
+  },
+  {
+   "q": "Miguel Díaz-Canel",
+   "type": "person",
+   "at": "president."
+  },
+  {
+   "q": "Havana skyline",
+   "type": "place",
+   "at": "Havana"
+  },
+  {
+   "q": "oil tanker ship",
+   "type": "thing",
+   "at": "tanker"
+  },
+  {
+   "q": "petrol pump",
+   "type": "thing",
+   "at": "petrol"
+  }
+ ],
+ "yt_title": "Putin backs Cuba against Trump. Would he fight for it?",
+ "caption": "Putin just backed Cuba after Trump's strike on Havana. One Russian oil tanker has reached the island since January.",
+ "description": "Putin rang Cuba's president a day after the US hit Havana and promised solidarity.\nNice words, but only one Russian oil tanker has made it there since January, and I don't see him wrecking the Ukraine talks over an island.\nWould he ever actually take Trump on over Cuba?",
+ "hashtags": [
+  "putin",
+  "cuba",
+  "trump",
+  "russia",
+  "oil",
+  "havana",
+  "worldnews",
+  "breakingnews"
+ ]
+}
