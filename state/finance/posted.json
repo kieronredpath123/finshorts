@@ -7597,29 +7597,66 @@
       "tiktok"
     ],
     "request_id": "b91a60fcfad745b19fa607f0d7fc5f6c",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7724452623834746145",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7724452623834746145",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-28T20:22:56.124Z"
+      },
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "NNh35v2pBc0",
+        "post_url": "https://www.youtube.com/watch?v=NNh35v2pBc0",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-29T08:11:43.326Z"
+      }
+    ],
+    "checked_at": "2026-12-29T08:36:06+00:00"
   },
   "fe683f71edd2": {
-    "at": "2026-12-28T21:40:06+00:00",
+    "at": "2026-12-29T08:52:24+00:00",
     "visibility": "public",
     "platforms": [
       "youtube"
     ],
-    "request_id": "c1b7b27f1ecf4fad85437065b38e7907",
-    "status": "failed",
+    "request_id": "finance-fe683f71edd2-retry1",
+    "status": "completed",
     "results": [
       {
         "platform": "youtube",
-        "success": false,
-        "platform_post_id": null,
-        "post_url": null,
-        "error_message": "YouTube's daily upload limit for Upload-Post's Google Cloud project has been reached. It's a temporary YouTube limit on our side, not a limit of your channel or account. It resets at midnight Pacific Time (2026-12-29 08:00 UTC). All Upload-Post customers share it and raising it depends on YouTube: we are already asking them. Details: https://docs.upload-post.com/guides/youtube-upload-limit - Retrying before then fails again: send the post again after that time. Learn more: https://docs.upload-post.com/resources/common-errors.",
-        "error_code": "youtube_project_daily_upload_limit",
-        "upload_at": "2026-12-28T22:06:01.201Z"
+        "success": true,
+        "platform_post_id": "W1KbW-23ov8",
+        "post_url": "https://www.youtube.com/watch?v=W1KbW-23ov8",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-29T08:52:18.042Z"
       }
     ],
-    "checked_at": "2026-12-29T00:18:31+00:00"
+    "retries": 1,
+    "previous": [
+      {
+        "at": "2026-12-28T21:40:06+00:00",
+        "request_id": "c1b7b27f1ecf4fad85437065b38e7907",
+        "results": [
+          {
+            "platform": "youtube",
+            "success": false,
+            "platform_post_id": null,
+            "post_url": null,
+            "error_message": "YouTube's daily upload limit for Upload-Post's Google Cloud project has been reached. It's a temporary YouTube limit on our side, not a limit of your channel or account. It resets at midnight Pacific Time (2026-12-29 08:00 UTC). All Upload-Post customers share it and raising it depends on YouTube: we are already asking them. Details: https://docs.upload-post.com/guides/youtube-upload-limit - Retrying before then fails again: send the post again after that time. Learn more: https://docs.upload-post.com/resources/common-errors.",
+            "error_code": "youtube_project_daily_upload_limit",
+            "upload_at": "2026-12-28T22:06:01.201Z"
+          }
+        ]
+      }
+    ]
   },
   "254497205c6f": {
     "at": "2026-12-28T22:30:27+00:00",
@@ -7649,7 +7686,18 @@
       "youtube"
     ],
     "request_id": "434c4513bd6e4c1793bf24fa55a82aea",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "_0_rTTseVgk",
+        "post_url": "https://www.youtube.com/watch?v=_0_rTTseVgk",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-29T08:14:04.759Z"
+      }
+    ],
+    "checked_at": "2026-12-29T08:36:06+00:00"
   }
 }
