@@ -1,0 +1,587 @@
+{
+ "id": "b6e9c58fef66",
+ "source": "BBC",
+ "headline": "Serbia's student-led movement declares victory in presidential election",
+ "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+ "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "title_card": "Vučić lost Serbia. So why hasn't Moscow?",
+ "hook_type": "contrarian",
+ "analysis_type": "follow_money",
+ "script": "Aleksandar Vucic's era in Serbia is over. You'd think Moscow just lost its man. Follow the oil money, and it looks very different. On Sunday, a chemistry professor won the presidency. Radomir Saicic took almost eighty-five percent. The student movement behind him already runs parliament. Vucic dominated Serbia for fourteen years. His party boycotted this vote. Only a third of voters turned up. So Russia loses? Not yet. The professor opposes sanctions on Moscow. So did Vucic. And look who owns the fuel. Serbia has one oil refinery, at Pancevo. The company behind it supplies about eighty percent of the country's fuel. Russian firms hold fifty-six percent of it. That's why Washington sanctioned it. The refinery then stood still for thirty-six days. Now it runs on American permission slips. The latest expires on January fifteenth. Hungary's MOL has finished talks to buy the Russians out. Nothing's signed. So who wins? Hungary, if Washington approves. Who loses? Serbian drivers, if the slip runs out. Then Serbia needs more diesel from the same European market that feeds your pump. It won't wreck your budget. But it's one more buyer after a year of oil shocks. I think Washington extends again, because a dead refinery helps nobody. If it refuses, I'm wrong. Serbia voted out a leader. It can't vote out a shareholder. So who really runs Serbia's fuel, Moscow or Washington?",
+ "intro": {
+  "top": "Aleksandar Vučić",
+  "big": [
+   [
+    "14 YEARS",
+    "white"
+   ],
+   [
+    "OVER",
+    "red"
+   ]
+  ],
+  "sub": "But who owns Serbia's fuel?",
+  "face": "Aleksandar Vučić",
+  "face_label": "Serbia's ex-president"
+ },
+ "beats": [
+  {
+   "cam": [
+    21,
+    45,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Serbia",
+     "fill": "red"
+    }
+   ],
+   "face": "Aleksandar Vučić"
+  },
+  {
+   "at": "Moscow",
+   "cam": [
+    30,
+    50,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Serbia",
+     "fill": "red"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Aleksandar Vučić",
+   "arcs": [
+    {
+     "from": [
+      37.6,
+      55.75
+     ],
+     "to": [
+      20.46,
+      44.8
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.6,
+      55.75
+     ],
+     "label": "Moscow",
+     "sub": "Lost its man?"
+    }
+   ]
+  },
+  {
+   "at": "Sunday,",
+   "cam": [
+    20.8,
+    44.2,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Serbia",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "28 Dec 2026",
+    "headline": "Serbia's student-led movement declares victory in presidential election",
+    "number": "84.75%",
+    "number_sub": "with nearly 98% counted",
+    "label": "Radomir Saičić's vote"
+   }
+  },
+  {
+   "at": "parliament.",
+   "cam": [
+    20.5,
+    44.6,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Serbia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      20.46,
+      44.8
+     ],
+     "label": "Belgrade",
+     "sub": "Student movement leads parliament"
+    }
+   ]
+  },
+  {
+   "at": "dominated",
+   "cam": [
+    20.8,
+    44.2,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Serbia",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "Kyiv Post",
+    "date": "28 Dec 2026",
+    "headline": "Student Movement's Saičić Wins Serbian Presidency in Landslide",
+    "photo": "Aleksandar Vučić",
+    "label": "14 years on top"
+   }
+  },
+  {
+   "at": "Russia",
+   "cam": [
+    34,
+    51,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Serbia",
+     "fill": "red"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "face": "Aleksandar Vučić",
+   "view": "So Russia loses? Not yet."
+  },
+  {
+   "at": "opposes",
+   "cam": [
+    30,
+    49,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Serbia",
+     "fill": "red"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "card": {
+    "source": "Meduza",
+    "date": "28 Dec 2026",
+    "headline": "Serbia elects Student List candidate Radomir Saičić as president. He opposes sanctions against Russia.",
+    "number": "NO",
+    "number_sub": "to sanctions on Moscow",
+    "label": "Same line as Vučić"
+   }
+  },
+  {
+   "at": "refinery,",
+   "cam": [
+    20.6,
+    44.8,
+    8
+   ],
+   "areas": [
+    {
+     "name": "Serbia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      20.64,
+      44.87
+     ],
+     "label": "Pančevo refinery",
+     "sub": "The only one in Serbia"
+    }
+   ]
+  },
+  {
+   "at": "fifty-six",
+   "cam": [
+    30,
+    50,
+    2.7
+   ],
+   "areas": [
+    {
+     "name": "Serbia",
+     "fill": "red"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.6,
+      55.75
+     ],
+     "to": [
+      20.64,
+      44.87
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.6,
+      55.75
+     ],
+     "label": "Russian owners",
+     "sub": "56% of the company"
+    },
+    {
+     "ll": [
+      20.64,
+      44.87
+     ],
+     "label": "NIS",
+     "sub": "About 80% of Serbia's fuel",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Washington",
+   "cam": [
+    -30,
+    46,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Serbia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      20.64,
+      44.87
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "Sanctioned the oil company"
+    },
+    {
+     "ll": [
+      20.64,
+      44.87
+     ],
+     "label": "Pančevo",
+     "sub": "Shut for 36 days"
+    }
+   ]
+  },
+  {
+   "at": "American",
+   "cam": [
+    20.8,
+    44.2,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Serbia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us",
+    "ru"
+   ],
+   "card": {
+    "source": "Serbia Energy",
+    "date": "13 Dec 2026",
+    "headline": "US extends NIS operating and MOL negotiating licences to 15 January 2027",
+    "number": "15 JAN",
+    "number_sub": "then it needs a new one",
+    "label": "US permission runs out"
+   }
+  },
+  {
+   "at": "Hungary's",
+   "cam": [
+    19.8,
+    46.2,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Hungary",
+     "fill": "gold"
+    },
+    {
+     "name": "Serbia",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      19.04,
+      47.5
+     ],
+     "to": [
+      20.64,
+      44.87
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      19.04,
+      47.5
+     ],
+     "label": "MOL, Budapest",
+     "sub": "Wants the Russian stake"
+    },
+    {
+     "ll": [
+      20.64,
+      44.87
+     ],
+     "label": "Pančevo",
+     "sub": "The prize"
+    }
+   ]
+  },
+  {
+   "at": "loses?",
+   "cam": [
+    20.8,
+    44.2,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Serbia",
+     "fill": "red"
+    }
+   ],
+   "view": "No permission, no fuel. Drivers lose."
+  },
+  {
+   "at": "diesel",
+   "cam": [
+    8,
+    49,
+    2.9
+   ],
+   "areas": [
+    {
+     "name": "Serbia",
+     "fill": "red"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.12,
+      51.5
+     ],
+     "label": "Your pump",
+     "sub": "Same European market",
+     "side": "left"
+    },
+    {
+     "ll": [
+      20.46,
+      44.8
+     ],
+     "label": "Serbia",
+     "sub": "One more buyer"
+    }
+   ]
+  },
+  {
+   "at": "extends",
+   "cam": [
+    -30,
+    46,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Serbia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "My call: Washington extends again."
+  },
+  {
+   "at": "leader.",
+   "cam": [
+    20.8,
+    44.2,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Serbia",
+     "fill": "red"
+    }
+   ],
+   "face": "Aleksandar Vučić",
+   "view": "You can't vote out a shareholder."
+  },
+  {
+   "at": "runs",
+   "cam": [
+    25,
+    47,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Serbia",
+     "fill": "red"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "ru",
+    "us"
+   ],
+   "face": "Aleksandar Vučić",
+   "question": "Serbia's fuel: Moscow or Washington?"
+  }
+ ],
+ "extra_headlines": [
+  "Serbia elects Student List candidate Radomir Saičić as president. He opposes sanctions against Russia.",
+  "US extends NIS operating and MOL negotiating licences to 15 January 2027",
+  "Student Movement's Saičić Wins Serbian Presidency in Landslide"
+ ],
+ "figures_source": [
+  "https://www.kyivpost.com/post/94092 (84.75% with nearly 98% counted, turnout about a third, 14 years, October parliament loss)",
+  "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election (SNS boycott, Vucic resigned 27 September)",
+  "https://meduza.io/en/news/2026/12/28/serbia-elects-student-list-candidate-radomir-saicic-as-president-he-opposes-sanctions-against-russia (opposes sanctions, as under Vucic)",
+  "https://serbia-energy.eu/us-extends-nis-operating-and-mol-negotiating-licences-to-15-january-2027/ (licences to 15 January)",
+  "https://en.wikipedia.org/wiki/Naftna_Industrija_Srbije (Gazprom Neft 44.85% + Intelligence 11.30% = 56.15%; about 80% of fuel; 36-day shutdown, restart January 2026)"
+ ],
+ "visuals": [
+  {
+   "q": "Aleksandar Vučić",
+   "type": "person",
+   "at": "Aleksandar"
+  },
+  {
+   "q": "Moscow Kremlin",
+   "type": "place",
+   "at": "Moscow"
+  },
+  {
+   "q": "National Assembly Belgrade",
+   "type": "place",
+   "at": "parliament."
+  },
+  {
+   "q": "Pančevo oil refinery",
+   "type": "place",
+   "at": "refinery,"
+  },
+  {
+   "q": "United States Treasury Building",
+   "type": "gov",
+   "at": "Washington"
+  },
+  {
+   "q": "MOL Group",
+   "type": "entity",
+   "at": "MOL"
+  },
+  {
+   "q": "diesel fuel pump",
+   "type": "thing",
+   "at": "diesel"
+  }
+ ],
+ "yt_title": "Vucic is out in Serbia. Moscow still has its oil firm",
+ "caption": "Serbia election: Vucic's era is over, but Russian firms still own most of the company that fuels the country.",
+ "description": "A chemistry professor just won Serbia's presidency and Vucic's 14 years on top are done.\nThe odd bit is the fuel. Russian firms own most of the oil company, and it only runs while Washington keeps saying yes. That permission ends on 15 January.\nWho do you think really has the power there, Moscow or Washington?",
+ "hashtags": [
+  "serbia",
+  "vucic",
+  "russia",
+  "oil",
+  "sanctions",
+  "belgrade",
+  "worldnews",
+  "breakingnews"
+ ]
+}
