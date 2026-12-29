@@ -1,0 +1,584 @@
+{
+ "id": "266d08950af0",
+ "source": "FT",
+ "headline": "The six leaders running Cuba",
+ "summary": "The complex power structure of the island’s communist regime has hampered negotiations with the US",
+ "url": "https://www.ft.com/content/5153bebc-6f3d-48c0-adc4-ad0711c36b72?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "title_card": "Is Raúl Castro still running Cuba at 95?",
+ "hook_type": "consequence",
+ "analysis_type": "follow_money",
+ "script": "Raúl Castro will fight to the death, says Cuba. He's ninety-five. On paper, he doesn't even run the place. And the empire around him might have had your holiday money. After Monday's strike on Havana, Donald Trump offered Cuba a short window to talk. Cuba cut diplomatic ties instead. Its foreign minister says Castro is staying put. So who does Washington call? Marco Rubio's team met Castro's grandson, back in February. Those talks reportedly stalled because the grandson lacked the clout. The president is Miguel Díaz-Canel. But Castro was defence minister for forty-nine years. One new count names six people running the island. Six people who can say no. Now follow the cash. Cuba's military has a business empire, called GAESA. It controls a large share of tourism, through a hotel company called Gaviota. Ever booked a beach week there? Some of your money may have landed with the military. That's why I think these talks keep failing. Washington reportedly wants the state to loosen its grip on big industries. Nobody hands over the till while they still hold the keys. So who wins? Rival beaches, like Cancun and Punta Cana. Who loses? Ordinary Cubans first. Then you, if fewer resorts means higher prices. My bet is no signed deal by February. If Castro's side sits down sooner, I got it wrong. Who blinks first, Washington or Havana?",
+ "intro": {
+  "top": "Raúl Castro",
+  "big": [
+   [
+    "STILL",
+    "white"
+   ],
+   [
+    "IN CHARGE?",
+    "red"
+   ]
+  ],
+  "sub": "Cuba says he'll fight and die there",
+  "face": "Raúl Castro",
+  "face_label": "Aged 95"
+ },
+ "beats": [
+  {
+   "cam": [
+    -80,
+    24,
+    2.5
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Raúl Castro"
+  },
+  {
+   "at": "ninety-five.",
+   "cam": [
+    -79.5,
+    22.2,
+    4.6
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "face": "Raúl Castro",
+   "view": "95 years old. No top office."
+  },
+  {
+   "at": "empire",
+   "cam": [
+    -79.5,
+    22.2,
+    4.6
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "face": "Raúl Castro",
+   "view": "Your holiday money may be in this."
+  },
+  {
+   "at": "Monday's",
+   "cam": [
+    -82.2,
+    23,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "28 Dec 2026",
+    "headline": "US gives Cuba a ‘short’ window to negotiate after strikes",
+    "photo": "Donald Trump",
+    "label": "Talk, or face more action"
+   }
+  },
+  {
+   "at": "cut",
+   "cam": [
+    -79.5,
+    30,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -82.35,
+      23.14
+     ],
+     "to": [
+      -77.04,
+      38.9
+     ]
+    }
+   ],
+   "card": {
+    "source": "NBC News",
+    "date": "28 Dec 2026",
+    "headline": "Cuba severs diplomatic relations with the U.S. after military attack",
+    "number": "CUT OFF",
+    "number_sub": "diplomatic ties with the US",
+    "label": "Havana's answer"
+   }
+  },
+  {
+   "at": "staying",
+   "cam": [
+    -81.5,
+    22.8,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "face": "Raúl Castro",
+   "pins": [
+    {
+     "ll": [
+      -82.35,
+      23.14
+     ],
+     "label": "Havana",
+     "sub": "\"Will fight here\", says minister",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "Marco",
+   "cam": [
+    -70,
+    20.5,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -62.72,
+      17.3
+     ],
+     "label": "St Kitts",
+     "sub": "Secret meeting, February",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -82.35,
+      23.14
+     ],
+     "to": [
+      -62.72,
+      17.3
+     ]
+    },
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -62.72,
+      17.3
+     ]
+    }
+   ]
+  },
+  {
+   "at": "stalled",
+   "cam": [
+    -70,
+    20.5,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CubaHeadlines",
+    "date": "26 Dec 2026",
+    "headline": "U.S. Halts Talks with 'El Cangrejo' Due to Limited Influence in Cuban Regime, Reports The Washington Post",
+    "photo": "Marco Rubio",
+    "label": "US secretary of state"
+   }
+  },
+  {
+   "at": "president",
+   "cam": [
+    -79.5,
+    22.2,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "CNN",
+    "date": "28 Dec 2026",
+    "headline": "Inside Cuba's power structure after US strike in Havana",
+    "photo": "Miguel Díaz-Canel",
+    "label": "Has the title"
+   }
+  },
+  {
+   "at": "defence",
+   "cam": [
+    -79.5,
+    22.2,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "face": "Raúl Castro",
+   "card": {
+    "source": "CNN",
+    "date": "28 Dec 2026",
+    "headline": "Inside Cuba's power structure after US strike in Havana",
+    "number": "49 YEARS",
+    "number_sub": "as defence minister, 1959-2008",
+    "label": "Has the history"
+   }
+  },
+  {
+   "at": "six",
+   "cam": [
+    -79,
+    22,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "29 Dec 2026",
+    "headline": "The six leaders running Cuba",
+    "number": "6",
+    "number_sub": "people who can say no",
+    "label": "Who runs Cuba"
+   }
+  },
+  {
+   "at": "GAESA.",
+   "cam": [
+    -80.8,
+    22.8,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -82.35,
+      23.14
+     ],
+     "label": "GAESA",
+     "sub": "The military's business empire",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "tourism,",
+   "cam": [
+    -80.5,
+    22.6,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -81.25,
+      23.16
+     ],
+     "label": "Varadero",
+     "sub": "Cuba's big beach resort",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "booked",
+   "cam": [
+    -40,
+    40,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.12,
+      51.5
+     ],
+     "to": [
+      -81.25,
+      23.16
+     ]
+    }
+   ],
+   "view": "Your beach week. Their income."
+  },
+  {
+   "at": "loosen",
+   "cam": [
+    -79.5,
+    29,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "The fight is over who holds the till."
+  },
+  {
+   "at": "Cancun",
+   "cam": [
+    -78,
+    21,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "Mexico",
+     "fill": "gold"
+    },
+    {
+     "name": "Dominican Rep.",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -86.85,
+      21.16
+     ],
+     "label": "Cancun",
+     "sub": "Picks up bookings?",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -68.37,
+      18.58
+     ],
+     "label": "Punta Cana",
+     "sub": "So does this",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "resorts",
+   "cam": [
+    -78,
+    21,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "view": "Fewer beaches. Dearer beaches."
+  },
+  {
+   "at": "February.",
+   "cam": [
+    -79.5,
+    29,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Raúl Castro",
+   "view": "My bet: no deal by February."
+  },
+  {
+   "at": "blinks",
+   "cam": [
+    -80,
+    25,
+    2.3
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Raúl Castro",
+   "question": "Who blinks first: Washington or Havana?"
+  }
+ ],
+ "photos": {
+  "Raúl Castro": [
+   "Raúl Castro, July 2012.jpeg"
+  ]
+ },
+ "extra_headlines": [
+  "Inside Cuba's power structure after US strike in Havana",
+  "Cuba severs diplomatic relations with the U.S. after military attack",
+  "U.S. Halts Talks with 'El Cangrejo' Due to Limited Influence in Cuban Regime, Reports The Washington Post"
+ ],
+ "figures_source": [
+  "https://www.gulfcoastnewsnow.com/article/who-runs-cuba-explained/74805720 (CNN: Castro defence minister 1959-2008, GAESA, Gaviota, large share of tourism, Díaz-Canel)",
+  "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709 (diplomatic ties cut, foreign minister: Castro will fight and die here if necessary)",
+  "https://www.cubaheadlines.com/articles/349206 (Washington Post via CiberCuba: talks with grandson stalled over limited influence, St Kitts meeting 25 Feb)",
+  "https://www.spokesman.com/stories/2026/dec/14/extortion-inside-trumps-plan-to-sell-off-cubas-oil/ (USA Today: Castro is 95, US pressed Cuba to give up control of major state industries)",
+  "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10 (short window to negotiate)"
+ ],
+ "visuals": [
+  {
+   "q": "Raúl Castro",
+   "type": "person",
+   "at": "Raúl"
+  },
+  {
+   "q": "Havana skyline",
+   "type": "place",
+   "at": "Havana,"
+  },
+  {
+   "q": "Marco Rubio",
+   "type": "person",
+   "at": "Marco"
+  },
+  {
+   "q": "Miguel Díaz-Canel",
+   "type": "person",
+   "at": "Miguel"
+  },
+  {
+   "q": "Varadero beach hotel",
+   "type": "place",
+   "at": "tourism,"
+  },
+  {
+   "q": "Havana harbour",
+   "type": "place",
+   "at": "keys."
+  },
+  {
+   "q": "Cancun beach",
+   "type": "place",
+   "at": "Cancun"
+  }
+ ],
+ "yt_title": "Raúl Castro is 95. Is he still running Cuba?",
+ "caption": "Who runs Cuba right now? Raúl Castro is 95 and holds no top office, but Havana just cut ties with Washington.",
+ "description": "Cuba just cut ties with the US, and its foreign minister says Raúl Castro will stay and fight at 95.\nThe bit nobody mentions is the hotels. A big chunk of Cuban tourism runs through a company tied to the military.\nWould you still book a beach week there?",
+ "hashtags": [
+  "raulcastro",
+  "cuba",
+  "havana",
+  "trump",
+  "rubio",
+  "geopolitics",
+  "worldnews",
+  "breakingnews"
+ ]
+}
