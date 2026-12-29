@@ -1,0 +1,529 @@
+{
+ "id": "48cdae3785ec",
+ "source": "FT",
+ "headline": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
+ "summary": "CSI 300 index on track for its biggest annual slide since the pandemic",
+ "url": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0",
+ "format": "newsglobe",
+ "title_card": "Is Xi Jinping really winning the AI race?",
+ "hook_type": "contrarian",
+ "analysis_type": "scale",
+ "script": "Everyone thinks Xi Jinping is winning the AI race. His stock market says he's losing. And the strangest part? Some of these companies are making far more money. Hong Kong's big tech index has crashed more than thirty six percent this year. On Monday alone, it dropped three and a half. That came just after America's tougher chip law got the green light. Now make it personal. Put a thousand dollars into those tech shares in January. You'd have about six hundred and thirty left. The same thousand spread across world markets? Roughly a thousand and ninety. To climb back, that Chinese money must grow almost sixty percent. So what broke? Start in Shanghai's shops. Shoppers have barely spent more all year. Then look at Beijing. Last quarter, Baidu's AI cloud sales nearly doubled. Profit fell by over a third. AI looks brilliant. It isn't paying the bills yet. China's biggest chipmaker more than doubled its profit. Its shares still sank on Monday. That's fear, not failure. Check your pension. A global fund usually holds a little China. Emerging markets funds hold far more. Honestly? I think Washington isn't Xi's biggest problem. His own shoppers are. If they start spending by summer, this turns. If chip rules ease and shares stay flat, I'm right. Would you trust Xi's market with your thousand, or America's?",
+ "intro": {
+  "top": "Xi Jinping",
+  "big": [
+   [
+    "-36%",
+    "red"
+   ],
+   [
+    "CRASH",
+    "white"
+   ]
+  ],
+  "sub": "China's tech shares in 2026",
+  "face": "Xi Jinping",
+  "face_label": "China's president"
+ },
+ "beats": [
+  {
+   "cam": [
+    104,
+    33,
+    2.4
+   ],
+   "face": "Xi Jinping",
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ]
+  },
+  {
+   "at": "market",
+   "cam": [
+    110,
+    31,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "29 Dec 2026",
+    "headline": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
+    "photo": "Xi Jinping",
+    "label": "China's president"
+   }
+  },
+  {
+   "at": "Hong",
+   "cam": [
+    114.2,
+    22.6,
+    6
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      114.17,
+      22.3
+     ],
+     "label": "Hong Kong",
+     "sub": "Hang Seng Tech index"
+    }
+   ],
+   "card": {
+    "source": "Startup Fortune",
+    "date": "29 Dec 2026",
+    "headline": "Hang Seng Tech Is Down 37% in 2026 as China's Tech Stocks Slide Again",
+    "number": "-36%",
+    "number_sub": "Hang Seng Tech in 2026",
+    "label": "Down more than a third"
+   }
+  },
+  {
+   "at": "Monday",
+   "cam": [
+    114.2,
+    22.6,
+    6
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      114.17,
+      22.3
+     ],
+     "label": "Hong Kong"
+    }
+   ],
+   "card": {
+    "source": "Startup Fortune",
+    "date": "29 Dec 2026",
+    "headline": "Hang Seng Tech Is Down 37% in 2026 as China's Tech Stocks Slide Again",
+    "number": "-3.48%",
+    "number_sub": "on Monday 28 December",
+    "label": "One day"
+   }
+  },
+  {
+   "at": "America's",
+   "cam": [
+    -90,
+    39,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "Tougher chip law"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      116.4,
+      39.9
+     ]
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "29 Dec 2026",
+    "headline": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+    "number": "1 JAN",
+    "number_sub": "new chip law starts",
+    "label": "Limits AI chips for China"
+   }
+  },
+  {
+   "at": "personal",
+   "cam": [
+    -1,
+    53,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.1,
+      51.5
+     ],
+     "to": [
+      114.17,
+      22.3
+     ]
+    }
+   ],
+   "view": "$1,000 in. About $630 left."
+  },
+  {
+   "at": "world",
+   "cam": [
+    20,
+    30,
+    1.1
+   ],
+   "card": {
+    "source": "XTB",
+    "date": "28 Dec 2026",
+    "headline": "Chinese Stocks Among 2026's Biggest Losers Will the Hang Seng Rebound in 2027?",
+    "number": "+9%",
+    "number_sub": "world shares in 2026, in dollars",
+    "label": "China fell. The world rose."
+   }
+  },
+  {
+   "at": "climb",
+   "cam": [
+    108,
+    30,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "view": "Needs almost +60% just to break even."
+  },
+  {
+   "at": "Shanghai's",
+   "cam": [
+    121,
+    31,
+    6
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      121.47,
+      31.23
+     ],
+     "label": "Shanghai"
+    }
+   ],
+   "card": {
+    "source": "XTB",
+    "date": "28 Dec 2026",
+    "headline": "Chinese Stocks Among 2026's Biggest Losers Will the Hang Seng Rebound in 2027?",
+    "number": "+1%",
+    "number_sub": "China retail sales, Jan to Nov",
+    "label": "Shoppers aren't spending"
+   }
+  },
+  {
+   "at": "Beijing",
+   "cam": [
+    116,
+    39,
+    6
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Beijing",
+     "sub": "Baidu HQ"
+    }
+   ],
+   "card": {
+    "source": "XTB",
+    "date": "28 Dec 2026",
+    "headline": "Chinese Stocks Among 2026's Biggest Losers Will the Hang Seng Rebound in 2027?",
+    "logo": "Baidu",
+    "label": "AI cloud +94%, profit -37%"
+   }
+  },
+  {
+   "at": "brilliant",
+   "cam": [
+    112,
+    35,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "view": "Brilliant AI. No profit yet."
+  },
+  {
+   "at": "chipmaker",
+   "cam": [
+    121.3,
+    31.2,
+    7
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      121.47,
+      31.23
+     ],
+     "label": "SMIC",
+     "sub": "China's biggest chipmaker"
+    }
+   ],
+   "card": {
+    "source": "XTB",
+    "date": "28 Dec 2026",
+    "headline": "Chinese Stocks Among 2026's Biggest Losers Will the Hang Seng Rebound in 2027?",
+    "number": "+123%",
+    "number_sub": "SMIC profit, latest quarter",
+    "label": "Shares still fell 5.6% Monday"
+   }
+  },
+  {
+   "at": "pension",
+   "cam": [
+    -1,
+    53,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.1,
+      51.5
+     ],
+     "label": "Your pension"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.1,
+      51.5
+     ],
+     "to": [
+      121.47,
+      31.23
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Washington",
+   "cam": [
+    -90,
+    39,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Xi Jinping",
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington"
+    }
+   ]
+  },
+  {
+   "at": "shoppers",
+   "cam": [
+    108,
+    33,
+    3
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "face": "Xi Jinping",
+   "view": "Xi's real problem: his own shoppers."
+  },
+  {
+   "at": "trust",
+   "cam": [
+    150,
+    38,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Xi Jinping",
+   "question": "Your $1,000: Xi's market or America's?"
+  }
+ ],
+ "extra_headlines": [
+  "Chinese Stocks Among 2026's Biggest Losers Will the Hang Seng Rebound in 2027?",
+  "Hang Seng Tech Is Down 37% in 2026 as China's Tech Stocks Slide Again"
+ ],
+ "figures_source": [
+  "https://www.xtb.com/cy/market-analysis/news-and-research/chinese-stocks-among-2026-s-biggest-losers-will-the-hang-seng-rebound-in-2027 (28 Dec: Hang Seng Tech down more than 36%, MSCI World up nearly 9% in USD, retail sales +1% Jan-Nov, Baidu AI cloud +94% and adjusted net income -37%, SMIC profit, latest quarter +123.4%)",
+  "https://startupfortune.com/hang-seng-tech-is-down-37-in-2026-as-chinas-tech-stocks-slide-again/ (Hang Seng Tech -3.48% Monday to 3,495.72 from 5,515.98 at end 2025, so 1,000 becomes about 634 and needs +58%; SMIC -5.63%)",
+  "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html (Export Controls Modernization Act becomes law 1 Jan)"
+ ],
+ "visuals": [
+  {
+   "q": "Xi Jinping",
+   "type": "person",
+   "at": "Xi"
+  },
+  {
+   "q": "Hong Kong skyline",
+   "type": "place",
+   "at": "Hong"
+  },
+  {
+   "q": "computer chip",
+   "type": "thing",
+   "at": "chip"
+  },
+  {
+   "q": "US dollar bills",
+   "type": "thing",
+   "at": "dollars"
+  },
+  {
+   "q": "Shanghai Nanjing Road",
+   "type": "place",
+   "at": "Shanghai's"
+  },
+  {
+   "q": "Baidu",
+   "type": "entity",
+   "at": "Baidu's"
+  },
+  {
+   "q": "SMIC",
+   "type": "entity",
+   "at": "chipmaker"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Washington"
+  }
+ ],
+ "yt_title": "Xi Jinping's tech stocks crashed 36%. AI didn't save them",
+ "caption": "China tech stocks crashed over 36% this year while world markets rose. Xi Jinping has the AI. The profits are another story.",
+ "description": "Xi Jinping's tech companies keep launching clever AI, and their shares have still lost more than a third this year.\nA thousand dollars in Hong Kong tech in January is about six hundred and thirty now. World markets went up.\nWould you put your money in China or America for 2027?",
+ "hashtags": [
+  "xijinping",
+  "china",
+  "chinastocks",
+  "ai",
+  "hongkong",
+  "investing",
+  "worldnews",
+  "stocks"
+ ]
+}
