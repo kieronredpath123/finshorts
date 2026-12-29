@@ -1,0 +1,580 @@
+{
+ "id": "c1a840c46f27",
+ "source": "CNBC",
+ "headline": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+ "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+ "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+ "format": "newsglobe",
+ "title_card": "Does Trump really control Hormuz?",
+ "hook_type": "question",
+ "analysis_type": "bull_bear",
+ "script": "Donald Trump says Hormuz is his. So why are tankers still getting hit? The oil market just answered, and you're paying. On Monday, in Florida, Trump claimed total control of the strait. He says more oil gets out now than before the war. But that same day, two tankers were struck near Oman. One crew member was hurt. America says it destroyed an Iranian sea drone, suspected of laying mines. And Tehran? It won't negotiate until the blockade of its ports ends. Before this war, roughly a fifth of the world's oil squeezed through here. So picture two futures. The good one: ships sail safely, insurers relax, and crude slides. Your petrol gets cheaper by spring. The bad one: attacks continue. Iran only needs captains to say no. Then petrol, flights and your food shop all climb. Which one do I believe? Look at the price. A barrel costs about ninety-one dollars. On Tuesday morning, it moved fourteen cents. If traders thought the strait was safe, I think oil would have dropped hard. If they were terrified, it would have spiked. Fourteen cents says: prove it. My bet is the messy middle. Oil hovers near ninety through January, and drivers keep paying for the risk. One full week without an attack, and I'm wrong. For markets, that's what control looks like. So who really runs Hormuz tonight, Trump or Iran?",
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "TOTAL",
+    "white"
+   ],
+   [
+    "CONTROL?",
+    "red"
+   ]
+  ],
+  "sub": "Tankers are still being hit",
+  "face": "Donald Trump",
+  "face_label": "US president"
+ },
+ "beats": [
+  {
+   "cam": [
+    54,
+    26,
+    2.6
+   ],
+   "face": "Donald Trump",
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Oman",
+     "fill": "gold"
+    }
+   ]
+  },
+  {
+   "at": "tankers",
+   "cam": [
+    56.3,
+    26.3,
+    6
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.45,
+      26.55
+     ],
+     "label": "Strait of Hormuz"
+    }
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Oman",
+     "fill": "gold"
+    }
+   ]
+  },
+  {
+   "at": "Florida,",
+   "cam": [
+    -80,
+    27.5,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -80.04,
+      26.68
+     ],
+     "label": "Palm Beach",
+     "sub": "Trump speaks, 28 Dec",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "29 Dec 2026",
+    "headline": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+    "photo": "Donald Trump",
+    "label": "US president"
+   }
+  },
+  {
+   "at": "more",
+   "cam": [
+    54,
+    26,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Oman",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "pins": [
+    {
+     "ll": [
+      56.45,
+      26.55
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "Trump: more oil out than pre-war"
+    }
+   ]
+  },
+  {
+   "at": "struck",
+   "cam": [
+    56.4,
+    26.3,
+    7
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.58,
+      26.34
+     ],
+     "label": "Tanker hit",
+     "sub": "Off Kumzar, Oman"
+    },
+    {
+     "ll": [
+      56.25,
+      26.31
+     ],
+     "label": "Tanker hit",
+     "sub": "North of Khasab",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "ENGINE",
+    "date": "29 Dec 2026",
+    "headline": "Brent inches up as tanker attacks continue and US-Iran talks stall",
+    "number": "2 HIT",
+    "number_sub": "tankers struck near Oman",
+    "label": "One crew member hurt"
+   },
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Oman",
+     "fill": "gold"
+    }
+   ]
+  },
+  {
+   "at": "drone,",
+   "cam": [
+    56.4,
+    26.6,
+    5.5
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.45,
+      26.55
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "US destroys Iranian sea drone"
+    }
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Oman",
+     "fill": "gold"
+    }
+   ]
+  },
+  {
+   "at": "Tehran?",
+   "cam": [
+    53,
+    31,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      51.39,
+      35.69
+     ],
+     "label": "Tehran",
+     "sub": "No talks under blockade"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "29 Dec 2026",
+    "headline": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+    "number": "NO TALKS",
+    "number_sub": "until the blockade ends",
+    "label": "Iran's position"
+   }
+  },
+  {
+   "at": "fifth",
+   "cam": [
+    62,
+    22,
+    2
+   ],
+   "arcs": [
+    {
+     "from": [
+      56.4,
+      26.4
+     ],
+     "to": [
+      72.8,
+      18.9
+     ]
+    },
+    {
+     "from": [
+      56.4,
+      26.4
+     ],
+     "to": [
+      121.5,
+      31.2
+     ]
+    },
+    {
+     "from": [
+      56.4,
+      26.4
+     ],
+     "to": [
+      4.1,
+      51.9
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.45,
+      26.55
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "About 1/5 of world oil, pre-war"
+    }
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Oman",
+     "fill": "gold"
+    }
+   ]
+  },
+  {
+   "at": "good",
+   "cam": [
+    -1,
+    53,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Good: safe ships, cheaper petrol."
+  },
+  {
+   "at": "bad",
+   "cam": [
+    56.3,
+    26.5,
+    4.6
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.45,
+      26.55
+     ],
+     "label": "Strait of Hormuz"
+    }
+   ],
+   "view": "Bad: captains just say no.",
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Oman",
+     "fill": "gold"
+    }
+   ]
+  },
+  {
+   "at": "petrol,",
+   "cam": [
+    -1,
+    53,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "arcs": [
+    {
+     "from": [
+      56.4,
+      26.4
+     ],
+     "to": [
+      -0.1,
+      51.5
+     ]
+    }
+   ],
+   "view": "Petrol. Flights. Your food shop."
+  },
+  {
+   "at": "barrel",
+   "cam": [
+    0,
+    51.5,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.1,
+      51.5
+     ],
+     "label": "London",
+     "sub": "Brent crude trades here"
+    }
+   ],
+   "card": {
+    "source": "ENGINE",
+    "date": "29 Dec 2026",
+    "headline": "Brent inches up as tanker attacks continue and US-Iran talks stall",
+    "number": "$91.06",
+    "number_sub": "a barrel of Brent, 09:00 GMT",
+    "label": "Up just $0.14"
+   }
+  },
+  {
+   "at": "safe,",
+   "cam": [
+    54,
+    26,
+    2.8
+   ],
+   "view": "Safe? Oil drops. Terrified? Oil spikes.",
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Oman",
+     "fill": "gold"
+    }
+   ]
+  },
+  {
+   "at": "Fourteen",
+   "cam": [
+    54,
+    26,
+    3.4
+   ],
+   "face": "Donald Trump",
+   "view": "14 cents = \"prove it\"",
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Oman",
+     "fill": "gold"
+    }
+   ]
+  },
+  {
+   "at": "January,",
+   "cam": [
+    -1,
+    53,
+    3
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "My bet: stuck near $90 through January."
+  },
+  {
+   "at": "week",
+   "cam": [
+    56.4,
+    26.4,
+    5
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.45,
+      26.55
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "One week, zero attacks?"
+    }
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Oman",
+     "fill": "gold"
+    }
+   ]
+  },
+  {
+   "at": "runs",
+   "cam": [
+    54,
+    27,
+    2.5
+   ],
+   "face": "Donald Trump",
+   "question": "Who runs Hormuz: Trump or Iran?",
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Oman",
+     "fill": "gold"
+    }
+   ]
+  }
+ ],
+ "extra_headlines": [
+  "Brent inches up as tanker attacks continue and US-Iran talks stall"
+ ],
+ "figures_source": [
+  "https://www.engine.online/news/brent-inches-up-as-tanker-attacks-continue-and-us-iran-talks-stall-8617 (29 Dec: Brent $91.06, up $0.14 at 09:00 GMT; 2 tankers struck near Oman off Kumzar and Khasab, one crew member injured; US destroyed Iranian sea drone)",
+  "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html (28 Dec Mar-a-Lago remarks; blockade; Iran's conditions for talks)"
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "Strait of Hormuz",
+   "type": "place",
+   "at": "Hormuz"
+  },
+  {
+   "q": "oil tanker ship",
+   "type": "thing",
+   "at": "tankers"
+  },
+  {
+   "q": "Mar-a-Lago",
+   "type": "place",
+   "at": "Florida,"
+  },
+  {
+   "q": "Tehran",
+   "type": "place",
+   "at": "Tehran?"
+  },
+  {
+   "q": "petrol pump",
+   "type": "thing",
+   "at": "petrol"
+  },
+  {
+   "q": "crude oil barrels",
+   "type": "thing",
+   "at": "barrel"
+  }
+ ],
+ "yt_title": "Trump claims total control of Hormuz. Tankers still got hit",
+ "caption": "Trump says US has total control of the Strait of Hormuz. Two tankers were hit the same day, and oil barely moved. Your petrol knows why.",
+ "description": "Trump says America has total control of the Strait of Hormuz. Two tankers were struck off Oman the same day.\nOil moved fourteen cents, which tells you traders are waiting for proof, and petrol stays pricey while they wait.\nWho do you think actually runs that strait right now?",
+ "hashtags": [
+  "trump",
+  "iran",
+  "hormuz",
+  "oil",
+  "petrol",
+  "oilprice",
+  "worldnews",
+  "breakingnews"
+ ]
+}
