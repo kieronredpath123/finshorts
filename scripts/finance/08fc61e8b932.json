@@ -1,0 +1,564 @@
+{
+ "id": "08fc61e8b932",
+ "source": "BBC",
+ "headline": "Democrats push war powers measure after Trump's strikes on Cuba",
+ "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+ "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "title_card": "Can Congress really stop Trump bombing Cuba again?",
+ "hook_type": "name_number",
+ "analysis_type": "myth",
+ "script": "Donald Trump has five days before Congress changes hands. And the people taking over want to freeze his Cuba money. On Monday, American jets hit Havana's port. No vote in Congress came first. Trump calls it a complete success. More strikes are possible. On January third, Democrats take charge of both houses. Hakeem Jeffries, the next speaker, promises a vote to halt the attacks. Case closed? Trump can veto it. He did that over Yemen in twenty nineteen, and Iran in twenty twenty. Both held. Beating one takes two thirds of both chambers. I think that vote is theatre. The chequebook isn't. In nineteen seventy-three, Congress cut the cash for bombing Cambodia. That August, the bombing stopped. Now Senator Tim Kaine wants the same weapon: no Pentagon funding for unauthorised wars. The White House says the site threatened Florida with drones. Democrats say nobody showed them proof. I'll follow the bill. America already pays nearly five point one percent to borrow. A budget fight could make lenders nervous. When American borrowing gets dearer, your mortgage and pension often feel it. My bet? The vote passes in January, Trump vetoes it, and the money fight lasts until spring. If Republicans join in big numbers, I'm wrong. Vetoing a vote is easy. Spending cash you never got isn't. So who should hold the off switch, Trump or Congress?",
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "5 DAYS",
+    "red"
+   ],
+   [
+    "LEFT",
+    "white"
+   ]
+  ],
+  "sub": "Then Congress changes hands",
+  "face": "Donald Trump",
+  "face_label": "US president"
+ },
+ "beats": [
+  {
+   "cam": [
+    -79,
+    31,
+    2.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "Cuba",
+   "cam": [
+    -80,
+    22.5,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "view": "The target: his Cuba money."
+  },
+  {
+   "at": "jets",
+   "cam": [
+    -82,
+    24,
+    6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -81,
+      29
+     ],
+     "to": [
+      -82.35,
+      23.14
+     ],
+     "missile": true
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -82.35,
+      23.14
+     ],
+     "label": "Havana port",
+     "sub": "Hit on Monday",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "success,",
+   "cam": [
+    -82,
+    24,
+    6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "29 Dec 2026",
+    "headline": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+    "photo": "Donald Trump",
+    "label": "More strikes possible"
+   }
+  },
+  {
+   "at": "January",
+   "cam": [
+    -77,
+    38.9,
+    7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "US Congress",
+     "sub": "New members sworn in 3 January"
+    }
+   ]
+  },
+  {
+   "at": "Hakeem",
+   "cam": [
+    -77,
+    38.9,
+    7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "29 Dec 2026",
+    "headline": "Democrats push war powers measure after Trump's strikes on Cuba",
+    "photo": "Hakeem Jeffries",
+    "label": "Set to be House speaker"
+   }
+  },
+  {
+   "at": "veto",
+   "cam": [
+    -90,
+    38,
+    2.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "view": "One signature can kill the vote."
+  },
+  {
+   "at": "Yemen",
+   "cam": [
+    49,
+    24,
+    2.7
+   ],
+   "areas": [
+    {
+     "name": "Yemen",
+     "fill": "red"
+    },
+    {
+     "name": "Iran",
+     "fill": "gold"
+    }
+   ],
+   "face": "Donald Trump",
+   "pins": [
+    {
+     "ll": [
+      47.5,
+      15.6
+     ],
+     "label": "Yemen",
+     "sub": "Vetoed in 2019",
+     "side": "left"
+    },
+    {
+     "ll": [
+      53.7,
+      32.4
+     ],
+     "label": "Iran",
+     "sub": "Vetoed in 2020"
+    }
+   ]
+  },
+  {
+   "at": "thirds",
+   "cam": [
+    -77,
+    38.9,
+    5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "29 Dec 2026",
+    "headline": "Trump set for showdown with Congress over Cuba strikes",
+    "number": "2/3",
+    "number_sub": "of both chambers",
+    "label": "Needed to beat a veto"
+   }
+  },
+  {
+   "at": "Cambodia.",
+   "cam": [
+    105,
+    12.6,
+    4.6
+   ],
+   "areas": [
+    {
+     "name": "Cambodia",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      104.9,
+      11.56
+     ],
+     "label": "Cambodia",
+     "sub": "1973: money cut, bombing stopped"
+    }
+   ]
+  },
+  {
+   "at": "Kaine",
+   "cam": [
+    -78,
+    38,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.056,
+      38.871
+     ],
+     "label": "The Pentagon",
+     "sub": "Whose cash is it?"
+    }
+   ],
+   "card": {
+    "source": "The Defense Post",
+    "date": "29 Dec 2026",
+    "headline": "US Democrats Vow War Powers Vote to Halt Further Strikes on Cuba",
+    "photo": "Tim Kaine",
+    "label": "Wants the funding cut"
+   }
+  },
+  {
+   "at": "Florida",
+   "cam": [
+    -82,
+    26,
+    5.4
+   ],
+   "areas": [
+    {
+     "name": "Florida",
+     "fill": "blue"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -82.35,
+      23.14
+     ],
+     "to": [
+      -80.19,
+      25.77
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -80.19,
+      25.77
+     ],
+     "label": "Florida",
+     "sub": "White House: drone threat"
+    },
+    {
+     "ll": [
+      -82.35,
+      23.14
+     ],
+     "label": "Havana",
+     "sub": "Denies offensive weapons",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "borrow",
+   "cam": [
+    -74,
+    40.7,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "29 Dec 2026",
+    "headline": "Treasury yields rise as investors await Fed Minutes",
+    "number": "5.1%",
+    "number_sub": "just under, for 10 years",
+    "label": "What America pays to borrow"
+   }
+  },
+  {
+   "at": "mortgage",
+   "cam": [
+    -2,
+    54,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk",
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -74,
+      40.7
+     ],
+     "to": [
+      -0.12,
+      51.5
+     ]
+    }
+   ],
+   "view": "Their budget fight. Your mortgage."
+  },
+  {
+   "at": "January,",
+   "cam": [
+    -85,
+    36,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "view": "Vote passes. Trump vetoes. Cash fight."
+  },
+  {
+   "at": "Spending",
+   "cam": [
+    -77,
+    38.9,
+    6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "You can't veto an empty account."
+  },
+  {
+   "at": "switch,",
+   "cam": [
+    -79,
+    31,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "face": "Donald Trump",
+   "question": "Off switch: Trump or Congress?"
+  }
+ ],
+ "photos": {
+  "Donald Trump": [
+   "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
+  ]
+ },
+ "extra_headlines": [
+  "US Democrats Vow War Powers Vote to Halt Further Strikes on Cuba"
+ ],
+ "figures_source": [
+  "https://thedefensepost.com/2026/12/29/democrats-war-powers-cuba/ (new Congress 3 January, Jeffries next speaker, Kaine funding cut, veto, Florida drone claim, no imminent threat shown)",
+  "https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html (10-year Treasury yield just shy of 5.1%)",
+  "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html (complete success, further action possible)",
+  "Plain history: Trump vetoed the Yemen (April 2019) and Iran (May 2020) war powers resolutions, neither overridden; Congress ended funding for US bombing in Cambodia from 15 August 1973"
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "Havana harbour",
+   "type": "place",
+   "at": "Havana's"
+  },
+  {
+   "q": "Hakeem Jeffries",
+   "type": "person",
+   "at": "Hakeem"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "chambers."
+  },
+  {
+   "q": "Tim Kaine",
+   "type": "person",
+   "at": "Tim"
+  },
+  {
+   "q": "The Pentagon",
+   "type": "gov",
+   "at": "Pentagon"
+  },
+  {
+   "q": "United States Treasury Building",
+   "type": "gov",
+   "at": "borrow"
+  }
+ ],
+ "yt_title": "Trump bombed Cuba. Now Democrats want to cut the cash",
+ "caption": "Trump Cuba strikes: Democrats want to cut the military money. A veto can kill the vote, but the chequebook is another story.",
+ "description": "Democrats take over Congress on 3 January and they want a vote to stop any more strikes on Cuba.\nTrump can veto that, like he did on Yemen and Iran. Cutting the money is the bit that worked in 1973.\nWho should get the final say, the president or Congress?",
+ "hashtags": [
+  "trump",
+  "cuba",
+  "congress",
+  "warpowers",
+  "pentagon",
+  "mortgage",
+  "worldnews",
+  "breakingnews"
+ ]
+}
