@@ -1,0 +1,504 @@
+{
+ "id": "a7a72a43f572",
+ "source": "The Guardian",
+ "headline": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+ "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+ "format": "newsglobe",
+ "opener": "statement",
+ "title_card": "Sundar Pichai's Google got robbed on Christmas Day",
+ "hook_type": "name_number",
+ "analysis_type": "myth",
+ "script": "Sundar Pichai's Google got robbed on Christmas Day. The thief doesn't seem to have your emails. What they took could be worse. Google says a hacker exploited a flaw involving one employee's login. They broke into a cloud testing site on Christmas Eve and Christmas Day. They left with code from two Gemini AI models. One is called Carbon, and it's strong at cyber security. So a burglar may be holding part of a locksmith's manual. The FBI is investigating. Nobody's been named. People will panic about Gmail tonight. Google says there's no sign customer data was touched. But it hasn't said whether the thief got the model's weights. That's the trained brain. Code alone is a recipe without the meal. Google has been here before. In twenty ten, it said hackers in China stole its secrets. Within months, it moved its Chinese search engine to Hong Kong. This time, Alphabet shares fell just one point six percent. Security firms like CrowdStrike went up. If your pension tracks American shares, you probably own both. I think investors are too relaxed. Smarter hacking tools mean smarter scams. Banks pay for fraud, then you pay the banks. My bet? By the end of March, Google admits more was taken. If it stays quiet, I was too gloomy. Should AI this powerful be locked up like a weapon, or is that overreacting?",
+ "intro": {
+  "top": "Sundar Pichai",
+  "big": [
+   [
+    "GOOGLE",
+    "white"
+   ],
+   [
+    "ROBBED",
+    "red"
+   ]
+  ],
+  "sub": "AI code stolen on Christmas Day",
+  "face": "Sundar Pichai",
+  "face_label": "Google boss"
+ },
+ "beats": [
+  {
+   "cam": [
+    -100,
+    38,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "face": "Sundar Pichai"
+  },
+  {
+   "at": "thief",
+   "cam": [
+    -120.5,
+    37.4,
+    7
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "face": "Sundar Pichai",
+   "pins": [
+    {
+     "ll": [
+      -122.08,
+      37.42
+     ],
+     "label": "Google HQ",
+     "sub": "Mountain View",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "exploited",
+   "cam": [
+    -120.5,
+    37.4,
+    7
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "29 Dec 2026",
+    "headline": "Google says attacker stole code of Gemini AI models in cyber breach",
+    "logo": "Google",
+    "label": "One employee's login"
+   }
+  },
+  {
+   "at": "Eve",
+   "cam": [
+    -119.5,
+    37.2,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "29 Dec 2026",
+    "headline": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+    "number": "24-25 DEC",
+    "number_sub": "when the hacker was inside",
+    "label": "A cloud testing site"
+   }
+  },
+  {
+   "at": "two",
+   "cam": [
+    -119.5,
+    37.2,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "29 Dec 2026",
+    "headline": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+    "number": "2",
+    "number_sub": "Gemini AI models, code copied",
+    "label": "Hydrogen and Carbon"
+   }
+  },
+  {
+   "at": "burglar",
+   "cam": [
+    -98,
+    39,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Sundar Pichai",
+   "view": "A burglar with a locksmith's manual."
+  },
+  {
+   "at": "FBI",
+   "cam": [
+    -77.5,
+    38.9,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Virginia",
+     "fill": "blue"
+    },
+    {
+     "name": "Maryland",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "29 Dec 2026",
+    "headline": "FBI investigates theft of Google’s state of the art AI model",
+    "number": "NO NAME",
+    "number_sub": "no suspect made public",
+    "label": "FBI investigating"
+   }
+  },
+  {
+   "at": "Gmail",
+   "cam": [
+    -40,
+    45,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "Your Gmail",
+     "sub": "No sign it was touched",
+     "side": "right"
+    },
+    {
+     "ll": [
+      -122.08,
+      37.42
+     ],
+     "label": "Google HQ",
+     "sub": "Mountain View",
+     "side": "right"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.13,
+      51.5
+     ],
+     "to": [
+      -122.08,
+      37.42
+     ]
+    }
+   ]
+  },
+  {
+   "at": "weights.",
+   "cam": [
+    -120.5,
+    37.4,
+    6
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "face": "Sundar Pichai",
+   "view": "Code is the recipe. Weights are the meal."
+  },
+  {
+   "at": "twenty",
+   "cam": [
+    108,
+    34,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "China, 2010",
+     "sub": "Google's secrets stolen",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      116.4,
+      39.9
+     ],
+     "to": [
+      -122.08,
+      37.42
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Hong",
+   "cam": [
+    113.5,
+    24.5,
+    5
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      114.17,
+      22.32
+     ],
+     "label": "Hong Kong",
+     "sub": "Google search moved here",
+     "side": "right"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      116.4,
+      39.9
+     ],
+     "to": [
+      114.17,
+      22.32
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Alphabet",
+   "cam": [
+    -75.5,
+    41.5,
+    6
+   ],
+   "areas": [
+    {
+     "name": "New York",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "29 Dec 2026",
+    "headline": "Google says attacker stole code of Gemini AI models in cyber breach",
+    "number": "-1.6%",
+    "number_sub": "Alphabet shares, Tuesday",
+    "label": "Google's owner"
+   }
+  },
+  {
+   "at": "CrowdStrike",
+   "cam": [
+    -98.5,
+    31,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "29 Dec 2026",
+    "headline": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
+    "logo": "CrowdStrike",
+    "label": "Security shares rose"
+   }
+  },
+  {
+   "at": "relaxed.",
+   "cam": [
+    -90,
+    40,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Sundar Pichai",
+   "view": "Investors are too relaxed."
+  },
+  {
+   "at": "Banks",
+   "cam": [
+    -30,
+    46,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "view": "Banks pay for fraud. You pay the banks."
+  },
+  {
+   "at": "March,",
+   "cam": [
+    -120.5,
+    37.4,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "face": "Sundar Pichai",
+   "pins": [
+    {
+     "ll": [
+      -122.08,
+      37.42
+     ],
+     "label": "More was taken",
+     "sub": "My guess, by end of March",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "Should",
+   "cam": [
+    -98,
+    39,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Sundar Pichai",
+   "question": "Lock up powerful AI like a weapon?"
+  }
+ ],
+ "figures_source": [
+  "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html (24-25 Dec, employee credential flaw, no sign of customer data access, Alphabet -1.6%, CrowdStrike about +1.5%)",
+  "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach (Google hasn't said whether weights were taken)",
+  "FT feed summary 78cbe90d60b6 (FBI investigating; Carbon has advanced cyber security capabilities)",
+  "Plain history: Google's January 2010 disclosure of a hack originating in China, and its March 2010 move of Chinese search to Hong Kong"
+ ],
+ "punch": [
+  {
+   "at": "worse",
+   "text": "WORSE"
+  },
+  {
+   "at": "relaxed",
+   "text": "TOO RELAXED"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Sundar Pichai",
+   "type": "person",
+   "at": "Sundar"
+  },
+  {
+   "q": "Google",
+   "type": "entity",
+   "at": "Google"
+  },
+  {
+   "q": "FBI headquarters J. Edgar Hoover Building",
+   "type": "gov",
+   "at": "FBI"
+  },
+  {
+   "q": "Hong Kong skyline",
+   "type": "place",
+   "at": "Hong"
+  },
+  {
+   "q": "CrowdStrike",
+   "type": "entity",
+   "at": "CrowdStrike"
+  },
+  {
+   "q": "bank card payment",
+   "type": "thing",
+   "at": "Banks"
+  }
+ ],
+ "yt_title": "Sundar Pichai's Google got robbed on Christmas Day",
+ "caption": "Google hacked: a thief stole Gemini AI code on Christmas Day. Your Gmail looks fine, but that's not the scary part",
+ "description": "Someone got into a Google test system over Christmas and left with code from two Gemini models.\nGoogle says there's no sign customer data was touched. It hasn't said if the thief got the trained model itself.\nWould you lock AI like this up like a weapon?",
+ "hashtags": [
+  "google",
+  "gemini",
+  "sundarpichai",
+  "googlehack",
+  "cybersecurity",
+  "ai",
+  "tech",
+  "breakingnews"
+ ]
+}
