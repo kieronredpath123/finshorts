@@ -1,0 +1,509 @@
+{
+ "id": "24ef65fa53ee",
+ "source": "The Guardian",
+ "headline": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+ "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+ "format": "newsglobe",
+ "opener": "statement",
+ "title_card": "Sam Altman called off the AI jobs apocalypse",
+ "hook_type": "consequence",
+ "analysis_type": "ripple",
+ "script": "Sam Altman said AI's jobs apocalypse was off. Britain's graduates might disagree. And the bill could land on someone who already has a job. Four years ago, one giant British jobs site advertised a hundred and eighty thousand graduate roles. This year, it's forty thousand. For every nine adverts back then, two are left. The site's boss, James Reed, says jobs are being devoured by AI. Coding and data entry got hit hard. In May, Altman told a Sydney conference something very different. He'd expected more entry-level jobs to be gone by now. He was delighted to be wrong. So who's right? Reed also blames higher taxes. And this is one website, not the whole country. A survey of graduate employers says hiring actually rose four percent. But each vacancy pulled in a hundred and forty-one applications. No first job means no first pay rise. That's extra years at home, or rent topped up by mum and dad. Then the pension starts late and misses its best growing years. If you've got kids, that bill has your name on it. I think Altman celebrated too early. AI doesn't need to fire anyone. The advert just never goes up. I'd expect Reed's number to shrink again next year. Back above fifty thousand, and I called this badly. Would you tax firms that swap graduates for AI, or leave them alone?",
+ "intro": {
+  "top": "Sam Altman",
+  "big": [
+   [
+    "-78%",
+    "red"
+   ],
+   [
+    "JOB ADS",
+    "white"
+   ]
+  ],
+  "sub": "Graduate jobs on one giant UK site",
+  "face": "Sam Altman",
+  "face_label": "OpenAI boss"
+ },
+ "beats": [
+  {
+   "cam": [
+    -60,
+    42,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "red"
+    }
+   ],
+   "face": "Sam Altman"
+  },
+  {
+   "at": "Britain's",
+   "cam": [
+    -2.5,
+    54,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "face": "Sam Altman",
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "UK graduates",
+     "sub": "Fewer first jobs",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Four",
+   "cam": [
+    -1.5,
+    52.5,
+    5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "The Next Web",
+    "date": "29 Dec 2026",
+    "headline": "Reed’s boss says AI is devouring UK jobs as its graduate ads fall to 40,000",
+    "number": "180,000",
+    "number_sub": "graduate jobs, four years ago",
+    "label": "Reed's jobs site"
+   }
+  },
+  {
+   "at": "forty",
+   "cam": [
+    -1.5,
+    52.5,
+    5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "The Next Web",
+    "date": "29 Dec 2026",
+    "headline": "Reed’s boss says AI is devouring UK jobs as its graduate ads fall to 40,000",
+    "number": "40,000",
+    "number_sub": "graduate jobs this year",
+    "label": "Reed's jobs site"
+   }
+  },
+  {
+   "at": "nine",
+   "cam": [
+    -2.5,
+    54,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "9 adverts then",
+     "sub": "2 left now",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "boss,",
+   "cam": [
+    -0.6,
+    51.8,
+    7
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "29 Dec 2026",
+    "headline": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+    "number": "DEVOURED",
+    "number_sub": "by AI, says James Reed",
+    "label": "Coding and data entry hit hard"
+   }
+  },
+  {
+   "at": "May,",
+   "cam": [
+    146,
+    -30,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Australia",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      151.2,
+      -33.87
+     ],
+     "label": "Sydney",
+     "sub": "Altman, May 2026",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.4,
+      37.77
+     ],
+     "to": [
+      151.2,
+      -33.87
+     ]
+    }
+   ],
+   "card": {
+    "source": "Reuters",
+    "date": "26 May 2026",
+    "headline": "OpenAI's Altman says AI unlikely to lead to 'jobs apocalypse'",
+    "photo": "Sam Altman",
+    "label": "OpenAI boss"
+   }
+  },
+  {
+   "at": "delighted",
+   "cam": [
+    -119,
+    37.5,
+    5
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "gold"
+    }
+   ],
+   "face": "Sam Altman",
+   "pins": [
+    {
+     "ll": [
+      -122.4,
+      37.77
+     ],
+     "label": "OpenAI",
+     "sub": "“Delighted to be wrong”",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "taxes.",
+   "cam": [
+    -2.5,
+    54,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "Higher taxes",
+     "sub": "Reed blames these too",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "survey",
+   "cam": [
+    -1.8,
+    53,
+    4.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "card": {
+    "source": "The Next Web",
+    "date": "29 Dec 2026",
+    "headline": "Reed’s boss says AI is devouring UK jobs as its graduate ads fall to 40,000",
+    "number": "+4%",
+    "number_sub": "graduate hiring, employer survey",
+    "label": "The other side"
+   }
+  },
+  {
+   "at": "vacancy",
+   "cam": [
+    -1.8,
+    53,
+    5.4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "The Next Web",
+    "date": "29 Dec 2026",
+    "headline": "Reed’s boss says AI is devouring UK jobs as its graduate ads fall to 40,000",
+    "number": "141",
+    "number_sub": "applications per graduate job",
+    "label": "Institute of Student Employers"
+   }
+  },
+  {
+   "at": "first",
+   "cam": [
+    -2.5,
+    54,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "No first job. No first pay rise."
+  },
+  {
+   "at": "home,",
+   "cam": [
+    -2,
+    53.5,
+    4.4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -2.24,
+      53.48
+     ],
+     "label": "Mum and dad",
+     "sub": "Topping up the rent",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "Your pension",
+     "sub": "Starts years late",
+     "side": "right",
+     "at": "pension"
+    }
+   ]
+  },
+  {
+   "at": "think",
+   "cam": [
+    -70,
+    42,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "red"
+    }
+   ],
+   "face": "Sam Altman",
+   "arcs": [
+    {
+     "from": [
+      -122.4,
+      37.77
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    }
+   ],
+   "view": "Altman celebrated too early."
+  },
+  {
+   "at": "advert",
+   "cam": [
+    -2.5,
+    54,
+    3
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "red"
+    }
+   ],
+   "face": "Sam Altman",
+   "view": "No firing. The advert just vanishes."
+  },
+  {
+   "at": "Reed's",
+   "cam": [
+    -1,
+    52.2,
+    5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "Under 40,000",
+     "sub": "My guess for 2027",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Would",
+   "cam": [
+    -2.5,
+    54,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "face": "Sam Altman",
+   "question": "Tax firms that swap graduates for AI?"
+  }
+ ],
+ "extra_headlines": [
+  "OpenAI's Altman says AI unlikely to lead to 'jobs apocalypse'",
+  "Reed’s boss says AI is devouring UK jobs as its graduate ads fall to 40,000"
+ ],
+ "figures_source": [
+  "https://thenextweb.com/news/ai-uk-jobs-reed-graduate-ads-fall-40000 (180,000 to 40,000; site at 50,000 in July 2026; ISE hiring +4%)",
+  "https://startupfortune.com/reed-boss-says-ai-is-devouring-uk-jobs-as-graduate-ads-fall-nearly-80/ (141 applications per vacancy; Reed also blames taxes)",
+  "https://www.thestar.com.my/tech/tech-news/2026/05/26/openai039s-altman-says-ai-unlikely-to-lead-to-039jobs-apocalypse039 (Reuters: Altman, Sydney, 'delighted to be wrong')",
+  "Simple maths: 40,000 / 180,000 = 2 in 9, a 78% fall"
+ ],
+ "punch": [
+  {
+   "at": "devoured",
+   "text": "DEVOURED"
+  },
+  {
+   "at": "early.",
+   "text": "TOO EARLY"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Sam Altman",
+   "type": "person",
+   "at": "Sam"
+  },
+  {
+   "q": "Big Ben London",
+   "type": "place",
+   "at": "Britain's"
+  },
+  {
+   "q": "laptop job search",
+   "type": "thing",
+   "at": "site"
+  },
+  {
+   "q": "computer code screen",
+   "type": "thing",
+   "at": "Coding"
+  },
+  {
+   "q": "Sydney Opera House",
+   "type": "place",
+   "at": "Sydney"
+  },
+  {
+   "q": "rent house keys",
+   "type": "thing",
+   "at": "rent"
+  }
+ ],
+ "yt_title": "Sam Altman called off the AI jobs apocalypse",
+ "caption": "AI taking graduate jobs in the UK: one giant site went from 180,000 adverts to 40,000. Sam Altman said the apocalypse was off",
+ "description": "Reed's site had about 180,000 graduate jobs four years ago. Now it's 40,000, and its boss says AI is devouring them (he blames taxes too).\nIf your kid can't land a first job, that cost ends up at your kitchen table.\nWould you tax firms that swap graduates for AI?",
+ "hashtags": [
+  "samaltman",
+  "aijobs",
+  "graduatejobs",
+  "ukjobs",
+  "openai",
+  "ai",
+  "jobs",
+  "worldnews"
+ ]
+}
