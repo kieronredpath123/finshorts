@@ -1,7 +1,7 @@
 import json
 import tempfile
 import unittest
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest import mock
 
@@ -16,12 +16,16 @@ class Recheck(unittest.TestCase):
     def setUp(self):
         self.dir = Path(tempfile.mkdtemp())
         (self.dir / "v1.json").write_text(json.dumps({"youtube_title": "Trump's library & the Red Cross"}))
+        self.patched = []
         self.titles = ["something else 5 views play short"]
         self.failed = {"platform": "youtube", "success": False, "error_code": LIMIT, "error_message": "limit reached",
                        "upload_timestamp": "2026-12-22T17:46:02Z"}
         self.replies = {"req1": (200, {"status": "failed", "results": [self.failed]})}
         for name, value in {"state_dir": lambda ch: self.dir, "OUT": self.dir,
-                            "channel": lambda ch: {"youtube_handle": "x"},
+                            "channel": lambda ch: {"youtube_handle": "x", "platform_schedule": {
+                                "youtube": {"slots": [8.5, 12, 15, 18, 20, 22]}}},
+                            "_job_id": lambda ch, vid: "job-" + vid,
+                            "_set_publish_time": lambda job, when: self.patched.append((job, when)) or True,
                             "live_titles": lambda handle: self.titles,
                             "_status": lambda rid: self.replies.get(rid, (404, {}))}.items():
             p = mock.patch.object(recheck, name, value)
@@ -83,6 +87,40 @@ class Recheck(unittest.TestCase):
     def test_gives_up_after_two_retries(self):
         self.save(status="scheduled", results=[], retries=2)
         self.assertEqual(self.run_check(), [])
+
+    def test_delayed_videos_are_spread_between_the_slots(self):
+        now = datetime(2026, 12, 28, 22, 30, tzinfo=timezone.utc)
+        recs = {}
+        for i in range(3):
+            recs[f"v{i}"] = {"at": "2026-12-28T21:00:00+00:00", "visibility": "public", "request_id": f"r{i}",
+                             "status": "scheduled", "results": []}
+            self.replies[f"r{i}"] = (200, {"status": "retryable", "results": [
+                {**self.failed, "retry_at": "2026-12-29T08:11:37.785028+00:00"}]})
+        (self.dir / "posted.json").write_text(json.dumps(recs))
+        self.assertEqual(self.run_check(now), [])
+        self.assertEqual(self.run_check(now), [])   # a second look must not move them again
+        self.assertEqual([j for j, _ in self.patched], ["job-v0", "job-v1", "job-v2"])
+        for (_, got), (h, m) in zip(self.patched, [(10, 15), (13, 30), (16, 30)]):
+            self.assertLessEqual(abs(got - datetime(2026, 12, 29, h, m, tzinfo=timezone.utc)), timedelta(minutes=7))
+
+    def test_spacing_skips_past_and_taken_times(self):
+        now = datetime(2026, 12, 29, 10, 30, tzinfo=timezone.utc)
+        taken = {"a": {"results": [{"platform": "youtube", "success": True, "upload_at": "2026-12-29T13:40:00Z"}]}}
+        got = recheck.spaced_time("finance", taken, now)
+        self.assertLessEqual(abs(got - datetime(2026, 12, 29, 16, 30, tzinfo=timezone.utc)), timedelta(minutes=7))
+        late = recheck.spaced_time("finance", {}, datetime(2026, 12, 29, 21, 30, tzinfo=timezone.utc))
+        self.assertEqual(late.date().isoformat(), "2026-12-30")
+
+    def test_spacing_uses_london_time_in_summer(self):
+        got = recheck.spaced_time("finance", {}, datetime(2026, 7, 1, 7, 30, tzinfo=timezone.utc))
+        self.assertLessEqual(abs(got - datetime(2026, 7, 1, 9, 15, tzinfo=timezone.utc)), timedelta(minutes=7))
+
+    def test_a_refused_change_leaves_upload_posts_own_time(self):
+        self.replies["req1"] = (200, {"status": "retryable", "results": [
+            {**self.failed, "retry_at": "2026-12-23T08:55:00Z"}]})
+        with mock.patch.object(recheck, "_set_publish_time", lambda job, when: False):
+            self.assertEqual(self.run_check(BEFORE_RESET), [])
+        self.assertNotIn("publish_at", self.record())
 
     def test_a_late_repost_does_not_fill_todays_slot(self):
         now = datetime(2026, 12, 24, 11, 17, tzinfo=schedule.LONDON)

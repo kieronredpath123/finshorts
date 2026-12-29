@@ -36,8 +36,9 @@ def outcome(res):
             "upload_at": ts.get("$date") if isinstance(ts, dict) else ts}
 
 
-def post(vid, channel_name, visibility=None, platforms=None, request_id=None):
-    """request_id: our own id for this upload, so a retry can be looked up even if its record was lost."""
+def post(vid, channel_name, visibility=None, platforms=None, request_id=None, publish_at=None):
+    """request_id: our own id for this upload, so a retry can be looked up even if its record was lost.
+    publish_at: upload to YouTube now but have YouTube make it public at this time (UTC datetime)."""
     ch = channel(channel_name)
     visibility = visibility or os.environ.get("POST_VISIBILITY", "public")
     platforms = platforms or platforms_for(ch)
@@ -77,6 +78,8 @@ def post(vid, channel_name, visibility=None, platforms=None, request_id=None):
         ("async_upload", "true"),
         ("external_id", f"{channel_name}:{vid}"),
     ]
+    if publish_at:
+        data.append(("youtube_publish_at", publish_at.strftime("%Y-%m-%dT%H:%M:%SZ")))   # YouTube keeps it private until then
     # irregular timing: aim each post at a random moment within ±25 min of its peak slot, like a person posting
     slot = current_slot(ch)
     if slot is not None and os.environ.get("POST_JITTER", "true") == "true":
@@ -118,6 +121,8 @@ def post(vid, channel_name, visibility=None, platforms=None, request_id=None):
     posted[vid] = {"at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "visibility": visibility,
                    "platforms": platforms, "request_id": req, "status": (status or {}).get("status"),
                    "results": results}
+    if publish_at:
+        posted[vid]["publish_at"] = publish_at.isoformat(timespec="seconds")
     write_json(sd / "posted.json", posted)
     return status
 

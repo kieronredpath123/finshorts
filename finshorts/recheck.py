@@ -10,8 +10,13 @@ A retry must never publish a video twice, so anything uncertain is left alone un
   (`retry_at`) or already retried (`retried_in`) is skipped;
 - a YouTube retry needs the public channel page to load and not show the video;
 - each retry has a fixed request id, so one whose record was lost is found and adopted, not sent again.
+
+Delayed YouTube videos (the shared limit runs out most evenings) used to all come out just after the 08:00
+reset, on top of the 08:30 video. Each now gets its own time between the normal slots (Kieron 29 Dec 2026):
+uploaded early, with `youtube_publish_at` telling YouTube when to make it public.
 """
 import json
+import random
 import re
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
@@ -20,6 +25,7 @@ import requests
 
 from .config import OUT, channel, read_json, state_dir, write_json
 from .post import API, _headers, outcome
+from .schedule import LONDON
 
 LOOKBACK = timedelta(hours=30)
 MAX_RETRIES = 2
@@ -30,6 +36,8 @@ RETRY_CODES = {"youtube_rate_limited", "rate_limited", "youtube_api_quota_exceed
 # YouTube's upload budget resets at midnight Pacific (08:00 UK), so retrying these before then just fails again
 WAIT_FOR_RESET = {"youtube_rate_limited", "youtube_api_quota_exceeded", "youtube_project_daily_upload_limit"}
 PACIFIC = ZoneInfo("America/Los_Angeles")
+MIN_GAP = timedelta(minutes=45)       # between a delayed YouTube video and any other one
+UPLOAD_LEAD = timedelta(minutes=30)   # time to render, upload and process before it goes public
 RETRY_WORDS = ("rate limit", "try again", "retry later", "temporarily", "timed out", "timeout")
 
 
@@ -107,6 +115,69 @@ def _safe_to_retry(channel_name, vid, rec, platforms):
     return False
 
 
+def _when(text):
+    try:
+        d = datetime.fromisoformat(str(text).replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+
+
+def spaced_time(channel_name, posted, now, after=None):
+    """The next free time (UTC) for a delayed YouTube video: halfway between two of the day's YouTube slots, away
+    from every other delayed or published one. after: when it will be uploaded, if that isn't now."""
+    slots = sorted(channel(channel_name).get("platform_schedule", {}).get("youtube", {}).get("slots") or [])
+    if len(slots) < 2:
+        return None
+    taken = [_when(rec.get("publish_at")) for rec in posted.values()]
+    taken += [_when(x.get("upload_at")) for rec in posted.values() if not rec.get("publish_at")
+              for x in rec.get("results") or [] if x.get("platform") == "youtube" and x.get("success")]
+    taken = [t for t in taken if t]
+    earliest = max(now, after or now) + UPLOAD_LEAD
+    midnight = earliest.astimezone(LONDON).replace(hour=0, minute=0, second=0, microsecond=0)
+    for day in range(4):
+        for a, b in zip(slots, slots[1:]):
+            minutes = round((a + b) * 30)
+            t = (midnight + timedelta(days=day)).replace(hour=minutes // 60, minute=minutes % 60)
+            t = (t + timedelta(minutes=random.randint(-7, 7))).astimezone(timezone.utc)
+            if t >= earliest and all(abs(t - o) >= MIN_GAP for o in taken):
+                return t
+    return None
+
+
+def _job_id(channel_name, vid):
+    """Job id of this video's waiting YouTube upload on Upload-Post, or None."""
+    r = requests.get(f"{API}/uploadposts/schedule", headers=_headers(), timeout=30)
+    jobs = r.json().get("scheduled_posts", []) if r.ok else []
+    ids = [j.get("job_id") for j in jobs if j.get("external_id") == f"{channel_name}:{vid}"
+           and "youtube" in (j.get("platforms") or [])]
+    return ids[0] if len(ids) == 1 else None
+
+
+def _set_publish_time(job_id, when):
+    r = requests.patch(f"{API}/uploadposts/schedule/{job_id}", headers=_headers(), timeout=30,
+                       json={"fields": {"youtube_publish_at": when.strftime("%Y-%m-%dT%H:%M:%SZ")}})
+    if not r.ok:
+        print(f"  could not set the publish time: HTTP {r.status_code}")
+    return r.ok
+
+
+def _space_out(channel_name, vid, rec, posted, retry_at, now):
+    """Upload-Post will upload this one itself just after the reset: keep that, but have YouTube publish it later."""
+    if rec.get("publish_at"):
+        return
+    try:
+        job = _job_id(channel_name, vid)
+        when = spaced_time(channel_name, posted, now, retry_at)
+        if job and when and _set_publish_time(job, when):
+            rec["publish_at"] = when.isoformat(timespec="seconds")
+            print(f"  {vid}: delayed by the shared limit, will go public {when.astimezone(LONDON):%a %H:%M} London")
+        else:
+            print(f"  {vid}: couldn't space this one out (job found: {bool(job)}), it goes up at Upload-Post's time")
+    except (requests.RequestException, ValueError) as e:
+        print(f"  {vid}: couldn't space this one out: {type(e).__name__}")
+
+
 def check(channel_name, now=None):
     """Update posted.json with real outcomes. Returns [(vid, [platforms to retry])]."""
     now = now or datetime.now(timezone.utc)
@@ -127,9 +198,13 @@ def check(channel_name, now=None):
             if code != 200:
                 print(f"  {vid}: status HTTP {code}")
                 continue
+            raw = body.get("results") or []
+            waiting = [_when(x["retry_at"]) for x in raw
+                       if x.get("platform") == "youtube" and not x.get("success") and x.get("retry_at")]
+            if waiting and waiting[0] and waiting[0] > now:
+                _space_out(channel_name, vid, rec, posted, waiting[0], now)
             if body.get("status") not in ("completed", "failed"):
                 continue  # not published yet
-            raw = body.get("results", [])
             if body.get("retries") or any(x.get("retry_at") or x.get("retried_in") for x in raw if not x.get("success")):
                 print(f"  {vid}: Upload-Post is retrying this one itself, leaving it alone")
                 continue
