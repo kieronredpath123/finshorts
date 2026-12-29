@@ -60,6 +60,10 @@ jobs:
       - name: Render and post
         if: env.PREVIEW == ''
         run: python run.py produce --channel all
+      - name: Space out delayed YouTube videos (cheap, posts nothing)
+        if: always() && env.PREVIEW == ''
+        continue-on-error: true
+        run: python run.py recheck dry --channel all
       - name: Render preview (nothing is posted)
         if: env.PREVIEW != ''
         run: |

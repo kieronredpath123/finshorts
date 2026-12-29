@@ -15,6 +15,7 @@
 import argparse
 import os
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 
 from finshorts.config import OUT, ROOT, channels, load_env, read_json, scripts_dir, state_dir
@@ -78,15 +79,19 @@ def main():
             print(f"retry: {todo or 'nothing'}")
             if todo and "dry" not in a.args:
                 from finshorts.post import post
-                from finshorts.recheck import mark_retry, retry_id
+                from finshorts.recheck import mark_retry, retry_id, spaced_time
                 from finshorts.render import render
                 os.environ["POST_JITTER"] = "false"  # the slot has passed: post straight away
                 for vid, plats in todo:
-                    old = read_json(state_dir(ch) / "posted.json", {}).get(vid, {})
+                    posted = read_json(state_dir(ch) / "posted.json", {})
+                    old = posted.get(vid, {})
                     try:
                         if not (OUT / f"{vid}.mp4").exists():
                             render(scripts_dir(ch) / f"{vid}.json", ch)
-                        res = post(vid, ch, "public", plats, request_id=retry_id(ch, vid, old))
+                        # YouTube catch-ups get their own time between the slots, not one straight after another
+                        when = spaced_time(ch, {k: v for k, v in posted.items() if k != vid},
+                                           datetime.now(timezone.utc)) if plats == ["youtube"] else None
+                        res = post(vid, ch, "public", plats, request_id=retry_id(ch, vid, old), publish_at=when)
                     except Exception as e:
                         print(f"!! retry {vid}: {e}")
                         res = None

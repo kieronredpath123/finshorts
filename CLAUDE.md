@@ -17,7 +17,9 @@ Automated finance-news shorts for TikTok and YouTube Shorts.
    **GitHub Actions `recheck`** (hourly at :50) asks Upload-Post what actually happened to each recent post
    (a scheduled post can still be refused at publish time) and re-posts transient failures; YouTube
    "rate limit" and shared-upload-limit refusals wait until its daily reset at midnight Pacific (08:00 UK), and are only
-   re-posted if the public channel page confirms the video isn't up (tests: `python -m unittest discover tests`).
+   re-posted if the public channel page confirms the video isn't up. Delayed YouTube videos don't all go out at the reset:
+   each is uploaded then but made public at its own time between two YouTube slots (`recheck.spaced_time`, Kieron 29 Dec); `produce`
+   also runs this check, because GitHub skips many of the hourly runs (tests: `python -m unittest discover tests`).
 4. **GitHub Actions `analytics`** (04:40 and 16:40 UTC) pulls follower counts, daily views and per-video stats
    (views, likes, watch time, retention, new followers) from Upload-Post's analytics API with the same
    `UPLOAD_POST_API_KEY`, stores them in `state/<channel>/analytics/`, and rewrites `reports/<channel>/latest.md`
