@@ -58,7 +58,7 @@ class Faces(unittest.TestCase):
         im = Image.new("RGB", (800, 900))
         with mock.patch.object(visuals, "_wikipedia_portrait", return_value=(im, "u", "c")):
             self.assertEqual(whiteboard._fetch_photo("Some Body", "person", set()), (im, "c"))
-        with mock.patch.object(visuals, "_wikipedia_portrait", side_effect=RuntimeError("down")), \
+        with mock.patch.object(visuals, "_wikipedia_portrait", lambda n: 1 / 0), \
                 mock.patch.object(visuals, "_usgov", return_value=[("u", None)]), \
                 mock.patch.object(visuals, "_download", return_value=im):
             self.assertEqual(whiteboard._fetch_photo("Some Body", "person", set()), (im, None))
