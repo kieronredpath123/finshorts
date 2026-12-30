@@ -837,7 +837,7 @@ class NewsGlobe:
         if s.get("view"):
             k = ease_out(lt / 0.35)
             v = s["view"]
-            c1 = chip("MY VIEW", 40, WHITE, RED, (24, 12), 10, "Black")
+            c1 = chip(s.get("view_label", "MY VIEW"), 40, WHITE, RED, (24, 12), 10, "Black")
             paste(base, c1, W / 2, 900, back(lt / 0.35), k)
             f = font("Black", 64)
             for i, ln in enumerate(_wrap(v.upper(), f, 900)[:4]):

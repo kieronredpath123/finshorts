@@ -13,7 +13,7 @@ from .config import QUOTE_PLATFORMS, read_json, scripts_dir, state_dir
 
 HOOK_TYPES = {"name_number", "question", "contrarian", "you", "consequence"}
 ANALYSIS_TYPES = {"history", "follow_money", "bull_bear", "prediction", "myth", "scale", "ripple"}
-REQUIRED = ["id", "source", "headline", "url", "title_card", "hook_type", "analysis_type", "script",
+REQUIRED = ["id", "source", "headline", "url", "title_card", "hook_type", "analysis_type", "shape", "ending", "script",
             "visuals", "yt_title", "caption", "description", "hashtags"]
 SIGN_OFF = "follow for tomorrow's market story in sixty seconds"
 
@@ -27,6 +27,74 @@ RETIRED = ["my take", "here's why that matters", "here's where you come in", "he
 OPINION = re.compile(r"\b(i think|i reckon|i'd|i would|i'm|i don't|i doubt|i suspect|i'll bet|i bet|my read|"
                      r"my guess|my bet|my view|honestly|if you ask me|personally|in my view|opinion|"
                      r"my money's on|call me|i'm calling)\b", re.I)
+
+
+# Payout rules (30 Dec 2026, SCRIPT_GUIDE.md "Payout rules"). YouTube won't pay a channel whose videos look "made with a
+# template". Of the 40 scripts before this rule, 34 had an "I'm wrong if" line and all 30 newest ended on a question.
+SHAPES = {"take_first", "clues", "timeline", "two_sides", "one_thing"}
+ENDINGS = {"question", "prediction", "verdict", "callback", "flip"}
+VIEW_LABELS = {"MY VIEW", "THE CATCH", "FOR YOU", "BEEN HERE BEFORE", "THE OTHER SIDE", "THE NUMBER", "THE VERDICT"}
+# Allowed, but not if either of the last two scripts used it.
+HABITS = {
+    "\"I'm wrong if\" line": re.compile(
+        r"\b(i'm|i was|i am|i got (it|this)|got it|proves? me|i called (it|this)|admit i'm) (wrong|badly|too \w+)\b"),
+    "\"my bet\" line": re.compile(r"\bmy (bet|prediction|call|guess)\b|\bi'd bet\b|\bi'm calling it\b"),
+}
+# YouTube also refuses AI personas that present as a human expert advising on finance, law, health or politics.
+PERSONA = re.compile(r"\b(as an? (\w+ )?(analyst|trader|economist|banker|adviser|advisor|expert)|i work (in|at|for)|"
+                     r"i used to work|in my (job|career|line of work)|at my desk|my (clients?|colleagues|boss|portfolio|"
+                     r"mortgage|pension|salary)|i (trade|invest|own shares)|trust me)\b", re.I)
+ADVICE = re.compile(r"\b(you should|you need to|i'd|i would|you'd better|make sure you) "
+                    r"(buy|sell|invest|short|dump|hold|put your|move your|switch your|vote)\b", re.I)
+
+
+def ending_of(sc):
+    """How a script closes. Scripts from before the `ending` field count as a question if they end on one."""
+    return sc.get("ending") or ("question" if str(sc.get("script", "")).strip().endswith("?") else None)
+
+
+def check_payout(sc, low, last2):
+    """The parts of YouTube's and TikTok's payout rules a script can be checked for."""
+    errors, warns = [], []
+    for field, allowed in (("shape", SHAPES), ("ending", ENDINGS)):
+        v = sc.get(field)
+        if v and v not in allowed:
+            errors.append(f"{field} `{v}` not one of {sorted(allowed)}")
+        elif v and v in {(ending_of(r) if field == "ending" else r.get(field)) for r in last2}:
+            errors.append(f"{field} `{v}` was used in one of the last two scripts: pick another")
+    ends_q = low.strip().endswith("?")
+    if sc.get("ending") == "question" and not ends_q:
+        errors.append("ending is question, but the script doesn't end on one")
+    elif sc.get("ending") in ENDINGS - {"question"} and ends_q:
+        errors.append(f"ending is {sc['ending']}, so don't close on a question (ask it in the description instead)")
+    if sc.get("shape") == "take_first" and not OPINION.search(" ".join(low.split()[:60])):
+        errors.append("shape is take_first: say your opinion within the first 60 words")
+    for name, rx in HABITS.items():
+        if rx.search(low) and any(rx.search(r.get("script", "").lower().replace("’", "'")) for r in last2):
+            errors.append(f"{name} was in one of the last two scripts: make the point another way")
+    text = " ".join([low, str(sc.get("description", "")), str(sc.get("caption", ""))]).replace("’", "'")
+    m = PERSONA.search(text)
+    if m:
+        errors.append(f"\"{m.group()}\" makes the AI narrator sound like a real person or expert; cut it")
+    m = ADVICE.search(text)
+    if m:
+        errors.append(f"\"{m.group()}\" is advice; say what happens, never what the viewer should do")
+    beats = [b for b in sc.get("beats") or [] if isinstance(b, dict)]
+    asks = [k for k, b in enumerate(beats) if b.get("question")]
+    if sc.get("ending") == "question" and beats and not beats[-1].get("question"):
+        errors.append("ending is question: the last beat needs \"question\"")
+    elif sc.get("ending") in ENDINGS - {"question"} and asks:
+        errors.append(f"ending is {sc['ending']}: no \"question\" beat, close on a \"view\" beat instead")
+    labels = [b.get("view_label", "MY VIEW") for b in beats if b.get("view")]
+    for x in sorted(set(labels) - VIEW_LABELS):
+        errors.append(f"view_label `{x}` not one of {sorted(VIEW_LABELS)}")
+    if len(labels) > 1 and len(set(labels)) == 1:
+        errors.append("every view beat has the same label: give each its own `view_label`")
+    links = {u for u in re.findall(r"https?://[^\s\"')]+", f"{sc.get('url', '')} {sc.get('figures_source', '')}")}
+    if len(links) < 2:
+        warns.append("only one source: add context from a second one and list its link in `figures_source`, "
+                     "so the video isn't one article read aloud")
+    return errors, warns
 
 
 def _words(text):
@@ -260,8 +328,6 @@ def check_beats(sc, ch, low):
         errors.append("intro needs \"face\": \"<full name>\" (face-first opening: the famous person's photo on frame one)")
     if not intro.get("big"):
         errors.append("intro needs a \"big\" title line, e.g. [[\"1930\", \"red\"], [\"- 2026\", \"white\"]]")
-    if not (beats[-1] or {}).get("question"):
-        warns.append("end on a beat with \"question\": the pick-a-side comment question")
     # every headline card must be a real headline as published (from the feed), never written by us
     known = {sc.get("headline", "")}
     for f in ("candidates.json", "used.json"):
@@ -404,6 +470,10 @@ def check(path, ch="finance"):
         errors.append(f"analysis_type `{at}` not one of {sorted(ANALYSIS_TYPES)}")
     if at and at in {r.get("analysis_type") for r in last2}:
         errors.append(f"analysis_type `{at}` was used in one of the last two scripts: pick another")
+
+    e2, w2 = check_payout(sc, low, last2)
+    errors += e2
+    warns += w2
 
     # The analysis itself
     if not re.search(r"\b(you|your|you're)\b", low):

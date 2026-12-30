@@ -63,7 +63,8 @@ def post(vid, channel_name, visibility=None, platforms=None, request_id=None, pu
         ("title", meta["caption_full"][:2000]),            # TikTok caption + fallback title
         ("youtube_title", meta["youtube_title"][:100]),
         ("youtube_description", f"{meta.get('description') or meta['caption']}\n\n"
-                                f"Story via {meta.get('source')}. Not financial advice.\n"
+                                f"Story via {meta.get('source')}. News commentary, not financial advice. "
+                                "The narrator is an AI voice, not a real person.\n"
                                 + (("Photos: " + "; ".join(c for c in meta["credits"] if "Solar System Scope" not in c)
                                     + ", via Wikimedia Commons.\n") if any("Solar System Scope" not in c for c in meta.get("credits") or []) else "")
                                 + "".join(c + ".\n" for c in meta.get("credits") or [] if "Solar System Scope" in c)
