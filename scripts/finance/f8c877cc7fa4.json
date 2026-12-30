@@ -1,0 +1,569 @@
+{
+ "id": "f8c877cc7fa4",
+ "source": "The Verge",
+ "headline": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+ "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+ "format": "newsglobe",
+ "opener": "statement",
+ "title_card": "Mark Zuckerberg's AI boss called humans stupid",
+ "hook_type": "name_number",
+ "analysis_type": "follow_money",
+ "script": "Mark Zuckerberg's AI boss called humans stupid. On tape. But the scariest part is what he thinks replaces your wages. Alexandr Wang is twenty-nine. Meta bet fourteen billion dollars on his startup. This summer, he spoke at a private retreat for founders. The New York Times got the recording. He reportedly said AI will beat us at building businesses. A few labs, Meta included, would soon control the global economy. And everyone else? Governments would share out the money. Maybe the world just looks like Norway, he said. Wang has apologised. He called his language totally dumb, and says the clips lack context. The host says he pushed him to be provocative. And Zuckerberg says AI should empower workers, not replace them. Follow the money anyway. Norway got comfortable because the public owned a huge share of its oil. Nobody handed you a share of the AI. Shareholders get paid first. In May, Meta cut about eight thousand jobs. This year it expects to spend up to a hundred and forty-five billion dollars. You could be on both sides. Your pension probably owns a sliver of Meta. Your salary is worth far more than that sliver. I think the Norway bit is wishful thinking. Show me one government paying an AI dividend, and I'll admit I'm wrong. Would you take free AI money, or keep your job?",
+ "intro": {
+  "top": "Mark Zuckerberg",
+  "big": [
+   [
+    "“STUPID”",
+    "red"
+   ],
+   [
+    "HUMANS",
+    "white"
+   ]
+  ],
+  "sub": "What his AI boss said on tape",
+  "face": "Mark Zuckerberg",
+  "face_label": "Meta boss"
+ },
+ "beats": [
+  {
+   "cam": [
+    -100,
+    38,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "face": "Mark Zuckerberg"
+  },
+  {
+   "at": "tape.",
+   "cam": [
+    -119.5,
+    37.3,
+    5
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "face": "Mark Zuckerberg",
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "The Verge",
+    "date": "29 Dec 2026",
+    "headline": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "number": "“STUPID”",
+    "number_sub": "his word for humans",
+    "label": "Leaked recording"
+   }
+  },
+  {
+   "at": "wages.",
+   "cam": [
+    -98,
+    39,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "face": "Mark Zuckerberg",
+   "view": "What replaces your wages?"
+  },
+  {
+   "at": "Alexandr",
+   "cam": [
+    -121.5,
+    37.4,
+    7
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.15,
+      37.48
+     ],
+     "label": "Meta HQ",
+     "sub": "Menlo Park, California",
+     "side": "right"
+    }
+   ],
+   "card": {
+    "source": "Fortune",
+    "date": "30 Dec 2026",
+    "headline": "‘Humans are so stupid’: Meta’s AI chief Alexandr Wang apologizes as the industry’s trust problem grows",
+    "photo": "Alexandr Wang",
+    "label": "Meta's AI chief, 29"
+   }
+  },
+  {
+   "at": "fourteen",
+   "cam": [
+    -121.5,
+    37.4,
+    7
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "Fortune",
+    "date": "30 Dec 2026",
+    "headline": "‘Humans are so stupid’: Meta’s AI chief Alexandr Wang apologizes as the industry’s trust problem grows",
+    "number": "$14.3B",
+    "number_sub": "Meta's bet on Scale AI",
+    "label": "June 2025"
+   }
+  },
+  {
+   "at": "York",
+   "cam": [
+    -75,
+    42,
+    6
+   ],
+   "areas": [
+    {
+     "name": "New York",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74,
+      40.71
+     ],
+     "label": "New York Times",
+     "sub": "Got the recording",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.15,
+      37.48
+     ],
+     "to": [
+      -74,
+      40.71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "businesses.",
+   "cam": [
+    -60,
+    35,
+    1.1
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "TechCrunch",
+    "date": "29 Dec 2026",
+    "headline": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "logo": "Meta Platforms",
+    "label": "In private"
+   }
+  },
+  {
+   "at": "control",
+   "cam": [
+    -40,
+    30,
+    1
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.15,
+      37.48
+     ],
+     "label": "A few AI labs",
+     "sub": "Run the economy?",
+     "side": "right"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.15,
+      37.48
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    },
+    {
+     "from": [
+      -122.15,
+      37.48
+     ],
+     "to": [
+      139.7,
+      35.7
+     ]
+    },
+    {
+     "from": [
+      -122.15,
+      37.48
+     ],
+     "to": [
+      -46.6,
+      -23.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Norway,",
+   "cam": [
+    13,
+    64,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Norway",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      10.75,
+      59.91
+     ],
+     "label": "Norway",
+     "sub": "“Or something”",
+     "side": "right"
+    }
+   ],
+   "card": {
+    "source": "The Verge",
+    "date": "29 Dec 2026",
+    "headline": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "number": "NO WORK",
+    "number_sub": "the state shares the money",
+    "label": "Wang's guess"
+   }
+  },
+  {
+   "at": "apologised.",
+   "cam": [
+    -119.5,
+    37.3,
+    5
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "blue"
+    }
+   ],
+   "card": {
+    "source": "Fortune",
+    "date": "30 Dec 2026",
+    "headline": "‘Humans are so stupid’: Meta’s AI chief Alexandr Wang apologizes as the industry’s trust problem grows",
+    "photo": "Alexandr Wang",
+    "label": "“Totally dumb and wrong”"
+   }
+  },
+  {
+   "at": "empower",
+   "cam": [
+    -98,
+    39,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Mark Zuckerberg",
+   "pins": [
+    {
+     "ll": [
+      -122.15,
+      37.48
+     ],
+     "label": "Zuckerberg in public",
+     "sub": "Empower workers",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "oil.",
+   "cam": [
+    8,
+    61.5,
+    4.6
+   ],
+   "areas": [
+    {
+     "name": "Norway",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      3.2,
+      60.8
+     ],
+     "label": "North Sea oil",
+     "sub": "The public got a share",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Nobody",
+   "cam": [
+    8,
+    61.5,
+    4
+   ],
+   "areas": [
+    {
+     "name": "Norway",
+     "fill": "gold"
+    }
+   ],
+   "view": "Norway owned the oil. You don't own the AI."
+  },
+  {
+   "at": "May,",
+   "cam": [
+    -121.5,
+    37.4,
+    6.4
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "Fortune",
+    "date": "30 Dec 2026",
+    "headline": "‘Humans are so stupid’: Meta’s AI chief Alexandr Wang apologizes as the industry’s trust problem grows",
+    "number": "8,000",
+    "number_sub": "Meta jobs cut in May",
+    "label": "About 10% of staff"
+   }
+  },
+  {
+   "at": "spend",
+   "cam": [
+    -98,
+    39,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "Fortune",
+    "date": "30 Dec 2026",
+    "headline": "‘Humans are so stupid’: Meta’s AI chief Alexandr Wang apologizes as the industry’s trust problem grows",
+    "number": "$145B",
+    "number_sub": "top of Meta's 2026 spending range",
+    "label": "Where the money goes"
+   }
+  },
+  {
+   "at": "pension",
+   "cam": [
+    -40,
+    46,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "Your pension",
+     "sub": "A sliver of Meta",
+     "side": "right"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.15,
+      37.48
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "salary",
+   "cam": [
+    -2.5,
+    54,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "red"
+    }
+   ],
+   "view": "Your salary beats your sliver."
+  },
+  {
+   "at": "wishful",
+   "cam": [
+    13,
+    64,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Norway",
+     "fill": "red"
+    }
+   ],
+   "view": "The Norway plan is wishful thinking."
+  },
+  {
+   "at": "Would",
+   "cam": [
+    -60,
+    40,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Mark Zuckerberg",
+   "question": "Free AI money, or keep your job?"
+  }
+ ],
+ "extra_headlines": [
+  "‘Humans are so stupid’: Meta’s AI chief Alexandr Wang apologizes as the industry’s trust problem grows",
+  "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture"
+ ],
+ "figures_source": [
+  "https://fortune.com/2026/12/30/alexandr-wang-meta-apology-humans-so-stupid-leaked-audio/ ($14.3bn Scale AI bet; $135-145bn 2026 capex; about 8,000 jobs cut in May; apology; AI labs and redistribution per NYT)",
+  "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/ (Norway remark; host's defence; Zuckerberg on empowering workers)"
+ ],
+ "punch": [
+  {
+   "at": "dumb,",
+   "text": "TOTALLY DUMB"
+  },
+  {
+   "at": "first.",
+   "text": "NOT YOU"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Mark Zuckerberg",
+   "type": "person",
+   "at": "Mark"
+  },
+  {
+   "q": "Alexandr Wang",
+   "type": "person",
+   "at": "Alexandr"
+  },
+  {
+   "q": "New York Times building",
+   "type": "entity",
+   "at": "York"
+  },
+  {
+   "q": "Oslo Norway",
+   "type": "place",
+   "at": "Norway"
+  },
+  {
+   "q": "oil platform",
+   "type": "thing",
+   "at": "oil"
+  },
+  {
+   "q": "Meta headquarters",
+   "type": "entity",
+   "at": "Meta"
+  }
+ ],
+ "yt_title": "Zuckerberg's AI boss called humans stupid on tape",
+ "caption": "Mark Zuckerberg's AI boss Alexandr Wang called humans stupid in a leaked Meta recording. He also guessed what replaces your wages",
+ "description": "Alexandr Wang runs AI at Meta, and a private talk he gave to founders just leaked. He's said sorry and says it was out of context.\nThe bit that stuck with me was Norway. They had a share of the oil. Who's giving you a share of the AI?\nFree AI money or keep your job?",
+ "hashtags": [
+  "markzuckerberg",
+  "alexandrwang",
+  "meta",
+  "aijobs",
+  "ai",
+  "tech",
+  "jobs",
+  "worldnews"
+ ]
+}
