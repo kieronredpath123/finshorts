@@ -3,13 +3,39 @@ on:
   push:
     branches: [claude/project-thread-xqzw9a]
 permissions:
-  contents: read
+  contents: write
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
-      - run: pip install -q requests Pillow numpy && python tools/probe_faces.py
+      - run: pip install -q requests Pillow numpy
+      - run: |
+          python -m finshorts.faces \
+            "Donald Trump=Official Presidential Portrait of President Donald J. Trump (2025) (3x4 close cropped).jpg" \
+            "Vladimir Putin=Vladimir Putin 17-11-2021 (cropped).jpg" \
+            "Xi Jinping=Xi Jinping - 2026 (55063342986) (cropped).jpg" \
+            "Volodymyr Zelenskyy=Volodymyr Zelensky 2022 official portrait (cropped).jpg" \
+            "Marco Rubio=Official portrait of Secretary Marco Rubio (cropped)(2).jpg" \
+            "Benjamin Netanyahu=Benjamin Netanyahu, February 2023 (cropped)(b).jpg" \
+            "Emmanuel Macron=Emmanuel Macron 2025 (cropped).jpg" \
+            "Pete Hegseth=Pete Hegseth Official Portrait.jpg" \
+            "Gadi Eisenkot=Gadi Eisenkot 2 (cropped2).jpg" \
+            "JD Vance=March 2026 Official Vice Presidential Portrait of JD Vance (medium crop) (2).jpg" \
+            "Scott Bessent=Official portrait of Treasury Secretary Scott Bessent (borderless) (cropped).jpg" \
+            "Ursula von der Leyen=Ursula von der Leyen 2024.jpg" \
+            "Aleksandar Vučić=Aleksandar Vučić 2025 (cropped).jpg" \
+            "Shehbaz Sharif=Economic Cooperation Organization July 2025 - 1751655083 (cropped).jpg" \
+            "Nicolás Maduro=Nicolás Maduro official portrait (cropped 2).png" \
+            "Anthony Albanese=Anthony Albanese portrait (re-crop).jpg" \
+            "Jensen Huang" "Elon Musk" "Bill Gates" "Howard Lutnick" "Warren Buffett" "Alexander Stubb" "Mark Zuckerberg" \
+            "Kim Jong Un" "Sam Altman" "Recep Tayyip Erdoğan" "Jeff Bezos" "Kevin Warsh" "Sundar Pichai" "Abbas Araghchi" \
+            "Dario Amodei" "Miguel Díaz-Canel" "Mark Carney" "Sanae Takaichi" "Mohammed bin Salman" "Narendra Modi" \
+            "Todd Blanche" "Tim Cook" "Satya Nadella" "Jamie Dimon" "Lisa Su" "Larry Ellison" "Giorgia Meloni" "Keir Starmer" \
+            "King Charles III" "Jerome Powell" "Hakeem Jeffries" "Sheikh Hasina" "Ali Khamenei" "Alexandr Wang" || true
+          git config user.name "finshorts-bot"
+          git config user.email "finshorts-bot@users.noreply.github.com"
+          git add assets/faces && git commit -qm "Portraits of the channel's regular names (free licences, credits in faces.json)" && git push -q

@@ -54,14 +54,23 @@ def _relevant(query, tags):
 UA = {"User-Agent": "FinShortsBot/1.0 (personal news-video tool; https://github.com/kieronredpath123/finshorts)"}
 
 
+# Wikimedia reports "too busy, try again" inside a normal 200 reply. Read as a result it looks like "no photos exist",
+# which is how videos went out with no opening face in December 2026.
+BUSY = ("cirrussearch-too-busy-error", "ratelimited", "maxlag", "readonly", "internal_api_error")
+
+
 def _get(url, **kw):
     headers = {**UA, **kw.pop("headers", {})}
+    timeout = kw.pop("timeout", 25)
     for attempt in range(4):
-        r = requests.get(url, timeout=kw.pop("timeout", 25), headers=headers, **kw)
-        if r.status_code == 429 and attempt < 3:
+        r = requests.get(url, timeout=timeout, headers=headers, **kw)
+        api_error = r.headers.get("mediawiki-api-error", "")
+        if attempt < 3 and (r.status_code in (429, 502, 503, 504) or api_error.startswith(BUSY)):
             time.sleep(4 * (attempt + 1))
             continue
         r.raise_for_status()
+        if api_error:
+            raise RuntimeError(f"Wikimedia: {api_error}")
         return r
 
 
@@ -460,6 +469,20 @@ def _commons_file(title, allow=()):
     im = Image.open(path).convert("RGB")
     im.info["src"] = url
     return im, url, f"{artist or 'Wikimedia Commons'} ({lic})"
+
+
+def _wikipedia_portrait(name):
+    """The main picture of the person's Wikipedia article (free licences only): (PIL image, url, credit) or None.
+    A plain page lookup, so it still works when Commons search is overloaded."""
+    r = _get("https://en.wikipedia.org/w/api.php", params={
+        "action": "query", "format": "json", "titles": name, "redirects": 1,
+        "prop": "pageimages|pageprops", "piprop": "name", "pilicense": "free", "ppprop": "disambiguation"})
+    p = next(iter(r.json().get("query", {}).get("pages", {}).values()), {})
+    fname = p.get("pageimage")
+    if not fname or "disambiguation" in p.get("pageprops", {}) or fname.lower().endswith((".svg", ".gif")):
+        return None
+    im, url, credit = _commons_file(fname)
+    return (im, url, credit) if min(im.size) >= 250 else None
 
 
 def lineup(names, seen=(), labels=None, accent=(255, 196, 0), font_path=None, files=None):

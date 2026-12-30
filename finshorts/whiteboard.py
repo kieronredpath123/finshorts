@@ -561,24 +561,21 @@ def _find(words, at, after=0):
     return None, after
 
 
-# hand-checked free portraits for the channel's most frequent faces (Commons search returns group shots for them)
-PINNED = {
-    "donald trump": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4 close cropped).jpg",
-}
-
-
 def _fetch_photo(q, typ, used):
     """A free photo of a named person/place/building, to be turned into a sketch. Returns (img, credit) or (None, None)."""
-    from . import visuals
-    pin = PINNED.get(re.sub(r"\b(official|portrait)\b", "", q.lower()).strip())
-    if pin and typ in ("person", "gov"):
-        try:
-            im, url, credit = visuals._commons_file(pin)
-            if url not in used:
-                used.add(url)
-                return im, credit
-        except Exception as e:
-            print(f"  ! pinned portrait '{pin}': {e}")
+    from . import faces, visuals
+    if typ in ("person", "gov"):
+        name = re.sub(r"\b(official|portrait)\b", "", q, flags=re.I).strip()
+        # 1. the portraits kept in assets/faces (no network)  2. the Wikipedia article's main picture  3. search, below
+        for src in (faces.lookup, visuals._wikipedia_portrait):
+            try:
+                hit = src(name)
+            except Exception as e:
+                print(f"  ! {src.__name__} '{name}': {e}")
+                continue
+            if hit and hit[1] not in used:
+                used.add(hit[1])
+                return hit[0], hit[2]
     srcs = [visuals._usgov, visuals._wikimedia] if typ in ("person", "gov") else [visuals._wikimedia]
     for src in srcs:
         try:
