@@ -7,6 +7,7 @@ installing anything. Prints ERROR lines (fix before pushing) and WARN lines (fix
 """
 import json
 import re
+import unicodedata
 from pathlib import Path
 
 from .config import QUOTE_PLATFORMS, read_json, scripts_dir, state_dir
@@ -409,6 +410,106 @@ def check_beats(sc, ch, low):
     return errors, warns
 
 
+_ONES = ("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen "
+         "seventeen eighteen nineteen").split()
+_TENS = "zero ten twenty thirty forty fifty sixty seventy eighty ninety".split()
+
+
+def _say(n):
+    """Whole number -> the ways it can be spoken ("2014" is "twenty fourteen" or "two thousand and fourteen")."""
+    def small(k):
+        if k < 20:
+            return _ONES[k]
+        if k < 100:
+            return _TENS[k // 10] + (f" {_ONES[k % 10]}" if k % 10 else "")
+        return f"{_ONES[k // 100]} hundred" + (f" {small(k % 100)}" if k % 100 else "")
+    if n < 1000:
+        ways = {small(n)}
+        if 100 <= n < 200:
+            ways |= {w.replace("one hundred", "a hundred") for w in ways}
+        return ways
+    if n < 1_000_000:
+        rest = f" {small(n % 1000)}" if n % 1000 else ""
+        ways = {f"{small(n // 1000)} thousand{rest}"}
+        if n < 10000 and n % 1000 and n % 100 == 0:
+            ways.add(f"{small(n // 100)} hundred")
+        if 1100 <= n < 2100 and n % 100:
+            ways |= {f"{small(n // 100)} {small(n % 100)}", f"{small(n // 100)} oh {small(n % 100)}"}
+        return ways
+    return set()
+
+
+def _spoken_figure(fig, low):
+    """Is this on-screen figure ("75", "0.6", "4,500") said in the narration, as digits or as words?"""
+    fig = fig.replace(",", "").rstrip(".")
+    fig = re.sub(r"[.]0+$", "", fig)
+    plain = " ".join(w for w in re.findall(r"[a-z0-9.]+", low.replace(",", "").replace("-", " ")) if w != "and")
+    plain = f" {re.sub(r'[.](?![0-9])', '', plain)} "
+    if f" {fig} " in plain:
+        return True
+    whole, _, dec = fig.partition(".")
+    ways = _say(int(whole or 0))
+    if dec:
+        tail = " ".join(_ONES[int(d)] for d in dec)
+        ways = {f"{w} point {tail}" for w in ways} | ({f"point {tail}"} if whole in ("", "0") else set())
+        if dec == "5":
+            ways |= {f"{w} a half" for w in _say(int(whole or 0))}
+    return any(f" {w} " in plain for w in ways) or not ways
+
+
+def check_match(sc, low):
+    """Does what's on screen match what's being said? (Kieron, 30 Dec 2026: "look for inconsistencies".)
+    The clear mismatches a program can catch; the scheduled run reads the rest through by eye (CLAUDE.md step 4)."""
+    errors, warns = [], []
+    beats = [b for b in sc.get("beats") or [] if isinstance(b, dict)]
+    if sc.get("format") != "newsglobe" or not beats:
+        return errors, warns
+    from .newsglobe import cam_px, project
+    intro = sc.get("intro") or {}
+
+    def plain(text):   # Erdoğan -> erdogan
+        return unicodedata.normalize("NFKD", str(text)).encode("ascii", "ignore").decode()
+    said = _words(plain(low))
+    spoken = set(said) | {w[:-2] for w in said if w.endswith("'s")}
+
+    def named(person):
+        return any(w in spoken for w in _words(plain(person)) if len(w) > 1)
+    if intro.get("face") and not named(intro["face"]):
+        errors.append(f"the opening shows {intro['face']}, but the script never names them")
+    pos, words = 0, low.split()
+    for k, b in enumerate(beats):
+        tag = f"beat {k + 1}"
+        j = _spoken_order(words, b.get("at"), pos) if k else 0
+        pos = pos if j is None else j + (1 if k else 0)
+        if b.get("face") and not named(b["face"]):
+            warns.append(f"{tag} shows {b['face']}, but the script never names them: name them or drop the photo")
+        cam = b.get("cam")
+        if isinstance(cam, list) and len(cam) == 3 and all(isinstance(v, (int, float)) for v in cam):
+            for p in b.get("pins") or []:
+                ll = p.get("ll") if isinstance(p, dict) else None
+                if isinstance(ll, list) and len(ll) == 2:
+                    x, y, vis = project(ll[0], ll[1], cam_px(cam))
+                    if not vis or not (0 <= x <= 1080 and 0 <= y <= 1920):
+                        errors.append(f"{tag}: pin \"{p.get('label', '')}\" at {ll} is off screen for cam {cam}: "
+                                      "check the coordinates (longitude first) or the camera")
+        for p in b.get("pins") or []:
+            if isinstance(p, dict) and p.get("at") and _spoken_order(words, p["at"], max(0, pos - 1)) is None:
+                warns.append(f"{tag}: pin word \"{p['at']}\" isn't spoken after the beat starts, so it shows too early")
+        shown = [("number", (b.get("card") or {}).get("number")), ("view", b.get("view")), ("question", b.get("question"))]
+        for what, text in shown:
+            for fig in sorted(_figures(text or "")):
+                if not _spoken_figure(fig, low):
+                    warns.append(f"{tag}: the {what} on screen shows {fig.rstrip('.')}, but the voice never says it (rounding is fine, a different "
+                                 "number isn't)")
+    big = " ".join(str(x[0]) for x in intro.get("big") or [] if isinstance(x, list) and x)
+    for what, text in (("opening title", big), ("title_card", sc.get("title_card")), ("yt_title", sc.get("yt_title")),
+                       ("caption", sc.get("caption"))):
+        for fig in sorted(_figures(text or "")):
+            if not _spoken_figure(fig, low):
+                warns.append(f"{what} says {fig.rstrip('.')}, but the voice never does: make them agree")
+    return errors, warns
+
+
 def check(path, ch="finance"):
     errors, warns = [], []
     try:
@@ -487,6 +588,9 @@ def check(path, ch="finance"):
     errors += e2
     warns += w2
     e2, w2 = check_beats(sc, ch, low)
+    errors += e2
+    warns += w2
+    e2, w2 = check_match(sc, low)
     errors += e2
     warns += w2
     e2, w2 = check_quotes(dict(sc, quotes=(sc.get("quotes") or []) + [x for x in sc.get("scenes") or []
