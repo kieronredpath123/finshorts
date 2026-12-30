@@ -1,0 +1,621 @@
+{
+ "id": "5138f338ef81",
+ "source": "The Verge",
+ "headline": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+ "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The […]",
+ "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+ "format": "newsglobe",
+ "title_card": "Will Trump's Cuba strikes hit your gas bill?",
+ "hook_type": "consequence",
+ "analysis_type": "ripple",
+ "script": "Donald Trump's Cuba strikes just put your gas at risk. And the danger isn't in Havana. It's the water around it. America is the world's biggest exporter of liquefied natural gas. Nearly all of it leaves from the Gulf Coast. Then it passes near Cuba. Look at the map. The Gulf has two ways out. One squeezes between Florida and Cuba. The other runs between Cuba and Mexico. One island sits beside both doors. I've seen no report of a gas tanker being hit. Markets have shrugged so far. I think that's too relaxed. Follow the chain. First, insurers get nervous and charge ships more. Next, captains slow down or wait. Then Europe and Asia fight over cargoes already at sea. That lands on your heating bill. Britain burns gas for warmth and for electricity. Remember twenty twenty-two? Russia choked Europe's pipelines, and bills exploded. American gas helped fill that hole. Now the backup has a weak spot too. So who wins? Not households. Tanker owners. Their profits were already soaring, with freight rates at records.. My bet? Cuba never blocks a single ship. It doesn't need to. Fear alone adds a cost, and you pay it last. I'm wrong if there's more bombing and shipping still gets cheaper. So would you rely on American gas, or pay extra for supply closer to home?",
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "GAS",
+    "red"
+   ],
+   [
+    "AT RISK",
+    "white"
+   ]
+  ],
+  "sub": "The tanker route past Cuba",
+  "face": "Donald Trump",
+  "face_label": "Struck Cuba this week"
+ },
+ "beats": [
+  {
+   "cam": [
+    -83,
+    27,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "Havana",
+   "cam": [
+    -80.5,
+    22.5,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -82.38,
+      23.13
+     ],
+     "label": "Havana",
+     "sub": "Hit by US strikes"
+    }
+   ]
+  },
+  {
+   "at": "America",
+   "cam": [
+    -93,
+    33,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "The Verge",
+    "date": "29 Dec 2026",
+    "headline": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+    "photo": "Donald Trump",
+    "label": "World's biggest LNG exporter"
+   }
+  },
+  {
+   "at": "Gulf",
+   "cam": [
+    -90,
+    28,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "blue"
+    },
+    {
+     "name": "Louisiana",
+     "fill": "blue"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -93.9,
+      29.7
+     ],
+     "label": "Gulf Coast",
+     "sub": "Nearly all US LNG leaves here",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "passes",
+   "cam": [
+    -84,
+    25,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -93.9,
+      29.7
+     ],
+     "to": [
+      -81.2,
+      24.1
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -93.9,
+      29.7
+     ],
+     "label": "Gas tankers",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -82.38,
+      23.13
+     ],
+     "label": "Cuba"
+    }
+   ]
+  },
+  {
+   "at": "Florida",
+   "cam": [
+    -81.5,
+    24.3,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Florida",
+     "fill": "blue"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -81.2,
+      24.1
+     ],
+     "label": "Door one",
+     "sub": "Florida to Cuba"
+    }
+   ]
+  },
+  {
+   "at": "Mexico",
+   "cam": [
+    -86,
+    21.8,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Mexico",
+     "fill": "gold"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -85.8,
+      21.8
+     ],
+     "label": "Door two",
+     "sub": "Cuba to Mexico"
+    }
+   ]
+  },
+  {
+   "at": "Markets",
+   "cam": [
+    -76,
+    36,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "29 Dec 2026",
+    "headline": "Markets shrug off U.S. strike on Cuba",
+    "label": "Muted reaction so far"
+   }
+  },
+  {
+   "at": "relaxed",
+   "cam": [
+    -84,
+    25,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Markets look too relaxed about this."
+  },
+  {
+   "at": "insurers",
+   "cam": [
+    -35,
+    40,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.12,
+      51.5
+     ],
+     "label": "Ship insurers",
+     "sub": "Risk up, price up"
+    },
+    {
+     "ll": [
+      -82.38,
+      23.13
+     ],
+     "label": "Cuba",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Europe",
+   "cam": [
+    -45,
+    42,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -93.9,
+      29.7
+     ],
+     "to": [
+      -0.12,
+      51.5
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.12,
+      51.5
+     ],
+     "label": "Europe",
+     "sub": "Bids for every cargo"
+    },
+    {
+     "ll": [
+      -93.9,
+      29.7
+     ],
+     "label": "US gas",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "heating",
+   "cam": [
+    -2.5,
+    54,
+    5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.12,
+      51.5
+     ],
+     "label": "Your heating bill",
+     "sub": "Gas for heat and power"
+    }
+   ]
+  },
+  {
+   "at": "Russia",
+   "cam": [
+    25,
+    54,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Germany",
+     "fill": "gold"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "ru",
+    "uk"
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      13.4,
+      52.5
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      13.4,
+      52.5
+     ],
+     "label": "2022",
+     "sub": "Pipelines choked, bills jump",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "backup",
+   "cam": [
+    -45,
+    42,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "view": "Europe's backup has a weak spot too."
+  },
+  {
+   "at": "Tanker",
+   "cam": [
+    -20,
+    35,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "29 Dec 2026",
+    "headline": "Tanker profits soar as freight rates hit records amid conflicts and droughts",
+    "label": "The quiet winners"
+   }
+  },
+  {
+   "at": "blocks",
+   "cam": [
+    -84,
+    25,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "view": "Cuba won't block a ship. Fear is enough."
+  },
+  {
+   "at": "rely",
+   "cam": [
+    -40,
+    40,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "face": "Donald Trump",
+   "question": "American gas, or pay extra closer to home?"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "Havana harbour",
+   "type": "place",
+   "at": "Havana"
+  },
+  {
+   "q": "LNG tanker ship",
+   "type": "thing",
+   "at": "liquefied"
+  },
+  {
+   "q": "Straits of Florida",
+   "type": "place",
+   "at": "Florida"
+  },
+  {
+   "q": "gas boiler flame",
+   "type": "thing",
+   "at": "heating"
+  },
+  {
+   "q": "gas pipeline",
+   "type": "thing",
+   "at": "pipelines"
+  },
+  {
+   "q": "oil tanker at sea",
+   "type": "thing",
+   "at": "Tanker"
+  }
+ ],
+ "yt_title": "Trump's Cuba strikes just put your gas supply at risk",
+ "caption": "Trump Cuba strikes put US gas tankers at risk. Nearly all of America's LNG sails past the island. Would you still rely on it?",
+ "description": "Nearly all of America's LNG leaves the Gulf Coast and sails past Cuba, which the US just bombed.\nI don't think anyone blocks a tanker. I do think nervous insurers can still make your heating dearer.\nWould you rely on American gas or pay extra for something closer to home?",
+ "hashtags": [
+  "trump",
+  "cuba",
+  "lng",
+  "gasprices",
+  "energy",
+  "shipping",
+  "worldnews",
+  "breakingnews"
+ ]
+}
