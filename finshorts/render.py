@@ -12,7 +12,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageEnhance, ImageFont
 
-from . import quotecard, sound, tts, visuals
+from . import ownvoice, quotecard, sound, tts, visuals
 from .config import FONTS, FPS, H, OUT, W, channel, read_json, state_dir, write_json
 
 SAFE_W = 920            # caption max width (TikTok's right rail eats ~140px)
@@ -561,8 +561,13 @@ def render(script_path, channel_name):
     if pace and not av:
         rate = ch.get("pace_rate", "+14%")
 
+    own = ownvoice.has(vid)
+
     def speak(r):
-        ws = tts.synthesize(sc["script"], voice, r, work, **tkw)
+        if own:
+            ws = ownvoice.load(sc, work)     # Kieron's own recording (finshorts/ownvoice.py)
+        else:
+            ws = tts.synthesize(sc["script"], voice, r, work, **tkw)
         if pace and ws and not os.environ.get("FINSHORTS_FAKE_TTS"):
             ws = tts.tighten(ws, work)
         # retention: the voice starts on frame one, no lead-in silence (trimmed here, before the length check,
@@ -585,7 +590,7 @@ def render(script_path, channel_name):
     lo, hi = SHORT_DUR if short else (MIN_DUR, None)
     # fast pace: a long script is sped up (to about 66s) rather than left dragging past 70s
     soft_hi = None if (short or not pace) else 70.0
-    for _ in range(2):
+    for _ in range(0 if own else 2):     # a real recording keeps its own pace
         if not (dur < lo or (hi and dur > hi) or (soft_hi and dur > soft_hi)):
             break
         # re-voice just enough to land in the window: slow down (at most -12%) or speed up (at most +20%)
@@ -1071,7 +1076,7 @@ def finish(sc, ch, channel_name, dur, credits, fmt):
         "description": sc.get("description") or sc.get("caption", ""),
         "credits": credits,
         "hook_type": sc.get("hook_type"), "style": ST.get("name"), "format": fmt,
-        "length": sc.get("length"), "split": sc.get("split"),
+        "length": sc.get("length"), "own_voice": ownvoice.has(vid), "split": sc.get("split"),
     }
     write_json(OUT / f"{vid}.json", meta)
     used = read_json(sd / "used.json", [])

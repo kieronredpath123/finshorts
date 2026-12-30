@@ -10,6 +10,7 @@
   python run.py report  [--channel finance]          # rebuild the report from stored stats (no API calls)
   python run.py plan    [--channel finance]          # this run's slot, platforms and format and TikTok length test arm
   python run.py check   [--channel finance] scripts/finance/<id>.json   # pre-push check of a new script
+  python run.py voice   <recording> scripts/finance/<id>.json           # use a real recording instead of the AI voice
   python run.py recheck [--channel finance]          # record real outcomes of recent posts; retry transient failures
 """
 import argparse
@@ -34,7 +35,7 @@ def unposted(ch):
 def main():
     load_env()
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["ingest", "pending", "render", "post", "produce", "analytics", "report", "plan", "recheck", "check"])
+    ap.add_argument("cmd", choices=["ingest", "pending", "render", "post", "produce", "analytics", "report", "plan", "recheck", "check", "voice"])
     ap.add_argument("args", nargs="*")
     ap.add_argument("--channel", default="finance")
     ap.add_argument("--visibility", default=None)
@@ -100,6 +101,9 @@ def main():
             elif todo and os.environ.get("GITHUB_OUTPUT"):
                 with open(os.environ["GITHUB_OUTPUT"], "a") as f:
                     f.write("retry=1\n")
+        elif a.cmd == "voice":
+            from finshorts.ownvoice import prepare
+            prepare(a.args[0], a.args[1])
         elif a.cmd == "pending":
             for p in pending(ch):
                 print(p.relative_to(ROOT))
