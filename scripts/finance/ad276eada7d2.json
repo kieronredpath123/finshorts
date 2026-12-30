@@ -1,0 +1,624 @@
+{
+ "id": "ad276eada7d2",
+ "source": "FT",
+ "headline": "Selling fast access to Trump’s Truth Social posts probably unconstitutional, judge says",
+ "summary": "Court says letting Wall Street firms pay $100,000 a month to view market-moving posts early is most likely against the law",
+ "url": "https://www.ft.com/content/6b075cd8-0712-4931-a827-9a994b77deb9?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "title_card": "Who gets to see Trump's posts before you?",
+ "hook_type": "you",
+ "analysis_type": "scale",
+ "script": "Donald Trump's posts don't reach you first. Wall Street can pay to see them sooner. And someone slower pays for it. On Tuesday, a federal judge in Manhattan called that likely unconstitutional. Trading firms pay up to a hundred thousand dollars a month. They get his Truth Social posts milliseconds early. Tariffs. Iran. War. On Monday, he announced strikes on Cuba there. One group suing says paying customers knew first. So what's a blink worth? At the top rate, over a million dollars a year. Traders have paid far more. In twenty ten, one firm unveiled a Chicago to New Jersey cable. It cost about three hundred million dollars. The prize was a sliver of a second. Computers grab the old price before it moves. The slower side loses. That could be the fund holding your pension. You'd lose pennies, not your house. But pennies, times millions, built an industry. Trump is the biggest shareholder in Truth Social's parent. That company says selling fast feeds is common. The White House calls the ruling an outrageous intrusion, and will appeal. Nothing is banned yet. More arguments come in January. I'd bet official announcements leave the paid feed by summer. If an appeals court disagrees, I'm wrong. Markets can live with fast traders. Savers walk away when it looks fixed. So should anyone be able to buy a president's words early?",
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "$100K",
+    "red"
+   ],
+   [
+    "A MONTH",
+    "white"
+   ]
+  ],
+  "sub": "To see his posts before you do",
+  "face": "Donald Trump",
+  "face_label": "Judge rules on Truth Social feed"
+ },
+ "beats": [
+  {
+   "cam": [
+    -85,
+    38,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "Wall",
+   "cam": [
+    -75.2,
+    41.6,
+    7
+   ],
+   "areas": [
+    {
+     "name": "New York",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "pins": [
+    {
+     "ll": [
+      -74.0,
+      40.71
+     ],
+     "label": "Wall Street",
+     "sub": "Pays to see posts early"
+    }
+   ]
+  },
+  {
+   "at": "slower",
+   "cam": [
+    -40,
+    45,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -74.0,
+      40.71
+     ],
+     "to": [
+      -0.12,
+      51.5
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.0,
+      40.71
+     ],
+     "label": "Paying traders",
+     "sub": "First"
+    },
+    {
+     "ll": [
+      -0.12,
+      51.5
+     ],
+     "label": "You",
+     "sub": "After them"
+    }
+   ]
+  },
+  {
+   "at": "judge",
+   "cam": [
+    -75.2,
+    41.6,
+    7
+   ],
+   "areas": [
+    {
+     "name": "New York",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "29 Dec 2026",
+    "headline": "Selling fast access to Trump’s Truth Social posts probably unconstitutional, judge says",
+    "photo": "Donald Trump",
+    "label": "Preliminary ruling, Manhattan"
+   }
+  },
+  {
+   "at": "hundred",
+   "cam": [
+    -75.2,
+    41.6,
+    7
+   ],
+   "areas": [
+    {
+     "name": "New York",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CBS News",
+    "date": "29 Dec 2026",
+    "headline": "Trump likely violates Constitution by letting Wall Street pay for early Truth Social posts, judge says",
+    "number": "$100,000",
+    "number_sub": "a month, at the top rate",
+    "label": "The fast feed"
+   }
+  },
+  {
+   "at": "milliseconds",
+   "cam": [
+    -79.5,
+    39.5,
+    5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -74.0,
+      40.71
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Trump posts",
+     "sub": "Washington",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -74.0,
+      40.71
+     ],
+     "label": "Traders see it",
+     "sub": "Milliseconds early"
+    }
+   ]
+  },
+  {
+   "at": "Cuba",
+   "cam": [
+    -82,
+    29,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "28 Dec 2026",
+    "headline": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+    "photo": "Donald Trump",
+    "label": "Announced on Truth Social"
+   }
+  },
+  {
+   "at": "blink",
+   "cam": [
+    -90,
+    36,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "What is a blink worth?"
+  },
+  {
+   "at": "million",
+   "cam": [
+    -90,
+    36,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.0,
+      40.71
+     ],
+     "label": "$1.2 million a year",
+     "sub": "$100,000 x 12 months",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Chicago",
+   "cam": [
+    -81,
+    41.2,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Illinois",
+     "fill": "blue"
+    },
+    {
+     "name": "New Jersey",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -87.63,
+      41.88
+     ],
+     "to": [
+      -74.07,
+      40.79
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -87.63,
+      41.88
+     ],
+     "label": "Chicago",
+     "sub": "Futures traders",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -74.07,
+      40.79
+     ],
+     "label": "New Jersey",
+     "sub": "$300M cable, 2010"
+    }
+   ]
+  },
+  {
+   "at": "grab",
+   "cam": [
+    -75.2,
+    41.6,
+    7
+   ],
+   "areas": [
+    {
+     "name": "New York",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Fast computers grab the old price."
+  },
+  {
+   "at": "pension.",
+   "cam": [
+    -40,
+    45,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.12,
+      51.5
+     ],
+     "to": [
+      -74.0,
+      40.71
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.12,
+      51.5
+     ],
+     "label": "Your pension fund",
+     "sub": "Slower to react"
+    }
+   ]
+  },
+  {
+   "at": "pennies,",
+   "cam": [
+    -40,
+    45,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "view": "Pennies from you. Millions of times."
+  },
+  {
+   "at": "shareholder",
+   "cam": [
+    -79.5,
+    39.5,
+    5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "AP",
+    "date": "29 Dec 2026",
+    "headline": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
+    "photo": "Donald Trump",
+    "label": "Largest shareholder in the parent"
+   }
+  },
+  {
+   "at": "White",
+   "cam": [
+    -77.5,
+    39,
+    7.5
+   ],
+   "areas": [
+    {
+     "name": "Virginia",
+     "fill": "blue"
+    },
+    {
+     "name": "Maryland",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "White House",
+     "sub": "\"Outrageous intrusion\", will appeal"
+    }
+   ]
+  },
+  {
+   "at": "January",
+   "cam": [
+    -75.2,
+    41.6,
+    7
+   ],
+   "areas": [
+    {
+     "name": "New York",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.0,
+      40.71
+     ],
+     "label": "Jan 15",
+     "sub": "Deadline for more arguments"
+    }
+   ]
+  },
+  {
+   "at": "official",
+   "cam": [
+    -90,
+    36,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "view": "My bet: off the paid feed by summer."
+  },
+  {
+   "at": "savers",
+   "cam": [
+    -90,
+    36,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Fast is fine. Fixed isn't."
+  },
+  {
+   "at": "buy",
+   "cam": [
+    -85,
+    38,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "question": "Should anyone buy a president's words early?"
+  }
+ ],
+ "extra_headlines": [
+  "Trump likely violates Constitution by letting Wall Street pay for early Truth Social posts, judge says",
+  "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street"
+ ],
+ "figures_source": [
+  "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/ (up to $100,000 a month, milliseconds early, largest shareholder, Jan 15 filings, appeal)",
+  "https://www.ksat.com/business/2026/12/29/judge-says-trump-likely-violates-constitution-with-truth-social-posts-fed-first-to-wall-street/ (AP: same facts; plaintiffs say clients learned of Cuba strikes first)",
+  "https://en.wikipedia.org/wiki/Spread_Networks (Chicago to New Jersey cable, 2010, about $300 million)"
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump official portrait",
+   "type": "gov",
+   "at": "Donald"
+  },
+  {
+   "q": "Wall Street sign New York",
+   "type": "place",
+   "at": "Wall"
+  },
+  {
+   "q": "Manhattan federal courthouse",
+   "type": "place",
+   "at": "judge"
+  },
+  {
+   "q": "Havana skyline",
+   "type": "place",
+   "at": "Cuba"
+  },
+  {
+   "q": "Chicago skyline",
+   "type": "place",
+   "at": "Chicago"
+  },
+  {
+   "q": "White House",
+   "type": "gov",
+   "at": "White"
+  }
+ ],
+ "yt_title": "Trump's posts reach Wall Street before you. Judge steps in",
+ "caption": "Trump Truth Social posts reach paying Wall Street firms first. A judge says that's likely unconstitutional.",
+ "description": "Trading firms can pay up to $100,000 a month to get Trump's Truth Social posts a few milliseconds before the rest of us.\nA judge says that's likely unconstitutional, the White House says it'll appeal, and nothing's banned yet.\nFair game, or should everyone see them at the same moment?",
+ "hashtags": [
+  "trump",
+  "truthsocial",
+  "wallstreet",
+  "trading",
+  "stocks",
+  "pension",
+  "worldnews",
+  "breakingnews"
+ ]
+}
