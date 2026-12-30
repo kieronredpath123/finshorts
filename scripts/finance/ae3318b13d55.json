@@ -1,0 +1,621 @@
+{
+ "id": "ae3318b13d55",
+ "source": "FT",
+ "headline": "Russia hits Ukraine’s power and water supply hours before two-day ceasefire",
+ "summary": "Missile barrage plunges parts of country into darkness and traps hundreds of miners underground",
+ "url": "https://www.ft.com/content/dbae4c55-6e23-4605-9f81-a8155e555f5e",
+ "format": "newsglobe",
+ "title_card": "Why did Putin's strikes trap miners before a truce?",
+ "hook_type": "contrarian",
+ "analysis_type": "prediction",
+ "script": "Vladimir Putin's truce starts tonight. This morning, hundreds of miners were trapped in the dark. Everyone's watching the ceasefire clock. I'd watch the power switch. Russian strikes blacked out Kryvyi Rih, Zelenskyy's hometown. Two hundred and twenty-three miners were stuck underground. Officials say every one is now out. But Kyiv and nine other regions had emergency power cuts. More than four hundred and twenty thousand families lost electricity. Moscow says it hit drone factories and a power station. Days ago, I said the power stations would go first. I'd rather have been wrong. Why does this city matter? It runs on iron ore and steel. No electricity means no digging and no melting. That's less export money for Ukraine, and a bigger gap for its allies. Your taxes help fill it. Then there's your heating. European gas just sank to around a four-month low. Mild weather and American tankers did that. But storage is only about fifty-five percent full. Seventy-three is normal for now. So the cushion is thin. One hard freeze, and a broken Ukrainian grid needs help from the same market as you. This truce ends on New Year's Day. The next begins January sixth. My prediction? The grid gets hit again in between. If the lights stay on, I called it badly. So would you accept a two-day truce like this, or refuse it?",
+ "intro": {
+  "top": "Vladimir Putin",
+  "big": [
+   [
+    "223",
+    "red"
+   ],
+   [
+    "TRAPPED",
+    "white"
+   ]
+  ],
+  "sub": "Hours before tonight's truce",
+  "face": "Vladimir Putin",
+  "face_label": "Strikes black out a city"
+ },
+ "beats": [
+  {
+   "cam": [
+    34,
+    51,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "miners",
+   "cam": [
+    33.4,
+    47.6,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      33.39,
+      47.91
+     ],
+     "label": "Kryvyi Rih",
+     "sub": "Miners trapped underground"
+    }
+   ]
+  },
+  {
+   "at": "watch",
+   "cam": [
+    31.5,
+    48.0,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "view": "Forget the clock. Watch the power switch."
+  },
+  {
+   "at": "strikes",
+   "cam": [
+    33.4,
+    47.6,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "card": {
+    "source": "NBC News",
+    "date": "30 Dec 2026",
+    "headline": "Russian strikes trap miners in Zelenskyy's hometown hours before holiday ceasefire",
+    "photo": "Volodymyr Zelenskyy",
+    "label": "Zelenskyy's hometown"
+   }
+  },
+  {
+   "at": "hundred",
+   "cam": [
+    33.4,
+    47.6,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "card": {
+    "source": "Al Jazeera",
+    "date": "30 Dec 2026",
+    "headline": "Russian attacks on Ukraine kill at least one, trap miners underground",
+    "number": "223",
+    "number_sub": "miners stuck underground",
+    "label": "Officials say all are now out"
+   }
+  },
+  {
+   "at": "Kyiv",
+   "cam": [
+    31.5,
+    48.0,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "sub": "+ nine other regions cut",
+     "side": "left"
+    },
+    {
+     "ll": [
+      33.39,
+      47.91
+     ],
+     "label": "Kryvyi Rih",
+     "sub": "Whole city blacked out"
+    }
+   ]
+  },
+  {
+   "at": "twenty",
+   "cam": [
+    31.5,
+    48.0,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "30 Dec 2026",
+    "headline": "Russia hits Ukraine’s power and water supply hours before two-day ceasefire",
+    "number": "420,000",
+    "number_sub": "families without power",
+    "label": "Zelenskyy's count"
+   }
+  },
+  {
+   "at": "Moscow",
+   "cam": [
+    34.5,
+    52.5,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "face": "Vladimir Putin",
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Moscow says",
+     "sub": "Drone factories, a power station"
+    },
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "rather",
+   "cam": [
+    31.5,
+    48.0,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "view": "I said the power stations would go first."
+  },
+  {
+   "at": "iron",
+   "cam": [
+    33.4,
+    47.6,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      33.39,
+      47.91
+     ],
+     "label": "Iron ore + steel",
+     "sub": "No electricity, no output"
+    }
+   ]
+  },
+  {
+   "at": "allies.",
+   "cam": [
+    14,
+    49,
+    2.3
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "ua",
+    "uk"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.12,
+      51.5
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.12,
+      51.5
+     ],
+     "label": "Your taxes",
+     "sub": "Help fill the gap"
+    },
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Ukraine",
+     "sub": "Less export money"
+    }
+   ]
+  },
+  {
+   "at": "gas",
+   "cam": [
+    5,
+    51,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      4.9,
+      52.37
+     ],
+     "label": "European gas",
+     "sub": "Around a four-month low"
+    }
+   ]
+  },
+  {
+   "at": "American",
+   "cam": [
+    -40,
+    45,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -93.9,
+      29.7
+     ],
+     "to": [
+      4.1,
+      51.95
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -93.9,
+      29.7
+     ],
+     "label": "US gas tankers",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "storage",
+   "cam": [
+    14,
+    49,
+    2.3
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "gold"
+    },
+    {
+     "name": "Netherlands",
+     "fill": "gold"
+    },
+    {
+     "name": "France",
+     "fill": "gold"
+    },
+    {
+     "name": "Italy",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      10.4,
+      51.2
+     ],
+     "label": "EU gas storage: 55% full",
+     "sub": "73% is the five-year average"
+    }
+   ]
+  },
+  {
+   "at": "freeze,",
+   "cam": [
+    14,
+    49,
+    2.3
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "ua",
+    "uk"
+   ],
+   "view": "One hard freeze, and you share the bill."
+  },
+  {
+   "at": "New",
+   "cam": [
+    31.5,
+    48.0,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Truce ends Jan 1",
+     "sub": "Next one starts Jan 6"
+    }
+   ]
+  },
+  {
+   "at": "grid",
+   "cam": [
+    34,
+    51,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "view": "My call: the grid gets hit in the gap."
+  },
+  {
+   "at": "accept",
+   "cam": [
+    34,
+    51,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "face": "Vladimir Putin",
+   "question": "Two-day truce: accept it or refuse it?"
+  }
+ ],
+ "extra_headlines": [
+  "Russian strikes trap miners in Zelenskyy's hometown hours before holiday ceasefire",
+  "Russian attacks on Ukraine kill at least one, trap miners underground"
+ ],
+ "figures_source": [
+  "https://nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019 (223 miners, all freed per officials, 420,000 families, Moscow's stated targets, truce timing)",
+  "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground (223 miners, Kyiv plus nine regions, truce from 21:01 GMT)",
+  "https://jbiznews.com/kryvyi-rih-miners-rescued-russian-strikes-blackout/ (all miners out, iron ore and steel hub)",
+  "https://finscans.com/news/2026/12/28/dutch-ttf-gas-prices-hold-near-four-month-low-at-6924-per (gas near four-month low; US LNG and mild weather, EU storage 54.8% full vs 73% five-year average)"
+ ],
+ "visuals": [
+  {
+   "q": "Vladimir Putin",
+   "type": "person",
+   "at": "Vladimir"
+  },
+  {
+   "q": "Kryvyi Rih iron ore mine",
+   "type": "place",
+   "at": "miners"
+  },
+  {
+   "q": "Volodymyr Zelenskyy",
+   "type": "person",
+   "at": "Zelenskyy's"
+  },
+  {
+   "q": "Kyiv skyline",
+   "type": "place",
+   "at": "Kyiv"
+  },
+  {
+   "q": "steel mill blast furnace",
+   "type": "thing",
+   "at": "steel"
+  },
+  {
+   "q": "LNG tanker ship",
+   "type": "thing",
+   "at": "tankers"
+  }
+ ],
+ "yt_title": "Putin's strikes trapped 223 miners hours before a truce",
+ "caption": "Putin Ukraine truce: Russian strikes trapped 223 miners in Kryvyi Rih hours before the New Year ceasefire. Would you accept it?",
+ "description": "Russian strikes blacked out Zelenskyy's hometown this morning and left 223 miners stuck underground. Officials say they're all out now.\nThe New Year truce starts tonight. I'm more worried about the days after it, and what a broken grid does to gas prices.\nWould you take a two-day truce on these terms?",
+ "hashtags": [
+  "putin",
+  "ukraine",
+  "ceasefire",
+  "zelenskyy",
+  "energy",
+  "gasprices",
+  "worldnews",
+  "breakingnews"
+ ]
+}
