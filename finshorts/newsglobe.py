@@ -593,7 +593,10 @@ def media_card(kind, key, label, photo=None, sub="", focus=None):
         cy = box[1] + bh * (0.42 if sub else 0.5)
         im.alpha_composite(n, (box[0] + (bw - n.width) // 2, int(cy - n.height / 2)))
         if sub:
-            s = text_img(sub.upper(), 34, "Black", RED)
+            size = 34
+            while size > 16 and font("Black", size).getlength(sub.upper()) > bw - 30:     # long lines ran off the card
+                size -= 1
+            s = text_img(sub.upper(), size, "Black", RED)
             im.alpha_composite(s, (box[0] + (bw - s.width) // 2, int(box[1] + bh * 0.8 - s.height / 2)))
     return im
 
