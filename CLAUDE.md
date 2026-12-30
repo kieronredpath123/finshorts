@@ -11,7 +11,8 @@ Automated finance-news shorts for TikTok and YouTube Shorts.
    following `SCRIPT_GUIDE.md`, then commits and pushes to `main`. This is the only step that needs an LLM.
 3. **GitHub Actions `produce`** fires on that push: edge-tts narration with word timings, the news globe
    (`finshorts/newsglobe.py`: satellite globe flying between places, pins, arcs, real headline cards, real Commons photos
-   for named people, logos), ffmpeg render,
+   for named people, logos), background sound from start to finish (`finshorts/ambience.py`: waves, distant booms, a crowd, a trading floor
+   and so on, picked from the script, plus music; Kieron, 30 Dec: every video must have it; no whooshes), ffmpeg render,
    then posts through Upload-Post (`UPLOAD_POST_API_KEY`), visibility from repo variable `POST_VISIBILITY` (default public).
    MP4s are kept as workflow artifacts for 30 days; `out/<id>.json` and `state/` are committed back.
    **GitHub Actions `recheck`** (hourly at :50) asks Upload-Post what actually happened to each recent post
