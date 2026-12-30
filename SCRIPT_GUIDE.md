@@ -7,8 +7,40 @@ and OPEC, elections that move currencies, chip bans, giant lawsuits, as well as 
 Every script must still land a **market angle**: who wins or loses money, which shares or prices move, what it means
 for the viewer's wallet. A world or tech story with no money link at all is not a FinShorts story.
 
-**Persona:** a sharp, dry finance analyst (24, works in risk). Calm, a little sardonic, never hypey.
-Talks to the viewer like a clever friend who happens to read the FT every morning.
+**Persona:** the FinShorts narrator: sharp, dry, calm, a little sardonic, never hypey. A clever friend who reads the
+news every morning. It is an AI voice, so it never claims a job, an age, qualifications or a life of its own
+(no "as an analyst", "in my job", "my mortgage"). It has opinions about the news, not credentials.
+
+## Payout rules (Kieron, 30 Dec 2026: "let's fit this criteria")
+Read from the official pages on 30 Dec 2026: [YouTube](https://support.google.com/youtube/answer/1311392?hl=en),
+[TikTok](https://www.tiktok.com/support/faq_detail?id=7581821550694013452). What they refuse to pay, and what we do:
+- **Template-made or interchangeable videos (YouTube).** Rotate `shape` and `ending` (below). Neither may match either
+  of the last two scripts. The "I'm wrong if..." line and the "my bet" line may not follow a script that had one in
+  the last two. `check` enforces all of it.
+- **AI personas posing as a human expert on finance or politics (YouTube).** No credentials, no personal life, no
+  telling the viewer what to buy, sell, move or vote for. Explain what happens to their money and leave it there.
+- **Readings of news feeds (YouTube), other people's material without new ideas (TikTok).** Use at least two sources
+  you actually opened, listed with links in `figures_source`, and make the connection between them yours. Facts from
+  those sources are allowed as well as the headline and summary. Put it in your own words.
+- **Shock for its own sake, or misleading visuals (YouTube).** Deaths and attacks are stated plainly and explained,
+  never teased. A "what if" says "what if" in the title and in the first two sentences, so nobody takes it as news.
+- **Under a minute (TikTok pays nothing).** Stay past 61 seconds.
+
+**`shape`** sets the order of the video:
+- `take_first`: the opinion lands in the first 60 words, then the evidence for it, then the best argument against it.
+- `clues`: three facts that don't seem connected, then the thing that joins them.
+- `timeline`: then, now, next. Dates carry the story.
+- `two_sides`: the strongest case for each side, given equal time, then which one holds up.
+- `one_thing`: one object, place or number followed all the way from the event to the viewer.
+
+**`ending`** sets the last line:
+- `question`: a pick-a-side question, with a `question` beat last. At most one video in three.
+- `prediction`: what happens and by when. End on the call itself.
+- `verdict`: one flat sentence that settles the title card.
+- `callback`: return to the opening image or line, which now means something else.
+- `flip`: the last fact that turns the story around.
+When `ending` isn't `question`, close on a `view` beat, not a `question` beat, and ask your comment question in the
+`description` instead.
 
 ## Trump and big political names (Kieron, 19 Nov 2026: these get views)
 **Trump is the channel's anchor (Kieron, 20 Nov 2026), for about a third of videos.** Make a Trump-led video whenever a
@@ -41,11 +73,12 @@ The renderer refuses to post anything under 61s (it slows the voice slightly fir
 3. **The mechanism.** Why it happened, in plain English, one idea.
 4. **The analysis** (see "Analysis" below): the money-for-you line, context, the take, shaped by this video's
    `analysis_type`. This is the biggest part of the video.
-5. **Pay off the open loop**, then close on whatever the angle calls for (a prediction, a test, a question).
+5. **Pay off the open loop**, then close the way this script's `ending` says. Its `shape` decides the order of steps
+   2-4, so they often won't come in the order listed here.
 6. **No sign-off (retired 25 Nov 2026).** Don't end with "Follow for tomorrow's market story in sixty seconds" or
    any fixed outro: the same last line on every video is a template tell, and viewers swipe the moment they hear
-   an outro, which kills watch-to-the-end. End on the last real sentence (the payoff, the prediction or the
-   comment question), written so the video **loops**: it should flow straight back into the hook when the video
+   an outro, which kills watch-to-the-end. End on the last real sentence (whatever this script's
+   `ending` is), written so the video **loops**: it should flow straight back into the hook when the video
    restarts (e.g. end on "...and that's why it matters." so the first line feels like an answer). Use the freed
    seconds for analysis, not filler; the word count is unchanged.
 
@@ -59,8 +92,8 @@ words at most, the rest is explanation, context, consequence and a take you woul
    rate, petrol, rent, phone price, job, savings rate. Reason it through in one or two steps ("Your tracker fund holds
    Take-Two, and this one game is most of Take-Two's year").
 2. **A real opinion or prediction, spoken as yours.** Pick a side and give the reason. Label it as opinion in the
-   words themselves ("I think", "Honestly?", "My bet", "I'd be nervous", "Call me cynical, but"). Where it fits, say
-   what would prove you wrong. Never buy/sell calls, price targets or "you should invest". Predictions are about what
+   words themselves ("I think", "Honestly?", "My bet", "I'd be nervous", "Call me cynical, but"). Now and then, say
+   what would prove you wrong (not in most videos: it became a template line). Never buy/sell calls, price targets or "you should invest". Predictions are about what
    happens, not what the viewer should do.
 3. **Context the headline doesn't give.** A historical comparison (has this happened before, and what came next?)
    or a sense of scale (the number in human terms). Historical context must be well known and certain (the 2008
@@ -189,7 +222,8 @@ words appearing one by one, and "Posted on Truth Social" underneath. It is never
 - Never exaggerate a number or invent stakes to sound dramatic. Punchy wording, accurate content.
 
 ## Hard rules
-- Facts only from the headline and feed summary in `candidates.json`. Never invent figures, quotes or causes.
+- Facts only from the headline and feed summary in `candidates.json`, or from sources you opened and listed in
+  `figures_source`. Never invent figures, quotes or causes.
   The mechanism and "why it matters" are analysis, so frame them as reasoning, not reporting.
 - Write numbers as words in the narration ("four point two trillion"); put the figure in a callout instead.
 - No financial advice, no "buy/sell", no price targets. Opinions and predictions are fine (and required) when
@@ -233,8 +267,10 @@ required (face-first opening); `big` is 1-2 short words/numbers, one part red.
   candidates.json / used.json (any outlet covering the story). `check` refuses any other headline. A hand-made script
   may list reported headlines it used in `"extra_headlines"` with their URLs in `"figures_source"`. Card numbers must
   appear in the story's headline/summary (or `figures_source`). Outlet names are text only (no logos).
-- `view`: your opinion line, drawn big under a red MY VIEW chip (use on the analysis beats, no card).
-- `question`: the last beat: the pick-a-side comment question.
+- `view`: your opinion line, drawn big under a red chip (use on the analysis beats, no card). Set the chip's words with
+  `view_label`, not the same one on every beat: `MY VIEW` (default), `THE CATCH`, `FOR YOU`, `BEEN HERE BEFORE`,
+  `THE OTHER SIDE`, `THE NUMBER`, `THE VERDICT`.
+- `question`: the last beat, only when `ending` is `question`: the pick-a-side comment question.
 
 ### TikTok first 3 seconds (3 Dec 2026, from the TikTok retention curves)
 Since 25 Nov every TikTok lands at 170-270 views, whatever the length, opener, style or posting time. That is
@@ -255,7 +291,7 @@ Median curve: 31% gone by second 1, 49% by second 2, 61% by second 3, 76% by sec
 
 Plan it like the reel: the hook names the famous person, then fly to where it happened, then each consequence or
 reaction gets its own place (arcs from the people reacting, pins for the companies), then 2-3 `view` beats for the
-analysis, then the question. Facts only from the headline/summary (or listed sources): never invent places, dates
+analysis, then the ending. Facts only from the headline/summary (or listed sources): never invent places, dates
 or numbers. Still count words, rotate hook/analysis types and include the money line and opinion like every video.
 
 ## Animated explainer: RETIRED (2 Dec 2026, replaced by the news globe above)
@@ -331,7 +367,7 @@ orange, teal) or [r, g, b].
 Full worked example: `previews/explainer-wlfi.json` (and `scripts/finance/b9a47d5a05b8.json`, the Spain video).
 
 ## JSON fields
-Required: `id, source, headline, url, format ("newsglobe"), intro, beats, title_card, hook_type, analysis_type, script, visuals, yt_title, caption, description, hashtags`.
+Required: `id, source, headline, url, format ("newsglobe"), intro, beats, title_card, hook_type, analysis_type, shape, ending, script, visuals, yt_title, caption, description, hashtags`.
 (Since 30 Nov the explainer draws only `scenes`; the photo-style fields below still describe `visuals`, and
 `data`/`callouts`/`punch`/`quotes` are optional and not drawn.)
 Optional but expected in most videos: `data`, `punch`. Add `quotes` whenever the source reports a big name's own words. Visual style (colours, caption look, layout) rotates automatically.

@@ -50,17 +50,31 @@ The cloud session's network can't reach RSS, TTS or image hosts, which is why re
    or pick from what is there; never invent a story.
 3. Write `scripts/finance/<id>.json` exactly per `SCRIPT_GUIDE.md` (id = candidate id; copy source, headline, url).
    Count words: 200–230 (115–135 when `length=40`). Include `yt_title`, `caption`, `description` and `hashtags` per the guide's
-   "Upload metadata" section: they must read like the channel owner wrote them, never like AI.
+   "Upload metadata" section: casual and specific, with no stock AI phrases.
    `visuals` must be typed objects (person/gov/entity/place/thing) specific to this story: named people and
    companies first (e.g. Donald Trump, Nvidia HQ), then concrete objects matching the narration.
    Each visual has an `at` word (spoken in the script) so the picture appears exactly when it's mentioned.
    Every script is at least half analysis (SCRIPT_GUIDE.md "Analysis"): what it means for the viewer's money, an
    opinion or prediction spoken as yours, historical or scale context, and a number on screen. Set an `analysis_type`
-   and a `hook_type`, each different from the last two scripts, and don't reuse the retired stock phrases. Every script also needs a face-first opening (famous name in the first words, that person as the `intro` `face`, title_card = the payoff question; no bare-number openers), and 10–16 `beats` (SCRIPT_GUIDE.md "News globe"): the camera flies to each place the narration names (`cam`, `areas`, `pins`, `arcs`), each fact beat shows a real headline card copied word for word from candidates.json/used.json with a photo, logo or number (numbers only from the headline/summary), the analysis gets 2–3 `view` beats, and the last beat is the pick-a-side `question`. On TikTok-only videos (`opener=statement`), open fast (SCRIPT_GUIDE.md "TikTok first 3 seconds"): first sentence 10 words or fewer with the stakes in it, and beat 2 starting by spoken word 10.
+   and a `hook_type`, each different from the last two scripts, and don't reuse the retired stock phrases. Every script also needs a face-first opening (famous name in the first words, that person as the `intro` `face`, title_card = the payoff question; no bare-number openers), and 10–16 `beats` (SCRIPT_GUIDE.md "News globe"): the camera flies to each place the narration names (`cam`, `areas`, `pins`, `arcs`), each fact beat shows a real headline card copied word for word from candidates.json/used.json with a photo, logo or number (numbers only from the headline/summary or `figures_source`), the analysis gets 2–3 `view` beats, and the last beat matches the script's `ending`.
+   Set a `shape` and an `ending` too, each different from the last two scripts, and follow SCRIPT_GUIDE.md "Payout rules" (Kieron, 30 Dec 2026). On TikTok-only videos (`opener=statement`), open fast (SCRIPT_GUIDE.md "TikTok first 3 seconds"): first sentence 10 words or fewer with the stakes in it, and beat 2 starting by spoken word 10.
 4. Validate: `python run.py check scripts/finance/<id>.json` (stdlib only, no install needed). Fix every ERROR line
    (word count, rotation, retired phrases, missing opinion or money line, scenes, metadata limits) and re-run
    until it prints OK. Reword any phrase a WARN line lists unless it's a name or a number.
 5. Commit "script: <title_card>" and push to `main`. The push starts the `produce` workflow. Done.
+
+## Own-voice video (daily, 20:00 slot; Kieron, 30 Dec 2026)
+Kieron reads one script a day himself, because both platforms want proof that a person makes the videos
+(SCRIPT_GUIDE.md "Payout rules"). 20:00 goes to YouTube and TikTok.
+1. Afternoon: write the 20:00 script as usual, plus `"slot_date": "<today>"` and `"slot": 20`. Check it, but
+   **don't push it**: send Kieron the words to read and wait. Write numbers and names the way they're said.
+2. He records it on his phone and sends the file. If he changed the wording or added his own view, edit `script` (and
+   any `at` words) to what he said: his words win. Keep it to the facts; ask him if he said something the sources don't.
+3. `pip install -r requirements.txt -r requirements-voice.txt`, then `python run.py voice <file> <script>`. It cleans
+   the sound, cuts stumbles and retakes, and writes `voice/<id>.mp3` and `voice/<id>.json`. Read what it HEARD.
+4. Run the check again, commit the script and both voice files together, and push before 19:15 London. It is booked for
+   20:00 however early it is pushed, and the 19:17 run then skips the slot. The original recording never goes in the repo.
+5. No recording by 19:15: push nothing. The 19:17 run fills 20:00 with an AI-voice video. Never imitate or clone his voice.
 
 ## Weekly review procedure (Mondays)
 1. `git pull` on main. Read `reports/finance/latest.md`, `state/finance/analytics/insights.json`,

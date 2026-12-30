@@ -222,6 +222,16 @@ def split_default(channel_name, now=None):
     return next_game(channel_name, t.get("games"))
 
 
+def own_slot(channel_name, vid, now=None):
+    """The slot a script names for itself today ("slot_date" + "slot"), while that slot is still ahead."""
+    now = now or datetime.now(LONDON)
+    d = read_json(scripts_dir(channel_name) / f"{vid}.json", {})
+    slot = d.get("slot")
+    if os.environ.get("FORCE_SLOT") or slot is None or d.get("slot_date") != now.date().isoformat():
+        return None
+    return slot if slot * 60 > now.hour * 60 + now.minute else None
+
+
 def filled_by(channel_name, now=None):
     """Id of a video already made for this run's slot today, else None, so a slot is never posted twice.
     A slot counts as filled when a script names it ("slot_date" + "slot", used for hand-made requests) or
@@ -239,6 +249,9 @@ def filled_by(channel_name, now=None):
     for vid, rec in read_json(state_dir(channel_name) / "posted.json", {}).items():
         if rec.get("retries"):
             continue   # a late re-post of an older slot's video, not this slot's own
+        own = read_json(scripts_dir(channel_name) / f"{vid}.json", {})
+        if own.get("slot_date") == today and own.get("slot") not in (None, slot):
+            continue   # posted early for a later slot it names, so this slot is still free
         try:
             at = datetime.fromisoformat(rec.get("at", "")).astimezone(LONDON)
         except (TypeError, ValueError):

@@ -12,7 +12,7 @@ from zoneinfo import ZoneInfo
 import requests
 
 from .config import OUT, channel, read_json, state_dir, write_json
-from .schedule import current_slot, platforms_for  # noqa: F401 (re-exported)
+from .schedule import current_slot, own_slot, platforms_for  # noqa: F401 (re-exported)
 
 API = "https://api.upload-post.com/api"
 
@@ -38,11 +38,15 @@ def outcome(res):
             "upload_at": ts.get("$date") if isinstance(ts, dict) else ts}
 
 
-def post(vid, channel_name, visibility=None, platforms=None, request_id=None, publish_at=None):
+def post(vid, channel_name, visibility=None, platforms=None, request_id=None, publish_at=None, slot=None):
     """request_id: our own id for this upload, so a retry can be looked up even if its record was lost.
     publish_at: upload to YouTube now but have YouTube make it public at this time (UTC datetime)."""
     ch = channel(channel_name)
     visibility = visibility or os.environ.get("POST_VISIBILITY", "public")
+    if slot is None:
+        slot = own_slot(channel_name, vid)     # a script made for a later slot today is booked for that slot
+    if slot is not None and not platforms:
+        platforms = platforms_for(ch, datetime.now(ZoneInfo("Europe/London")).replace(hour=int(slot), minute=round(slot % 1 * 60)))
     platforms = platforms or platforms_for(ch)
     if not platforms:
         print(f"[{vid}] no platform scheduled for this slot")
@@ -63,7 +67,9 @@ def post(vid, channel_name, visibility=None, platforms=None, request_id=None, pu
         ("title", meta["caption_full"][:2000]),            # TikTok caption + fallback title
         ("youtube_title", meta["youtube_title"][:100]),
         ("youtube_description", f"{meta.get('description') or meta['caption']}\n\n"
-                                f"Story via {meta.get('source')}. Not financial advice.\n"
+                                f"Story via {meta.get('source')}. News commentary, not financial advice. "
+                                + ("Read by the person who runs this channel.\n" if meta.get("own_voice")
+                                   else "The narrator is an AI voice, not a real person.\n")
                                 + (("Photos: " + "; ".join(c for c in meta["credits"] if "Solar System Scope" not in c)
                                     + ", via Wikimedia Commons.\n") if any("Solar System Scope" not in c for c in meta.get("credits") or []) else "")
                                 + "".join(c + ".\n" for c in meta.get("credits") or [] if "Solar System Scope" in c)
@@ -83,7 +89,7 @@ def post(vid, channel_name, visibility=None, platforms=None, request_id=None, pu
     if publish_at:
         data.append(("youtube_publish_at", publish_at.strftime("%Y-%m-%dT%H:%M:%SZ")))   # YouTube keeps it private until then
     # irregular timing: aim each post at a random moment within ±25 min of its peak slot, like a person posting
-    slot = current_slot(ch)
+    slot = current_slot(ch) if slot is None else slot
     if slot is not None and os.environ.get("POST_JITTER", "true") == "true":
         london = ZoneInfo("Europe/London")
         now = datetime.now(london)
