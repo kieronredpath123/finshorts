@@ -481,7 +481,7 @@ def _wikipedia_portrait(name):
     fname = p.get("pageimage")
     if not fname or "disambiguation" in p.get("pageprops", {}) or fname.lower().endswith((".svg", ".gif")):
         return None
-    im, url, credit = _commons_file(fname)
+    im, url, credit = _commons_file(fname, allow=("ogl", "godl"))   # open government licences: free with a credit
     return (im, url, credit) if min(im.size) >= 250 else None
 
 

@@ -12,30 +12,19 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
-      - run: pip install -q requests Pillow numpy
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -r requirements.txt
       - run: |
-          python -m finshorts.faces \
-            "Donald Trump=Official Presidential Portrait of President Donald J. Trump (2025) (3x4 close cropped).jpg" \
-            "Vladimir Putin=Vladimir Putin 17-11-2021 (cropped).jpg" \
-            "Xi Jinping=Xi Jinping - 2026 (55063342986) (cropped).jpg" \
-            "Volodymyr Zelenskyy=Volodymyr Zelensky 2022 official portrait (cropped).jpg" \
-            "Marco Rubio=Official portrait of Secretary Marco Rubio (cropped)(2).jpg" \
-            "Benjamin Netanyahu=Benjamin Netanyahu, February 2023 (cropped)(b).jpg" \
-            "Emmanuel Macron=Emmanuel Macron 2025 (cropped).jpg" \
-            "Pete Hegseth=Pete Hegseth Official Portrait.jpg" \
-            "Gadi Eisenkot=Gadi Eisenkot 2 (cropped2).jpg" \
-            "JD Vance=March 2026 Official Vice Presidential Portrait of JD Vance (medium crop) (2).jpg" \
-            "Scott Bessent=Official portrait of Treasury Secretary Scott Bessent (borderless) (cropped).jpg" \
-            "Ursula von der Leyen=Ursula von der Leyen 2024.jpg" \
-            "Aleksandar Vučić=Aleksandar Vučić 2025 (cropped).jpg" \
-            "Shehbaz Sharif=Economic Cooperation Organization July 2025 - 1751655083 (cropped).jpg" \
-            "Nicolás Maduro=Nicolás Maduro official portrait (cropped 2).png" \
-            "Anthony Albanese=Anthony Albanese portrait (re-crop).jpg" \
-            "Jensen Huang" "Elon Musk" "Bill Gates" "Howard Lutnick" "Warren Buffett" "Alexander Stubb" "Mark Zuckerberg" \
-            "Kim Jong Un" "Sam Altman" "Recep Tayyip Erdoğan" "Jeff Bezos" "Kevin Warsh" "Sundar Pichai" "Abbas Araghchi" \
-            "Dario Amodei" "Miguel Díaz-Canel" "Mark Carney" "Sanae Takaichi" "Mohammed bin Salman" "Narendra Modi" \
-            "Todd Blanche" "Tim Cook" "Satya Nadella" "Jamie Dimon" "Lisa Su" "Larry Ellison" "Giorgia Meloni" "Keir Starmer" \
-            "King Charles III" "Jerome Powell" "Hakeem Jeffries" "Sheikh Hasina" "Ali Khamenei" "Alexandr Wang" || true
+          python -m finshorts.faces "Abbas Araghchi" "Narendra Modi" "Jamie Dimon" "Keir Starmer"
           git config user.name "finshorts-bot"
           git config user.email "finshorts-bot@users.noreply.github.com"
-          git add assets/faces && git commit -qm "Portraits of the channel's regular names (free licences, credits in faces.json)" && git push -q
+          git add assets/faces && git commit -qm "Add four portraits under open government licences" && git push -q
+          python - <<'P'
+          from finshorts.whiteboard import _fetch_photo
+          for n in ["Vitali Klitschko", "Ro Khanna", "Michael Saylor", "Raúl Castro", "Naim Qassem", "Brad Smith Microsoft", "United States Capitol", "Nobody Realperson"]:
+              im, c = _fetch_photo(n, "person", set()); print("FALLBACK", n, im and im.size, c, im and im.info["src"][-90:])
+          P
+      - run: |
+          python run.py render previews/faces-sample.json
+          git worktree add --detach /tmp/pv && cd /tmp/pv && git fetch -q origin previews && git checkout -q -B previews FETCH_HEAD
+          cp "$GITHUB_WORKSPACE"/out/faces-sample.mp4 "$GITHUB_WORKSPACE"/out/faces-sample_*.jpg .
+          git add -A && git commit -qm "preview: faces-sample" && git push -q origin previews

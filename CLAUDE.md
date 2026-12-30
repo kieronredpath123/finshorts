@@ -75,6 +75,11 @@ The cloud session's network can't reach RSS, TTS or image hosts, which is why re
    each line backed by a number from the report. Only steer within SCRIPT_GUIDE.md's rules.
 4. Commit "review: week of <date>" and push to `main`. Don't touch code, workflows or secrets.
 
+## Faces
+`assets/faces` holds free-licensed portraits of the regular names, so the opening face never depends on Wikimedia. Anyone else
+comes from their Wikipedia article's picture, then Commons search. If a run page shows "opening face missing", or a new name
+keeps coming up, add them with `python -m finshorts.faces "Full Name"` (look at the picture before committing).
+
 ## Previews (render without posting)
 Run the `produce` workflow by hand with `preview` = a script path (e.g. `previews/asmr-sample.json`). It renders that
 script and commits the MP4 and contact sheet to the `previews` branch, without posting or touching `state/`.

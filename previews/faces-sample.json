@@ -1,0 +1,585 @@
+{
+ "id": "faces-sample",
+ "source": "FT",
+ "headline": "Germany blames Russia for foiled arson attack on key defence supplier",
+ "summary": "Berlin says Moscow instructed two Latvian nationals to place explosives near a drone components manufacturer earlier this month",
+ "url": "https://www.ft.com/content/057767b7-7e3d-4bc8-ad5b-579c58d4658d?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "title_card": "Did Putin's Russia really fail in Germany?",
+ "hook_type": "contrarian",
+ "analysis_type": "myth",
+ "script": "Vladimir Putin's Russia looks like it just failed in Germany. I don't think it did. German prosecutors say Moscow ordered a factory burned. Two Latvian men were arrested before it went up. The target makes drone parts that end up in Ukraine. Police found pyrotechnics and flammable liquid hidden nearby. The orders allegedly came through a middleman. Moscow denies being behind attacks like this. I've seen nothing tying Putin to it personally. So, a botched job? Compare the price tags. A bottle of fuel costs a few euros. Guarding every drone supplier in Europe costs a fortune. Cameras. Guards. Insurance. Every single night. The attacker only has to try. The defender pays even when nothing burns. London knows this one. In twenty twenty-four, a warehouse holding aid for Ukraine was torched. A London gang did it for Russia's Wagner group. And the count is climbing. One think tank found suspected Russian sabotage in Europe rose sixteen percent in a year. Now the bill. Factories add security to their prices. Governments buy the drones. Your taxes fund the governments. My bet? Guarding factories becomes a permanent line in Europe's defence budgets. I'm wrong if these plots dry up when the Ukraine war ends. Germany stopped the fire. It can't stop the invoice. Should your taxes guard these factories, or should the companies pay?",
+ "intro": {
+  "top": "Vladimir Putin",
+  "big": [
+   [
+    "FIRE PLOT",
+    "red"
+   ],
+   [
+    "IN GERMANY",
+    "white"
+   ]
+  ],
+  "sub": "Russia blamed for a foiled attack",
+  "face": "Vladimir Putin",
+  "face_label": "Moscow denies such attacks"
+ },
+ "beats": [
+  {
+   "cam": [
+    20,
+    52,
+    2
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "red"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "face": "Vladimir Putin"
+  },
+  {
+   "at": "prosecutors",
+   "cam": [
+    10.5,
+    50.5,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "red"
+    }
+   ],
+   "face": "Vladimir Putin",
+   "flags": [
+    "ru"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "30 Dec 2026",
+    "headline": "Germany blames Russia for foiled arson attack on key defence supplier",
+    "photo": "Vladimir Putin",
+    "label": "Prosecutors blame Moscow"
+   }
+  },
+  {
+   "at": "Latvian",
+   "cam": [
+    16,
+    53,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Latvia",
+     "fill": "gold"
+    },
+    {
+     "name": "Germany",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      24.1,
+      56.95
+     ],
+     "label": "Latvia",
+     "sub": "Two suspects, 26 and 34",
+     "side": "right"
+    },
+    {
+     "ll": [
+      7.9,
+      47.9
+     ],
+     "label": "Arrested here",
+     "sub": "South-west Germany",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      24.1,
+      56.95
+     ],
+     "to": [
+      7.9,
+      47.9
+     ]
+    }
+   ]
+  },
+  {
+   "at": "drone",
+   "cam": [
+    19,
+    49.5,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "red"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      7.9,
+      47.9
+     ],
+     "label": "The factory",
+     "sub": "Makes drone parts",
+     "side": "left"
+    },
+    {
+     "ll": [
+      30.5,
+      50.45
+     ],
+     "label": "Ukraine",
+     "sub": "Where they end up",
+     "side": "right"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      7.9,
+      47.9
+     ],
+     "to": [
+      30.5,
+      50.45
+     ]
+    }
+   ]
+  },
+  {
+   "at": "pyrotechnics",
+   "cam": [
+    8.6,
+    48.4,
+    7
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "Al Jazeera",
+    "date": "23 Dec 2026",
+    "headline": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
+    "number": "2 ARRESTS",
+    "number_sub": "before anything burned",
+    "label": "Fuel and pyrotechnics hidden nearby"
+   }
+  },
+  {
+   "at": "middleman",
+   "cam": [
+    23,
+    53,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    },
+    {
+     "name": "Germany",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.6,
+      55.75
+     ],
+     "label": "Moscow",
+     "sub": "Denies such attacks",
+     "side": "right"
+    },
+    {
+     "ll": [
+      7.9,
+      47.9
+     ],
+     "label": "The factory",
+     "sub": "Orders via a middleman",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.6,
+      55.75
+     ],
+     "to": [
+      7.9,
+      47.9
+     ]
+    }
+   ]
+  },
+  {
+   "at": "botched",
+   "cam": [
+    10.5,
+    50.5,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "red"
+    }
+   ],
+   "view": "A botched job? Look at the cost."
+  },
+  {
+   "at": "Guarding",
+   "cam": [
+    13,
+    50,
+    2.3
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "red"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      7.9,
+      47.9
+     ],
+     "label": "One plot",
+     "sub": "Costs a few euros",
+     "side": "left"
+    },
+    {
+     "ll": [
+      19.5,
+      52
+     ],
+     "label": "Every supplier",
+     "sub": "Needs guarding",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "attacker",
+   "cam": [
+    13,
+    50,
+    2
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "red"
+    }
+   ],
+   "view": "Attackers only have to try. You pay every night."
+  },
+  {
+   "at": "London",
+   "cam": [
+    -1.2,
+    52.3,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.01,
+      51.56
+     ],
+     "label": "East London, 2024",
+     "sub": "Ukraine aid warehouse torched",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Wagner",
+   "cam": [
+    18,
+    54,
+    2.3
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "flags": [
+    "uk",
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.01,
+      51.56
+     ],
+     "label": "London",
+     "sub": "A local gang did it",
+     "side": "left"
+    },
+    {
+     "ll": [
+      37.6,
+      55.75
+     ],
+     "label": "Wagner group",
+     "sub": "Behind the attack",
+     "side": "right"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.6,
+      55.75
+     ],
+     "to": [
+      -0.01,
+      51.56
+     ]
+    }
+   ]
+  },
+  {
+   "at": "climbing",
+   "cam": [
+    15,
+    51,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "red"
+    },
+    {
+     "name": "Poland",
+     "fill": "red"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "card": {
+    "source": "Al Jazeera",
+    "date": "23 Dec 2026",
+    "headline": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
+    "number": "+16%",
+    "number_sub": "suspected Russian sabotage in Europe",
+    "label": "Year to September"
+   }
+  },
+  {
+   "at": "Factories",
+   "cam": [
+    10.5,
+    50.5,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "U.S. News",
+    "date": "30 Dec 2026",
+    "headline": "German Prosecutors Intensify Probe Into Suspected Russia-Led Arson Plot",
+    "number": "WHO PAYS?",
+    "number_sub": "factory, then government, then you",
+    "label": "Following the cost"
+   }
+  },
+  {
+   "at": "permanent",
+   "cam": [
+    12,
+    50,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "red"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    }
+   ],
+   "view": "Factory guards become a permanent cost."
+  },
+  {
+   "at": "invoice",
+   "cam": [
+    10.5,
+    50.5,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "red"
+    }
+   ],
+   "view": "They stopped the fire, not the invoice."
+  },
+  {
+   "at": "Should",
+   "cam": [
+    20,
+    51,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "Germany",
+     "fill": "red"
+    },
+    {
+     "name": "Russia",
+     "fill": "flag:ru"
+    }
+   ],
+   "face": "Vladimir Putin",
+   "question": "Your taxes, or the companies?"
+  }
+ ],
+ "extra_headlines": [
+  "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
+  "German Prosecutors Intensify Probe Into Suspected Russia-Led Arson Plot"
+ ],
+ "figures_source": [
+  "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm (two arrests, ages 26 and 34; pyrotechnics and flammable liquid; drone parts assembled in Ukraine; IISS: suspected sabotage +16% in year to September; Moscow denies)",
+  "https://www.usnews.com/news/world/articles/2026-12-30/german-prosecutors-intensify-probe-into-suspected-russia-led-arson-plot (orders via an intermediary for Russian state agencies)"
+ ],
+ "visuals": [
+  {
+   "q": "Vladimir Putin",
+   "type": "person",
+   "at": "Vladimir"
+  },
+  {
+   "q": "Karlsruhe Germany",
+   "type": "place",
+   "at": "Germany"
+  },
+  {
+   "q": "military drone",
+   "type": "thing",
+   "at": "drone"
+  },
+  {
+   "q": "petrol can",
+   "type": "thing",
+   "at": "fuel"
+  },
+  {
+   "q": "security camera",
+   "type": "thing",
+   "at": "Cameras"
+  },
+  {
+   "q": "London skyline",
+   "type": "place",
+   "at": "London"
+  },
+  {
+   "q": "euro banknotes",
+   "type": "thing",
+   "at": "bill"
+  }
+ ],
+ "yt_title": "Putin's Russia blamed for a fire plot at a German factory",
+ "caption": "Russia blamed for a foiled arson plot at a German drone parts factory. Putin's side denies such attacks, and Europe still gets the bill",
+ "description": "Germany says Moscow was behind a plot to burn down a drone parts supplier, and two men are in custody. Russia denies being behind attacks like this.\nEveryone's calling it a failure. I'm not so sure, because guarding every factory costs way more than a can of fuel.\nShould taxpayers cover that or the companies?",
+ "hashtags": [
+  "putin",
+  "russia",
+  "germany",
+  "drones",
+  "ukraine",
+  "defence",
+  "worldnews",
+  "breakingnews"
+ ]
+}
