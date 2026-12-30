@@ -7899,6 +7899,28 @@
       "youtube"
     ],
     "request_id": "e69b7c44c8f449b2abadfccdbf343564",
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "RCFUuGhf_6Q",
+        "post_url": "https://www.youtube.com/watch?v=RCFUuGhf_6Q",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-30T08:53:04.503Z"
+      }
+    ],
+    "checked_at": "2026-12-30T11:33:21+00:00"
+  },
+  "ae3318b13d55": {
+    "at": "2026-12-30T11:33:21+00:00",
+    "visibility": "public",
+    "platforms": [
+      "youtube",
+      "tiktok"
+    ],
+    "request_id": "9124e1e2802644ea96ee76036856e9e5",
     "status": "scheduled",
     "results": []
   }
