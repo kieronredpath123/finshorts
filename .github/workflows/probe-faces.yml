@@ -1,0 +1,15 @@
+name: probe-faces
+on:
+  push:
+    branches: [claude/project-thread-xqzw9a]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - run: pip install -q requests Pillow numpy && python tools/probe_faces.py
