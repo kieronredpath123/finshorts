@@ -122,6 +122,12 @@ class Recheck(unittest.TestCase):
             self.assertEqual(self.run_check(BEFORE_RESET), [])
         self.assertNotIn("publish_at", self.record())
 
+    def test_the_link_is_kept_from_a_scheduled_on_youtube_message(self):
+        for said in ("Scheduled on YouTube for 2026-12-30T10:17:00Z (private until then): https://www.youtube.com/watch?v=abc",
+                     "https://www.youtube.com/watch?v=abc"):
+            self.assertEqual(recheck.outcome({"post_url": said})["post_url"], "https://www.youtube.com/watch?v=abc")
+        self.assertIsNone(recheck.outcome({})["post_url"])
+
     def test_a_late_repost_does_not_fill_todays_slot(self):
         now = datetime(2026, 12, 24, 11, 17, tzinfo=schedule.LONDON)
         with mock.patch.multiple(schedule, state_dir=lambda ch: self.dir, scripts_dir=lambda ch: self.dir / "none",

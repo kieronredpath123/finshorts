@@ -31,8 +31,10 @@ def _headers():
 def outcome(res):
     """The parts of one platform's Upload-Post result that we keep in posted.json."""
     ts = res.get("upload_timestamp")
+    link = re.search(r"https?://\S+", res.get("post_url") or "")   # can be a sentence with the link in it ("Scheduled on YouTube for ...")
     return {**{k: res.get(k) for k in ("platform", "success", "platform_post_id", "post_url",
                                        "error_message", "error_code")},
+            "post_url": link.group() if link else res.get("post_url"),
             "upload_at": ts.get("$date") if isinstance(ts, dict) else ts}
 
 
