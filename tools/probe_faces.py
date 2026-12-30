@@ -1,18 +1,21 @@
-import sys, re, time, json, pathlib
+import sys, time, json, collections
 sys.path.insert(0, ".")
 from finshorts import visuals as v
 API = "https://commons.wikimedia.org/w/api.php"
-def lic(ii): return re.sub(r"<[^>]+>", "", ii["extmetadata"].get("LicenseShortName", {}).get("value", "")).strip()
-for n in ["Vladimir Putin", "Xi Jinping", "Volodymyr Zelenskyy", "Marco Rubio", "Sheikh Hasina", "Mark Zuckerberg", "Kevin Warsh"]:
-    r = v._get(API, params={"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
-        "gsrsearch": f"filetype:bitmap  {n}", "gsrlimit": 12, "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": 1400})
-    print("==", n, r.status_code, "kept:", len(v._wikimedia(n, 3)), "usgov:", len(v._usgov(n, 3)))
-    for p in r.json().get("query", {}).get("pages", {}).values():
-        ii = p["imageinfo"][0]; t = p["title"].lower(); why = []
-        if n.lower() not in re.sub(r"[_\-]", " ", t): why.append("name")
-        why += ["word:" + b for b in ("map", "flag", "locator", "diagram", "chart", "coat of arms", "svg", "wall", "brick", "ruin", "arch") if b in t]
-        if not lic(ii).lower().startswith(v.OK_LICENSES): why.append("licence:" + lic(ii))
-        if min(ii["width"], ii["height"]) < 700: why.append("small")
-        if ii["extmetadata"].get("Restrictions", {}).get("value"): why.append("restr:" + ii["extmetadata"]["Restrictions"]["value"])
-        print("   ", p["title"][5:95], "|", why)
-    time.sleep(1)
+def body(r):
+    d = r.json(); pg = d.get("query", {}).get("pages")
+    if pg: return f"{len(pg)} pages, {sum('imageinfo' in p for p in pg.values())} with imageinfo; continue={list(d.get('continue', {}))}"
+    return "NO PAGES " + json.dumps(d)[:500] + " | " + str({k: h for k, h in r.headers.items() if k.lower() in ("retry-after", "mediawiki-api-error", "x-cache", "age", "server")})
+for gap in (0, 1.5):
+    print("== gap", gap)
+    for n in ["Vladimir Putin", "Marco Rubio", "Sheikh Hasina"]:
+        for k in range(4):
+            r = v._get(API, params={"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
+                "gsrsearch": f"filetype:bitmap  {n}", "gsrlimit": 12, "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": 1400})
+            print(n, k, body(r)); time.sleep(gap)
+print("== other endpoints")
+for n in ["Vladimir Putin", "Sheikh Hasina"]:
+    r = v._get("https://en.wikipedia.org/w/api.php", params={"action": "query", "titles": n, "redirects": 1, "prop": "pageimages", "piprop": "name", "pilicense": "free", "format": "json"})
+    print(n, r.text[:300])
+r = v._get(API, params={"action": "query", "format": "json", "titles": "File:Finnish President Alexander Stubb arrives to the South Portico of the White House for a meeting with President Donald Trump (cropped 2).jpg", "prop": "imageinfo", "iiprop": "url"})
+print(r.text[:500])
