@@ -11,7 +11,8 @@ Automated finance-news shorts for TikTok and YouTube Shorts.
    following `SCRIPT_GUIDE.md`, then commits and pushes to `main`. This is the only step that needs an LLM.
 3. **GitHub Actions `produce`** fires on that push: edge-tts narration with word timings, the news globe
    (`finshorts/newsglobe.py`: satellite globe flying between places, pins, arcs, real headline cards, real Commons photos
-   for named people, logos), ffmpeg render,
+   for named people, logos), background sound from start to finish (`finshorts/ambience.py`: waves, distant booms, a crowd, a trading floor
+   and so on, picked from the script, plus music; Kieron, 30 Dec: every video must have it; no whooshes), ffmpeg render,
    then posts through Upload-Post (`UPLOAD_POST_API_KEY`), visibility from repo variable `POST_VISIBILITY` (default public).
    MP4s are kept as workflow artifacts for 30 days; `out/<id>.json` and `state/` are committed back.
    **GitHub Actions `recheck`** (hourly at :50) asks Upload-Post what actually happened to each recent post
@@ -61,6 +62,15 @@ The cloud session's network can't reach RSS, TTS or image hosts, which is why re
 4. Validate: `python run.py check scripts/finance/<id>.json` (stdlib only, no install needed). Fix every ERROR line
    (word count, rotation, retired phrases, missing opinion or money line, scenes, metadata limits) and re-run
    until it prints OK. Reword any phrase a WARN line lists unless it's a name or a number.
+   Then look for inconsistencies (Kieron, 30 Dec 2026). Read the finished file once from top to bottom as a viewer and,
+   beat by beat, compare the words spoken from its `at` word to the next one with everything on screen at that moment:
+   - the photo, flag, highlighted country, pins and arcs are the ones being talked about, with the right name on each;
+   - every number, date and name is the same in the voice, cards, `view` lines, titles, caption and description, and
+     matches the source;
+   - the headline card is about the fact being spoken, and the opening title's promise is answered in the video;
+   - the script doesn't contradict itself (who did what, up or down, before or after, million or billion).
+   Fix every mismatch, run the check again, and only then push. `check` catches some of these itself (pins off screen,
+   a face or figure the voice never mentions): treat those WARN lines as mismatches unless the figure is only rounded.
 5. Commit "script: <title_card>" and push to `main`. The push starts the `produce` workflow. Done.
 
 ## Own-voice video (daily, 20:00 slot; Kieron, 30 Dec 2026)

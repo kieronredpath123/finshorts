@@ -1,8 +1,8 @@
 """Original sound design, generated from scratch for every video (no licences, nothing reused).
 
 A quiet music bed (its own tempo, key and chord loop per video, so no two videos share a track) and small
-sound effects on the edits: a whoosh on the fast opening cuts and when a card slides in, a soft pop on
-callouts, a low hit under the big punch words. Silent narration over stock photos is the clearest
+sound effects on the edits: a soft pop on callouts, a short burst of typing on headline cards (no whooshes: Kieron,
+25 Nov). background() adds sound that fits the story under the whole video (finshorts/ambience.py). Silent narration over stock photos is the clearest
 "automated slideshow" tell, and sound on the cuts is what keeps the eye on the screen.
 
 Everything is plain numpy; the renderer mixes the two tracks under the voice and ducks the music
@@ -70,6 +70,9 @@ def music_bed(seed, dur):
     pad = np.zeros(n, np.float32)
     bass = np.zeros(n, np.float32)
     drums = np.zeros(n, np.float32)
+    pluck = np.zeros(n, np.float32)
+    steps = [rnd.choice([0, 1, 2, 1, None]) for _ in range(8)]     # this video's own plucked figure, an octave up
+    steps[0] = 0
     t_bar = beat * 4
     nbars = int(dur / t_bar) + 2
     bar_n = int(t_bar * SR)
@@ -87,6 +90,15 @@ def music_bed(seed, dur):
                     p += np.sin(2 * np.pi * ff * h * tt + rnd.random() * 6.28) / (h * 1.6)
         p *= _env(bar_n, int(0.35 * SR), int(0.35 * SR)) / (len(chord) * 4)
         _add(pad, start, p)
+        # plucked notes in the range phone speakers can play (everything else here is mostly below it)
+        for k, st in enumerate(steps):
+            if st is None:
+                continue
+            ln = int(beat * 0.9 * SR)
+            x = np.arange(ln) / SR
+            f = _hz(root + 24 + chord[st])
+            tone = (np.sin(2 * np.pi * f * x) + 0.4 * np.sin(4 * np.pi * f * x) + 0.15 * np.sin(6 * np.pi * f * x))
+            _add(pluck, start + k * beat / 2, (tone * np.exp(-x * 7) * _env(ln, 60, 400)).astype(np.float32), 0.4)
         # bass: root on beats 1 and 3 (and an off-beat pickup every other bar)
         hits = [0, 2] + ([3.5] if b % 2 else [])
         for k in hits:
@@ -113,7 +125,7 @@ def music_bed(seed, dur):
             sh = _highpass(sh, 6000) * np.exp(-np.arange(ln) / SR * 70)
             _add(drums, start + k * beat / 2, sh * (0.09 if k % 2 else 0.05))
     pad = _lowpass(pad, 1400)
-    mix = 0.55 * pad + 0.55 * bass + 0.5 * drums
+    mix = 0.7 * pad + 0.4 * bass + 0.4 * drums + 0.5 * pluck
     # fade in over the hook so frame one is the voice, fade out at the end
     fade = np.ones(n, np.float32)
     fi, fo = int(0.8 * SR), int(1.2 * SR)
@@ -206,4 +218,61 @@ def build(vid, dur, out_dir, **events):
     mpath, spath = out_dir / f"{vid}_music.wav", out_dir / f"{vid}_sfx.wav"
     write_wav(music_bed(vid, dur), mpath)
     write_wav(sfx_track(dur, seed=sum(map(ord, vid)), **events), spath)
+    return mpath, spath
+
+
+# How loud the background sits against the voice, measured only in the range a phone speaker plays (Kieron 30 Dec 2026:
+# he couldn't hear any). Before this the bed was mostly bass and about 26 dB under the voice there, so it vanished.
+BED_UNDER_VOICE = -15.0     # dB while he talks, music and scene sound together
+BED_IN_GAPS = 5.0           # dB louder in the pauses
+
+
+def read_audio(path):
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-vn", "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"],
+                         capture_output=True, check=True).stdout
+    return np.frombuffer(raw, np.float32)
+
+
+def _levels(x, step):
+    k = len(x) // step
+    return np.sqrt(np.mean(x[:k * step].reshape(k, step) ** 2, axis=1) + 1e-12)
+
+
+def background(vid, voice, dur, scenes, level=0.0):
+    """Music plus scene sound for the whole video, already set against this voice's loudness and dipped under speech.
+    level: dB up or down from the normal setting. Nothing here is ever silent before the last half second."""
+    from .ambience import phone_band, track
+    n = int(dur * SR)
+    voice = np.pad(voice, (0, max(0, n - len(voice))))[:n]
+    step = SR // 50
+    lv = _levels(phone_band(voice), step)
+    talking = lv > lv.max() * 0.08
+    speech = float(np.sqrt(np.mean(lv[talking] ** 2)))
+    music = np.pad(music_bed(vid, dur), (0, n))[:n]
+    music = music / (float(np.sqrt(np.mean(phone_band(music) ** 2))) or 1.0)
+    amb = track(vid, scenes, dur)
+    bed = music * 0.7 + amb * 0.7                              # equal parts, together about 1.0
+    # dip while the voice is talking: quick to duck, slower to come back
+    want = np.where(talking, 0.0, BED_IN_GAPS)
+    cur, curve = 0.0, np.empty(len(want), np.float32)
+    for i, w in enumerate(want):
+        cur += (w - cur) * (0.6 if w < cur else 0.12)
+        curve[i] = cur
+    db = np.interp(np.arange(n), np.arange(len(curve)) * step + step / 2, curve)
+    bed = bed * speech * 10 ** ((BED_UNDER_VOICE + level + db) / 20)
+    end = min(n, int(0.5 * SR))
+    bed[-end:] *= np.linspace(1, 0.15, end)
+    return bed.astype(np.float32)
+
+
+def build_scored(vid, dur, out_dir, voice_path, scenes, cards=(), level=0.0, **events):
+    """build(), with the background set against the real voice and following the story's scenes."""
+    from .ambience import typing
+    mpath, spath = out_dir / f"{vid}_music.wav", out_dir / f"{vid}_sfx.wav"
+    write_wav(background(vid, read_audio(voice_path), dur, scenes, level), mpath)
+    seed = sum(map(ord, vid))
+    fx = sfx_track(dur, seed=seed, **events)
+    for i, c in enumerate(cards):
+        _add(fx, c + 0.1, typing(seed + i), 0.16)
+    write_wav(fx, spath)
     return mpath, spath
