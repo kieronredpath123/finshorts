@@ -23,6 +23,11 @@ class Align(unittest.TestCase):
         self.assertLess(out[-1]["e"], 7.5)
         self.assertTrue(all(a["e"] <= b["s"] + 0.01 for a, b in zip(out, out[1:])), out)
 
+    def test_last_take_wins(self):
+        words, keep, _ = align("Buffett died at ninety-six. Berkshire said so",
+                               say("Buffett died at Buffett died at 96 Berkshire said so"))
+        self.assertEqual(keep[0][0], 2.95)
+
     def test_number_spelled_differently(self):
         words, keep, share = align("In twenty twenty-four a warehouse burned", say("In 2024 a warehouse burned"))
         self.assertEqual(len(keep), 1)

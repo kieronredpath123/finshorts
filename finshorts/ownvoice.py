@@ -30,12 +30,13 @@ def align(script, heard):
     and the share of script words that were heard."""
     toks = [t for t in re.findall(r"\S+", script) if _n(t)]
     a, b = [_n(t) for t in toks], [_n(h["w"]) for h in heard]
-    blocks = [m for m in SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks() if m.size]
-    at = {m.a + k: m.b + k for m in blocks for k in range(m.size)}
+    # matched back to front, so when a line was read twice the last take wins
+    blocks = SequenceMatcher(None, a[::-1], b[::-1], autojunk=False).get_matching_blocks()
+    at = {len(a) - 1 - m.a - k: len(b) - 1 - m.b - k for m in blocks for k in range(m.size)}
     if not at:
         return [], [], 0.0
     words, cuts, i = [None] * len(toks), [], 0
-    for i, j in at.items():
+    for i, j in sorted(at.items()):
         words[i] = {"w": toks[i], "s": heard[j]["s"], "e": heard[j]["e"]}
     known = sorted(at)
     for p, q in zip(known, known[1:]):
@@ -78,21 +79,29 @@ def shift(words, keep):
 def prepare(recording, script_path, model="small.en"):
     import numpy as np
     from faster_whisper import WhisperModel
+    from faster_whisper.vad import VadOptions, get_speech_timestamps
     sc = json.loads(Path(script_path).read_text())
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(recording), "-af", CLEAN, "-f", "s16le", "-ac", "1",
                           "-ar", str(SR), "-"], capture_output=True, check=True).stdout
     pcm = np.frombuffer(raw, np.int16)
     audio = pcm.astype(np.float32) / 32768
     audio = np.interp(np.arange(0, len(audio), SR / 16000), np.arange(len(audio)), audio).astype(np.float32)
-    segs, _ = WhisperModel(model, device="cpu", compute_type="int8").transcribe(
-        audio, word_timestamps=True, condition_on_previous_text=False, vad_filter=True)
-    heard = [{"w": w.word.strip(), "s": w.start, "e": w.end} for s in segs for w in s.words]
+    # one stretch of speech at a time: given the whole recording, the recogniser quietly skips a line said twice,
+    # and the stumble would stay in the video
+    stt, heard = WhisperModel(model, device="cpu", compute_type="int8"), []
+    for c in get_speech_timestamps(audio, VadOptions(min_silence_duration_ms=350, speech_pad_ms=120)):
+        segs, _ = stt.transcribe(audio[c["start"]:c["end"]], word_timestamps=True, condition_on_previous_text=False)
+        heard += [{"w": w.word.strip(), "s": w.start + c["start"] / 16000, "e": w.end + c["start"] / 16000}
+                  for s in segs for w in s.words]
     print("HEARD:", " ".join(h["w"] for h in heard))
     words, keep, share = align(sc["script"], heard)
     print(f"matched {share:.0%} of the script's words, cut {max(0, len(keep) - 1)} stumble(s)")
     if share < MIN_MATCH:
         raise RuntimeError("the recording doesn't match the script. If the wording was changed on purpose, update "
                            "`script` to what was said and run this again")
+    for w in words:
+        if w["e"] - w["s"] > 1.6:
+            print(f"  ! \"{w['w']}\" seems to last {w['e'] - w['s']:.1f}s at {w['s']:.1f}s: likely an uncut stumble, check it")
     VOICE.mkdir(exist_ok=True)
     cut = np.concatenate([pcm[int(s * SR):int(e * SR)] for s, e in keep])
     mp3 = VOICE / f"{sc['id']}.mp3"
