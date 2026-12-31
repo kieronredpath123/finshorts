@@ -1,0 +1,594 @@
+{
+ "id": "ba4bf42cb096",
+ "source": "CNBC",
+ "headline": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+ "url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+ "format": "newsglobe",
+ "opener": "statement",
+ "title_card": "Elon Musk's Grok reportedly learned from a rival's AI",
+ "hook_type": "contrarian",
+ "analysis_type": "myth",
+ "shape": "two_sides",
+ "ending": "flip",
+ "script": "Elon Musk's Grok reportedly learned from a rival's AI. And that rival is one of his biggest customers. On Wednesday, the New York Times reported it. SpaceX engineers had secretly used Anthropic's Claude to improve Grok. For more than a year. SpaceX shares fell more than three percent. Two versions exist. The Times' first. Anthropic's bosses complained last month. SpaceX then shut projects involving hundreds of workers. Anthropic reportedly won the right to audit SpaceX. Musk's version, posted on X. He says he cut Anthropic off, over tainted data. His companies' work, he argues, shouldn't become an AI firm's property. He called the report half-truths and outright lies. But he did not deny Claude was used. He called those examples microscopic. Most people see a scandal. I think the money keeps them together. Anthropic rents computing power from SpaceX. That deal is worth up to one hundred and twenty point five billion dollars. Nobody walks away from that over some coding examples. Remember Apple and Samsung. They fought in court for years over phones. Samsung kept making Apple's parts the whole time. Both companies are listed now. Own a tech fund, and you may hold both. So their fight is your fund arguing with itself. Which version holds up? Musk's own last detail. Tesla, he says, signed a long-term deal to use Anthropic's AI. Last week.",
+ "intro": {
+  "top": "Elon Musk",
+  "big": [
+   [
+    "DOWN 3%",
+    "red"
+   ],
+   [
+    "SPACEX",
+    "white"
+   ]
+  ],
+  "sub": "Grok reportedly trained on a rival's AI",
+  "face": "Elon Musk",
+  "face_label": "SpaceX boss"
+ },
+ "beats": [
+  {
+   "cam": [
+    -97.16,
+    25.99,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "face": "Elon Musk",
+   "flags": [
+    "us"
+   ]
+  },
+  {
+   "at": "rival's",
+   "cam": [
+    -122.4,
+    37.77,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.4,
+      37.77
+     ],
+     "label": "Anthropic",
+     "sub": "Maker of the Claude AI, San Francisco",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "Wednesday",
+   "cam": [
+    -73.99,
+    40.756,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -73.99,
+      40.756
+     ],
+     "label": "The New York Times",
+     "sub": "Report published Wednesday 30 December",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "30 Dec 2026",
+    "headline": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+    "photo": "Elon Musk",
+    "label": "Musk called it half-truths"
+   }
+  },
+  {
+   "at": "secretly",
+   "cam": [
+    -97.16,
+    25.99,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.16,
+      25.99
+     ],
+     "label": "SpaceX",
+     "sub": "Starbase, Texas",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.4,
+      37.77
+     ],
+     "to": [
+      -97.16,
+      25.99
+     ]
+    }
+   ],
+   "card": {
+    "source": "Yahoo Finance",
+    "date": "30 Dec 2026",
+    "headline": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
+    "logo": "SpaceX",
+    "label": "For more than a year, the Times says"
+   }
+  },
+  {
+   "at": "shares",
+   "cam": [
+    -97.16,
+    25.99,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "Reuters",
+    "date": "31 Dec 2026",
+    "headline": "Musk briefly cut off Anthropic at SpaceX, Tesla after 'tainted data' dispute",
+    "number": "-3%",
+    "number_sub": "SpaceX shares fell more than this on Wednesday",
+    "label": "After the Times report"
+   }
+  },
+  {
+   "at": "complained",
+   "cam": [
+    -122.4,
+    37.77,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.4,
+      37.77
+     ],
+     "label": "Anthropic",
+     "sub": "Bosses complained in November, the Times says",
+     "side": "right"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.4,
+      37.77
+     ],
+     "to": [
+      -97.16,
+      25.99
+     ]
+    }
+   ]
+  },
+  {
+   "at": "posted",
+   "cam": [
+    -97.16,
+    25.99,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "face": "Elon Musk",
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "Reuters",
+    "date": "31 Dec 2026",
+    "headline": "Musk briefly cut off Anthropic at SpaceX, Tesla after 'tainted data' dispute",
+    "photo": "Elon Musk",
+    "label": "His reply on X, Wednesday"
+   }
+  },
+  {
+   "at": "deny",
+   "cam": [
+    -97.16,
+    25.99,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "face": "Elon Musk",
+   "view": "He did not deny Claude was used.",
+   "view_label": "THE CATCH"
+  },
+  {
+   "at": "scandal",
+   "cam": [
+    -109,
+    33,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.4,
+      37.77
+     ],
+     "to": [
+      -97.16,
+      25.99
+     ]
+    }
+   ],
+   "view": "The money keeps them together.",
+   "view_label": "MY VIEW"
+  },
+  {
+   "at": "rents",
+   "cam": [
+    -109,
+    33,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.4,
+      37.77
+     ],
+     "label": "Anthropic",
+     "sub": "Pays for the computing power",
+     "side": "right"
+    },
+    {
+     "ll": [
+      -97.16,
+      25.99
+     ],
+     "label": "SpaceX",
+     "sub": "Rents it out",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.4,
+      37.77
+     ],
+     "to": [
+      -97.16,
+      25.99
+     ]
+    }
+   ],
+   "card": {
+    "source": "Reuters",
+    "date": "31 Dec 2026",
+    "headline": "Musk briefly cut off Anthropic at SpaceX, Tesla after 'tainted data' dispute",
+    "number": "$120.5B",
+    "number_sub": "computing deal, up to this much through 2029",
+    "label": "Anthropic is the customer"
+   }
+  },
+  {
+   "at": "Apple",
+   "cam": [
+    -175,
+    38,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "South Korea",
+     "fill": "gold"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.03,
+      37.33
+     ],
+     "label": "Apple",
+     "sub": "Cupertino, California",
+     "side": "right"
+    },
+    {
+     "ll": [
+      127.03,
+      37.26
+     ],
+     "label": "Samsung",
+     "sub": "Suwon, South Korea",
+     "side": "left",
+     "at": "Samsung"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      127.03,
+      37.26
+     ],
+     "to": [
+      -122.03,
+      37.33
+     ]
+    }
+   ],
+   "view": "Rivals in court. Partners in the factory.",
+   "view_label": "BEEN HERE BEFORE"
+  },
+  {
+   "at": "fund",
+   "cam": [
+    -97.16,
+    25.99,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "view": "Own a tech fund? You may hold both.",
+   "view_label": "FOR YOU"
+  },
+  {
+   "at": "Tesla",
+   "cam": [
+    -97.62,
+    30.22,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.62,
+      30.22
+     ],
+     "label": "Tesla",
+     "sub": "Austin, Texas",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.4,
+      37.77
+     ],
+     "to": [
+      -97.62,
+      30.22
+     ]
+    }
+   ],
+   "card": {
+    "source": "Yahoo Finance",
+    "date": "30 Dec 2026",
+    "headline": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
+    "logo": "Tesla",
+    "label": "Signed last week, Musk says"
+   }
+  },
+  {
+   "at": "Last",
+   "cam": [
+    -97.62,
+    30.22,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "face": "Elon Musk",
+   "arcs": [
+    {
+     "from": [
+      -122.4,
+      37.77
+     ],
+     "to": [
+      -97.62,
+      30.22
+     ]
+    }
+   ],
+   "view": "Tesla signed with Anthropic last week.",
+   "view_label": "THE OTHER SIDE"
+  }
+ ],
+ "extra_headlines": [
+  "Musk briefly cut off Anthropic at SpaceX, Tesla after 'tainted data' dispute",
+  "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok"
+ ],
+ "figures_source": [
+  "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html (SpaceX shares fell Wednesday 30 Dec after the Times report; Musk replied on X: 'tainted data', dispute 'resolved rapidly'; Anthropic agreed to spend up to $120.5 billion through 2029 on computing capacity)",
+  "https://www.onmanorama.com/news/world/2026/12/31/musk-temporarily-blocks-anthropic-access.html (Reuters, 31 Dec 2026, headline \"Musk briefly cut off Anthropic at SpaceX, Tesla after 'tainted data' dispute\": the Times says SpaceX used Anthropic's models to improve Grok for more than a year; SpaceX shares fell more than 3%; SpaceX deal worth up to $120.5 billion to provide Anthropic with computing capacity through 2029; Musk: his companies' data should not become an AI provider's property; a 'microscopic number of Anthropic coding examples'; Tesla signed a long-term agreement 'last week')",
+  "https://finance.yahoo.com/technology/article/spacex-stopped-using-anthropics-ai-to-train-grok-after-getting-caught-nyt-reports-164029343.html (Yahoo Finance, 30 Dec 2026: SpaceX shares down more than 3%; Musk accused the Times of 'half-truths and outright lies' but did not explicitly deny Anthropic's models were used; per the Times, after complaints from Anthropic executives last month SpaceX shut projects involving hundreds of workers, and Anthropic gained the right to audit SpaceX's use; both shares are listed, SPCX and ANT)"
+ ],
+ "visuals": [
+  {
+   "q": "Elon Musk",
+   "type": "person",
+   "at": "Elon"
+  },
+  {
+   "q": "The New York Times Building",
+   "type": "entity",
+   "at": "Times"
+  },
+  {
+   "q": "SpaceX",
+   "type": "entity",
+   "at": "SpaceX"
+  },
+  {
+   "q": "Anthropic",
+   "type": "entity",
+   "at": "Anthropic's"
+  },
+  {
+   "q": "server racks data center",
+   "type": "thing",
+   "at": "computing"
+  },
+  {
+   "q": "Apple Inc",
+   "type": "entity",
+   "at": "Apple"
+  },
+  {
+   "q": "Samsung",
+   "type": "entity",
+   "at": "Samsung"
+  },
+  {
+   "q": "Tesla",
+   "type": "entity",
+   "at": "Tesla"
+  }
+ ],
+ "punch": [
+  {
+   "at": "microscopic",
+   "text": "MICROSCOPIC"
+  },
+  {
+   "at": "together",
+   "text": "FOLLOW THE MONEY"
+  }
+ ],
+ "data": [
+  {
+   "at": "three",
+   "kind": "stock",
+   "title": "SpaceX shares",
+   "items": [
+    {
+     "value": -3,
+     "display": "-3%"
+    }
+   ]
+  },
+  {
+   "at": "twenty",
+   "kind": "big",
+   "title": "SpaceX and Anthropic's computing deal",
+   "items": [
+    {
+     "label": "up to, through 2029",
+     "display": "$120.5bn"
+    }
+   ]
+  }
+ ],
+ "yt_title": "Elon Musk's Grok reportedly learned from a rival's AI",
+ "caption": "Elon Musk Grok trained on Claude: the Times says SpaceX used Anthropic's AI in secret. Musk says he cut them off. The money tells you more.",
+ "description": "The New York Times says SpaceX engineers used Anthropic's Claude to improve Grok for over a year. Musk calls the report half-truths and says he was the one who cut Anthropic off.\nSpaceX shares fell more than 3%, but Anthropic rents computing power from SpaceX in a deal worth up to $120.5bn, and Tesla signed with Anthropic last week.\nWhose version do you believe, the Times' or Musk's?",
+ "hashtags": [
+  "elonmusk",
+  "grok",
+  "anthropic",
+  "spacex",
+  "claude",
+  "ai",
+  "tech",
+  "business"
+ ]
+}
