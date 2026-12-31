@@ -8178,6 +8178,28 @@
       "youtube"
     ],
     "request_id": "74d8b538e6e44754897b36411790c81d",
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "o1-hIkwNbgA",
+        "post_url": "https://www.youtube.com/watch?v=o1-hIkwNbgA",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-31T18:01:33.258Z"
+      }
+    ],
+    "checked_at": "2026-12-31T19:29:49+00:00"
+  },
+  "dfae56851528": {
+    "at": "2026-12-31T19:29:48+00:00",
+    "visibility": "public",
+    "platforms": [
+      "youtube",
+      "tiktok"
+    ],
+    "request_id": "5c37b7538cfd4632a002d008615f7420",
     "status": "scheduled",
     "results": []
   }
