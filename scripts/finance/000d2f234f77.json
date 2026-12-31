@@ -1,0 +1,642 @@
+{
+ "id": "000d2f234f77",
+ "source": "FT",
+ "headline": "Europe struggles to secure place at talks on Russia-Ukraine war",
+ "url": "https://www.ft.com/content/d119bced-b325-4cf8-be99-5f53151d0abd?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "title_card": "Can Putin really pick who speaks for Europe?",
+ "hook_type": "contrarian",
+ "analysis_type": "follow_money",
+ "shape": "two_sides",
+ "ending": "verdict",
+ "script": "Vladimir Putin just tried to pick Europe's negotiators. But the ones he crossed out are holding his money. On Monday he phoned Finland's president, Alexander Stubb. Reportedly, he said Russian officials would meet Britain, France and Germany. Not Italy. Not Poland. Not the EU. Not Nato. Russia also wants the meeting in Moscow. Germany wants neutral ground. So nothing is agreed. Take Putin's side first. Three countries make a quicker meeting. Britain and France have nuclear weapons. Germany has Europe's biggest economy. Why add more voices? Now Europe's side. Poland borders Ukraine, and it borders Russia too. A deal it never saw is a deal it won't trust. But the stronger argument is money. About two hundred and ten billion euros of Russian state money sits frozen in Brussels. Putin is said to want that cash back. London can't release it. Neither can Paris or Berlin alone. Unfreezing it takes at least fifteen EU countries. Now your part. Rebuilding Ukraine could cost around five hundred and fifty billion euros. Someone pays. Russia's frozen billions could cover a big slice. If they don't, more lands on European taxpayers. That gets settled at this table. Honestly? I think Europe's case holds up better. Leave out the EU, and nobody in the room can offer Putin his money. He can cross names off the guest list. He can't cross them off the cheque.",
+ "intro": {
+  "top": "Vladimir Putin",
+  "big": [
+   [
+    "€210BN",
+    "red"
+   ],
+   [
+    "LEFT OUT",
+    "white"
+   ]
+  ],
+  "sub": "He picked Europe's team, but not its bank",
+  "face": "Vladimir Putin",
+  "face_label": "Wants only three at the table"
+ },
+ "beats": [
+  {
+   "cam": [
+    25,
+    53,
+    1.9
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "face": "Vladimir Putin",
+   "flags": [
+    "ru"
+   ]
+  },
+  {
+   "at": "crossed",
+   "cam": [
+    13,
+    48,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Italy",
+     "fill": "red"
+    },
+    {
+     "name": "Poland",
+     "fill": "red"
+    }
+   ],
+   "face": "Vladimir Putin",
+   "pins": [
+    {
+     "ll": [
+      4.35,
+      50.85
+     ],
+     "label": "EU and Nato",
+     "sub": "Brussels: crossed out too",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "phoned",
+   "cam": [
+    31,
+    58,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Finland",
+     "fill": "blue"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      24.94,
+      60.17
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "30 Dec 2026",
+    "headline": "Europe struggles to secure place at talks on Russia-Ukraine war",
+    "photo": "Vladimir Putin",
+    "label": "Phone call with Finland's president, 28 Dec"
+   }
+  },
+  {
+   "at": "Britain",
+   "cam": [
+    5,
+    50,
+    3
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "London",
+     "sub": "Invited",
+     "side": "left"
+    },
+    {
+     "ll": [
+      2.35,
+      48.86
+     ],
+     "label": "Paris",
+     "sub": "Invited",
+     "side": "left"
+    },
+    {
+     "ll": [
+      13.4,
+      52.52
+     ],
+     "label": "Berlin",
+     "sub": "Invited",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "Italy",
+   "cam": [
+    13,
+    48,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Italy",
+     "fill": "red"
+    },
+    {
+     "name": "Poland",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      12.5,
+      41.9
+     ],
+     "label": "Rome",
+     "sub": "Left out",
+     "side": "right"
+    },
+    {
+     "ll": [
+      21.01,
+      52.23
+     ],
+     "label": "Warsaw",
+     "sub": "Left out",
+     "side": "right"
+    },
+    {
+     "ll": [
+      4.35,
+      50.85
+     ],
+     "label": "EU and Nato",
+     "sub": "Left out",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Moscow",
+   "cam": [
+    28,
+    54,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Moscow",
+     "sub": "Where Russia wants to meet",
+     "side": "right"
+    },
+    {
+     "ll": [
+      13.4,
+      52.52
+     ],
+     "label": "Berlin",
+     "sub": "Wants neutral ground",
+     "side": "left",
+     "at": "neutral"
+    }
+   ]
+  },
+  {
+   "at": "Three",
+   "cam": [
+    5,
+    50,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "gold"
+    },
+    {
+     "name": "France",
+     "fill": "gold"
+    },
+    {
+     "name": "Germany",
+     "fill": "gold"
+    }
+   ],
+   "view": "Putin's case: three is quicker.",
+   "view_label": "THE OTHER SIDE"
+  },
+  {
+   "at": "Now",
+   "cam": [
+    25,
+    51.5,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      21.01,
+      52.23
+     ],
+     "label": "Poland",
+     "sub": "Borders Ukraine and Russia",
+     "side": "left"
+    },
+    {
+     "ll": [
+      20.5,
+      54.71
+     ],
+     "label": "Kaliningrad",
+     "sub": "Russia",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "About",
+   "cam": [
+    4.5,
+    50.6,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Belgium",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      4.35,
+      50.85
+     ],
+     "label": "Brussels",
+     "sub": "Russia's money is frozen here",
+     "side": "right"
+    }
+   ],
+   "card": {
+    "source": "The Irish Times",
+    "date": "28 Dec 2026",
+    "headline": "Ukraine’s endgame? The hard choices at the heart of a peace deal",
+    "number": "€210bn",
+    "number_sub": "Russian state money frozen",
+    "label": "Held in Brussels"
+   }
+  },
+  {
+   "at": "London",
+   "cam": [
+    5,
+    50,
+    3
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.51
+     ],
+     "label": "London",
+     "sub": "Not in the EU, no vote",
+     "side": "left"
+    },
+    {
+     "ll": [
+      4.35,
+      50.85
+     ],
+     "label": "Brussels",
+     "sub": "The EU decides",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "fifteen",
+   "cam": [
+    10,
+    50,
+    2.3
+   ],
+   "areas": [
+    {
+     "name": "Belgium",
+     "fill": "gold"
+    },
+    {
+     "name": "Italy",
+     "fill": "gold"
+    },
+    {
+     "name": "Poland",
+     "fill": "gold"
+    },
+    {
+     "name": "France",
+     "fill": "gold"
+    },
+    {
+     "name": "Germany",
+     "fill": "gold"
+    }
+   ],
+   "view": "Three capitals can't unlock it.",
+   "view_label": "THE CATCH"
+  },
+  {
+   "at": "Rebuilding",
+   "cam": [
+    31,
+    49,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "flags": [
+    "ua"
+   ],
+   "pins": [
+    {
+     "ll": [
+      30.52,
+      50.45
+     ],
+     "label": "Kyiv",
+     "side": "right"
+    }
+   ],
+   "card": {
+    "source": "The Irish Times",
+    "date": "28 Dec 2026",
+    "headline": "Ukraine’s endgame? The hard choices at the heart of a peace deal",
+    "number": "€550bn",
+    "number_sub": "estimated cost of rebuilding Ukraine",
+    "label": "Someone has to pay it"
+   }
+  },
+  {
+   "at": "taxpayers",
+   "cam": [
+    12,
+    50,
+    2.3
+   ],
+   "areas": [
+    {
+     "name": "Belgium",
+     "fill": "gold"
+    },
+    {
+     "name": "Ukraine",
+     "fill": "flag:ua"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      4.35,
+      50.85
+     ],
+     "to": [
+      30.52,
+      50.45
+     ]
+    }
+   ],
+   "view": "Russia's billions, or your taxes.",
+   "view_label": "FOR YOU"
+  },
+  {
+   "at": "Honestly",
+   "cam": [
+    10,
+    50,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Italy",
+     "fill": "blue"
+    },
+    {
+     "name": "Poland",
+     "fill": "blue"
+    },
+    {
+     "name": "Belgium",
+     "fill": "gold"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    },
+    {
+     "name": "France",
+     "fill": "blue"
+    },
+    {
+     "name": "Germany",
+     "fill": "blue"
+    }
+   ],
+   "view": "Europe's case holds up better.",
+   "view_label": "MY VIEW"
+  },
+  {
+   "at": "guest",
+   "cam": [
+    25,
+    53,
+    1.9
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Belgium",
+     "fill": "gold"
+    }
+   ],
+   "face": "Vladimir Putin",
+   "view": "He picks the guests. Not who pays.",
+   "view_label": "THE VERDICT"
+  }
+ ],
+ "extra_headlines": [
+  "Ukraine’s endgame? The hard choices at the heart of a peace deal"
+ ],
+ "figures_source": [
+  "https://meduza.io/en/news/2026/12/30/european-efforts-to-join-ukraine-peace-talks-stall-as-putin-refuses-to-include-italy-and-poland-ft-reports (28 Dec call with Stubb: Putin ready for Russian officials to meet the UK, France and Germany, opposed inviting Italy, Poland, the EU and Nato; Russia invited them to Moscow; Germany wants neutral ground)",
+  "https://www.kiprinform.com/en/news/european-bid-for-talks-with-russia-on-ukraine-war-stalls-over-who-takes-part-and-where/ (no agreement on participants or venue)",
+  "https://www.irishtimes.com/world/europe/2026/12/28/ukraines-endgame-the-hard-choices-at-the-heart-of-a-peace-deal/ (about €210bn of Russian central bank money frozen at Euroclear in Brussels; 'Putin is keen to get the cash back'; rebuilding estimated at almost €550bn)",
+  "https://kyivindependent.com/eu-indefinitely-freezes-russian-assets-moving-closer-to-financial-lifeline-for-ukraine (unfreezing needs at least 15 EU countries with over 55% of the population)"
+ ],
+ "visuals": [
+  {
+   "q": "Vladimir Putin official portrait",
+   "type": "person",
+   "at": "Vladimir"
+  },
+  {
+   "q": "Alexander Stubb official portrait",
+   "type": "person",
+   "at": "Stubb"
+  },
+  {
+   "q": "Moscow Kremlin",
+   "type": "place",
+   "at": "Moscow"
+  },
+  {
+   "q": "Brandenburg Gate Berlin",
+   "type": "place",
+   "at": "Germany"
+  },
+  {
+   "q": "Warsaw skyline",
+   "type": "place",
+   "at": "Poland"
+  },
+  {
+   "q": "Euroclear",
+   "type": "entity",
+   "at": "Brussels"
+  },
+  {
+   "q": "Kyiv skyline",
+   "type": "place",
+   "at": "Ukraine"
+  },
+  {
+   "q": "euro banknotes",
+   "type": "thing",
+   "at": "taxpayers"
+  }
+ ],
+ "yt_title": "Putin crossed Poland and the EU off the Ukraine talks",
+ "caption": "Putin Ukraine peace talks: he wants only Britain, France and Germany there. The EU he left out holds €210bn of Russia's money.",
+ "description": "Putin told Finland's president that Russian officials would meet Britain, France and Germany, but not Italy, Poland, the EU or Nato. Russia wants it in Moscow too.\nThe awkward part for him is that about €210bn of Russian state money is frozen in Brussels, and three capitals can't hand it back on their own.\nShould Europe refuse to turn up unless everyone is invited?",
+ "hashtags": [
+  "putin",
+  "ukraine",
+  "europe",
+  "russia",
+  "poland",
+  "peacetalks",
+  "worldnews",
+  "breakingnews"
+ ]
+}
