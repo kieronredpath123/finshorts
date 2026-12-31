@@ -27,6 +27,21 @@ def current_slot(ch, now=None):
     return max(behind) if behind else None
 
 
+def _at(now, slot):
+    return now.replace(hour=int(slot), minute=int(round(slot % 1 * 60)), second=0, microsecond=0)
+
+
+def early_slot(channel_name, now=None):
+    """Morning runs make the afternoon and evening videos (Kieron 31 Dec 2026), because the YouTube allowance all
+    Upload-Post customers share is often gone by the evening. The slot this morning run should fill: the first of
+    channels.json "early_runs" that has no video yet, the last one when all have, None outside those hours."""
+    cfg = channel(channel_name).get("early_runs")
+    now = now or datetime.now(LONDON)
+    if not cfg or os.environ.get("FORCE_SLOT") or not cfg["from"] <= now.hour + now.minute / 60 < cfg["until"]:
+        return None
+    return next((s for s in cfg["slots"] if not filled_by(channel_name, _at(now, s))), cfg["slots"][-1])
+
+
 def platforms_for(ch, now=None, quiet=False):
     """Apply per-platform schedules (enabled flag, date-based ramp of allowed slots)."""
     sched = ch.get("platform_schedule")
@@ -264,8 +279,11 @@ def filled_by(channel_name, now=None):
 def plan(channel_name, now=None):
     ch = channel(channel_name)
     now = now or datetime.now(LONDON)
+    early = early_slot(channel_name, now)
+    if early is not None:
+        now = _at(now, early)
     plats = platforms_for(ch, now, quiet=True)
     # Kieron 2026-11-20: TikTok-only videos open on a bold statement, not a question (YouTube keeps the question)
     opener = "statement" if plats == ["tiktok"] else "question"
-    return {"slot": current_slot(ch, now), "platforms": plats, "opener": opener,
+    return {"slot": current_slot(ch, now), "early": early is not None, "date": now.date().isoformat(), "platforms": plats, "opener": opener,
             "format": format_for(channel_name, now), "length": length_for(channel_name, now), "split": split_for(channel_name, now), "filled_by": filled_by(channel_name, now)}

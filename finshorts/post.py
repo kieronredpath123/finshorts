@@ -17,6 +17,10 @@ from .schedule import current_slot, own_slot, platforms_for  # noqa: F401 (re-ex
 API = "https://api.upload-post.com/api"
 
 
+PACIFIC = ZoneInfo("America/Los_Angeles")
+UPLOAD_EARLY = timedelta(minutes=60)   # a YouTube video for a slot further off than this is uploaded now, public later
+
+
 class LimitReached(RuntimeError):
     pass
 
@@ -38,9 +42,31 @@ def outcome(res):
             "upload_at": ts.get("$date") if isinstance(ts, dict) else ts}
 
 
-def post(vid, channel_name, visibility=None, platforms=None, request_id=None, publish_at=None, slot=None):
+def _goes_early(target, now):
+    """Upload to YouTube now for a later slot? Only once today's YouTube allowance has started (midnight Pacific):
+    an upload before that comes out of yesterday's, which is usually used up."""
+    return target - now > UPLOAD_EARLY and target.astimezone(PACIFIC).date() == now.astimezone(PACIFIC).date()
+
+
+def _record(status, visibility, platforms, publish_at=None, send_at=None):
+    rec = {"at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "visibility": visibility,
+           "platforms": platforms, "request_id": status.get("request_id"), "status": status.get("status"),
+           "results": [outcome(x) for x in status.get("results", [])]}
+    if publish_at:
+        rec["publish_at"] = publish_at.isoformat(timespec="seconds")
+    if send_at:
+        rec["send_at"] = send_at.isoformat(timespec="seconds")
+    return rec
+
+
+def post(vid, channel_name, visibility=None, platforms=None, request_id=None, publish_at=None, slot=None, send_at=None):
     """request_id: our own id for this upload, so a retry can be looked up even if its record was lost.
-    publish_at: upload to YouTube now but have YouTube make it public at this time (UTC datetime)."""
+    publish_at: upload to YouTube now but have YouTube make it public at this time (UTC datetime).
+    send_at: have Upload-Post hold the video and send it at this time (UTC datetime).
+
+    A video made in the morning for a later slot is sent as two uploads: YouTube now with publish_at (its shared
+    allowance is often gone by the evening), the other platforms held until the slot. The second one is kept in
+    posted.json under "also"."""
     ch = channel(channel_name)
     visibility = visibility or os.environ.get("POST_VISIBILITY", "public")
     if slot is None:
@@ -86,26 +112,66 @@ def post(vid, channel_name, visibility=None, platforms=None, request_id=None, pu
         ("async_upload", "true"),
         ("external_id", f"{channel_name}:{vid}"),
     ]
-    if publish_at:
-        data.append(("youtube_publish_at", publish_at.strftime("%Y-%m-%dT%H:%M:%SZ")))   # YouTube keeps it private until then
     # irregular timing: aim each post at a random moment within ±25 min of its peak slot, like a person posting
     slot = current_slot(ch) if slot is None else slot
     if slot is not None and os.environ.get("POST_JITTER", "true") == "true":
         london = ZoneInfo("Europe/London")
         now = datetime.now(london)
         target = now.replace(hour=int(slot), minute=round(slot % 1 * 60), second=0, microsecond=0) + timedelta(minutes=random.randint(-25, 25))
-        if target > now + timedelta(minutes=3):
-            data.append(("scheduled_date", target.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")))
-            print(f"[{vid}] scheduled for {target:%H:%M} London")
-    data += [("platform[]", p) for p in platforms]
+        if send_at or publish_at:
+            pass   # the caller has set the time
+        elif public and "youtube" in platforms and _goes_early(target, now):
+            publish_at = target.astimezone(timezone.utc)
+        elif target > now + timedelta(minutes=3):
+            send_at = target.astimezone(timezone.utc)
     data += [("tags[]", t) for t in meta.get("hashtags", [])]
-    cover = OUT / f"{vid}_cover.jpg"
+    split = [p for p in platforms if p != "youtube"] if publish_at else []
+    if not split:
+        status = _submit(vid, channel_name, data, platforms, visibility, request_id, publish_at, send_at)
+        rec = _record(status, visibility, platforms, publish_at, send_at)
+        _save(channel_name, vid, rec)
+        return status
+    status = _submit(vid, channel_name, data, ["youtube"], visibility, request_id, publish_at, None)
+    rec = _record(status, visibility, ["youtube"], publish_at)
+    _save(channel_name, vid, rec)      # saved before the next upload, so a failure there can't send YouTube again
+    own_id = f"{channel_name}-{vid}-{'-'.join(split)}"
+    try:
+        other = _submit(vid, channel_name, data, split, visibility, own_id, None, publish_at)
+    except Exception as e:
+        # recheck looks this id up, and sends it again only if Upload-Post never got it
+        print(f"!! {vid} {split}: {e}")
+        other = {"request_id": own_id, "status": "scheduled", "unsent": True}
+    rec["also"] = {**_record(other, visibility, split, send_at=publish_at), "tag": "-".join(split) + "-"}
+    if other.get("unsent"):
+        rec["also"]["unsent"] = True
+    rec["also"]["request_id"] = rec["also"]["request_id"] or own_id
+    _save(channel_name, vid, rec)
+    return status
+
+
+def _save(channel_name, vid, rec):
+    sd = state_dir(channel_name)
+    posted = read_json(sd / "posted.json", {})
+    posted[vid] = rec
+    write_json(sd / "posted.json", posted)
+
+
+def _submit(vid, channel_name, data, platforms, visibility, request_id=None, publish_at=None, send_at=None):
+    """Send one upload to Upload-Post and return its status."""
+    mp4, cover = OUT / f"{vid}.mp4", OUT / f"{vid}_cover.jpg"
+    data = data + [("platform[]", p) for p in platforms]
+    if publish_at:
+        data.append(("youtube_publish_at", publish_at.strftime("%Y-%m-%dT%H:%M:%SZ")))   # YouTube keeps it private until then
+        print(f"[{vid}] uploading to YouTube now, public at {publish_at.astimezone(ZoneInfo('Europe/London')):%H:%M} London")
+    if send_at:
+        data.append(("scheduled_date", send_at.strftime("%Y-%m-%dT%H:%M:%SZ")))
+        print(f"[{vid}] {','.join(platforms)} scheduled for {send_at.astimezone(ZoneInfo('Europe/London')):%H:%M} London")
     with open(mp4, "rb") as f:
         files = {"video": (mp4.name, f, "video/mp4")}
         if cover.exists() and "youtube" in platforms:
             files["thumbnail"] = (cover.name, open(cover, "rb"), "image/jpeg")
         own_id = {"X-Request-Id": request_id} if request_id else {}
-        r = requests.post(f"{API}/upload", headers={**_headers(), **own_id, "Idempotency-Key": f"{channel_name}-{vid}-{visibility}-{int(mp4.stat().st_mtime)}"},
+        r = requests.post(f"{API}/upload", headers={**_headers(), **own_id, "Idempotency-Key": f"{channel_name}-{vid}-{visibility}-{'-'.join(platforms)}-{int(mp4.stat().st_mtime)}"},
                           data=data, files=files, timeout=600)
     body = r.json() if r.headers.get("content-type", "").startswith("application/json") else {"text": r.text}
     if r.status_code == 429:
@@ -120,19 +186,9 @@ def post(vid, channel_name, visibility=None, platforms=None, request_id=None, pu
     req = body.get("request_id")
     job = body.get("job_id")
     print(f"[{vid}] submitted to {platforms} ({visibility}) request_id={req} job_id={job}")
-    scheduled = any(k == "scheduled_date" for k, _ in data)
-    status = ({"status": "scheduled", "job_id": job, "request_id": req} if scheduled
+    status = ({"status": "scheduled", "job_id": job} if send_at
               else wait(req) if req else ({"status": "scheduled", "job_id": job} if job else body))
-    sd = state_dir(channel_name)
-    posted = read_json(sd / "posted.json", {})
-    results = [outcome(x) for x in (status or {}).get("results", [])]
-    posted[vid] = {"at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "visibility": visibility,
-                   "platforms": platforms, "request_id": req, "status": (status or {}).get("status"),
-                   "results": results}
-    if publish_at:
-        posted[vid]["publish_at"] = publish_at.isoformat(timespec="seconds")
-    write_json(sd / "posted.json", posted)
-    return status
+    return {**(status or {}), "request_id": req}
 
 
 
