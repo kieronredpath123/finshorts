@@ -1,0 +1,504 @@
+{
+ "id": "727fcd0a3ce6",
+ "source": "FT",
+ "headline": "Turkey removes Russian missiles in bid to secure US F-35 jets",
+ "url": "https://www.ft.com/content/dbfcb8c8-cc6e-4e2b-8559-e4dfa7d7841e?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "title_card": "Why did Erdogan send Russia's missiles away?",
+ "hook_type": "consequence",
+ "analysis_type": "prediction",
+ "shape": "timeline",
+ "ending": "prediction",
+ "script": "Recep Tayyip Erdogan just sent Russia's missiles away. And the jet he wants back isn't the real prize. Twenty seventeen. Erdogan buys Russia's S-400 air defence system, over American objections. Twenty nineteen. The first deliveries land, and Washington throws Turkey out of the F-35 programme. The fear was simple. A Russian system collecting data on a stealth jet. Turkey had put in about one point four billion dollars. Its factories made over nine hundred parts. Twenty twenty brought sanctions on Turkey's arms-buying agency. Now. On Wednesday, Turkey's defence ministry said the S-400s have left the country. It didn't say where. The Kremlin had called the matter rather sensitive. Next comes the slow part. Washington must confirm they're gone. Then American law sets a ninety-day wait. A new Congress sits in January, and Ankara expects resistance. Six finished jets already wait in American storage, paid for. So where does your money sit? The F-35 is built by Lockheed Martin. Any S&P five hundred tracker holds it. A buyer that once planned over a hundred jets is back. But honestly? I think the jets are the sideshow. The sanctions are the prize. Lift them, and the whole American arms shop reopens to Turkey. So here's what I expect. The sanctions ease by summer. The jets land later than promised. And Russia's missiles never go back.",
+ "intro": {
+  "top": "Recep Tayyip Erdogan",
+  "big": [
+   [
+    "S-400s",
+    "red"
+   ],
+   [
+    "GONE",
+    "white"
+   ]
+  ],
+  "sub": "Russia's missiles leave Turkey",
+  "face": "Recep Tayyip Erdoğan",
+  "face_label": "Turkey's president"
+ },
+ "beats": [
+  {
+   "cam": [
+    35,
+    39,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Turkey",
+     "fill": "gold"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "face": "Recep Tayyip Erdoğan",
+   "flags": [
+    "ru",
+    "us"
+   ]
+  },
+  {
+   "at": "missiles",
+   "cam": [
+    33,
+    39.5,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Turkey",
+     "fill": "gold"
+    }
+   ],
+   "face": "Recep Tayyip Erdoğan",
+   "pins": [
+    {
+     "ll": [
+      32.85,
+      39.93
+     ],
+     "label": "Ankara",
+     "sub": "Turkey's capital",
+     "side": "right"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "30 Dec 2026",
+    "headline": "Turkey removes Russian missiles in bid to secure US F-35 jets",
+    "photo": "Recep Tayyip Erdoğan",
+    "label": "Turkey's president"
+   }
+  },
+  {
+   "at": "seventeen",
+   "cam": [
+    36,
+    48,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    },
+    {
+     "name": "Turkey",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "Moscow",
+     "sub": "2017: sells Turkey the S-400",
+     "side": "right"
+    },
+    {
+     "ll": [
+      32.85,
+      39.93
+     ],
+     "label": "Ankara",
+     "sub": "Buys over US objections",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      37.62,
+      55.75
+     ],
+     "to": [
+      32.85,
+      39.93
+     ]
+    }
+   ]
+  },
+  {
+   "at": "nineteen",
+   "cam": [
+    -77,
+    38.9,
+    3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington, 2019",
+     "sub": "Turkey removed from the F-35 programme",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "billion",
+   "cam": [
+    35,
+    39,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Turkey",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "Al Jazeera",
+    "date": "15 Dec 2026",
+    "headline": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
+    "number": "$1.4BN",
+    "number_sub": "Turkey's investment in the F-35 programme",
+    "label": "Joined in 2002, removed in 2019"
+   }
+  },
+  {
+   "at": "factories",
+   "cam": [
+    35,
+    39,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Turkey",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "Al Jazeera",
+    "date": "15 Dec 2026",
+    "headline": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
+    "number": "900+",
+    "number_sub": "F-35 parts were made by Turkish companies",
+    "label": "Before the 2019 removal"
+   }
+  },
+  {
+   "at": "sanctions",
+   "cam": [
+    -77,
+    38.9,
+    3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington, Dec 2020",
+     "sub": "Sanctions on Turkey's arms-buying agency",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Wednesday",
+   "cam": [
+    33,
+    39.5,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "Turkey",
+     "fill": "gold"
+    }
+   ],
+   "face": "Recep Tayyip Erdoğan",
+   "pins": [
+    {
+     "ll": [
+      32.85,
+      39.93
+     ],
+     "label": "Ankara",
+     "sub": "Defence ministry, 30 Dec",
+     "side": "right"
+    }
+   ],
+   "card": {
+    "source": "Times of Israel",
+    "date": "30 Dec 2026",
+    "headline": "Turkey says Russian S-400s have left country, clearing key hurdle for obtaining F-35 jets",
+    "photo": "Recep Tayyip Erdoğan",
+    "label": "Destination not given"
+   }
+  },
+  {
+   "at": "Kremlin",
+   "cam": [
+    37.6,
+    55.75,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "ru"
+   ],
+   "pins": [
+    {
+     "ll": [
+      37.62,
+      55.75
+     ],
+     "label": "The Kremlin",
+     "sub": "\"Rather sensitive issue\"",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "confirm",
+   "cam": [
+    -77,
+    38.9,
+    3
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "Al Jazeera",
+    "date": "15 Dec 2026",
+    "headline": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
+    "number": "90 DAYS",
+    "number_sub": "wait in US law after Washington confirms",
+    "label": "Then the F-35 ban can be waived"
+   }
+  },
+  {
+   "at": "Six",
+   "cam": [
+    -96,
+    38,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "Times of Israel",
+    "date": "30 Dec 2026",
+    "headline": "Turkey says Russian S-400s have left country, clearing key hurdle for obtaining F-35 jets",
+    "number": "6",
+    "number_sub": "finished F-35s in US storage",
+    "label": "Already paid for by Turkey"
+   }
+  },
+  {
+   "at": "Lockheed",
+   "cam": [
+    -98,
+    32,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -97.44,
+      32.77
+     ],
+     "label": "F-35 assembly line",
+     "sub": "Fort Worth, Texas",
+     "side": "right"
+    }
+   ],
+   "card": {
+    "source": "Al Jazeera",
+    "date": "15 Dec 2026",
+    "headline": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
+    "logo": "Lockheed Martin",
+    "label": "Builds the F-35"
+   }
+  },
+  {
+   "at": "tracker",
+   "cam": [
+    -98,
+    32,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "blue"
+    }
+   ],
+   "view": "Your S&P 500 tracker holds the company that builds it.",
+   "view_label": "FOR YOU"
+  },
+  {
+   "at": "sideshow",
+   "cam": [
+    35,
+    39,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Turkey",
+     "fill": "gold"
+    }
+   ],
+   "face": "Recep Tayyip Erdoğan",
+   "view": "The jets are the sideshow. The sanctions are the prize.",
+   "view_label": "MY VIEW"
+  },
+  {
+   "at": "what",
+   "cam": [
+    35,
+    39,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Turkey",
+     "fill": "gold"
+    },
+    {
+     "name": "Russia",
+     "fill": "red"
+    }
+   ],
+   "face": "Recep Tayyip Erdoğan",
+   "flags": [
+    "ru",
+    "us"
+   ],
+   "view": "Sanctions ease by summer. Jets land late. The missiles stay gone.",
+   "view_label": "THE VERDICT"
+  }
+ ],
+ "extra_headlines": [
+  "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
+  "Turkey says Russian S-400s have left country, clearing key hurdle for obtaining F-35 jets"
+ ],
+ "figures_source": [
+  "https://www.timesofisrael.com/turkey-says-russian-s-400s-have-left-country-clearing-key-hurdle-for-obtaining-f-35-jets/ (30 Dec 2026: Turkey's defence ministry said Wednesday the S-400s have left the country, destination not given; US removed Turkey from the F-35 programme in 2019 and sanctioned it in 2020; fear the S-400 could collect data on the stealth jet; Washington must still confirm removal; six completed jets in US storage, already paid for; Erdogan: $1.4 billion invested)",
+  "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20 (15 Dec 2026: Erdogan bought the S-400 in 2017 despite US objections; first deliveries July 2019; about $1.4bn invested since 2002; planned to buy more than 100 Lockheed Martin-made jets; Turkish companies made more than 900 components; December 2020 sanctions on the Presidency of Defence Industries; Kremlin's Peskov: 'rather sensitive issue'; 90-day wait after certification; analyst: 'The real prize, I believe, is lifting CAATSA'; Trump promised quick delivery)",
+  "https://www.al-monitor.com/originals/2026/12/what-turkey-could-gain-us-sanction-relief-f-35s-air-power-defense-deals (12 Dec 2026: Ankara wants this settled before the new US Congress convenes in January, expecting more resistance)"
+ ],
+ "visuals": [
+  {
+   "q": "Recep Tayyip Erdoğan official portrait",
+   "type": "person",
+   "at": "Erdogan"
+  },
+  {
+   "q": "S-400 missile system",
+   "type": "thing",
+   "at": "S-400"
+  },
+  {
+   "q": "F-35 Lightning II",
+   "type": "thing",
+   "at": "F-35"
+  },
+  {
+   "q": "stealth fighter jet",
+   "type": "thing",
+   "at": "stealth"
+  },
+  {
+   "q": "Ankara skyline",
+   "type": "place",
+   "at": "Wednesday"
+  },
+  {
+   "q": "Moscow Kremlin",
+   "type": "place",
+   "at": "Kremlin"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Congress"
+  },
+  {
+   "q": "Lockheed Martin",
+   "type": "entity",
+   "at": "Lockheed"
+  }
+ ],
+ "yt_title": "Erdogan just sent Russia's S-400 missiles out of Turkey",
+ "caption": "Turkey S-400 F-35 deal: Turkey says Russia's missiles have left the country. The jets aren't the real prize, the sanctions are.",
+ "description": "Turkey says its Russian S-400 missiles have left the country, nine years after Erdogan bought them and seven after that got Turkey thrown out of the F-35 programme. It didn't say where they went.\nWashington still has to confirm it, then there's a 90-day wait in US law. I think the sanctions coming off matters more than the jets.\nDoes Turkey get its F-35s in 2027, or does Congress stall it?",
+ "hashtags": [
+  "erdogan",
+  "turkey",
+  "f35",
+  "s400",
+  "russia",
+  "lockheedmartin",
+  "worldnews",
+  "breakingnews"
+ ]
+}
