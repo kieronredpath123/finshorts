@@ -1,0 +1,538 @@
+{
+ "id": "dfae56851528",
+ "source": "The Guardian",
+ "headline": "Trump signs bill banning Chinese car sales in US until at least 2042",
+ "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+ "format": "newsglobe",
+ "title_card": "Where do Xi's cars go now America has banned them?",
+ "hook_type": "name_number",
+ "analysis_type": "ripple",
+ "shape": "one_thing",
+ "ending": "question",
+ "script": "Xi Jinping's carmakers are banned from America until at least twenty forty-two. But follow one car off the line, and it ends up near you. On Wednesday, Donald Trump signed the Connected Vehicle Security Act. No Chinese car can be imported, built or sold in America. Lawmakers called the cars surveillance packages on wheels. Beijing called it protectionism. Here's the odd part. That car was never going to America. Tariffs above one hundred percent already kept it out. So picture it. A new electric SUV, parked outside a factory in China. It struggles to sell at home. Car sales in China fell roughly twenty percent in the first half of this year. So it sails west. Europe, counting Britain, already accounts for forty-two percent of Chinese electric car sales. BYD said this year it is successful without America, and is focusing on Britain and Europe. I think this law changes little in Detroit. It lands on Europe. For you, that cuts two ways. More cheap cars chasing your money should mean lower prices. But Honda's boss toured a Chinese factory and said, we have no chance against this. Ford's boss calls it a fight for our lives. So that one car is cheaper for you, and harder on your neighbour's job. America has shut the door. Would you buy the car it banned?",
+ "intro": {
+  "top": "Xi Jinping",
+  "big": [
+   [
+    "BANNED",
+    "red"
+   ],
+   [
+    "TO 2042",
+    "white"
+   ]
+  ],
+  "sub": "America shuts out China's cars",
+  "face": "Xi Jinping",
+  "face_label": "China's president"
+ },
+ "beats": [
+  {
+   "cam": [
+    108,
+    34,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "face": "Xi Jinping",
+   "flags": [
+    "cn"
+   ]
+  },
+  {
+   "at": "America",
+   "cam": [
+    -97,
+    39,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "31 Dec 2026",
+    "headline": "Trump signs bill banning Chinese car sales in US until at least 2042",
+    "number": "2042",
+    "number_sub": "Chinese cars banned from America until at least then",
+    "label": "Washington can extend it"
+   }
+  },
+  {
+   "at": "Wednesday",
+   "cam": [
+    -77,
+    38.9,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.0365,
+      38.8977
+     ],
+     "label": "The White House",
+     "sub": "Signed Wednesday 30 December",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -77.009,
+      38.8899
+     ],
+     "label": "US Congress",
+     "sub": "\"Surveillance packages on wheels\"",
+     "side": "right",
+     "at": "Lawmakers"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "31 Dec 2026",
+    "headline": "Trump signs legislation to ban Chinese cars from US market",
+    "photo": "Donald Trump",
+    "label": "Connected Vehicle Security Act"
+   }
+  },
+  {
+   "at": "Beijing",
+   "cam": [
+    116.4,
+    38,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "face": "Xi Jinping",
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Beijing",
+     "sub": "Foreign ministry: \"protectionist measures\"",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "odd",
+   "cam": [
+    -97,
+    39,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "view": "That car was never going to America.",
+   "view_label": "THE CATCH"
+  },
+  {
+   "at": "Tariffs",
+   "cam": [
+    -97,
+    39,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "31 Dec 2026",
+    "headline": "Why has the US banned Chinese cars?",
+    "number": "100%+",
+    "number_sub": "US tariffs already on Chinese cars",
+    "label": "The ban is largely symbolic"
+   }
+  },
+  {
+   "at": "picture",
+   "cam": [
+    119,
+    31,
+    4
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      121.55,
+      29.87
+     ],
+     "label": "China's car factories",
+     "sub": "Picture one new electric SUV",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "home",
+   "cam": [
+    119,
+    31,
+    4
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "31 Dec 2026",
+    "headline": "Why has the US banned Chinese cars?",
+    "number": "-20%",
+    "number_sub": "car sales in China, first half of 2026",
+    "label": "A rough figure"
+   }
+  },
+  {
+   "at": "west",
+   "cam": [
+    62,
+    38,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      121.55,
+      29.87
+     ],
+     "to": [
+      -0.1,
+      51.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Europe",
+   "cam": [
+    6,
+    52,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "gold"
+    },
+    {
+     "name": "Germany",
+     "fill": "gold"
+    },
+    {
+     "name": "France",
+     "fill": "gold"
+    },
+    {
+     "name": "Norway",
+     "fill": "gold"
+    },
+    {
+     "name": "Switzerland",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "31 Dec 2026",
+    "headline": "Trump signs bill banning Chinese car sales in US until at least 2042",
+    "number": "42%",
+    "number_sub": "of Chinese EV sales are in Europe",
+    "label": "Counting the UK, Norway and Switzerland"
+   }
+  },
+  {
+   "at": "BYD",
+   "cam": [
+    114.06,
+    24,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      114.06,
+      22.54
+     ],
+     "label": "BYD",
+     "sub": "Shenzhen",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "31 Dec 2026",
+    "headline": "Why has the US banned Chinese cars?",
+    "logo": "BYD",
+    "label": "\"Successful without the US market today\""
+   }
+  },
+  {
+   "at": "think",
+   "cam": [
+    -35,
+    46,
+    1.6
+   ],
+   "view": "Little changes in Detroit. It lands on Europe.",
+   "view_label": "MY VIEW"
+  },
+  {
+   "at": "cuts",
+   "cam": [
+    6,
+    52,
+    2.8
+   ],
+   "view": "Cheaper cars. Harder for the carmakers.",
+   "view_label": "FOR YOU"
+  },
+  {
+   "at": "Honda's",
+   "cam": [
+    138,
+    36,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Japan",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "jp"
+   ],
+   "pins": [
+    {
+     "ll": [
+      139.72,
+      35.67
+     ],
+     "label": "Honda",
+     "sub": "\"We have no chance against this\"",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Ford's",
+   "cam": [
+    -84,
+    42.5,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -83.21,
+      42.31
+     ],
+     "label": "Ford",
+     "sub": "\"A fight for our lives\"",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "shut",
+   "cam": [
+    108,
+    34,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "face": "Xi Jinping",
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "question": "Would you buy the car America banned?"
+  }
+ ],
+ "figures_source": [
+  "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill (signed Wednesday; bans manufacture, sale or import; commerce department can extend indefinitely; Europe with the UK, Norway and Switzerland accounts for 42% of Chinese sales of EVs; cars already in effect off the US market because of tariffs; Mao Ning: 'protectionist measures')",
+  "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o (tariffs of more than 100% already; ban 'largely symbolic'; lawmakers: 'surveillance packages on wheels'; domestic car sales in China dropped roughly 20% in the first half of 2026; BYD's Stella Li: 'successful without the US market today', focusing on the UK and Europe; Honda's Toshihiro Mibe: 'we have no chance against this'; Ford's Jim Farley: 'a fight for our lives')",
+  "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o (Connected Vehicle Security Act, passed 17 December; bans import, manufacture and sale until at least 2042)"
+ ],
+ "visuals": [
+  {
+   "q": "Xi Jinping official portrait",
+   "type": "person",
+   "at": "Xi"
+  },
+  {
+   "q": "White House",
+   "type": "gov",
+   "at": "signed"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Lawmakers"
+  },
+  {
+   "q": "electric SUV car factory",
+   "type": "thing",
+   "at": "SUV"
+  },
+  {
+   "q": "car carrier ship",
+   "type": "thing",
+   "at": "sails"
+  },
+  {
+   "q": "BYD",
+   "type": "entity",
+   "at": "BYD"
+  },
+  {
+   "q": "Honda",
+   "type": "entity",
+   "at": "Honda's"
+  },
+  {
+   "q": "Ford Motor Company",
+   "type": "entity",
+   "at": "Ford's"
+  }
+ ],
+ "punch": [
+  {
+   "at": "never",
+   "text": "NEVER GOING"
+  },
+  {
+   "at": "west",
+   "text": "IT SAILS WEST"
+  }
+ ],
+ "data": [
+  {
+   "at": "twenty",
+   "kind": "big",
+   "title": "Car sales in China",
+   "items": [
+    {
+     "label": "first half of 2026",
+     "display": "-20%"
+    }
+   ]
+  },
+  {
+   "at": "forty-two",
+   "kind": "big",
+   "title": "Chinese EV sales",
+   "items": [
+    {
+     "label": "are in Europe",
+     "display": "42%"
+    }
+   ]
+  }
+ ],
+ "yt_title": "Xi Jinping's cars are banned in America, so Europe gets them",
+ "caption": "China cars banned in America until 2042: Trump signed it, but the cars were already shut out. So Xi's carmakers are sending them to Europe instead.",
+ "description": "America has banned Chinese cars until at least 2042, but tariffs over 100% were already keeping them out. So the real change isn't in Detroit.\nCar sales inside China fell roughly 20% in the first half of the year and Europe already takes 42% of China's EV sales, so that's where the cars are heading. Cheaper for buyers, rough for Europe's carmakers.\nWould you buy one?",
+ "hashtags": [
+  "xijinping",
+  "chinesecars",
+  "byd",
+  "carban",
+  "trump",
+  "electriccars",
+  "worldnews",
+  "business"
+ ]
+}

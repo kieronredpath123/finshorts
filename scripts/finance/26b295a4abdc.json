@@ -1,0 +1,520 @@
+{
+ "id": "26b295a4abdc",
+ "source": "The Guardian",
+ "headline": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+ "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+ "format": "newsglobe",
+ "opener": "statement",
+ "title_card": "Elon Musk just got called to Congress over AI",
+ "hook_type": "name_number",
+ "analysis_type": "history",
+ "shape": "timeline",
+ "ending": "prediction",
+ "script": "Elon Musk and four AI bosses must now face Congress. But the real fight is over who pays for AI's electricity. February the ninth. Five chief executives, one room in Washington. Musk, Mark Zuckerberg, Sam Altman, Google's Sundar Pichai and Anthropic's Dario Amodei. Democrats take over Congress in January, and they want rules for AI. Safety audits. Protection for workers. Defences against AI hacking. We have been here before. Twenty eighteen. Zuckerberg faced Congress over your data. Cameras everywhere. Then nothing. America still has no national privacy law. ChatGPT launched in twenty twenty-two. Four years of warnings, and no AI law either. So is this time different? One thing is. Voters. Data centres were an election issue in November. Candidates promising tougher oversight won. One bill nudged states to make tech companies pay for the extra power. Democrats blocked it as toothless. I think a tougher one is coming. Here's where you sit. Meta and Google are a big slice of most pension funds. New rules cost them money. But live near a data centre, and their cheap power can be your dear power. You could be on both sides. President Trump has favoured building AI fast, and he may not sign. So the hearing gives us clips, not laws. The vote that counts comes later. By summer, I think Congress votes on who pays for the power.",
+ "intro": {
+  "top": "Elon Musk",
+  "big": [
+   [
+    "CALLED IN",
+    "red"
+   ],
+   [
+    "BY CONGRESS",
+    "white"
+   ]
+  ],
+  "sub": "Congress wants rules for AI",
+  "face": "Elon Musk",
+  "face_label": "Testifies 9 Feb"
+ },
+ "figures_source": [
+  "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei (five witnesses, 9 February, Pallone's committee; proposed audits, worker protections, cyber safeguards; data centres in the midterms; Trump's stance; no AI law since ChatGPT in November 2022)",
+  "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers (Democrats take both chambers on January 3rd; Ratepayer Protection Act blocked as toothless; Trump may not sign; no national privacy law)"
+ ],
+ "beats": [
+  {
+   "cam": [
+    -98,
+    39,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "face": "Elon Musk"
+  },
+  {
+   "at": "face",
+   "cam": [
+    -77.0,
+    38.9,
+    7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "US Capitol",
+     "sub": "Washington DC",
+     "side": "left"
+    }
+   ],
+   "face": "Elon Musk",
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "29 Dec 2026",
+    "headline": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+    "photo": "Elon Musk",
+    "label": "Called to testify"
+   }
+  },
+  {
+   "at": "electricity.",
+   "cam": [
+    -98,
+    39,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "face": "Elon Musk",
+   "view": "Who pays for AI's electricity?",
+   "view_label": "THE CATCH"
+  },
+  {
+   "at": "February",
+   "cam": [
+    -77.0,
+    38.9,
+    7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "US Capitol",
+     "sub": "Washington DC",
+     "side": "left"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "29 Dec 2026",
+    "headline": "Tech CEOs to testify in Democrats’ first big hearing on AI safety",
+    "number": "5",
+    "number_sub": "tech bosses, one hearing",
+    "label": "House hearing"
+   }
+  },
+  {
+   "at": "Zuckerberg,",
+   "cam": [
+    -121.5,
+    37.4,
+    6
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.15,
+      37.48
+     ],
+     "label": "Meta HQ",
+     "sub": "Menlo Park",
+     "side": "right"
+    },
+    {
+     "ll": [
+      -122.08,
+      37.42
+     ],
+     "label": "Google HQ",
+     "sub": "Mountain View",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.15,
+      37.48
+     ],
+     "to": [
+      -77.01,
+      38.89
+     ]
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "29 Dec 2026",
+    "headline": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+    "photo": "Mark Zuckerberg",
+    "label": "Five AI bosses"
+   }
+  },
+  {
+   "at": "Democrats",
+   "cam": [
+    -77.0,
+    38.9,
+    7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "US Capitol",
+     "sub": "Washington DC",
+     "side": "left"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "The Verge",
+    "date": "29 Dec 2026",
+    "headline": "A guide to Congress’ big plans for Big Tech",
+    "number": "NEW RULES",
+    "number_sub": "what Democrats want for AI",
+    "label": "New Congress"
+   }
+  },
+  {
+   "at": "been",
+   "cam": [
+    -98,
+    39,
+    1.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "face": "Mark Zuckerberg",
+   "view": "Big hearing. Then nothing.",
+   "view_label": "BEEN HERE BEFORE"
+  },
+  {
+   "at": "ChatGPT",
+   "cam": [
+    -122.4,
+    37.8,
+    7
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.42,
+      37.77
+     ],
+     "label": "OpenAI",
+     "sub": "San Francisco",
+     "side": "right"
+    }
+   ],
+   "view": "4 years of warnings. No AI law.",
+   "view_label": "THE NUMBER"
+  },
+  {
+   "at": "Voters.",
+   "cam": [
+    -98,
+    39,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "gold"
+    }
+   ],
+   "view": "Data centres became an election issue.",
+   "view_label": "THE OTHER SIDE"
+  },
+  {
+   "at": "bill",
+   "cam": [
+    -77.0,
+    38.9,
+    7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "US Capitol",
+     "sub": "Washington DC",
+     "side": "left"
+    }
+   ],
+   "view": "A tougher power bill is coming.",
+   "view_label": "MY VIEW"
+  },
+  {
+   "at": "Meta",
+   "cam": [
+    -121.5,
+    37.4,
+    6
+   ],
+   "areas": [
+    {
+     "name": "California",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.15,
+      37.48
+     ],
+     "label": "Meta HQ",
+     "sub": "Menlo Park",
+     "side": "right"
+    },
+    {
+     "ll": [
+      -122.08,
+      37.42
+     ],
+     "label": "Google HQ",
+     "sub": "Mountain View",
+     "side": "left"
+    }
+   ],
+   "view": "Your pension owns Meta and Google.",
+   "view_label": "FOR YOU"
+  },
+  {
+   "at": "live",
+   "cam": [
+    -98,
+    39,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "view": "Their cheap power. Your dear power.",
+   "view_label": "THE CATCH"
+  },
+  {
+   "at": "President",
+   "cam": [
+    -77.0,
+    38.9,
+    7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "White House",
+     "sub": "Washington DC",
+     "side": "left"
+    }
+   ],
+   "face": "Donald Trump",
+   "flags": [
+    "us"
+   ],
+   "view": "Trump may not sign it.",
+   "view_label": "THE OTHER SIDE"
+  },
+  {
+   "at": "clips,",
+   "cam": [
+    -98,
+    39,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "face": "Elon Musk",
+   "view": "Clips, not laws.",
+   "view_label": "THE VERDICT"
+  },
+  {
+   "at": "summer,",
+   "cam": [
+    -98,
+    39,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Elon Musk",
+   "view": "By summer: a vote on who pays.",
+   "view_label": "MY VIEW"
+  }
+ ],
+ "data": [
+  {
+   "at": "Four",
+   "kind": "big",
+   "title": "Since ChatGPT launched",
+   "items": [
+    {
+     "label": "years with no US AI law",
+     "display": "4"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "nothing.",
+   "text": "THEN NOTHING"
+  },
+  {
+   "at": "toothless.",
+   "text": "TOOTHLESS"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Elon Musk",
+   "type": "person",
+   "at": "Elon"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Congress."
+  },
+  {
+   "q": "Mark Zuckerberg",
+   "type": "person",
+   "at": "Zuckerberg,"
+  },
+  {
+   "q": "Sam Altman",
+   "type": "person",
+   "at": "Altman,"
+  },
+  {
+   "q": "Sundar Pichai",
+   "type": "person",
+   "at": "Pichai"
+  },
+  {
+   "q": "Dario Amodei",
+   "type": "person",
+   "at": "Amodei."
+  },
+  {
+   "q": "data center servers",
+   "type": "thing",
+   "at": "Data"
+  },
+  {
+   "q": "Meta",
+   "type": "entity",
+   "at": "Meta"
+  },
+  {
+   "q": "Google",
+   "type": "entity",
+   "at": "Google"
+  },
+  {
+   "q": "White House",
+   "type": "gov",
+   "at": "President"
+  }
+ ],
+ "yt_title": "Elon Musk and 4 AI bosses just got called to Congress",
+ "caption": "Elon Musk, Zuckerberg and Altman called to Congress over AI in February. The real fight is who pays for the data centres' power",
+ "description": "Musk, Zuckerberg, Altman, Pichai and Amodei all face the same House committee on 9 February, and the new Congress wants proper rules for AI.\nWe got a big hearing in 2018 too and no privacy law ever came out of it. This time voters are cross about data centres and power prices, which feels different.\nShould tech companies pay for the extra electricity themselves?",
+ "hashtags": [
+  "elonmusk",
+  "markzuckerberg",
+  "samaltman",
+  "airegulation",
+  "ai",
+  "congress",
+  "datacenters",
+  "tech"
+ ]
+}

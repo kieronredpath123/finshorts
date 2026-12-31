@@ -7993,6 +7993,243 @@
       "youtube"
     ],
     "request_id": "c87abef639694c058129541b818c2bfa",
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "sOyWMvcenmg",
+        "post_url": "https://www.youtube.com/watch?v=sOyWMvcenmg",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-31T08:12:28.413Z"
+      }
+    ],
+    "publish_at": "2026-12-31T10:11:00+00:00",
+    "checked_at": "2026-12-31T11:29:29+00:00"
+  },
+  "4110f00f1a86": {
+    "at": "2026-12-31T13:44:55+00:00",
+    "visibility": "public",
+    "platforms": [
+      "youtube"
+    ],
+    "request_id": "finance-4110f00f1a86-retry1",
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "BlEooIjRRIg",
+        "post_url": "https://www.youtube.com/watch?v=BlEooIjRRIg",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-31T13:44:50.853Z"
+      }
+    ],
+    "publish_at": "2026-12-31T16:24:00+00:00",
+    "retries": 1,
+    "previous": [
+      {
+        "at": "2026-12-30T19:47:37+00:00",
+        "request_id": "3d12e09696f7474284c34d370dda7632",
+        "results": [
+          {
+            "platform": "tiktok",
+            "success": true,
+            "platform_post_id": "7725190700928732455",
+            "post_url": "https://www.tiktok.com/@finshorts60/video/7725190700928732455",
+            "error_message": null,
+            "error_code": null,
+            "upload_at": "2026-12-30T20:06:37.533Z"
+          },
+          {
+            "platform": "youtube",
+            "success": false,
+            "platform_post_id": null,
+            "post_url": null,
+            "error_message": "YouTube's daily upload limit for Upload-Post's Google Cloud project has been reached. It's a temporary YouTube limit on our side, not a limit of your channel or account. It resets at midnight Pacific Time (2026-12-31 08:00 UTC). All Upload-Post customers share it and raising it depends on YouTube: we are already asking them. Details: https://docs.upload-post.com/guides/youtube-upload-limit - Retrying before then fails again: send the post again after that time. Learn more: https://docs.upload-post.com/resources/common-errors.",
+            "error_code": "youtube_project_daily_upload_limit",
+            "upload_at": "2026-12-30T20:06:37.654Z"
+          }
+        ]
+      }
+    ]
+  },
+  "26b295a4abdc": {
+    "at": "2026-12-30T22:35:31+00:00",
+    "visibility": "public",
+    "platforms": [
+      "tiktok"
+    ],
+    "request_id": "843c0328868145aa83242d3cfcdc3da7",
+    "status": "completed",
+    "results": [
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7725239630269861153",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7725239630269861153",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-30T23:16:25.269Z"
+      }
+    ],
+    "checked_at": "2026-12-31T01:20:51+00:00"
+  },
+  "000d2f234f77": {
+    "at": "2026-12-31T07:40:27+00:00",
+    "visibility": "public",
+    "platforms": [
+      "youtube"
+    ],
+    "request_id": "f3cb6cd0518447a59fcc54227cddadc8",
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "oNUdlJ4n2Js",
+        "post_url": "https://www.youtube.com/watch?v=oNUdlJ4n2Js",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-31T08:05:06.819Z"
+      }
+    ],
+    "checked_at": "2026-12-31T11:29:29+00:00"
+  },
+  "3bb5155a866f": {
+    "at": "2026-12-31T11:29:29+00:00",
+    "visibility": "public",
+    "platforms": [
+      "youtube",
+      "tiktok"
+    ],
+    "request_id": "627d2932c08744de8617352f14b5324f",
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "BN3B78esieA",
+        "post_url": "https://www.youtube.com/watch?v=BN3B78esieA",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-31T12:25:05.706Z"
+      },
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7725443212579573031",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7725443212579573031",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-31T12:26:27.047Z"
+      }
+    ],
+    "checked_at": "2026-12-31T13:30:16+00:00"
+  },
+  "00faf28f08e3": {
+    "at": "2026-12-31T14:36:33+00:00",
+    "visibility": "public",
+    "platforms": [
+      "youtube"
+    ],
+    "request_id": "71e971ea311c407c9b2af9f09d3ea519",
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "2c9VNOo1TcY",
+        "post_url": "https://www.youtube.com/watch?v=2c9VNOo1TcY",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-31T14:55:05.328Z"
+      }
+    ],
+    "checked_at": "2026-12-31T16:33:40+00:00"
+  },
+  "bc25b8d46514": {
+    "at": "2026-12-31T16:33:40+00:00",
+    "visibility": "public",
+    "platforms": [
+      "tiktok"
+    ],
+    "request_id": "958bffb8a9d94c2ba7caf8c744161d4a",
+    "status": "completed",
+    "results": [
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7725518761146551585",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7725518761146551585",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-31T17:19:36.266Z"
+      }
+    ],
+    "checked_at": "2026-12-31T17:31:37+00:00"
+  },
+  "727fcd0a3ce6": {
+    "at": "2026-12-31T17:31:37+00:00",
+    "visibility": "public",
+    "platforms": [
+      "youtube"
+    ],
+    "request_id": "74d8b538e6e44754897b36411790c81d",
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "o1-hIkwNbgA",
+        "post_url": "https://www.youtube.com/watch?v=o1-hIkwNbgA",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-31T18:01:33.258Z"
+      }
+    ],
+    "checked_at": "2026-12-31T19:29:49+00:00"
+  },
+  "dfae56851528": {
+    "at": "2026-12-31T19:29:48+00:00",
+    "visibility": "public",
+    "platforms": [
+      "youtube",
+      "tiktok"
+    ],
+    "request_id": "5c37b7538cfd4632a002d008615f7420",
+    "status": "completed",
+    "results": [
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7725554815257955623",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7725554815257955623",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-31T19:39:34.306Z"
+      },
+      {
+        "platform": "youtube",
+        "success": false,
+        "platform_post_id": null,
+        "post_url": null,
+        "error_message": "YouTube's daily upload limit for Upload-Post's Google Cloud project has been reached. It's a temporary YouTube limit on our side, not a limit of your channel or account. It resets at midnight Pacific Time (2027-01-01 08:00 UTC). All Upload-Post customers share it and raising it depends on YouTube: we are already asking them. Details: https://docs.upload-post.com/guides/youtube-upload-limit - Retrying before then fails again: send the post again after that time. Learn more: https://docs.upload-post.com/resources/common-errors.",
+        "error_code": "youtube_project_daily_upload_limit",
+        "upload_at": "2026-12-31T19:39:34.371Z"
+      }
+    ],
+    "checked_at": "2026-12-31T22:51:16+00:00"
+  },
+  "ba4bf42cb096": {
+    "at": "2026-12-31T22:51:16+00:00",
+    "visibility": "public",
+    "platforms": [
+      "tiktok"
+    ],
+    "request_id": "059f6ef840c14873a06835b374cd7b53",
     "status": "scheduled",
     "results": []
   }

@@ -68,7 +68,7 @@ def _status(request_id):
 
 def retry_id(channel_name, vid, rec):
     """The fixed request id of this record's next retry."""
-    return f"{channel_name}-{vid}-retry{rec.get('retries', 0) + 1}"
+    return f"{channel_name}-{vid}-{rec.get('tag', '')}retry{rec.get('retries', 0) + 1}"
 
 
 def _plain(text):
@@ -164,8 +164,8 @@ def _set_publish_time(job_id, when):
 
 def _space_out(channel_name, vid, rec, posted, retry_at, now):
     """Upload-Post will upload this one itself just after the reset: keep that, but have YouTube publish it later."""
-    if rec.get("publish_at"):
-        return
+    if (_when(rec.get("publish_at")) or now) > retry_at:
+        return      # already spaced out (a morning upload's own time has passed by then, so that one is set again)
     try:
         job = _job_id(channel_name, vid)
         when = spaced_time(channel_name, posted, now, retry_at)
@@ -184,7 +184,9 @@ def check(channel_name, now=None):
     sd = state_dir(channel_name)
     posted = read_json(sd / "posted.json", {})
     todo = []
-    for vid, rec in posted.items():
+    # a video sent as two uploads (YouTube early, TikTok at its slot) has the second one under "also"
+    uploads = [(vid, u) for vid, rec in posted.items() for u in (rec, rec.get("also")) if u]
+    for vid, rec in uploads:
         try:
             at = datetime.fromisoformat(rec.get("at", ""))
         except ValueError:
@@ -197,6 +199,9 @@ def check(channel_name, now=None):
             code, body = _status(rec["request_id"])
             if code != 200:
                 print(f"  {vid}: status HTTP {code}")
+                if code == 404 and rec.get("unsent") and rec.get("retries", 0) < MAX_RETRIES \
+                        and _safe_to_retry(channel_name, vid, rec, rec["platforms"]):
+                    todo.append((vid, rec["platforms"]))     # this upload never reached Upload-Post
                 continue
             raw = body.get("results") or []
             waiting = [_when(x["retry_at"]) for x in raw
@@ -223,12 +228,25 @@ def check(channel_name, now=None):
     return todo
 
 
-def mark_retry(channel_name, vid, old):
-    """post() overwrites the record; keep the retry count and the failed attempt."""
+def retry_part(old, platforms):
+    """The upload in this record that a retry of these platforms replaces."""
+    also = old.get("also")
+    return also if also and platforms and set(platforms) <= set(also["platforms"]) else old
+
+
+def mark_retry(channel_name, vid, old, platforms=None):
+    """post() overwrites the record; keep the retry count, the failed attempt and the upload that wasn't retried."""
     sd = state_dir(channel_name)
     posted = read_json(sd / "posted.json", {})
     rec = posted.get(vid, {})
+    part = retry_part(old, platforms)
+    if part is not old:
+        rec["tag"] = part.get("tag", "")
+        posted[vid] = {**old, "also": rec}
+    elif old.get("also"):
+        rec["also"] = old["also"]
+    old = part
     rec["retries"] = old.get("retries", 0) + 1
     rec.setdefault("previous", []).append({k: old.get(k) for k in ("at", "request_id", "results")})
-    posted[vid] = rec
+    posted.setdefault(vid, rec)
     write_json(sd / "posted.json", posted)

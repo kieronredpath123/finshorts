@@ -7,9 +7,12 @@ installing anything. Prints ERROR lines (fix before pushing) and WARN lines (fix
 """
 import json
 import re
+import unicodedata
+from datetime import datetime
 from pathlib import Path
 
-from .config import QUOTE_PLATFORMS, read_json, scripts_dir, state_dir
+from .config import QUOTE_PLATFORMS, channel, read_json, scripts_dir, state_dir
+from .schedule import LONDON, early_slot, plan
 
 HOOK_TYPES = {"name_number", "question", "contrarian", "you", "consequence"}
 ANALYSIS_TYPES = {"history", "follow_money", "bull_bear", "prediction", "myth", "scale", "ripple"}
@@ -125,6 +128,39 @@ def trump_led(sc):
     q = (v0.get("q", "") if isinstance(v0, dict) else str(v0)).lower()
     q += " " + str((sc.get("intro") or {}).get("face", "")).lower()     # news-globe style: the intro face
     return "trump" in q or "trump" in " ".join(_words(sc.get("title_card", ""))[:4])
+
+
+def _trump_next_door(sc, ch, now=None):
+    """Morning runs make videos out of order, so also look at what goes out just before and after this one today."""
+    now = now or datetime.now(LONDON)
+    today = now.date().isoformat()
+    slot = sc.get("slot") if sc.get("slot_date") == today else plan(ch, now)["slot"]
+    booked = {d.get("slot"): d for p in scripts_dir(ch).glob("*.json") for d in [read_json(p, {})]
+              if d.get("slot_date") == today and d.get("id") != sc.get("id")}
+    for cfg in (channel(ch).get("platform_schedule") or {}).values():
+        order = sorted(cfg.get("then") or cfg.get("slots") or [])
+        if slot in order:
+            i = order.index(slot)
+            if any(trump_led(booked[s]) for s in order[max(0, i - 1):i] + order[i + 1:i + 2] if s in booked):
+                return True
+    return False
+
+
+STALE = re.compile(r"\b(this morning|tonight|right now|earlier today|this afternoon|in the last hour|minutes ago)\b", re.I)
+
+
+def check_slot(sc, ch, low, now=None):
+    """A morning run's script must name its slot, or the video goes out straight away instead of this afternoon."""
+    now = now or datetime.now(LONDON)
+    today = now.date().isoformat()
+    if early_slot(ch, now) is None or sc.get("id") in read_json(state_dir(ch) / "posted.json", {}):
+        return [], []
+    pl = plan(ch, now)
+    if sc.get("slot_date") != today or sc.get("slot") is None:
+        return ([] if pl["filled_by"] else
+                [f"morning run: add \"slot_date\": \"{today}\" and \"slot\": {pl['slot']}"]), []
+    m = STALE.search(low)
+    return [], ([f"\"{m.group()}\" will be out of date when this goes public at {sc['slot']}:00: reword it"] if m else [])
 
 
 def _ngrams(text, k=4):
@@ -409,6 +445,106 @@ def check_beats(sc, ch, low):
     return errors, warns
 
 
+_ONES = ("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen "
+         "seventeen eighteen nineteen").split()
+_TENS = "zero ten twenty thirty forty fifty sixty seventy eighty ninety".split()
+
+
+def _say(n):
+    """Whole number -> the ways it can be spoken ("2014" is "twenty fourteen" or "two thousand and fourteen")."""
+    def small(k):
+        if k < 20:
+            return _ONES[k]
+        if k < 100:
+            return _TENS[k // 10] + (f" {_ONES[k % 10]}" if k % 10 else "")
+        return f"{_ONES[k // 100]} hundred" + (f" {small(k % 100)}" if k % 100 else "")
+    if n < 1000:
+        ways = {small(n)}
+        if 100 <= n < 200:
+            ways |= {w.replace("one hundred", "a hundred") for w in ways}
+        return ways
+    if n < 1_000_000:
+        rest = f" {small(n % 1000)}" if n % 1000 else ""
+        ways = {f"{small(n // 1000)} thousand{rest}"}
+        if n < 10000 and n % 1000 and n % 100 == 0:
+            ways.add(f"{small(n // 100)} hundred")
+        if 1100 <= n < 2100 and n % 100:
+            ways |= {f"{small(n // 100)} {small(n % 100)}", f"{small(n // 100)} oh {small(n % 100)}"}
+        return ways
+    return set()
+
+
+def _spoken_figure(fig, low):
+    """Is this on-screen figure ("75", "0.6", "4,500") said in the narration, as digits or as words?"""
+    fig = fig.replace(",", "").rstrip(".")
+    fig = re.sub(r"[.]0+$", "", fig)
+    plain = " ".join(w for w in re.findall(r"[a-z0-9.]+", low.replace(",", "").replace("-", " ")) if w != "and")
+    plain = f" {re.sub(r'[.](?![0-9])', '', plain)} "
+    if f" {fig} " in plain:
+        return True
+    whole, _, dec = fig.partition(".")
+    ways = _say(int(whole or 0))
+    if dec:
+        tail = " ".join(_ONES[int(d)] for d in dec)
+        ways = {f"{w} point {tail}" for w in ways} | ({f"point {tail}"} if whole in ("", "0") else set())
+        if dec == "5":
+            ways |= {f"{w} a half" for w in _say(int(whole or 0))}
+    return any(f" {w} " in plain for w in ways) or not ways
+
+
+def check_match(sc, low):
+    """Does what's on screen match what's being said? (Kieron, 30 Dec 2026: "look for inconsistencies".)
+    The clear mismatches a program can catch; the scheduled run reads the rest through by eye (CLAUDE.md step 4)."""
+    errors, warns = [], []
+    beats = [b for b in sc.get("beats") or [] if isinstance(b, dict)]
+    if sc.get("format") != "newsglobe" or not beats:
+        return errors, warns
+    from .newsglobe import cam_px, project
+    intro = sc.get("intro") or {}
+
+    def plain(text):   # Erdoğan -> erdogan
+        return unicodedata.normalize("NFKD", str(text)).encode("ascii", "ignore").decode()
+    said = _words(plain(low))
+    spoken = set(said) | {w[:-2] for w in said if w.endswith("'s")}
+
+    def named(person):
+        return any(w in spoken for w in _words(plain(person)) if len(w) > 1)
+    if intro.get("face") and not named(intro["face"]):
+        errors.append(f"the opening shows {intro['face']}, but the script never names them")
+    pos, words = 0, low.split()
+    for k, b in enumerate(beats):
+        tag = f"beat {k + 1}"
+        j = _spoken_order(words, b.get("at"), pos) if k else 0
+        pos = pos if j is None else j + (1 if k else 0)
+        if b.get("face") and not named(b["face"]):
+            warns.append(f"{tag} shows {b['face']}, but the script never names them: name them or drop the photo")
+        cam = b.get("cam")
+        if isinstance(cam, list) and len(cam) == 3 and all(isinstance(v, (int, float)) for v in cam):
+            for p in b.get("pins") or []:
+                ll = p.get("ll") if isinstance(p, dict) else None
+                if isinstance(ll, list) and len(ll) == 2:
+                    x, y, vis = project(ll[0], ll[1], cam_px(cam))
+                    if not vis or not (0 <= x <= 1080 and 0 <= y <= 1920):
+                        errors.append(f"{tag}: pin \"{p.get('label', '')}\" at {ll} is off screen for cam {cam}: "
+                                      "check the coordinates (longitude first) or the camera")
+        for p in b.get("pins") or []:
+            if isinstance(p, dict) and p.get("at") and _spoken_order(words, p["at"], max(0, pos - 1)) is None:
+                warns.append(f"{tag}: pin word \"{p['at']}\" isn't spoken after the beat starts, so it shows too early")
+        shown = [("number", (b.get("card") or {}).get("number")), ("view", b.get("view")), ("question", b.get("question"))]
+        for what, text in shown:
+            for fig in sorted(_figures(text or "")):
+                if not _spoken_figure(fig, low):
+                    warns.append(f"{tag}: the {what} on screen shows {fig.rstrip('.')}, but the voice never says it (rounding is fine, a different "
+                                 "number isn't)")
+    big = " ".join(str(x[0]) for x in intro.get("big") or [] if isinstance(x, list) and x)
+    for what, text in (("opening title", big), ("title_card", sc.get("title_card")), ("yt_title", sc.get("yt_title")),
+                       ("caption", sc.get("caption"))):
+        for fig in sorted(_figures(text or "")):
+            if not _spoken_figure(fig, low):
+                warns.append(f"{what} says {fig.rstrip('.')}, but the voice never does: make them agree")
+    return errors, warns
+
+
 def check(path, ch="finance"):
     errors, warns = [], []
     try:
@@ -460,6 +596,11 @@ def check(path, ch="finance"):
             errors.append("Trump led the previous video too: pick another mega-name story (never two Trump videos in a row)")
         elif sum(trump_led(r) for r in recent[:7]) >= 3:
             errors.append("already 3 Trump-led videos in the last 7: pick another mega-name story this time")
+        elif _trump_next_door(sc, ch):
+            errors.append("a Trump-led video already goes out right before or after this one today: pick another story")
+    e2, w2 = check_slot(sc, ch, low)
+    errors += e2
+    warns += w2
     last2 = recent[:2]
     ht, at = sc.get("hook_type"), sc.get("analysis_type")
     if ht and ht not in HOOK_TYPES:
@@ -487,6 +628,9 @@ def check(path, ch="finance"):
     errors += e2
     warns += w2
     e2, w2 = check_beats(sc, ch, low)
+    errors += e2
+    warns += w2
+    e2, w2 = check_match(sc, low)
     errors += e2
     warns += w2
     e2, w2 = check_quotes(dict(sc, quotes=(sc.get("quotes") or []) + [x for x in sc.get("scenes") or []

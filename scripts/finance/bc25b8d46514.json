@@ -1,0 +1,479 @@
+{
+ "id": "bc25b8d46514",
+ "source": "The Verge",
+ "headline": "Trump signs ban on prediction market gambling involving war and death",
+ "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+ "format": "newsglobe",
+ "opener": "statement",
+ "title_card": "Trump just banned betting on war and death",
+ "hook_type": "contrarian",
+ "analysis_type": "follow_money",
+ "shape": "clues",
+ "ending": "verdict",
+ "script": "Donald Trump just banned bets on war and death. But that isn't the bet emptying people's accounts. Three clues. One. Weeks ago, a US soldier was convicted of wire fraud. His Polymarket bets on Nicolás Maduro's capture made over four hundred thousand dollars. Two. This week, analysts flagged sixty-one new Polymarket accounts. Their wagers tied to the US strike on Cuba were incredibly well timed. Three. On Tuesday night, the White House said Trump signed the Death Bets Act. Regulated markets like Kalshi and Polymarket can't list contracts on war or someone's death. What joins them? The fear that whoever knows a secret can bet on it first. So follow the money. Anyone trading on secrets loses a playground. But the platforms barely lose anything. Sports and parlays were about eighty-six percent of trading this year. Ordinary traders reportedly lost at least one and a half billion dollars on them in a year. Big trading firms sit on the other side. Some reportedly refuse to bet against skilled players. If the app is on your phone, you're the easy money. A second bill would ban the sports bets too. It needs the Senate, and Trump's signature. His administration has championed this industry. Honestly, I doubt that one gets signed soon. So Trump banned the bets that shock you. The bets that cost you are still open.",
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "BANNED",
+    "red"
+   ],
+   [
+    "DEATH BETS",
+    "white"
+   ]
+  ],
+  "sub": "No more wagers on war",
+  "face": "Donald Trump",
+  "face_label": "Signed the ban"
+ },
+ "figures_source": [
+  "https://www.theverge.com/news/1063637/death-bets-prediction-market-law (White House announced the signing on Tuesday night; Death Bets Act S.4035 covers CFTC-registered markets like Kalshi and Polymarket, war and death contracts; soldier convicted of wire fraud over Polymarket bets on Maduro's capture; BETINT flagged 61 new Polymarket accounts with well-timed wagers tied to the US strike on Cuba; CFTC report: sports wagers and parlays about 86 percent of volume through September; second bill from Schiff and Curtis to ban sports contracts)",
+  "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/ (Wall Street Journal: retail traders lost at least $1.5 billion on parlays in the past year; six trading firms identify skilled parlay bettors and refuse to bet against them; a sports ban needs the Senate and Trump's signature, and his administration has championed the industry)",
+  "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o (soldier's bets made more than $400,000)"
+ ],
+ "beats": [
+  {
+   "cam": [
+    -98,
+    39,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "war",
+   "cam": [
+    -77.0,
+    38.9,
+    7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "White House",
+     "sub": "Washington DC",
+     "side": "left"
+    }
+   ],
+   "face": "Donald Trump",
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "The Verge",
+    "date": "30 Dec 2026",
+    "headline": "Trump signs ban on prediction market gambling involving war and death",
+    "photo": "Donald Trump",
+    "label": "Signed into law"
+   }
+  },
+  {
+   "at": "emptying",
+   "cam": [
+    -98,
+    39,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "face": "Donald Trump",
+   "view": "The costly bets are still legal.",
+   "view_label": "THE CATCH"
+  },
+  {
+   "at": "soldier",
+   "cam": [
+    -66.5,
+    8,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Venezuela",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -66.9,
+      10.5
+     ],
+     "label": "Caracas",
+     "sub": "Venezuela",
+     "side": "right"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "19 Dec 2026",
+    "headline": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+    "photo": "Nicolás Maduro",
+    "label": "Soldier convicted"
+   }
+  },
+  {
+   "at": "four",
+   "cam": [
+    -66.5,
+    8,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Venezuela",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -66.9,
+      10.5
+     ],
+     "label": "Caracas",
+     "sub": "Venezuela",
+     "side": "right"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "18 Dec 2026",
+    "headline": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
+    "number": "$400,000",
+    "number_sub": "made from the bets",
+    "label": "More than"
+   }
+  },
+  {
+   "at": "sixty-one",
+   "cam": [
+    -80,
+    22,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -82.37,
+      23.13
+     ],
+     "label": "Havana",
+     "sub": "US strike",
+     "side": "right"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "The Verge",
+    "date": "30 Dec 2026",
+    "headline": "Trump signs ban on prediction market gambling involving war and death",
+    "number": "61",
+    "number_sub": "new accounts, well-timed Cuba wagers",
+    "label": "Flagged this week"
+   }
+  },
+  {
+   "at": "Tuesday",
+   "cam": [
+    -77.0,
+    38.9,
+    7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "White House",
+     "sub": "Washington DC",
+     "side": "left"
+    }
+   ],
+   "face": "Donald Trump",
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "The Verge",
+    "date": "30 Dec 2026",
+    "headline": "Trump signs ban on prediction market gambling involving war and death",
+    "number": "BANNED",
+    "number_sub": "contracts on war and death",
+    "label": "Death Bets Act"
+   }
+  },
+  {
+   "at": "joins",
+   "cam": [
+    -85,
+    25,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    },
+    {
+     "name": "Venezuela",
+     "fill": "gold"
+    },
+    {
+     "name": "Cuba",
+     "fill": "gold"
+    }
+   ],
+   "view": "Know a secret. Bet on it first.",
+   "view_label": "MY VIEW"
+  },
+  {
+   "at": "platforms",
+   "cam": [
+    -98,
+    39,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "gold"
+    }
+   ],
+   "view": "86% of trading: sports and parlays.",
+   "view_label": "THE NUMBER"
+  },
+  {
+   "at": "Ordinary",
+   "cam": [
+    -98,
+    39,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "gold"
+    }
+   ],
+   "card": {
+    "source": "TechCrunch",
+    "date": "30 Dec 2026",
+    "headline": "Is Kalshi stacked against the little guy?",
+    "number": "$1.5B",
+    "number_sub": "lost by ordinary traders on parlays",
+    "label": "At least, in a year"
+   }
+  },
+  {
+   "at": "phone,",
+   "cam": [
+    -98,
+    39,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "view": "App on your phone? You're the easy money.",
+   "view_label": "FOR YOU"
+  },
+  {
+   "at": "second",
+   "cam": [
+    -77.0,
+    38.9,
+    7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.01,
+      38.89
+     ],
+     "label": "US Capitol",
+     "sub": "Washington DC",
+     "side": "left"
+    }
+   ],
+   "face": "Donald Trump",
+   "flags": [
+    "us"
+   ],
+   "view": "A sports ban needs Trump's signature.",
+   "view_label": "THE OTHER SIDE"
+  },
+  {
+   "at": "doubt",
+   "cam": [
+    -98,
+    39,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "red"
+    }
+   ],
+   "face": "Donald Trump",
+   "view": "I doubt that one gets signed soon.",
+   "view_label": "MY VIEW"
+  },
+  {
+   "at": "shock",
+   "cam": [
+    -98,
+    39,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Donald Trump",
+   "view": "Shocking bets: banned. Costly bets: still open.",
+   "view_label": "THE VERDICT"
+  }
+ ],
+ "data": [
+  {
+   "at": "eighty-six",
+   "kind": "big",
+   "title": "Prediction market trading",
+   "items": [
+    {
+     "label": "sports and parlays",
+     "display": "86%"
+    }
+   ]
+  },
+  {
+   "at": "half",
+   "kind": "big",
+   "title": "Lost on parlays in a year",
+   "items": [
+    {
+     "label": "by ordinary traders, at least",
+     "display": "$1.5B"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "playground.",
+   "text": "PLAYGROUND SHUT"
+  },
+  {
+   "at": "easy",
+   "text": "EASY MONEY"
+  }
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "Nicolás Maduro",
+   "type": "person",
+   "at": "Maduro's"
+  },
+  {
+   "q": "Polymarket",
+   "type": "entity",
+   "at": "Polymarket"
+  },
+  {
+   "q": "Havana Cuba harbour",
+   "type": "place",
+   "at": "Cuba"
+  },
+  {
+   "q": "White House",
+   "type": "gov",
+   "at": "White"
+  },
+  {
+   "q": "Kalshi",
+   "type": "entity",
+   "at": "Kalshi"
+  },
+  {
+   "q": "sports betting app phone",
+   "type": "thing",
+   "at": "Sports"
+  },
+  {
+   "q": "trading floor screens",
+   "type": "thing",
+   "at": "Big"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Senate,"
+  }
+ ],
+ "yt_title": "Trump just banned bets on war and death. Sports bets stay",
+ "caption": "Trump bans Polymarket and Kalshi bets on war and death. The bets people actually lose money on are all still legal",
+ "description": "Trump signed the Death Bets Act, so regulated prediction markets can't list contracts on war or on someone dying.\nThing is, about 86% of the trading is sports and parlays, and ordinary traders reportedly lost at least $1.5 billion on parlays in a year. None of that changes.\nShould sports bets be banned from these apps too, or is that your call to make?",
+ "hashtags": [
+  "trump",
+  "polymarket",
+  "kalshi",
+  "predictionmarkets",
+  "betting",
+  "sportsbetting",
+  "gambling",
+  "business"
+ ]
+}

@@ -26,6 +26,7 @@ from functools import lru_cache
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
+from . import ambience
 from .config import FONTS, H, ROOT, W
 
 GLOBE = ROOT / "assets" / "globe"
@@ -709,6 +710,16 @@ class NewsGlobe:
             for v in b.times.values():
                 pops.append(b.start + v)
         return cuts, pops, []
+
+    def soundtrack(self):
+        """(scenes for ambience.track, seconds at which a headline card appears)."""
+        texts = []
+        for b in self.beats:
+            said = " ".join(w["w"] for w in self.words if b.start <= w["s"] < b.end)
+            card = b.s.get("card") or {}
+            labels = " ".join(str(p.get("label", "")) + " " + str(p.get("sub", "")) for p in b.s.get("pins") or [])
+            texts.append((b.start, f"{said} {card.get('headline', '')} {labels}"))
+        return ambience.plan(texts, self.dur), [b.start for b in self.beats if b.s.get("card")]
 
     def cam_at(self, n, lt):
         b = self.beats[n]

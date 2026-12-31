@@ -52,6 +52,9 @@ def main():
             print(f"slot={pl['slot']} platforms={','.join(pl['platforms']) or 'none'} format={pl['format']} opener={pl['opener']}"
                   + (f" length={pl['length']}" if pl.get("length") else "")
                   + (f" split={pl['split']}" if pl.get("split") else ""))
+            if pl["early"] and pl["platforms"] and not pl["filled_by"]:
+                print(f"SLOT: made this morning, goes public around {pl['slot']}:00 today. Add \"slot_date\": \"{pl['date']}\" and "
+                      f"\"slot\": {pl['slot']} to the script (CLAUDE.md \"Morning runs\"), and write it so it's still true then.")
             if pl.get("opener") == "statement" and pl["platforms"] and not pl["filled_by"]:
                 print("OPENER: TikTok-only video. Add \"opener\": \"statement\": title_card is a bold statement (no question "
                       "mark), the first sentence is a statement, and hook_type is not \"question\" (SCRIPT_GUIDE.md \"Statement opener\").")
@@ -80,24 +83,29 @@ def main():
             print(f"retry: {todo or 'nothing'}")
             if todo and "dry" not in a.args:
                 from finshorts.post import post
-                from finshorts.recheck import mark_retry, retry_id, spaced_time
+                from finshorts.recheck import UPLOAD_LEAD, _when, mark_retry, retry_id, retry_part, spaced_time
                 from finshorts.render import render
                 os.environ["POST_JITTER"] = "false"  # the slot has passed: post straight away
                 for vid, plats in todo:
                     posted = read_json(state_dir(ch) / "posted.json", {})
                     old = posted.get(vid, {})
+                    part, now = retry_part(old, plats), datetime.now(timezone.utc)
+                    # a morning upload that failed still goes out at its own time if that hasn't passed
+                    later = _when(part.get("publish_at") or part.get("send_at"))
+                    later = later if later and later > now + UPLOAD_LEAD else None
                     try:
                         if not (OUT / f"{vid}.mp4").exists():
                             render(scripts_dir(ch) / f"{vid}.json", ch)
                         # YouTube catch-ups get their own time between the slots, not one straight after another
-                        when = spaced_time(ch, {k: v for k, v in posted.items() if k != vid},
-                                           datetime.now(timezone.utc)) if plats == ["youtube"] else None
-                        res = post(vid, ch, "public", plats, request_id=retry_id(ch, vid, old), publish_at=when)
+                        when = later or spaced_time(ch, {k: v for k, v in posted.items() if k != vid},
+                                                    now) if plats == ["youtube"] else None
+                        res = post(vid, ch, "public", plats, request_id=retry_id(ch, vid, part), publish_at=when,
+                                   send_at=later if plats != ["youtube"] else None)
                     except Exception as e:
                         print(f"!! retry {vid}: {e}")
                         res = None
                     if res is not None:
-                        mark_retry(ch, vid, old)
+                        mark_retry(ch, vid, old, plats)
             elif todo and os.environ.get("GITHUB_OUTPUT"):
                 with open(os.environ["GITHUB_OUTPUT"], "a") as f:
                     f.write("retry=1\n")
@@ -140,9 +148,9 @@ def main():
             late = old and not os.environ.get("CANCEL_JOB")  # a missed post going out late, not a booked one replaced
             plats = [p.strip() for p in os.environ.get("REPOST_PLATFORMS", "").split(",") if p.strip()] or None
             render(scripts_dir(ch) / f"{vid}.json", ch)
-            res = post(vid, ch, a.visibility, plats, request_id=retry_id(ch, vid, old) if late else None)
+            res = post(vid, ch, a.visibility, plats, request_id=retry_id(ch, vid, retry_part(old, plats)) if late else None)
             if late and res is not None:
-                mark_retry(ch, vid, old)
+                mark_retry(ch, vid, old, plats)
             ok = res and (res.get("status") == "scheduled"
                           or (res.get("status") == "completed" and all(r.get("success") for r in res.get("results", []))))
             if not ok:

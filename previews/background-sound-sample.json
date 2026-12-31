@@ -1,0 +1,571 @@
+{
+ "id": "background-sound-sample",
+ "source": "FT",
+ "headline": "Canadian miner with Trump-linked investor seeks to restart operations in Cuba",
+ "summary": "Sherritt International’s interim chief executive says group is eyeing approval from the US Treasury ‘as soon as possible’",
+ "url": "https://www.ft.com/content/c4c3cae5-9b4b-4a4f-88e0-4d55421353e8?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "title_card": "Why did a shut mine soar after Trump bombed Cuba?",
+ "hook_type": "consequence",
+ "analysis_type": "bull_bear",
+ "shape": "clues",
+ "ending": "flip",
+ "script": "Donald Trump bombed Cuba, and a dead mine came alive. Not the digging. The share price. Three facts here don't seem to fit. One. On Monday, American strikes hit a military site in Havana. Two. On Tuesday, Canadian miner Sherritt jumped seventy-five percent. It owns half of Cuba's biggest nickel and cobalt mine. Three. That mine has been shut since June. It ran short of fuel and supplies. So what were people actually paying for? A permission slip. Sherritt can't restart without a licence from the US Treasury. And look who's waiting in Dallas. An investment firm founded by Ray Washburne, a Trump donor and former official. It has discussed taking up to fifty-five percent of Sherritt. No deal is signed. I've seen nothing linking the strikes to the mine. Best case, the licence lands and digging restarts early next year. Worst case, it never comes. Honestly? I think the crowd got ahead of itself. The mine hasn't dug a thing. Will your next phone battery get cheaper? No. Cuba dug up under one percent of the world's cobalt last year. This is politics with a share price. One signature in Washington now matters more than the metal. And it has happened before. In twenty fourteen, this same stock soared on Cuba news. Back then, America was making peace.",
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "+75%",
+    "red"
+   ],
+   [
+    "IN A DAY",
+    "white"
+   ]
+  ],
+  "sub": "The shut mine that soared after Cuba",
+  "face": "Donald Trump",
+  "face_label": "US strikes hit Havana"
+ },
+ "beats": [
+  {
+   "cam": [
+    -79,
+    25,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "mine",
+   "cam": [
+    -76.5,
+    20.9,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.94,
+      20.66
+     ],
+     "label": "Moa",
+     "sub": "Nickel and cobalt mine",
+     "side": "right"
+    }
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "Monday",
+   "cam": [
+    -81,
+    24,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -82.36,
+      23.13
+     ],
+     "label": "Havana",
+     "sub": "Military site hit, 28 Dec",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -82.36,
+      23.13
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Tuesday",
+   "cam": [
+    -80,
+    45,
+    3
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "blue"
+    }
+   ],
+   "card": {
+    "source": "Reuters",
+    "date": "29 Dec 2026",
+    "headline": "Sherritt chief hopes U.S. will lift sanctions on Cuba mine soon, shares soar",
+    "number": "+75%",
+    "number_sub": "Sherritt shares in one day",
+    "label": "Toronto, 29 December"
+   }
+  },
+  {
+   "at": "half",
+   "cam": [
+    -78,
+    31,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "blue"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -79.38,
+      43.65
+     ],
+     "label": "Sherritt",
+     "sub": "Owns half",
+     "side": "right"
+    },
+    {
+     "ll": [
+      -74.94,
+      20.66
+     ],
+     "label": "Moa mine",
+     "sub": "Cuba owns the rest",
+     "side": "right"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -79.38,
+      43.65
+     ],
+     "to": [
+      -74.94,
+      20.66
+     ]
+    }
+   ]
+  },
+  {
+   "at": "shut",
+   "cam": [
+    -76.5,
+    20.9,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.94,
+      20.66
+     ],
+     "label": "Moa mine",
+     "sub": "Shut since June",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "paying",
+   "cam": [
+    -79,
+    29,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "view": "They paid for permission, not metal.",
+   "view_label": "THE CATCH"
+  },
+  {
+   "at": "licence",
+   "cam": [
+    -78,
+    38,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "29 Dec 2026",
+    "headline": "Canadian miner with Trump-linked investor seeks to restart operations in Cuba",
+    "photo": "Donald Trump",
+    "label": "Needs a US Treasury licence"
+   },
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "US Treasury",
+     "sub": "Decides on the licence",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "Dallas",
+   "cam": [
+    -97,
+    32,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Texas",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -96.8,
+      32.78
+     ],
+     "label": "Gillon Capital",
+     "sub": "Founded by Ray Washburne",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "fifty-five",
+   "cam": [
+    -88,
+    34,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "blue"
+    },
+    {
+     "name": "Texas",
+     "fill": "red"
+    }
+   ],
+   "pins": [],
+   "arcs": [
+    {
+     "from": [
+      -96.8,
+      32.78
+     ],
+     "to": [
+      -79.38,
+      43.65
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "29 Dec 2026",
+    "headline": "Canadian miner with Trump-linked investor seeks to restart operations in Cuba",
+    "number": "55%",
+    "number_sub": "most it has discussed taking",
+    "label": "No deal signed"
+   }
+  },
+  {
+   "at": "Best",
+   "cam": [
+    -76.5,
+    20.9,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.94,
+      20.66
+     ],
+     "label": "Best case",
+     "sub": "Digging again early 2027",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "Worst",
+   "cam": [
+    -79,
+    22.5,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.94,
+      20.66
+     ],
+     "label": "Worst case",
+     "sub": "No licence, no mine",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "crowd",
+   "cam": [
+    -79,
+    30,
+    2.3
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "blue"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "view": "Up 75%. Still not digging.",
+   "view_label": "MY VIEW"
+  },
+  {
+   "at": "phone",
+   "cam": [
+    -60,
+    22,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "Reuters",
+    "date": "29 Dec 2026",
+    "headline": "Sherritt chief hopes U.S. will lift sanctions on Cuba mine soon, shares soar",
+    "number": "0.6%",
+    "number_sub": "Cuba's share of cobalt mined in 2025",
+    "label": "Too small to move your phone's price"
+   }
+  },
+  {
+   "at": "politics",
+   "cam": [
+    -77.5,
+    34,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "One signature",
+     "side": "right"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -74.94,
+      20.66
+     ]
+    }
+   ]
+  },
+  {
+   "at": "fourteen",
+   "cam": [
+    -79,
+    28,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -82.36,
+      23.13
+     ],
+     "label": "Havana, 2014",
+     "sub": "US and Cuba thaw relations",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "peace",
+   "cam": [
+    -79,
+    26,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "view": "2014: it soared on peace.",
+   "view_label": "BEEN HERE BEFORE"
+  }
+ ],
+ "extra_headlines": [
+  "Sherritt chief hopes U.S. will lift sanctions on Cuba mine soon, shares soar"
+ ],
+ "figures_source": [
+  "https://www.bnnbloomberg.ca/business/company-news/2026/12/29/sherritt-chief-hopes-us-will-lift-sanctions-on-cuba-mine-soon-shares-soar/ (Reuters: shares closed +75%; owns 50% of Moa; mining ceased late June on fuel and supply problems; Gillon Capital, founded by Trump donor and former official Ray Washburne, discussed up to 55%; no deal signed)",
+  "https://www.riotimesonline.com/cuba-cobalt-nickel-us-sanctions-minerals/ (USGS: Cuba about 0.6% of world cobalt output in 2025; restart hoped for Q1 2027; 'no guarantee' of licences)",
+  "https://investingnews.com/daily/resource-investing/base-metals-investing/nickel-investing/sherritt-international-cuba-united-states-obama/ (17 Dec 2014: Sherritt closed over 25% up when Obama announced restored relations with Cuba)"
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump official portrait",
+   "type": "gov",
+   "at": "Donald"
+  },
+  {
+   "q": "Havana harbour",
+   "type": "place",
+   "at": "Havana"
+  },
+  {
+   "q": "Sherritt International",
+   "type": "entity",
+   "at": "Sherritt"
+  },
+  {
+   "q": "nickel ore mine",
+   "type": "thing",
+   "at": "nickel"
+  },
+  {
+   "q": "US Treasury building",
+   "type": "gov",
+   "at": "Treasury"
+  },
+  {
+   "q": "Dallas skyline",
+   "type": "place",
+   "at": "Dallas"
+  },
+  {
+   "q": "lithium ion battery",
+   "type": "thing",
+   "at": "battery"
+  }
+ ],
+ "yt_title": "Trump bombed Cuba. Then a shut mine's shares jumped 75%",
+ "caption": "Trump Cuba strikes sent Sherritt stock up 75% in a day. Its Cuban mine has been shut since June, so what were people paying for?",
+ "description": "A day after the US strikes on Havana, a small Canadian miner went up 75%. Its Cuban mine isn't even open.\nIt all hangs on one licence from the US Treasury, and there's a Trump donor's firm waiting in Dallas.\nDo you think the mine reopens, or did everyone get carried away?",
+ "hashtags": [
+  "trump",
+  "cuba",
+  "sherritt",
+  "nickel",
+  "mining",
+  "stocks",
+  "worldnews",
+  "breakingnews"
+ ]
+}

@@ -1137,13 +1137,14 @@ def render_explainer(sc, ch, channel_name, words, dur, work, style="explainer"):
     print(f"[{vid}] {len(parts)} scenes at: " + ", ".join(f"{s.start:.1f}" for s in parts))
     out_mp4 = OUT / f"{vid}.mp4"
     cuts, pops, hits = ex.events()
-    mpath, spath = sound.build(vid, dur, OUT, callouts=pops, punches=hits)
-    mv = float(ch.get("music_volume", 0.16))
+    scenes, cards = ex.soundtrack() if hasattr(ex, "soundtrack") else ([("newsroom", 0.0, dur)], [])
+    print(f"[{vid}] background sound: " + ", ".join(f"{name} {s:.0f}-{e:.0f}s" for name, s, e in scenes))
+    mpath, spath = sound.build_scored(vid, dur, OUT, work, scenes, cards=cards, callouts=pops, punches=hits,
+                                      level=float(ch.get("background_level", 0)))
     cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
            "-r", str(FPS), "-i", "-", "-i", str(work), "-i", str(mpath), "-i", str(spath), "-filter_complex",
-           f"[1:a]aresample={sound.SR},asplit=2[v][sc];[2:a]volume={mv}[m0];"
-           "[m0][sc]sidechaincompress=threshold=0.03:ratio=5:attack=20:release=400[m];"
-           "[3:a]volume=0.8[s];[v][m][s]amix=inputs=3:duration=first:normalize=0,alimiter=limit=0.95[a]",
+           f"[1:a]aresample={sound.SR}[v];"
+           "[3:a]volume=0.8[s];[v][2:a][s]amix=inputs=3:duration=first:normalize=0,alimiter=limit=0.95[a]",
            "-map", "0:v", "-map", "[a]",
            "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-tune", "animation",
            "-c:a", "aac", "-b:a", "160k", "-t", f"{dur:.2f}", "-movflags", "+faststart", str(out_mp4)]
