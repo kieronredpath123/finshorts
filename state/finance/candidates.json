@@ -20,16 +20,6 @@
     "first_seen": "2026-12-30T11:19+00:00"
   },
   {
-    "id": "3bb5155a866f",
-    "source": "CNBC",
-    "headline": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-    "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-    "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-    "published": "2026-12-31T08:40+00:00",
-    "score": 18,
-    "first_seen": "2026-12-31T09:24+00:00"
-  },
-  {
     "id": "6caf9a25f2a8",
     "source": "CNBC",
     "headline": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
@@ -48,6 +38,16 @@
     "published": "2026-12-31T03:26+00:00",
     "score": 16,
     "first_seen": "2026-12-31T09:24+00:00"
+  },
+  {
+    "id": "dfae56851528",
+    "source": "The Guardian",
+    "headline": "Trump signs bill banning Chinese car sales in US until at least 2042",
+    "summary": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Business live – latest updates Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap electric vehicles and allay national security concerns. The legislation, signed on Wednesday alongside new tariffs on c",
+    "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+    "published": "2026-12-31T10:27+00:00",
+    "score": 15,
+    "first_seen": "2026-12-31T17:54+00:00"
   },
   {
     "id": "ac0bc466c3b7",
@@ -70,14 +70,34 @@
     "first_seen": "2026-12-30T19:48+00:00"
   },
   {
-    "id": "6f6291be0a45",
+    "id": "19f65ede703a",
     "source": "FT",
-    "headline": "Bitcoin heads for worst year since FTX collapse over encryption fears",
-    "summary": "Investors worry that advances in AI and quantum computing could leave wallets open to attack",
-    "url": "https://www.ft.com/content/d0437e9e-4a48-422f-8aa9-c0b269c902b7?syn-25a6b1a6=1",
-    "published": "2026-12-30T05:00+00:00",
-    "score": 15,
-    "first_seen": "2026-12-30T11:19+00:00"
+    "headline": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+    "summary": "US short-term borrowing costs hit highest level in more than two years as rising crude prices bolster Fed rate rise bets",
+    "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+    "published": "2026-12-31T17:33+00:00",
+    "score": 14,
+    "first_seen": "2026-12-31T09:24+00:00"
+  },
+  {
+    "id": "dd041fd1ce5a",
+    "source": "The Guardian",
+    "headline": "FTSE 100 ends the year 10% up despite war and rising interest rates",
+    "summary": "UK’s blue-chip share index extends its winning streak to a record-equalling six years in a row Business live – latest updates The FTSE 100 has equalled its longest run of annual gains, rising by more than 10% in 2026 despite war, rising interest rates and growing uncertainty over the artificial intelligence boom buffeting global markets. Britain’s ‘Footsie’ share index of the 100 most valuable com",
+    "url": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
+    "published": "2026-12-31T15:45+00:00",
+    "score": 14,
+    "first_seen": "2026-12-31T17:54+00:00"
+  },
+  {
+    "id": "9619b3356de8",
+    "source": "BBC",
+    "headline": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+    "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+    "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-31T12:33+00:00",
+    "score": 14,
+    "first_seen": "2026-12-31T17:54+00:00"
   },
   {
     "id": "58f4be264628",
@@ -98,6 +118,26 @@
     "published": "2026-12-30T08:00+00:00",
     "score": 14,
     "first_seen": "2026-12-30T19:48+00:00"
+  },
+  {
+    "id": "c6effd7a310e",
+    "source": "The Verge",
+    "headline": "2026’s biggest power play",
+    "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
+    "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+    "published": "2026-12-31T12:00+00:00",
+    "score": 13,
+    "first_seen": "2026-12-31T17:54+00:00"
+  },
+  {
+    "id": "79952f417817",
+    "source": "The Guardian",
+    "headline": "Greek cabinet ministers barred from testifying in Predator spyware trial",
+    "summary": "Government says ban is necessary to safeguard national security as appeal by surveillance firm founder is heard Greece’s government has banned cabinet ministers from testifying at a landmark trial centred on an Israeli-made spyware scandal that has severely embarrassed the administration months before parliamentary elections. Ministers were due to give evidence from 15 January, but the government ",
+    "url": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
+    "published": "2026-12-31T06:00+00:00",
+    "score": 13,
+    "first_seen": "2026-12-31T17:54+00:00"
   },
   {
     "id": "22e8b7c64f35",
@@ -160,34 +200,34 @@
     "first_seen": "2026-12-30T11:19+00:00"
   },
   {
-    "id": "c175b27959b6",
-    "source": "FT",
-    "headline": "Iran war drags Gulf dealmaking to 8-year low",
-    "summary": "Bankers in UAE optimistic about IPO and M&A activity for year ahead, but bearish on rest of region",
-    "url": "https://www.ft.com/content/aadc4c20-fd59-4250-8e6b-76a6b52c15f6?syn-25a6b1a6=1",
-    "published": "2026-12-30T05:00+00:00",
-    "score": 13,
-    "first_seen": "2026-12-30T11:19+00:00"
-  },
-  {
     "id": "eb6790015a1d",
     "source": "CNBC",
     "headline": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
     "summary": "The key benchmark for U.S. loans is set to end the year above 5% for the first time since 2001 as investors weigh inflation, rate hikes and political risk.",
     "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
-    "published": "2026-12-31T08:59+00:00",
+    "published": "2026-12-31T17:19+00:00",
     "score": 12,
     "first_seen": "2026-12-31T09:24+00:00"
   },
   {
-    "id": "bc25b8d46514",
-    "source": "The Verge",
-    "headline": "Trump signs ban on prediction market gambling involving war and death",
-    "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the […]",
-    "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-    "published": "2026-12-30T18:25+00:00",
+    "id": "5985c73ae7b6",
+    "source": "CNBC",
+    "headline": "Copper prices surge as Trump puts 15% tariff on refined product",
+    "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
+    "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+    "published": "2026-12-31T17:08+00:00",
     "score": 12,
-    "first_seen": "2026-12-30T19:48+00:00"
+    "first_seen": "2026-12-31T17:54+00:00"
+  },
+  {
+    "id": "9768d9f23619",
+    "source": "The Guardian",
+    "headline": "‘There are just no buyers out there’: the homeowners trapped by the stagnant UK housing market",
+    "summary": "Higher interest rates triggered by the Iran war have had a huge impact on the finances and dreams of sellers “It has been a nightmare,” says Jane. The 50-year-old project manager had to relocate to Somerset for work and family reasons and has been trying to sell her three-bedroom house in Bournemouth since 2025. “I eventually had to let my home out for a year and rent in my new location,” she says",
+    "url": "https://www.theguardian.com/business/2026/dec/31/buyers-uk-housing-market-interest-rates",
+    "published": "2026-12-31T09:00+00:00",
+    "score": 12,
+    "first_seen": "2026-12-31T17:54+00:00"
   },
   {
     "id": "63a22b3cf46b",
@@ -200,14 +240,14 @@
     "first_seen": "2026-12-30T11:52+00:00"
   },
   {
-    "id": "0be12005835f",
-    "source": "CNBC",
-    "headline": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-    "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
-    "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-    "published": "2026-12-30T04:51+00:00",
-    "score": 12,
-    "first_seen": "2026-12-30T02:41+00:00"
+    "id": "8a55c6ddf1e8",
+    "source": "The Guardian",
+    "headline": "US housing market is in a slump – and next year might not be much better",
+    "summary": "‘Toxic combination’ of high mortgage rates, high house prices and weak sales have caused pain – will the new Congress act? It’s been a rough year for the housing market. Next year isn’t expected to be much better. The housing market was looking up at the beginning of 2026. Mortgage rates were falling, asking rents were going down, and home sales were projected to grow. Continue reading...",
+    "url": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
+    "published": "2026-12-31T11:00+00:00",
+    "score": 11,
+    "first_seen": "2026-12-31T17:54+00:00"
   },
   {
     "id": "e0bd02f144ea",
@@ -240,24 +280,24 @@
     "first_seen": "2026-12-30T11:19+00:00"
   },
   {
-    "id": "414cac48419f",
+    "id": "4f986642f285",
     "source": "FT",
-    "headline": "OpenAI Foundation beats time target for $1bn grant commitments",
-    "summary": "Richest charity in US has disbursed a third of money pledged to causes including healthcare, AI safety and digital education",
-    "url": "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080?syn-25a6b1a6=1",
-    "published": "2026-12-30T05:00+00:00",
-    "score": 11,
-    "first_seen": "2026-12-30T19:48+00:00"
+    "headline": "Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal",
+    "summary": "Semiconductor start-up says ‘acqui-hire’ deal was a windfall to which traditional M&A law is inapplicable",
+    "url": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
+    "published": "2026-12-31T17:32+00:00",
+    "score": 10,
+    "first_seen": "2026-12-31T17:54+00:00"
   },
   {
-    "id": "19f65ede703a",
-    "source": "FT",
-    "headline": "Oil rises as Trump considers new strikes on Iran",
-    "summary": "US president is weighing major military strikes but has yet to make a final decision",
-    "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
-    "published": "2026-12-31T08:45+00:00",
+    "id": "df54759295f0",
+    "source": "The Verge",
+    "headline": "2026: a year in art on The Verge",
+    "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and enjoyed a delicious Trump phone […]",
+    "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+    "published": "2026-12-31T13:00+00:00",
     "score": 10,
-    "first_seen": "2026-12-31T09:24+00:00"
+    "first_seen": "2026-12-31T17:54+00:00"
   },
   {
     "id": "fc4aacc11362",
@@ -290,24 +330,14 @@
     "first_seen": "2026-12-30T19:48+00:00"
   },
   {
-    "id": "c8945bde395e",
-    "source": "FT",
-    "headline": "Five tech giants on track to spend $1.2tn next year as AI dominates Wall Street",
-    "summary": "Amazon, Alphabet, Meta, Microsoft and Oracle’s collective capital expenditure in 2027 is expected to surpass the rest of the S&P 500 combined",
-    "url": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
-    "published": "2026-12-30T05:00+00:00",
-    "score": 10,
-    "first_seen": "2026-12-30T11:19+00:00"
-  },
-  {
-    "id": "33243bda41a7",
-    "source": "FT",
-    "headline": "How China’s illicit Nvidia chip trade intersects with its AI industry",
-    "summary": "Corporate ties reveal how companies selling smuggled Nvidia chips are building legitimate technology businesses",
-    "url": "https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31?syn-25a6b1a6=1",
-    "published": "2026-12-30T05:00+00:00",
-    "score": 10,
-    "first_seen": "2026-12-30T11:19+00:00"
+    "id": "08041edcd603",
+    "source": "CNBC",
+    "headline": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+    "summary": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
+    "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+    "published": "2026-12-31T15:27+00:00",
+    "score": 9,
+    "first_seen": "2026-12-31T17:54+00:00"
   },
   {
     "id": "32265794e9a6",
@@ -315,7 +345,7 @@
     "headline": "Copper surges after Trump imposes new tariff",
     "summary": "15% levy on refined metal to take effect in January",
     "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
-    "published": "2026-12-31T06:15+00:00",
+    "published": "2026-12-31T09:49+00:00",
     "score": 9,
     "first_seen": "2026-12-31T09:24+00:00"
   },
@@ -328,6 +358,16 @@
     "published": "2026-12-31T05:00+00:00",
     "score": 9,
     "first_seen": "2026-12-31T09:24+00:00"
+  },
+  {
+    "id": "4443a102516a",
+    "source": "The Guardian",
+    "headline": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+    "summary": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consent At the close of 2024, Google executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough. But the tech giant had something few of its rivals in artificial intelligence had – a captive audience of tens of millions of children and students who already used Google’",
+    "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+    "published": "2026-12-31T12:00+00:00",
+    "score": 8,
+    "first_seen": "2026-12-31T17:54+00:00"
   },
   {
     "id": "58d96e5c3839",
@@ -360,24 +400,24 @@
     "first_seen": "2026-12-30T19:48+00:00"
   },
   {
-    "id": "7646a425d4ea",
-    "source": "FT",
-    "headline": "Biggest hedge funds thrive in banner fundraising year for sector",
-    "summary": "Industry benefited from investor fatigue with the private equity sector after years of low distributions",
-    "url": "https://www.ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1",
-    "published": "2026-12-30T05:00+00:00",
-    "score": 8,
-    "first_seen": "2026-12-30T11:19+00:00"
+    "id": "4ca95e7aca26",
+    "source": "CNBC",
+    "headline": "Energy investing outlook for 2027: Four themes to watch",
+    "summary": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
+    "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+    "published": "2026-12-31T17:02+00:00",
+    "score": 7,
+    "first_seen": "2026-12-31T17:54+00:00"
   },
   {
-    "id": "55e3d69dbdc4",
-    "source": "FT",
-    "headline": "Tariff fears drive record traffic at critical US port for Asian imports",
-    "summary": "Port of Long Beach on track for its busiest year ever as Christmas goods were shipped earlier to avoid duty",
-    "url": "https://www.ft.com/content/618538c1-015b-42b5-af32-dd4cd960082d?syn-25a6b1a6=1",
-    "published": "2026-12-30T05:00+00:00",
-    "score": 8,
-    "first_seen": "2026-12-30T11:19+00:00"
+    "id": "5cfc569d352c",
+    "source": "The Guardian",
+    "headline": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+    "summary": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing the landscape The snow-white peaks of the Andes look close enough to touch, but the little bush plane heads straight for them. “How many times did we think it was our last breath?” says Rodrigo Noriega, ",
+    "url": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+    "published": "2026-12-31T12:00+00:00",
+    "score": 7,
+    "first_seen": "2026-12-31T17:54+00:00"
   },
   {
     "id": "073e2d9fbc86",
@@ -460,34 +500,14 @@
     "first_seen": "2026-12-30T19:48+00:00"
   },
   {
-    "id": "1538b04a87fe",
-    "source": "FT",
-    "headline": "Japanese stock market suffers worst year for listings in over a decade",
-    "summary": "No companies went public on Tokyo Stock Exchange’s top tier, with the lowest overall total since 2013",
-    "url": "https://www.ft.com/content/0cda034c-f23b-4298-8b4f-45b21b93f6de?syn-25a6b1a6=1",
-    "published": "2026-12-30T01:36+00:00",
-    "score": 7,
-    "first_seen": "2026-12-30T02:41+00:00"
-  },
-  {
-    "id": "426470f51160",
-    "source": "The Guardian",
-    "headline": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
-    "summary": "President rebuked over service giving firms access to market-moving information sooner than general public Donald Trump is probably violating the constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform sooner than the general public, a federal judge said on Tuesday. In a written ruling, Judge J Paul Oetken cited a federal appeals c",
-    "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
-    "published": "2026-12-29T21:59+00:00",
-    "score": 7,
-    "first_seen": "2026-12-31T01:02+00:00"
-  },
-  {
-    "id": "dc7033dcabc9",
-    "source": "CNBC",
-    "headline": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-    "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
-    "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-    "published": "2026-12-29T21:53+00:00",
-    "score": 7,
-    "first_seen": "2026-12-29T21:12+00:00"
+    "id": "2e54891968f1",
+    "source": "TechCrunch",
+    "headline": "Nearly 190 new unicorns were minted in 2026 — here they are",
+    "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+    "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+    "published": "2026-12-31T16:00+00:00",
+    "score": 6,
+    "first_seen": "2026-12-31T17:54+00:00"
   },
   {
     "id": "89ccfe22885b",
@@ -550,54 +570,14 @@
     "first_seen": "2026-12-30T11:19+00:00"
   },
   {
-    "id": "b8e8853cd117",
-    "source": "FT",
-    "headline": "How Trump is ravaging the Cuban economy",
-    "summary": "Washington pulls Havana more tightly into its own orbit while seeking to sever the island’s connections to other nations",
-    "url": "https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1",
-    "published": "2026-12-30T05:00+00:00",
-    "score": 6,
-    "first_seen": "2026-12-30T11:19+00:00"
-  },
-  {
-    "id": "a21ef518ca08",
-    "source": "FT",
-    "headline": "How software groups are gearing up for the AI era",
-    "summary": "After fears of ‘SaaSpocalypse’ earlier this year, investors are sussing out which companies can survive radical technological change",
-    "url": "https://www.ft.com/content/813bacd6-d390-4201-bb1a-be5ca6a34d8b?syn-25a6b1a6=1",
-    "published": "2026-12-30T05:00+00:00",
-    "score": 6,
-    "first_seen": "2026-12-30T11:19+00:00"
-  },
-  {
-    "id": "29519e78334b",
-    "source": "BBC",
-    "headline": "India's biggest corporate feuds that went public in 2026",
-    "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
-    "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-30T01:40+00:00",
-    "score": 6,
-    "first_seen": "2026-12-30T02:41+00:00"
-  },
-  {
-    "id": "a11ff9fa88ed",
-    "source": "The Guardian",
-    "headline": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-    "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and prose, including one worth $15,000 and another run by relatives of Jane Austen. Kailum Graves, an artist and writer base",
-    "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
-    "published": "2026-12-29T22:09+00:00",
-    "score": 6,
-    "first_seen": "2026-12-30T02:41+00:00"
-  },
-  {
-    "id": "58d000de0c26",
+    "id": "f2324c6b3a1c",
     "source": "CNBC",
-    "headline": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-    "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
-    "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-    "published": "2026-12-29T21:31+00:00",
-    "score": 6,
-    "first_seen": "2026-12-30T02:41+00:00"
+    "headline": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
+    "summary": "Your boss could put up to $5,400 toward your student loans in 2027. And if you borrowed for your child’s degree, your loan payments could earn a 401(k) match.",
+    "url": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
+    "published": "2026-12-31T15:23+00:00",
+    "score": 5,
+    "first_seen": "2026-12-31T17:54+00:00"
   },
   {
     "id": "660aa0ff6fef",
@@ -720,14 +700,54 @@
     "first_seen": "2026-12-30T11:19+00:00"
   },
   {
-    "id": "7e28407c11a4",
+    "id": "05a5c779ffe6",
+    "source": "CNBC",
+    "headline": "Stocks drop on final day of 2026 — plus, how our portfolio may change in 2027",
+    "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+    "url": "https://www.cnbc.com/investingclub/2026/12/31/stocks-drop-on-final-day-of-2026-plus-how-our-portfolio-may-change-in-2027.html",
+    "published": "2026-12-31T16:15+00:00",
+    "score": 4,
+    "first_seen": "2026-12-31T17:54+00:00"
+  },
+  {
+    "id": "b14e4fb7e481",
     "source": "FT",
-    "headline": "A7’s route to becoming the Kremlin’s favourite money launderer",
-    "summary": "Payments group plays a crucial part in funding Russia’s war in Ukraine and evading western sanctions",
-    "url": "https://www.ft.com/content/70e3d1df-0d74-40a1-848f-1680c4747a46?syn-25a6b1a6=1",
-    "published": "2026-12-30T05:00+00:00",
-    "score": 5,
-    "first_seen": "2026-12-30T11:19+00:00"
+    "headline": "Energy bills forecast to drop by just 1% in spring after big rise in January",
+    "summary": "Estimates from Cornwall Insight add to pressure on Andy Burnham’s pledge to cut living costs",
+    "url": "https://www.ft.com/content/66437e5a-4221-4de6-90e6-cfa28ef09c80?syn-25a6b1a6=1",
+    "published": "2026-12-31T12:09+00:00",
+    "score": 4,
+    "first_seen": "2026-12-31T17:54+00:00"
+  },
+  {
+    "id": "f457474579d2",
+    "source": "The Verge",
+    "headline": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
+    "summary": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start line, laying down stripes of spent rubber like it's auditioning for a role in Grand […]",
+    "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
+    "published": "2026-12-31T12:00+00:00",
+    "score": 4,
+    "first_seen": "2026-12-31T17:54+00:00"
+  },
+  {
+    "id": "6eb2efe83018",
+    "source": "BBC",
+    "headline": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+    "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+    "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-31T11:08+00:00",
+    "score": 4,
+    "first_seen": "2026-12-31T17:54+00:00"
+  },
+  {
+    "id": "9bc43dcf4b00",
+    "source": "FT",
+    "headline": "Missing the cut: how Wall Street’s bid to revive LIV Golf unravelled",
+    "summary": "BC Partners saw opportunity in Saudi Arabia’s $5bn misadventure but could not overcome the sport’s cauldron of rivalries",
+    "url": "https://www.ft.com/content/e127fbc7-1ce8-4d12-86cf-592f4e77b16e?syn-25a6b1a6=1",
+    "published": "2026-12-31T11:00+00:00",
+    "score": 4,
+    "first_seen": "2026-12-31T17:54+00:00"
   },
   {
     "id": "5973b503032d",
@@ -850,16 +870,6 @@
     "first_seen": "2026-12-30T11:52+00:00"
   },
   {
-    "id": "4b2aa1a98421",
-    "source": "The Guardian",
-    "headline": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
-    "summary": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud-prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week. The tool, called Umber Finch, had caused controversy on social media after independent researchers found it was quietly collectin",
-    "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
-    "published": "2026-12-29T21:57+00:00",
-    "score": 4,
-    "first_seen": "2026-12-30T02:41+00:00"
-  },
-  {
     "id": "606c6e2bc366",
     "source": "FT",
     "headline": "UK betting exchanges mimic US prediction markets to revive demand",
@@ -908,6 +918,16 @@
     "published": "2026-12-30T16:39+00:00",
     "score": 3,
     "first_seen": "2026-12-30T11:19+00:00"
+  },
+  {
+    "id": "b1bd4ce7c5bb",
+    "source": "CNBC",
+    "headline": "Where investors see opportunity in commercial real estate in 2027",
+    "summary": "CNBC's Property Play surveys where investors see opportunity in commercial real estate in 2027.",
+    "url": "https://www.cnbc.com/2026/12/30/2027-commercial-real-estate-outlook-for-investors.html",
+    "published": "2026-12-30T16:02+00:00",
+    "score": 3,
+    "first_seen": "2026-12-31T17:54+00:00"
   },
   {
     "id": "5951f16743d4",
@@ -960,24 +980,14 @@
     "first_seen": "2026-12-30T02:41+00:00"
   },
   {
-    "id": "c935de401f08",
-    "source": "FT",
-    "headline": "Wild swings in metals markets leave traders bracing for turbulence ahead",
-    "summary": "‘Insanely volatile’ trading triggered by geopolitics, speculators and global race for resources",
-    "url": "https://www.ft.com/content/b793f35d-f81d-440b-bd7c-e6813d89abee?syn-25a6b1a6=1",
-    "published": "2026-12-30T05:00+00:00",
-    "score": 3,
-    "first_seen": "2026-12-30T11:19+00:00"
-  },
-  {
-    "id": "7204fe49db8f",
-    "source": "FT",
-    "headline": "Dog days for the pet health market",
-    "summary": "Rising prices have curtailed demand and made the US industry a target for lawmakers and regulators",
-    "url": "https://www.ft.com/content/b45dadd4-3830-44a9-9be7-10f61fcddcd0?syn-25a6b1a6=1",
-    "published": "2026-12-30T05:00+00:00",
-    "score": 3,
-    "first_seen": "2026-12-30T11:19+00:00"
+    "id": "0c1fe03dee3d",
+    "source": "CNBC",
+    "headline": "Bombshell court ruling takes down one of crypto’s hottest trades",
+    "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
+    "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+    "published": "2026-12-31T12:27+00:00",
+    "score": 2,
+    "first_seen": "2026-12-30T19:48+00:00"
   },
   {
     "id": "8bd85bdd88e3",
@@ -1020,16 +1030,6 @@
     "first_seen": "2026-12-30T19:48+00:00"
   },
   {
-    "id": "0c1fe03dee3d",
-    "source": "CNBC",
-    "headline": "Bombshell court ruling takes down one of crypto’s hottest trades",
-    "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
-    "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
-    "published": "2026-12-30T13:25+00:00",
-    "score": 2,
-    "first_seen": "2026-12-30T19:48+00:00"
-  },
-  {
     "id": "73af506b02cc",
     "source": "The Guardian",
     "headline": "How an AI ‘nowcast’ could make our flights less turbulent",
@@ -1040,19 +1040,9 @@
     "first_seen": "2026-12-30T19:48+00:00"
   },
   {
-    "id": "40f93eed0498",
-    "source": "CNBC",
-    "headline": "Anthropic ends Claude data collection test from desktops after privacy backlash",
-    "summary": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
-    "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
-    "published": "2026-12-29T22:24+00:00",
-    "score": 2,
-    "first_seen": "2026-12-29T21:12+00:00"
-  },
-  {
     "id": "c6437b9e2df5",
     "source": "BBC",
-    "headline": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+    "headline": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
     "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
     "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
     "published": "2026-12-31T08:35+00:00",
@@ -1066,16 +1056,6 @@
     "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
     "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
     "published": "2026-12-30T19:59+00:00",
-    "score": 1,
-    "first_seen": "2026-12-31T01:02+00:00"
-  },
-  {
-    "id": "00faf28f08e3",
-    "source": "FT",
-    "headline": "China advanced options to assault Taiwan, says Pentagon",
-    "summary": "Report warns PLA made strides towards modernising its military and bolstering ability to take island by force",
-    "url": "https://www.ft.com/content/552872be-eb20-4701-b502-966645aa9b8d?syn-25a6b1a6=1",
-    "published": "2026-12-30T15:16+00:00",
     "score": 1,
     "first_seen": "2026-12-31T01:02+00:00"
   },
@@ -1170,54 +1150,54 @@
     "first_seen": "2026-12-29T21:12+00:00"
   },
   {
-    "id": "f719b5e5fb8f",
-    "source": "FT",
-    "headline": "Trump says US in ‘extremely good talks’ with Cuba",
-    "summary": "President gathers Latin American allies in a show of defiance against global criticism of air strikes",
-    "url": "https://www.ft.com/content/028b0142-28f4-4926-862e-090b3958622e?syn-25a6b1a6=1",
-    "published": "2026-12-30T02:07+00:00",
-    "score": 1,
-    "first_seen": "2026-12-30T02:41+00:00"
-  },
-  {
-    "id": "fe00794231f4",
-    "source": "TechCrunch",
-    "headline": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-    "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-    "published": "2026-12-30T00:02+00:00",
-    "score": 1,
-    "first_seen": "2026-12-30T02:41+00:00"
-  },
-  {
-    "id": "43df3a50d2a6",
-    "source": "BBC",
-    "headline": "Cubans tell of anxiety and fears over what could follow US strikes",
-    "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-    "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-29T21:34+00:00",
-    "score": 1,
-    "first_seen": "2026-12-30T02:41+00:00"
-  },
-  {
-    "id": "07c35b44f1c1",
-    "source": "BBC",
-    "headline": "Dozens feared dead after avalanche buries Kashmir village",
-    "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
-    "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-31T09:06+00:00",
-    "score": 0,
-    "first_seen": "2026-12-31T09:24+00:00"
-  },
-  {
     "id": "1dd87d29f052",
     "source": "CNBC",
     "headline": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
     "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
     "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-    "published": "2026-12-31T05:39+00:00",
+    "published": "2026-12-31T17:03+00:00",
     "score": 0,
     "first_seen": "2026-12-31T09:24+00:00"
+  },
+  {
+    "id": "4d35ff6bdd56",
+    "source": "BBC",
+    "headline": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+    "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+    "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-31T12:06+00:00",
+    "score": 0,
+    "first_seen": "2026-12-31T17:54+00:00"
+  },
+  {
+    "id": "89460efcc401",
+    "source": "FT",
+    "headline": "Happy families make better businesses",
+    "summary": "The Del Vecchio struggle at EssilorLuxottica shows the need for corporate dynasties to work together",
+    "url": "https://www.ft.com/content/2840aa14-640a-4c9d-9028-76968946d2e7?syn-25a6b1a6=1",
+    "published": "2026-12-31T12:00+00:00",
+    "score": 0,
+    "first_seen": "2026-12-31T17:54+00:00"
+  },
+  {
+    "id": "020d2ae0c34f",
+    "source": "CNBC",
+    "headline": "Wall Street's last test of 2026",
+    "summary": "The release of the Federal Reserve's December meeting minutes highlighted the hawkish stance of policymakers.",
+    "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html",
+    "published": "2026-12-31T11:22+00:00",
+    "score": 0,
+    "first_seen": "2026-12-31T17:54+00:00"
+  },
+  {
+    "id": "046da2f4f624",
+    "source": "The Guardian",
+    "headline": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea",
+    "summary": "Incidences of jamming and spoofing are increasingly impeding research in the Baltic, including into chemical munitions dumped during the second world war The Oceania is swaying gently on the Baltic Sea, off the Danish island of Bornholm. The crew and scientists onboard are preparing to study chemical weapons dumped at sea after the second world war and their long-term impact on the ecosystem. A pr",
+    "url": "https://www.theguardian.com/environment/2026/dec/31/russia-scientists-baltic-sea-chemical-munitions-gps-interference",
+    "published": "2026-12-31T10:00+00:00",
+    "score": 0,
+    "first_seen": "2026-12-31T17:54+00:00"
   },
   {
     "id": "2ecdcd21f517",
@@ -1290,14 +1270,14 @@
     "first_seen": "2026-12-29T21:12+00:00"
   },
   {
-    "id": "3d7a53749979",
-    "source": "BBC",
-    "headline": "New year ceasefire between Russia and Ukraine appears to be holding",
-    "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-31T06:49+00:00",
+    "id": "718fce58b79e",
+    "source": "CNBC",
+    "headline": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+    "summary": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
+    "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+    "published": "2026-12-31T17:37+00:00",
     "score": -1,
-    "first_seen": "2026-12-31T01:02+00:00"
+    "first_seen": "2026-12-31T17:54+00:00"
   },
   {
     "id": "d7801d4b6243",
@@ -1370,34 +1350,14 @@
     "first_seen": "2026-12-30T11:19+00:00"
   },
   {
-    "id": "4ef27992de9b",
+    "id": "6690bd8e1cc0",
     "source": "FT",
-    "headline": "Rubio and the political perils of Trump’s Cuba offensive",
-    "summary": "US secretary of state’s decades-long campaign against regime could complicate campaign for presidency in 2028",
-    "url": "https://www.ft.com/content/6bab2bed-ee8f-43be-a235-b0e08339aef5?syn-25a6b1a6=1",
-    "published": "2026-12-30T05:00+00:00",
-    "score": -1,
-    "first_seen": "2026-12-30T11:19+00:00"
-  },
-  {
-    "id": "02f52e329d28",
-    "source": "BBC",
-    "headline": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
-    "summary": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
-    "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-30T03:31+00:00",
-    "score": -1,
-    "first_seen": "2026-12-30T11:19+00:00"
-  },
-  {
-    "id": "f3a566295930",
-    "source": "FT",
-    "headline": "Communist Cuba isolated as Latin allies turn rightwing",
-    "summary": "Traditional supporters in the region have given the island little more than warm words and rhetoric",
-    "url": "https://www.ft.com/content/b5eccd91-de6c-4454-9084-1755a6db3487?syn-25a6b1a6=1",
-    "published": "2026-12-31T05:00+00:00",
+    "headline": "My top 10 investing ‘duhs’ of 2026",
+    "summary": "Always obvious in retrospect, these universal notes to self are still good to remember",
+    "url": "https://www.ft.com/content/10bbd699-4882-493e-ab41-cad1e4869f1c",
+    "published": "2026-12-31T13:00+00:00",
     "score": -2,
-    "first_seen": "2026-12-31T09:24+00:00"
+    "first_seen": "2026-12-31T17:54+00:00"
   },
   {
     "id": "7e64fbee6c85",
@@ -1405,6 +1365,16 @@
     "headline": "Fines from UK financial watchdog fall to lowest level since 2007",
     "summary": "Drop comes despite regulator’s commitment to deter fraud and other misconduct",
     "url": "https://www.ft.com/content/a4e98f4c-c260-48ee-afb4-e0282dca9de1?syn-25a6b1a6=1",
+    "published": "2026-12-31T05:00+00:00",
+    "score": -2,
+    "first_seen": "2026-12-31T09:24+00:00"
+  },
+  {
+    "id": "f3a566295930",
+    "source": "FT",
+    "headline": "Communist Cuba isolated as Latin allies turn rightwing",
+    "summary": "Traditional supporters in the region have given the island little more than warm words and rhetoric",
+    "url": "https://www.ft.com/content/b5eccd91-de6c-4454-9084-1755a6db3487?syn-25a6b1a6=1",
     "published": "2026-12-31T05:00+00:00",
     "score": -2,
     "first_seen": "2026-12-31T09:24+00:00"
@@ -1480,44 +1450,54 @@
     "first_seen": "2026-12-30T19:48+00:00"
   },
   {
-    "id": "727fcd0a3ce6",
-    "source": "FT",
-    "headline": "Turkey removes Russian missiles in bid to secure US F-35 jets",
-    "summary": "Move aims to end years-long source of friction with Washington over S-400 missile system",
-    "url": "https://www.ft.com/content/dbfcb8c8-cc6e-4e2b-8559-e4dfa7d7841e?syn-25a6b1a6=1",
-    "published": "2026-12-30T12:36+00:00",
-    "score": -2,
+    "id": "07c35b44f1c1",
+    "source": "BBC",
+    "headline": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+    "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+    "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-31T17:53+00:00",
+    "score": -3,
+    "first_seen": "2026-12-31T09:24+00:00"
+  },
+  {
+    "id": "a3bec5a284f5",
+    "source": "CNBC",
+    "headline": "What to know before giving personal AI agents access to your data or money",
+    "summary": "Personal AI agents are making consumers' and workers' lives easier — even as AI experts raise red flags over privacy, errors and accountability.",
+    "url": "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html",
+    "published": "2026-12-31T17:00+00:00",
+    "score": -3,
+    "first_seen": "2026-12-31T17:54+00:00"
+  },
+  {
+    "id": "6afc0a07b990",
+    "source": "TechCrunch",
+    "headline": "The next wave of fusion power startups promise to do it cheaper and faster",
+    "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+    "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+    "published": "2026-12-31T16:10+00:00",
+    "score": -3,
+    "first_seen": "2026-12-31T17:54+00:00"
+  },
+  {
+    "id": "3135d8fe8a55",
+    "source": "BBC",
+    "headline": "California's Rose Parade postponed for first time ever over relentless storm",
+    "summary": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
+    "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-31T14:48+00:00",
+    "score": -3,
     "first_seen": "2026-12-30T19:48+00:00"
   },
   {
-    "id": "dc86bfcb5888",
-    "source": "FT",
-    "headline": "German electricity grid faces hostile attacks ‘every day’",
-    "summary": "Head of country’s largest power network warns that state actors are ‘probably’ behind the incidents",
-    "url": "https://www.ft.com/content/b4bb85ad-e255-4aa7-978e-79908f454471?syn-25a6b1a6=1",
-    "published": "2026-12-30T05:00+00:00",
-    "score": -2,
-    "first_seen": "2026-12-30T11:19+00:00"
-  },
-  {
-    "id": "386320aef888",
-    "source": "The Guardian",
-    "headline": "Lebanon’s video game developers on a quest to remake their country",
-    "summary": "A new generation hopes to kickstart a Lebanese indie games industry – and help the world discover more about their beleaguered nation A fog rolls over Beirut. The city’s downtown, usually thronged with traffic and joggers, is empty. A streetlight flickers, a monster moans – something is rotten in the heart of Beirut. In another scene, a pixelated version of the Lebanese prime minister, Nawaf Salam",
-    "url": "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
-    "published": "2026-12-30T05:00+00:00",
-    "score": -2,
-    "first_seen": "2026-12-30T11:19+00:00"
-  },
-  {
-    "id": "64ebc72ed8fe",
-    "source": "TechCrunch",
-    "headline": "We dug, we pestered, we published: our favorite scoops of 2026",
-    "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-    "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-    "published": "2026-12-29T23:23+00:00",
-    "score": -2,
-    "first_seen": "2026-12-30T02:41+00:00"
+    "id": "2d2cfaa8bed5",
+    "source": "CNBC",
+    "headline": "Nike: Just buy it — for less, says Mike Khouw",
+    "summary": "Mike Khouw thinks the worst might be over for Nike. Here's how he's playing it.",
+    "url": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
+    "published": "2026-12-31T13:28+00:00",
+    "score": -3,
+    "first_seen": "2026-12-31T17:54+00:00"
   },
   {
     "id": "341cedabf970",
@@ -1610,44 +1590,14 @@
     "first_seen": "2026-12-30T11:19+00:00"
   },
   {
-    "id": "7fa2b995a4f4",
-    "source": "FT",
-    "headline": "Five simple ways to reset your finances in 2027",
-    "summary": "Resolving to be better with money in the year ahead? Here’s what Claer Barrett recommends",
-    "url": "https://www.ft.com/content/9dae42c1-66a9-413e-919f-31b0679c217b?syn-25a6b1a6=1",
-    "published": "2026-12-30T05:07+00:00",
-    "score": -3,
-    "first_seen": "2026-12-30T11:19+00:00"
-  },
-  {
-    "id": "eff53027fee6",
-    "source": "FT",
-    "headline": "The monopoly behind Monopoly – with Tim Harford",
-    "summary": "Monopoly’s biggest twist is about its invention",
-    "url": "https://www.ft.com/content/d49e9f8f-3159-483e-a5cd-5d153d5153c5?syn-25a6b1a6=1",
-    "published": "2026-12-30T05:00+00:00",
-    "score": -3,
-    "first_seen": "2026-12-30T11:19+00:00"
-  },
-  {
-    "id": "f2fe9601ca70",
+    "id": "d2b470348b1f",
     "source": "BBC",
-    "headline": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-    "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-    "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-30T02:07+00:00",
-    "score": -3,
-    "first_seen": "2026-12-29T21:12+00:00"
-  },
-  {
-    "id": "822bafa0ed44",
-    "source": "BBC",
-    "headline": "Cuba backlash at UN meeting puts distance between US and European allies",
-    "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
-    "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-30T01:33+00:00",
-    "score": -3,
-    "first_seen": "2026-12-30T02:41+00:00"
+    "headline": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+    "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
+    "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-31T10:11+00:00",
+    "score": -4,
+    "first_seen": "2026-12-31T17:54+00:00"
   },
   {
     "id": "3ede334f4798",
@@ -1720,12 +1670,22 @@
     "first_seen": "2026-12-30T11:19+00:00"
   },
   {
+    "id": "2e6c663bfe7f",
+    "source": "CNBC",
+    "headline": "New Medicaid work requirements are about to go into effect. Many states are not ready",
+    "summary": "New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at risk.",
+    "url": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
+    "published": "2026-12-31T16:20+00:00",
+    "score": -5,
+    "first_seen": "2026-12-31T17:54+00:00"
+  },
+  {
     "id": "4b11ea14a046",
     "source": "BBC",
-    "headline": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
+    "headline": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
     "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
     "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-31T08:27+00:00",
+    "published": "2026-12-31T10:26+00:00",
     "score": -5,
     "first_seen": "2026-12-30T19:48+00:00"
   },
@@ -1748,6 +1708,16 @@
     "published": "2026-12-31T05:00+00:00",
     "score": -5,
     "first_seen": "2026-12-31T09:24+00:00"
+  },
+  {
+    "id": "40fe0fc0665a",
+    "source": "FT",
+    "headline": "Data centre developers pay up to win support from locals",
+    "summary": "Groups are increasingly offering cheques to households or bringing residents on payroll as advocates",
+    "url": "https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5?syn-25a6b1a6=1",
+    "published": "2026-12-31T05:00+00:00",
+    "score": -5,
+    "first_seen": "2026-12-31T17:54+00:00"
   },
   {
     "id": "e086d230e163",
@@ -1840,54 +1810,14 @@
     "first_seen": "2026-12-30T11:19+00:00"
   },
   {
-    "id": "a0ffbe62a8ef",
-    "source": "BBC",
-    "headline": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
-    "summary": "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.",
-    "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-30T05:02+00:00",
-    "score": -5,
-    "first_seen": "2026-12-30T11:19+00:00"
-  },
-  {
-    "id": "a7e86bb3fb2e",
+    "id": "24b2f7c0facb",
     "source": "FT",
-    "headline": "Year in a word: Chokepoint",
-    "summary": "A narrow waterway in the Gulf proved to be a source of leverage",
-    "url": "https://www.ft.com/content/84dd0eeb-50b0-4b0b-adf9-3bbbe10e7c5a?syn-25a6b1a6=1",
-    "published": "2026-12-30T05:00+00:00",
-    "score": -5,
-    "first_seen": "2026-12-30T11:19+00:00"
-  },
-  {
-    "id": "91426d623877",
-    "source": "FT",
-    "headline": "Data centres are the Mundaneums of the modern age",
-    "summary": "Then as now, cataloguing the world’s knowledge requires consent from local communities",
-    "url": "https://www.ft.com/content/a0bc9bc9-ec34-49d8-b9fa-d1bcb8903b89",
-    "published": "2026-12-30T05:00+00:00",
-    "score": -5,
-    "first_seen": "2026-12-30T11:19+00:00"
-  },
-  {
-    "id": "2f9a52f27de2",
-    "source": "FT",
-    "headline": "Big Tech’s thirst for water",
-    "summary": "Data centres use one of the most vital of all resources. How does the industry make that good?",
-    "url": "https://www.ft.com/content/2deac32a-b12d-4577-84ec-f5a3d7fa9c9e?syn-25a6b1a6=1",
-    "published": "2026-12-30T05:00+00:00",
-    "score": -5,
-    "first_seen": "2026-12-30T11:19+00:00"
-  },
-  {
-    "id": "f01e883be41a",
-    "source": "FT",
-    "headline": "Chinese companies expand R&D despite ‘involution’ crackdown",
-    "summary": "Cleantech groups double down on research spending despite government campaign against overcapacity",
-    "url": "https://www.ft.com/content/140fafa8-09cf-4947-909d-e0c228be55a0?syn-25a6b1a6=1",
-    "published": "2026-12-30T00:26+00:00",
-    "score": -5,
-    "first_seen": "2026-12-30T02:41+00:00"
+    "headline": "Q&A: What happens next if you’re in line for car finance compensation?",
+    "summary": "The FCA will not defend legal challenges to its motor finance compensation scheme, leaving consumers to seek redress directly from individual lenders.",
+    "url": "https://www.ft.com/content/11cff6c9-36ff-41e1-82c3-6b03ef95089b",
+    "published": "2026-12-31T10:59+00:00",
+    "score": -6,
+    "first_seen": "2026-12-31T17:54+00:00"
   },
   {
     "id": "e4d62fd22638",
@@ -1898,16 +1828,6 @@
     "published": "2026-12-30T18:49+00:00",
     "score": -6,
     "first_seen": "2026-12-30T19:48+00:00"
-  },
-  {
-    "id": "c8eacf6a226c",
-    "source": "BBC",
-    "headline": "The end of the world? Why some experts are worried - and others aren't",
-    "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
-    "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-30T01:03+00:00",
-    "score": -6,
-    "first_seen": "2026-12-30T02:41+00:00"
   },
   {
     "id": "668d999a3a9d",
@@ -1930,6 +1850,16 @@
     "first_seen": "2026-12-30T02:41+00:00"
   },
   {
+    "id": "4fdcf4788ea9",
+    "source": "BBC",
+    "headline": "Why has the US banned Chinese cars?",
+    "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+    "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-31T15:16+00:00",
+    "score": -9,
+    "first_seen": "2026-12-31T17:54+00:00"
+  },
+  {
     "id": "917122189144",
     "source": "FT",
     "headline": "An FT podcast pick: try The Story of Money",
@@ -1948,16 +1878,6 @@
     "published": "2026-12-30T11:30+00:00",
     "score": -10,
     "first_seen": "2026-12-30T11:52+00:00"
-  },
-  {
-    "id": "8045f52b18f4",
-    "source": "The Guardian",
-    "headline": "Black Box: The Chatbots | Happy Accident | Ep 3 – podcast",
-    "summary": "Why are AI chatbots pulling so many people down a rabbit hole? Our answer starts with the world’s first-ever chatbot, the strange effect it had on people and the ‘time bomb’ that exploded when ChatGPT was released four years ago. The result is an experiment we are all living through – whether we know it or not. Today in Focus episodes will resume on Monday 4 January Continue reading...",
-    "url": "https://www.theguardian.com/news/audio/2026/dec/30/black-box-the-chatbots-happy-accident-ep-3-podcast",
-    "published": "2026-12-30T03:00+00:00",
-    "score": -10,
-    "first_seen": "2026-12-30T19:48+00:00"
   },
   {
     "id": "a2f7138438f6",
@@ -1980,24 +1900,24 @@
     "first_seen": "2026-12-30T11:19+00:00"
   },
   {
+    "id": "3d7a53749979",
+    "source": "BBC",
+    "headline": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+    "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-31T14:55+00:00",
+    "score": -13,
+    "first_seen": "2026-12-31T01:02+00:00"
+  },
+  {
     "id": "511f6a982e8f",
     "source": "BBC",
     "headline": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
     "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
     "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-31T06:32+00:00",
+    "published": "2026-12-31T10:52+00:00",
     "score": -13,
     "first_seen": "2026-12-31T09:24+00:00"
-  },
-  {
-    "id": "3135d8fe8a55",
-    "source": "BBC",
-    "headline": "California's Rose Parade postponed for first time ever over relentless storm",
-    "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
-    "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-31T02:19+00:00",
-    "score": -13,
-    "first_seen": "2026-12-30T19:48+00:00"
   },
   {
     "id": "682a3d25eb86",
@@ -2008,16 +1928,6 @@
     "published": "2026-12-30T14:00+00:00",
     "score": -13,
     "first_seen": "2026-12-30T19:48+00:00"
-  },
-  {
-    "id": "cc49136c7c5d",
-    "source": "BBC",
-    "headline": "Four dead after storms in US northeast as West Coast braces for severe weather",
-    "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-    "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-30T02:28+00:00",
-    "score": -14,
-    "first_seen": "2026-12-29T21:12+00:00"
   },
   {
     "id": "31186b5574e4",
