@@ -1,0 +1,508 @@
+{
+ "id": "3bb5155a866f",
+ "source": "CNBC",
+ "headline": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+ "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+ "format": "newsglobe",
+ "title_card": "Why did oil jump before Trump decided on Iran?",
+ "hook_type": "consequence",
+ "analysis_type": "ripple",
+ "shape": "one_thing",
+ "ending": "callback",
+ "script": "Donald Trump is weighing new strikes on Iran. Oil didn't wait for his answer. And the bill reaches you before any jet takes off. Late Wednesday, reports said he is seriously considering major strikes again. He hasn't decided. He has pulled back several times this year. Still, Brent crude jumped almost six percent, to about eighty-nine dollars a barrel. Follow one barrel. It starts in the Gulf. To leave, it must pass the Strait of Hormuz. Before the war, a fifth of the world's oil went through there. Ships in it are still being attacked. So traders price the danger, not the damage. That barrel cost about seventy-two dollars before the war began in February. This year, Brent is up forty-seven percent. That's its biggest yearly jump since twenty twenty-one. Now the barrel reaches you. First at the pump. Then in everything a truck delivers. Then in your loan. Dearer oil means stickier inflation. America's ten-year borrowing rate just passed five point one percent. It's set to end a year above five for the first time since two thousand and one. American loans are priced off it. Call me cynical, but I think this jump fades if he pulls back again. The extra seventeen dollars a barrel since February won't. Not while that strait stays dangerous. Trump hasn't answered yet. Your fuel bill already has.",
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "OIL",
+    "white"
+   ],
+   [
+    "+5.9%",
+    "red"
+   ]
+  ],
+  "sub": "He hasn't decided on Iran. Oil has",
+  "face": "Donald Trump",
+  "face_label": "Weighing new Iran strikes"
+ },
+ "beats": [
+  {
+   "cam": [
+    -77,
+    38.9,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Donald Trump",
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "No decision yet",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "Oil",
+   "cam": [
+    53,
+    31,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "face": "Donald Trump",
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      51.39,
+      35.69
+     ],
+     "label": "Tehran",
+     "sub": "Iran",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "Late",
+   "cam": [
+    53,
+    31,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "31 Dec 2026",
+    "headline": "Oil rises as Trump considers new strikes on Iran",
+    "photo": "Donald Trump",
+    "label": "Reported late Wednesday. He hasn't decided"
+   }
+  },
+  {
+   "at": "Brent",
+   "cam": [
+    53,
+    29,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "31 Dec 2026",
+    "headline": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+    "number": "+5.9%",
+    "number_sub": "Brent crude, to about $89 a barrel",
+    "label": "Thursday morning"
+   }
+  },
+  {
+   "at": "Follow",
+   "cam": [
+    52,
+    27,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      51.2,
+      27.2
+     ],
+     "label": "The Gulf",
+     "sub": "Where the barrel starts",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Strait",
+   "cam": [
+    55.5,
+    26.3,
+    5.2
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.4,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "The only way out by sea",
+     "side": "right"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      51.2,
+      27.2
+     ],
+     "to": [
+      59.5,
+      24.2
+     ]
+    }
+   ]
+  },
+  {
+   "at": "fifth",
+   "cam": [
+    55.5,
+    26.3,
+    5.2
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.4,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "side": "right"
+    }
+   ],
+   "card": {
+    "source": "Al Jazeera",
+    "date": "31 Dec 2026",
+    "headline": "Oil prices spike after reports Trump considering new strikes on Iran",
+    "number": "1/5",
+    "number_sub": "of the world's oil passed here before the war",
+    "label": "Ships are still being attacked"
+   }
+  },
+  {
+   "at": "traders",
+   "cam": [
+    55.5,
+    26.3,
+    4.4
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.4,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "side": "right"
+    }
+   ],
+   "view": "They price the danger, not the damage.",
+   "view_label": "THE CATCH"
+  },
+  {
+   "at": "seventy-two",
+   "cam": [
+    52,
+    29,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "Al Jazeera",
+    "date": "31 Dec 2026",
+    "headline": "Oil prices spike after reports Trump considering new strikes on Iran",
+    "number": "$72",
+    "number_sub": "a barrel before the war began in February",
+    "label": "Now about $89"
+   }
+  },
+  {
+   "at": "forty-seven",
+   "cam": [
+    52,
+    29,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "31 Dec 2026",
+    "headline": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+    "number": "+47%",
+    "number_sub": "Brent crude in 2026",
+    "label": "Biggest yearly jump since 2021"
+   }
+  },
+  {
+   "at": "Now",
+   "cam": [
+    10,
+    38,
+    1.5
+   ],
+   "arcs": [
+    {
+     "from": [
+      56.4,
+      26.6
+     ],
+     "to": [
+      -0.13,
+      51.51
+     ]
+    },
+    {
+     "from": [
+      56.4,
+      26.6
+     ],
+     "to": [
+      -74.0,
+      40.71
+     ]
+    }
+   ],
+   "view": "The pump. The shops. Then your loan.",
+   "view_label": "FOR YOU"
+  },
+  {
+   "at": "America's",
+   "cam": [
+    -85,
+    38.9,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "US government borrowing",
+     "side": "right"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "31 Dec 2026",
+    "headline": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+    "number": "5.1%",
+    "number_sub": "US ten-year borrowing rate",
+    "label": "Set for first year-end above 5% since 2001"
+   }
+  },
+  {
+   "at": "Call",
+   "cam": [
+    53,
+    29,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.4,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "side": "right"
+    }
+   ],
+   "view": "I think this jump fades if he pulls back.",
+   "view_label": "MY VIEW"
+  },
+  {
+   "at": "seventeen",
+   "cam": [
+    55.5,
+    26.3,
+    4.4
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.4,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "Still dangerous",
+     "side": "right"
+    }
+   ],
+   "view": "$72 then, $89 now. That $17 stays.",
+   "view_label": "THE NUMBER"
+  },
+  {
+   "at": "answered",
+   "cam": [
+    -77,
+    38.9,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Donald Trump",
+   "flags": [
+    "us"
+   ],
+   "view": "No answer yet. Your fuel bill has one.",
+   "view_label": "THE VERDICT"
+  }
+ ],
+ "extra_headlines": [
+  "Oil prices spike after reports Trump considering new strikes on Iran"
+ ],
+ "figures_source": [
+  "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html (Brent up 5.9% to $89.31; on track for a 47% gain in 2026, biggest since 2021; NYT report late Wednesday, no final decision; ships in the Strait of Hormuz still attacked)",
+  "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran (war began late February; oil was about $72 a barrel before it; strait carried about one-fifth of global oil before the war; Trump pulled back several times this year)",
+  "CNBC feed summary eb6790015a1d (10-year Treasury yield above 5.1%, the benchmark for US loans, set to end the year above 5% for the first time since 2001)",
+  "Simple maths: $89 now minus $72 before the war is $17 a barrel"
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "White House",
+   "type": "gov",
+   "at": "answer"
+  },
+  {
+   "q": "Tehran skyline",
+   "type": "place",
+   "at": "Late"
+  },
+  {
+   "q": "oil barrels",
+   "type": "thing",
+   "at": "Brent"
+  },
+  {
+   "q": "Strait of Hormuz",
+   "type": "place",
+   "at": "Strait"
+  },
+  {
+   "q": "oil tanker ship",
+   "type": "thing",
+   "at": "Ships"
+  },
+  {
+   "q": "petrol pump",
+   "type": "thing",
+   "at": "pump"
+  },
+  {
+   "q": "United States Department of the Treasury building",
+   "type": "gov",
+   "at": "America's"
+  },
+  {
+   "q": "dollar bills stack",
+   "type": "thing",
+   "at": "seventeen"
+  }
+ ],
+ "yt_title": "Trump weighs new Iran strikes and oil jumps 6%",
+ "caption": "Trump Iran strikes: oil jumped almost 6% on a report he's weighing them. He hasn't decided, and you're already paying.",
+ "description": "Oil jumped almost 6% this morning on reports that Trump is seriously weighing major new strikes on Iran. He hasn't decided, and he's pulled back several times this year.\nBrent was about $72 before the war and it's about $89 now, with a fifth of the world's oil normally passing one strait that's still dangerous.\nDoes the price drop back if he holds off, or is this the new normal?",
+ "hashtags": [
+  "trump",
+  "iran",
+  "oilprices",
+  "straitofhormuz",
+  "oil",
+  "inflation",
+  "worldnews",
+  "breakingnews"
+ ]
+}
