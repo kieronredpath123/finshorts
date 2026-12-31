@@ -5,9 +5,11 @@ Automated finance-news shorts for TikTok and YouTube Shorts.
 ## How the automation fits together
 1. **GitHub Actions `ingest`** (every 2h) pulls RSS feeds from `channels.json` and commits
    `state/<channel>/candidates.json` (ranked, deduped against `state/<channel>/used.json`).
-2. **A scheduled Claude session** (7×/day at :17 past 07, 11, 14, 16, 17, 19, 22 London; each video is then published at a random
-   time within ±25 min of the next slot in `channels.json`: YouTube gets 08:30, 12, 15, 18, 20 (5 a day since 30 Dec, when Kieron dropped to five and 22:00 went; 08:30, not 07, so all of them land inside one YouTube upload day, which resets at 08:00 UK); TikTok follows its own
-   date ramp in `platform_schedule` (4 a day since 28 Dec: 12, 17, 20, 23; 12 and 20 reuse that slot's YouTube video; Kieron cut 15:00 and 22:00 on 28 Dec and stopped 07:00 on 3 Dec), so 17 and 23 are TikTok-only videos) picks one candidate and writes `scripts/<channel>/<id>.json`
+2. **A scheduled Claude session** (at :17 past 07, 08, 09, 10, 11, 16, 19, 22 London). Each video goes public at a random
+   time within ±25 min of its slot in `channels.json`. YouTube gets 08:30, 12, 15, 18, 20 (5 a day since 30 Dec; 08:30, not 07,
+   because the YouTube upload day resets at 08:00 UK). TikTok gets 12, 17, 20, 23 (4 a day since 28 Dec; never re-add 07:00);
+   12 and 20 reuse that slot's YouTube video, 17 and 23 are TikTok-only. 07:17 makes 08:30, 11:17 makes 12, 16:17 makes 17 and
+   22:17 makes 23. **08:17, 09:17 and 10:17 make 15, 18 and 20** (see "Morning runs"); 19:17 only fills 20 if a morning run failed. Each run picks one candidate and writes `scripts/<channel>/<id>.json`
    following `SCRIPT_GUIDE.md`, then commits and pushes to `main`. This is the only step that needs an LLM.
 3. **GitHub Actions `produce`** fires on that push: edge-tts narration with word timings, the news globe
    (`finshorts/newsglobe.py`: satellite globe flying between places, pins, arcs, real headline cards, real Commons photos
@@ -42,6 +44,7 @@ The cloud session's network can't reach RSS, TTS or image hosts, which is why re
    `"format": "newsglobe"`, an `intro` and a `beats` list (SCRIPT_GUIDE.md "News globe"); the animated explainer is retired. The split-screen game is retired: never add `"split"`. If it prints `opener=statement` (a TikTok-only video), add `"opener": "statement"` and open on a bold
    statement, not a question (SCRIPT_GUIDE.md "Statement opener"). Never write `"format": "asmr"` or
    `"format": "whiteboard"` (both stopped, no views).
+   If it prints a `SLOT:` line, do what it says (see "Morning runs").
 2. Pick the best unused candidate (high score, catchy story with a clear market angle (finance, tech CEOs, big companies, AI, world events that move markets), varied topic and source
    versus the last few files in `scripts/finance/`). Prefer stories where Trump or another major
    political figure is genuinely named in the candidate, and open on them (SCRIPT_GUIDE.md "Trump and big political names"). Trump is the anchor for
@@ -72,6 +75,18 @@ The cloud session's network can't reach RSS, TTS or image hosts, which is why re
    Fix every mismatch, run the check again, and only then push. `check` catches some of these itself (pins off screen,
    a face or figure the voice never mentions): treat those WARN lines as mismatches unless the figure is only rounded.
 5. Commit "script: <title_card>" and push to `main`. The push starts the `produce` workflow. Done.
+
+## Morning runs (Kieron, 31 Dec 2026)
+All Upload-Post customers share one daily YouTube allowance. It resets at 08:00 UK and is often gone by evening, which kept
+blocking our 18:00 and 20:00 videos. So the 15:00, 18:00 and 20:00 videos are made between 08:09 and 11:00
+(`channels.json → early_runs`), in that order; a run takes the first one that has no video yet.
+- The script needs the `"slot_date"` and `"slot"` that `plan` prints. Without them it would go out straight away.
+- YouTube gets the video at once and makes it public at the slot (`youtube_publish_at`). The 20:00 TikTok is a second upload
+  that Upload-Post holds until the slot; `posted.json` keeps it under `also`.
+- The story goes public 7 to 10 hours later, so write it to still be true then: no "this morning", "tonight" or "right now", and no
+  story whose outcome is due before the slot (a vote, a deadline, results out this afternoon).
+- To replace a morning video: its YouTube copy is already on the channel as private, so it has to be deleted in YouTube Studio;
+  `cancel_job` only stops the TikTok.
 
 ## Own-voice video (daily, 20:00 slot; Kieron, 30 Dec 2026)
 Kieron reads one script a day himself, because both platforms want proof that a person makes the videos

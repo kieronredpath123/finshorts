@@ -8,9 +8,11 @@ installing anything. Prints ERROR lines (fix before pushing) and WARN lines (fix
 import json
 import re
 import unicodedata
+from datetime import datetime
 from pathlib import Path
 
-from .config import QUOTE_PLATFORMS, read_json, scripts_dir, state_dir
+from .config import QUOTE_PLATFORMS, channel, read_json, scripts_dir, state_dir
+from .schedule import LONDON, early_slot, plan
 
 HOOK_TYPES = {"name_number", "question", "contrarian", "you", "consequence"}
 ANALYSIS_TYPES = {"history", "follow_money", "bull_bear", "prediction", "myth", "scale", "ripple"}
@@ -126,6 +128,39 @@ def trump_led(sc):
     q = (v0.get("q", "") if isinstance(v0, dict) else str(v0)).lower()
     q += " " + str((sc.get("intro") or {}).get("face", "")).lower()     # news-globe style: the intro face
     return "trump" in q or "trump" in " ".join(_words(sc.get("title_card", ""))[:4])
+
+
+def _trump_next_door(sc, ch, now=None):
+    """Morning runs make videos out of order, so also look at what goes out just before and after this one today."""
+    now = now or datetime.now(LONDON)
+    today = now.date().isoformat()
+    slot = sc.get("slot") if sc.get("slot_date") == today else plan(ch, now)["slot"]
+    booked = {d.get("slot"): d for p in scripts_dir(ch).glob("*.json") for d in [read_json(p, {})]
+              if d.get("slot_date") == today and d.get("id") != sc.get("id")}
+    for cfg in (channel(ch).get("platform_schedule") or {}).values():
+        order = sorted(cfg.get("then") or cfg.get("slots") or [])
+        if slot in order:
+            i = order.index(slot)
+            if any(trump_led(booked[s]) for s in order[max(0, i - 1):i] + order[i + 1:i + 2] if s in booked):
+                return True
+    return False
+
+
+STALE = re.compile(r"\b(this morning|tonight|right now|earlier today|this afternoon|in the last hour|minutes ago)\b", re.I)
+
+
+def check_slot(sc, ch, low, now=None):
+    """A morning run's script must name its slot, or the video goes out straight away instead of this afternoon."""
+    now = now or datetime.now(LONDON)
+    today = now.date().isoformat()
+    if early_slot(ch, now) is None or sc.get("id") in read_json(state_dir(ch) / "posted.json", {}):
+        return [], []
+    pl = plan(ch, now)
+    if sc.get("slot_date") != today or sc.get("slot") is None:
+        return ([] if pl["filled_by"] else
+                [f"morning run: add \"slot_date\": \"{today}\" and \"slot\": {pl['slot']}"]), []
+    m = STALE.search(low)
+    return [], ([f"\"{m.group()}\" will be out of date when this goes public at {sc['slot']}:00: reword it"] if m else [])
 
 
 def _ngrams(text, k=4):
@@ -561,6 +596,11 @@ def check(path, ch="finance"):
             errors.append("Trump led the previous video too: pick another mega-name story (never two Trump videos in a row)")
         elif sum(trump_led(r) for r in recent[:7]) >= 3:
             errors.append("already 3 Trump-led videos in the last 7: pick another mega-name story this time")
+        elif _trump_next_door(sc, ch):
+            errors.append("a Trump-led video already goes out right before or after this one today: pick another story")
+    e2, w2 = check_slot(sc, ch, low)
+    errors += e2
+    warns += w2
     last2 = recent[:2]
     ht, at = sc.get("hook_type"), sc.get("analysis_type")
     if ht and ht not in HOOK_TYPES:

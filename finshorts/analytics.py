@@ -95,17 +95,21 @@ def collect(ch_name):
     store = read_json(ad / "posts.json", {})
     now = datetime.now(timezone.utc)
     calls = 0
-    for vid, info in posted.items():
+    # a video sent as two uploads (YouTube early, TikTok at its slot) has the second one under "also"
+    first = {}
+    for vid, info in [(v, u) for v, r in posted.items() for u in (r, r.get("also")) if u]:
         if info.get("visibility") != "public" or not info.get("request_id"):
             continue
         # scheduled posts (most of them, because of the ±25 min jitter) stay "queued" in posted.json,
         # so look every public post up by request_id; the response says where it actually went live
-        posted_at = datetime.fromisoformat(info["at"])
+        # uploaded early: count from when it went public, not from the upload
+        public_at = info.get("publish_at") or info.get("send_at")
+        posted_at = datetime.fromisoformat(public_at or info["at"])
         if (now - posted_at).total_seconds() < 900:
             continue
         age = (now - posted_at).days
-        rec = store.setdefault(vid, {"posted_at": info["at"], "platforms": {}})
-        last = rec.get("fetched_at")
+        rec = store.setdefault(vid, {"posted_at": posted_at.isoformat(timespec="seconds"), "platforms": {}})
+        last = first.setdefault(vid, rec.get("fetched_at"))
         if age > FRESH_DAYS and last and (now - datetime.fromisoformat(last)).days < 7:
             continue
         if calls:
@@ -118,6 +122,8 @@ def collect(ch_name):
             print(f"!! {vid}: {e}")
             continue
         up = (body.get("post") or {}).get("upload_timestamp")
+        if info.get("publish_at"):
+            up = info["publish_at"]
         try:
             if up:
                 t = datetime.fromisoformat(str(up).replace("Z", "+00:00"))
