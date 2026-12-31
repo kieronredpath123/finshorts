@@ -8009,35 +8009,52 @@
     "checked_at": "2026-12-31T11:29:29+00:00"
   },
   "4110f00f1a86": {
-    "at": "2026-12-30T19:47:37+00:00",
+    "at": "2026-12-31T13:44:55+00:00",
     "visibility": "public",
     "platforms": [
-      "youtube",
-      "tiktok"
+      "youtube"
     ],
-    "request_id": "3d12e09696f7474284c34d370dda7632",
+    "request_id": "finance-4110f00f1a86-retry1",
     "status": "completed",
     "results": [
       {
-        "platform": "tiktok",
+        "platform": "youtube",
         "success": true,
-        "platform_post_id": "7725190700928732455",
-        "post_url": "https://www.tiktok.com/@finshorts60/video/7725190700928732455",
+        "platform_post_id": "BlEooIjRRIg",
+        "post_url": "https://www.youtube.com/watch?v=BlEooIjRRIg",
         "error_message": null,
         "error_code": null,
-        "upload_at": "2026-12-30T20:06:37.533Z"
-      },
-      {
-        "platform": "youtube",
-        "success": false,
-        "platform_post_id": null,
-        "post_url": null,
-        "error_message": "YouTube's daily upload limit for Upload-Post's Google Cloud project has been reached. It's a temporary YouTube limit on our side, not a limit of your channel or account. It resets at midnight Pacific Time (2026-12-31 08:00 UTC). All Upload-Post customers share it and raising it depends on YouTube: we are already asking them. Details: https://docs.upload-post.com/guides/youtube-upload-limit - Retrying before then fails again: send the post again after that time. Learn more: https://docs.upload-post.com/resources/common-errors.",
-        "error_code": "youtube_project_daily_upload_limit",
-        "upload_at": "2026-12-30T20:06:37.654Z"
+        "upload_at": "2026-12-31T13:44:50.853Z"
       }
     ],
-    "checked_at": "2026-12-31T11:29:29+00:00"
+    "publish_at": "2026-12-31T16:24:00+00:00",
+    "retries": 1,
+    "previous": [
+      {
+        "at": "2026-12-30T19:47:37+00:00",
+        "request_id": "3d12e09696f7474284c34d370dda7632",
+        "results": [
+          {
+            "platform": "tiktok",
+            "success": true,
+            "platform_post_id": "7725190700928732455",
+            "post_url": "https://www.tiktok.com/@finshorts60/video/7725190700928732455",
+            "error_message": null,
+            "error_code": null,
+            "upload_at": "2026-12-30T20:06:37.533Z"
+          },
+          {
+            "platform": "youtube",
+            "success": false,
+            "platform_post_id": null,
+            "post_url": null,
+            "error_message": "YouTube's daily upload limit for Upload-Post's Google Cloud project has been reached. It's a temporary YouTube limit on our side, not a limit of your channel or account. It resets at midnight Pacific Time (2026-12-31 08:00 UTC). All Upload-Post customers share it and raising it depends on YouTube: we are already asking them. Details: https://docs.upload-post.com/guides/youtube-upload-limit - Retrying before then fails again: send the post again after that time. Learn more: https://docs.upload-post.com/resources/common-errors.",
+            "error_code": "youtube_project_daily_upload_limit",
+            "upload_at": "2026-12-30T20:06:37.654Z"
+          }
+        ]
+      }
+    ]
   },
   "26b295a4abdc": {
     "at": "2026-12-30T22:35:31+00:00",
@@ -8089,7 +8106,27 @@
       "tiktok"
     ],
     "request_id": "627d2932c08744de8617352f14b5324f",
-    "status": "scheduled",
-    "results": []
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "BN3B78esieA",
+        "post_url": "https://www.youtube.com/watch?v=BN3B78esieA",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-31T12:25:05.706Z"
+      },
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7725443212579573031",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7725443212579573031",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2026-12-31T12:26:27.047Z"
+      }
+    ],
+    "checked_at": "2026-12-31T13:30:16+00:00"
   }
 }
