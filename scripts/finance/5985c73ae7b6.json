@@ -1,0 +1,603 @@
+{
+ "id": "5985c73ae7b6",
+ "source": "CNBC",
+ "headline": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+ "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+ "format": "newsglobe",
+ "slot_date": "2027-01-01",
+ "slot": 18,
+ "title_card": "Will Trump's copper tariff make America any copper?",
+ "hook_type": "contrarian",
+ "analysis_type": "ripple",
+ "shape": "timeline",
+ "ending": "prediction",
+ "script": "Donald Trump says his copper tariff protects America. Copper jumped ten percent in a day. But a tax doesn't dig up any new copper. Start in July twenty twenty-five. Trump put fifty percent tariffs on copper pipes and cables. Refined copper, the raw metal, was spared. American prices fell more than seventeen percent that day. Importers then spent nearly two years stockpiling it. From January the first, refined copper pays fifteen percent. The White House calls imported copper a security risk. America imports fifty-seven percent of what it uses. Most comes from Chile, then Canada, Peru and Mexico. American copper futures had their best day since that July. Miner Freeport-McMoRan rose more than twelve percent. In twenty twenty-eight, the rate doubles to thirty percent. Follow the chain. Importers pay, so copper should cost more in America than in London. A strategist at ING says the tariff won't create more copper. It only moves it. Metal gets pulled towards America. That could leave less for China, and prop up prices everywhere. Copper is in your wiring, your car and your air conditioner. So a rewire or a new home costs more. The aim is new American smelters. Analysts say that takes decades. I think that wait is the real story. My bet? Americans pay extra for copper all year. And when the rate doubles, no new smelter is open.",
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "15%",
+    "red"
+   ],
+   [
+    "ON COPPER",
+    "white"
+   ]
+  ],
+  "sub": "Refined copper imports now pay a US tariff",
+  "face": "Donald Trump",
+  "face_label": "New copper tariff"
+ },
+ "beats": [
+  {
+   "cam": [
+    -98,
+    39,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Donald Trump"
+  },
+  {
+   "at": "jumped",
+   "cam": [
+    -98,
+    39,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "FT",
+    "date": "31 Dec 2026",
+    "headline": "Copper surges after Trump imposes new tariff",
+    "number": "+10%",
+    "number_sub": "US copper futures in one day",
+    "label": "After the tariff news"
+   }
+  },
+  {
+   "at": "July",
+   "cam": [
+    -80,
+    39,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington, July 2025",
+     "sub": "50% on copper pipes and cables",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "BNN Bloomberg",
+    "date": "30 Jul 2025",
+    "headline": "Trump shocks markets with scaled-back copper tariff, US prices plunge",
+    "number": "-17%",
+    "number_sub": "US copper prices fell more than this in a day",
+    "label": "Refined copper was spared"
+   }
+  },
+  {
+   "at": "Importers",
+   "cam": [
+    -98,
+    39,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -98,
+      39
+     ],
+     "label": "United States",
+     "sub": "Nearly two years of stockpiling",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "January",
+   "cam": [
+    -98,
+    39,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "CNBC",
+    "date": "31 Dec 2026",
+    "headline": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+    "number": "15%",
+    "number_sub": "tariff on refined copper imports from 1 January",
+    "label": "Refined copper now pays"
+   }
+  },
+  {
+   "at": "imports",
+   "cam": [
+    -85,
+    8,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "Chile",
+     "fill": "gold"
+    },
+    {
+     "name": "Canada",
+     "fill": "gold"
+    },
+    {
+     "name": "Peru",
+     "fill": "gold"
+    },
+    {
+     "name": "Mexico",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -70.65,
+      -33.45
+     ],
+     "label": "Chile",
+     "sub": "Biggest supplier of US copper imports",
+     "side": "right",
+     "at": "Chile"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -70.65,
+      -33.45
+     ],
+     "to": [
+      -95,
+      37
+     ]
+    },
+    {
+     "from": [
+      -106,
+      56
+     ],
+     "to": [
+      -95,
+      37
+     ]
+    },
+    {
+     "from": [
+      -77.0,
+      -12.0
+     ],
+     "to": [
+      -95,
+      37
+     ]
+    },
+    {
+     "from": [
+      -99.1,
+      19.4
+     ],
+     "to": [
+      -95,
+      37
+     ]
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "31 Dec 2026",
+    "headline": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+    "number": "57%",
+    "number_sub": "of the refined copper America used in 2025 was imported",
+    "label": "Chile, Canada, Peru, Mexico"
+   }
+  },
+  {
+   "at": "futures",
+   "cam": [
+    -92,
+    38,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.0,
+      40.7
+     ],
+     "label": "New York",
+     "sub": "Copper futures: best day since July 2025",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -112.07,
+      33.45
+     ],
+     "label": "Freeport-McMoRan",
+     "sub": "Shares up 12.5%",
+     "side": "right",
+     "at": "Miner"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "31 Dec 2026",
+    "headline": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+    "number": "+12.5%",
+    "number_sub": "Freeport-McMoRan shares",
+    "label": "US copper miner"
+   }
+  },
+  {
+   "at": "rate",
+   "cam": [
+    -98,
+    39,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "CNBC",
+    "date": "31 Dec 2026",
+    "headline": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+    "number": "30%",
+    "number_sub": "the tariff rate from 1 January 2028",
+    "label": "It doubles"
+   }
+  },
+  {
+   "at": "chain",
+   "cam": [
+    -38,
+    46,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.0,
+      40.7
+     ],
+     "label": "New York",
+     "sub": "Tariff paid",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "London",
+     "sub": "No tariff",
+     "side": "right",
+     "at": "London"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -0.13,
+      51.5
+     ],
+     "to": [
+      -74.0,
+      40.7
+     ]
+    }
+   ],
+   "view": "Copper should cost more in America than in London."
+  },
+  {
+   "at": "strategist",
+   "cam": [
+    -38,
+    46,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "blue"
+    }
+   ],
+   "view": "ING's strategist: it won't create more copper. It moves it.",
+   "view_label": "THE OTHER SIDE"
+  },
+  {
+   "at": "pulled",
+   "cam": [
+    -165,
+    36,
+    1.25
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    },
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      121.5,
+      31.2
+     ],
+     "label": "China",
+     "sub": "Could be left with less copper",
+     "side": "left",
+     "at": "China"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      121.5,
+      31.2
+     ],
+     "to": [
+      -118.2,
+      34.0
+     ]
+    }
+   ],
+   "view": "Less left for China could lift prices everywhere.",
+   "view_label": "THE CATCH"
+  },
+  {
+   "at": "wiring",
+   "cam": [
+    -40,
+    35,
+    1.15
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "view": "Wiring. Cars. Air conditioners. A rewire costs more.",
+   "view_label": "FOR YOU"
+  },
+  {
+   "at": "aim",
+   "cam": [
+    -98,
+    39,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "view": "New American smelters: analysts say decades.",
+   "view_label": "THE NUMBER"
+  },
+  {
+   "at": "bet",
+   "cam": [
+    -98,
+    39,
+    2.0
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "face": "Donald Trump",
+   "view": "Americans pay extra all year. No new smelter by 2028."
+  }
+ ],
+ "extra_headlines": [
+  "Trump shocks markets with scaled-back copper tariff, US prices plunge",
+  "Copper surges after Trump imposes new tariff"
+ ],
+ "figures_source": [
+  "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html (CNBC, 31 Dec 2026: 15% US tariff on refined copper imports from 1 Jan 2027, doubling to 30% from 1 Jan 2028; front-month US copper futures rose 10% to $6.031 a pound, best day since July 2025; Freeport-McMoRan rose 12.5%; White House says reliance on imported copper is a national security issue; US imported an estimated 57% of its refined copper consumption in 2025 (USGS); Chile is the largest source, then Canada, Peru and Mexico; the July 2025 tariffs of up to 50% on semi-finished products exempted refined copper and importers have brought in unusually large amounts for nearly two years; ING's Ewa Manthey says the tariffs 'won't create more copper' but redistribute supply, expects a higher US premium over London, and that it could leave less copper in China and support international prices; analysts say enough new US mining, smelting and refining would likely take decades)",
+  "https://www.bnnbloomberg.ca/investing/commodities/2025/07/30/trump-shocks-markets-with-scaled-back-copper-tariff-us-prices-plunge/ (BNN Bloomberg, 30 Jul 2025, headline 'Trump shocks markets with scaled-back copper tariff, US prices plunge': 50% tariff on copper pipes, tubes, other semi-finished products, cable and electrical components; cathodes and other refined and raw copper exempted; US Comex copper fell more than 17%; a phased duty on refined copper of 15% from 2027 and 30% from 2028 was left for a later decision; Chile is the top supplier of refined copper to the US)",
+  "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b (FT, 31 Dec 2026, headline and summary only: 'Copper surges after Trump imposes new tariff', 15% levy on refined metal imports due to take effect from January 1)"
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "copper cathodes",
+   "type": "thing",
+   "at": "copper"
+  },
+  {
+   "q": "copper pipes",
+   "type": "thing",
+   "at": "pipes"
+  },
+  {
+   "q": "copper cable coil",
+   "type": "thing",
+   "at": "cables"
+  },
+  {
+   "q": "White House",
+   "type": "gov",
+   "at": "White"
+  },
+  {
+   "q": "Chuquicamata copper mine Chile",
+   "type": "place",
+   "at": "Chile"
+  },
+  {
+   "q": "Freeport-McMoRan",
+   "type": "entity",
+   "at": "Miner"
+  },
+  {
+   "q": "London Metal Exchange",
+   "type": "entity",
+   "at": "London"
+  },
+  {
+   "q": "electrical wiring",
+   "type": "thing",
+   "at": "wiring"
+  },
+  {
+   "q": "copper smelter",
+   "type": "thing",
+   "at": "smelters"
+  }
+ ],
+ "punch": [
+  {
+   "at": "spared",
+   "text": "SPARED"
+  },
+  {
+   "at": "decades",
+   "text": "DECADES"
+  }
+ ],
+ "data": [
+  {
+   "at": "ten",
+   "kind": "stock",
+   "title": "US copper futures",
+   "items": [
+    {
+     "value": 10,
+     "display": "+10%"
+    }
+   ]
+  },
+  {
+   "at": "seventeen",
+   "kind": "stock",
+   "title": "US copper, July 2025",
+   "items": [
+    {
+     "value": -17,
+     "display": "-17%"
+    }
+   ]
+  },
+  {
+   "at": "fifteen",
+   "kind": "big",
+   "title": "Tariff on refined copper",
+   "items": [
+    {
+     "label": "from 1 January",
+     "display": "15%"
+    }
+   ]
+  },
+  {
+   "at": "thirty",
+   "kind": "big",
+   "title": "Tariff rate in 2028",
+   "items": [
+    {
+     "label": "double today's",
+     "display": "30%"
+    }
+   ]
+  }
+ ],
+ "yt_title": "Trump's copper tariff is live. It won't make more copper",
+ "caption": "Trump copper tariff: 15% on refined copper from 1 January, 30% in 2028. Prices jumped 10% and new smelters are decades away.",
+ "description": "Trump has put a 15% tariff on refined copper coming into America, and it doubles to 30% in 2028. US copper futures jumped 10% on the news, their best day since July 2025.\nThe idea is to get smelters built at home, but analysts reckon that takes decades, and until then somebody pays the extra.\nDoes a tariff like this bring the industry back, or just raise the price of a rewire?",
+ "hashtags": [
+  "trump",
+  "copper",
+  "tariffs",
+  "chile",
+  "commodities",
+  "tradewar",
+  "freeport",
+  "worldnews"
+ ]
+}
