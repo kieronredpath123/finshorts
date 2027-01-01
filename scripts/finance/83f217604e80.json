@@ -1,0 +1,447 @@
+{
+ "id": "83f217604e80",
+ "source": "CNBC",
+ "headline": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+ "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+ "format": "newsglobe",
+ "slot_date": "2027-01-01",
+ "slot": 20,
+ "title_card": "Did Kim Jong Un's North Korea really steal $7bn in crypto?",
+ "hook_type": "question",
+ "analysis_type": "scale",
+ "shape": "take_first",
+ "ending": "flip",
+ "script": "Did Kim Jong Un's hackers steal seven billion dollars? South Korea's spy agency says yes. But I think the number to worry about is much smaller. Start with the record. Last year was crypto's worst for theft. Trackers count more than nine billion dollars stolen. The year before, under three. One raid did most of it. In October, about six point three billion dollars left Binance, the biggest exchange. It reportedly began with one engineer's hacked laptop. The FBI blamed North Korean hackers. Seoul agrees, and puts the North's haul near seven billion. Pyongyang denies it. Kim's sister called the claim absurd rhetoric. Make that number physical. Seven billion in a year is about nineteen million dollars a day. The old record heist, at Bybit, was one and a half billion. This was more than four times that. Seoul says hacking is how the North gets round sanctions. Now your money. Binance said it would absorb the loss, not its users. It was big enough to do that. Honestly? I think that refund taught people the wrong lesson. Coins on an exchange are only as safe as its reserves. The fair pushback is that one freak heist bent the figures. Strip out the five biggest hacks, and theft still rose fifty-eight percent. The small ones are growing. And I doubt a small platform has Binance's reserves.",
+ "intro": {
+  "top": "Kim Jong Un",
+  "big": [
+   [
+    "$7BN",
+    "red"
+   ],
+   [
+    "CRYPTO",
+    "white"
+   ]
+  ],
+  "sub": "Seoul says North Korea stole a record haul",
+  "face": "Kim Jong Un",
+  "face_label": "Pyongyang denies it"
+ },
+ "beats": [
+  {
+   "cam": [
+    127,
+    39,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "face": "Kim Jong Un"
+  },
+  {
+   "at": "spy",
+   "cam": [
+    127.5,
+    38.2,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    },
+    {
+     "name": "South Korea",
+     "fill": "blue"
+    }
+   ],
+   "face": "Kim Jong Un",
+   "pins": [
+    {
+     "ll": [
+      126.98,
+      37.57
+     ],
+     "label": "Seoul",
+     "sub": "National Intelligence Service",
+     "side": "right"
+    }
+   ],
+   "card": {
+    "source": "Al Jazeera",
+    "date": "30 Dec 2026",
+    "headline": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+    "number": "$7bn",
+    "number_sub": "Seoul's estimate of North Korea's 2026 crypto haul",
+    "label": "South Korea's spy agency"
+   }
+  },
+  {
+   "at": "Start",
+   "cam": [
+    60,
+    30,
+    1.0
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "30 Dec 2026",
+    "headline": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+    "number": "$9.1bn",
+    "number_sub": "lost to crypto hacks in 2026, up from $2.7bn in 2025",
+    "label": "A record year"
+   }
+  },
+  {
+   "at": "raid",
+   "cam": [
+    60,
+    30,
+    1.0
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "30 Dec 2026",
+    "headline": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+    "number": "$6.3bn",
+    "number_sub": "taken from Binance in October",
+    "label": "One raid, most of the total"
+   }
+  },
+  {
+   "at": "FBI",
+   "cam": [
+    -80,
+    39,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "flag:us"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "FBI blames North Korean hackers",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "Al Jazeera",
+    "date": "1 Nov 2026",
+    "headline": "FBI blames North Korea for record $6.3bn crypto heist from Binance",
+    "logo": "Binance",
+    "label": "FBI: North Korean hackers"
+   }
+  },
+  {
+   "at": "Seoul",
+   "cam": [
+    127.5,
+    38.2,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    },
+    {
+     "name": "South Korea",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      126.98,
+      37.57
+     ],
+     "label": "Seoul",
+     "sub": "Puts the North's haul near $7bn",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "Pyongyang",
+   "cam": [
+    126.5,
+    39.5,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      125.75,
+      39.03
+     ],
+     "label": "Pyongyang",
+     "sub": "Denies the claim",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "Al Jazeera",
+    "date": "30 Dec 2026",
+    "headline": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+    "photo": "Kim Yo Jong",
+    "label": "Kim Yo Jong: \"absurd rhetoric\""
+   }
+  },
+  {
+   "at": "physical",
+   "cam": [
+    127,
+    39,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "face": "Kim Jong Un",
+   "view": "$7bn in a year is about $19m a day.",
+   "view_label": "THE NUMBER"
+  },
+  {
+   "at": "old",
+   "cam": [
+    90,
+    30,
+    1.1
+   ],
+   "view": "Old record, Bybit: $1.5bn. Binance: more than four times that.",
+   "view_label": "BEEN HERE BEFORE"
+  },
+  {
+   "at": "hacking",
+   "cam": [
+    127,
+    39,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "face": "Kim Jong Un",
+   "pins": [
+    {
+     "ll": [
+      125.75,
+      39.03
+     ],
+     "label": "North Korea",
+     "sub": "Seoul: hacking gets it round sanctions",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "absorb",
+   "cam": [
+    60,
+    30,
+    1.0
+   ],
+   "card": {
+    "source": "Al Jazeera",
+    "date": "1 Nov 2026",
+    "headline": "FBI blames North Korea for record $6.3bn crypto heist from Binance",
+    "logo": "Binance",
+    "label": "Binance: it absorbs the loss, not users"
+   }
+  },
+  {
+   "at": "Honestly",
+   "cam": [
+    60,
+    30,
+    1.0
+   ],
+   "view": "That refund taught people the wrong lesson."
+  },
+  {
+   "at": "Coins",
+   "cam": [
+    60,
+    30,
+    1.0
+   ],
+   "view": "Coins on an exchange are only as safe as its reserves.",
+   "view_label": "FOR YOU"
+  },
+  {
+   "at": "pushback",
+   "cam": [
+    100,
+    35,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "view": "Did one freak heist bend the figures?",
+   "view_label": "THE OTHER SIDE"
+  },
+  {
+   "at": "Strip",
+   "cam": [
+    100,
+    35,
+    1.3
+   ],
+   "areas": [
+    {
+     "name": "North Korea",
+     "fill": "red"
+    }
+   ],
+   "view": "Without the five biggest hacks, theft still rose 58%.",
+   "view_label": "THE CATCH"
+  }
+ ],
+ "extra_headlines": [
+  "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+  "FBI blames North Korea for record $6.3bn crypto heist from Binance"
+ ],
+ "figures_source": [
+  "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html (CNBC, 30 Dec 2026: DefiLlama counts $9.06bn in crypto hack losses in 2026 against $2.72bn in 2025; Chainalysis counts more than $10bn including personal wallets; about $6.3bn was stolen from Binance in late October, 65-70% of the year's losses; the FBI and TRM Labs attributed it to North Korea, which denied involvement; South Korea's National Intelligence Service estimated North Korea stole about $7bn from overseas crypto firms in 2026, Binance included; TRM: leaving out the five largest hacks of each year, theft reached $1.37bn by 7 Dec, up 58% on all of 2025)",
+  "https://aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says (Al Jazeera, 30 Dec 2026, headline 'North Korea stole record $7bn in crypto in 2026, Seoul spy agency says': NIS puts the haul at about $7bn, its highest ever; an initial investigation suggested a hacker got in through an engineer's compromised laptop; Binance said it would cover all losses; the previous record heist was the $1.5bn Bybit theft in 2025; NIS says hacking is a key way North Korea gets round sanctions and earns foreign currency; Pyongyang denies it, and Kim Yo Jong, sister of leader Kim Jong Un, called the claim 'absurd rhetoric')",
+  "https://aljazeera.com/news/2026/11/1/fbi-blames-north-korea-for-record-6-3bn-crypto-heist (Al Jazeera, 1 Nov 2026, headline 'FBI blames North Korea for record $6.3bn crypto heist from Binance': FBI statement blames 'malicious actors from North Korea'; Binance, which runs the world's largest crypto exchange, said it 'will absorb the financial impact of these stolen funds, not our users' and had replaced 90% of the stolen amount with company money)",
+  "Own maths: $7bn / 365 days = about $19m a day; $6.3bn / $1.5bn = 4.2 times the old record"
+ ],
+ "visuals": [
+  {
+   "q": "Kim Jong Un",
+   "type": "person",
+   "at": "Kim"
+  },
+  {
+   "q": "National Intelligence Service South Korea",
+   "type": "gov",
+   "at": "spy"
+  },
+  {
+   "q": "Binance",
+   "type": "entity",
+   "at": "Binance"
+  },
+  {
+   "q": "laptop computer",
+   "type": "thing",
+   "at": "laptop"
+  },
+  {
+   "q": "FBI headquarters",
+   "type": "gov",
+   "at": "FBI"
+  },
+  {
+   "q": "Pyongyang skyline",
+   "type": "place",
+   "at": "Pyongyang"
+  },
+  {
+   "q": "Kim Yo Jong",
+   "type": "person",
+   "at": "sister"
+  },
+  {
+   "q": "Bybit",
+   "type": "entity",
+   "at": "Bybit"
+  },
+  {
+   "q": "cryptocurrency coins",
+   "type": "thing",
+   "at": "Coins"
+  }
+ ],
+ "punch": [
+  {
+   "at": "denies",
+   "text": "DENIED"
+  },
+  {
+   "at": "wrong",
+   "text": "WRONG LESSON"
+  }
+ ],
+ "data": [
+  {
+   "at": "nine",
+   "kind": "big",
+   "title": "Crypto hack losses, 2026",
+   "items": [
+    {
+     "label": "a record",
+     "display": "$9.1bn"
+    }
+   ]
+  },
+  {
+   "at": "nineteen",
+   "kind": "big",
+   "title": "$7bn spread over a year",
+   "items": [
+    {
+     "label": "a day",
+     "display": "$19m"
+    }
+   ]
+  },
+  {
+   "at": "fifty-eight",
+   "kind": "big",
+   "title": "Theft without the five biggest hacks",
+   "items": [
+    {
+     "label": "on 2025",
+     "display": "+58%"
+    }
+   ]
+  }
+ ],
+ "yt_title": "Kim Jong Un's hackers blamed for a record $7bn crypto haul",
+ "caption": "North Korea crypto hack: Seoul says Kim Jong Un's hackers stole $7bn last year, most of it from Binance. Pyongyang denies it.",
+ "description": "South Korea's spy agency reckons North Korea took about $7bn in crypto last year, and $6.3bn of that came out of Binance in one raid. Pyongyang says it's nonsense.\nBinance covered its users. The smaller hacks are the ones still climbing, up 58% even without the big five.\nWould you leave coins on an exchange after a year like that?",
+ "hashtags": [
+  "kimjongun",
+  "northkorea",
+  "binance",
+  "crypto",
+  "hackers",
+  "bitcoin",
+  "cybercrime",
+  "worldnews"
+ ]
+}
