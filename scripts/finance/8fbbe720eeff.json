@@ -1,0 +1,694 @@
+{
+ "id": "8fbbe720eeff",
+ "source": "CNBC",
+ "headline": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+ "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+ "format": "newsglobe",
+ "slot_date": "2027-01-01",
+ "slot": 15,
+ "title_card": "Is Mohammed bin Salman's backup oil route still safe?",
+ "hook_type": "name_number",
+ "analysis_type": "history",
+ "shape": "one_thing",
+ "ending": "verdict",
+ "script": "Mohammed bin Salman's forces say they found twenty-six sea mines. And they were drifting on the detour his oil now depends on. Follow one barrel of Saudi oil. It starts in the east, beside the Gulf. Its usual exit is the Strait of Hormuz. But Iran has been attacking tankers there. December was the worst month yet. So the barrel turns west. A pipeline carries it across the desert to the Red Sea coast. Millions of barrels a day follow. Then it sails south, towards a narrow strait beside Yemen. On Thursday, the Saudi-led coalition said the Houthis had started laying drifting mines. Its spokesman called it maritime terrorism. An analyst at the security firm Ambrey doubts the main shipping lanes are mined. Past Houthi mines mostly affected local fishermen. This has happened before. In twenty twenty-three, Houthi attacks sent ships the long way round Africa. That added weeks. And in September, an attack briefly shut that desert pipeline. Oil went back above a hundred dollars. Here's where the barrel reaches you. Tanker owners don't need a hit. They need a doubt. Doubt means dearer insurance and slower ships. That lands in your petrol and your heating bill. Honestly? I think the claim matters more than the mines. A detour only works while people trust it. So no, the backup route isn't safe. It's a front line.",
+ "intro": {
+  "top": "Mohammed bin Salman",
+  "big": [
+   [
+    "26",
+    "red"
+   ],
+   [
+    "SEA MINES",
+    "white"
+   ]
+  ],
+  "sub": "On Saudi Arabia's backup oil route",
+  "face": "Mohammed bin Salman",
+  "face_label": "Saudi crown prince"
+ },
+ "beats": [
+  {
+   "cam": [
+    44,
+    22,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    }
+   ],
+   "face": "Mohammed bin Salman"
+  },
+  {
+   "at": "drifting",
+   "cam": [
+    41,
+    17,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "Yemen",
+     "fill": "red"
+    }
+   ],
+   "face": "Mohammed bin Salman",
+   "pins": [
+    {
+     "ll": [
+      41.5,
+      15.5
+     ],
+     "label": "Southern Red Sea",
+     "sub": "26 mines found, Saudi-led coalition says",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "31 Dec 2026",
+    "headline": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+    "number": "26",
+    "number_sub": "sea mines found and removed, coalition says",
+    "label": "Southern Red Sea"
+   }
+  },
+  {
+   "at": "Follow",
+   "cam": [
+    49,
+    26,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      49.67,
+      25.93
+     ],
+     "label": "One barrel of oil",
+     "sub": "Eastern Saudi Arabia, beside the Gulf",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "exit",
+   "cam": [
+    54,
+    26.5,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      49.67,
+      25.93
+     ],
+     "label": "The barrel",
+     "sub": "Eastern Saudi Arabia",
+     "side": "left"
+    },
+    {
+     "ll": [
+      56.4,
+      26.6
+     ],
+     "label": "Strait of Hormuz",
+     "sub": "Iran attacking tankers. December: worst month",
+     "side": "right"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      49.67,
+      25.93
+     ],
+     "to": [
+      56.4,
+      26.6
+     ]
+    }
+   ]
+  },
+  {
+   "at": "west",
+   "cam": [
+    44,
+    25,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      49.67,
+      25.93
+     ],
+     "label": "Oilfields",
+     "sub": "The east",
+     "side": "right"
+    },
+    {
+     "ll": [
+      38.06,
+      24.09
+     ],
+     "label": "Red Sea terminals",
+     "sub": "Saudi west coast",
+     "side": "left",
+     "at": "Red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      49.67,
+      25.93
+     ],
+     "to": [
+      38.06,
+      24.09
+     ]
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "31 Dec 2026",
+    "headline": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+    "number": "MILLIONS",
+    "number_sub": "of barrels a day sent west by pipeline",
+    "label": "East-West pipeline"
+   }
+  },
+  {
+   "at": "south",
+   "cam": [
+    42,
+    17,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "Yemen",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      38.06,
+      24.09
+     ],
+     "label": "Red Sea terminals",
+     "sub": "Saudi west coast",
+     "side": "left"
+    },
+    {
+     "ll": [
+      43.33,
+      12.58
+     ],
+     "label": "Bab el-Mandeb Strait",
+     "sub": "The narrow way out, beside Yemen",
+     "side": "right",
+     "at": "narrow"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      38.06,
+      24.09
+     ],
+     "to": [
+      43.33,
+      12.58
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Thursday",
+   "cam": [
+    42.5,
+    15,
+    4.6
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "Yemen",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      41.5,
+      15.5
+     ],
+     "label": "Southern Red Sea",
+     "sub": "Drifting mines, the coalition says",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "31 Dec 2026",
+    "headline": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+    "number": "26",
+    "number_sub": "mines removed so far",
+    "label": "Spokesman: \"maritime terrorism\""
+   }
+  },
+  {
+   "at": "analyst",
+   "cam": [
+    42.5,
+    15,
+    4.6
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "Yemen",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      43.33,
+      12.58
+     ],
+     "label": "Bab el-Mandeb Strait",
+     "sub": "Main lanes mined? An analyst doubts it",
+     "side": "right"
+    }
+   ],
+   "view": "An analyst doubts the main lanes are mined.",
+   "view_label": "THE OTHER SIDE"
+  },
+  {
+   "at": "before",
+   "cam": [
+    30,
+    0,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "Yemen",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      43.33,
+      12.58
+     ],
+     "label": "2023",
+     "sub": "Houthi attacks on ships begin",
+     "side": "right"
+    },
+    {
+     "ll": [
+      18.47,
+      -34.36
+     ],
+     "label": "Cape of Good Hope",
+     "sub": "The long way round: weeks longer",
+     "side": "right",
+     "at": "Africa"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      43.33,
+      12.58
+     ],
+     "to": [
+      18.47,
+      -34.36
+     ]
+    },
+    {
+     "from": [
+      18.47,
+      -34.36
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    }
+   ],
+   "view": "2023: ships went the long way round Africa.",
+   "view_label": "BEEN HERE BEFORE"
+  },
+  {
+   "at": "September",
+   "cam": [
+    44,
+    25,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      44,
+      25
+     ],
+     "label": "East-West pipeline",
+     "sub": "Attacked and shut for a time in September",
+     "side": "right"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      49.67,
+      25.93
+     ],
+     "to": [
+      38.06,
+      24.09
+     ]
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "31 Dec 2026",
+    "headline": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+    "number": "$100",
+    "number_sub": "oil went back above it after the September attack",
+    "label": "The pipeline has been hit before"
+   }
+  },
+  {
+   "at": "reaches",
+   "cam": [
+    25,
+    32,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "Yemen",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      38.06,
+      24.09
+     ],
+     "to": [
+      43.33,
+      12.58
+     ]
+    },
+    {
+     "from": [
+      38.06,
+      24.09
+     ],
+     "to": [
+      32.55,
+      29.97
+     ]
+    },
+    {
+     "from": [
+      32.55,
+      29.97
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    }
+   ],
+   "view": "Tanker owners don't need a hit. They need a doubt.",
+   "view_label": "THE CATCH"
+  },
+  {
+   "at": "insurance",
+   "cam": [
+    25,
+    32,
+    1.7
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "Yemen",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      38.06,
+      24.09
+     ],
+     "to": [
+      32.55,
+      29.97
+     ]
+    },
+    {
+     "from": [
+      32.55,
+      29.97
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    }
+   ],
+   "view": "Dearer insurance. Slower ships. Your petrol.",
+   "view_label": "FOR YOU"
+  },
+  {
+   "at": "Honestly",
+   "cam": [
+    42,
+    17,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "Yemen",
+     "fill": "red"
+    }
+   ],
+   "face": "Mohammed bin Salman",
+   "view": "The claim matters more than the mines.",
+   "view_label": "MY VIEW"
+  },
+  {
+   "at": "backup",
+   "cam": [
+    41,
+    17,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "Yemen",
+     "fill": "red"
+    }
+   ],
+   "face": "Mohammed bin Salman",
+   "arcs": [
+    {
+     "from": [
+      49.67,
+      25.93
+     ],
+     "to": [
+      38.06,
+      24.09
+     ]
+    },
+    {
+     "from": [
+      38.06,
+      24.09
+     ],
+     "to": [
+      43.33,
+      12.58
+     ]
+    }
+   ],
+   "view": "Not a safe backup. A front line.",
+   "view_label": "THE VERDICT"
+  }
+ ],
+ "figures_source": [
+  "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html (CNBC, 31 Dec 2026: Saudi-led coalition spokesman Maj Gen Turki al-Maliki says the Houthis have started deploying drifting naval mines in the southern Red Sea, 26 found and removed so far, 'maritime terrorism'; Saudi Arabia relies on the Red Sea as its alternative export route while Iran attacks tankers in the Strait of Hormuz; the East-West pipeline has redirected millions of barrels a day to Red Sea terminals; December was the worst month for attacks on commercial ships in Hormuz; in September an attack on the East-West pipeline forced a temporary closure that pushed oil back above $100 a barrel; Ambrey's Daniel Mueller says past Houthi mines mostly affected local fishermen and the Bab el-Mandeb Strait and main shipping lanes are unlikely to be mined)",
+  "https://www.thenationalnews.com/news/mena/2026/12/31/saudi-led-coalition-says-houthis-have-positioned-naval-mines-in-red-sea/ (The National, 31 Dec 2026: coalition said on Thursday that 26 mines were discovered and removed, placed along international routes; Houthis declared a naval blockade on Saudi Arabia in July; Houthi attacks on ships from November 2023 led shipping companies to divert around the Cape of Good Hope, adding weeks to journeys; the Red Sea is now a critical export route for Middle Eastern oil)"
+ ],
+ "visuals": [
+  {
+   "q": "Mohammed bin Salman",
+   "type": "person",
+   "at": "Mohammed"
+  },
+  {
+   "q": "naval mine",
+   "type": "thing",
+   "at": "mines"
+  },
+  {
+   "q": "oil barrel",
+   "type": "thing",
+   "at": "barrel"
+  },
+  {
+   "q": "Strait of Hormuz",
+   "type": "place",
+   "at": "Hormuz"
+  },
+  {
+   "q": "oil tanker ship",
+   "type": "thing",
+   "at": "tankers"
+  },
+  {
+   "q": "oil pipeline desert",
+   "type": "thing",
+   "at": "pipeline"
+  },
+  {
+   "q": "Red Sea",
+   "type": "place",
+   "at": "Red"
+  },
+  {
+   "q": "Cape of Good Hope",
+   "type": "place",
+   "at": "Africa"
+  },
+  {
+   "q": "petrol pump",
+   "type": "thing",
+   "at": "petrol"
+  }
+ ],
+ "punch": [
+  {
+   "at": "terrorism",
+   "text": "MARITIME TERRORISM"
+  },
+  {
+   "at": "doubt",
+   "text": "A DOUBT"
+  }
+ ],
+ "data": [
+  {
+   "at": "twenty-six",
+   "kind": "big",
+   "title": "Sea mines found, coalition says",
+   "items": [
+    {
+     "label": "southern Red Sea",
+     "display": "26"
+    }
+   ]
+  },
+  {
+   "at": "hundred",
+   "kind": "big",
+   "title": "Oil after the September pipeline attack",
+   "items": [
+    {
+     "label": "back above, per barrel",
+     "display": "$100"
+    }
+   ]
+  }
+ ],
+ "yt_title": "Saudi Arabia says its backup oil route has been mined",
+ "caption": "Houthi mines in the Red Sea: Saudi Arabia says it found 26 on the route its oil uses now Hormuz is under attack.",
+ "description": "The Saudi-led coalition says the Houthis have started laying drifting mines in the southern Red Sea, and that it has pulled out 26 so far. That's the route Saudi oil takes now that tankers are being attacked in Hormuz.\nOne security analyst doubts the main shipping lanes are mined, but tanker owners price the doubt either way.\nDo you think the Red Sea stays open for oil?",
+ "hashtags": [
+  "saudiarabia",
+  "houthis",
+  "redsea",
+  "oil",
+  "mbs",
+  "iran",
+  "hormuz",
+  "worldnews"
+ ]
+}
