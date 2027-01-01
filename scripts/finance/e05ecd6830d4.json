@@ -1,0 +1,572 @@
+{
+ "id": "e05ecd6830d4",
+ "source": "The Guardian",
+ "headline": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+ "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+ "format": "newsglobe",
+ "opener": "statement",
+ "title_card": "Zuckerberg's $14.3bn AI chief called humans stupid",
+ "hook_type": "name_number",
+ "analysis_type": "follow_money",
+ "shape": "timeline",
+ "ending": "prediction",
+ "script": "Mark Zuckerberg's fourteen billion dollar hire called humans stupid. Then he said who ends up with the money. June twenty twenty-five. Meta pays fourteen point three billion dollars for almost half of Scale AI. Its founder, Alexandr Wang, comes with the deal. He becomes Meta's chief AI officer. Last summer. A private retreat in Silicon Valley. Wang is talking to founders. Humans are so stupid, he says, adding a slur. He did say we, himself included. AI will build businesses better than people. Tech giants could become a siphon. One that slowly hollows out society and the economy. This Tuesday. The New York Times reports the recording. Wang apologises on X the same day. Totally dumb and wrong, he writes. He says he was asked to be provocative. The host agrees. Honestly? I think the apology covers the wrong sentence. The insult fades. The siphon doesn't. Follow the cash. If AI does the work, fewer wages get paid. The profit lands with whoever owns the AI. That means Meta's shareholders. Which is probably you. Meta sits in most pension and tracker funds. So your fund could win while your job gets cheaper. Factory machines did this two centuries ago. Owners got rich long before wages caught up. February the ninth. Zuckerberg faces Congress over AI. I think the first thing he hears is that recording.",
+ "intro": {
+  "top": "Mark Zuckerberg",
+  "big": [
+   [
+    "$14.3B",
+    "red"
+   ],
+   [
+    "AI CHIEF",
+    "white"
+   ]
+  ],
+  "sub": "called humans \"so stupid\"",
+  "face": "Mark Zuckerberg",
+  "face_label": "Meta boss"
+ },
+ "beats": [
+  {
+   "cam": [
+    -122.148,
+    37.485,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "face": "Mark Zuckerberg",
+   "flags": [
+    "us"
+   ]
+  },
+  {
+   "at": "called",
+   "cam": [
+    -122.148,
+    37.485,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.148,
+      37.485
+     ],
+     "label": "Meta",
+     "sub": "Menlo Park, California",
+     "side": "right"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "30 Dec 2026",
+    "headline": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+    "photo": "Alexandr Wang",
+    "label": "Alexandr Wang, Meta's chief AI officer"
+   }
+  },
+  {
+   "at": "June",
+   "cam": [
+    -122.27,
+    37.63,
+    8
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.4,
+      37.77
+     ],
+     "label": "Scale AI",
+     "sub": "San Francisco",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -122.148,
+      37.485
+     ],
+     "label": "Meta",
+     "sub": "Menlo Park",
+     "side": "right"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.148,
+      37.485
+     ],
+     "to": [
+      -122.4,
+      37.77
+     ]
+    }
+   ],
+   "card": {
+    "source": "RTÉ / Reuters",
+    "date": "13 Jun 2025",
+    "headline": "Meta poaches Scale AI CEO after taking stake in startup",
+    "number": "$14.3B",
+    "number_sub": "for 49% of Scale AI, June 2025",
+    "label": "Meta's second-biggest deal"
+   }
+  },
+  {
+   "at": "founder",
+   "cam": [
+    -122.27,
+    37.63,
+    8
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.4,
+      37.77
+     ],
+     "label": "Scale AI",
+     "sub": "Wang's start-up",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -122.148,
+      37.485
+     ],
+     "label": "Meta",
+     "sub": "Wang becomes chief AI officer",
+     "side": "right"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.4,
+      37.77
+     ],
+     "to": [
+      -122.148,
+      37.485
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Last",
+   "cam": [
+    -122.06,
+    37.39,
+    6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.06,
+      37.39
+     ],
+     "label": "Silicon Valley",
+     "sub": "Private retreat, summer 2026",
+     "side": "right"
+    }
+   ],
+   "card": {
+    "source": "NBC News",
+    "date": "30 Dec 2026",
+    "headline": "Meta's AI chief apologizes for using a slur and calling humans 'stupid'",
+    "photo": "Alexandr Wang",
+    "label": "Said to a room of founders"
+   }
+  },
+  {
+   "at": "Tech",
+   "cam": [
+    -100,
+    38,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "30 Dec 2026",
+    "headline": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+    "logo": "Meta",
+    "label": "His word for tech giants: a \"siphon\""
+   }
+  },
+  {
+   "at": "Tuesday",
+   "cam": [
+    -73.99,
+    40.756,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -73.99,
+      40.756
+     ],
+     "label": "The New York Times",
+     "sub": "Reported the recording, Tuesday 29 December",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "apologises",
+   "cam": [
+    -122.148,
+    37.485,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -122.148,
+      37.485
+     ],
+     "label": "Meta",
+     "sub": "Wang apologised on X the same day",
+     "side": "right"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -73.99,
+      40.756
+     ],
+     "to": [
+      -122.148,
+      37.485
+     ]
+    }
+   ],
+   "card": {
+    "source": "NBC News",
+    "date": "30 Dec 2026",
+    "headline": "Meta's AI chief apologizes for using a slur and calling humans 'stupid'",
+    "photo": "Alexandr Wang",
+    "label": "\"Totally dumb and wrong\""
+   }
+  },
+  {
+   "at": "Honestly",
+   "cam": [
+    -98,
+    38,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "view": "The apology covers the wrong sentence.",
+   "view_label": "MY VIEW"
+  },
+  {
+   "at": "Follow",
+   "cam": [
+    -98,
+    38,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "view": "AI does the work. Owners keep the profit.",
+   "view_label": "THE CATCH"
+  },
+  {
+   "at": "shareholders",
+   "cam": [
+    -122.148,
+    37.485,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "face": "Mark Zuckerberg",
+   "view": "Meta is in most pension funds. That's probably you.",
+   "view_label": "FOR YOU"
+  },
+  {
+   "at": "Factory",
+   "cam": [
+    -2.24,
+    53.48,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -2.24,
+      53.48
+     ],
+     "label": "Manchester",
+     "sub": "Heart of the first factory age",
+     "side": "right"
+    }
+   ],
+   "view": "Owners got rich first. Wages came later.",
+   "view_label": "BEEN HERE BEFORE"
+  },
+  {
+   "at": "February",
+   "cam": [
+    -77.009,
+    38.89,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Mark Zuckerberg",
+   "pins": [
+    {
+     "ll": [
+      -77.009,
+      38.89
+     ],
+     "label": "US Congress",
+     "sub": "AI hearing, 9 February",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -122.148,
+      37.485
+     ],
+     "to": [
+      -77.009,
+      38.89
+     ]
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "29 Dec 2026",
+    "headline": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+    "photo": "Mark Zuckerberg",
+    "label": "Called to testify on 9 February"
+   }
+  },
+  {
+   "at": "first",
+   "cam": [
+    -77.009,
+    38.89,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "face": "Mark Zuckerberg",
+   "arcs": [
+    {
+     "from": [
+      -122.148,
+      37.485
+     ],
+     "to": [
+      -77.009,
+      38.89
+     ]
+    }
+   ],
+   "view": "First thing he hears: that recording.",
+   "view_label": "MY VIEW"
+  }
+ ],
+ "extra_headlines": [
+  "Meta's AI chief apologizes for using a slur and calling humans 'stupid'",
+  "Meta poaches Scale AI CEO after taking stake in startup"
+ ],
+ "figures_source": [
+  "https://www.nbcnewyork.com/news/national-international/meta-ai-chief-apologizes-slur-calling-humans-stupid/6589905/ (NBC News, 30 Dec 2026, headline \"Meta's AI chief apologizes for using a slur and calling humans 'stupid'\": the New York Times reported the recording on Tuesday 29 Dec; Silicon Valley retreat last summer, hosted by Greenoaks, whose founder says he challenged Wang to be provocative; 'Humans are so stupid', 'We're such...'; AI 'definitely going to be better at building businesses than humans'; tech giants could become a 'siphon' that 'slowly hollowed out the entirety of human society and economy'; X apology 'totally dumb and wrong and that's on me'; Zuckerberg among tech leaders called to testify to Congress in February)",
+  "https://thewrap.com/industry-news/tech/meta-ai-chief-alexandr-wang-apologizes-for-calling-humans-slur-stupid-at-tech-retreat (TheWrap, 29 Dec 2026: Wang apologised on X on Tuesday; remarks made to a group of founders; he says he was asked to explore provocative scenarios)",
+  "https://www.rte.ie/news/business/2025/0613/1518252-meta-poaches-scale-ai-ceo-after-taking-stake-in-startup (RTÉ / Reuters, 13 Jun 2025, headline \"Meta poaches Scale AI CEO after taking stake in startup\": Meta takes 49% of Scale AI for $14.3 billion, its second-largest deal; Wang, then 28, joins Meta)",
+  "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei (the 9 February hearing date, as used in script 26b295a4abdc)"
+ ],
+ "visuals": [
+  {
+   "q": "Mark Zuckerberg",
+   "type": "person",
+   "at": "Mark"
+  },
+  {
+   "q": "Meta Platforms headquarters",
+   "type": "entity",
+   "at": "Meta"
+  },
+  {
+   "q": "Scale AI",
+   "type": "entity",
+   "at": "Scale"
+  },
+  {
+   "q": "Alexandr Wang",
+   "type": "person",
+   "at": "Alexandr"
+  },
+  {
+   "q": "Silicon Valley aerial",
+   "type": "place",
+   "at": "Silicon"
+  },
+  {
+   "q": "The New York Times Building",
+   "type": "entity",
+   "at": "Times"
+  },
+  {
+   "q": "pension statement",
+   "type": "thing",
+   "at": "pension"
+  },
+  {
+   "q": "factory robot arm",
+   "type": "thing",
+   "at": "Factory"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "Congress"
+  }
+ ],
+ "data": [
+  {
+   "at": "pays",
+   "kind": "big",
+   "title": "Meta's stake in Scale AI",
+   "items": [
+    {
+     "label": "for 49%, June 2025",
+     "display": "$14.3bn"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "siphon",
+   "text": "A SIPHON"
+  },
+  {
+   "at": "you",
+   "text": "PROBABLY YOU"
+  }
+ ],
+ "yt_title": "Zuckerberg's $14.3bn AI chief called humans stupid",
+ "caption": "Meta AI chief Alexandr Wang called humans stupid and said big tech could hollow out the economy. Meta paid $14.3bn to get him",
+ "description": "Alexandr Wang runs AI at Meta, and a recording from a private retreat has him calling humans stupid and saying tech giants could become a siphon on the whole economy.\nHe's said sorry for the wording. The siphon bit is what I'd ask about, because most pension funds own Meta.\nWould you rather own the AI or keep the wage?",
+ "hashtags": [
+  "markzuckerberg",
+  "meta",
+  "alexandrwang",
+  "ai",
+  "aijobs",
+  "tech",
+  "business"
+ ]
+}
