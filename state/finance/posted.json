@@ -8352,10 +8352,21 @@
         "tiktok"
       ],
       "request_id": "finance-83f217604e80-tiktok",
-      "status": "scheduled",
-      "results": [],
+      "status": "completed",
+      "results": [
+        {
+          "platform": "tiktok",
+          "success": true,
+          "platform_post_id": "7725935479173975329",
+          "post_url": "https://www.tiktok.com/@finshorts60/video/7725935479173975329",
+          "error_message": null,
+          "error_code": null,
+          "upload_at": "2027-01-01T20:16:17.092Z"
+        }
+      ],
       "send_at": "2027-01-01T20:15:00+00:00",
-      "tag": "tiktok-"
+      "tag": "tiktok-",
+      "checked_at": "2027-01-01T21:28:59+00:00"
     }
   },
   "b14e4fb7e481": {
@@ -8397,8 +8408,19 @@
       "tiktok"
     ],
     "request_id": "2c7b97adb56a4d99accd6b601ef2332c",
-    "status": "scheduled",
-    "results": [],
-    "send_at": "2027-01-01T17:22:00+00:00"
+    "status": "completed",
+    "results": [
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7725894910884203809",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7725894910884203809",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2027-01-01T17:39:15.255Z"
+      }
+    ],
+    "send_at": "2027-01-01T17:22:00+00:00",
+    "checked_at": "2027-01-01T21:28:59+00:00"
   }
 }
