@@ -1,0 +1,582 @@
+{
+ "id": "47de9aa4f1d5",
+ "source": "The Guardian",
+ "headline": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+ "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+ "format": "newsglobe",
+ "opener": "statement",
+ "title_card": "Xi's China wants the power to destroy runaway AI",
+ "hook_type": "contrarian",
+ "analysis_type": "ripple",
+ "shape": "take_first",
+ "ending": "flip",
+ "script": "Xi Jinping's China wants the power to destroy runaway AI. And I think the bill lands on American tech shares. New Year's Eve. Beijing publishes its first full AI law in draft. Eighty-one articles. If a model escapes human control, officials can shut it down. Or destroy it. Same if it causes casualties. Companies and their staff face fines. It is expected to pass this year. So why is that America's problem? Because of one excuse. The White House has rejected AI rules by pointing at China. Last month, Donald Trump met Xi at the G20. If they're going to do guardrails, Trump said, we're going to do guardrails. Beijing just drafted them. So here is the chain. China moves. The excuse dies. Hakeem Jeffries, the incoming House speaker, already wants advanced AI paused. On February the ninth, the AI bosses testify. Rules mean testing, paperwork and delays. That costs the AI giants money. And those giants are the biggest holdings in most pension trackers. Probably yours. Banks lived this after two thousand and eight. Safer. And less profitable for years. The best argument against me? A draft is not a law. And Trump has promised nothing. But one detail should worry you more. Under this draft, nobody outside checks the AI. Companies test their own safety. The power to destroy only arrives after something has gone wrong.",
+ "intro": {
+  "top": "Xi Jinping",
+  "big": [
+   [
+    "DESTROY",
+    "red"
+   ],
+   [
+    "RUNAWAY AI",
+    "white"
+   ]
+  ],
+  "sub": "China's first full AI law, in draft",
+  "face": "Xi Jinping",
+  "face_label": "China's leader"
+ },
+ "beats": [
+  {
+   "cam": [
+    105,
+    35,
+    2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "face": "Xi Jinping",
+   "flags": [
+    "cn"
+   ]
+  },
+  {
+   "at": "destroy",
+   "cam": [
+    116.4,
+    39.9,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Beijing",
+     "sub": "Draft AI law",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "1 Jan 2027",
+    "headline": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+    "photo": "Xi Jinping",
+    "label": "Power to destroy AI that escapes control"
+   }
+  },
+  {
+   "at": "bill",
+   "cam": [
+    -98,
+    38,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "cn",
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      116.4,
+      39.9
+     ],
+     "to": [
+      -77.037,
+      38.898
+     ]
+    }
+   ],
+   "view": "I think the bill lands on American tech shares.",
+   "view_label": "MY VIEW"
+  },
+  {
+   "at": "Eve",
+   "cam": [
+    116.4,
+    39.9,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Beijing",
+     "sub": "Draft published 31 December",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "1 Jan 2027",
+    "headline": "China calls on AI developers to ‘control extreme risks’",
+    "number": "81",
+    "number_sub": "articles in the draft law",
+    "label": "China's first comprehensive AI law"
+   }
+  },
+  {
+   "at": "escapes",
+   "cam": [
+    116.4,
+    39.9,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Shut down or destroy",
+     "sub": "If AI escapes control or causes casualties",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "fines",
+   "cam": [
+    105,
+    35,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Fines",
+     "sub": "For companies and their staff",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "excuse",
+   "cam": [
+    -77.037,
+    38.898,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.037,
+      38.898
+     ],
+     "label": "The White House",
+     "sub": "Rejected AI rules, pointing at China",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Donald",
+   "cam": [
+    -77.037,
+    38.898,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us",
+    "cn"
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "The Guardian",
+    "date": "1 Jan 2027",
+    "headline": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+    "photo": "Donald Trump",
+    "label": "Trump at the G20: \"we're going to do guardrails\""
+   }
+  },
+  {
+   "at": "chain",
+   "cam": [
+    -40,
+    45,
+    1.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "cn",
+    "us"
+   ],
+   "arcs": [
+    {
+     "from": [
+      116.4,
+      39.9
+     ],
+     "to": [
+      -77.037,
+      38.898
+     ]
+    }
+   ],
+   "view": "China moves. The excuse dies.",
+   "view_label": "THE CATCH"
+  },
+  {
+   "at": "Hakeem",
+   "cam": [
+    -77.009,
+    38.89,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.009,
+      38.89
+     ],
+     "label": "US Congress",
+     "sub": "Washington DC",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "1 Jan 2027",
+    "headline": "Hakeem Jeffries calls for pause of advanced AI models",
+    "photo": "Hakeem Jeffries",
+    "label": "Hakeem Jeffries, incoming House speaker"
+   }
+  },
+  {
+   "at": "February",
+   "cam": [
+    -77.009,
+    38.89,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.009,
+      38.89
+     ],
+     "label": "US Congress",
+     "sub": "AI hearing, 9 February",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "29 Dec 2026",
+    "headline": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+    "photo": "Sam Altman",
+    "label": "AI bosses called to testify on 9 February"
+   }
+  },
+  {
+   "at": "costs",
+   "cam": [
+    -98,
+    38,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "view": "Rules cost the AI giants. They top most pension trackers.",
+   "view_label": "FOR YOU"
+  },
+  {
+   "at": "Banks",
+   "cam": [
+    -74.009,
+    40.706,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.009,
+      40.706
+     ],
+     "label": "Wall Street",
+     "sub": "After 2008: safer, less profitable",
+     "side": "left"
+    }
+   ],
+   "view": "Banks lived this after 2008.",
+   "view_label": "BEEN HERE BEFORE"
+  },
+  {
+   "at": "against",
+   "cam": [
+    -98,
+    38,
+    2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "view": "A draft is not a law. Trump has promised nothing.",
+   "view_label": "THE OTHER SIDE"
+  },
+  {
+   "at": "detail",
+   "cam": [
+    116.4,
+    39.9,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Beijing",
+     "sub": "No independent safety testing",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "1 Jan 2027",
+    "headline": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+    "photo": "Xi Jinping",
+    "label": "Companies assess their own safeguards"
+   }
+  },
+  {
+   "at": "arrives",
+   "cam": [
+    105,
+    35,
+    2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "face": "Xi Jinping",
+   "view": "The power to destroy comes after the harm.",
+   "view_label": "THE VERDICT"
+  }
+ ],
+ "figures_source": [
+  "https://thenextweb.com/news/china-ai-law-draft-first-reading-key-ai (The Next Web, 28 Dec 2026: China's first national AI law, 81 articles, sent to the top legislature for a first reading; bills normally pass three readings, passage expected by end of 2027; Trump prefers industry self-regulation; Trump and Xi Jinping discussed AI guardrails at the G20 in December and announced no agreement)",
+  "https://ailookout.news/blog/china-ai-law-extreme-risk-safety-pact/ (AI Lookout, 1 Jan 2027, summarising the Guardian and Bloomberg: full 81-article text published on New Year's Eve; authority to shut down and destroy AI systems that escape human control or cause casualties; in major incidents officials can interrupt systems and cut off users; cash fines extending to individual staff; relies on companies' own assessment, no mandatory independent testing; likely to pass in 2027; Trump at the December G20: 'I want to find out now if they're going to do guardrails, we're going to do guardrails'; the White House previously rejected federal restrictions on the grounds that China wasn't doing so)",
+  "https://www.thebrief.news/en/standard/article/54026/china-proposes-draft-ai-law-with-powers-to-destroy-models-that-escape-control (The Brief, 1 Jan 2027, crediting the Guardian: draft published 31 Dec 2026; fines for companies and staff; no independent evaluation; expected to pass in 2027)",
+  "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38 (FT, 1 Jan 2027, headline \"Hakeem Jeffries calls for pause of advanced AI models\": incoming US House speaker; candidates.json e0d2425ce9ea)",
+  "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei (the 9 February AI hearing, as used in scripts 26b295a4abdc and e05ecd6830d4)"
+ ],
+ "visuals": [
+  {
+   "q": "Xi Jinping",
+   "type": "person",
+   "at": "Xi"
+  },
+  {
+   "q": "Great Hall of the People Beijing",
+   "type": "place",
+   "at": "Beijing"
+  },
+  {
+   "q": "server room",
+   "type": "thing",
+   "at": "model"
+  },
+  {
+   "q": "White House",
+   "type": "gov",
+   "at": "White"
+  },
+  {
+   "q": "Donald Trump official portrait",
+   "type": "person",
+   "at": "Donald"
+  },
+  {
+   "q": "United States Capitol",
+   "type": "gov",
+   "at": "House"
+  },
+  {
+   "q": "Hakeem Jeffries official portrait",
+   "type": "person",
+   "at": "Hakeem"
+  },
+  {
+   "q": "pension statement",
+   "type": "thing",
+   "at": "pension"
+  },
+  {
+   "q": "Wall Street sign New York",
+   "type": "place",
+   "at": "Banks"
+  }
+ ],
+ "data": [
+  {
+   "at": "Eighty-one",
+   "kind": "big",
+   "title": "China's draft AI law",
+   "items": [
+    {
+     "label": "articles",
+     "display": "81"
+    }
+   ]
+  }
+ ],
+ "punch": [
+  {
+   "at": "dies",
+   "text": "EXCUSE GONE"
+  },
+  {
+   "at": "wrong",
+   "text": "TOO LATE"
+  }
+ ],
+ "yt_title": "Xi's China wants the power to destroy runaway AI",
+ "caption": "China AI law: Xi Jinping's draft lets officials destroy AI that escapes control. Trump said if China does guardrails, so does America",
+ "description": "China has published its first full AI law in draft. 81 articles, and officials could shut down or destroy a model that escapes human control.\nTrump said at the G20 that if China does guardrails, America does too. That's a cost heading for the AI companies sitting at the top of most pension funds.\nDo you want AI rules if they knock your pension a bit?",
+ "hashtags": [
+  "xijinping",
+  "china",
+  "ai",
+  "aisafety",
+  "trump",
+  "tech",
+  "business"
+ ]
+}
