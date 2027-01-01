@@ -8221,7 +8221,7 @@
         "upload_at": "2026-12-31T19:39:34.371Z"
       }
     ],
-    "checked_at": "2027-01-01T07:45:52+00:00"
+    "checked_at": "2027-01-01T08:32:05+00:00"
   },
   "ba4bf42cb096": {
     "at": "2026-12-31T22:51:16+00:00",
@@ -8251,8 +8251,40 @@
       "youtube"
     ],
     "request_id": "8f1b3ee4bf504ebf96e02d05c934d67c",
-    "status": "scheduled",
-    "results": [],
-    "send_at": "2027-01-01T08:29:00+00:00"
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "qeDiYXO0-Mk",
+        "post_url": "https://www.youtube.com/watch?v=qeDiYXO0-Mk",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2027-01-01T08:29:04.425Z"
+      }
+    ],
+    "send_at": "2027-01-01T08:29:00+00:00",
+    "checked_at": "2027-01-01T08:32:05+00:00"
+  },
+  "8fbbe720eeff": {
+    "at": "2027-01-01T08:32:05+00:00",
+    "visibility": "public",
+    "platforms": [
+      "youtube"
+    ],
+    "request_id": "2f23c09be74b41df8dd065cf49a140c6",
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "w1UoX1z2F4A",
+        "post_url": "https://www.youtube.com/watch?v=w1UoX1z2F4A",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2027-01-01T08:32:00.752Z"
+      }
+    ],
+    "publish_at": "2027-01-01T15:07:00+00:00"
   }
 }
