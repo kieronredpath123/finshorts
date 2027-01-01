@@ -1,0 +1,679 @@
+{
+ "id": "f5be97df83c6",
+ "source": "FT",
+ "headline": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+ "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "title_card": "Who really pays Trump's 35% tariff on Canadian cars?",
+ "hook_type": "consequence",
+ "analysis_type": "follow_money",
+ "shape": "take_first",
+ "ending": "callback",
+ "script": "Donald Trump just raised his tax on Canadian cars. But I don't think Canada gets the bill. I think it lands on American driveways. On Thursday he signed the order. The tariff on Canadian cars goes from twenty-five percent to thirty-five. Core car parts get thirty-five too. The White House calls it an answer to Canada's own retaliation. Mark Carney, Canada's prime minister, called it entirely unjustified. He says it will raise costs for American families. Look at what Canada actually builds. The Toyota RAV4. The Honda CR-V. The Chrysler Pacifica. Those are some of America's top sellers. A tariff is paid by whoever imports the car. Then it reaches the sticker. So a Japanese badge, built in Ontario, gets dearer in Ohio. And parts are taxed too. So a car assembled in America isn't safe either. The case against me? It could have been worse. Trump threatened fifty percent in August. And the tax skips the American-made share of each car. It begins within a week of an official notice. Carney says Canada will not hesitate to respond. Remember twenty twenty-five. The first car tariffs arrived that spring. They never left. Hold a pension fund? Toyota, Honda and Chrysler's owner may be in it. Their costs are your returns. So Trump's tax on Canadian cars does have an address. It's an American driveway.",
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "35%",
+    "red"
+   ],
+   [
+    "CAR TARIFF",
+    "white"
+   ]
+  ],
+  "sub": "Canadian cars, up from 25%",
+  "face": "Donald Trump",
+  "face_label": "Signed Thursday"
+ },
+ "beats": [
+  {
+   "cam": [
+    -85,
+    45,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    },
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "face": "Donald Trump",
+   "flags": [
+    "us"
+   ]
+  },
+  {
+   "at": "driveways",
+   "cam": [
+    -92,
+    39,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    },
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "face": "Donald Trump",
+   "arcs": [
+    {
+     "from": [
+      -75.7,
+      45.42
+     ],
+     "to": [
+      -82.9,
+      40.0
+     ]
+    }
+   ],
+   "view": "Canada won't get the bill. American drivers will.",
+   "view_label": "MY VIEW"
+  },
+  {
+   "at": "Thursday",
+   "cam": [
+    -77.04,
+    38.9,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    },
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "White House",
+     "sub": "Order signed Thursday 31 December",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "31 Dec 2026",
+    "headline": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+    "photo": "Donald Trump",
+    "label": "Signed on Thursday"
+   }
+  },
+  {
+   "at": "twenty-five",
+   "cam": [
+    -77.04,
+    38.9,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    },
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "31 Dec 2026",
+    "headline": "Trump hikes Canada auto tariffs to 35%",
+    "number": "35%",
+    "number_sub": "tariff on Canadian cars, up from 25%",
+    "label": "Core car parts: 35% too"
+   }
+  },
+  {
+   "at": "answer",
+   "cam": [
+    -79.5,
+    42.8,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    },
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "Says Canada retaliated first",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -75.7,
+      45.42
+     ],
+     "label": "Ottawa",
+     "sub": "Canada's government",
+     "side": "right"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -75.7,
+      45.42
+     ]
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "1 Jan 2027",
+    "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "photo": "Donald Trump",
+    "label": "White House: a reply to Canada's tariffs"
+   }
+  },
+  {
+   "at": "Carney",
+   "cam": [
+    -75.7,
+    45.42,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    },
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "face": "Mark Carney",
+   "pins": [
+    {
+     "ll": [
+      -75.7,
+      45.42
+     ],
+     "label": "Mark Carney",
+     "sub": "Canada's prime minister, Ottawa",
+     "side": "right"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "1 Jan 2027",
+    "headline": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+    "photo": "Mark Carney",
+    "label": "\"Entirely unjustified\""
+   }
+  },
+  {
+   "at": "builds",
+   "cam": [
+    -81.2,
+    43.3,
+    7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    },
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -80.31,
+      43.36
+     ],
+     "label": "Toyota RAV4",
+     "sub": "Cambridge, Ontario",
+     "side": "right"
+    },
+    {
+     "ll": [
+      -79.87,
+      44.15
+     ],
+     "label": "Honda CR-V",
+     "sub": "Alliston, Ontario",
+     "side": "right",
+     "at": "Honda"
+    },
+    {
+     "ll": [
+      -83.03,
+      42.31
+     ],
+     "label": "Chrysler Pacifica",
+     "sub": "Windsor, Ontario",
+     "side": "left",
+     "at": "Chrysler"
+    }
+   ],
+   "card": {
+    "source": "The Guardian",
+    "date": "31 Dec 2026",
+    "headline": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+    "logo": "Toyota",
+    "label": "Built in Ontario, sold in America"
+   }
+  },
+  {
+   "at": "imports",
+   "cam": [
+    -81.2,
+    43.3,
+    7
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    },
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -80.31,
+      43.36
+     ],
+     "label": "Toyota RAV4",
+     "sub": "Cambridge, Ontario",
+     "side": "right"
+    },
+    {
+     "ll": [
+      -79.87,
+      44.15
+     ],
+     "label": "Honda CR-V",
+     "sub": "Alliston, Ontario",
+     "side": "right"
+    },
+    {
+     "ll": [
+      -83.03,
+      42.31
+     ],
+     "label": "Chrysler Pacifica",
+     "sub": "Windsor, Ontario",
+     "side": "left"
+    }
+   ],
+   "view": "The importer pays. Then the sticker does.",
+   "view_label": "THE CATCH"
+  },
+  {
+   "at": "Japanese",
+   "cam": [
+    -82,
+    41.8,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Canada",
+     "fill": "red"
+    },
+    {
+     "name": "Ohio",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -80.31,
+      43.36
+     ],
+     "label": "Built here",
+     "sub": "Ontario, Canada",
+     "side": "right"
+    },
+    {
+     "ll": [
+      -82.9,
+      40.0
+     ],
+     "label": "Sold here",
+     "sub": "Ohio, United States",
+     "side": "left",
+     "at": "Ohio"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -80.31,
+      43.36
+     ],
+     "to": [
+      -82.9,
+      40.0
+     ]
+    }
+   ],
+   "view": "Built in Ontario. Dearer in Ohio.",
+   "view_label": "FOR YOU"
+  },
+  {
+   "at": "worse",
+   "cam": [
+    -77.04,
+    38.9,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    },
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "face": "Donald Trump",
+   "card": {
+    "source": "The Guardian",
+    "date": "31 Dec 2026",
+    "headline": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+    "number": "50%",
+    "number_sub": "the tariff Trump threatened in August",
+    "label": "He stopped at 35%"
+   }
+  },
+  {
+   "at": "skips",
+   "cam": [
+    -79.5,
+    42.8,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    },
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -80.31,
+      43.36
+     ],
+     "to": [
+      -82.9,
+      40.0
+     ]
+    }
+   ],
+   "view": "The American-made share of each car is spared.",
+   "view_label": "THE OTHER SIDE"
+  },
+  {
+   "at": "begins",
+   "cam": [
+    -75.7,
+    45.42,
+    4
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    },
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "face": "Mark Carney",
+   "pins": [
+    {
+     "ll": [
+      -75.7,
+      45.42
+     ],
+     "label": "Ottawa",
+     "sub": "Says it will not hesitate to respond",
+     "side": "right"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "1 Jan 2027",
+    "headline": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+    "photo": "Mark Carney",
+    "label": "Starts within a week of an official notice"
+   }
+  },
+  {
+   "at": "Remember",
+   "cam": [
+    -92,
+    39,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    },
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "view": "The 2025 car tariffs never left.",
+   "view_label": "BEEN HERE BEFORE"
+  },
+  {
+   "at": "pension",
+   "cam": [
+    -92,
+    39,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    },
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "view": "Their costs are your returns.",
+   "view_label": "FOR YOU"
+  },
+  {
+   "at": "address",
+   "cam": [
+    -85,
+    45,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    },
+    {
+     "name": "Canada",
+     "fill": "red"
+    }
+   ],
+   "face": "Donald Trump",
+   "arcs": [
+    {
+     "from": [
+      -75.7,
+      45.42
+     ],
+     "to": [
+      -82.9,
+      40.0
+     ]
+    }
+   ],
+   "view": "The bill's address: an American driveway.",
+   "view_label": "THE VERDICT"
+  }
+ ],
+ "figures_source": [
+  "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html (CNBC, 31 Dec 2026: Trump signed a proclamation on Thursday raising tariffs on Canadian passenger vehicles to 35% from 25%; below the 50% he had threatened; takes effect no more than a week after a Federal Register notice; first 25% car tariffs took effect in spring 2025; Carney: 'entirely unjustified', 'will disrupt supply chains, increase costs')",
+  "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa (Fox Business, 31 Dec 2026: 35% on core auto parts too; White House says it answers Canada's retaliatory tariffs on the US auto sector; applies only to the non-US content of cars that qualify under the trade deal; 50% was threatened in August; Canadian plants build the Toyota RAV4, Honda CR-V and Chrysler Pacifica, top sellers in the US; Carney says it hurts US manufacturers, workers and families and Canada 'will not hesitate to take appropriate actions')"
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump",
+   "type": "gov",
+   "at": "Donald"
+  },
+  {
+   "q": "White House",
+   "type": "gov",
+   "at": "White"
+  },
+  {
+   "q": "Mark Carney",
+   "type": "person",
+   "at": "Carney"
+  },
+  {
+   "q": "Toyota",
+   "type": "entity",
+   "at": "Toyota"
+  },
+  {
+   "q": "Honda",
+   "type": "entity",
+   "at": "Honda"
+  },
+  {
+   "q": "Chrysler",
+   "type": "entity",
+   "at": "Chrysler"
+  },
+  {
+   "q": "car dealership forecourt",
+   "type": "thing",
+   "at": "sticker"
+  },
+  {
+   "q": "car assembly line",
+   "type": "thing",
+   "at": "assembled"
+  }
+ ],
+ "punch": [
+  {
+   "at": "unjustified",
+   "text": "UNJUSTIFIED"
+  },
+  {
+   "at": "fifty",
+   "text": "50% THREATENED"
+  }
+ ],
+ "data": [
+  {
+   "at": "thirty-five",
+   "kind": "compare",
+   "title": "US tariff on Canadian cars",
+   "items": [
+    {
+     "label": "Before",
+     "value": 25,
+     "display": "25%"
+    },
+    {
+     "label": "Now",
+     "value": 35,
+     "display": "35%"
+    }
+   ]
+  },
+  {
+   "at": "August",
+   "kind": "big",
+   "title": "Tariff Trump threatened in August",
+   "items": [
+    {
+     "label": "he stopped at 35%",
+     "display": "50%"
+    }
+   ]
+  }
+ ],
+ "yt_title": "Trump's 35% tariff on Canadian cars: who really pays?",
+ "caption": "Trump Canada car tariff goes to 35%. Carney calls it unjustified, but look at which cars Canada builds and who ends up paying.",
+ "description": "Trump has signed an order lifting the tariff on Canadian cars and parts from 25% to 35%. Mark Carney calls it entirely unjustified and says Canada will respond.\nThe catch is what Canada builds: the RAV4, the CR-V and the Pacifica, some of America's best sellers. It could have been 50%, and it hasn't started yet.\nDoes a tariff like this bring car jobs back, or just raise the price?",
+ "hashtags": [
+  "trump",
+  "tariffs",
+  "canada",
+  "markcarney",
+  "cars",
+  "tradewar",
+  "toyota",
+  "business"
+ ]
+}
