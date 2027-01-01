@@ -1,0 +1,557 @@
+{
+ "id": "b14e4fb7e481",
+ "source": "FT",
+ "headline": "Energy bills forecast to drop by just 1% in spring after big rise in January",
+ "url": "https://www.ft.com/content/66437e5a-4221-4de6-90e6-cfa28ef09c80?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "title_card": "Does Burnham's £100 cover your 26% energy bill rise?",
+ "hook_type": "you",
+ "analysis_type": "myth",
+ "shape": "clues",
+ "ending": "verdict",
+ "script": "Andy Burnham pledged to cut your living costs. On New Year's Day, Britain's energy price cap jumped twenty-six percent. Three clues explain why, and none looks like a gas bill. Clue one. A war in the Gulf. The Iran war disrupted oil and gas shipments. Wholesale prices climbed, and the regulator Ofgem passed them on. Clue two. A tax on banks. The government is sending a hundred pounds to twenty million homes in England. A higher bank tax pays for it. Payments start on the fourth of January. Clue three. Pylons. The forecaster Cornwall Insight expects wholesale costs to ease by spring. But it says upgrading the grid swallows that saving. So April's forecast cut is eighteen pounds. Less than one percent. That keeps bills near their highest since twenty twenty-three. What joins them? Your direct debit. Most people will assume the hundred pounds covers the rise. It doesn't. Do the sum. After April, a typical home pays two thousand one hundred and forty-eight pounds a year. Add back the eighteen. A twenty-six percent jump to that level means roughly four hundred and fifty pounds more. The payment covers under a quarter. Honestly? I think this is the new normal, not a spike. Wars end. Pylon bills don't. So does Burnham's hundred pounds cover it? No. It covers about one pound in every four.",
+ "intro": {
+  "top": "Andy Burnham",
+  "big": [
+   [
+    "+26%",
+    "red"
+   ],
+   [
+    "ENERGY BILLS",
+    "white"
+   ]
+  ],
+  "sub": "Britain's price cap from 1 January",
+  "face": "Andy Burnham",
+  "face_label": "Pledged to cut living costs"
+ },
+ "beats": [
+  {
+   "cam": [
+    -2,
+    54,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "face": "Andy Burnham",
+   "flags": [
+    "uk"
+   ]
+  },
+  {
+   "at": "Year's",
+   "cam": [
+    -2,
+    54,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "face": "Andy Burnham",
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "Energy price cap",
+     "sub": "Up 26% from 1 January",
+     "side": "right"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "31 Dec 2026",
+    "headline": "Energy bills forecast to drop by just 1% in spring after big rise in January",
+    "number": "+26%",
+    "number_sub": "rise in the energy price cap, 1 January",
+    "label": "England, Scotland and Wales"
+   }
+  },
+  {
+   "at": "one",
+   "cam": [
+    54,
+    27,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.4,
+      26.6
+     ],
+     "label": "Clue 1: a war in the Gulf",
+     "sub": "Strait of Hormuz: oil and gas shipments disrupted",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "Wholesale",
+   "cam": [
+    25,
+    42,
+    1.8
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United Kingdom",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "Ofgem",
+     "sub": "Sets the price cap every three months",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      56.4,
+      26.6
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "1 Jan 2027",
+    "headline": "Four things to consider as energy prices soar",
+    "number": "+26%",
+    "number_sub": "higher wholesale prices caused by the Iran war",
+    "label": "Ofgem's January price cap"
+   }
+  },
+  {
+   "at": "two",
+   "cam": [
+    -1.5,
+    52.6,
+    4.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -0.09,
+      51.51
+     ],
+     "label": "Clue 2: a tax on banks",
+     "sub": "City of London",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "at": "sending",
+   "cam": [
+    -1.5,
+    52.6,
+    4.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -1.5,
+      52.9
+     ],
+     "label": "England",
+     "sub": "20 million homes, council tax bands A to D",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "1 Jan 2027",
+    "headline": "Could you be entitled to a £100 energy payment?",
+    "number": "£100",
+    "number_sub": "to 20 million households in England",
+    "label": "Paid for by a higher bank tax"
+   }
+  },
+  {
+   "at": "Payments",
+   "cam": [
+    -1.5,
+    52.6,
+    4.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -1.5,
+      52.9
+     ],
+     "label": "England",
+     "sub": "Payments start 4 January",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "1 Jan 2027",
+    "headline": "Could you be entitled to a £100 energy payment?",
+    "number": "4 JAN",
+    "number_sub": "payments start in England",
+    "label": "£100 energy payment"
+   }
+  },
+  {
+   "at": "three",
+   "cam": [
+    -3,
+    55,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -3.2,
+      57.8
+     ],
+     "label": "Clue 3: pylons",
+     "sub": "Wind power, carried across the country",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -0.13,
+      51.5
+     ],
+     "label": "Homes",
+     "sub": "Power has to be carried to them",
+     "side": "right",
+     "at": "grid"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -3.2,
+      57.8
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    }
+   ]
+  },
+  {
+   "at": "April's",
+   "cam": [
+    -3,
+    55,
+    3.8
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "arcs": [
+    {
+     "from": [
+      -3.2,
+      57.8
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "31 Dec 2026",
+    "headline": "Household energy bills forecast to fall in spring - but by just 1%",
+    "number": "-£18",
+    "number_sub": "forecast cut in April, less than 1%",
+    "label": "Cornwall Insight forecast"
+   }
+  },
+  {
+   "at": "joins",
+   "cam": [
+    -2,
+    54,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "Most people will assume the £100 covers the rise. It doesn't.",
+   "view_label": "THE CATCH"
+  },
+  {
+   "at": "typical",
+   "cam": [
+    -2,
+    54,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "31 Dec 2026",
+    "headline": "Household energy bills forecast to fall in spring - but by just 1%",
+    "number": "£2,148",
+    "number_sub": "a year for a typical home after April's cut",
+    "label": "Add back £18: about £2,166 now"
+   }
+  },
+  {
+   "at": "jump",
+   "cam": [
+    -2,
+    54,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "view": "About £450 more a year. The £100 covers under a quarter.",
+   "view_label": "FOR YOU"
+  },
+  {
+   "at": "Honestly",
+   "cam": [
+    -2,
+    54,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "face": "Andy Burnham",
+   "view": "This is the new normal, not a spike.",
+   "view_label": "MY VIEW"
+  },
+  {
+   "at": "does",
+   "cam": [
+    -2,
+    54,
+    3.4
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "uk"
+   ],
+   "face": "Andy Burnham",
+   "view": "No. £100 covers about £1 in every £4 of the rise.",
+   "view_label": "THE VERDICT"
+  }
+ ],
+ "figures_source": [
+  "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo (BBC, 31 Dec 2026: from Friday 1 January energy costs rise 26% for millions in England, Scotland and Wales under Ofgem's price cap; Cornwall Insight predicts bills fall by less than 1%, or £18, in April, leaving a typical home paying £2,148 a year, close to the highest level since 2023; rises were spurred by the Iran war, which disrupted oil and gas shipments; the wholesale part of a typical bill is forecast to be about £130 lower in spring but that saving goes to the rising cost of running and upgrading the energy network; £100 payment to 20 million households in England in council tax bands A to D. Our maths: £2,148 + £18 = about £2,166 now; £2,166 / 1.26 = about £1,719 before, so the rise is roughly £450 a year, and £100 is under a quarter of it)",
+  "https://www.bbc.co.uk/news/articles/c35yn8x748e9o (BBC, 1 Jan 2027: a typical energy bill rose by 26% from the start of January; councils asked to make the £100 payments from 4 January; the chancellor said the money comes from a tax rise on banks, the surcharge on banks' corporation tax rising from 3% to 6%)",
+  "https://www.bbc.co.uk/news/articles/crm4rygl4m3o (BBC, 1 Jan 2027: bills up 26% under Ofgem's January price cap owing to higher wholesale prices caused by the Iran war; the cap runs until the end of March)"
+ ],
+ "visuals": [
+  {
+   "q": "Andy Burnham",
+   "type": "person",
+   "at": "Andy"
+  },
+  {
+   "q": "gas hob flame",
+   "type": "thing",
+   "at": "gas"
+  },
+  {
+   "q": "Strait of Hormuz",
+   "type": "place",
+   "at": "Gulf"
+  },
+  {
+   "q": "Ofgem",
+   "type": "entity",
+   "at": "Ofgem"
+  },
+  {
+   "q": "City of London skyline",
+   "type": "place",
+   "at": "banks"
+  },
+  {
+   "q": "electricity pylon",
+   "type": "thing",
+   "at": "Pylons"
+  },
+  {
+   "q": "wind turbines",
+   "type": "thing",
+   "at": "grid"
+  },
+  {
+   "q": "smart meter",
+   "type": "thing",
+   "at": "debit"
+  },
+  {
+   "q": "pound coins",
+   "type": "thing",
+   "at": "quarter"
+  }
+ ],
+ "punch": [
+  {
+   "at": "Pylons",
+   "text": "PYLONS"
+  },
+  {
+   "at": "doesn't",
+   "text": "IT DOESN'T"
+  }
+ ],
+ "data": [
+  {
+   "at": "twenty-six",
+   "kind": "big",
+   "title": "Energy price cap, 1 January",
+   "items": [
+    {
+     "label": "rise",
+     "display": "+26%"
+    }
+   ]
+  },
+  {
+   "at": "four",
+   "kind": "compare",
+   "title": "The rise vs the payment, a year",
+   "items": [
+    {
+     "label": "Bill rise (approx)",
+     "value": 450,
+     "display": "£450"
+    },
+    {
+     "label": "Payment",
+     "value": 100,
+     "display": "£100"
+    }
+   ]
+  }
+ ],
+ "yt_title": "Burnham's £100 vs your 26% energy bill rise",
+ "caption": "UK energy bills went up 26% today. The £100 energy payment covers about a quarter of the rise, and April's cut is forecast at £18.",
+ "description": "Britain's energy price cap went up 26% on New Year's Day, and the government's £100 payment starts going out on 4 January.\nI did the sum from the forecasters' own numbers and the rise is roughly £450 a year for a typical home, so the payment covers about a quarter.\nIs £100 enough, or would you rather they cut the fixed costs on the bill?",
+ "hashtags": [
+  "energybills",
+  "andyburnham",
+  "ofgem",
+  "costofliving",
+  "pricecap",
+  "uknews",
+  "iran",
+  "breakingnews"
+ ]
+}
