@@ -88,19 +88,6 @@ blocking our 18:00 and 20:00 videos. So the 15:00, 18:00 and 20:00 videos are ma
 - To replace a morning video: its YouTube copy is already on the channel as private, so it has to be deleted in YouTube Studio;
   `cancel_job` only stops the TikTok.
 
-## Own-voice video (daily, 20:00 slot; Kieron, 30 Dec 2026)
-Kieron reads one script a day himself, because both platforms want proof that a person makes the videos
-(SCRIPT_GUIDE.md "Payout rules"). 20:00 goes to YouTube and TikTok.
-1. Afternoon: write the 20:00 script as usual, plus `"slot_date": "<today>"` and `"slot": 20`. Check it, but
-   **don't push it**: send Kieron the words to read and wait. Write numbers and names the way they're said.
-2. He records it on his phone and sends the file. If he changed the wording or added his own view, edit `script` (and
-   any `at` words) to what he said: his words win. Keep it to the facts; ask him if he said something the sources don't.
-3. `pip install -r requirements.txt -r requirements-voice.txt`, then `python run.py voice <file> <script>`. It cleans
-   the sound, cuts stumbles and retakes, and writes `voice/<id>.mp3` and `voice/<id>.json`. Read what it HEARD.
-4. Run the check again, commit the script and both voice files together, and push before 19:15 London. It is booked for
-   20:00 however early it is pushed, and the 19:17 run then skips the slot. The original recording never goes in the repo.
-5. No recording by 19:15: push nothing. The 19:17 run fills 20:00 with an AI-voice video. Never imitate or clone his voice.
-
 ## Weekly review procedure (Mondays)
 1. `git pull` on main. Read `reports/finance/latest.md`, `state/finance/analytics/insights.json`,
    the previous file in `reports/finance/weekly/`, and the last 7 days of `scripts/finance/`.

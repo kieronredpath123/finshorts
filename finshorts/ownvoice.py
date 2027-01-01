@@ -1,4 +1,4 @@
-"""Kieron's own voice on a video (30 Dec 2026: he reads one script a day into his phone).
+"""A real recording on a video instead of the AI voice. NOT IN USE: Kieron decided on 30 Dec 2026 not to record.
 
 `python run.py voice <recording> <script.json>` cleans the recording, finds where each script word is spoken, cuts
 stumbles and retakes, and writes voice/<id>.mp3 + voice/<id>.json. Commit both with the script and the renderer uses
