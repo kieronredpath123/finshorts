@@ -8430,8 +8430,19 @@
       "tiktok"
     ],
     "request_id": "e11a6a7d2d5b488192e77bd427443eae",
-    "status": "scheduled",
-    "results": [],
-    "send_at": "2027-01-01T22:53:00+00:00"
+    "status": "completed",
+    "results": [
+      {
+        "platform": "tiktok",
+        "success": true,
+        "platform_post_id": "7725976117353499937",
+        "post_url": "https://www.tiktok.com/@finshorts60/video/7725976117353499937",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2027-01-01T22:54:24.904Z"
+      }
+    ],
+    "send_at": "2027-01-01T22:53:00+00:00",
+    "checked_at": "2027-01-02T02:14:09+00:00"
   }
 }
