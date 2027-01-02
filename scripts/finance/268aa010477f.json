@@ -1,0 +1,613 @@
+{
+ "id": "268aa010477f",
+ "source": "FT",
+ "headline": "Chinese court declares Evergrande onshore unit bankrupt",
+ "url": "https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1",
+ "format": "newsglobe",
+ "slot_date": "2027-01-02",
+ "slot": 20,
+ "title_card": "Why did Xi Jinping's China let Evergrande go bankrupt?",
+ "hook_type": "question",
+ "analysis_type": "follow_money",
+ "shape": "take_first",
+ "ending": "verdict",
+ "script": "Why did Xi Jinping's China let Evergrande die? I think because that was always the plan. On Thursday, a court in Guangzhou declared Evergrande's main Chinese unit bankrupt. Nobody filed to save it. Creditors claim about one point two trillion yuan. That is roughly a hundred and seventy-one billion dollars. The unit's cash? Three hundred and eighty million yuan. One yuan in the till for every three thousand owed. Here is why I say planned. Xi's line was that houses are for living in, not speculation. In twenty twenty, Beijing capped what developers could borrow. Evergrande defaulted the next year. Its founder got life in prison last August. Lehman Brothers, two thousand and eight. America let it fall over one weekend, and credit markets froze. China took five years, so the shock leaked out slowly. So who eats the loss? I'd guess buyers of unfinished flats get looked after first. Chinese banks next. Foreign bondholders come last, and recoveries look thin. The case against me? Slow is not painless. China's new home prices have fallen for over three and a half years. Families with their savings in bricks stop spending. For you, that means cheaper Chinese goods, and weaker growth behind your pension. Still, a rescue would have taught every developer to borrow again. So Xi's China let Evergrande die on purpose, because a lesson needs a failure.",
+ "intro": {
+  "top": "Xi Jinping's China",
+  "big": [
+   [
+    "EVERGRANDE",
+    "white"
+   ],
+   [
+    "BANKRUPT",
+    "red"
+   ]
+  ],
+  "sub": "Why nobody saved it",
+  "face": "Xi Jinping",
+  "face_label": "China's leader"
+ },
+ "beats": [
+  {
+   "cam": [
+    105,
+    35,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "face": "Xi Jinping",
+   "flags": [
+    "cn"
+   ]
+  },
+  {
+   "at": "plan",
+   "cam": [
+    116.4,
+    39.9,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "face": "Xi Jinping",
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Beijing",
+     "sub": "Where the property rules are set",
+     "side": "left"
+    }
+   ],
+   "view": "I think that was always the plan.",
+   "view_label": "MY VIEW"
+  },
+  {
+   "at": "Thursday",
+   "cam": [
+    113.26,
+    23.13,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      113.26,
+      23.13
+     ],
+     "label": "Guangzhou",
+     "sub": "Intermediate People's Court, 31 Dec",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "1 Jan 2027",
+    "headline": "Chinese court declares Evergrande onshore unit bankrupt",
+    "number": "BANKRUPT",
+    "number_sub": "Evergrande's main mainland unit",
+    "label": "Declared on Thursday"
+   }
+  },
+  {
+   "at": "Nobody",
+   "cam": [
+    113.26,
+    23.13,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      113.26,
+      23.13
+     ],
+     "label": "Guangzhou",
+     "sub": "No restructuring or settlement filed",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "1 Jan 2027",
+    "headline": "Chinese court declares Evergrande onshore unit bankrupt",
+    "number": "NO RESCUE",
+    "number_sub": "nobody applied to restructure or settle",
+    "label": "The court's finding"
+   }
+  },
+  {
+   "at": "Creditors",
+   "cam": [
+    113.26,
+    23.13,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      113.26,
+      23.13
+     ],
+     "label": "Hengda Real Estate",
+     "sub": "Evergrande's main mainland unit",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "WRE News",
+    "date": "1 Jan 2027",
+    "headline": "Chinese Court Declares Evergrande’s Main Property Unit Hengda Bankrupt With Creditor Claims of 1.2 Trillion Yuan",
+    "number": "¥1.2tn",
+    "number_sub": "claimed by creditors, about $171bn",
+    "label": "What it owes"
+   }
+  },
+  {
+   "at": "cash",
+   "cam": [
+    113.26,
+    23.13,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      113.26,
+      23.13
+     ],
+     "label": "Hengda Real Estate",
+     "sub": "Evergrande's main mainland unit",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "WRE News",
+    "date": "1 Jan 2027",
+    "headline": "Chinese Court Declares Evergrande’s Main Property Unit Hengda Bankrupt With Creditor Claims of 1.2 Trillion Yuan",
+    "number": "¥380m",
+    "number_sub": "cash and bank deposits",
+    "label": "What it has"
+   }
+  },
+  {
+   "at": "till",
+   "cam": [
+    113.26,
+    23.13,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "view": "1 yuan in the till for every 3,000 owed.",
+   "view_label": "THE NUMBER"
+  },
+  {
+   "at": "houses",
+   "cam": [
+    116.4,
+    39.9,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "face": "Xi Jinping",
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      116.4,
+      39.9
+     ],
+     "label": "Beijing, 2020",
+     "sub": "Caps on what developers could borrow",
+     "side": "left"
+    },
+    {
+     "ll": [
+      113.26,
+      23.13
+     ],
+     "label": "Evergrande, 2021",
+     "sub": "Defaulted",
+     "side": "left",
+     "at": "defaulted"
+    }
+   ],
+   "view": "First the borrowing caps. Then the default.",
+   "view_label": "THE CATCH"
+  },
+  {
+   "at": "founder",
+   "cam": [
+    114.06,
+    22.54,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "pins": [
+    {
+     "ll": [
+      114.06,
+      22.54
+     ],
+     "label": "Shenzhen court",
+     "sub": "Founder Hui Ka Yan: life in prison, Aug 2026",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "Lehman",
+   "cam": [
+    -74,
+    40.7,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.0,
+      40.71
+     ],
+     "label": "Lehman Brothers",
+     "sub": "New York, 2008",
+     "side": "left"
+    }
+   ],
+   "view": "Lehman: one weekend. Evergrande: five years.",
+   "view_label": "BEEN HERE BEFORE"
+  },
+  {
+   "at": "loss",
+   "cam": [
+    108,
+    32,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "view": "Flat buyers first. Banks next. Foreign lenders last.",
+   "view_label": "MY VIEW"
+  },
+  {
+   "at": "Foreign",
+   "cam": [
+    60,
+    38,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      113.26,
+      23.13
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    },
+    {
+     "from": [
+      113.26,
+      23.13
+     ],
+     "to": [
+      -74.0,
+      40.71
+     ]
+    }
+   ],
+   "card": {
+    "source": "WRE News",
+    "date": "1 Jan 2027",
+    "headline": "Chinese Court Declares Evergrande’s Main Property Unit Hengda Bankrupt With Creditor Claims of 1.2 Trillion Yuan",
+    "number": "$171bn",
+    "number_sub": "in claims, against ¥380m of cash",
+    "label": "Why recoveries look thin"
+   }
+  },
+  {
+   "at": "against",
+   "cam": [
+    105,
+    35,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "view": "Slow is not painless.",
+   "view_label": "THE OTHER SIDE"
+  },
+  {
+   "at": "prices",
+   "cam": [
+    105,
+    35,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "flags": [
+    "cn"
+   ],
+   "card": {
+    "source": "FT",
+    "date": "1 Jan 2027",
+    "headline": "Chinese court declares Evergrande onshore unit bankrupt",
+    "number": "3.5 YEARS",
+    "number_sub": "and more of falling new home prices",
+    "label": "China's housing market"
+   }
+  },
+  {
+   "at": "cheaper",
+   "cam": [
+    60,
+    38,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      113.26,
+      23.13
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    },
+    {
+     "from": [
+      113.26,
+      23.13
+     ],
+     "to": [
+      -74.0,
+      40.71
+     ]
+    }
+   ],
+   "view": "Cheaper Chinese goods. Weaker growth behind your pension.",
+   "view_label": "FOR YOU"
+  },
+  {
+   "at": "purpose",
+   "cam": [
+    105,
+    35,
+    2.2
+   ],
+   "areas": [
+    {
+     "name": "China",
+     "fill": "flag:cn"
+    }
+   ],
+   "face": "Xi Jinping",
+   "flags": [
+    "cn"
+   ],
+   "view": "Xi's China let it die on purpose. A lesson needs a failure.",
+   "view_label": "THE VERDICT"
+  }
+ ],
+ "extra_headlines": [
+  "Chinese Court Declares Evergrande’s Main Property Unit Hengda Bankrupt With Creditor Claims of 1.2 Trillion Yuan"
+ ],
+ "figures_source": [
+  "https://wrenews.com/china-court-declares-evergrande-unit-hengda-real-estate-bankrupt/ (WRE News, 1 Jan 2027, citing Lianhe Zaobao, Yicai and Reuters: the Guangzhou Intermediate People's Court declared Hengda Real Estate Group, Evergrande's main mainland property unit, bankrupt on 31 Dec 2026; it could not pay its debts and its assets did not cover its liabilities; no party applied for a restructuring or a settlement; creditor claims of about 1.2 trillion yuan against 380 million yuan in cash and bank deposits, which is about 1 yuan for every 3,000 claimed; Evergrande defaulted in 2021; founder Hui Ka Yan sentenced to life imprisonment by the Shenzhen Intermediate People's Court in August 2026)",
+  "https://hedgeco.net/news/guangzhou-court-declares-evergrande-property-unit-hengda-bankrupt-as-creditor-claims-reach-1-2-trillion-yuan (HedgeCo.Net, 1 Jan 2027, citing Reuters: about 1.2 trillion yuan, or roughly $171 billion, in claims; Hengda had 380 million yuan in cash; the mismatch points to limited recoveries for holders of Evergrande-related claims)",
+  "https://voz.us/en/world/270101/1001699/a-chinese-court-declares-evergrande-s-main-real-estate-unit-bankrupt.html (Voz, AFP report, 1 Jan 2027: the court ruled on Thursday; founder found guilty of large-scale financial fraud; new home prices in China have been falling for more than three and a half years, 3.5 years)"
+ ],
+ "visuals": [
+  {
+   "q": "Xi Jinping",
+   "type": "person",
+   "at": "Xi"
+  },
+  {
+   "q": "Guangzhou skyline",
+   "type": "place",
+   "at": "Guangzhou"
+  },
+  {
+   "q": "Evergrande Group",
+   "type": "entity",
+   "at": "bankrupt"
+  },
+  {
+   "q": "Chinese yuan banknotes",
+   "type": "thing",
+   "at": "yuan"
+  },
+  {
+   "q": "Beijing",
+   "type": "place",
+   "at": "Beijing"
+  },
+  {
+   "q": "Lehman Brothers headquarters",
+   "type": "entity",
+   "at": "Lehman"
+  },
+  {
+   "q": "apartment construction site",
+   "type": "thing",
+   "at": "unfinished"
+  },
+  {
+   "q": "dollar bills stack",
+   "type": "thing",
+   "at": "Foreign"
+  },
+  {
+   "q": "container ship",
+   "type": "thing",
+   "at": "goods"
+  }
+ ],
+ "punch": [
+  {
+   "at": "planned",
+   "text": "PLANNED"
+  },
+  {
+   "at": "froze",
+   "text": "FROZE"
+  }
+ ],
+ "data": [
+  {
+   "at": "trillion",
+   "kind": "big",
+   "title": "Claims against Evergrande's main unit",
+   "items": [
+    {
+     "label": "about $171bn",
+     "display": "¥1.2tn"
+    }
+   ]
+  },
+  {
+   "at": "till",
+   "kind": "compare",
+   "title": "Owed vs cash",
+   "items": [
+    {
+     "label": "Claims",
+     "value": 100,
+     "display": "¥1.2tn"
+    },
+    {
+     "label": "Cash",
+     "value": 1,
+     "display": "¥380m"
+    }
+   ]
+  }
+ ],
+ "yt_title": "Xi Jinping's China just let Evergrande go bankrupt",
+ "caption": "China's Evergrande is officially bankrupt. 1.2 trillion yuan owed, 380 million in cash, and Xi's China chose not to save it.",
+ "description": "A court in Guangzhou has declared Evergrande's main mainland unit bankrupt. Creditors want about 1.2 trillion yuan and it has 380 million in cash.\nNobody even filed to rescue it, which I think was the point. America lost Lehman in a weekend, China took five years over this.\nWas letting it fail slowly the smart move, or did it just spread the pain out?",
+ "hashtags": [
+  "xijinping",
+  "evergrande",
+  "china",
+  "housingmarket",
+  "property",
+  "economy",
+  "business",
+  "worldnews"
+ ]
+}
