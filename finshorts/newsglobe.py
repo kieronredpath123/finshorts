@@ -927,6 +927,8 @@ def fetch_photos(sc):
                 credits.append(credit)
         if im is None:
             print(f"  ! no photo for {name}")
+            if name == it.get("face"):   # still post (never leave a slot empty), but show it on the Actions run page
+                print(f"::warning::{sc.get('id')}: opening face missing, no photo found for {name}")
             continue
         photos["p:" + name] = im
     for name in companies:
