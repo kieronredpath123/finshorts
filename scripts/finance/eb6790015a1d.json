@@ -1,0 +1,659 @@
+{
+ "id": "eb6790015a1d",
+ "source": "CNBC",
+ "headline": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+ "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+ "format": "newsglobe",
+ "slot_date": "2027-01-02",
+ "slot": 15,
+ "title_card": "Why can't Kevin Warsh's Fed control your mortgage?",
+ "hook_type": "you",
+ "analysis_type": "myth",
+ "shape": "clues",
+ "ending": "callback",
+ "script": "Kevin Warsh doesn't set your mortgage rate. Something bigger just did. Warsh chairs America's central bank, the Fed. On December ninth it raised rates. The range now tops out at four point two five percent. Most people assume that's the number behind their loans. It isn't. That number is America's ten-year borrowing cost. Traders set it, not Warsh. On Thursday it jumped to five point two percent. That's the first year-end above five since two thousand and one. Three things pushed it there. One. Washington's deficit is near two trillion dollars. Two. The A I data centre boom is borrowing from the same lenders. Three. Oil. A report of planned strikes on Iran lifted Brent seven percent in a day. On Friday, the strikes came. Here's what joins them. Two are rivals for one pool of savings. More borrowers, same money, higher price. Oil adds inflation fear, and lenders charge for it. The ten-year is the benchmark for mortgages and credit cards. British borrowing costs tend to follow America's. So a fixed-rate deal in Leeds feels a bond sale in New York. Donald Trump has called for lower rates. Fed officials expect at least two more rises in twenty twenty-seven. Honestly? I think neither of them is driving. Inflation has run above target for nearly six years. So Warsh can move his number. Yours moves somewhere else.",
+ "intro": {
+  "top": "Kevin Warsh",
+  "big": [
+   [
+    "5.2%",
+    "red"
+   ],
+   [
+    "NOT HIS",
+    "white"
+   ]
+  ],
+  "sub": "The rate the Fed doesn't set",
+  "face": "Kevin Warsh",
+  "face_label": "Fed chair"
+ },
+ "beats": [
+  {
+   "cam": [
+    -77,
+    38.9,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "face": "Kevin Warsh",
+   "flags": [
+    "us"
+   ]
+  },
+  {
+   "at": "chairs",
+   "cam": [
+    -77,
+    38.9,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "face": "Kevin Warsh",
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "The Fed",
+     "sub": "Washington DC",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "30 Dec 2026",
+    "headline": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+    "photo": "Kevin Warsh",
+    "label": "Fed chair Kevin Warsh"
+   }
+  },
+  {
+   "at": "ninth",
+   "cam": [
+    -77,
+    38.9,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "The Fed",
+     "sub": "Raised rates on 9 December",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "30 Dec 2026",
+    "headline": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+    "number": "4.25%",
+    "number_sub": "top of the Fed's range since 9 December",
+    "label": "The Fed's rate"
+   }
+  },
+  {
+   "at": "assume",
+   "cam": [
+    -77,
+    38.9,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "view": "4.25% isn't the number behind your loans.",
+   "view_label": "THE NUMBER"
+  },
+  {
+   "at": "ten-year",
+   "cam": [
+    -74,
+    40.7,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.0,
+      40.71
+     ],
+     "label": "New York",
+     "sub": "Traders set the 10-year rate",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "31 Dec 2026",
+    "headline": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+    "number": "5.2%",
+    "number_sub": "US 10-year borrowing cost on Thursday",
+    "label": "Set by traders, not the Fed"
+   }
+  },
+  {
+   "at": "first",
+   "cam": [
+    -74,
+    40.7,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.0,
+      40.71
+     ],
+     "label": "New York",
+     "sub": "US 10-year at 5.2%",
+     "side": "left"
+    }
+   ],
+   "view": "First year-end above 5% since 2001.",
+   "view_label": "BEEN HERE BEFORE"
+  },
+  {
+   "at": "Washington's",
+   "cam": [
+    -75.5,
+    39.8,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "Deficit near $2 trillion",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -74.0,
+      40.71
+     ]
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "31 Dec 2026",
+    "headline": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+    "number": "$2T",
+    "number_sub": "US deficit, nearly",
+    "label": "Clue one"
+   }
+  },
+  {
+   "at": "data",
+   "cam": [
+    -75.5,
+    39.8,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "sub": "Deficit near $2 trillion",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -74.0,
+      40.71
+     ],
+     "label": "Bond market",
+     "sub": "AI data centre builders borrow here too",
+     "side": "right"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -74.0,
+      40.71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Oil",
+   "cam": [
+    52,
+    31,
+    3.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      51.39,
+      35.69
+     ],
+     "label": "Iran",
+     "sub": "Report of planned strikes",
+     "side": "right"
+    },
+    {
+     "ll": [
+      51.39,
+      35.69
+     ],
+     "label": "Friday",
+     "sub": "The strikes came",
+     "side": "left",
+     "at": "Friday"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "31 Dec 2026",
+    "headline": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+    "number": "+7%",
+    "number_sub": "Brent crude on Thursday, to $90.33",
+    "label": "Clue three"
+   }
+  },
+  {
+   "at": "joins",
+   "cam": [
+    -35,
+    40,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -77.04,
+      38.9
+     ],
+     "to": [
+      -74.0,
+      40.71
+     ]
+    },
+    {
+     "from": [
+      51.39,
+      35.69
+     ],
+     "to": [
+      -74.0,
+      40.71
+     ]
+    }
+   ],
+   "view": "More borrowers, same money, higher price.",
+   "view_label": "THE CATCH"
+  },
+  {
+   "at": "benchmark",
+   "cam": [
+    -74,
+    40.7,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.0,
+      40.71
+     ],
+     "label": "US 10-year",
+     "sub": "5.2%",
+     "side": "left"
+    }
+   ],
+   "view": "The 10-year is the benchmark for mortgages and credit cards.",
+   "view_label": "FOR YOU"
+  },
+  {
+   "at": "British",
+   "cam": [
+    -2,
+    54,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "United Kingdom",
+     "fill": "flag:uk"
+    }
+   ],
+   "flags": [
+    "us",
+    "uk"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -1.55,
+      53.8
+     ],
+     "label": "Leeds",
+     "sub": "Fixed-rate deals follow bond markets",
+     "side": "right"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -74.0,
+      40.71
+     ],
+     "to": [
+      -1.55,
+      53.8
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Donald",
+   "cam": [
+    -77,
+    38.9,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "face": "Donald Trump",
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "White House",
+     "sub": "Trump has called for lower rates",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "officials",
+   "cam": [
+    -77,
+    38.9,
+    4.5
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -77.04,
+      38.9
+     ],
+     "label": "The Fed",
+     "sub": "Expects more rises in 2027",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "30 Dec 2026",
+    "headline": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+    "number": "2+",
+    "number_sub": "more rate rises expected in 2027",
+    "label": "Fed officials"
+   }
+  },
+  {
+   "at": "Honestly",
+   "cam": [
+    -77,
+    38.9,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "view": "Neither of them is driving.",
+   "view_label": "MY VIEW"
+  },
+  {
+   "at": "move",
+   "cam": [
+    -77,
+    38.9,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "face": "Kevin Warsh",
+   "flags": [
+    "us"
+   ],
+   "view": "Warsh can move his number. Yours moves somewhere else.",
+   "view_label": "THE VERDICT"
+  }
+ ],
+ "extra_headlines": [
+  "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show"
+ ],
+ "figures_source": [
+  "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html (CNBC, 31 Dec 2026: the 10-year Treasury yield rose more than 14 basis points on Thursday to 5.20%, its first annual close above 5% since 2001; it is the key benchmark for mortgages and credit card debt; traders have weighed resurgent inflation, rate hikes, rising government debt, a near-$2 trillion deficit and competition for bond-market capital from the AI buildout; after a report that the administration was weighing new strikes on Iran, Brent rose 7% to $90.33 a barrel)",
+  "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html (CNBC, 30 Dec 2026, headline: Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show: the Fed unanimously raised its key rate to a 4%-4.25% range, announced 9 Dec; almost all participants expected further increases; the dot plot pointed to at least 2 more increases in 2027; inflation has been above the 2% target for nearly six years; Kevin Warsh is chairman)",
+  "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html (CNBC, 1 Jan 2027: the US and Israel launched strikes on Iran on Friday)"
+ ],
+ "visuals": [
+  {
+   "q": "Kevin Warsh",
+   "type": "person",
+   "at": "Kevin"
+  },
+  {
+   "q": "Federal Reserve Eccles Building",
+   "type": "gov",
+   "at": "Fed"
+  },
+  {
+   "q": "house keys mortgage",
+   "type": "thing",
+   "at": "loans"
+  },
+  {
+   "q": "New York Stock Exchange",
+   "type": "place",
+   "at": "Traders"
+  },
+  {
+   "q": "US Treasury building",
+   "type": "gov",
+   "at": "Washington's"
+  },
+  {
+   "q": "data centre servers",
+   "type": "thing",
+   "at": "data"
+  },
+  {
+   "q": "oil barrel",
+   "type": "thing",
+   "at": "Oil"
+  },
+  {
+   "q": "credit cards",
+   "type": "thing",
+   "at": "credit"
+  },
+  {
+   "q": "Leeds",
+   "type": "place",
+   "at": "Leeds"
+  },
+  {
+   "q": "Donald Trump",
+   "type": "gov",
+   "at": "Donald"
+  }
+ ],
+ "punch": [
+  {
+   "at": "Traders",
+   "text": "NOT WARSH"
+  },
+  {
+   "at": "joins",
+   "text": "SAME MONEY"
+  }
+ ],
+ "data": [
+  {
+   "at": "jumped",
+   "kind": "big",
+   "title": "US 10-year yield at year-end",
+   "items": [
+    {
+     "label": "first year-end above 5% since 2001",
+     "display": "5.2%"
+    }
+   ]
+  },
+  {
+   "at": "seven",
+   "kind": "stock",
+   "title": "Brent crude on Thursday",
+   "items": [
+    {
+     "value": 7,
+     "display": "+7%"
+    }
+   ]
+  }
+ ],
+ "yt_title": "Kevin Warsh's Fed is at 4.25%. Your loans track 5.2%",
+ "caption": "US 10-year Treasury yield hits 5.2%, the first year-end above 5% since 2001. Fed chair Kevin Warsh didn't set it.",
+ "description": "The Fed's rate tops out at 4.25%, but the number that mortgages and credit cards follow is the US 10-year, and it ended 2026 at 5.2%.\nA near $2 trillion deficit, the AI data centre boom and oil all pushed it there, and Kevin Warsh controls none of them.\nWho do you reckon really sets your rate, the Fed or the bond market?",
+ "hashtags": [
+  "kevinwarsh",
+  "federalreserve",
+  "mortgagerates",
+  "interestrates",
+  "trump",
+  "bonds",
+  "economy",
+  "business"
+ ]
+}
