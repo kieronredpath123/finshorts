@@ -1,0 +1,697 @@
+{
+ "id": "51e7d945427a",
+ "source": "BBC",
+ "headline": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+ "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+ "format": "newsglobe",
+ "slot_date": "2027-01-02",
+ "slot": 18,
+ "title_card": "Will Raúl Castro really leave Cuba, as Trump predicts?",
+ "hook_type": "contrarian",
+ "analysis_type": "history",
+ "shape": "timeline",
+ "ending": "prediction",
+ "script": "Raúl Castro is leaving Cuba, Donald Trump says. I wouldn't count on it. And the wait costs you at the airport. Nineteen fifty-nine. Fidel Castro takes Havana. His family runs Cuba for almost sixty years. Jump to Monday the twenty-eighth of December. American jets bomb a naval shipyard in Havana. Trump says the target was a drone and missile programme. Cuba says its drones were for defence. On New Year's Eve, Trump is asked about the Castros. He thinks they will be leaving. All options are open, he adds. Raúl Castro, aged ninety-five, answered in a new year message. Cubans, he said, will overcome every obstacle. That is not a man packing. On strike day, over eighty percent of Havana's arrivals were cancelled. American Airlines, Delta and Southwest scrapped every Cuba flight that Monday. Other Caribbean flights were rerouted. Delays of over three hours were forecast. Europe's air safety agency says avoid Cuban airspace until the fourth of January. Longer routes burn more fuel. Airlines usually pass that on in fares. And those airlines sit inside your pension tracker. History says standoffs with Havana run long. Eleven American presidents came and went, from Eisenhower to Obama. The Castros stayed. Honestly, I think a ninety-five-year-old revolutionary stays put. Here is what I expect. That airspace warning gets extended past the fourth. And Raúl Castro sees February in Havana.",
+ "intro": {
+  "top": "Raúl Castro",
+  "big": [
+   [
+    "LEAVING",
+    "red"
+   ],
+   [
+    "CUBA?",
+    "white"
+   ]
+  ],
+  "sub": "Trump says so. Castro says otherwise",
+  "face": "Raúl Castro",
+  "face_label": "Aged 95, still in Havana"
+ },
+ "beats": [
+  {
+   "cam": [
+    -80,
+    23,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "face": "Raúl Castro",
+   "flags": [
+    "us"
+   ]
+  },
+  {
+   "at": "Donald",
+   "cam": [
+    -81,
+    25,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "Florida",
+     "fill": "gold"
+    }
+   ],
+   "face": "Donald Trump",
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -80.04,
+      26.68
+     ],
+     "label": "Mar-a-Lago",
+     "sub": "Trump's Florida home",
+     "side": "right"
+    },
+    {
+     "ll": [
+      -82.37,
+      23.13
+     ],
+     "label": "Havana",
+     "sub": "Cuba's capital",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -80.04,
+      26.68
+     ],
+     "to": [
+      -82.37,
+      23.13
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Fidel",
+   "cam": [
+    -80,
+    22,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -82.37,
+      23.13
+     ],
+     "label": "Havana, 1959",
+     "sub": "Fidel Castro takes power",
+     "side": "left"
+    }
+   ],
+   "view": "The Castros ran Cuba for almost 60 years.",
+   "view_label": "BEEN HERE BEFORE"
+  },
+  {
+   "at": "Monday",
+   "cam": [
+    -82.37,
+    23.13,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -82.34,
+      23.13
+     ],
+     "label": "Havana naval shipyard",
+     "sub": "Bombed by US jets, 28 December",
+     "side": "right"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "1 Jan 2027",
+    "headline": "Inside Havana shipyard targeted by US strikes",
+    "number": "MONDAY",
+    "number_sub": "US jets bomb a naval shipyard in Havana",
+    "label": "Monday's strikes"
+   }
+  },
+  {
+   "at": "defence",
+   "cam": [
+    -82.37,
+    23.13,
+    6.5
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -82.34,
+      23.13
+     ],
+     "label": "Havana naval shipyard",
+     "sub": "Drones for defence, Cuba says",
+     "side": "right"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "1 Jan 2027",
+    "headline": "Cuba says drones targeted in US strikes were for 'defensive' use",
+    "number": "DEFENCE",
+    "number_sub": "Cuba's account of its drones",
+    "label": "Havana's reply"
+   }
+  },
+  {
+   "at": "Eve",
+   "cam": [
+    -80.5,
+    26.2,
+    5.5
+   ],
+   "areas": [
+    {
+     "name": "Florida",
+     "fill": "gold"
+    },
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "face": "Donald Trump",
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -80.04,
+      26.68
+     ],
+     "label": "Mar-a-Lago",
+     "sub": "New Year's Eve",
+     "side": "right"
+    }
+   ],
+   "card": {
+    "source": "3News",
+    "date": "1 Jan 2027",
+    "headline": "Trump says he thinks the Castros will leave Cuba, days after US strikes on Havana",
+    "photo": "Donald Trump",
+    "label": "All options are open, he adds"
+   }
+  },
+  {
+   "at": "answered",
+   "cam": [
+    -81.5,
+    22.8,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "face": "Raúl Castro",
+   "pins": [
+    {
+     "ll": [
+      -82.37,
+      23.13
+     ],
+     "label": "Havana",
+     "sub": "Raúl Castro, 95, new year message",
+     "side": "right"
+    }
+   ],
+   "card": {
+    "source": "BBC",
+    "date": "1 Jan 2027",
+    "headline": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+    "photo": "Raúl Castro",
+    "label": "New year message"
+   }
+  },
+  {
+   "at": "packing",
+   "cam": [
+    -81.5,
+    22.8,
+    5
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "face": "Raúl Castro",
+   "view": "That is not a man packing.",
+   "view_label": "MY VIEW"
+  },
+  {
+   "at": "eighty",
+   "cam": [
+    -82.4,
+    23.0,
+    6
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -82.41,
+      22.99
+     ],
+     "label": "José Martí airport",
+     "sub": "Havana, 28 December",
+     "side": "right"
+    }
+   ],
+   "card": {
+    "source": "ABC News",
+    "date": "28 Dec 2026",
+    "headline": "Flight disruptions ripple across the Americas after US attack on Cuba",
+    "number": "80%",
+    "number_sub": "and more of Havana's arrivals cancelled that day",
+    "label": "Day of the strikes"
+   }
+  },
+  {
+   "at": "Airlines",
+   "cam": [
+    -81.5,
+    25.5,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "Florida",
+     "fill": "gold"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -80.29,
+      25.79
+     ],
+     "label": "Miami",
+     "sub": "Cuba flights cancelled",
+     "side": "right"
+    },
+    {
+     "ll": [
+      -82.53,
+      27.98
+     ],
+     "label": "Tampa",
+     "sub": "Southwest's Havana route",
+     "side": "left"
+    },
+    {
+     "ll": [
+      -82.37,
+      23.13
+     ],
+     "label": "Havana",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -80.29,
+      25.79
+     ],
+     "to": [
+      -82.37,
+      23.13
+     ]
+    },
+    {
+     "from": [
+      -82.53,
+      27.98
+     ],
+     "to": [
+      -82.37,
+      23.13
+     ]
+    }
+   ],
+   "card": {
+    "source": "FlightGlobal",
+    "date": "30 Dec 2026",
+    "headline": "Cuban and other Caribbean flights remain disrupted as FAA scales back restrictions",
+    "logo": "American Airlines",
+    "label": "Flies the most US-Cuba routes"
+   }
+  },
+  {
+   "at": "rerouted",
+   "cam": [
+    -82,
+    21,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "Jamaica",
+     "fill": "gold"
+    },
+    {
+     "name": "Mexico",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      -89.6,
+      20.97
+     ],
+     "label": "Mérida, Mexico",
+     "sub": "Traffic managed through here",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      -80.29,
+      25.79
+     ],
+     "to": [
+      -77.1,
+      18.4
+     ]
+    },
+    {
+     "from": [
+      -80.29,
+      25.79
+     ],
+     "to": [
+      -87.46,
+      20.21
+     ]
+    }
+   ],
+   "card": {
+    "source": "ABC News",
+    "date": "28 Dec 2026",
+    "headline": "Flight disruptions ripple across the Americas after US attack on Cuba",
+    "number": "3 HRS+",
+    "number_sub": "forecast average delay, some southbound flights",
+    "label": "Caribbean reroutes"
+   }
+  },
+  {
+   "at": "Europe's",
+   "cam": [
+    -38,
+    36,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      6.96,
+      50.94
+     ],
+     "label": "EU air safety agency",
+     "sub": "Avoid Cuban airspace",
+     "side": "left"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      6.96,
+      50.94
+     ],
+     "to": [
+      -82.37,
+      23.13
+     ]
+    }
+   ],
+   "card": {
+    "source": "FlightGlobal",
+    "date": "30 Dec 2026",
+    "headline": "Cuban and other Caribbean flights remain disrupted as FAA scales back restrictions",
+    "number": "4 JAN",
+    "number_sub": "avoid all Cuban airspace until then",
+    "label": "Europe's advice to airlines"
+   }
+  },
+  {
+   "at": "fuel",
+   "cam": [
+    -38,
+    36,
+    1.5
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      6.96,
+      50.94
+     ],
+     "to": [
+      -82.37,
+      23.13
+     ]
+    }
+   ],
+   "view": "Longer routes. More fuel. Dearer fares.",
+   "view_label": "FOR YOU"
+  },
+  {
+   "at": "History",
+   "cam": [
+    -80,
+    23,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "face": "Raúl Castro",
+   "flags": [
+    "us"
+   ],
+   "view": "11 presidents came and went. The Castros stayed.",
+   "view_label": "BEEN HERE BEFORE"
+  },
+  {
+   "at": "expect",
+   "cam": [
+    -80,
+    22,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Cuba",
+     "fill": "red"
+    }
+   ],
+   "face": "Raúl Castro",
+   "pins": [
+    {
+     "ll": [
+      -82.37,
+      23.13
+     ],
+     "label": "Havana",
+     "sub": "Raúl Castro, 95",
+     "side": "left"
+    }
+   ],
+   "view": "Warning extended past 4 Jan. Castro still in Havana in February.",
+   "view_label": "MY VIEW"
+  }
+ ],
+ "extra_headlines": [
+  "Trump says he thinks the Castros will leave Cuba, days after US strikes on Havana",
+  "Flight disruptions ripple across the Americas after US attack on Cuba",
+  "Cuban and other Caribbean flights remain disrupted as FAA scales back restrictions"
+ ],
+ "figures_source": [
+  "https://3news.com/news/world/trump-castro-family-leave-cuba (3News, 1 Jan 2027: Trump said on New Year's Eve at Mar-a-Lago that he thinks the Castro family, who ran Cuba for almost 60 years, will be leaving, three days after US jets bombed a shipyard in Havana on Monday 28 Dec; he said all options are open; 1 Jan was the 68th anniversary of the 1959 revolution that brought Fidel Castro to power; Raúl Castro, 95, stepped down as president in 2018 and said in a new year message that Cubans would overcome every obstacle; several airlines stopped flying to Cuba and some flights have since resumed)",
+  "https://abcnews.com/Travel/wireStory/travel-disruptions-deepen-caribbean-after-us-attacks-cuba-139213969 (AP via ABC News, 28 Dec 2026: the US struck a Cuban naval shipyard, Trump says the target is a drone and missile programme; over 80% of Monday's scheduled arrivals at Havana's José Martí airport were cancelled; American, Southwest and Delta cancelled all Monday flights to and from Cuba; the FAA managed traffic through airspace controlled from Mérida, Mexico, and southbound flights could face departure delays averaging over 3 hours or be rerouted; flights to Jamaica and Mexico were disrupted; American operates more US-Cuba flights than any other airline)",
+  "https://www.flightglobal.com/airlines/2026/12/cuban-and-other-caribbean-flights-remain-disrupted-as-faa-scales-back-restrictions/ (FlightGlobal, 30 Dec 2026: the EU Aviation Safety Agency advises complete avoidance of all Cuban airspace until 4 January; Delta says its other Caribbean flights are being rerouted, which may lengthen flight times; Southwest's Havana service runs from Tampa)",
+  "Eleven US presidents from Eisenhower to Obama left office between the 1959 revolution and Raúl Castro stepping down as president in 2018 (Eisenhower, Kennedy, Johnson, Nixon, Ford, Carter, Reagan, Bush, Clinton, Bush, Obama: 11)"
+ ],
+ "visuals": [
+  {
+   "q": "Raúl Castro",
+   "type": "person",
+   "at": "Raúl"
+  },
+  {
+   "q": "Donald Trump",
+   "type": "gov",
+   "at": "Donald"
+  },
+  {
+   "q": "Fidel Castro",
+   "type": "person",
+   "at": "Fidel"
+  },
+  {
+   "q": "Havana harbour",
+   "type": "place",
+   "at": "shipyard"
+  },
+  {
+   "q": "Mar-a-Lago",
+   "type": "place",
+   "at": "Eve"
+  },
+  {
+   "q": "José Martí International Airport",
+   "type": "place",
+   "at": "arrivals"
+  },
+  {
+   "q": "American Airlines",
+   "type": "entity",
+   "at": "Airlines"
+  },
+  {
+   "q": "airliner cockpit",
+   "type": "thing",
+   "at": "rerouted"
+  },
+  {
+   "q": "jet fuel truck",
+   "type": "thing",
+   "at": "fuel"
+  }
+ ],
+ "punch": [
+  {
+   "at": "packing",
+   "text": "NOT PACKING"
+  },
+  {
+   "at": "stayed",
+   "text": "THE CASTROS STAYED"
+  }
+ ],
+ "data": [
+  {
+   "at": "eighty",
+   "kind": "big",
+   "title": "Havana arrivals cancelled, 28 Dec",
+   "items": [
+    {
+     "label": "on the day of the strikes",
+     "display": "80%+"
+    }
+   ]
+  },
+  {
+   "at": "Eleven",
+   "kind": "big",
+   "title": "US presidents, Eisenhower to Obama",
+   "items": [
+    {
+     "label": "came and went while a Castro ran Cuba",
+     "display": "11"
+    }
+   ]
+  }
+ ],
+ "yt_title": "Trump says Raúl Castro is leaving Cuba. Castro disagrees",
+ "caption": "Raúl Castro leaving Cuba? Trump thinks so after the US strikes on Havana. Castro, 95, says otherwise, and your flight pays for the wait.",
+ "description": "Trump says he thinks the Castros will be leaving Cuba, days after US jets bombed a shipyard in Havana. Raúl Castro is 95 and his new year message didn't sound like a goodbye.\nMeanwhile over 80% of Havana's arrivals were cancelled on the day, and Europe's air safety agency wants planes out of Cuban airspace until 4 January.\nDoes he go, or is this another long standoff?",
+ "hashtags": [
+  "raulcastro",
+  "cuba",
+  "trump",
+  "havana",
+  "airlines",
+  "flights",
+  "worldnews",
+  "breakingnews"
+ ]
+}
