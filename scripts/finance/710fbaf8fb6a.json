@@ -1,0 +1,795 @@
+{
+ "id": "710fbaf8fb6a",
+ "source": "CNBC",
+ "headline": "Trump says the U.S. has launched airstrikes against Iran",
+ "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+ "format": "newsglobe",
+ "title_card": "Does Trump's oil warning to Iran protect your bills?",
+ "hook_type": "consequence",
+ "analysis_type": "bull_bear",
+ "shape": "two_sides",
+ "ending": "verdict",
+ "script": "Donald Trump just bombed Iran, then drew a line around oil. And that line decides what you pay next. On Friday, America and Israel launched major strikes on Iran. Then came the warning. Hit the region's energy assets, Trump said, and America obliterates Iran's infrastructure. Two readings. The calm one first. The threat guards the one thing that moves your bills. If the oil keeps flowing, the fear fades. In June twenty twenty-five, oil jumped on strikes on Iran. Within two weeks it fell back. Now the worried one. Iran fired back. Missile alerts or interceptions were confirmed in Israel and six Arab states. Saudi Arabia says it destroyed five missiles. In Dubai, debris from an interception killed one person. Several of those states pump the world's oil. And December was already the war's worst month for attacks on ships. Markets had flinched before a single bomb fell. Thursday's report of planned strikes was enough. Brent crude rose seven percent, past ninety dollars. America's ten-year borrowing cost ended the year at five point two percent. The first year-end above five since two thousand and one. Dearer oil means stickier inflation. Stickier inflation means dearer mortgages and card debt. Call me gloomy: the worried case holds up. A warning only works on someone with something left to lose. So no, the warning doesn't protect your bills. It shows where they break.",
+ "intro": {
+  "top": "Donald Trump",
+  "big": [
+   [
+    "IRAN",
+    "red"
+   ],
+   [
+    "STRIKES",
+    "white"
+   ]
+  ],
+  "sub": "And a warning about oil",
+  "face": "Donald Trump",
+  "face_label": "Warns Tehran over energy"
+ },
+ "beats": [
+  {
+   "cam": [
+    51,
+    33,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "face": "Donald Trump",
+   "flags": [
+    "us"
+   ]
+  },
+  {
+   "at": "drew",
+   "cam": [
+    53,
+    29,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    },
+    {
+     "name": "Kuwait",
+     "fill": "gold"
+    },
+    {
+     "name": "Qatar",
+     "fill": "gold"
+    },
+    {
+     "name": "Bahrain",
+     "fill": "gold"
+    }
+   ],
+   "face": "Donald Trump",
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.4,
+      26.6
+     ],
+     "label": "Gulf oil",
+     "sub": "The line Trump drew",
+     "side": "right"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "1 Jan 2027",
+    "headline": "Trump says the U.S. has launched airstrikes against Iran",
+    "photo": "Donald Trump",
+    "label": "Announced on Friday"
+   }
+  },
+  {
+   "at": "Friday",
+   "cam": [
+    44,
+    33,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Israel",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      51.39,
+      35.69
+     ],
+     "label": "Iran",
+     "sub": "Commanders, missile sites, air defences",
+     "side": "right"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      34.78,
+      32.08
+     ],
+     "to": [
+      51.39,
+      35.69
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "1 Jan 2027",
+    "headline": "US and Israel launch new strikes on Iran as Middle East war reignites",
+    "number": "FRIDAY",
+    "number_sub": "US and Israel launch major strikes",
+    "label": "Iran"
+   }
+  },
+  {
+   "at": "warning",
+   "cam": [
+    52,
+    27,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    },
+    {
+     "name": "Kuwait",
+     "fill": "gold"
+    },
+    {
+     "name": "Qatar",
+     "fill": "gold"
+    },
+    {
+     "name": "Bahrain",
+     "fill": "gold"
+    }
+   ],
+   "face": "Donald Trump",
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.4,
+      26.6
+     ],
+     "label": "Energy assets",
+     "sub": "Hit them, Trump warned, and Iran's infrastructure goes",
+     "side": "right"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "1 Jan 2027",
+    "headline": "Trump says the U.S. has launched airstrikes against Iran",
+    "photo": "Donald Trump",
+    "label": "Warning to Tehran"
+   }
+  },
+  {
+   "at": "calm",
+   "cam": [
+    52,
+    27,
+    3.6
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    },
+    {
+     "name": "Kuwait",
+     "fill": "gold"
+    },
+    {
+     "name": "Qatar",
+     "fill": "gold"
+    },
+    {
+     "name": "Bahrain",
+     "fill": "gold"
+    }
+   ],
+   "view": "If the oil keeps flowing, the fear fades.",
+   "view_label": "THE OTHER SIDE"
+  },
+  {
+   "at": "June",
+   "cam": [
+    51,
+    33,
+    2.4
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      51.39,
+      35.69
+     ],
+     "label": "June 2025",
+     "sub": "Oil jumped, then fell back",
+     "side": "right"
+    }
+   ],
+   "view": "June 2025: oil jumped, then fell back.",
+   "view_label": "BEEN HERE BEFORE"
+  },
+  {
+   "at": "fired",
+   "cam": [
+    45,
+    29,
+    2.8
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    },
+    {
+     "name": "Kuwait",
+     "fill": "gold"
+    },
+    {
+     "name": "Qatar",
+     "fill": "gold"
+    },
+    {
+     "name": "Bahrain",
+     "fill": "gold"
+    },
+    {
+     "name": "Israel",
+     "fill": "blue"
+    },
+    {
+     "name": "Jordan",
+     "fill": "gold"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      51.39,
+      35.69
+     ],
+     "to": [
+      34.78,
+      32.08
+     ]
+    },
+    {
+     "from": [
+      51.39,
+      35.69
+     ],
+     "to": [
+      35.93,
+      31.95
+     ]
+    },
+    {
+     "from": [
+      51.39,
+      35.69
+     ],
+     "to": [
+      47.98,
+      29.37
+     ]
+    },
+    {
+     "from": [
+      51.39,
+      35.69
+     ],
+     "to": [
+      47.3,
+      24.15
+     ]
+    },
+    {
+     "from": [
+      51.39,
+      35.69
+     ],
+     "to": [
+      50.59,
+      26.23
+     ]
+    },
+    {
+     "from": [
+      51.39,
+      35.69
+     ],
+     "to": [
+      51.53,
+      25.29
+     ]
+    },
+    {
+     "from": [
+      51.39,
+      35.69
+     ],
+     "to": [
+      55.27,
+      25.2
+     ]
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "1 Jan 2027",
+    "headline": "US and Israel launch new strikes on Iran as Middle East war reignites",
+    "number": "7",
+    "number_sub": "countries with missile alerts or interceptions",
+    "label": "Israel and six Arab states"
+   }
+  },
+  {
+   "at": "Saudi",
+   "cam": [
+    50,
+    25.5,
+    4.0
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    },
+    {
+     "name": "Kuwait",
+     "fill": "gold"
+    },
+    {
+     "name": "Qatar",
+     "fill": "gold"
+    },
+    {
+     "name": "Bahrain",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      47.3,
+      24.15
+     ],
+     "label": "Al-Kharj, Saudi Arabia",
+     "sub": "5 ballistic missiles destroyed, Saudi Arabia says",
+     "side": "left"
+    },
+    {
+     "ll": [
+      55.27,
+      25.2
+     ],
+     "label": "Dubai",
+     "sub": "1 person killed by interception debris",
+     "side": "right",
+     "at": "Dubai"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      51.39,
+      35.69
+     ],
+     "to": [
+      47.3,
+      24.15
+     ]
+    }
+   ]
+  },
+  {
+   "at": "ships",
+   "cam": [
+    55,
+    26.5,
+    4.2
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    },
+    {
+     "name": "Kuwait",
+     "fill": "gold"
+    },
+    {
+     "name": "Qatar",
+     "fill": "gold"
+    },
+    {
+     "name": "Bahrain",
+     "fill": "gold"
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      56.4,
+      26.6
+     ],
+     "label": "Gulf shipping lanes",
+     "sub": "December: most ship attacks of the war",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "at": "flinched",
+   "cam": [
+    -74,
+    40,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.0,
+      40.71
+     ],
+     "label": "New York",
+     "sub": "Thursday, before the strikes",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "FT",
+    "date": "31 Dec 2026",
+    "headline": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+    "number": "+7%",
+    "number_sub": "Brent crude on Thursday, to $90.33",
+    "label": "Oil, on a report alone"
+   }
+  },
+  {
+   "at": "ten-year",
+   "cam": [
+    -74,
+    40,
+    2.6
+   ],
+   "areas": [
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "flags": [
+    "us"
+   ],
+   "pins": [
+    {
+     "ll": [
+      -74.0,
+      40.71
+     ],
+     "label": "New York",
+     "sub": "US 10-year yield",
+     "side": "left"
+    }
+   ],
+   "card": {
+    "source": "CNBC",
+    "date": "31 Dec 2026",
+    "headline": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+    "number": "5.2%",
+    "number_sub": "first year-end above 5% since 2001",
+    "label": "US 10-year borrowing cost"
+   }
+  },
+  {
+   "at": "Dearer",
+   "cam": [
+    -30,
+    38,
+    1.4
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "United States of America",
+     "fill": "blue"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      56.4,
+      26.6
+     ],
+     "to": [
+      -74.0,
+      40.71
+     ]
+    },
+    {
+     "from": [
+      56.4,
+      26.6
+     ],
+     "to": [
+      -0.13,
+      51.5
+     ]
+    }
+   ],
+   "view": "Dearer oil. Stickier inflation. Dearer mortgages.",
+   "view_label": "FOR YOU"
+  },
+  {
+   "at": "gloomy",
+   "cam": [
+    53,
+    29,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    },
+    {
+     "name": "Kuwait",
+     "fill": "gold"
+    },
+    {
+     "name": "Qatar",
+     "fill": "gold"
+    },
+    {
+     "name": "Bahrain",
+     "fill": "gold"
+    }
+   ],
+   "face": "Donald Trump",
+   "view": "The worried case holds up.",
+   "view_label": "MY VIEW"
+  },
+  {
+   "at": "protect",
+   "cam": [
+    53,
+    29,
+    3.2
+   ],
+   "areas": [
+    {
+     "name": "Iran",
+     "fill": "red"
+    },
+    {
+     "name": "Saudi Arabia",
+     "fill": "gold"
+    },
+    {
+     "name": "United Arab Emirates",
+     "fill": "gold"
+    },
+    {
+     "name": "Kuwait",
+     "fill": "gold"
+    },
+    {
+     "name": "Qatar",
+     "fill": "gold"
+    },
+    {
+     "name": "Bahrain",
+     "fill": "gold"
+    }
+   ],
+   "face": "Donald Trump",
+   "view": "It doesn't protect your bills. It shows where they break.",
+   "view_label": "THE VERDICT"
+  }
+ ],
+ "figures_source": [
+  "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html (CNBC, 1 Jan 2027: the US and Israel launched major combat operations against Iran on Friday; opening targets were military commanders, missile launch sites and air defences; Trump warned the US would obliterate Iran's infrastructure if it targets regional energy assets; missile threats and interceptions confirmed in Israel, the UAE, Kuwait, Jordan, Saudi Arabia, Bahrain and Qatar, 7 countries; Saudi Arabia said it destroyed 5 ballistic missiles launched towards Al-Kharj; Dubai's media office reported 1 death from debris from an air defence interception; Iran had escalated attacks on oil tankers and December saw more attacks on commercial ships than any other month of the war)",
+  "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html (CNBC, 31 Dec 2026: after a report that the administration was weighing new strikes on Iran, Brent rose 7% to $90.33 a barrel; the 10-year Treasury yield rose to 5.20%, the first annual close above 5% since 2001; the 10-year is the benchmark for mortgages and credit card debt; investors expect more rate rises in 2027 amid resurgent inflation)"
+ ],
+ "visuals": [
+  {
+   "q": "Donald Trump",
+   "type": "gov",
+   "at": "Donald"
+  },
+  {
+   "q": "Tehran",
+   "type": "place",
+   "at": "Iran"
+  },
+  {
+   "q": "oil refinery",
+   "type": "thing",
+   "at": "energy"
+  },
+  {
+   "q": "Riyadh",
+   "type": "place",
+   "at": "Saudi"
+  },
+  {
+   "q": "Dubai",
+   "type": "place",
+   "at": "Dubai"
+  },
+  {
+   "q": "oil tanker ship",
+   "type": "thing",
+   "at": "ships"
+  },
+  {
+   "q": "New York Stock Exchange",
+   "type": "place",
+   "at": "Markets"
+  },
+  {
+   "q": "oil barrel",
+   "type": "thing",
+   "at": "Brent"
+  },
+  {
+   "q": "house keys mortgage",
+   "type": "thing",
+   "at": "mortgages"
+  }
+ ],
+ "punch": [
+  {
+   "at": "warning",
+   "text": "THE WARNING"
+  },
+  {
+   "at": "flinched",
+   "text": "BEFORE A BOMB FELL"
+  }
+ ],
+ "data": [
+  {
+   "at": "seven",
+   "kind": "stock",
+   "title": "Brent crude on Thursday",
+   "items": [
+    {
+     "value": 7,
+     "display": "+7%"
+    }
+   ]
+  },
+  {
+   "at": "point",
+   "kind": "big",
+   "title": "US 10-year yield at year-end",
+   "items": [
+    {
+     "label": "first year-end above 5% since 2001",
+     "display": "5.2%"
+    }
+   ]
+  }
+ ],
+ "yt_title": "Trump bombs Iran and draws a red line around oil",
+ "caption": "Trump strikes Iran and warns Tehran off the Gulf's oil. Oil was already up 7% before a bomb fell.",
+ "description": "The US and Israel hit Iran on Friday, and Trump's warning to Tehran was about one thing: leave the region's energy alone. Iran fired back at Israel and six Arab states anyway.\nOil had already jumped 7% on Thursday just on a report that strikes were coming, and US borrowing costs ended the year at 5.2%.\nDoes a warning like that keep oil flowing, or just point at the weak spot?",
+ "hashtags": [
+  "trump",
+  "iran",
+  "oil",
+  "israel",
+  "saudiarabia",
+  "mortgagerates",
+  "worldnews",
+  "breakingnews"
+ ]
+}
