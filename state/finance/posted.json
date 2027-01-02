@@ -8487,5 +8487,26 @@
       }
     ],
     "publish_at": "2027-01-02T14:55:00+00:00"
+  },
+  "51e7d945427a": {
+    "at": "2027-01-02T09:42:20+00:00",
+    "visibility": "public",
+    "platforms": [
+      "youtube"
+    ],
+    "request_id": "639b8375ad6746a683a085ee440e975e",
+    "status": "completed",
+    "results": [
+      {
+        "platform": "youtube",
+        "success": true,
+        "platform_post_id": "AlaDXJ-S-SY",
+        "post_url": "https://www.youtube.com/watch?v=AlaDXJ-S-SY",
+        "error_message": null,
+        "error_code": null,
+        "upload_at": "2027-01-02T09:42:14.092Z"
+      }
+    ],
+    "publish_at": "2027-01-02T18:10:00+00:00"
   }
 }
